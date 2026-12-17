@@ -1,0 +1,2314 @@
+[
+ {
+  "word": "impact",
+  "pos": "名",
+  "meaning": "影響、衝撃",
+  "ipa": "/ˈɪmpækt/",
+  "example": "The new law had a great impact on small farms in the region.",
+  "form": "impact",
+  "example_ja": "その新しい法律は地域の小規模農家に大きな影響を与えた。",
+  "level": 2,
+  "derived": [
+   "impactful 形 影響力のある"
+  ],
+  "dj": [
+   "利益、収益",
+   "印象、感銘",
+   "衝突の回避"
+  ],
+  "de": [
+   "effect",
+   "import",
+   "impulse"
+  ]
+ },
+ {
+  "word": "factor",
+  "pos": "名",
+  "meaning": "要因、要素",
+  "ipa": "/ˈfæktɚ/",
+  "example": "Weather was an important factor in the team's defeat.",
+  "form": "factor",
+  "example_ja": "天候はそのチームの敗北の重要な要因だった。",
+  "level": 2,
+  "derived": [
+   "factorial 名 階乗"
+  ],
+  "dj": [
+   "工場、製造所",
+   "作用、行為",
+   "要求、需要"
+  ],
+  "de": [
+   "factory",
+   "actor",
+   "fraction"
+  ]
+ },
+ {
+  "word": "aspect",
+  "pos": "名",
+  "meaning": "側面、観点",
+  "ipa": "/ˈæspɛkt/",
+  "example": "We should consider every aspect of the problem before deciding.",
+  "form": "aspect",
+  "example_ja": "決定する前に問題のあらゆる側面を考慮すべきだ。",
+  "level": 2,
+  "derived": [
+   "aspectual 形 相の"
+  ],
+  "dj": [
+   "尊敬、敬意",
+   "主張、断言",
+   "資産、財産"
+  ],
+  "de": [
+   "respect",
+   "assert",
+   "asset"
+  ]
+ },
+ {
+  "word": "trend",
+  "pos": "名",
+  "meaning": "傾向、流行",
+  "ipa": "/trɛnd/",
+  "example": "There is a growing trend toward working from home.",
+  "form": "trend",
+  "example_ja": "在宅勤務へ向かう傾向が強まっている。",
+  "level": 2,
+  "derived": [
+   "trendy 形 流行の"
+  ],
+  "dj": [
+   "伝統、慣習",
+   "取引、売買",
+   "試み、挑戦"
+  ],
+  "de": [
+   "tend",
+   "trade",
+   "tread"
+  ]
+ },
+ {
+  "word": "concept",
+  "pos": "名",
+  "meaning": "概念、考え",
+  "ipa": "/ˈkɑnsɛpt/",
+  "example": "The concept of freedom means different things to different people.",
+  "form": "concept",
+  "example_ja": "自由という概念は人によって意味が異なる。",
+  "level": 2,
+  "derived": [
+   "conceptual 形 概念的な",
+   "conceive 動 思いつく"
+  ],
+  "dj": [
+   "受容、承認",
+   "集中、専念",
+   "妊娠、受胎"
+  ],
+  "de": [
+   "concern",
+   "contact",
+   "conceit"
+  ]
+ },
+ {
+  "word": "tendency",
+  "pos": "名",
+  "meaning": "傾向、性向",
+  "ipa": "/ˈtɛndənsi/",
+  "example": "Children have a natural tendency to imitate adults.",
+  "form": "tendency",
+  "example_ja": "子どもには大人をまねる自然な傾向がある。",
+  "level": 2,
+  "derived": [
+   "tend 動 〜しがちである"
+  ],
+  "dj": [
+   "緊張、張り",
+   "意図、目的",
+   "優しさ、親切"
+  ],
+  "de": [
+   "tension",
+   "intention",
+   "tenderness"
+  ]
+ },
+ {
+  "word": "issue",
+  "pos": "名",
+  "meaning": "問題、論点、（雑誌の）号",
+  "ipa": "/ˈɪʃu/",
+  "example": "Climate change is the biggest issue facing our generation.",
+  "form": "issue",
+  "example_ja": "気候変動は私たちの世代が直面する最大の問題だ。",
+  "level": 2,
+  "derived": [
+   "issue 動 〜を発行する"
+  ],
+  "dj": [
+   "組織、団体",
+   "保険、保証",
+   "組織の一員"
+  ],
+  "de": [
+   "tissue",
+   "assure",
+   "isle"
+  ]
+ },
+ {
+  "word": "context",
+  "pos": "名",
+  "meaning": "文脈、状況",
+  "ipa": "/ˈkɑntɛkst/",
+  "example": "You can often guess a word's meaning from its context.",
+  "form": "context",
+  "example_ja": "単語の意味は文脈から推測できることが多い。",
+  "level": 2,
+  "derived": [
+   "contextual 形 文脈上の"
+  ],
+  "dj": [
+   "内容、中身",
+   "競技、試合",
+   "接触、連絡"
+  ],
+  "de": [
+   "content",
+   "contest",
+   "contact"
+  ]
+ },
+ {
+  "word": "perspective",
+  "pos": "名",
+  "meaning": "視点、見通し",
+  "ipa": "/pɚˈspɛktɪv/",
+  "example": "Traveling abroad gave her a new perspective on life.",
+  "form": "perspective",
+  "example_ja": "海外旅行は彼女に人生への新たな視点を与えた。",
+  "level": 2,
+  "derived": [
+   "perspectival 形 遠近法の"
+  ],
+  "dj": [
+   "予防、防止",
+   "展望台、見晴らし台",
+   "探求、追求"
+  ],
+  "de": [
+   "prospect",
+   "prescription",
+   "perception"
+  ]
+ },
+ {
+  "word": "phenomenon",
+  "pos": "名",
+  "meaning": "現象",
+  "ipa": "/fɪˈnɑməˌnɑn/",
+  "example": "The aurora is a natural phenomenon seen near the poles.",
+  "form": "phenomenon",
+  "example_ja": "オーロラは極地付近で見られる自然現象だ。",
+  "level": 2,
+  "derived": [
+   "phenomenal 形 驚異的な"
+  ],
+  "dj": [
+   "哲学、思想",
+   "現在、現状",
+   "幻想、幻影"
+  ],
+  "de": [
+   "philosophy",
+   "phantom",
+   "phrase"
+  ]
+ },
+ {
+  "word": "principle",
+  "pos": "名",
+  "meaning": "原理、原則",
+  "ipa": "/ˈprɪnsəpəl/",
+  "example": "He never gave up his principles, even under great pressure.",
+  "form": "principles",
+  "example_ja": "彼は大きな圧力の下でも自分の原則を捨てなかった。",
+  "level": 2,
+  "derived": [
+   "principled 形 信念のある"
+  ],
+  "dj": [
+   "校長、学長",
+   "利子、利息",
+   "特権、特典"
+  ],
+  "de": [
+   "principal",
+   "interest",
+   "privilege"
+  ]
+ },
+ {
+  "word": "theory",
+  "pos": "名",
+  "meaning": "理論、学説",
+  "ipa": "/ˈθiəri/",
+  "example": "Einstein's theory changed the way we understand time and space.",
+  "form": "theory",
+  "example_ja": "アインシュタインの理論は時間と空間の理解を変えた。",
+  "level": 2,
+  "derived": [
+   "theoretical 形 理論上の",
+   "theorize 動 理論化する"
+  ],
+  "dj": [
+   "実践、実行",
+   "治療、療法",
+   "劇場、演劇"
+  ],
+  "de": [
+   "therapy",
+   "theme",
+   "thesis"
+  ]
+ },
+ {
+  "word": "evidence",
+  "pos": "名",
+  "meaning": "証拠、根拠",
+  "ipa": "/ˈɛvədəns/",
+  "example": "There is no evidence that the medicine causes harm.",
+  "form": "evidence",
+  "example_ja": "その薬が害をもたらすという証拠はない。",
+  "level": 2,
+  "derived": [
+   "evident 形 明らかな",
+   "evidently 副 明らかに"
+  ],
+  "dj": [
+   "出来事、事件",
+   "経験、体験",
+   "結論、決着"
+  ],
+  "de": [
+   "event",
+   "experience",
+   "existence"
+  ]
+ },
+ {
+  "word": "objective",
+  "pos": "名",
+  "meaning": "目的、目標",
+  "ipa": "/əbˈdʒɛktɪv/",
+  "example": "Our main objective is to reduce waste by half.",
+  "form": "objective",
+  "example_ja": "私たちの主な目的は廃棄物を半分に減らすことだ。",
+  "level": 2,
+  "derived": [
+   "objectively 副 客観的に"
+  ],
+  "dj": [
+   "反対、異議",
+   "主題、主語",
+   "義務、責務"
+  ],
+  "de": [
+   "objection",
+   "subject",
+   "obligation"
+  ]
+ },
+ {
+  "word": "priority",
+  "pos": "名",
+  "meaning": "優先事項、優先",
+  "ipa": "/praɪˈɔrəti/",
+  "example": "Safety must always be our first priority.",
+  "form": "priority",
+  "example_ja": "安全は常に私たちの最優先事項でなければならない。",
+  "level": 2,
+  "derived": [
+   "prioritize 動 優先する"
+  ],
+  "dj": [
+   "独房、刑務所",
+   "特権、特典",
+   "純粋、清潔"
+  ],
+  "de": [
+   "privacy",
+   "majority",
+   "purity"
+  ]
+ },
+ {
+  "word": "resource",
+  "pos": "名",
+  "meaning": "資源、資料",
+  "ipa": "/ˈrisɔrs/",
+  "example": "Water is a precious resource that we must not waste.",
+  "form": "resource",
+  "example_ja": "水は私たちが無駄にしてはならない貴重な資源だ。",
+  "level": 2,
+  "derived": [
+   "resourceful 形 機転の利く"
+  ],
+  "dj": [
+   "起源、源",
+   "結果、成果",
+   "反応、返答"
+  ],
+  "de": [
+   "source",
+   "result",
+   "response"
+  ]
+ },
+ {
+  "word": "capacity",
+  "pos": "名",
+  "meaning": "容量、能力",
+  "ipa": "/kəˈpæsəti/",
+  "example": "The stadium has a seating capacity of fifty thousand.",
+  "form": "capacity",
+  "example_ja": "そのスタジアムの収容人数は5万人だ。",
+  "level": 2,
+  "derived": [
+   "capable 形 能力のある"
+  ],
+  "dj": [
+   "資本、首都",
+   "好奇心、探究心",
+   "容易さ、簡単さ"
+  ],
+  "de": [
+   "capital",
+   "curiosity",
+   "ability"
+  ]
+ },
+ {
+  "word": "potential",
+  "pos": "名",
+  "meaning": "潜在能力、可能性",
+  "ipa": "/pəˈtɛnʃəl/",
+  "example": "The young player has the potential to become a star.",
+  "form": "potential",
+  "example_ja": "その若い選手にはスターになる潜在能力がある。",
+  "level": 2,
+  "derived": [
+   "potentially 副 潜在的に"
+  ],
+  "dj": [
+   "必要性、必然",
+   "現実、実在",
+   "特権、権利"
+  ],
+  "de": [
+   "essential",
+   "partial",
+   "patient"
+  ]
+ },
+ {
+  "word": "circumstance",
+  "pos": "名",
+  "meaning": "状況、事情",
+  "ipa": "/ˈsɝkəmˌstæns/",
+  "example": "Under no circumstances should you open this door.",
+  "form": "circumstances",
+  "example_ja": "どんな事情があってもこのドアを開けてはならない。",
+  "level": 2,
+  "derived": [
+   "circumstantial 形 状況的な"
+  ],
+  "dj": [
+   "距離、間隔",
+   "円周、周囲",
+   "証明書、免許"
+  ],
+  "de": [
+   "circumference",
+   "substance",
+   "distance"
+  ]
+ },
+ {
+  "word": "consequence",
+  "pos": "名",
+  "meaning": "結果、重大さ",
+  "ipa": "/ˈkɑnsəˌkwɛns/",
+  "example": "Skipping sleep can have serious consequences for your health.",
+  "form": "consequences",
+  "example_ja": "睡眠を削ると健康に深刻な結果を招きかねない。",
+  "level": 2,
+  "derived": [
+   "consequent 形 結果として生じる",
+   "consequently 副 その結果"
+  ],
+  "dj": [
+   "順序、連続",
+   "良心、道徳心",
+   "会議、協議"
+  ],
+  "de": [
+   "sequence",
+   "conscience",
+   "conference"
+  ]
+ },
+ {
+  "word": "criterion",
+  "pos": "名",
+  "meaning": "基準、規準",
+  "ipa": "/kraɪˈtɪriən/",
+  "example": "Test scores are not the only criterion for admission.",
+  "form": "criterion",
+  "example_ja": "試験の点数は入学の唯一の基準ではない。",
+  "level": 3,
+  "derived": [
+   "criteria 名 基準（複数形）"
+  ],
+  "dj": [
+   "批評、批判",
+   "危機、難局",
+   "犯罪、罪"
+  ],
+  "de": [
+   "criticism",
+   "crisis",
+   "crime"
+  ]
+ },
+ {
+  "word": "dimension",
+  "pos": "名",
+  "meaning": "次元、規模、側面",
+  "ipa": "/dɪˈmɛnʃən/",
+  "example": "Music adds a new dimension to our daily lives.",
+  "form": "dimension",
+  "example_ja": "音楽は私たちの日常に新たな側面を加える。",
+  "level": 3,
+  "derived": [
+   "dimensional 形 次元の"
+  ],
+  "dj": [
+   "減少、縮小",
+   "指示、方向",
+   "議論、討論"
+  ],
+  "de": [
+   "diminution",
+   "direction",
+   "discussion"
+  ]
+ },
+ {
+  "word": "element",
+  "pos": "名",
+  "meaning": "要素、元素",
+  "ipa": "/ˈɛləmənt/",
+  "example": "Trust is an essential element of any good friendship.",
+  "form": "element",
+  "example_ja": "信頼はあらゆる良い友情に不可欠な要素だ。",
+  "level": 2,
+  "derived": [
+   "elementary 形 初歩の"
+  ],
+  "dj": [
+   "道具、器具",
+   "装備、設備",
+   "出来事、事象"
+  ],
+  "de": [
+   "instrument",
+   "equipment",
+   "elevator"
+  ]
+ },
+ {
+  "word": "feature",
+  "pos": "名",
+  "meaning": "特徴、呼び物",
+  "ipa": "/ˈfitʃɚ/",
+  "example": "The camera's best feature is its long battery life.",
+  "form": "feature",
+  "example_ja": "そのカメラの最大の特徴はバッテリーの持ちの良さだ。",
+  "level": 2,
+  "derived": [
+   "featured 形 特集された"
+  ],
+  "dj": [
+   "未来、将来",
+   "生き物、動物",
+   "失敗、失態"
+  ],
+  "de": [
+   "future",
+   "creature",
+   "feather"
+  ]
+ },
+ {
+  "word": "framework",
+  "pos": "名",
+  "meaning": "枠組み、骨組み",
+  "ipa": "/ˈfreɪmˌwɝk/",
+  "example": "The report offers a framework for discussing education reform.",
+  "form": "framework",
+  "example_ja": "その報告書は教育改革を議論するための枠組みを示している。",
+  "level": 3,
+  "derived": [
+   "frame 名 枠"
+  ],
+  "dj": [
+   "作業、労働",
+   "宿題、課題",
+   "仕事場、作業所"
+  ],
+  "de": [
+   "homework",
+   "network",
+   "workshop"
+  ]
+ },
+ {
+  "word": "implication",
+  "pos": "名",
+  "meaning": "含意、影響",
+  "ipa": "/ˌɪmpləˈkeɪʃən/",
+  "example": "The study has important implications for public health policy.",
+  "form": "implications",
+  "example_ja": "その研究は公衆衛生政策に重要な意味合いを持つ。",
+  "level": 3,
+  "derived": [
+   "imply 動 〜を暗示する",
+   "implicit 形 暗黙の"
+  ],
+  "dj": [
+   "適用、応用",
+   "複雑さ、混乱",
+   "実行、実施"
+  ],
+  "de": [
+   "application",
+   "complication",
+   "implementation"
+  ]
+ },
+ {
+  "word": "incentive",
+  "pos": "名",
+  "meaning": "動機、報奨",
+  "ipa": "/ɪnˈsɛntɪv/",
+  "example": "Tax cuts give companies an incentive to hire more workers.",
+  "form": "incentive",
+  "example_ja": "減税は企業にもっと人を雇う動機を与える。",
+  "level": 3,
+  "derived": [
+   "incent 動 動機づける"
+  ],
+  "dj": [
+   "発明、考案",
+   "本能、直感",
+   "純真、無罪"
+  ],
+  "de": [
+   "invention",
+   "instinct",
+   "innocent"
+  ]
+ },
+ {
+  "word": "outcome",
+  "pos": "名",
+  "meaning": "結果、成果",
+  "ipa": "/ˈaʊtˌkʌm/",
+  "example": "No one could predict the outcome of the election.",
+  "form": "outcome",
+  "example_ja": "誰も選挙の結果を予測できなかった。",
+  "level": 2,
+  "derived": [
+   "outcomes 名 成果"
+  ],
+  "dj": [
+   "収入、所得",
+   "出現、露出",
+   "出費、支出"
+  ],
+  "de": [
+   "income",
+   "outcry",
+   "output"
+  ]
+ },
+ {
+  "word": "premise",
+  "pos": "名",
+  "meaning": "前提",
+  "ipa": "/ˈprɛməs/",
+  "example": "His argument is based on a false premise.",
+  "form": "premise",
+  "example_ja": "彼の議論は誤った前提に基づいている。",
+  "level": 3,
+  "derived": [
+   "premises 名 敷地、構内"
+  ],
+  "dj": [
+   "約束、誓い",
+   "宣伝、販促",
+   "保険料、割増金"
+  ],
+  "de": [
+   "promise",
+   "promote",
+   "premium"
+  ]
+ },
+ {
+  "word": "scope",
+  "pos": "名",
+  "meaning": "範囲、余地",
+  "ipa": "/skoʊp/",
+  "example": "This question is beyond the scope of today's lecture.",
+  "form": "scope",
+  "example_ja": "この問題は今日の講義の範囲を超えている。",
+  "level": 2,
+  "derived": [
+   "telescope 名 望遠鏡"
+  ],
+  "dj": [
+   "目標、狙い",
+   "斜面、傾斜",
+   "希望、期待"
+  ],
+  "de": [
+   "slope",
+   "scale",
+   "hope"
+  ]
+ },
+ {
+  "word": "sphere",
+  "pos": "名",
+  "meaning": "領域、球",
+  "ipa": "/sfɪr/",
+  "example": "She is well known in the sphere of international politics.",
+  "form": "sphere",
+  "example_ja": "彼女は国際政治の領域でよく知られている。",
+  "level": 3,
+  "derived": [
+   "atmosphere 名 大気、雰囲気"
+  ],
+  "dj": [
+   "空間、宇宙",
+   "距離、間隔",
+   "外観、見かけ"
+  ],
+  "de": [
+   "space",
+   "sphinx",
+   "surface"
+  ]
+ },
+ {
+  "word": "status",
+  "pos": "名",
+  "meaning": "地位、状態",
+  "ipa": "/ˈsteɪtəs/",
+  "example": "Social status should not decide how we treat people.",
+  "form": "status",
+  "example_ja": "社会的地位で人への接し方を決めるべきではない。",
+  "level": 2,
+  "derived": [
+   "status quo 名 現状"
+  ],
+  "dj": [
+   "彫像、像",
+   "法令、法規",
+   "姿勢、態度"
+  ],
+  "de": [
+   "statue",
+   "statute",
+   "stature"
+  ]
+ },
+ {
+  "word": "strategy",
+  "pos": "名",
+  "meaning": "戦略、方策",
+  "ipa": "/ˈstrætədʒi/",
+  "example": "The company changed its strategy to attract younger customers.",
+  "form": "strategy",
+  "example_ja": "その会社は若い顧客を引きつけるため戦略を変えた。",
+  "level": 2,
+  "derived": [
+   "strategic 形 戦略的な"
+  ],
+  "dj": [
+   "物語、小説",
+   "層、階層",
+   "悲劇、惨事"
+  ],
+  "de": [
+   "stratum",
+   "tragedy",
+   "strategist"
+  ]
+ },
+ {
+  "word": "structure",
+  "pos": "名",
+  "meaning": "構造、建造物",
+  "ipa": "/ˈstrʌktʃɚ/",
+  "example": "The structure of the sentence is rather complex.",
+  "form": "structure",
+  "example_ja": "その文の構造はかなり複雑だ。",
+  "level": 2,
+  "derived": [
+   "structural 形 構造上の",
+   "restructure 動 再構築する"
+  ],
+  "dj": [
+   "彫刻、像",
+   "教え、指導",
+   "構成員、会員"
+  ],
+  "de": [
+   "instruction",
+   "sculpture",
+   "strictness"
+  ]
+ },
+ {
+  "word": "thesis",
+  "pos": "名",
+  "meaning": "論文、命題",
+  "ipa": "/ˈθisɪs/",
+  "example": "She is writing her thesis on ancient Greek history.",
+  "form": "thesis",
+  "example_ja": "彼女は古代ギリシャ史についての論文を書いている。",
+  "level": 3,
+  "derived": [
+   "hypothesis 名 仮説"
+  ],
+  "dj": [
+   "理論、学説",
+   "主題、テーマ",
+   "総合、合成"
+  ],
+  "de": [
+   "theory",
+   "theme",
+   "synthesis"
+  ]
+ },
+ {
+  "word": "transition",
+  "pos": "名",
+  "meaning": "移行、変遷",
+  "ipa": "/trænˈzɪʃən/",
+  "example": "The transition from school to work can be difficult.",
+  "form": "transition",
+  "example_ja": "学校から仕事への移行は難しいことがある。",
+  "level": 3,
+  "derived": [
+   "transitional 形 過渡的な"
+  ],
+  "dj": [
+   "翻訳、訳文",
+   "輸送、運搬",
+   "取引、処理"
+  ],
+  "de": [
+   "translation",
+   "transportation",
+   "transaction"
+  ]
+ },
+ {
+  "word": "vision",
+  "pos": "名",
+  "meaning": "視力、展望、幻",
+  "ipa": "/ˈvɪʒən/",
+  "example": "The leader had a clear vision of the country's future.",
+  "form": "vision",
+  "example_ja": "その指導者は国の未来について明確な展望を持っていた。",
+  "level": 2,
+  "derived": [
+   "visionary 形 先見の明のある"
+  ],
+  "dj": [
+   "訪問、見学",
+   "改訂、修正",
+   "決定、決断"
+  ],
+  "de": [
+   "version",
+   "revision",
+   "division"
+  ]
+ },
+ {
+  "word": "variety",
+  "pos": "名",
+  "meaning": "多様性、種類",
+  "ipa": "/vəˈraɪəti/",
+  "example": "The shop sells a wide variety of local products.",
+  "form": "variety",
+  "example_ja": "その店は多種多様な地元の産品を売っている。",
+  "level": 2,
+  "derived": [
+   "various 形 さまざまな",
+   "vary 動 異なる"
+  ],
+  "dj": [
+   "野菜、青物",
+   "安全、無事",
+   "正確さ、真実性"
+  ],
+  "de": [
+   "vegetable",
+   "validity",
+   "society"
+  ]
+ },
+ {
+  "word": "variation",
+  "pos": "名",
+  "meaning": "変動、変化",
+  "ipa": "/ˌvɛriˈeɪʃən/",
+  "example": "There is a large variation in temperature between day and night.",
+  "form": "variation",
+  "example_ja": "昼と夜の気温差は大きい。",
+  "level": 3,
+  "derived": [
+   "vary 動 変わる",
+   "variable 形 変わりやすい"
+  ],
+  "dj": [
+   "休暇、休み",
+   "評価、判断",
+   "確認、検証"
+  ],
+  "de": [
+   "vacation",
+   "valuation",
+   "verification"
+  ]
+ },
+ {
+  "word": "welfare",
+  "pos": "名",
+  "meaning": "福祉、幸福",
+  "ipa": "/ˈwɛlˌfɛr/",
+  "example": "The government must protect the welfare of its citizens.",
+  "form": "welfare",
+  "example_ja": "政府は国民の福祉を守らなければならない。",
+  "level": 2,
+  "derived": [
+   "welfare state 名 福祉国家"
+  ],
+  "dj": [
+   "別れ、告別",
+   "富、財産",
+   "戦争、戦闘"
+  ],
+  "de": [
+   "farewell",
+   "wealth",
+   "warfare"
+  ]
+ },
+ {
+  "word": "merit",
+  "pos": "名",
+  "meaning": "長所、価値",
+  "ipa": "/ˈmɛrɪt/",
+  "example": "Each plan has its own merits and drawbacks.",
+  "form": "merits",
+  "example_ja": "どの計画にもそれぞれ長所と欠点がある。",
+  "level": 3,
+  "derived": [
+   "meritocracy 名 実力主義"
+  ],
+  "dj": [
+   "欠点、短所",
+   "誤り、間違い",
+   "喜び、陽気"
+  ],
+  "de": [
+   "demerit",
+   "error",
+   "mirth"
+  ]
+ },
+ {
+  "word": "obstacle",
+  "pos": "名",
+  "meaning": "障害、妨げ",
+  "ipa": "/ˈɑbstəkəl/",
+  "example": "Lack of money was the main obstacle to starting her business.",
+  "form": "obstacle",
+  "example_ja": "資金不足が彼女の起業の主な障害だった。",
+  "level": 2,
+  "derived": [
+   "obstruct 動 〜を妨げる"
+  ],
+  "dj": [
+   "観察、監視",
+   "機会、好機",
+   "職業、仕事"
+  ],
+  "de": [
+   "observation",
+   "opportunity",
+   "occupation"
+  ]
+ },
+ {
+  "word": "notion",
+  "pos": "名",
+  "meaning": "考え、概念",
+  "ipa": "/ˈnoʊʃən/",
+  "example": "The notion that money brings happiness is not always true.",
+  "form": "notion",
+  "example_ja": "お金が幸せをもたらすという考えは必ずしも正しくない。",
+  "level": 3,
+  "derived": [
+   "notional 形 概念上の"
+  ],
+  "dj": [
+   "国家、国民",
+   "動き、運動",
+   "通知、掲示"
+  ],
+  "de": [
+   "nation",
+   "motion",
+   "notice"
+  ]
+ },
+ {
+  "word": "norm",
+  "pos": "名",
+  "meaning": "規範、標準",
+  "ipa": "/nɔrm/",
+  "example": "Social norms differ greatly from culture to culture.",
+  "form": "norms",
+  "example_ja": "社会規範は文化ごとに大きく異なる。",
+  "level": 3,
+  "derived": [
+   "normal 形 標準の",
+   "normalize 動 標準化する"
+  ],
+  "dj": [
+   "北、北部",
+   "名称、名前",
+   "数、番号"
+  ],
+  "de": [
+   "north",
+   "name",
+   "form"
+  ]
+ },
+ {
+  "word": "mechanism",
+  "pos": "名",
+  "meaning": "仕組み、機構",
+  "ipa": "/ˈmɛkəˌnɪzəm/",
+  "example": "Scientists are studying the mechanism of memory in the brain.",
+  "form": "mechanism",
+  "example_ja": "科学者たちは脳における記憶の仕組みを研究している。",
+  "level": 3,
+  "derived": [
+   "mechanic 名 機械工",
+   "mechanical 形 機械の"
+  ],
+  "dj": [
+   "機械工学",
+   "機会、好機",
+   "方法、手段"
+  ],
+  "de": [
+   "mechanic",
+   "machinery",
+   "method"
+  ]
+ },
+ {
+  "word": "magnitude",
+  "pos": "名",
+  "meaning": "大きさ、重大さ",
+  "ipa": "/ˈmæɡnəˌtud/",
+  "example": "Few people understood the magnitude of the problem.",
+  "form": "magnitude",
+  "example_ja": "その問題の重大さを理解している人はほとんどいなかった。",
+  "level": 3,
+  "derived": [
+   "magnify 動 〜を拡大する"
+  ],
+  "dj": [
+   "態度、姿勢",
+   "磁石、魅力",
+   "緯度、自由"
+  ],
+  "de": [
+   "attitude",
+   "magnet",
+   "multitude"
+  ]
+ },
+ {
+  "word": "hierarchy",
+  "pos": "名",
+  "meaning": "階層、序列",
+  "ipa": "/ˈhaɪəˌrɑrki/",
+  "example": "There is a strict hierarchy in many large organizations.",
+  "form": "hierarchy",
+  "example_ja": "多くの大組織には厳格な序列がある。",
+  "level": 3,
+  "derived": [
+   "hierarchical 形 階層的な"
+  ],
+  "dj": [
+   "無政府状態、混乱",
+   "君主制",
+   "衛生、清潔"
+  ],
+  "de": [
+   "anarchy",
+   "monarchy",
+   "hygiene"
+  ]
+ },
+ {
+  "word": "hypothesis",
+  "pos": "名",
+  "meaning": "仮説",
+  "ipa": "/haɪˈpɑθəsɪs/",
+  "example": "The experiment was designed to test her hypothesis.",
+  "form": "hypothesis",
+  "example_ja": "その実験は彼女の仮説を検証するために設計された。",
+  "level": 3,
+  "derived": [
+   "hypothetical 形 仮定の"
+  ],
+  "dj": [
+   "論文、命題",
+   "事実、真実",
+   "結論、終結"
+  ],
+  "de": [
+   "thesis",
+   "hypnosis",
+   "synthesis"
+  ]
+ },
+ {
+  "word": "ideology",
+  "pos": "名",
+  "meaning": "イデオロギー、思想",
+  "ipa": "/ˌaɪdiˈɑlədʒi/",
+  "example": "The two parties differ sharply in their political ideology.",
+  "form": "ideology",
+  "example_ja": "その2つの政党は政治思想が大きく異なる。",
+  "level": 3,
+  "derived": [
+   "ideological 形 思想的な"
+  ],
+  "dj": [
+   "生態学、環境",
+   "神学、教義",
+   "理想、理念"
+  ],
+  "de": [
+   "ecology",
+   "theology",
+   "ideal"
+  ]
+ },
+ {
+  "word": "inclination",
+  "pos": "名",
+  "meaning": "傾向、意向",
+  "ipa": "/ˌɪnkləˈneɪʃən/",
+  "example": "He has no inclination to follow his father's career.",
+  "form": "inclination",
+  "example_ja": "彼には父の職業を継ぐ気がまったくない。",
+  "level": 3,
+  "derived": [
+   "incline 動 〜する気にさせる"
+  ],
+  "dj": [
+   "包含、含有",
+   "宣言、布告",
+   "結論、決着"
+  ],
+  "de": [
+   "inclusion",
+   "declaration",
+   "indication"
+  ]
+ },
+ {
+  "word": "instance",
+  "pos": "名",
+  "meaning": "例、場合",
+  "ipa": "/ˈɪnstəns/",
+  "example": "For instance, many birds migrate south in the winter.",
+  "form": "instance",
+  "example_ja": "例えば、多くの鳥は冬に南へ渡る。",
+  "level": 2,
+  "derived": [
+   "instant 形 即座の"
+  ],
+  "dj": [
+   "距離、隔たり",
+   "保険、保証",
+   "本能、直感"
+  ],
+  "de": [
+   "distance",
+   "insurance",
+   "instinct"
+  ]
+ },
+ {
+  "word": "integrity",
+  "pos": "名",
+  "meaning": "誠実さ、完全性",
+  "ipa": "/ɪnˈtɛɡrəti/",
+  "example": "A judge must act with honesty and integrity.",
+  "form": "integrity",
+  "example_ja": "裁判官は正直さと誠実さをもって行動しなければならない。",
+  "level": 3,
+  "derived": [
+   "integrate 動 統合する"
+  ],
+  "dj": [
+   "知性、知能",
+   "強度、激しさ",
+   "統合、融合"
+  ],
+  "de": [
+   "intelligence",
+   "intensity",
+   "integration"
+  ]
+ },
+ {
+  "word": "intuition",
+  "pos": "名",
+  "meaning": "直感",
+  "ipa": "/ˌɪntuˈɪʃən/",
+  "example": "Her intuition told her that something was wrong.",
+  "form": "intuition",
+  "example_ja": "彼女の直感は何かがおかしいと告げていた。",
+  "level": 3,
+  "derived": [
+   "intuitive 形 直感的な"
+  ],
+  "dj": [
+   "意図、目的",
+   "授業料、指導",
+   "介入、干渉"
+  ],
+  "de": [
+   "intention",
+   "tuition",
+   "intervention"
+  ]
+ },
+ {
+  "word": "legacy",
+  "pos": "名",
+  "meaning": "遺産、受け継がれたもの",
+  "ipa": "/ˈlɛɡəsi/",
+  "example": "The war left a legacy of distrust between the two countries.",
+  "form": "legacy",
+  "example_ja": "その戦争は両国の間に不信という遺産を残した。",
+  "level": 3,
+  "derived": [
+   "legate 名 使節"
+  ],
+  "dj": [
+   "合法、適法",
+   "伝説、言い伝え",
+   "立法、法律制定"
+  ],
+  "de": [
+   "legality",
+   "legend",
+   "legislation"
+  ]
+ },
+ {
+  "word": "margin",
+  "pos": "名",
+  "meaning": "余白、差、余裕",
+  "ipa": "/ˈmɑrdʒən/",
+  "example": "She won the race by a narrow margin.",
+  "form": "margin",
+  "example_ja": "彼女は僅差でレースに勝った。",
+  "level": 3,
+  "derived": [
+   "marginal 形 わずかな"
+  ],
+  "dj": [
+   "海洋、海",
+   "行進、行軍",
+   "市場、商店街"
+  ],
+  "de": [
+   "marine",
+   "march",
+   "market"
+  ]
+ },
+ {
+  "word": "momentum",
+  "pos": "名",
+  "meaning": "勢い、はずみ",
+  "ipa": "/moʊˈmɛntəm/",
+  "example": "The movement gained momentum as more people joined it.",
+  "form": "momentum",
+  "example_ja": "より多くの人が加わるにつれ、その運動は勢いを増した。",
+  "level": 3,
+  "derived": [
+   "momentary 形 つかの間の"
+  ],
+  "dj": [
+   "記念碑、遺跡",
+   "瞬間、一瞬",
+   "動機、誘因"
+  ],
+  "de": [
+   "monument",
+   "moment",
+   "motivation"
+  ]
+ },
+ {
+  "word": "nuance",
+  "pos": "名",
+  "meaning": "微妙な違い、ニュアンス",
+  "ipa": "/ˈnuɑns/",
+  "example": "It is hard to translate every nuance of the poem.",
+  "form": "nuance",
+  "example_ja": "その詩のあらゆるニュアンスを訳すのは難しい。",
+  "level": 3,
+  "derived": [
+   "nuanced 形 微妙な"
+  ],
+  "dj": [
+   "迷惑、厄介者",
+   "新規性、斬新さ",
+   "雑音、騒音"
+  ],
+  "de": [
+   "nuisance",
+   "novelty",
+   "noise"
+  ]
+ },
+ {
+  "word": "paradigm",
+  "pos": "名",
+  "meaning": "理論的枠組み、典型",
+  "ipa": "/ˈpærəˌdaɪm/",
+  "example": "The discovery led to a paradigm shift in modern physics.",
+  "form": "paradigm",
+  "example_ja": "その発見は現代物理学のパラダイム転換をもたらした。",
+  "level": 3,
+  "derived": [
+   "paradigmatic 形 典型的な"
+  ],
+  "dj": [
+   "逆説、矛盾",
+   "段落、節",
+   "楽園、天国"
+  ],
+  "de": [
+   "paradox",
+   "paragraph",
+   "paradise"
+  ]
+ },
+ {
+  "word": "pattern",
+  "pos": "名",
+  "meaning": "型、模様、様式",
+  "ipa": "/ˈpætɚn/",
+  "example": "Scientists noticed a pattern in the way the birds moved.",
+  "form": "pattern",
+  "example_ja": "科学者たちは鳥の動き方に一定の型があることに気づいた。",
+  "level": 2,
+  "derived": [
+   "patterned 形 模様のある"
+  ],
+  "dj": [
+   "患者、病人",
+   "保護、後援",
+   "特許、専売権"
+  ],
+  "de": [
+   "patient",
+   "patron",
+   "parent"
+  ]
+ },
+ {
+  "word": "prejudice",
+  "pos": "名",
+  "meaning": "偏見",
+  "ipa": "/ˈprɛdʒədɪs/",
+  "example": "Education is the key to overcoming prejudice against others.",
+  "form": "prejudice",
+  "example_ja": "教育は他者への偏見を克服する鍵だ。",
+  "level": 3,
+  "derived": [
+   "prejudiced 形 偏見のある"
+  ],
+  "dj": [
+   "裁判、審判",
+   "特権、特典",
+   "前例、先例"
+  ],
+  "de": [
+   "judgment",
+   "privilege",
+   "precedent"
+  ]
+ },
+ {
+  "word": "privilege",
+  "pos": "名",
+  "meaning": "特権、光栄",
+  "ipa": "/ˈprɪvəlɪdʒ/",
+  "example": "Education is a right, not a privilege for the rich.",
+  "form": "privilege",
+  "example_ja": "教育は権利であり、富裕層の特権ではない。",
+  "level": 3,
+  "derived": [
+   "privileged 形 特権のある"
+  ],
+  "dj": [
+   "私生活、秘密",
+   "優先事項",
+   "偏見、先入観"
+  ],
+  "de": [
+   "privacy",
+   "priority",
+   "prejudice"
+  ]
+ },
+ {
+  "word": "proportion",
+  "pos": "名",
+  "meaning": "割合、釣り合い",
+  "ipa": "/prəˈpɔrʃən/",
+  "example": "A large proportion of students walk to school.",
+  "form": "proportion",
+  "example_ja": "生徒の大部分が徒歩で通学している。",
+  "level": 2,
+  "derived": [
+   "proportional 形 比例した"
+  ],
+  "dj": [
+   "提案、申し出",
+   "促進、宣伝",
+   "職業、専門職"
+  ],
+  "de": [
+   "proposal",
+   "promotion",
+   "profession"
+  ]
+ },
+ {
+  "word": "prospect",
+  "pos": "名",
+  "meaning": "見込み、展望",
+  "ipa": "/ˈprɑspɛkt/",
+  "example": "The prospect of living abroad excited her.",
+  "form": "prospect",
+  "example_ja": "海外で暮らす見込みに彼女はわくわくした。",
+  "level": 3,
+  "derived": [
+   "prospective 形 見込みのある"
+  ],
+  "dj": [
+   "尊敬、敬意",
+   "展望、視点",
+   "繁栄、成功"
+  ],
+  "de": [
+   "respect",
+   "perspective",
+   "prosperity"
+  ]
+ },
+ {
+  "word": "rationale",
+  "pos": "名",
+  "meaning": "根本的理由、論拠",
+  "ipa": "/ˌræʃəˈnæl/",
+  "example": "The report explains the rationale behind the new policy.",
+  "form": "rationale",
+  "example_ja": "その報告書は新方針の根拠を説明している。",
+  "level": 3,
+  "derived": [
+   "rational 形 理性的な"
+  ],
+  "dj": [
+   "配給、割当て",
+   "理性、分別",
+   "合理化、効率化"
+  ],
+  "de": [
+   "ration",
+   "relation",
+   "radiance"
+  ]
+ },
+ {
+  "word": "reputation",
+  "pos": "名",
+  "meaning": "評判、名声",
+  "ipa": "/ˌrɛpjəˈteɪʃən/",
+  "example": "The restaurant has a good reputation for fresh seafood.",
+  "form": "reputation",
+  "example_ja": "そのレストランは新鮮な魚介類で評判が良い。",
+  "level": 2,
+  "derived": [
+   "reputable 形 評判の良い"
+  ],
+  "dj": [
+   "繰り返し、反復",
+   "要求、要望",
+   "共和国、共和制"
+  ],
+  "de": [
+   "repetition",
+   "requirement",
+   "resolution"
+  ]
+ },
+ {
+  "word": "sequence",
+  "pos": "名",
+  "meaning": "連続、順序",
+  "ipa": "/ˈsikwəns/",
+  "example": "The events happened in a strange sequence.",
+  "form": "sequence",
+  "example_ja": "その出来事は奇妙な順序で起こった。",
+  "level": 3,
+  "derived": [
+   "sequential 形 連続した"
+  ],
+  "dj": [
+   "結果、帰結",
+   "静けさ、沈黙",
+   "追求、追跡"
+  ],
+  "de": [
+   "consequence",
+   "silence",
+   "pursuit"
+  ]
+ },
+ {
+  "word": "significance",
+  "pos": "名",
+  "meaning": "重要性、意味",
+  "ipa": "/sɪɡˈnɪfɪkəns/",
+  "example": "Few people understood the significance of the discovery.",
+  "form": "significance",
+  "example_ja": "その発見の重要性を理解した人はほとんどいなかった。",
+  "level": 2,
+  "derived": [
+   "significant 形 重要な",
+   "signify 動 〜を意味する"
+  ],
+  "dj": [
+   "署名、サイン",
+   "自信、確信",
+   "十分さ、満足"
+  ],
+  "de": [
+   "signature",
+   "confidence",
+   "sufficiency"
+  ]
+ },
+ {
+  "word": "solution",
+  "pos": "名",
+  "meaning": "解決策、溶液",
+  "ipa": "/səˈluʃən/",
+  "example": "We finally found a solution to the traffic problem.",
+  "form": "solution",
+  "example_ja": "私たちはついに交通問題の解決策を見つけた。",
+  "level": 2,
+  "derived": [
+   "solve 動 〜を解決する"
+  ],
+  "dj": [
+   "孤独、独りでいること",
+   "決意、決議",
+   "解像度、画質"
+  ],
+  "de": [
+   "solitude",
+   "resolution",
+   "revolution"
+  ]
+ },
+ {
+  "word": "stereotype",
+  "pos": "名",
+  "meaning": "固定観念、型にはまった考え",
+  "ipa": "/ˈstɛriəˌtaɪp/",
+  "example": "The film challenges the stereotype that boys do not cry.",
+  "form": "stereotype",
+  "example_ja": "その映画は男の子は泣かないという固定観念に異議を唱えている。",
+  "level": 3,
+  "derived": [
+   "stereotypical 形 型にはまった"
+  ],
+  "dj": [
+   "原型、試作品",
+   "見出し、題名",
+   "立体音響"
+  ],
+  "de": [
+   "prototype",
+   "headline",
+   "archetype"
+  ]
+ },
+ {
+  "word": "substance",
+  "pos": "名",
+  "meaning": "物質、実質",
+  "ipa": "/ˈsʌbstəns/",
+  "example": "The substance was found to be harmful to humans.",
+  "form": "substance",
+  "example_ja": "その物質は人間に有害であることがわかった。",
+  "level": 2,
+  "derived": [
+   "substantial 形 相当な"
+  ],
+  "dj": [
+   "代用品、代理",
+   "状況、事情",
+   "距離、間隔"
+  ],
+  "de": [
+   "substitute",
+   "circumstance",
+   "distance"
+  ]
+ },
+ {
+  "word": "symptom",
+  "pos": "名",
+  "meaning": "症状、兆候",
+  "ipa": "/ˈsɪmptəm/",
+  "example": "A high fever is a common symptom of the flu.",
+  "form": "symptom",
+  "example_ja": "高熱はインフルエンザの一般的な症状だ。",
+  "level": 2,
+  "derived": [
+   "symptomatic 形 症状を示す"
+  ],
+  "dj": [
+   "交響曲、調和",
+   "同情、思いやり",
+   "合成、総合"
+  ],
+  "de": [
+   "symphony",
+   "sympathy",
+   "synthesis"
+  ]
+ },
+ {
+  "word": "tension",
+  "pos": "名",
+  "meaning": "緊張、張力",
+  "ipa": "/ˈtɛnʃən/",
+  "example": "Tension between the two groups has been growing for years.",
+  "form": "Tension",
+  "example_ja": "2つの集団の間の緊張は何年も高まり続けている。",
+  "level": 2,
+  "derived": [
+   "tense 形 緊張した"
+  ],
+  "dj": [
+   "傾向、性向",
+   "意図、目的",
+   "注意、注目"
+  ],
+  "de": [
+   "tendency",
+   "intention",
+   "attention"
+  ]
+ },
+ {
+  "word": "threshold",
+  "pos": "名",
+  "meaning": "敷居、入口、限界点",
+  "ipa": "/ˈθrɛʃˌhoʊld/",
+  "example": "The country is on the threshold of a new era.",
+  "form": "threshold",
+  "example_ja": "その国は新しい時代の入口に立っている。",
+  "level": 3,
+  "derived": [
+   "thresh 動 脱穀する"
+  ],
+  "dj": [
+   "保有者、所持者",
+   "天井、上限",
+   "玄関ホール"
+  ],
+  "de": [
+   "household",
+   "threat",
+   "stronghold"
+  ]
+ },
+ {
+  "word": "tradition",
+  "pos": "名",
+  "meaning": "伝統、慣習",
+  "ipa": "/trəˈdɪʃən/",
+  "example": "It is a family tradition to eat together on Sundays.",
+  "form": "tradition",
+  "example_ja": "日曜日に一緒に食事をするのは家族の伝統だ。",
+  "level": 1,
+  "derived": [
+   "traditional 形 伝統的な"
+  ],
+  "dj": [
+   "傾向、動向",
+   "取引、売買",
+   "悲劇、惨事"
+  ],
+  "de": [
+   "trend",
+   "transaction",
+   "tragedy"
+  ]
+ },
+ {
+  "word": "utility",
+  "pos": "名",
+  "meaning": "有用性、公共事業",
+  "ipa": "/juˈtɪləti/",
+  "example": "The utility of this tool depends on how it is used.",
+  "form": "utility",
+  "example_ja": "この道具の有用性は使い方次第だ。",
+  "level": 3,
+  "derived": [
+   "utilize 動 〜を利用する"
+  ],
+  "dj": [
+   "能力、才能",
+   "安全、無事",
+   "団結、一致"
+  ],
+  "de": [
+   "ability",
+   "safety",
+   "unity"
+  ]
+ },
+ {
+  "word": "virtue",
+  "pos": "名",
+  "meaning": "美徳、長所",
+  "ipa": "/ˈvɝtʃu/",
+  "example": "Patience is a virtue that every teacher needs.",
+  "form": "virtue",
+  "example_ja": "忍耐はすべての教師に必要な美徳だ。",
+  "level": 3,
+  "derived": [
+   "virtuous 形 徳のある"
+  ],
+  "dj": [
+   "悪徳、悪習",
+   "勝利、成功",
+   "仮想現実"
+  ],
+  "de": [
+   "vice",
+   "victory",
+   "virus"
+  ]
+ },
+ {
+  "word": "vulnerability",
+  "pos": "名",
+  "meaning": "弱さ、脆弱性",
+  "ipa": "/ˌvʌlnərəˈbɪləti/",
+  "example": "The report shows the vulnerability of coastal cities to flooding.",
+  "form": "vulnerability",
+  "example_ja": "その報告書は沿岸都市の洪水に対する脆弱さを示している。",
+  "level": 3,
+  "derived": [
+   "vulnerable 形 傷つきやすい"
+  ],
+  "dj": [
+   "安定、安定性",
+   "責任、義務",
+   "有用性、効用"
+  ],
+  "de": [
+   "stability",
+   "responsibility",
+   "visibility"
+  ]
+ },
+ {
+  "word": "wisdom",
+  "pos": "名",
+  "meaning": "知恵、賢明さ",
+  "ipa": "/ˈwɪzdəm/",
+  "example": "The old man was respected for his wisdom and kindness.",
+  "form": "wisdom",
+  "example_ja": "その老人は知恵と優しさで尊敬されていた。",
+  "level": 2,
+  "derived": [
+   "wise 形 賢明な"
+  ],
+  "dj": [
+   "機知、ユーモア",
+   "富、財産",
+   "意志、決意"
+  ],
+  "de": [
+   "wit",
+   "wealth",
+   "wish"
+  ]
+ },
+ {
+  "word": "dilemma",
+  "pos": "名",
+  "meaning": "ジレンマ、板挟み",
+  "ipa": "/dɪˈlɛmə/",
+  "example": "She faced a dilemma between family and career.",
+  "form": "dilemma",
+  "example_ja": "彼女は家庭と仕事の間で板挟みになった。",
+  "level": 3,
+  "derived": [
+   "dilemmatic 形 板挟みの"
+  ],
+  "dj": [
+   "方言、なまり",
+   "外交、折衝",
+   "危機、難局"
+  ],
+  "de": [
+   "dialect",
+   "diplomacy",
+   "crisis"
+  ]
+ },
+ {
+  "word": "contrast",
+  "pos": "名",
+  "meaning": "対照、差異",
+  "ipa": "/ˈkɑntræst/",
+  "example": "The contrast between rich and poor is clear in the city.",
+  "form": "contrast",
+  "example_ja": "その都市では貧富の対照がはっきりしている。",
+  "level": 2,
+  "derived": [
+   "contrastive 形 対比的な"
+  ],
+  "dj": [
+   "契約、約束",
+   "接触、連絡",
+   "貢献、寄与"
+  ],
+  "de": [
+   "contract",
+   "contact",
+   "contribution"
+  ]
+ },
+ {
+  "word": "controversy",
+  "pos": "名",
+  "meaning": "論争、議論",
+  "ipa": "/ˈkɑntrəˌvɝsi/",
+  "example": "The decision caused great controversy among local residents.",
+  "form": "controversy",
+  "example_ja": "その決定は地元住民の間で大きな論争を引き起こした。",
+  "level": 3,
+  "derived": [
+   "controversial 形 議論を呼ぶ"
+  ],
+  "dj": [
+   "会話、談話",
+   "逆転、反転",
+   "矛盾、対立"
+  ],
+  "de": [
+   "conversation",
+   "reversal",
+   "contradiction"
+  ]
+ },
+ {
+  "word": "consensus",
+  "pos": "名",
+  "meaning": "合意、総意",
+  "ipa": "/kənˈsɛnsəs/",
+  "example": "After a long debate, the committee reached a consensus.",
+  "form": "consensus",
+  "example_ja": "長い議論の末、委員会は合意に達した。",
+  "level": 3,
+  "derived": [
+   "consent 名 同意"
+  ],
+  "dj": [
+   "国勢調査",
+   "感覚、感じ",
+   "許可、承認"
+  ],
+  "de": [
+   "census",
+   "sensation",
+   "consent"
+  ]
+ },
+ {
+  "word": "burden",
+  "pos": "名",
+  "meaning": "重荷、負担",
+  "ipa": "/ˈbɝdn/",
+  "example": "The cost of healthcare is a heavy burden for many families.",
+  "form": "burden",
+  "example_ja": "医療費は多くの家庭にとって重い負担だ。",
+  "level": 2,
+  "derived": [
+   "burdensome 形 重荷となる"
+  ],
+  "dj": [
+   "予算、経費",
+   "境界、国境",
+   "官僚制度"
+  ],
+  "de": [
+   "budget",
+   "border",
+   "bureau"
+  ]
+ },
+ {
+  "word": "bias",
+  "pos": "名",
+  "meaning": "偏見、先入観",
+  "ipa": "/ˈbaɪəs/",
+  "example": "The newspaper was accused of political bias.",
+  "form": "bias",
+  "example_ja": "その新聞は政治的な偏りがあると非難された。",
+  "level": 3,
+  "derived": [
+   "biased 形 偏った"
+  ],
+  "dj": [
+   "利点、有利さ",
+   "禁止、禁令",
+   "自転車、二輪"
+  ],
+  "de": [
+   "bliss",
+   "ban",
+   "bike"
+  ]
+ },
+ {
+  "word": "attribute",
+  "pos": "名",
+  "meaning": "特性、属性",
+  "ipa": "/ˈætrəˌbjut/",
+  "example": "Honesty is the most important attribute of a good leader.",
+  "form": "attribute",
+  "example_ja": "正直さは優れた指導者の最も重要な特性だ。",
+  "level": 3,
+  "derived": [
+   "attribute 動 〜のせいにする",
+   "attribution 名 帰属"
+  ],
+  "dj": [
+   "貢献、寄与",
+   "分配、配布",
+   "貢ぎ物、賛辞"
+  ],
+  "de": [
+   "contribute",
+   "distribute",
+   "tribute"
+  ]
+ },
+ {
+  "word": "approach",
+  "pos": "名",
+  "meaning": "方法、接近",
+  "ipa": "/əˈproʊtʃ/",
+  "example": "We need a new approach to teaching English.",
+  "form": "approach",
+  "example_ja": "私たちには英語を教える新しい方法が必要だ。",
+  "level": 2,
+  "derived": [
+   "approachable 形 親しみやすい"
+  ],
+  "dj": [
+   "承認、賛成",
+   "適切さ、妥当",
+   "非難、叱責"
+  ],
+  "de": [
+   "approval",
+   "appropriateness",
+   "reproach"
+  ]
+ },
+ {
+  "word": "authority",
+  "pos": "名",
+  "meaning": "権威、当局",
+  "ipa": "/əˈθɔrəti/",
+  "example": "Teachers have the authority to maintain order in class.",
+  "form": "authority",
+  "example_ja": "教師には教室の秩序を保つ権限がある。",
+  "level": 2,
+  "derived": [
+   "authorize 動 〜を認可する"
+  ],
+  "dj": [
+   "作者、著者",
+   "独立、自治",
+   "優先事項"
+  ],
+  "de": [
+   "author",
+   "autonomy",
+   "priority"
+  ]
+ },
+ {
+  "word": "awareness",
+  "pos": "名",
+  "meaning": "認識、意識",
+  "ipa": "/əˈwɛrnəs/",
+  "example": "The campaign aims to raise public awareness of recycling.",
+  "form": "awareness",
+  "example_ja": "そのキャンペーンはリサイクルへの国民の意識を高めることを目指している。",
+  "level": 2,
+  "derived": [
+   "aware 形 気づいて"
+  ],
+  "dj": [
+   "警告、注意",
+   "賞、褒賞",
+   "気まずさ、ぎこちなさ"
+  ],
+  "de": [
+   "warning",
+   "award",
+   "awkwardness"
+  ]
+ },
+ {
+  "word": "coincidence",
+  "pos": "名",
+  "meaning": "偶然の一致",
+  "ipa": "/koʊˈɪnsɪdəns/",
+  "example": "It was pure coincidence that we met on the same train.",
+  "form": "coincidence",
+  "example_ja": "同じ電車で会ったのはまったくの偶然だった。",
+  "level": 3,
+  "derived": [
+   "coincide 動 同時に起こる"
+  ],
+  "dj": [
+   "良心、道徳心",
+   "自信、確信",
+   "証拠、根拠"
+  ],
+  "de": [
+   "conscience",
+   "confidence",
+   "evidence"
+  ]
+ },
+ {
+  "word": "complexity",
+  "pos": "名",
+  "meaning": "複雑さ",
+  "ipa": "/kəmˈplɛksəti/",
+  "example": "Few people grasp the complexity of the global economy.",
+  "form": "complexity",
+  "example_ja": "世界経済の複雑さを把握している人はほとんどいない。",
+  "level": 2,
+  "derived": [
+   "complex 形 複雑な"
+  ],
+  "dj": [
+   "称賛、お世辞",
+   "完成、完了",
+   "適合、遵守"
+  ],
+  "de": [
+   "compliment",
+   "completion",
+   "compliance"
+  ]
+ },
+ {
+  "word": "diversity",
+  "pos": "名",
+  "meaning": "多様性",
+  "ipa": "/dɪˈvɝsəti/",
+  "example": "The school values cultural diversity among its students.",
+  "form": "diversity",
+  "example_ja": "その学校は生徒たちの文化的多様性を大切にしている。",
+  "level": 2,
+  "derived": [
+   "diverse 形 多様な"
+  ],
+  "dj": [
+   "分割、部門",
+   "大学、総合大学",
+   "転換、気晴らし"
+  ],
+  "de": [
+   "division",
+   "university",
+   "diversion"
+  ]
+ },
+ {
+  "word": "expertise",
+  "pos": "名",
+  "meaning": "専門知識、技能",
+  "ipa": "/ˌɛkspɚˈtiz/",
+  "example": "The task required technical expertise that few people had.",
+  "form": "expertise",
+  "example_ja": "その仕事には、持っている人が少ない専門技術が必要だった。",
+  "level": 3,
+  "derived": [
+   "expert 名 専門家"
+  ],
+  "dj": [
+   "経験、体験",
+   "輸出、輸出品",
+   "拡大、拡張"
+  ],
+  "de": [
+   "experience",
+   "export",
+   "expansion"
+  ]
+ },
+ {
+  "word": "assumption",
+  "pos": "名",
+  "meaning": "仮定、思い込み",
+  "ipa": "/əˈsʌmpʃən/",
+  "example": "Your argument rests on the assumption that prices will stay low.",
+  "form": "assumption",
+  "example_ja": "あなたの議論は物価が低いままだという仮定に基づいている。",
+  "level": 2,
+  "derived": [
+   "assume 動 〜と仮定する"
+  ],
+  "dj": [
+   "消費、消耗",
+   "仮定の否定",
+   "仮装、変装"
+  ],
+  "de": [
+   "consumption",
+   "presumption",
+   "resumption"
+  ]
+ },
+ {
+  "word": "ambiguity",
+  "pos": "名",
+  "meaning": "曖昧さ",
+  "ipa": "/ˌæmbɪˈɡjuəti/",
+  "example": "The ambiguity of the question confused many students.",
+  "form": "ambiguity",
+  "example_ja": "その問題の曖昧さが多くの生徒を混乱させた。",
+  "level": 3,
+  "derived": [
+   "ambiguous 形 曖昧な"
+  ],
+  "dj": [
+   "野心、大望",
+   "豊富さ、十分",
+   "同時性、一致"
+  ],
+  "de": [
+   "ambition",
+   "ample",
+   "simultaneity"
+  ]
+ },
+ {
+  "word": "discrepancy",
+  "pos": "名",
+  "meaning": "食い違い、不一致",
+  "ipa": "/dɪˈskrɛpənsi/",
+  "example": "There is a discrepancy between the two reports.",
+  "form": "discrepancy",
+  "example_ja": "2つの報告書の間には食い違いがある。",
+  "level": 3,
+  "derived": [
+   "discrepant 形 食い違った"
+  ],
+  "dj": [
+   "不名誉、不評",
+   "分離、差別",
+   "割引、値引き"
+  ],
+  "de": [
+   "disgrace",
+   "discrimination",
+   "discount"
+  ]
+ },
+ {
+  "word": "constraint",
+  "pos": "名",
+  "meaning": "制約、制限",
+  "ipa": "/kənˈstreɪnt/",
+  "example": "Time constraints prevented us from finishing the project.",
+  "form": "constraints",
+  "example_ja": "時間的な制約のせいで私たちは計画を完成できなかった。",
+  "level": 3,
+  "derived": [
+   "constrain 動 〜を制約する"
+  ],
+  "dj": [
+   "建設、構造",
+   "約束、契約",
+   "収縮、短縮"
+  ],
+  "de": [
+   "construction",
+   "contract",
+   "contraction"
+  ]
+ },
+ {
+  "word": "contribution",
+  "pos": "名",
+  "meaning": "貢献、寄付",
+  "ipa": "/ˌkɑntrəˈbjuʃən/",
+  "example": "She made a great contribution to medical research.",
+  "form": "contribution",
+  "example_ja": "彼女は医学研究に大きく貢献した。",
+  "level": 2,
+  "derived": [
+   "contribute 動 貢献する"
+  ],
+  "dj": [
+   "分配、配布",
+   "構成、成分",
+   "会話、談話"
+  ],
+  "de": [
+   "distribution",
+   "constitution",
+   "conversation"
+  ]
+ },
+ {
+  "word": "deficiency",
+  "pos": "名",
+  "meaning": "不足、欠陥",
+  "ipa": "/dɪˈfɪʃənsi/",
+  "example": "A deficiency of vitamin C can cause illness.",
+  "form": "deficiency",
+  "example_ja": "ビタミンCの不足は病気を引き起こすことがある。",
+  "level": 3,
+  "derived": [
+   "deficient 形 不足した"
+  ],
+  "dj": [
+   "効率、能率",
+   "十分、足りること",
+   "定義、語義"
+  ],
+  "de": [
+   "efficiency",
+   "sufficiency",
+   "definition"
+  ]
+ },
+ {
+  "word": "motive",
+  "pos": "名",
+  "meaning": "動機、目的",
+  "ipa": "/ˈmoʊtɪv/",
+  "example": "The police could not find a motive for the crime.",
+  "form": "motive",
+  "example_ja": "警察はその犯罪の動機を見つけられなかった。",
+  "level": 2,
+  "derived": [
+   "motivate 動 動機づける"
+  ],
+  "dj": [
+   "動き、運動",
+   "感情、情緒",
+   "記念、追悼"
+  ],
+  "de": [
+   "motion",
+   "emotion",
+   "memorial"
+  ]
+ },
+ {
+  "word": "preference",
+  "pos": "名",
+  "meaning": "好み、選択",
+  "ipa": "/ˈprɛfrəns/",
+  "example": "Everyone has a personal preference in music.",
+  "form": "preference",
+  "example_ja": "音楽には誰にでも個人的な好みがある。",
+  "level": 2,
+  "derived": [
+   "prefer 動 〜を好む"
+  ],
+  "dj": [
+   "参照、言及",
+   "前置き、序文",
+   "予防、防止"
+  ],
+  "de": [
+   "reference",
+   "preface",
+   "prevention"
+  ]
+ }
+]

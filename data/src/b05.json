@@ -1,0 +1,2385 @@
+[
+{
+"word": "consider",
+"pos": "動",
+"meaning": "〜をよく考える、〜とみなす",
+"ipa": "/kənˈsɪdɚ/",
+"example": "We should consider all the options before making a final choice.",
+"form": "consider",
+"example_ja": "最終的な選択をする前に、すべての選択肢をよく考えるべきだ。",
+"level": 1,
+"derived": [
+"consideration 名 考慮",
+"considerable 形 かなりの",
+"considerate 形 思いやりのある"
+],
+"dj": [
+"〜を置き換える",
+"〜を禁止する",
+"〜を整理する"
+],
+"de": [
+"conceive",
+"consult",
+"consume"
+]
+},
+{
+"word": "suggest",
+"pos": "動",
+"meaning": "〜を提案する、〜を示唆する",
+"ipa": "/səgˈdʒɛst/",
+"example": "The results suggest that sleep affects students' memory.",
+"form": "suggest",
+"example_ja": "その結果は、睡眠が生徒の記憶に影響することを示唆している。",
+"level": 1,
+"derived": [
+"suggestion 名 提案",
+"suggestive 形 示唆に富む"
+],
+"dj": [
+"〜を抑制する",
+"〜を暗記する",
+"〜を中断する"
+],
+"de": [
+"suggestion",
+"sustain",
+"suppress"
+]
+},
+{
+"word": "require",
+"pos": "動",
+"meaning": "〜を必要とする、〜を要求する",
+"ipa": "/rɪˈkwaɪɚ/",
+"example": "This course requires students to write a report every week.",
+"form": "requires",
+"example_ja": "この講座は学生に毎週レポートを書くことを求める。",
+"level": 1,
+"derived": [
+"requirement 名 必要条件",
+"requisite 形 必須の"
+],
+"dj": [
+"〜を退職する",
+"〜を返却する",
+"〜を調査する"
+],
+"de": [
+"acquire",
+"inquire",
+"retire"
+]
+},
+{
+"word": "assume",
+"pos": "動",
+"meaning": "〜と仮定する、〜を引き受ける",
+"ipa": "/əˈsum/",
+"example": "Don't assume that everyone shares your opinion.",
+"form": "assume",
+"example_ja": "みんながあなたの意見を共有していると思い込んではいけない。",
+"level": 2,
+"derived": [
+"assumption 名 仮定",
+"assumed 形 想定された"
+],
+"dj": [
+"〜を保証する",
+"〜を消費する",
+"〜を吸収する"
+],
+"de": [
+"resume",
+"presume",
+"consume"
+]
+},
+{
+"word": "claim",
+"pos": "動",
+"meaning": "〜だと主張する、〜を要求する",
+"ipa": "/kleɪm/",
+"example": "He claimed that he had never seen the document before.",
+"form": "claimed",
+"example_ja": "彼はその書類を以前に見たことがないと主張した。",
+"level": 2,
+"derived": [
+"claimant 名 請求者",
+"disclaim 動 〜を否認する"
+],
+"dj": [
+"〜を拍手する",
+"〜を掃除する",
+"〜を分類する"
+],
+"de": [
+"clam",
+"exclaim",
+"proclaim"
+]
+},
+{
+"word": "imply",
+"pos": "動",
+"meaning": "〜を暗示する、〜を意味する",
+"ipa": "/ɪmˈplaɪ/",
+"example": "Her silence seemed to imply that she disagreed with the plan.",
+"form": "imply",
+"example_ja": "彼女の沈黙は、計画に反対だと暗に示しているようだった。",
+"level": 2,
+"derived": [
+"implication 名 含意",
+"implicit 形 暗黙の"
+],
+"dj": [
+"〜を適用する",
+"〜を雇う",
+"〜を複雑にする"
+],
+"de": [
+"apply",
+"employ",
+"comply"
+]
+},
+{
+"word": "infer",
+"pos": "動",
+"meaning": "〜を推論する、〜と推測する",
+"ipa": "/ɪnˈfɝ/",
+"example": "We can infer the writer's attitude from the tone of the essay.",
+"form": "infer",
+"example_ja": "エッセイの調子から筆者の態度を推論できる。",
+"level": 3,
+"derived": [
+"inference 名 推論",
+"inferential 形 推論の"
+],
+"dj": [
+"〜を感染させる",
+"〜を冷やす",
+"〜を侵害する"
+],
+"de": [
+"infect",
+"prefer",
+"confer"
+]
+},
+{
+"word": "conclude",
+"pos": "動",
+"meaning": "〜と結論づける、〜を終える",
+"ipa": "/kənˈklud/",
+"example": "The committee concluded that the new rule was unnecessary.",
+"form": "concluded",
+"example_ja": "委員会は新しい規則は不要だと結論づけた。",
+"level": 2,
+"derived": [
+"conclusion 名 結論",
+"conclusive 形 決定的な"
+],
+"dj": [
+"〜を除外する",
+"〜を含む",
+"〜を閉じ込める"
+],
+"de": [
+"exclude",
+"include",
+"preclude"
+]
+},
+{
+"word": "determine",
+"pos": "動",
+"meaning": "〜を決定する、〜を突き止める",
+"ipa": "/dɪˈtɝmɪn/",
+"example": "Scientists are trying to determine the cause of the disease.",
+"form": "determine",
+"example_ja": "科学者たちはその病気の原因を突き止めようとしている。",
+"level": 2,
+"derived": [
+"determination 名 決意",
+"determined 形 決心した"
+],
+"dj": [
+"〜を妨げる",
+"〜を終了させる",
+"〜を軽蔑する"
+],
+"de": [
+"examine",
+"terminate",
+"undermine"
+]
+},
+{
+"word": "doubt",
+"pos": "動",
+"meaning": "〜を疑う、〜を疑わしく思う",
+"ipa": "/daʊt/",
+"example": "I doubt that he will arrive on time in this weather.",
+"form": "doubt",
+"example_ja": "この天気では彼が時間通りに着くとは思えない。",
+"level": 2,
+"derived": [
+"doubtful 形 疑わしい",
+"undoubtedly 副 疑いなく"
+],
+"dj": [
+"〜を信頼する",
+"〜を二倍にする",
+"〜を悩ませる"
+],
+"de": [
+"devout",
+"doubtful",
+"debt"
+]
+},
+{
+"word": "suppose",
+"pos": "動",
+"meaning": "〜と思う、〜を仮定する",
+"ipa": "/səˈpoʊz/",
+"example": "I suppose you are right, but I still feel uneasy about it.",
+"form": "suppose",
+"example_ja": "あなたが正しいと思うが、それでも不安だ。",
+"level": 2,
+"derived": [
+"supposed 形 〜とされている",
+"supposedly 副 おそらく"
+],
+"dj": [
+"〜を提案する",
+"〜を反対する",
+"〜を支える"
+],
+"de": [
+"oppose",
+"expose",
+"purpose"
+]
+},
+{
+"word": "expect",
+"pos": "動",
+"meaning": "〜を予期する、〜を期待する",
+"ipa": "/ɪkˈspɛkt/",
+"example": "Nobody expected the small team to win the championship.",
+"form": "expected",
+"example_ja": "その小さなチームが優勝するとは誰も予想しなかった。",
+"level": 1,
+"derived": [
+"expectation 名 期待",
+"unexpected 形 予期せぬ"
+],
+"dj": [
+"〜を検査する",
+"〜を輸出する",
+"〜を除外する"
+],
+"de": [
+"inspect",
+"expand",
+"export"
+]
+},
+{
+"word": "predict",
+"pos": "動",
+"meaning": "〜を予測する、〜を予言する",
+"ipa": "/prɪˈdɪkt/",
+"example": "It is difficult to predict how the economy will change.",
+"form": "predict",
+"example_ja": "経済がどう変化するかを予測するのは難しい。",
+"level": 2,
+"derived": [
+"prediction 名 予測",
+"predictable 形 予測できる"
+],
+"dj": [
+"〜を禁止する",
+"〜を矛盾する",
+"〜を指示する"
+],
+"de": [
+"predicate",
+"contradict",
+"addict"
+]
+},
+{
+"word": "estimate",
+"pos": "動",
+"meaning": "〜を見積もる、〜を評価する",
+"ipa": "/ˈɛstəˌmeɪt/",
+"example": "Experts estimate that the repair will cost about ten thousand dollars.",
+"form": "estimate",
+"example_ja": "専門家は修理に約1万ドルかかると見積もっている。",
+"level": 2,
+"derived": [
+"estimation 名 見積もり",
+"underestimate 動 〜を過小評価する"
+],
+"dj": [
+"〜を排除する",
+"〜を刺激する",
+"〜を調整する"
+],
+"de": [
+"esteem",
+"stimulate",
+"eliminate"
+]
+},
+{
+"word": "judge",
+"pos": "動",
+"meaning": "〜を判断する、〜を裁く",
+"ipa": "/dʒʌdʒ/",
+"example": "You should not judge a person by his appearance alone.",
+"form": "judge",
+"example_ja": "外見だけで人を判断すべきではない。",
+"level": 1,
+"derived": [
+"judgment 名 判断",
+"prejudice 名 偏見"
+],
+"dj": [
+"〜を押す",
+"〜を調整する",
+"〜を隠す"
+],
+"de": [
+"budge",
+"grudge",
+"adjust"
+]
+},
+{
+"word": "evaluate",
+"pos": "動",
+"meaning": "〜を評価する、〜を査定する",
+"ipa": "/ɪˈvæljuˌeɪt/",
+"example": "Teachers evaluate each student's progress at the end of the term.",
+"form": "evaluate",
+"example_ja": "教師は学期末に各生徒の進歩を評価する。",
+"level": 2,
+"derived": [
+"evaluation 名 評価",
+"evaluator 名 評価者"
+],
+"dj": [
+"〜を避難させる",
+"〜を蒸発させる",
+"〜を進化させる"
+],
+"de": [
+"evacuate",
+"evaporate",
+"evolve"
+]
+},
+{
+"word": "assess",
+"pos": "動",
+"meaning": "〜を評価する、〜を査定する",
+"ipa": "/əˈsɛs/",
+"example": "Doctors must assess the risks before recommending any treatment.",
+"form": "assess",
+"example_ja": "医師はいかなる治療を勧める前にもリスクを評価しなければならない。",
+"level": 3,
+"derived": [
+"assessment 名 評価",
+"reassess 動 〜を再評価する"
+],
+"dj": [
+"〜を所有する",
+"〜を集める",
+"〜を支援する"
+],
+"de": [
+"access",
+"assist",
+"possess"
+]
+},
+{
+"word": "analyze",
+"pos": "動",
+"meaning": "〜を分析する、〜を詳しく調べる",
+"ipa": "/ˈænəˌlaɪz/",
+"example": "The team analyzed the data collected over the past three years.",
+"form": "analyzed",
+"example_ja": "チームは過去3年間に集めたデータを分析した。",
+"level": 2,
+"derived": [
+"analysis 名 分析",
+"analyst 名 分析者"
+],
+"dj": [
+"〜を要約する",
+"〜を分類する",
+"〜を認識する"
+],
+"de": [
+"analogize",
+"paralyze",
+"realize"
+]
+},
+{
+"word": "examine",
+"pos": "動",
+"meaning": "〜を調べる、〜を診察する",
+"ipa": "/ɪgˈzæmɪn/",
+"example": "The doctor carefully examined the patient's throat.",
+"form": "examined",
+"example_ja": "医師は患者の喉を注意深く診察した。",
+"level": 1,
+"derived": [
+"examination 名 試験、検査",
+"examiner 名 試験官"
+],
+"dj": [
+"〜を決定する",
+"〜を免除する",
+"〜を進行させる"
+],
+"de": [
+"determine",
+"exempt",
+"exhaust"
+]
+},
+{
+"word": "investigate",
+"pos": "動",
+"meaning": "〜を調査する、〜を捜査する",
+"ipa": "/ɪnˈvɛstɪˌgeɪt/",
+"example": "Police are investigating the cause of last night's fire.",
+"form": "investigating",
+"example_ja": "警察は昨夜の火災の原因を捜査している。",
+"level": 2,
+"derived": [
+"investigation 名 調査",
+"investigator 名 調査員"
+],
+"dj": [
+"〜に投資する",
+"〜を発明する",
+"〜を妨害する"
+],
+"de": [
+"invest",
+"invent",
+"instigate"
+]
+},
+{
+"word": "discuss",
+"pos": "動",
+"meaning": "〜について話し合う、〜を議論する",
+"ipa": "/dɪˈskʌs/",
+"example": "The class discussed the problem of plastic waste in the ocean.",
+"form": "discussed",
+"example_ja": "クラスは海のプラスチック廃棄物の問題について話し合った。",
+"level": 1,
+"derived": [
+"discussion 名 議論"
+],
+"dj": [
+"〜を発見する",
+"〜を解雇する",
+"〜を解散させる"
+],
+"de": [
+"discover",
+"disgust",
+"dismiss"
+]
+},
+{
+"word": "argue",
+"pos": "動",
+"meaning": "〜と主張する、議論する、口論する",
+"ipa": "/ˈɑrgju/",
+"example": "Some critics argue that homework does not improve learning.",
+"form": "argue",
+"example_ja": "宿題は学習を向上させないと主張する批評家もいる。",
+"level": 1,
+"derived": [
+"argument 名 議論",
+"arguable 形 議論の余地のある"
+],
+"dj": [
+"〜を保証する",
+"〜を手配する",
+"〜を整える"
+],
+"de": [
+"arouse",
+"arrange",
+"ensure"
+]
+},
+{
+"word": "debate",
+"pos": "動",
+"meaning": "〜を討論する、〜を熟考する",
+"ipa": "/dɪˈbeɪt/",
+"example": "Lawmakers will debate the new tax proposal next week.",
+"form": "debate",
+"example_ja": "議員たちは来週、新しい税制案を討論する。",
+"level": 2,
+"derived": [
+"debatable 形 議論の余地がある",
+"debater 名 討論者"
+],
+"dj": [
+"〜を減らす",
+"〜を遅らせる",
+"〜を魅了する"
+],
+"de": [
+"rebate",
+"abate",
+"decay"
+]
+},
+{
+"word": "persuade",
+"pos": "動",
+"meaning": "〜を説得する、〜に納得させる",
+"ipa": "/pɚˈsweɪd/",
+"example": "She persuaded her parents to let her study abroad.",
+"form": "persuaded",
+"example_ja": "彼女は両親を説得して留学させてもらった。",
+"level": 2,
+"derived": [
+"persuasion 名 説得",
+"persuasive 形 説得力のある"
+],
+"dj": [
+"〜を追跡する",
+"〜を迫害する",
+"〜を貫く"
+],
+"de": [
+"pursue",
+"dissuade",
+"perceive"
+]
+},
+{
+"word": "convince",
+"pos": "動",
+"meaning": "〜に確信させる、〜を納得させる",
+"ipa": "/kənˈvɪns/",
+"example": "His clear explanation convinced us that the plan would work.",
+"form": "convinced",
+"example_ja": "彼の明快な説明で、私たちは計画がうまくいくと確信した。",
+"level": 2,
+"derived": [
+"conviction 名 確信",
+"convincing 形 説得力のある"
+],
+"dj": [
+"〜を伝える",
+"〜を変換する",
+"〜を会議にかける"
+],
+"de": [
+"convey",
+"convert",
+"convene"
+]
+},
+{
+"word": "insist",
+"pos": "動",
+"meaning": "〜を強く主張する、〜と言い張る",
+"ipa": "/ɪnˈsɪst/",
+"example": "He insisted that he had locked the door before leaving.",
+"form": "insisted",
+"example_ja": "彼は出かける前にドアに鍵をかけたと言い張った。",
+"level": 2,
+"derived": [
+"insistence 名 主張",
+"insistent 形 しつこい"
+],
+"dj": [
+"〜を存在する",
+"〜を助ける",
+"〜を抵抗する"
+],
+"de": [
+"exist",
+"assist",
+"resist"
+]
+},
+{
+"word": "demand",
+"pos": "動",
+"meaning": "〜を要求する、〜を必要とする",
+"ipa": "/dɪˈmænd/",
+"example": "The workers demanded better pay and shorter working hours.",
+"form": "demanded",
+"example_ja": "労働者たちはより良い賃金と短い労働時間を要求した。",
+"level": 2,
+"derived": [
+"demanding 形 要求の厳しい",
+"demand 名 要求、需要"
+],
+"dj": [
+"〜を委任する",
+"〜を管理する",
+"〜を降格させる"
+],
+"de": [
+"command",
+"remand",
+"commend"
+]
+},
+{
+"word": "propose",
+"pos": "動",
+"meaning": "〜を提案する、結婚を申し込む",
+"ipa": "/prəˈpoʊz/",
+"example": "The mayor proposed building a new library near the station.",
+"form": "proposed",
+"example_ja": "市長は駅の近くに新しい図書館を建てることを提案した。",
+"level": 2,
+"derived": [
+"proposal 名 提案",
+"proposition 名 主張"
+],
+"dj": [
+"〜を保護する",
+"〜を延期する",
+"〜を促進する"
+],
+"de": [
+"purpose",
+"oppose",
+"propel"
+]
+},
+{
+"word": "recommend",
+"pos": "動",
+"meaning": "〜を推薦する、〜を勧める",
+"ipa": "/ˌrɛkəˈmɛnd/",
+"example": "My teacher recommended this book to improve my vocabulary.",
+"form": "recommended",
+"example_ja": "先生は語彙力を高めるためにこの本を勧めてくれた。",
+"level": 1,
+"derived": [
+"recommendation 名 推薦",
+"recommendable 形 推奨できる"
+],
+"dj": [
+"〜を記録する",
+"〜を和解させる",
+"〜を再開する"
+],
+"de": [
+"commend",
+"recommence",
+"reconcile"
+]
+},
+{
+"word": "advise",
+"pos": "動",
+"meaning": "〜に忠告する、〜を勧める",
+"ipa": "/ədˈvaɪz/",
+"example": "The doctor advised him to get more exercise every day.",
+"form": "advised",
+"example_ja": "医師は彼に毎日もっと運動するよう助言した。",
+"level": 2,
+"derived": [
+"advice 名 忠告",
+"advisor 名 助言者"
+],
+"dj": [
+"〜に広告する",
+"〜を改訂する",
+"〜を考案する"
+],
+"de": [
+"advertise",
+"revise",
+"devise"
+]
+},
+{
+"word": "warn",
+"pos": "動",
+"meaning": "〜に警告する、〜に注意する",
+"ipa": "/wɔrn/",
+"example": "Signs warn visitors not to feed the wild animals.",
+"form": "warn",
+"example_ja": "標識は来訪者に野生動物へ餌をやらないよう警告している。",
+"level": 1,
+"derived": [
+"warning 名 警告"
+],
+"dj": [
+"〜を暖める",
+"〜を身につける",
+"〜を引き裂く"
+],
+"de": [
+"warm",
+"worn",
+"wear"
+]
+},
+{
+"word": "announce",
+"pos": "動",
+"meaning": "〜を発表する、〜を知らせる",
+"ipa": "/əˈnaʊns/",
+"example": "The school announced that classes would start one hour late.",
+"form": "announced",
+"example_ja": "学校は授業が1時間遅れで始まると発表した。",
+"level": 1,
+"derived": [
+"announcement 名 発表",
+"announcer 名 アナウンサー"
+],
+"dj": [
+"〜を宣伝する",
+"〜を非難する",
+"〜を発音する"
+],
+"de": [
+"denounce",
+"pronounce",
+"renounce"
+]
+},
+{
+"word": "declare",
+"pos": "動",
+"meaning": "〜を宣言する、〜を断言する",
+"ipa": "/dɪˈklɛr/",
+"example": "The government declared a state of emergency after the storm.",
+"form": "declared",
+"example_ja": "政府は嵐の後に非常事態を宣言した。",
+"level": 2,
+"derived": [
+"declaration 名 宣言"
+],
+"dj": [
+"〜を明らかにする",
+"〜を減少させる",
+"〜を拒む"
+],
+"de": [
+"deplore",
+"decline",
+"clear"
+]
+},
+{
+"word": "admit",
+"pos": "動",
+"meaning": "〜を認める、〜の入場を許可する",
+"ipa": "/ədˈmɪt/",
+"example": "She admitted that she had made a serious mistake.",
+"form": "admitted",
+"example_ja": "彼女は重大な間違いを犯したことを認めた。",
+"level": 2,
+"derived": [
+"admission 名 入場、承認",
+"admittedly 副 確かに"
+],
+"dj": [
+"〜を省略する",
+"〜を放出する",
+"〜を委託する"
+],
+"de": [
+"omit",
+"emit",
+"commit"
+]
+},
+{
+"word": "confess",
+"pos": "動",
+"meaning": "〜を白状する、〜を告白する",
+"ipa": "/kənˈfɛs/",
+"example": "The boy confessed that he had broken the window.",
+"form": "confessed",
+"example_ja": "少年は窓を割ったことを白状した。",
+"level": 3,
+"derived": [
+"confession 名 自白",
+"confessor 名 聴罪司祭"
+],
+"dj": [
+"〜を自慢する",
+"〜を圧縮する",
+"〜を抑圧する"
+],
+"de": [
+"profess",
+"possess",
+"confuse"
+]
+},
+{
+"word": "deny",
+"pos": "動",
+"meaning": "〜を否定する、〜を与えない",
+"ipa": "/dɪˈnaɪ/",
+"example": "The company denied that it had done anything illegal.",
+"form": "denied",
+"example_ja": "その会社は違法なことは何もしていないと否定した。",
+"level": 2,
+"derived": [
+"denial 名 否定",
+"undeniable 形 否定できない"
+],
+"dj": [
+"〜を信頼する",
+"〜を依存する",
+"〜を定義する"
+],
+"de": [
+"defy",
+"deploy",
+"decline"
+]
+},
+{
+"word": "reject",
+"pos": "動",
+"meaning": "〜を拒絶する、〜を却下する",
+"ipa": "/rɪˈdʒɛkt/",
+"example": "The committee rejected his request for more funding.",
+"form": "rejected",
+"example_ja": "委員会は追加資金を求める彼の要請を却下した。",
+"level": 2,
+"derived": [
+"rejection 名 拒絶"
+],
+"dj": [
+"〜を投影する",
+"〜を反射する",
+"〜を取り戻す"
+],
+"de": [
+"project",
+"reflect",
+"eject"
+]
+},
+{
+"word": "refuse",
+"pos": "動",
+"meaning": "〜を断る、〜を拒む",
+"ipa": "/rɪˈfjuz/",
+"example": "He refused to answer any questions about the accident.",
+"form": "refused",
+"example_ja": "彼は事故に関するいかなる質問にも答えるのを拒んだ。",
+"level": 1,
+"derived": [
+"refusal 名 拒否"
+],
+"dj": [
+"〜を再び使う",
+"〜を反論する",
+"〜を返金する"
+],
+"de": [
+"refute",
+"refund",
+"reuse"
+]
+},
+{
+"word": "approve",
+"pos": "動",
+"meaning": "〜を承認する、〜に賛成する",
+"ipa": "/əˈpruv/",
+"example": "The city council approved the plan to build a new park.",
+"form": "approved",
+"example_ja": "市議会は新しい公園を建設する計画を承認した。",
+"level": 2,
+"derived": [
+"approval 名 承認",
+"disapprove 動 〜に反対する"
+],
+"dj": [
+"〜に近づく",
+"〜を改善する",
+"〜を証明する"
+],
+"de": [
+"approach",
+"improve",
+"prove"
+]
+},
+{
+"word": "oppose",
+"pos": "動",
+"meaning": "〜に反対する、〜に対抗する",
+"ipa": "/əˈpoʊz/",
+"example": "Many residents opposed the construction of the new highway.",
+"form": "opposed",
+"example_ja": "多くの住民が新しい高速道路の建設に反対した。",
+"level": 2,
+"derived": [
+"opposition 名 反対",
+"opposite 形 反対の"
+],
+"dj": [
+"〜を提案する",
+"〜を暴露する",
+"〜を配置する"
+],
+"de": [
+"propose",
+"expose",
+"suppose"
+]
+},
+{
+"word": "object",
+"pos": "動",
+"meaning": "（〜に）反対する、異議を唱える",
+"ipa": "/əbˈdʒɛkt/",
+"example": "Several members objected to the change in the schedule.",
+"form": "objected",
+"example_ja": "数人のメンバーが日程の変更に異議を唱えた。",
+"level": 2,
+"derived": [
+"objection 名 異議",
+"objective 形 客観的な"
+],
+"dj": [
+"（〜に）従う",
+"（〜を）観察する",
+"（〜に）貢献する"
+],
+"de": [
+"subject",
+"reject",
+"abject"
+]
+},
+{
+"word": "criticize",
+"pos": "動",
+"meaning": "〜を批判する、〜を批評する",
+"ipa": "/ˈkrɪtəˌsaɪz/",
+"example": "People criticized the mayor for ignoring the housing problem.",
+"form": "criticized",
+"example_ja": "人々は住宅問題を無視したとして市長を批判した。",
+"level": 2,
+"derived": [
+"criticism 名 批判",
+"critic 名 批評家"
+],
+"dj": [
+"〜を結晶化する",
+"〜を危機に陥れる",
+"〜を認可する"
+],
+"de": [
+"crystallize",
+"organize",
+"capitalize"
+]
+},
+{
+"word": "praise",
+"pos": "動",
+"meaning": "〜を褒める、〜を称賛する",
+"ipa": "/preɪz/",
+"example": "The coach praised the players for their hard work.",
+"form": "praised",
+"example_ja": "コーチは選手たちの努力を褒めた。",
+"level": 2,
+"derived": [
+"praiseworthy 形 称賛に値する"
+],
+"dj": [
+"〜を上げる",
+"〜を祈る",
+"〜を略奪する"
+],
+"de": [
+"raise",
+"pray",
+"prey"
+]
+},
+{
+"word": "blame",
+"pos": "動",
+"meaning": "〜を非難する、〜のせいにする",
+"ipa": "/bleɪm/",
+"example": "Don't blame him for the failure; it was not his fault.",
+"form": "blame",
+"example_ja": "失敗を彼のせいにしてはいけない。彼の責任ではなかった。",
+"level": 2,
+"derived": [
+"blameless 形 責任のない"
+],
+"dj": [
+"〜を燃やす",
+"〜を目立たなくする",
+"〜を免除する"
+],
+"de": [
+"flame",
+"blank",
+"claim"
+]
+},
+{
+"word": "accuse",
+"pos": "動",
+"meaning": "〜を非難する、〜を告発する",
+"ipa": "/əˈkjuz/",
+"example": "They accused the man of stealing money from the company.",
+"form": "accused",
+"example_ja": "彼らはその男を会社の金を盗んだとして告発した。",
+"level": 2,
+"derived": [
+"accusation 名 非難",
+"accused 名 被告人"
+],
+"dj": [
+"〜を許す",
+"〜に慣れさせる",
+"〜を蓄積する"
+],
+"de": [
+"excuse",
+"abuse",
+"amuse"
+]
+},
+{
+"word": "complain",
+"pos": "動",
+"meaning": "不満を言う、苦情を言う",
+"ipa": "/kəmˈpleɪn/",
+"example": "Customers complained about the long waiting time at the restaurant.",
+"form": "complained",
+"example_ja": "客たちはレストランの長い待ち時間について苦情を言った。",
+"level": 2,
+"derived": [
+"complaint 名 不満、苦情"
+],
+"dj": [
+"説明する",
+"補完する",
+"遵守する"
+],
+"de": [
+"explain",
+"complete",
+"compare"
+]
+},
+{
+"word": "mention",
+"pos": "動",
+"meaning": "〜について述べる、〜に言及する",
+"ipa": "/ˈmɛnʃən/",
+"example": "She did not mention the problem during the meeting.",
+"form": "mention",
+"example_ja": "彼女は会議中にその問題には触れなかった。",
+"level": 1,
+"derived": [
+"mention 名 言及",
+"aforementioned 形 前述の"
+],
+"dj": [
+"〜を教える",
+"〜を維持する",
+"〜を指導する"
+],
+"de": [
+"mansion",
+"mend",
+"menace"
+]
+},
+{
+"word": "express",
+"pos": "動",
+"meaning": "〜を表現する、〜を述べる",
+"ipa": "/ɪkˈsprɛs/",
+"example": "Music helps many people express feelings that words cannot describe.",
+"form": "express",
+"example_ja": "音楽は、言葉では表せない感情を表現する助けになる。",
+"level": 1,
+"derived": [
+"expression 名 表現",
+"expressive 形 表現力豊かな"
+],
+"dj": [
+"〜を抑圧する",
+"〜を印象づける",
+"〜を拡張する"
+],
+"de": [
+"suppress",
+"impress",
+"extend"
+]
+},
+{
+"word": "describe",
+"pos": "動",
+"meaning": "〜を描写する、〜を説明する",
+"ipa": "/dɪˈskraɪb/",
+"example": "Can you describe the man you saw near the bank?",
+"form": "describe",
+"example_ja": "銀行の近くで見た男性の特徴を説明してもらえますか。",
+"level": 1,
+"derived": [
+"description 名 描写",
+"descriptive 形 記述的な"
+],
+"dj": [
+"〜を書き写す",
+"〜を処方する",
+"〜を予約する"
+],
+"de": [
+"subscribe",
+"prescribe",
+"inscribe"
+]
+},
+{
+"word": "illustrate",
+"pos": "動",
+"meaning": "〜を例証する、〜に挿絵を入れる",
+"ipa": "/ˈɪləˌstreɪt/",
+"example": "This graph clearly illustrates the rise in average temperatures.",
+"form": "illustrates",
+"example_ja": "このグラフは平均気温の上昇をはっきりと示している。",
+"level": 2,
+"derived": [
+"illustration 名 例証、挿絵",
+"illustrator 名 挿絵画家"
+],
+"dj": [
+"〜を照らす",
+"〜を激怒させる",
+"〜を管理する"
+],
+"de": [
+"illuminate",
+"frustrate",
+"administrate"
+]
+},
+{
+"word": "demonstrate",
+"pos": "動",
+"meaning": "〜を実証する、〜を実演する",
+"ipa": "/ˈdɛmənˌstreɪt/",
+"example": "The experiment demonstrated that plants grow faster in sunlight.",
+"form": "demonstrated",
+"example_ja": "その実験は、植物が日光の下でより速く育つことを実証した。",
+"level": 2,
+"derived": [
+"demonstration 名 実演、デモ",
+"demonstrator 名 実演者"
+],
+"dj": [
+"〜を破壊する",
+"〜を悪者扱いする",
+"〜を要求する"
+],
+"de": [
+"demolish",
+"monstrate",
+"remonstrate"
+]
+},
+{
+"word": "indicate",
+"pos": "動",
+"meaning": "〜を示す、〜を指し示す",
+"ipa": "/ˈɪndɪˌkeɪt/",
+"example": "Recent studies indicate that many teenagers do not sleep enough.",
+"form": "indicate",
+"example_ja": "最近の研究は、多くの十代が睡眠不足であることを示している。",
+"level": 2,
+"derived": [
+"indication 名 兆候",
+"indicator 名 指標"
+],
+"dj": [
+"〜を献身させる",
+"〜を無罪にする",
+"〜を指示する"
+],
+"de": [
+"dedicate",
+"vindicate",
+"educate"
+]
+},
+{
+"word": "reveal",
+"pos": "動",
+"meaning": "〜を明らかにする、〜を暴露する",
+"ipa": "/rɪˈvil/",
+"example": "The survey revealed that most students use their phones in class.",
+"form": "revealed",
+"example_ja": "調査により、ほとんどの生徒が授業中に携帯電話を使っていることが明らかになった。",
+"level": 2,
+"derived": [
+"revelation 名 暴露",
+"revealing 形 啓発的な"
+],
+"dj": [
+"〜を隠す",
+"〜を再検討する",
+"〜を回転させる"
+],
+"de": [
+"repeal",
+"revise",
+"revolve"
+]
+},
+{
+"word": "emphasize",
+"pos": "動",
+"meaning": "〜を強調する、〜を重視する",
+"ipa": "/ˈɛmfəˌsaɪz/",
+"example": "The speaker emphasized the importance of reading every day.",
+"form": "emphasized",
+"example_ja": "講演者は毎日読書することの重要性を強調した。",
+"level": 2,
+"derived": [
+"emphasis 名 強調",
+"emphatic 形 断固とした"
+],
+"dj": [
+"〜に共感する",
+"〜を心配する",
+"〜を無視する"
+],
+"de": [
+"empathize",
+"synthesize",
+"emphasis"
+]
+},
+{
+"word": "define",
+"pos": "動",
+"meaning": "〜を定義する、〜を明確にする",
+"ipa": "/dɪˈfaɪn/",
+"example": "It is hard to define exactly what the word \"happiness\" means.",
+"form": "define",
+"example_ja": "「幸福」という語が正確に何を意味するかを定義するのは難しい。",
+"level": 2,
+"derived": [
+"definition 名 定義",
+"definite 形 明確な"
+],
+"dj": [
+"〜を防御する",
+"〜を洗練する",
+"〜を拒む"
+],
+"de": [
+"refine",
+"confine",
+"decline"
+]
+},
+{
+"word": "interpret",
+"pos": "動",
+"meaning": "〜を解釈する、〜を通訳する",
+"ipa": "/ɪnˈtɝprɪt/",
+"example": "People may interpret the same poem in completely different ways.",
+"form": "interpret",
+"example_ja": "同じ詩でも、人によってまったく違う解釈をすることがある。",
+"level": 2,
+"derived": [
+"interpretation 名 解釈",
+"interpreter 名 通訳者"
+],
+"dj": [
+"〜を妨害する",
+"〜を挿入する",
+"〜を紹介する"
+],
+"de": [
+"interrupt",
+"interfere",
+"introduce"
+]
+},
+{
+"word": "convey",
+"pos": "動",
+"meaning": "〜を伝える、〜を運ぶ",
+"ipa": "/kənˈveɪ/",
+"example": "A smile can convey friendship without a single word.",
+"form": "convey",
+"example_ja": "笑顔は一言も発さずに友情を伝えることができる。",
+"level": 3,
+"derived": [
+"conveyor 名 運搬装置",
+"conveyance 名 運搬"
+],
+"dj": [
+"〜を会議にかける",
+"〜を変換する",
+"〜を調査する"
+],
+"de": [
+"convince",
+"survey",
+"convert"
+]
+},
+{
+"word": "reflect",
+"pos": "動",
+"meaning": "〜を反映する、熟考する、反射する",
+"ipa": "/rɪˈflɛkt/",
+"example": "The survey results reflect the changing attitudes of young people.",
+"form": "reflect",
+"example_ja": "その調査結果は若者の変わりゆく態度を反映している。",
+"level": 2,
+"derived": [
+"reflection 名 反射、熟考",
+"reflective 形 反射する"
+],
+"dj": [
+"〜を拒絶する",
+"〜を屈折させる",
+"〜を影響する"
+],
+"de": [
+"reject",
+"inflect",
+"affect"
+]
+},
+{
+"word": "ponder",
+"pos": "動",
+"meaning": "〜をじっくり考える、熟考する",
+"ipa": "/ˈpɑndɚ/",
+"example": "He sat quietly and pondered what to do next.",
+"form": "pondered",
+"example_ja": "彼は静かに座って、次に何をすべきかじっくり考えた。",
+"level": 3,
+"derived": [
+"ponderous 形 重苦しい"
+],
+"dj": [
+"〜を放浪する",
+"〜を驚く",
+"〜を支払う"
+],
+"de": [
+"wander",
+"wonder",
+"pander"
+]
+},
+{
+"word": "realize",
+"pos": "動",
+"meaning": "〜に気づく、〜を実現する",
+"ipa": "/ˈriəˌlaɪz/",
+"example": "I realized I had left my umbrella on the train.",
+"form": "realized",
+"example_ja": "傘を電車に置き忘れたことに気づいた。",
+"level": 1,
+"derived": [
+"realization 名 認識、実現",
+"realistic 形 現実的な"
+],
+"dj": [
+"〜を認識しない",
+"〜を再生する",
+"〜を合理化する"
+],
+"de": [
+"recognize",
+"rely",
+"relax"
+]
+},
+{
+"word": "recognize",
+"pos": "動",
+"meaning": "〜を認識する、〜を認める",
+"ipa": "/ˈrɛkəgˌnaɪz/",
+"example": "I hardly recognized my old friend after ten years.",
+"form": "recognized",
+"example_ja": "10年ぶりで、昔の友人だとほとんど気づかなかった。",
+"level": 2,
+"derived": [
+"recognition 名 認識",
+"recognizable 形 見分けられる"
+],
+"dj": [
+"〜を勧める",
+"〜を再編成する",
+"〜を調整する"
+],
+"de": [
+"realize",
+"reorganize",
+"recommend"
+]
+},
+{
+"word": "perceive",
+"pos": "動",
+"meaning": "〜を知覚する、〜を理解する",
+"ipa": "/pɚˈsiv/",
+"example": "Children often perceive the world very differently from adults.",
+"form": "perceive",
+"example_ja": "子どもはしばしば大人とはまったく違うふうに世界を捉える。",
+"level": 3,
+"derived": [
+"perception 名 知覚",
+"perceptive 形 洞察力のある"
+],
+"dj": [
+"〜を受け取る",
+"〜を説得する",
+"〜を追求する"
+],
+"de": [
+"receive",
+"deceive",
+"pursue"
+]
+},
+{
+"word": "imagine",
+"pos": "動",
+"meaning": "〜を想像する、〜と思う",
+"ipa": "/ɪˈmædʒɪn/",
+"example": "Try to imagine living without a phone for a whole week.",
+"form": "imagine",
+"example_ja": "丸一週間、携帯電話なしで暮らすことを想像してみなさい。",
+"level": 1,
+"derived": [
+"imagination 名 想像力",
+"imaginary 形 想像上の"
+],
+"dj": [
+"〜を模倣する",
+"〜を管理する",
+"〜を作り出す"
+],
+"de": [
+"imitate",
+"manage",
+"image"
+]
+},
+{
+"word": "recall",
+"pos": "動",
+"meaning": "〜を思い出す、〜を回収する",
+"ipa": "/rɪˈkɔl/",
+"example": "I can't recall where I put my keys this morning.",
+"form": "recall",
+"example_ja": "今朝鍵をどこに置いたか思い出せない。",
+"level": 2,
+"derived": [
+"recall 名 回収、記憶力"
+],
+"dj": [
+"〜を呼びかける",
+"〜を叫ぶ",
+"〜を再び数える"
+],
+"de": [
+"recite",
+"call",
+"recover"
+]
+},
+{
+"word": "remind",
+"pos": "動",
+"meaning": "〜に思い出させる、気づかせる",
+"ipa": "/rɪˈmaɪnd/",
+"example": "This song always reminds me of my summer in Hokkaido.",
+"form": "reminds",
+"example_ja": "この歌を聞くといつも北海道での夏を思い出す。",
+"level": 1,
+"derived": [
+"reminder 名 思い出させるもの",
+"reminiscent 形 思い出させる"
+],
+"dj": [
+"〜を修理する",
+"〜を気にする",
+"〜を再び結ぶ"
+],
+"de": [
+"remain",
+"remove",
+"rewind"
+]
+},
+{
+"word": "reason",
+"pos": "動",
+"meaning": "推論する、〜と判断する",
+"ipa": "/ˈrizən/",
+"example": "We reasoned that the train was late because of the heavy snow.",
+"form": "reasoned",
+"example_ja": "私たちは大雪のせいで電車が遅れたのだと推論した。",
+"level": 3,
+"derived": [
+"reasoning 名 推論",
+"reasonable 形 筋の通った"
+],
+"dj": [
+"季節を巡る",
+"〜を請け負う",
+"〜を再び評価する"
+],
+"de": [
+"season",
+"raisin",
+"resin"
+]
+},
+{
+"word": "opinion",
+"pos": "名",
+"meaning": "意見、見解",
+"ipa": "/əˈpɪnjən/",
+"example": "In my opinion, students should learn how to manage money.",
+"form": "opinion",
+"example_ja": "私の意見では、生徒はお金の管理の仕方を学ぶべきだ。",
+"level": 1,
+"derived": [
+"opinionated 形 頑固な"
+],
+"dj": [
+"選択",
+"機会",
+"連合"
+],
+"de": [
+"option",
+"onion",
+"opening"
+]
+},
+{
+"word": "belief",
+"pos": "名",
+"meaning": "信念、信じること",
+"ipa": "/bɪˈlif/",
+"example": "Their belief in hard work helped them build a successful business.",
+"form": "belief",
+"example_ja": "努力を信じる気持ちが、彼らが事業を成功させる助けになった。",
+"level": 2,
+"derived": [
+"believe 動 〜を信じる",
+"believable 形 信じられる"
+],
+"dj": [
+"安堵",
+"救済",
+"信頼性"
+],
+"de": [
+"relief",
+"brief",
+"belly"
+]
+},
+{
+"word": "assumption",
+"pos": "名",
+"meaning": "仮定、思い込み",
+"ipa": "/əˈsʌmpʃən/",
+"example": "The theory is based on the assumption that prices will stay the same.",
+"form": "assumption",
+"example_ja": "その理論は価格が変わらないという仮定に基づいている。",
+"level": 2,
+"derived": [
+"assume 動 〜と仮定する"
+],
+"dj": [
+"消費",
+"仮説の否定",
+"昇進"
+],
+"de": [
+"consumption",
+"presumption",
+"resumption"
+]
+},
+{
+"word": "conclusion",
+"pos": "名",
+"meaning": "結論、終結",
+"ipa": "/kənˈkluʒən/",
+"example": "After a long discussion, they finally reached a conclusion.",
+"form": "conclusion",
+"example_ja": "長い議論の末、彼らはようやく結論に達した。",
+"level": 2,
+"derived": [
+"conclude 動 〜と結論づける",
+"conclusive 形 決定的な"
+],
+"dj": [
+"除外",
+"混乱",
+"包含"
+],
+"de": [
+"exclusion",
+"confusion",
+"inclusion"
+]
+},
+{
+"word": "decision",
+"pos": "名",
+"meaning": "決定、決心",
+"ipa": "/dɪˈsɪʒən/",
+"example": "Choosing a university is a big decision for most students.",
+"form": "decision",
+"example_ja": "大学選びはたいていの生徒にとって大きな決断である。",
+"level": 1,
+"derived": [
+"decide 動 〜を決める",
+"decisive 形 決定的な"
+],
+"dj": [
+"分割",
+"装飾",
+"減少"
+],
+"de": [
+"division",
+"decoration",
+"decrease"
+]
+},
+{
+"word": "judgment",
+"pos": "名",
+"meaning": "判断、判決",
+"ipa": "/ˈdʒʌdʒmənt/",
+"example": "You must use good judgment when you choose your friends online.",
+"form": "judgment",
+"example_ja": "オンラインで友達を選ぶときは、良い判断力を働かせなければならない。",
+"level": 2,
+"derived": [
+"judge 動 〜を判断する",
+"judicial 形 司法の"
+],
+"dj": [
+"正義",
+"調整",
+"偏見"
+],
+"de": [
+"justice",
+"adjustment",
+"prejudice"
+]
+},
+{
+"word": "evidence",
+"pos": "名",
+"meaning": "証拠、根拠",
+"ipa": "/ˈɛvədəns/",
+"example": "There is no evidence that the medicine causes any serious problems.",
+"form": "evidence",
+"example_ja": "その薬が深刻な問題を引き起こすという証拠はない。",
+"level": 2,
+"derived": [
+"evident 形 明白な",
+"evidently 副 明らかに"
+],
+"dj": [
+"出来事",
+"事件",
+"存在"
+],
+"de": [
+"event",
+"incident",
+"evidently"
+]
+},
+{
+"word": "proof",
+"pos": "名",
+"meaning": "証明、証拠",
+"ipa": "/pruf/",
+"example": "Do you have any proof that you were at home that night?",
+"form": "proof",
+"example_ja": "その夜、自宅にいたという証拠は何かありますか。",
+"level": 2,
+"derived": [
+"prove 動 〜を証明する",
+"waterproof 形 防水の"
+],
+"dj": [
+"利益",
+"進歩",
+"約束"
+],
+"de": [
+"profit",
+"progress",
+"promise"
+]
+},
+{
+"word": "argument",
+"pos": "名",
+"meaning": "議論、論拠、口論",
+"ipa": "/ˈɑrgjəmənt/",
+"example": "His argument was clear, and most of the audience agreed with him.",
+"form": "argument",
+"example_ja": "彼の論は明快で、聴衆の大半が彼に賛成した。",
+"level": 2,
+"derived": [
+"argue 動 主張する",
+"argumentative 形 議論好きな"
+],
+"dj": [
+"協定",
+"取り決め",
+"議題"
+],
+"de": [
+"agreement",
+"arrangement",
+"augment"
+]
+},
+{
+"word": "suggestion",
+"pos": "名",
+"meaning": "提案、示唆",
+"ipa": "/səgˈdʒɛstʃən/",
+"example": "I made a suggestion, but nobody paid attention to it.",
+"form": "suggestion",
+"example_ja": "私は提案をしたが、誰も注意を払わなかった。",
+"level": 1,
+"derived": [
+"suggest 動 〜を提案する",
+"suggestive 形 示唆する"
+],
+"dj": [
+"質問",
+"暗示的な反対",
+"抑制"
+],
+"de": [
+"question",
+"suspicion",
+"digestion"
+]
+},
+{
+"word": "requirement",
+"pos": "名",
+"meaning": "必要条件、要件",
+"ipa": "/rɪˈkwaɪɚmənt/",
+"example": "Passing the English test is a requirement for admission.",
+"form": "requirement",
+"example_ja": "英語の試験に合格することが入学の必要条件だ。",
+"level": 2,
+"derived": [
+"require 動 〜を必要とする",
+"required 形 必須の"
+],
+"dj": [
+"退職",
+"報酬",
+"約束"
+],
+"de": [
+"retirement",
+"reward",
+"replacement"
+]
+},
+{
+"word": "reasonable",
+"pos": "形",
+"meaning": "道理にかなった、手頃な",
+"ipa": "/ˈrizənəbəl/",
+"example": "It is reasonable to expect a reply within a few days.",
+"form": "reasonable",
+"example_ja": "数日以内に返事を期待するのは妥当だ。",
+"level": 2,
+"derived": [
+"reason 名 理由",
+"unreasonable 形 不合理な"
+],
+"dj": [
+"季節の",
+"忘れっぽい",
+"信頼できる"
+],
+"de": [
+"seasonable",
+"responsible",
+"reliable"
+]
+},
+{
+"word": "logical",
+"pos": "形",
+"meaning": "論理的な、筋の通った",
+"ipa": "/ˈlɑdʒɪkəl/",
+"example": "She gave a logical explanation for why the experiment had failed.",
+"form": "logical",
+"example_ja": "彼女は実験が失敗した理由について筋の通った説明をした。",
+"level": 2,
+"derived": [
+"logic 名 論理",
+"illogical 形 非論理的な"
+],
+"dj": [
+"地理的な",
+"生物学的な",
+"心理的な"
+],
+"de": [
+"biological",
+"geological",
+"ecological"
+]
+},
+{
+"word": "rational",
+"pos": "形",
+"meaning": "理性的な、合理的な",
+"ipa": "/ˈræʃənəl/",
+"example": "A rational person would think carefully before spending so much money.",
+"form": "rational",
+"example_ja": "理性的な人なら、そんな大金を使う前によく考えるだろう。",
+"level": 3,
+"derived": [
+"rationality 名 合理性",
+"irrational 形 不合理な"
+],
+"dj": [
+"感情的な",
+"国民の",
+"伝統的な"
+],
+"de": [
+"national",
+"ration",
+"irrational"
+]
+},
+{
+"word": "obvious",
+"pos": "形",
+"meaning": "明らかな、明白な",
+"ipa": "/ˈɑbviəs/",
+"example": "It was obvious from his face that he was disappointed.",
+"form": "obvious",
+"example_ja": "彼ががっかりしているのは顔から明らかだった。",
+"level": 2,
+"derived": [
+"obviously 副 明らかに"
+],
+"dj": [
+"不吉な",
+"邪魔な",
+"重大な"
+],
+"de": [
+"previous",
+"oblivious",
+"serious"
+]
+},
+{
+"word": "doubtful",
+"pos": "形",
+"meaning": "疑わしい、確信のない",
+"ipa": "/ˈdaʊtfəl/",
+"example": "It is doubtful whether the museum will reopen this year.",
+"form": "doubtful",
+"example_ja": "その博物館が今年再開するかどうかは疑わしい。",
+"level": 3,
+"derived": [
+"doubt 名 疑い",
+"doubtless 副 疑いなく"
+],
+"dj": [
+"信頼できる",
+"有望な",
+"恐ろしい"
+],
+"de": [
+"dutiful",
+"hopeful",
+"doubtless"
+]
+},
+{
+"word": "apparent",
+"pos": "形",
+"meaning": "明白な、見たところの",
+"ipa": "/əˈpærənt/",
+"example": "It soon became apparent that the plan would not work.",
+"form": "apparent",
+"example_ja": "その計画がうまくいかないことがすぐに明らかになった。",
+"level": 3,
+"derived": [
+"apparently 副 見たところ",
+"apparition 名 幽霊"
+],
+"dj": [
+"親の",
+"透明な",
+"並行の"
+],
+"de": [
+"parent",
+"transparent",
+"parallel"
+]
+},
+{
+"word": "controversial",
+"pos": "形",
+"meaning": "議論を呼ぶ、物議をかもす",
+"ipa": "/ˌkɑntrəˈvɝʃəl/",
+"example": "The mayor's decision was highly controversial among local residents.",
+"form": "controversial",
+"example_ja": "市長の決定は地元住民の間で大いに物議をかもした。",
+"level": 3,
+"derived": [
+"controversy 名 論争"
+],
+"dj": [
+"矛盾した",
+"協力的な",
+"対照的な"
+],
+"de": [
+"contradictory",
+"contrary",
+"conventional"
+]
+},
+{
+"word": "persuasive",
+"pos": "形",
+"meaning": "説得力のある",
+"ipa": "/pɚˈsweɪsɪv/",
+"example": "She gave a persuasive speech about protecting the environment.",
+"form": "persuasive",
+"example_ja": "彼女は環境保護について説得力のある演説をした。",
+"level": 3,
+"derived": [
+"persuade 動 〜を説得する",
+"persuasion 名 説得"
+],
+"dj": [
+"攻撃的な",
+"徹底した",
+"永続的な"
+],
+"de": [
+"pervasive",
+"aggressive",
+"passive"
+]
+},
+{
+"word": "conscious",
+"pos": "形",
+"meaning": "意識している、意識のある",
+"ipa": "/ˈkɑnʃəs/",
+"example": "He was conscious of everyone staring at him.",
+"form": "conscious",
+"example_ja": "彼はみんなが自分を見つめていることを意識していた。",
+"level": 2,
+"derived": [
+"consciousness 名 意識",
+"unconscious 形 無意識の"
+],
+"dj": [
+"良心的な",
+"慎重な",
+"好奇心の強い"
+],
+"de": [
+"conscientious",
+"cautious",
+"curious"
+]
+},
+{
+"word": "subjective",
+"pos": "形",
+"meaning": "主観的な",
+"ipa": "/səbˈdʒɛktɪv/",
+"example": "Beauty is a subjective idea that differs from person to person.",
+"form": "subjective",
+"example_ja": "美は人によって異なる主観的な概念である。",
+"level": 3,
+"derived": [
+"subject 名 主題、主語",
+"subjectivity 名 主観性"
+],
+"dj": [
+"客観的な",
+"選択的な",
+"主要な"
+],
+"de": [
+"objective",
+"selective",
+"subjunctive"
+]
+},
+{
+"word": "objective",
+"pos": "形",
+"meaning": "客観的な、偏りのない",
+"ipa": "/əbˈdʒɛktɪv/",
+"example": "A good judge must remain objective and listen to both sides.",
+"form": "objective",
+"example_ja": "良い裁判官は客観的でいて、双方の言い分を聞かなければならない。",
+"level": 3,
+"derived": [
+"objective 名 目的",
+"objectively 副 客観的に"
+],
+"dj": [
+"主観的な",
+"集団的な",
+"魅力的な"
+],
+"de": [
+"subjective",
+"effective",
+"objection"
+]
+},
+{
+"word": "consistent",
+"pos": "形",
+"meaning": "一貫した、矛盾しない",
+"ipa": "/kənˈsɪstənt/",
+"example": "Her story was not consistent with what the witness had said.",
+"form": "consistent",
+"example_ja": "彼女の話は目撃者の証言と一致していなかった。",
+"level": 3,
+"derived": [
+"consistency 名 一貫性",
+"inconsistent 形 矛盾した"
+],
+"dj": [
+"持続的な",
+"慎重な",
+"かなりの"
+],
+"de": [
+"persistent",
+"insistent",
+"considerate"
+]
+},
+{
+"word": "ambiguous",
+"pos": "形",
+"meaning": "あいまいな、多義的な",
+"ipa": "/æmˈbɪgjuəs/",
+"example": "The instructions were ambiguous, so many students got confused.",
+"form": "ambiguous",
+"example_ja": "指示があいまいだったので、多くの生徒が混乱した。",
+"level": 3,
+"derived": [
+"ambiguity 名 あいまいさ"
+],
+"dj": [
+"野心的な",
+"連続した",
+"明白な"
+],
+"de": [
+"ambitious",
+"continuous",
+"conspicuous"
+]
+},
+{
+"word": "vague",
+"pos": "形",
+"meaning": "漠然とした、あいまいな",
+"ipa": "/veɪg/",
+"example": "He gave a vague answer and avoided the main question.",
+"form": "vague",
+"example_ja": "彼は漠然とした答えをして、核心の質問を避けた。",
+"level": 3,
+"derived": [
+"vaguely 副 漠然と",
+"vagueness 名 あいまいさ"
+],
+"dj": [
+"空虚な",
+"無作法な",
+"退屈な"
+],
+"de": [
+"vogue",
+"vain",
+"vacant"
+]
+},
+{
+"word": "reluctant",
+"pos": "形",
+"meaning": "気が進まない、しぶしぶの",
+"ipa": "/rɪˈlʌktənt/",
+"example": "She was reluctant to share her opinion in front of the class.",
+"form": "reluctant",
+"example_ja": "彼女はクラスの前で意見を言うのに気が進まなかった。",
+"level": 3,
+"derived": [
+"reluctance 名 気が進まないこと",
+"reluctantly 副 しぶしぶ"
+],
+"dj": [
+"熱心な",
+"抵抗力のある",
+"信頼できる"
+],
+"de": [
+"reliant",
+"reticent",
+"relevant"
+]
+},
+{
+"word": "skeptical",
+"pos": "形",
+"meaning": "懐疑的な、疑い深い",
+"ipa": "/ˈskɛptɪkəl/",
+"example": "Many scientists remain skeptical about the results of that study.",
+"form": "skeptical",
+"example_ja": "多くの科学者はその研究結果に対して懐疑的なままだ。",
+"level": 3,
+"derived": [
+"skepticism 名 懐疑",
+"skeptic 名 懐疑論者"
+],
+"dj": [
+"批判的な",
+"熱心な",
+"実用的な"
+],
+"de": [
+"sceptical",
+"practical",
+"typical"
+]
+},
+{
+"word": "assertion",
+"pos": "名",
+"meaning": "主張、断言",
+"ipa": "/əˈsɝʃən/",
+"example": "His assertion that the earth is flat surprised everyone in the room.",
+"form": "assertion",
+"example_ja": "地球は平らだという彼の主張は、部屋の全員を驚かせた。",
+"level": 3,
+"derived": [
+"assert 動 〜を主張する",
+"assertive 形 自己主張の強い"
+],
+"dj": [
+"査定",
+"挿入",
+"過剰"
+],
+"de": [
+"insertion",
+"assessment",
+"desertion"
+]
+},
+{
+"word": "hypothesis",
+"pos": "名",
+"meaning": "仮説、仮定",
+"ipa": "/haɪˈpɑθəsɪs/",
+"example": "The scientist tested her hypothesis with a series of experiments.",
+"form": "hypothesis",
+"example_ja": "その科学者は一連の実験で自分の仮説を検証した。",
+"level": 3,
+"derived": [
+"hypothetical 形 仮定の",
+"hypothesize 動 仮説を立てる"
+],
+"dj": [
+"結論",
+"論文",
+"理論の否定"
+],
+"de": [
+"thesis",
+"synthesis",
+"hypocrisy"
+]
+},
+{
+"word": "inference",
+"pos": "名",
+"meaning": "推論、推測",
+"ipa": "/ˈɪnfərəns/",
+"example": "The reader must make an inference about the character's feelings.",
+"form": "inference",
+"example_ja": "読者は登場人物の気持ちについて推論をしなければならない。",
+"level": 3,
+"derived": [
+"infer 動 〜を推論する",
+"inferential 形 推論の"
+],
+"dj": [
+"干渉",
+"影響力",
+"会議"
+],
+"de": [
+"interference",
+"influence",
+"conference"
+]
+},
+{
+"word": "verdict",
+"pos": "名",
+"meaning": "（陪審の）評決、判断",
+"ipa": "/ˈvɝdɪkt/",
+"example": "The jury reached a verdict after only two hours of discussion.",
+"form": "verdict",
+"example_ja": "陪審員はわずか2時間の議論で評決に達した。",
+"level": 3,
+"derived": [
+"verdict 名 評決"
+],
+"dj": [
+"決まり文句",
+"規則",
+"罰金"
+],
+"de": [
+"predict",
+"vertigo",
+"verbatim"
+]
+},
+{
+"word": "consensus",
+"pos": "名",
+"meaning": "総意、合意",
+"ipa": "/kənˈsɛnsəs/",
+"example": "There is a growing consensus that the school day should start later.",
+"form": "consensus",
+"example_ja": "授業開始をもっと遅くすべきだという合意が広がりつつある。",
+"level": 3,
+"derived": [
+"consensual 形 合意の"
+],
+"dj": [
+"国勢調査",
+"感覚",
+"同意の欠如"
+],
+"de": [
+"census",
+"consent",
+"sentiment"
+]
+},
+{
+"word": "dilemma",
+"pos": "名",
+"meaning": "板挟み、ジレンマ",
+"ipa": "/dɪˈlɛmə/",
+"example": "She faced a dilemma between her career and her family.",
+"form": "dilemma",
+"example_ja": "彼女は仕事と家族の間で板挟みになった。",
+"level": 3,
+"derived": [
+"dilemma 名 ジレンマ"
+],
+"dj": [
+"方言",
+"幻想",
+"危機"
+],
+"de": [
+"dialect",
+"emblem",
+"lemma"
+]
+},
+{
+"word": "conviction",
+"pos": "名",
+"meaning": "確信、有罪判決",
+"ipa": "/kənˈvɪkʃən/",
+"example": "He spoke with deep conviction about the need for change.",
+"form": "conviction",
+"example_ja": "彼は変革の必要性について深い確信を持って語った。",
+"level": 3,
+"derived": [
+"convict 動 〜を有罪とする",
+"convince 動 〜を納得させる"
+],
+"dj": [
+"慣習",
+"接続",
+"矛盾"
+],
+"de": [
+"convention",
+"connection",
+"contradiction"
+]
+}
+]

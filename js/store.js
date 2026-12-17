@@ -1,0 +1,97 @@
+// 学習記録の保存。キーはすべて "qlw." で始める（Q Loop English の "toeic." とは別領域）。
+const PREFIX = 'qlw.';
+const isRec = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+
+export function load(key, fallback) {
+  try {
+    const raw = localStorage.getItem(PREFIX + key);
+    if (raw === null) return fallback;
+    const v = JSON.parse(raw);
+    if (Array.isArray(fallback)) return Array.isArray(v) ? v : fallback;
+    if (isRec(fallback)) return isRec(v) ? v : fallback;
+    return v === null ? fallback : v;
+  } catch { return fallback; }
+}
+export function save(key, value) {
+  try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); return true; } catch { return false; }
+}
+
+// 単語の状態: 未学習(キーなし) / 学習中 'l' / チェック 'c' / 覚えた 'k'
+export const STATE = { none: '', learning: 'l', check: 'c', known: 'k' };
+export const STATE_LABEL = { '': '未学習', l: '学習中', c: 'チェック', k: '覚えた' };
+
+let stateCache = null;
+export const states = () => (stateCache ??= load('state', {}));
+export const stateOf = id => states()[id] || '';
+export function setState(id, s) {
+  const st = states();
+  if (s) st[id] = s; else delete st[id];
+  save('state', st);
+}
+// 学習中は「上書きしない」セット（覚えた/チェックを降格させない）
+export function touchLearning(id) { if (!stateOf(id)) setState(id, 'l'); }
+
+let seenCache = null;
+export const seenMap = () => (seenCache ??= load('seen', {}));
+export function bumpSeen(ids) {
+  const m = seenMap();
+  ids.forEach(id => { m[id] = (m[id] || 0) + 1; });
+  save('seen', m);
+}
+
+const DEFAULTS = { autoPlay: true, rate: 0.9, shuffle: true, chunk: 10, timer: false, theme: 'auto' };
+export const getSettings = () => ({ ...DEFAULTS, ...load('settings', {}) });
+export function setSettings(patch) { save('settings', { ...getSettings(), ...patch }); }
+
+// 日別ログ { 'YYYY-MM-DD': { q: 出題数, ok: 正解数, w: 学習した語数 } }
+export const today = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
+export const getLog = () => load('log', {});
+export function addLog(q, ok, words) {
+  const log = getLog();
+  const t = log[today()] || { q: 0, ok: 0, w: 0 };
+  t.q += q; t.ok += ok; t.w += words;
+  log[today()] = t;
+  save('log', log);
+}
+export function streak() {
+  const log = getLog();
+  let n = 0;
+  const d = new Date();
+  if (!log[today()]) d.setDate(d.getDate() - 1);
+  for (;;) {
+    const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if (!log[k]) break;
+    n++; d.setDate(d.getDate() - 1);
+  }
+  return n;
+}
+
+// 途中再開用セッション
+export const getSession = () => load('session', null);
+export const saveSession = s => save('session', s);
+export const clearSession = () => { try { localStorage.removeItem(PREFIX + 'session'); } catch {} };
+
+// バックアップ
+export function exportAll() {
+  const data = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k.startsWith(PREFIX)) data[k.slice(PREFIX.length)] = JSON.parse(localStorage.getItem(k));
+  }
+  return JSON.stringify({ app: 'qloop-words', version: 1, exportedAt: new Date().toISOString(), data }, null, 1);
+}
+export function importAll(text) {
+  const o = JSON.parse(text);
+  if (!o || o.app !== 'qloop-words' || !isRec(o.data)) throw new Error('Q Loop Words のバックアップではありません');
+  // 先に検証してから書き込む
+  for (const [k, v] of Object.entries(o.data)) if (!/^[\w.]+$/.test(k) || v === undefined) throw new Error('形式が正しくありません');
+  Object.entries(o.data).forEach(([k, v]) => save(k, v));
+  stateCache = seenCache = null;
+}
+export function resetAll() {
+  Object.keys(localStorage).filter(k => k.startsWith(PREFIX)).forEach(k => localStorage.removeItem(k));
+  stateCache = seenCache = null;
+}
