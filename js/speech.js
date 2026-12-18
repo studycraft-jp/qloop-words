@@ -32,16 +32,29 @@ export function speak(text, lang = 'en-US', opts = {}) {
     } catch { resolve(); }
   });
 }
-export function speakWord(w) {
+export function speakWord(w, speed = 1) {
   // 固定MP3（audio/words/<単語>.mp3）を優先し、無ければ音声合成
   return new Promise(resolve => {
     stop();
     const a = new Audio('audio/words/' + encodeURIComponent(w.toLowerCase()) + '.mp3');
     curAudio = a;
-    a.playbackRate = getSettings().rate / 0.9;
+    a.playbackRate = getSettings().rate / 0.9 * speed;
     a.onended = () => resolve();
     a.onerror = () => { speak(w, 'en-US').then(resolve); };
     a.play().catch(() => { speak(w, 'en-US').then(resolve); });
   });
 }
 export const speakAuto = w => { if (getSettings().autoPlay) speakWord(w); };
+
+export function speakMeaning(w, speed = 1) {
+  // VOICEVOX固定MP3（audio/meanings/<単語ID>.mp3）を優先し、無ければ音声合成
+  return new Promise(resolve => {
+    stop();
+    const a = new Audio('audio/meanings/' + encodeURIComponent(w.id) + '.mp3');
+    curAudio = a;
+    a.playbackRate = speed;
+    a.onended = () => resolve();
+    a.onerror = () => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); };
+    a.play().catch(() => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); });
+  });
+}
