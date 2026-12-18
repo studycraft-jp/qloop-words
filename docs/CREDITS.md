@@ -8,5 +8,13 @@
 - 単語を追加したら上のスクリプトを再実行すれば差分だけ生成される。MP3が無い単語はブラウザの音声合成にフォールバック。
 - ライセンス注記（Q Loop English の `docs/CREDITS.md` と同じ状況）: Piper本体はGPL-3.0-or-later表記（piper-tts 1.9.2）。lessacモデルの学習データは Lessac Blizzard 2013（研究用データの個別契約）。生成MP3の再配布条件は未確認。公開・商用化の前に要確認。
 
+## 日本語の意味の読み上げ（audio/meanings/）
+- 全6,000語の意味を VOICEVOX で事前生成した固定MP3。`audio/meanings/<単語ID>.mp3`（聞き流し用）。Q Loop English（`~/toeic` の `generate_vocab_ja_voicevox.py`）と同じ話者・設定。
+- 話者: **VOICEVOX:No.7**（ノーマル、speaker 29）。クレジット表記「VOICEVOX:No.7」は `terms.html` に掲載。
+- 生成: VOICEVOX を起動（http://127.0.0.1:50021）して `python scripts/generate_meaning_mp3.py`（未生成分のみ。`--force` で作り直し。`i/n` を付けると分割並列実行）。エンジンが遅く約0.5件/秒（全件で数時間）。
+- 読み上げ文: `meaning` から「〜」を除き、`/`・`;` を「、」に置換。変換は ffmpeg で 48kbps / 24000Hz / モノラル、末尾に0.05秒の無音。
+- MP3が無い語はブラウザの音声合成にフォールバック。
+- ライセンス: 表記は個人の非商用利用についての指定に合わせた。商用利用はNo.7の条件を要確認。[VOICEVOX音声モデル規約](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt)・[No.7公式](https://voiceseven.com/)・[VOICEVOXソフトウェア利用規約](https://voicevox.hiroshiba.jp/term/)
+
 ## 例文音声
 未生成（容量が大きいため見送り）。
