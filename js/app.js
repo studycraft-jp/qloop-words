@@ -330,7 +330,7 @@ function renderListen() {
     const my = ++token;
     while (playing && my === token) {
       const w = BY[order[i]]; upd(); S.touchLearning(w.id);
-      await speak(w.word, 'en-US'); if (my !== token) return; await sleep(500);
+      await speakWord(w.word); if (my !== token) return; await sleep(500);
       await speak(w.meaning.replace(/[〜～（）()]/g, ''), 'ja-JP'); if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
       i = (i + 1) % order.length;
