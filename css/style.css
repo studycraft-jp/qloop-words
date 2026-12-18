@@ -34,7 +34,8 @@ a{color:var(--navy)}
 .hint{font-size:13px;color:var(--ink-soft);font-weight:700}
 .pagehead{display:flex;align-items:center;gap:8px;margin:14px 0 6px}
 .pagehead h1{font-size:24px;font-weight:800;flex:1}
-.back{border:0;background:none;color:var(--navy);font-size:15px;padding:6px 8px 6px 0;min-height:44px}
+.back{border:1px solid var(--line);background:var(--card);color:var(--navy);font-size:20px;width:44px;height:44px;min-height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;padding:0;flex:none}
+.drill-top .back{background:var(--paper-2,#f0ebe1);border-color:transparent;color:var(--ink)}
 .sec{font-size:13px;letter-spacing:.1em;color:var(--ink-soft);margin:26px 0 10px}
 .stack{display:grid;gap:10px}
 .summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
