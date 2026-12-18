@@ -1,5 +1,5 @@
 import * as S from './store.js';
-import { speak, speakWord, speakAuto, stop, canSpeak } from './speech.js';
+import { speak, speakWord, speakMeaning, speakAuto, stop, canSpeak } from './speech.js';
 
 const main = document.getElementById('main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -43,9 +43,9 @@ function go(v, p = {}) {
   if (cleanup) { cleanup(); cleanup = null; }
   view = { v, ...p };
   document.body.classList.toggle('drilling', v === 'drill');
-  const tab = { home: 'home', result: 'home', blocks: 'blocks', block: 'blocks', check: 'home', list: 'list', settings: 'settings' }[v];
+  const tab = { home: 'home', result: 'home', blocks: 'blocks', block: 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
-  ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult }[v])();
+  ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
   window.scrollTo(0, 0);
 }
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => go(b.dataset.tab)));
@@ -58,8 +58,8 @@ const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
 const blockTitle = n => `ブロック ${n + 1}`;
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
-const scopeLabel = sc => (sc.type === 'check' ? 'チェックだけ復習' : blockTitle(sc.n));
-const scopeIds = sc => (sc.type === 'check' ? checkIds() : blockIds(sc.n));
+const scopeLabel = sc => sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全単語' : blockTitle(sc.n);
+const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
 const bar = (pct, cls = '') => `<div class="bar ${cls}" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>`;
 
 function pickChunk(sc, mode) {
@@ -68,7 +68,7 @@ function pickChunk(sc, mode) {
   if (sc.type === 'block') { const rest = ids.filter(id => S.stateOf(id) !== 'k'); ids = rest.length ? rest : []; }
   const seen = S.seenMap();
   ids = ids.map((id, i) => [id, i]).sort((a, b) => (seen[a[0]] || 0) - (seen[b[0]] || 0) || a[1] - b[1]).map(x => x[0]);
-  const n = mode === 'listen' ? 50 : set.chunk;
+  const n = mode === 'listen' ? ids.length : set.chunk;
   ids = ids.slice(0, n);
   return set.shuffle && mode !== 'listen' ? shuffle(ids) : ids;
 }
@@ -86,11 +86,26 @@ function renderHome() {
     <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
   if (SESS) h += `<button class="cta primary" data-act="resume"><b>続きから再開</b><span>${esc(SESS.label)}・${modeName(SESS.mode)}（${SESS.idx}/${SESS.queue.length}）</span><i>▶</i></button>`;
   if (next >= 0) h += `<button class="cta${SESS ? '' : ' primary'}" data-act="block" data-n="${next}"><b>${blockTitle(next)}を学習</b><span>未振り分け ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
-  h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button></div>`;
+  h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語→日本語。ブロック・チェック・難易度で選べる</span><i>♪</i></button></div>`;
   h += `<h2 class="sec">使い方</h2><div class="card hint" style="line-height:1.8">単語は<b>100語ずつのブロック</b>。どのモードでも、単語が出たら音が流れます。できた単語は<b>覚えた</b>、あやしい単語は<b>チェック</b>に振り分けて、チェックだけ繰り返し復習できます。</div>`;
   main.innerHTML = h;
 }
 const modeName = m => MODES.find(x => x.k === m)?.name || m;
+
+
+function renderListenHome() {
+  const c = counts(allIds());
+  const lvCount = lv => WORDS.filter(w => w.level === lv).length;
+  main.innerHTML = `<div class="pagehead"><button class="back" data-act="home" aria-label="戻る">←</button><h1>聞き流し</h1></div>
+  <p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
+  <div class="stack" style="margin-top:10px">
+  <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語</span><i>›</i></button>
+  <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語</span><i>⚑</i></button>
+  ${[1,2,3].map(lv => `<button class="cta" data-act="listenlevel" data-lv="${lv}"><b>難易度：${LV[lv]}</b><span>${lvCount(lv)}語</span><i>›</i></button>`).join('')}
+  </div><h2 class="sec">ブロックごと</h2><div class="stack">
+  ${BLOCKS.map((b,i) => `<button class="blk" data-act="listenblock" data-n="${i}"><div class="t"><b>${blockTitle(i)} <span class="tag">${LV[blockLevel(i)]}</span></b></div><span class="hint">No.${blockRange(i)}</span></button>`).join('')}
+  </div>`;
+}
 
 /* ---------- ブロック一覧・モード選択 ---------- */
 function renderBlocks() {
@@ -319,12 +334,13 @@ function renderFlash() {
 /* ---------- 聞き流し ---------- */
 function renderListen() {
   const { sc, ids } = view.listen;
-  let order = [...ids], i = 0, playing = false, token = 0, gap = 3;
+  let order = [...ids], i = 0, playing = false, token = 0, gap = 2, speed = 1;
   const draw = () => {
     main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten" aria-label="戻る">←</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
     <div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div></div>
     <div class="btnrow"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay">${playing ? '⏸ 一時停止' : '▶ 再生'}</button><button class="btn" data-act="lnext">次へ ⏭</button></div>
     <div class="set"><span>間隔</span><div class="seg">${[2, 3, 4].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
+    <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
     <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div>`;
   };
   const upd = () => { const lw = document.getElementById('lw'); if (!lw) return; lw.textContent = BY[order[i]].word; document.getElementById('lm').textContent = BY[order[i]].meaning; main.querySelector('.q .hint').textContent = `${i + 1} / ${order.length}`; };
@@ -333,8 +349,8 @@ function renderListen() {
     const my = ++token;
     while (playing && my === token) {
       const w = BY[order[i]]; upd(); S.touchLearning(w.id);
-      await speakWord(w.word); if (my !== token) return; await sleep(500);
-      await speak(w.meaning.replace(/[〜～（）()]/g, ''), 'ja-JP'); if (my !== token) return;
+      await speakWord(w.word, speed); if (my !== token) return; await sleep(500);
+      await speakMeaning(w, speed); if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
       i = (i + 1) % order.length;
     }
@@ -344,8 +360,9 @@ function renderListen() {
     lnext: () => { token++; stop(); i = (i + 1) % order.length; if (playing) loop(); upd(); },
     lprev: () => { token++; stop(); i = (i - 1 + order.length) % order.length; if (playing) loop(); upd(); },
     lgap: el => { gap = +el.dataset.g; draw(); },
+    lspeed: el => { speed = +el.dataset.g; draw(); },
     lord: el => { order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; i = 0; token++; stop(); if (playing) loop(); draw(); },
-    stoplisten: () => go(sc.type === 'check' ? 'check' : 'block', { n: sc.n }),
+    stoplisten: () => go(sc.type === 'block' ? 'block' : 'home', { n: sc.n }),
   };
   view.L = L;
   cleanup = () => { token++; playing = false; view.L = null; };
@@ -409,6 +426,11 @@ const ACT = {
   block: el => go('block', { n: +el.dataset.n }),
   blocklv: el => { blockLv = +el.dataset.lv; renderBlocks(); },
   check: () => go('check'),
+  listenhome: () => go('listenhome'),
+  listenall: () => startSession({ type: 'all' }, 'listen'),
+  listencheck: () => startSession({ type: 'check' }, 'listen'),
+  listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv }, 'listen'),
+  listenblock: el => startSession({ type: 'block', n: +el.dataset.n }, 'listen'),
   listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; go('list'); },
   resume: () => go('drill'),
   start: el => { if (SESS && !confirm('途中のセッションがあります。破棄して新しく始めますか？')) return; startSession(sc0(), el.dataset.mode); },
