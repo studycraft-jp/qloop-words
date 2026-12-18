@@ -1,0 +1,2492 @@
+[
+ {
+  "word": "adversity",
+  "pos": "名",
+  "meaning": "逆境、不幸",
+  "ipa": "/ædˈvɜːrsəti/",
+  "example": "She showed great courage in the face of adversity throughout her life.",
+  "form": "adversity",
+  "example_ja": "彼女は生涯を通じて、逆境に直面しても大きな勇気を示した。",
+  "level": 3,
+  "derived": [
+   "adverse 形 不利な"
+  ],
+  "dj": [
+   "繁栄、幸運",
+   "好機、機会",
+   "忍耐、辛抱"
+  ],
+  "de": [
+   "diversity",
+   "university",
+   "advantage"
+  ]
+ },
+ {
+  "word": "affinity",
+  "pos": "名",
+  "meaning": "親近感、類似性",
+  "ipa": "/əˈfɪnəti/",
+  "example": "Many people feel a strong affinity with the natural world.",
+  "form": "affinity",
+  "example_ja": "多くの人は自然界に強い親近感を覚える。",
+  "level": 3,
+  "derived": [
+   "affiliate 動 提携する"
+  ],
+  "dj": [
+   "嫌悪、反感",
+   "権威、権力",
+   "差異、相違"
+  ],
+  "de": [
+   "infinity",
+   "affection",
+   "affluence"
+  ]
+ },
+ {
+  "word": "allegiance",
+  "pos": "名",
+  "meaning": "忠誠、忠実",
+  "ipa": "/əˈliːdʒəns/",
+  "example": "The soldiers swore allegiance to the new king.",
+  "form": "allegiance",
+  "example_ja": "兵士たちは新しい王に忠誠を誓った。",
+  "level": 3,
+  "derived": [
+   "allegiant 形 忠実な"
+  ],
+  "dj": [
+   "同盟、連合",
+   "反逆、裏切り",
+   "言及、引用"
+  ],
+  "de": [
+   "alliance",
+   "allergy",
+   "alleviation"
+  ]
+ },
+ {
+  "word": "altruism",
+  "pos": "名",
+  "meaning": "利他主義、愛他心",
+  "ipa": "/ˈæltruɪzəm/",
+  "example": "Acts of altruism can make a community stronger.",
+  "form": "altruism",
+  "example_ja": "利他的な行為は地域社会をより強くすることがある。",
+  "level": 3,
+  "derived": [
+   "altruistic 形 利他的な"
+  ],
+  "dj": [
+   "利己主義、自己中心",
+   "楽観主義、前向きさ",
+   "禁欲主義、節制"
+  ],
+  "de": [
+   "optimism",
+   "egoism",
+   "alcoholism"
+  ]
+ },
+ {
+  "word": "anecdote",
+  "pos": "名",
+  "meaning": "逸話、エピソード",
+  "ipa": "/ˈænɪkdoʊt/",
+  "example": "The teacher told an amusing anecdote about her school days.",
+  "form": "anecdote",
+  "example_ja": "先生は学生時代についてのおもしろい逸話を話した。",
+  "level": 3,
+  "derived": [
+   "anecdotal 形 逸話的な"
+  ],
+  "dj": [
+   "解毒剤、対抗手段",
+   "格言、ことわざ",
+   "記録、年代記"
+  ],
+  "de": [
+   "antidote",
+   "epidemic",
+   "epitaph"
+  ]
+ },
+ {
+  "word": "anomaly",
+  "pos": "名",
+  "meaning": "異常、例外",
+  "ipa": "/əˈnɑːməli/",
+  "example": "The scientists could not explain the strange anomaly in the data.",
+  "form": "anomaly",
+  "example_ja": "科学者たちはデータの奇妙な異常を説明できなかった。",
+  "level": 3,
+  "derived": [
+   "anomalous 形 異常な"
+  ],
+  "dj": [
+   "規則、法則",
+   "平均、標準",
+   "一致、調和"
+  ],
+  "de": [
+   "economy",
+   "anonymity",
+   "analogy"
+  ]
+ },
+ {
+  "word": "apathy",
+  "pos": "名",
+  "meaning": "無関心、無気力",
+  "ipa": "/ˈæpəθi/",
+  "example": "Voter apathy is a serious problem in many countries.",
+  "form": "apathy",
+  "example_ja": "有権者の無関心は多くの国で深刻な問題である。",
+  "level": 3,
+  "derived": [
+   "apathetic 形 無関心な"
+  ],
+  "dj": [
+   "熱意、熱中",
+   "同情、共感",
+   "敵意、反感"
+  ],
+  "de": [
+   "empathy",
+   "sympathy",
+   "antipathy"
+  ]
+ },
+ {
+  "word": "arrogance",
+  "pos": "名",
+  "meaning": "傲慢、尊大",
+  "ipa": "/ˈærəɡəns/",
+  "example": "His arrogance made it hard for others to work with him.",
+  "form": "arrogance",
+  "example_ja": "彼の傲慢さのせいで、他の人は彼と一緒に働きにくかった。",
+  "level": 3,
+  "derived": [
+   "arrogant 形 傲慢な"
+  ],
+  "dj": [
+   "謙虚、控えめ",
+   "自信、確信",
+   "無知、無学"
+  ],
+  "de": [
+   "elegance",
+   "ignorance",
+   "arrangement"
+  ]
+ },
+ {
+  "word": "aspiration",
+  "pos": "名",
+  "meaning": "熱望、大志",
+  "ipa": "/ˌæspəˈreɪʃn/",
+  "example": "Her aspiration was to become a doctor and help people in need.",
+  "form": "aspiration",
+  "example_ja": "彼女の大志は医者になって困っている人を助けることだった。",
+  "level": 3,
+  "derived": [
+   "aspire 動 熱望する"
+  ],
+  "dj": [
+   "息、呼吸",
+   "絶望、落胆",
+   "失望、挫折"
+  ],
+  "de": [
+   "inspiration",
+   "expiration",
+   "perspiration"
+  ]
+ },
+ {
+  "word": "authenticity",
+  "pos": "名",
+  "meaning": "真正性、本物であること",
+  "ipa": "/ˌɔːθenˈtɪsəti/",
+  "example": "Experts tested the authenticity of the ancient painting.",
+  "form": "authenticity",
+  "example_ja": "専門家たちはその古代の絵画の真正性を調べた。",
+  "level": 3,
+  "derived": [
+   "authentic 形 本物の"
+  ],
+  "dj": [
+   "権威、権力",
+   "独創性、創意",
+   "人気、評判"
+  ],
+  "de": [
+   "authority",
+   "authorization",
+   "electricity"
+  ]
+ },
+ {
+  "word": "backlash",
+  "pos": "名",
+  "meaning": "反発、反動",
+  "ipa": "/ˈbæklæʃ/",
+  "example": "The new tax caused a strong public backlash.",
+  "form": "backlash",
+  "example_ja": "その新税は国民の強い反発を招いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "歓迎、支持",
+   "予算、財源",
+   "背景、経歴"
+  ],
+  "de": [
+   "background",
+   "feedback",
+   "setback"
+  ]
+ },
+ {
+  "word": "benevolence",
+  "pos": "名",
+  "meaning": "慈悲心、善意",
+  "ipa": "/bəˈnevələns/",
+  "example": "The old man is famous for his benevolence toward the poor.",
+  "form": "benevolence",
+  "example_ja": "その老人は貧しい人々への慈悲心で有名だ。",
+  "level": 3,
+  "derived": [
+   "benevolent 形 慈悲深い"
+  ],
+  "dj": [
+   "悪意、敵意",
+   "正義、公正",
+   "偏見、先入観"
+  ],
+  "de": [
+   "violence",
+   "prevalence",
+   "benefit"
+  ]
+ },
+ {
+  "word": "candor",
+  "pos": "名",
+  "meaning": "率直さ、誠実",
+  "ipa": "/ˈkændər/",
+  "example": "I appreciate your candor about the problems in our plan.",
+  "form": "candor",
+  "example_ja": "私たちの計画の問題点についてのあなたの率直さに感謝します。",
+  "level": 3,
+  "derived": [
+   "candid 形 率直な"
+  ],
+  "dj": [
+   "魅力、人気",
+   "候補、志望",
+   "礼儀、丁重"
+  ],
+  "de": [
+   "candle",
+   "candidate",
+   "canopy"
+  ]
+ },
+ {
+  "word": "catastrophe",
+  "pos": "名",
+  "meaning": "大災害、破滅",
+  "ipa": "/kəˈtæstrəfi/",
+  "example": "The flood turned into a terrible catastrophe for the town.",
+  "form": "catastrophe",
+  "example_ja": "その洪水は町にとって恐ろしい大災害となった。",
+  "level": 3,
+  "derived": [
+   "catastrophic 形 壊滅的な"
+  ],
+  "dj": [
+   "大惨事の予兆、警告",
+   "回復、復興",
+   "好機、幸運"
+  ],
+  "de": [
+   "apostrophe",
+   "category",
+   "castle"
+  ]
+ },
+ {
+  "word": "chaos",
+  "pos": "名",
+  "meaning": "混乱、無秩序",
+  "ipa": "/ˈkeɪɑːs/",
+  "example": "The sudden storm caused chaos at the airport.",
+  "form": "chaos",
+  "example_ja": "突然の嵐は空港に混乱を引き起こした。",
+  "level": 3,
+  "derived": [
+   "chaotic 形 混沌とした"
+  ],
+  "dj": [
+   "秩序、整頓",
+   "静寂、平穏",
+   "計画、段取り"
+  ],
+  "de": [
+   "cause",
+   "chorus",
+   "cosmos"
+  ]
+ },
+ {
+  "word": "clarity",
+  "pos": "名",
+  "meaning": "明快さ、明確さ",
+  "ipa": "/ˈklærəti/",
+  "example": "The speaker explained the idea with great clarity.",
+  "form": "clarity",
+  "example_ja": "話し手はその考えを非常に明快に説明した。",
+  "level": 3,
+  "derived": [
+   "clarify 動 明確にする"
+  ],
+  "dj": [
+   "複雑さ、難解さ",
+   "権威、威厳",
+   "寛大さ、気前よさ"
+  ],
+  "de": [
+   "charity",
+   "clarinet",
+   "rarity"
+  ]
+ },
+ {
+  "word": "compassion",
+  "pos": "名",
+  "meaning": "思いやり、同情",
+  "ipa": "/kəmˈpæʃn/",
+  "example": "The nurse treated every patient with kindness and compassion.",
+  "form": "compassion",
+  "example_ja": "その看護師はすべての患者に優しさと思いやりをもって接した。",
+  "level": 3,
+  "derived": [
+   "compassionate 形 思いやりのある"
+  ],
+  "dj": [
+   "情熱、熱情",
+   "競争、対抗",
+   "妥協、譲歩"
+  ],
+  "de": [
+   "companion",
+   "compensation",
+   "passion"
+  ]
+ },
+ {
+  "word": "complacency",
+  "pos": "名",
+  "meaning": "自己満足、現状への安住",
+  "ipa": "/kəmˈpleɪsnsi/",
+  "example": "Complacency after early success can lead to failure.",
+  "form": "Complacency",
+  "example_ja": "早い成功のあとの自己満足は失敗につながりうる。",
+  "level": 3,
+  "derived": [
+   "complacent 形 自己満足の"
+  ],
+  "dj": [
+   "不満、苦情",
+   "遵守、服従",
+   "複雑さ、難解さ"
+  ],
+  "de": [
+   "complaint",
+   "compliance",
+   "complexity"
+  ]
+ },
+ {
+  "word": "conformity",
+  "pos": "名",
+  "meaning": "画一性、順応",
+  "ipa": "/kənˈfɔːrməti/",
+  "example": "Strong pressure for conformity exists in many schools.",
+  "form": "conformity",
+  "example_ja": "多くの学校には画一性を求める強い圧力がある。",
+  "level": 3,
+  "derived": [
+   "conform 動 従う"
+  ],
+  "dj": [
+   "変形、変容",
+   "自由、自主性",
+   "確認、承認"
+  ],
+  "de": [
+   "conformation",
+   "uniformity",
+   "confirmation"
+  ]
+ },
+ {
+  "word": "connotation",
+  "pos": "名",
+  "meaning": "含意、言外の意味",
+  "ipa": "/ˌkɑːnəˈteɪʃn/",
+  "example": "The word has a negative connotation in some cultures.",
+  "form": "connotation",
+  "example_ja": "その語は文化によっては否定的な含意を持つ。",
+  "level": 3,
+  "derived": [
+   "connote 動 暗示する"
+  ],
+  "dj": [
+   "字義通りの意味",
+   "注釈、解説",
+   "発音、抑揚"
+  ],
+  "de": [
+   "denotation",
+   "connection",
+   "annotation"
+  ]
+ },
+ {
+  "word": "contempt",
+  "pos": "名",
+  "meaning": "軽蔑、侮辱",
+  "ipa": "/kənˈtempt/",
+  "example": "He looked at the cheater with open contempt.",
+  "form": "contempt",
+  "example_ja": "彼はいかさま師をあからさまな軽蔑のまなざしで見た。",
+  "level": 3,
+  "derived": [
+   "contemptuous 形 軽蔑的な"
+  ],
+  "dj": [
+   "尊敬、敬意",
+   "興味、関心",
+   "容認、寛容"
+  ],
+  "de": [
+   "content",
+   "attempt",
+   "contest"
+  ]
+ },
+ {
+  "word": "conscience",
+  "pos": "名",
+  "meaning": "良心、道徳心",
+  "ipa": "/ˈkɑːnʃəns/",
+  "example": "His conscience told him to return the lost wallet.",
+  "form": "conscience",
+  "example_ja": "良心が彼に落とした財布を返すよう告げた。",
+  "level": 3,
+  "derived": [
+   "conscientious 形 良心的な"
+  ],
+  "dj": [
+   "意識、自覚",
+   "確信、信念",
+   "同意、承諾"
+  ],
+  "de": [
+   "consciousness",
+   "conscious",
+   "conference"
+  ]
+ },
+ {
+  "word": "courtesy",
+  "pos": "名",
+  "meaning": "礼儀、丁重さ",
+  "ipa": "/ˈkɜːrtəsi/",
+  "example": "It is a simple courtesy to say thank you.",
+  "form": "courtesy",
+  "example_ja": "ありがとうと言うのは単純な礼儀だ。",
+  "level": 3,
+  "derived": [
+   "courteous 形 礼儀正しい"
+  ],
+  "dj": [
+   "無礼、失礼",
+   "宮廷、法廷",
+   "恩恵、特典"
+  ],
+  "de": [
+   "curiosity",
+   "courtship",
+   "courage"
+  ]
+ },
+ {
+  "word": "creed",
+  "pos": "名",
+  "meaning": "信条、教義",
+  "ipa": "/kriːd/",
+  "example": "People of every creed live together in this city.",
+  "form": "creed",
+  "example_ja": "この都市ではあらゆる信条の人々が共に暮らしている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "信用、評判",
+   "欲望、強欲",
+   "犯罪、非行"
+  ],
+  "de": [
+   "credit",
+   "greed",
+   "crime"
+  ]
+ },
+ {
+  "word": "crisis",
+  "pos": "名",
+  "meaning": "危機、重大局面",
+  "ipa": "/ˈkraɪsɪs/",
+  "example": "The country faced a severe economic crisis.",
+  "form": "crisis",
+  "example_ja": "その国は深刻な経済危機に直面した。",
+  "level": 3,
+  "derived": [
+   "critical 形 重大な"
+  ],
+  "dj": [
+   "批評、評論",
+   "好機、機会",
+   "基準、尺度"
+  ],
+  "de": [
+   "crises",
+   "criteria",
+   "crisp"
+  ]
+ },
+ {
+  "word": "criticism",
+  "pos": "名",
+  "meaning": "批評、非難",
+  "ipa": "/ˈkrɪtɪsɪzəm/",
+  "example": "The film received harsh criticism from many reviewers.",
+  "form": "criticism",
+  "example_ja": "その映画は多くの批評家から厳しい批判を受けた。",
+  "level": 3,
+  "derived": [
+   "critic 名 批評家"
+  ],
+  "dj": [
+   "称賛、賛辞",
+   "提案、助言",
+   "説明、解説"
+  ],
+  "de": [
+   "critic",
+   "skepticism",
+   "cynicism"
+  ]
+ },
+ {
+  "word": "cynicism",
+  "pos": "名",
+  "meaning": "冷笑的態度、皮肉",
+  "ipa": "/ˈsɪnɪsɪzəm/",
+  "example": "Years of political scandals have increased public cynicism.",
+  "form": "cynicism",
+  "example_ja": "長年の政治スキャンダルが国民の冷笑的態度を強めた。",
+  "level": 3,
+  "derived": [
+   "cynical 形 冷笑的な"
+  ],
+  "dj": [
+   "楽観、希望",
+   "誠実、真心",
+   "熱意、情熱"
+  ],
+  "de": [
+   "criticism",
+   "skepticism",
+   "mechanism"
+  ]
+ },
+ {
+  "word": "discourse",
+  "pos": "名",
+  "meaning": "談話、論述",
+  "ipa": "/ˈdɪskɔːrs/",
+  "example": "The book changed the course of public discourse on education.",
+  "form": "discourse",
+  "example_ja": "その本は教育に関する公の議論の流れを変えた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "割引、値引き",
+   "発見、発覚",
+   "不和、対立"
+  ],
+  "de": [
+   "discount",
+   "discovery",
+   "discord"
+  ]
+ },
+ {
+  "word": "disposition",
+  "pos": "名",
+  "meaning": "気質、傾向",
+  "ipa": "/ˌdɪspəˈzɪʃn/",
+  "example": "She has a cheerful disposition and makes friends easily.",
+  "form": "disposition",
+  "example_ja": "彼女は明るい気質で、すぐに友達を作る。",
+  "level": 3,
+  "derived": [
+   "dispose 動 配置する"
+  ],
+  "dj": [
+   "処分、廃棄の命令",
+   "位置、場所",
+   "反対、異論"
+  ],
+  "de": [
+   "composition",
+   "proposition",
+   "opposition"
+  ]
+ },
+ {
+  "word": "dogma",
+  "pos": "名",
+  "meaning": "教義、独断的主張",
+  "ipa": "/ˈdɔːɡmə/",
+  "example": "Scientists should not accept any dogma without evidence.",
+  "form": "dogma",
+  "example_ja": "科学者は証拠なしにいかなる独断的主張も受け入れるべきではない。",
+  "level": 3,
+  "derived": [
+   "dogmatic 形 独断的な"
+  ],
+  "dj": [
+   "仮説、推測",
+   "習慣、風習",
+   "理論、学説"
+  ],
+  "de": [
+   "enigma",
+   "stigma",
+   "dilemma"
+  ]
+ },
+ {
+  "word": "domain",
+  "pos": "名",
+  "meaning": "領域、分野",
+  "ipa": "/doʊˈmeɪn/",
+  "example": "Medicine is no longer the domain of doctors alone.",
+  "form": "domain",
+  "example_ja": "医学はもはや医師だけの領域ではない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "支配、統治",
+   "面積、範囲",
+   "所有物、財産"
+  ],
+  "de": [
+   "domestic",
+   "dominion",
+   "remain"
+  ]
+ },
+ {
+  "word": "drawback",
+  "pos": "名",
+  "meaning": "欠点、不利な点",
+  "ipa": "/ˈdrɔːbæk/",
+  "example": "The main drawback of the plan is its high cost.",
+  "form": "drawback",
+  "example_ja": "その計画の主な欠点は費用の高さだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "利点、長所",
+   "引き出し、収納",
+   "後退、撤退"
+  ],
+  "de": [
+   "setback",
+   "feedback",
+   "withdrawal"
+  ]
+ },
+ {
+  "word": "eloquence",
+  "pos": "名",
+  "meaning": "雄弁、説得力のある話し方",
+  "ipa": "/ˈeləkwəns/",
+  "example": "The lawyer spoke with great eloquence in court.",
+  "form": "eloquence",
+  "example_ja": "その弁護士は法廷で非常に雄弁に語った。",
+  "level": 3,
+  "derived": [
+   "eloquent 形 雄弁な"
+  ],
+  "dj": [
+   "沈黙、無言",
+   "簡潔さ、簡素",
+   "優雅、気品"
+  ],
+  "de": [
+   "elegance",
+   "frequency",
+   "consequence"
+  ]
+ },
+ {
+  "word": "enigma",
+  "pos": "名",
+  "meaning": "謎、不可解な人[物]",
+  "ipa": "/ɪˈnɪɡmə/",
+  "example": "The origin of the ancient symbol remains an enigma.",
+  "form": "enigma",
+  "example_ja": "その古代の記号の起源は今も謎のままだ。",
+  "level": 3,
+  "derived": [
+   "enigmatic 形 謎めいた"
+  ],
+  "dj": [
+   "証拠、根拠",
+   "結論、決着",
+   "技術、技巧"
+  ],
+  "de": [
+   "dogma",
+   "stigma",
+   "engine"
+  ]
+ },
+ {
+  "word": "ethos",
+  "pos": "名",
+  "meaning": "気風、精神",
+  "ipa": "/ˈiːθɑːs/",
+  "example": "The company has an ethos of honesty and teamwork.",
+  "form": "ethos",
+  "example_ja": "その会社には誠実さとチームワークの気風がある。",
+  "level": 3,
+  "derived": [
+   "ethic 名 倫理"
+  ],
+  "dj": [
+   "財産、資産",
+   "宣伝、広告",
+   "出口、脱出"
+  ],
+  "de": [
+   "ethics",
+   "epoch",
+   "echo"
+  ]
+ },
+ {
+  "word": "exaggeration",
+  "pos": "名",
+  "meaning": "誇張、大げさな表現",
+  "ipa": "/ɪɡˌzædʒəˈreɪʃn/",
+  "example": "It is no exaggeration to say that he saved my life.",
+  "form": "exaggeration",
+  "example_ja": "彼が私の命を救ったと言っても誇張ではない。",
+  "level": 3,
+  "derived": [
+   "exaggerate 動 誇張する"
+  ],
+  "dj": [
+   "省略、削除",
+   "控えめな表現、過小評価",
+   "例証、実例"
+  ],
+  "de": [
+   "aggravation",
+   "generation",
+   "exasperation"
+  ]
+ },
+ {
+  "word": "excerpt",
+  "pos": "名",
+  "meaning": "抜粋、引用箇所",
+  "ipa": "/ˈeksɜːrpt/",
+  "example": "We read an excerpt from a famous novel in class.",
+  "form": "excerpt",
+  "example_ja": "私たちは授業で有名な小説の抜粋を読んだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "例外、除外",
+   "過剰、超過",
+   "書評、批評文"
+  ],
+  "de": [
+   "except",
+   "excess",
+   "exempt"
+  ]
+ },
+ {
+  "word": "fallacy",
+  "pos": "名",
+  "meaning": "誤り、誤った考え",
+  "ipa": "/ˈfæləsi/",
+  "example": "It is a common fallacy that bigger is always better.",
+  "form": "fallacy",
+  "example_ja": "大きいほど良いというのはよくある誤りだ。",
+  "level": 3,
+  "derived": [
+   "fallacious 形 誤った"
+  ],
+  "dj": [
+   "真理、真実",
+   "失敗、不成功",
+   "幻想、夢想"
+  ],
+  "de": [
+   "fatality",
+   "faculty",
+   "fantasy"
+  ]
+ },
+ {
+  "word": "fervor",
+  "pos": "名",
+  "meaning": "熱意、熱烈さ",
+  "ipa": "/ˈfɜːrvər/",
+  "example": "The crowd cheered with religious fervor.",
+  "form": "fervor",
+  "example_ja": "群衆は宗教的な熱狂をもって歓声を上げた。",
+  "level": 3,
+  "derived": [
+   "fervent 形 熱烈な"
+  ],
+  "dj": [
+   "冷静、平静",
+   "恐怖、不安",
+   "敵意、憎悪"
+  ],
+  "de": [
+   "favor",
+   "fever",
+   "flavor"
+  ]
+ },
+ {
+  "word": "fortitude",
+  "pos": "名",
+  "meaning": "不屈の精神、忍耐力",
+  "ipa": "/ˈfɔːrtɪtuːd/",
+  "example": "The climbers showed great fortitude in the storm.",
+  "form": "fortitude",
+  "example_ja": "登山者たちは嵐の中で大きな不屈の精神を示した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "運、幸運",
+   "姿勢、態度",
+   "緯度、範囲"
+  ],
+  "de": [
+   "fortune",
+   "attitude",
+   "multitude"
+  ]
+ },
+ {
+  "word": "fragment",
+  "pos": "名",
+  "meaning": "断片、かけら",
+  "ipa": "/ˈfræɡmənt/",
+  "example": "Archaeologists found a fragment of ancient pottery.",
+  "form": "fragment",
+  "example_ja": "考古学者たちは古代の陶器の断片を見つけた。",
+  "level": 3,
+  "derived": [
+   "fragmentary 形 断片的な"
+  ],
+  "dj": [
+   "全体、完全体",
+   "液体、しずく",
+   "破片の山、残骸"
+  ],
+  "de": [
+   "segment",
+   "fragrance",
+   "frequent"
+  ]
+ },
+ {
+  "word": "frustration",
+  "pos": "名",
+  "meaning": "欲求不満、挫折感",
+  "ipa": "/frʌˈstreɪʃn/",
+  "example": "He could not hide his frustration at the long delay.",
+  "form": "frustration",
+  "example_ja": "彼は長い遅れへの苛立ちを隠せなかった。",
+  "level": 3,
+  "derived": [
+   "frustrate 動 挫折させる"
+  ],
+  "dj": [
+   "満足、充足",
+   "不安、心配",
+   "興奮、高揚"
+  ],
+  "de": [
+   "illustration",
+   "registration",
+   "restoration"
+  ]
+ },
+ {
+  "word": "gratitude",
+  "pos": "名",
+  "meaning": "感謝、謝意",
+  "ipa": "/ˈɡrætɪtuːd/",
+  "example": "She wrote a letter to express her gratitude to her teacher.",
+  "form": "gratitude",
+  "example_ja": "彼女は先生への感謝を表すために手紙を書いた。",
+  "level": 3,
+  "derived": [
+   "grateful 形 感謝している"
+  ],
+  "dj": [
+   "態度、姿勢",
+   "不満、不平",
+   "恩恵、特典"
+  ],
+  "de": [
+   "attitude",
+   "altitude",
+   "gratuity"
+  ]
+ },
+ {
+  "word": "grievance",
+  "pos": "名",
+  "meaning": "不満、苦情の種",
+  "ipa": "/ˈɡriːvns/",
+  "example": "Workers presented their grievances to the manager.",
+  "form": "grievances",
+  "example_ja": "労働者たちは不満を経営者に訴えた。",
+  "level": 3,
+  "derived": [
+   "grieve 動 嘆き悲しむ"
+  ],
+  "dj": [
+   "称賛、賛辞",
+   "賞与、報奨",
+   "和解、示談"
+  ],
+  "de": [
+   "relevance",
+   "grief",
+   "grievous"
+  ]
+ },
+ {
+  "word": "hardship",
+  "pos": "名",
+  "meaning": "困難、苦難",
+  "ipa": "/ˈhɑːrdʃɪp/",
+  "example": "Many families suffered great hardship during the war.",
+  "form": "hardship",
+  "example_ja": "多くの家族が戦争中に大きな苦難を味わった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "友情、親交",
+   "堅さ、硬度",
+   "機材、金属製品"
+  ],
+  "de": [
+   "friendship",
+   "hardware",
+   "worship"
+  ]
+ },
+ {
+  "word": "hostility",
+  "pos": "名",
+  "meaning": "敵意、対立",
+  "ipa": "/hɑːˈstɪləti/",
+  "example": "There was open hostility between the two groups.",
+  "form": "hostility",
+  "example_ja": "その2つの集団の間にはあからさまな敵意があった。",
+  "level": 3,
+  "derived": [
+   "hostile 形 敵意のある"
+  ],
+  "dj": [
+   "親切、歓待",
+   "無関心、冷淡",
+   "競争、試合"
+  ],
+  "de": [
+   "hospitality",
+   "humility",
+   "facility"
+  ]
+ },
+ {
+  "word": "hypocrisy",
+  "pos": "名",
+  "meaning": "偽善",
+  "ipa": "/hɪˈpɑːkrəsi/",
+  "example": "People criticized the politician for his hypocrisy.",
+  "form": "hypocrisy",
+  "example_ja": "人々はその政治家の偽善を批判した。",
+  "level": 3,
+  "derived": [
+   "hypocrite 名 偽善者"
+  ],
+  "dj": [
+   "誠実、正直",
+   "迷信、妄信",
+   "仮説、推論"
+  ],
+  "de": [
+   "democracy",
+   "hypothesis",
+   "bureaucracy"
+  ]
+ },
+ {
+  "word": "illusion",
+  "pos": "名",
+  "meaning": "錯覚、幻想",
+  "ipa": "/ɪˈluːʒn/",
+  "example": "The magician created the illusion of a floating ball.",
+  "form": "illusion",
+  "example_ja": "その手品師は浮かぶ球の錯覚を作り出した。",
+  "level": 3,
+  "derived": [
+   "illusory 形 幻の"
+  ],
+  "dj": [
+   "現実、実態",
+   "幻滅、失望",
+   "錯乱、混乱"
+  ],
+  "de": [
+   "allusion",
+   "collusion",
+   "delusion"
+  ]
+ },
+ {
+  "word": "impetus",
+  "pos": "名",
+  "meaning": "推進力、弾み",
+  "ipa": "/ˈɪmpɪtəs/",
+  "example": "The discovery gave new impetus to scientific research.",
+  "form": "impetus",
+  "example_ja": "その発見は科学研究に新たな推進力を与えた。",
+  "level": 3,
+  "derived": [
+   "impetuous 形 衝動的な"
+  ],
+  "dj": [
+   "障害、妨げ",
+   "影響、衝撃",
+   "不況、停滞"
+  ],
+  "de": [
+   "impact",
+   "impulse",
+   "impunity"
+  ]
+ },
+ {
+  "word": "indifference",
+  "pos": "名",
+  "meaning": "無関心、冷淡",
+  "ipa": "/ɪnˈdɪfrəns/",
+  "example": "The mayor treated the complaints with indifference.",
+  "form": "indifference",
+  "example_ja": "市長はその苦情を無関心に扱った。",
+  "level": 3,
+  "derived": [
+   "indifferent 形 無関心な"
+  ],
+  "dj": [
+   "差異、相違",
+   "関与、熱中",
+   "敬意、尊重"
+  ],
+  "de": [
+   "difference",
+   "independence",
+   "inference"
+  ]
+ },
+ {
+  "word": "indulgence",
+  "pos": "名",
+  "meaning": "甘やかし、放縦",
+  "ipa": "/ɪnˈdʌldʒəns/",
+  "example": "Excessive indulgence can spoil a child.",
+  "form": "indulgence",
+  "example_ja": "過度の甘やかしは子どもをだめにしうる。",
+  "level": 3,
+  "derived": [
+   "indulge 動 ふける"
+  ],
+  "dj": [
+   "勤勉、努力",
+   "厳格、厳しさ",
+   "忍耐、辛抱"
+  ],
+  "de": [
+   "diligence",
+   "indulgent",
+   "intelligence"
+  ]
+ },
+ {
+  "word": "ingenuity",
+  "pos": "名",
+  "meaning": "創意工夫、巧妙さ",
+  "ipa": "/ˌɪndʒəˈnuːəti/",
+  "example": "The engineers solved the problem with great ingenuity.",
+  "form": "ingenuity",
+  "example_ja": "技術者たちは大いに創意工夫して問題を解決した。",
+  "level": 3,
+  "derived": [
+   "ingenious 形 独創的な"
+  ],
+  "dj": [
+   "無邪気、純真",
+   "誠実さ、素直さ",
+   "能力、才能"
+  ],
+  "de": [
+   "ingredient",
+   "continuity",
+   "genius"
+  ]
+ },
+ {
+  "word": "injustice",
+  "pos": "名",
+  "meaning": "不正、不公平",
+  "ipa": "/ɪnˈdʒʌstɪs/",
+  "example": "The protesters fought against social injustice.",
+  "form": "injustice",
+  "example_ja": "抗議者たちは社会の不正と闘った。",
+  "level": 3,
+  "derived": [
+   "unjust 形 不当な"
+  ],
+  "dj": [
+   "公正、正義",
+   "不運、災難",
+   "傷害、負傷"
+  ],
+  "de": [
+   "injury",
+   "justification",
+   "prejudice"
+  ]
+ },
+ {
+  "word": "ordeal",
+  "pos": "名",
+  "meaning": "試練、苦しい体験",
+  "ipa": "/ɔːrˈdiːl/",
+  "example": "The survivors described their ordeal in the mountains.",
+  "form": "ordeal",
+  "example_ja": "生存者たちは山中での苦しい体験を語った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "儀式、礼拝",
+   "命令、指令",
+   "規則、条例"
+  ],
+  "de": [
+   "ordinal",
+   "ordinance",
+   "oral"
+  ]
+ },
+ {
+  "word": "peril",
+  "pos": "名",
+  "meaning": "危険、危機",
+  "ipa": "/ˈperəl/",
+  "example": "The sailors were in grave peril when the storm hit.",
+  "form": "peril",
+  "example_ja": "嵐が襲ったとき、船乗りたちは重大な危険にさらされた。",
+  "level": 3,
+  "derived": [
+   "perilous 形 危険な"
+  ],
+  "dj": [
+   "安全、保護",
+   "特権、恩典",
+   "刑罰、罰金"
+  ],
+  "de": [
+   "penalty",
+   "parallel",
+   "pearl"
+  ]
+ },
+ {
+  "word": "perseverance",
+  "pos": "名",
+  "meaning": "忍耐、粘り強さ",
+  "ipa": "/ˌpɜːrsəˈvɪrəns/",
+  "example": "Success often depends on hard work and perseverance.",
+  "form": "perseverance",
+  "example_ja": "成功はしばしば努力と粘り強さにかかっている。",
+  "level": 3,
+  "derived": [
+   "persevere 動 耐え抜く"
+  ],
+  "dj": [
+   "干渉、妨害",
+   "存在、出席",
+   "説得、納得"
+  ],
+  "de": [
+   "persistence",
+   "perspective",
+   "appearance"
+  ]
+ },
+ {
+  "word": "pessimism",
+  "pos": "名",
+  "meaning": "悲観主義、悲観",
+  "ipa": "/ˈpesɪmɪzəm/",
+  "example": "There is growing pessimism about the future economy.",
+  "form": "pessimism",
+  "example_ja": "将来の経済についての悲観論が強まっている。",
+  "level": 3,
+  "derived": [
+   "pessimistic 形 悲観的な"
+  ],
+  "dj": [
+   "楽観主義、楽天的見方",
+   "現実主義、写実",
+   "急進主義、過激思想"
+  ],
+  "de": [
+   "optimism",
+   "pessimist",
+   "mechanism"
+  ]
+ },
+ {
+  "word": "pledge",
+  "pos": "名",
+  "meaning": "誓約、公約",
+  "ipa": "/pledʒ/",
+  "example": "The mayor made a pledge to build more parks.",
+  "form": "pledge",
+  "example_ja": "市長は公園をもっと造ると公約した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "特権、特典",
+   "予算、見積もり",
+   "嘆願、請願"
+  ],
+  "de": [
+   "ledge",
+   "pleasure",
+   "plague"
+  ]
+ },
+ {
+  "word": "prestige",
+  "pos": "名",
+  "meaning": "威信、名声",
+  "ipa": "/presˈtiːʒ/",
+  "example": "The university has great prestige around the world.",
+  "form": "prestige",
+  "example_ja": "その大学は世界中で高い名声を誇る。",
+  "level": 3,
+  "derived": [
+   "prestigious 形 名声のある"
+  ],
+  "dj": [
+   "圧力、重圧",
+   "特権、恩恵",
+   "責任、義務"
+  ],
+  "de": [
+   "prejudice",
+   "privilege",
+   "pressure"
+  ]
+ },
+ {
+  "word": "pretext",
+  "pos": "名",
+  "meaning": "口実、言い訳",
+  "ipa": "/ˈpriːtekst/",
+  "example": "He left early on the pretext of feeling sick.",
+  "form": "pretext",
+  "example_ja": "彼は気分が悪いという口実で早く帰った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "前置き、序文",
+   "文脈、状況",
+   "本文、原文"
+  ],
+  "de": [
+   "context",
+   "pretend",
+   "preface"
+  ]
+ },
+ {
+  "word": "prowess",
+  "pos": "名",
+  "meaning": "優れた腕前、武勇",
+  "ipa": "/ˈpraʊəs/",
+  "example": "The team is known for its athletic prowess.",
+  "form": "prowess",
+  "example_ja": "そのチームは優れた運動能力で知られている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "進歩、前進",
+   "所有、財産",
+   "見通し、展望"
+  ],
+  "de": [
+   "process",
+   "prosper",
+   "progress"
+  ]
+ },
+ {
+  "word": "quest",
+  "pos": "名",
+  "meaning": "探求、追求",
+  "ipa": "/kwest/",
+  "example": "Their quest for the truth lasted many years.",
+  "form": "quest",
+  "example_ja": "真実を求める彼らの探求は長年続いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "質問、疑問",
+   "要求、依頼",
+   "試験、検査"
+  ],
+  "de": [
+   "question",
+   "request",
+   "conquest"
+  ]
+ },
+ {
+  "word": "rapport",
+  "pos": "名",
+  "meaning": "信頼関係、親密な関係",
+  "ipa": "/ræˈpɔːr/",
+  "example": "A good teacher builds rapport with students quickly.",
+  "form": "rapport",
+  "example_ja": "よい教師は生徒とすばやく信頼関係を築く。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "報告、報道",
+   "割合、比率",
+   "意見、感想"
+  ],
+  "de": [
+   "report",
+   "support",
+   "transport"
+  ]
+ },
+ {
+  "word": "remorse",
+  "pos": "名",
+  "meaning": "良心の呵責、後悔",
+  "ipa": "/rɪˈmɔːrs/",
+  "example": "The thief felt deep remorse for his crime.",
+  "form": "remorse",
+  "example_ja": "その泥棒は自分の罪に深い良心の呵責を感じた。",
+  "level": 3,
+  "derived": [
+   "remorseful 形 後悔した"
+  ],
+  "dj": [
+   "復讐、報復",
+   "同情、哀れみ",
+   "反抗、抵抗"
+  ],
+  "de": [
+   "morsel",
+   "remote",
+   "resource"
+  ]
+ },
+ {
+  "word": "resentment",
+  "pos": "名",
+  "meaning": "憤り、恨み",
+  "ipa": "/rɪˈzentmənt/",
+  "example": "She felt resentment toward her unfair boss.",
+  "form": "resentment",
+  "example_ja": "彼女は不公平な上司に憤りを感じた。",
+  "level": 3,
+  "derived": [
+   "resent 動 憤慨する"
+  ],
+  "dj": [
+   "喜び、満足",
+   "感謝、謝意",
+   "不安、心配"
+  ],
+  "de": [
+   "treatment",
+   "resentful",
+   "presentation"
+  ]
+ },
+ {
+  "word": "resolution",
+  "pos": "名",
+  "meaning": "決意、決議、解決",
+  "ipa": "/ˌrezəˈluːʃn/",
+  "example": "He made a New Year's resolution to exercise daily.",
+  "form": "resolution",
+  "example_ja": "彼は毎日運動するという新年の決意をした。",
+  "level": 3,
+  "derived": [
+   "resolve 動 決意する"
+  ],
+  "dj": [
+   "革命、変革",
+   "復活、回復",
+   "反応、反響"
+  ],
+  "de": [
+   "revolution",
+   "resolute",
+   "resource"
+  ]
+ },
+ {
+  "word": "restraint",
+  "pos": "名",
+  "meaning": "抑制、自制",
+  "ipa": "/rɪˈstreɪnt/",
+  "example": "The police showed great restraint during the protest.",
+  "form": "restraint",
+  "example_ja": "警察はデモの間、大いに自制を示した。",
+  "level": 3,
+  "derived": [
+   "restrain 動 抑える"
+  ],
+  "dj": [
+   "制限、規制",
+   "反抗、反発",
+   "拘束衣、足かせの購入"
+  ],
+  "de": [
+   "restriction",
+   "constraint",
+   "retreat"
+  ]
+ },
+ {
+  "word": "retribution",
+  "pos": "名",
+  "meaning": "報い、天罰",
+  "ipa": "/ˌretrɪˈbjuːʃn/",
+  "example": "Many feared retribution for speaking against the regime.",
+  "form": "retribution",
+  "example_ja": "多くの人が政権を批判すれば報復されると恐れた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "貢献、寄与",
+   "分配、配布",
+   "報酬、褒賞"
+  ],
+  "de": [
+   "contribution",
+   "distribution",
+   "retrieval"
+  ]
+ },
+ {
+  "word": "rigor",
+  "pos": "名",
+  "meaning": "厳密さ、厳しさ",
+  "ipa": "/ˈrɪɡər/",
+  "example": "The study was praised for its scientific rigor.",
+  "form": "rigor",
+  "example_ja": "その研究は科学的な厳密さを高く評価された。",
+  "level": 3,
+  "derived": [
+   "rigorous 形 厳格な"
+  ],
+  "dj": [
+   "活力、元気",
+   "柔軟さ、融通",
+   "不正確さ、曖昧さ"
+  ],
+  "de": [
+   "vigor",
+   "rigid",
+   "rumor"
+  ]
+ },
+ {
+  "word": "rivalry",
+  "pos": "名",
+  "meaning": "競争、対抗意識",
+  "ipa": "/ˈraɪvlri/",
+  "example": "The rivalry between the two schools is famous.",
+  "form": "rivalry",
+  "example_ja": "その2校の対抗意識は有名だ。",
+  "level": 3,
+  "derived": [
+   "rival 名 競争相手"
+  ],
+  "dj": [
+   "友情、親交",
+   "提携、協力",
+   "近所づきあい、交流"
+  ],
+  "de": [
+   "royalty",
+   "arrival",
+   "revival"
+  ]
+ },
+ {
+  "word": "sarcasm",
+  "pos": "名",
+  "meaning": "皮肉、嫌み",
+  "ipa": "/ˈsɑːrkæzəm/",
+  "example": "\"Great job,\" he said with heavy sarcasm.",
+  "form": "sarcasm",
+  "example_ja": "「お見事」と彼はひどく皮肉を込めて言った。",
+  "level": 3,
+  "derived": [
+   "sarcastic 形 皮肉な"
+  ],
+  "dj": [
+   "称賛、賛辞",
+   "冗談、ユーモア",
+   "誠意、誠実"
+  ],
+  "de": [
+   "sarcophagus",
+   "spasm",
+   "sadism"
+  ]
+ },
+ {
+  "word": "skepticism",
+  "pos": "名",
+  "meaning": "懐疑、疑い",
+  "ipa": "/ˈskeptɪsɪzəm/",
+  "example": "Scientists treated the claim with healthy skepticism.",
+  "form": "skepticism",
+  "example_ja": "科学者たちはその主張を適度な懐疑をもって扱った。",
+  "level": 3,
+  "derived": [
+   "skeptical 形 懐疑的な"
+  ],
+  "dj": [
+   "信頼、確信",
+   "熱狂、熱意",
+   "無知、無関心"
+  ],
+  "de": [
+   "cynicism",
+   "scepter",
+   "criticism"
+  ]
+ },
+ {
+  "word": "solitude",
+  "pos": "名",
+  "meaning": "孤独、ひとりでいること",
+  "ipa": "/ˈsɑːlətuːd/",
+  "example": "He enjoyed the solitude of the quiet mountain cabin.",
+  "form": "solitude",
+  "example_ja": "彼は静かな山小屋での孤独を楽しんだ。",
+  "level": 3,
+  "derived": [
+   "solitary 形 孤独な"
+  ],
+  "dj": [
+   "連帯、団結",
+   "解決、解答",
+   "混雑、にぎわい"
+  ],
+  "de": [
+   "solution",
+   "altitude",
+   "solidarity"
+  ]
+ },
+ {
+  "word": "sorrow",
+  "pos": "名",
+  "meaning": "悲しみ、悲嘆",
+  "ipa": "/ˈsɑːroʊ/",
+  "example": "The whole town was filled with sorrow after the accident.",
+  "form": "sorrow",
+  "example_ja": "事故のあと、町全体が悲しみに包まれた。",
+  "level": 3,
+  "derived": [
+   "sorrowful 形 悲しげな"
+  ],
+  "dj": [
+   "喜び、歓喜",
+   "怒り、憤り",
+   "後悔、悔恨"
+  ],
+  "de": [
+   "sorry",
+   "borrow",
+   "sorcery"
+  ]
+ },
+ {
+  "word": "spectacle",
+  "pos": "名",
+  "meaning": "壮観、見世物",
+  "ipa": "/ˈspektəkl/",
+  "example": "The fireworks were a beautiful spectacle.",
+  "form": "spectacle",
+  "example_ja": "その花火は美しい壮観だった。",
+  "level": 3,
+  "derived": [
+   "spectacular 形 壮観な"
+  ],
+  "dj": [
+   "観客、聴衆",
+   "期待、予想",
+   "眼鏡、双眼鏡の取扱い"
+  ],
+  "de": [
+   "spectrum",
+   "speculation",
+   "specimen"
+  ]
+ },
+ {
+  "word": "stagnation",
+  "pos": "名",
+  "meaning": "停滞、不景気",
+  "ipa": "/stæɡˈneɪʃn/",
+  "example": "Years of economic stagnation worried many citizens.",
+  "form": "stagnation",
+  "example_ja": "長年の経済停滞が多くの市民を不安にさせた。",
+  "level": 3,
+  "derived": [
+   "stagnant 形 停滞した"
+  ],
+  "dj": [
+   "成長、拡大",
+   "繁栄、好況",
+   "安定、均衡"
+  ],
+  "de": [
+   "stagger",
+   "stage",
+   "negation"
+  ]
+ },
+ {
+  "word": "supremacy",
+  "pos": "名",
+  "meaning": "優位、最高権威",
+  "ipa": "/suːˈpreməsi/",
+  "example": "The two empires fought for supremacy over the sea.",
+  "form": "supremacy",
+  "example_ja": "その2つの帝国は海の支配をめぐって争った。",
+  "level": 3,
+  "derived": [
+   "supreme 形 最高の"
+  ],
+  "dj": [
+   "従属、服従",
+   "独立、自立",
+   "平等、対等"
+  ],
+  "de": [
+   "primacy",
+   "legacy",
+   "democracy"
+  ]
+ },
+ {
+  "word": "sympathy",
+  "pos": "名",
+  "meaning": "同情、共感",
+  "ipa": "/ˈsɪmpəθi/",
+  "example": "We expressed our sympathy to the grieving family.",
+  "form": "sympathy",
+  "example_ja": "私たちは悲しむ家族に同情の意を表した。",
+  "level": 3,
+  "derived": [
+   "sympathize 動 同情する"
+  ],
+  "dj": [
+   "無関心、冷淡",
+   "交響曲、協調",
+   "反感、嫌悪"
+  ],
+  "de": [
+   "empathy",
+   "symphony",
+   "apathy"
+  ]
+ },
+ {
+  "word": "taboo",
+  "pos": "名",
+  "meaning": "禁忌、タブー",
+  "ipa": "/tæˈbuː/",
+  "example": "Talking about death is still a taboo in some societies.",
+  "form": "taboo",
+  "example_ja": "社会によっては死について語ることは今もタブーである。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "伝統、習慣",
+   "迷信、言い伝え",
+   "特権、免除"
+  ],
+  "de": [
+   "tattoo",
+   "tabloid",
+   "tablet"
+  ]
+ },
+ {
+  "word": "temptation",
+  "pos": "名",
+  "meaning": "誘惑",
+  "ipa": "/tempˈteɪʃn/",
+  "example": "It was hard to resist the temptation to eat the cake.",
+  "form": "temptation",
+  "example_ja": "そのケーキを食べたいという誘惑に抵抗するのは難しかった。",
+  "level": 3,
+  "derived": [
+   "tempt 動 誘惑する"
+  ],
+  "dj": [
+   "試み、挑戦",
+   "緊張、不安",
+   "傾向、風潮"
+  ],
+  "de": [
+   "attempt",
+   "tendency",
+   "intention"
+  ]
+ },
+ {
+  "word": "tenacity",
+  "pos": "名",
+  "meaning": "粘り強さ、不屈",
+  "ipa": "/təˈnæsəti/",
+  "example": "She pursued her goal with great tenacity.",
+  "form": "tenacity",
+  "example_ja": "彼女は大変な粘り強さで目標を追い求めた。",
+  "level": 3,
+  "derived": [
+   "tenacious 形 粘り強い"
+  ],
+  "dj": [
+   "柔軟性、適応力",
+   "不安定、揺らぎ",
+   "敏捷、素早さ"
+  ],
+  "de": [
+   "tendency",
+   "capacity",
+   "tension"
+  ]
+ },
+ {
+  "word": "testimony",
+  "pos": "名",
+  "meaning": "証言、証拠",
+  "ipa": "/ˈtestəmoʊni/",
+  "example": "The witness gave testimony in court yesterday.",
+  "form": "testimony",
+  "example_ja": "証人は昨日、法廷で証言した。",
+  "level": 3,
+  "derived": [
+   "testify 動 証言する"
+  ],
+  "dj": [
+   "遺言、遺書",
+   "実験、試験",
+   "推薦状、紹介"
+  ],
+  "de": [
+   "testament",
+   "ceremony",
+   "harmony"
+  ]
+ },
+ {
+  "word": "turmoil",
+  "pos": "名",
+  "meaning": "混乱、騒動",
+  "ipa": "/ˈtɜːrmɔɪl/",
+  "example": "The country was in political turmoil for months.",
+  "form": "turmoil",
+  "example_ja": "その国は数か月間、政治的混乱の中にあった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "圧力、重圧",
+   "疲労、消耗",
+   "転換、変化"
+  ],
+  "de": [
+   "turnover",
+   "toil",
+   "tumult"
+  ]
+ },
+ {
+  "word": "vanity",
+  "pos": "名",
+  "meaning": "虚栄心、むなしさ",
+  "ipa": "/ˈvænəti/",
+  "example": "His vanity made him spend hours in front of the mirror.",
+  "form": "vanity",
+  "example_ja": "彼は虚栄心から鏡の前で何時間も過ごした。",
+  "level": 3,
+  "derived": [
+   "vain 形 うぬぼれた"
+  ],
+  "dj": [
+   "謙遜、慎み",
+   "勇気、度胸",
+   "価値、値打ち"
+  ],
+  "de": [
+   "sanity",
+   "vacancy",
+   "variety"
+  ]
+ },
+ {
+  "word": "vengeance",
+  "pos": "名",
+  "meaning": "復讐、報復",
+  "ipa": "/ˈvendʒəns/",
+  "example": "He swore vengeance on those who had betrayed him.",
+  "form": "vengeance",
+  "example_ja": "彼は自分を裏切った者たちへの復讐を誓った。",
+  "level": 3,
+  "derived": [
+   "avenge 動 復讐する"
+  ],
+  "dj": [
+   "寛容、容赦",
+   "恩返し、感謝",
+   "正義、公正"
+  ],
+  "de": [
+   "violence",
+   "vegetation",
+   "convenience"
+  ]
+ },
+ {
+  "word": "vigor",
+  "pos": "名",
+  "meaning": "活力、精力",
+  "ipa": "/ˈvɪɡər/",
+  "example": "The old man still works with youthful vigor.",
+  "form": "vigor",
+  "example_ja": "その老人は今も若々しい活力で働いている。",
+  "level": 3,
+  "derived": [
+   "vigorous 形 精力的な"
+  ],
+  "dj": [
+   "疲労、衰弱",
+   "厳格さ、厳しさ",
+   "無気力、倦怠"
+  ],
+  "de": [
+   "rigor",
+   "visor",
+   "victor"
+  ]
+ },
+ {
+  "word": "vice",
+  "pos": "名",
+  "meaning": "悪徳、悪習",
+  "ipa": "/vaɪs/",
+  "example": "Gambling was seen as a vice by many people.",
+  "form": "vice",
+  "example_ja": "ギャンブルは多くの人に悪徳と見なされていた。",
+  "level": 3,
+  "derived": [
+   "vicious 形 悪意のある"
+  ],
+  "dj": [
+   "美徳、長所",
+   "犯罪、重罪",
+   "不運、災難"
+  ],
+  "de": [
+   "virtue",
+   "voice",
+   "vise"
+  ]
+ },
+ {
+  "word": "wrath",
+  "pos": "名",
+  "meaning": "激しい怒り",
+  "ipa": "/ræθ/",
+  "example": "The king feared the wrath of his people.",
+  "form": "wrath",
+  "example_ja": "王は民衆の激しい怒りを恐れた。",
+  "level": 3,
+  "derived": [
+   "wrathful 形 激怒した"
+  ],
+  "dj": [
+   "悲しみ、悲嘆",
+   "嫉妬、羨望",
+   "恐怖、戦慄"
+  ],
+  "de": [
+   "path",
+   "wreath",
+   "worth"
+  ]
+ },
+ {
+  "word": "zeal",
+  "pos": "名",
+  "meaning": "熱意、熱心",
+  "ipa": "/ziːl/",
+  "example": "The young teacher worked with great zeal.",
+  "form": "zeal",
+  "example_ja": "その若い教師は大変な熱意をもって働いた。",
+  "level": 3,
+  "derived": [
+   "zealous 形 熱心な"
+  ],
+  "dj": [
+   "冷淡、無関心",
+   "疲労、倦怠",
+   "忍耐、辛抱"
+  ],
+  "de": [
+   "seal",
+   "zero",
+   "zone"
+  ]
+ },
+ {
+  "word": "extravagance",
+  "pos": "名",
+  "meaning": "浪費、ぜいたく",
+  "ipa": "/ɪkˈstrævəɡəns/",
+  "example": "The extravagance of the party shocked many guests.",
+  "form": "extravagance",
+  "example_ja": "そのパーティーのぜいたくさは多くの客を驚かせた。",
+  "level": 3,
+  "derived": [
+   "extravagant 形 浪費的な"
+  ],
+  "dj": [
+   "節約、倹約",
+   "質素、簡素",
+   "貧困、窮乏"
+  ],
+  "de": [
+   "arrogance",
+   "elegance",
+   "extraordinary"
+  ]
+ },
+ {
+  "word": "humiliation",
+  "pos": "名",
+  "meaning": "屈辱、恥をかかせること",
+  "ipa": "/hjuːˌmɪliˈeɪʃn/",
+  "example": "He suffered public humiliation after losing the election.",
+  "form": "humiliation",
+  "example_ja": "彼は選挙に負けて公衆の面前で屈辱を味わった。",
+  "level": 3,
+  "derived": [
+   "humiliate 動 恥をかかせる"
+  ],
+  "dj": [
+   "謙虚、控えめ",
+   "名誉、栄誉",
+   "降伏、屈服"
+  ],
+  "de": [
+   "humility",
+   "humidity",
+   "illumination"
+  ]
+ },
+ {
+  "word": "pretense",
+  "pos": "名",
+  "meaning": "見せかけ、ふり",
+  "ipa": "/ˈpriːtens/",
+  "example": "She made no pretense of liking the food.",
+  "form": "pretense",
+  "example_ja": "彼女はその料理が好きなふりすらしなかった。",
+  "level": 3,
+  "derived": [
+   "pretend 動 ふりをする"
+  ],
+  "dj": [
+   "前提、仮定",
+   "予防、防止",
+   "主張、要求"
+  ],
+  "de": [
+   "pretext",
+   "presence",
+   "preference"
+  ]
+ },
+ {
+  "word": "obsession",
+  "pos": "名",
+  "meaning": "執着、強迫観念",
+  "ipa": "/əbˈseʃn/",
+  "example": "His obsession with winning ruined his friendships.",
+  "form": "obsession",
+  "example_ja": "勝つことへの執着が彼の友情を台なしにした。",
+  "level": 3,
+  "derived": [
+   "obsessive 形 取りつかれた"
+  ],
+  "dj": [
+   "所有、占有",
+   "観察、観測",
+   "抵抗、反対"
+  ],
+  "de": [
+   "possession",
+   "obsolescence",
+   "session"
+  ]
+ },
+ {
+  "word": "mediocrity",
+  "pos": "名",
+  "meaning": "凡庸、平凡",
+  "ipa": "/ˌmiːdiˈɑːkrəti/",
+  "example": "The critic accused the film of artistic mediocrity.",
+  "form": "mediocrity",
+  "example_ja": "批評家はその映画を芸術的に凡庸だと非難した。",
+  "level": 3,
+  "derived": [
+   "mediocre 形 並の"
+  ],
+  "dj": [
+   "傑出、卓越",
+   "失敗、不振",
+   "多様性、変化"
+  ],
+  "de": [
+   "medicine",
+   "majority",
+   "celebrity"
+  ]
+ },
+ {
+  "word": "melancholy",
+  "pos": "名",
+  "meaning": "憂うつ、物悲しさ",
+  "ipa": "/ˈmelənkɑːli/",
+  "example": "A deep melancholy filled the old house.",
+  "form": "melancholy",
+  "example_ja": "深い憂うつがその古い家に満ちていた。",
+  "level": 3,
+  "derived": [
+   "melancholic 形 憂うつな"
+  ],
+  "dj": [
+   "喜び、陽気さ",
+   "怒り、激情",
+   "緊張、焦り"
+  ],
+  "de": [
+   "malice",
+   "melody",
+   "monopoly"
+  ]
+ },
+ {
+  "word": "nostalgia",
+  "pos": "名",
+  "meaning": "郷愁、懐かしさ",
+  "ipa": "/nɑːˈstældʒə/",
+  "example": "Old photographs filled him with nostalgia for his hometown.",
+  "form": "nostalgia",
+  "example_ja": "古い写真を見て彼は故郷への郷愁でいっぱいになった。",
+  "level": 3,
+  "derived": [
+   "nostalgic 形 懐かしい"
+  ],
+  "dj": [
+   "期待、予感",
+   "不安、恐れ",
+   "嫌悪、反感"
+  ],
+  "de": [
+   "neuralgia",
+   "nostril",
+   "analgesia"
+  ]
+ },
+ {
+  "word": "notoriety",
+  "pos": "名",
+  "meaning": "悪名、悪評",
+  "ipa": "/ˌnoʊtəˈraɪəti/",
+  "example": "The criminal gained notoriety across the country.",
+  "form": "notoriety",
+  "example_ja": "その犯罪者は全国的に悪名を得た。",
+  "level": 3,
+  "derived": [
+   "notorious 形 悪名高い"
+  ],
+  "dj": [
+   "名声、栄光",
+   "秘密、匿名",
+   "注目、通知"
+  ],
+  "de": [
+   "society",
+   "variety",
+   "nobility"
+  ]
+ },
+ {
+  "word": "optimism",
+  "pos": "名",
+  "meaning": "楽観主義、楽観",
+  "ipa": "/ˈɑːptɪmɪzəm/",
+  "example": "The report ended on a note of cautious optimism.",
+  "form": "optimism",
+  "example_ja": "その報告書は慎重な楽観論で締めくくられた。",
+  "level": 3,
+  "derived": [
+   "optimistic 形 楽観的な"
+  ],
+  "dj": [
+   "悲観、厭世",
+   "懐疑、疑念",
+   "冷笑、皮肉"
+  ],
+  "de": [
+   "pessimism",
+   "optimum",
+   "mechanism"
+  ]
+ },
+ {
+  "word": "oblivion",
+  "pos": "名",
+  "meaning": "忘却、無意識の状態",
+  "ipa": "/əˈblɪviən/",
+  "example": "Many old customs have fallen into oblivion.",
+  "form": "oblivion",
+  "example_ja": "多くの古い習慣が忘れ去られてしまった。",
+  "level": 3,
+  "derived": [
+   "oblivious 形 気づかない"
+  ],
+  "dj": [
+   "記憶、思い出",
+   "破壊、全滅",
+   "再生、復興"
+  ],
+  "de": [
+   "obligation",
+   "occasion",
+   "obsession"
+  ]
+ },
+ {
+  "word": "pursuit",
+  "pos": "名",
+  "meaning": "追求、追跡",
+  "ipa": "/pərˈsuːt/",
+  "example": "The pursuit of happiness is a basic human right.",
+  "form": "pursuit",
+  "example_ja": "幸福の追求は基本的人権である。",
+  "level": 3,
+  "derived": [
+   "pursue 動 追求する"
+  ],
+  "dj": [
+   "逃避、回避",
+   "抵抗、反抗",
+   "獲得、入手"
+  ],
+  "de": [
+   "pursuant",
+   "persuasion",
+   "suit"
+  ]
+ },
+ {
+  "word": "anguish",
+  "pos": "名",
+  "meaning": "激しい苦痛、苦悩",
+  "ipa": "/ˈæŋɡwɪʃ/",
+  "example": "She cried out in anguish when she heard the news.",
+  "form": "anguish",
+  "example_ja": "その知らせを聞いて彼女は苦悶の声を上げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "怒り、激怒",
+   "不安、動揺",
+   "安堵、安心"
+  ],
+  "de": [
+   "English",
+   "language",
+   "angle"
+  ]
+ },
+ {
+  "word": "bliss",
+  "pos": "名",
+  "meaning": "至福、無上の喜び",
+  "ipa": "/blɪs/",
+  "example": "The children were in bliss on the first day of summer.",
+  "form": "bliss",
+  "example_ja": "子どもたちは夏の初日、至福の中にいた。",
+  "level": 3,
+  "derived": [
+   "blissful 形 幸福な"
+  ],
+  "dj": [
+   "苦難、苦悩",
+   "祝福、恵み",
+   "無知、無関心"
+  ],
+  "de": [
+   "blister",
+   "bless",
+   "miss"
+  ]
+ },
+ {
+  "word": "dread",
+  "pos": "名",
+  "meaning": "恐怖、不安",
+  "ipa": "/dred/",
+  "example": "She felt a growing dread as the exam day approached.",
+  "form": "dread",
+  "example_ja": "試験日が近づくにつれ、彼女は恐怖が募った。",
+  "level": 3,
+  "derived": [
+   "dreadful 形 恐ろしい"
+  ],
+  "dj": [
+   "夢想、空想",
+   "期待、楽しみ",
+   "疲労、疲れ"
+  ],
+  "de": [
+   "bread",
+   "dream",
+   "thread"
+  ]
+ },
+ {
+  "word": "envy",
+  "pos": "名",
+  "meaning": "嫉妬、羨望",
+  "ipa": "/ˈenvi/",
+  "example": "He looked at his neighbor's new car with envy.",
+  "form": "envy",
+  "example_ja": "彼は隣人の新しい車を羨望のまなざしで見た。",
+  "level": 3,
+  "derived": [
+   "envious 形 うらやましい"
+  ],
+  "dj": [
+   "感謝、謝意",
+   "軽蔑、侮辱",
+   "賞賛、感嘆"
+  ],
+  "de": [
+   "enemy",
+   "entry",
+   "enjoy"
+  ]
+ },
+ {
+  "word": "gloom",
+  "pos": "名",
+  "meaning": "憂うつ、暗がり",
+  "ipa": "/ɡluːm/",
+  "example": "A sense of gloom settled over the team after the defeat.",
+  "form": "gloom",
+  "example_ja": "敗戦後、チームに憂うつな空気が漂った。",
+  "level": 3,
+  "derived": [
+   "gloomy 形 憂うつな"
+  ],
+  "dj": [
+   "歓喜、興奮",
+   "輝き、光沢",
+   "静寂、平穏"
+  ],
+  "de": [
+   "bloom",
+   "groom",
+   "glory"
+  ]
+ },
+ {
+  "word": "grudge",
+  "pos": "名",
+  "meaning": "恨み、遺恨",
+  "ipa": "/ɡrʌdʒ/",
+  "example": "She still holds a grudge against her old rival.",
+  "form": "grudge",
+  "example_ja": "彼女は昔のライバルへの恨みをいまだに抱いている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "感謝、恩義",
+   "友情、好意",
+   "弁明、言い訳"
+  ],
+  "de": [
+   "budget",
+   "judge",
+   "grunt"
+  ]
+ },
+ {
+  "word": "heresy",
+  "pos": "名",
+  "meaning": "異端、異説",
+  "ipa": "/ˈherəsi/",
+  "example": "His new theory was once considered heresy.",
+  "form": "heresy",
+  "example_ja": "彼の新しい理論はかつて異端とみなされた。",
+  "level": 3,
+  "derived": [
+   "heretic 名 異端者"
+  ],
+  "dj": [
+   "伝統、慣例",
+   "迷信、俗信",
+   "遺産、継承物"
+  ],
+  "de": [
+   "hesitancy",
+   "heredity",
+   "hierarchy"
+  ]
+ },
+ {
+  "word": "oath",
+  "pos": "名",
+  "meaning": "誓い、宣誓",
+  "ipa": "/oʊθ/",
+  "example": "The new president took the oath of office.",
+  "form": "oath",
+  "example_ja": "新大統領は就任の宣誓をした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "義務、責務",
+   "契約、取り決め",
+   "命令、指示"
+  ],
+  "de": [
+   "both",
+   "oat",
+   "path"
+  ]
+ },
+ {
+  "word": "pity",
+  "pos": "名",
+  "meaning": "哀れみ、残念なこと",
+  "ipa": "/ˈpɪti/",
+  "example": "She felt pity for the lost child.",
+  "form": "pity",
+  "example_ja": "彼女は迷子の子どもを哀れに思った。",
+  "level": 3,
+  "derived": [
+   "pitiful 形 哀れな"
+  ],
+  "dj": [
+   "軽蔑、侮辱",
+   "称賛、感嘆",
+   "敬意、尊敬"
+  ],
+  "de": [
+   "pit",
+   "city",
+   "petty"
+  ]
+ },
+ {
+  "word": "shame",
+  "pos": "名",
+  "meaning": "恥、残念なこと",
+  "ipa": "/ʃeɪm/",
+  "example": "He hung his head in shame after the mistake.",
+  "form": "shame",
+  "example_ja": "彼は失敗のあと、恥ずかしくてうなだれた。",
+  "level": 3,
+  "derived": [
+   "shameful 形 恥ずべき"
+  ],
+  "dj": [
+   "誇り、自負",
+   "名声、栄光",
+   "怒り、憤り"
+  ],
+  "de": [
+   "shake",
+   "shape",
+   "same"
+  ]
+ }
+]

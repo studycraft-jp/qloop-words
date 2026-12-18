@@ -1,0 +1,1631 @@
+[
+{
+"word": "maintain",
+"pos": "動",
+"meaning": "〜を維持する、〜を主張する",
+"ipa": "/meɪnˈteɪn/",
+"example": "It is hard to maintain a healthy lifestyle when you are busy with exams.",
+"form": "maintain",
+"example_ja": "試験で忙しいと、健康的な生活を維持するのは難しい。",
+"level": 2,
+"derived": [
+"maintenance 名 維持、整備"
+],
+"dj": [
+"〜を獲得する",
+"〜を放棄する",
+"〜を修正する"
+],
+"de": [
+"contain",
+"obtain",
+"remain"
+]
+},
+{
+"word": "maintenance",
+"pos": "名",
+"meaning": "維持、保守点検",
+"ipa": "/ˈmeɪntənəns/",
+"example": "Regular maintenance keeps the machines in good working condition.",
+"form": "maintenance",
+"example_ja": "定期的な保守点検によって、機械は良好な状態に保たれる。",
+"level": 2,
+"derived": [
+"maintain 動 〜を維持する"
+],
+"dj": [
+"発明",
+"購入",
+"配達"
+],
+"de": [
+"maintain",
+"appearance",
+"sustenance"
+]
+},
+{
+"word": "majesty",
+"pos": "名",
+"meaning": "威厳、荘厳さ",
+"ipa": "/ˈmædʒəsti/",
+"example": "Visitors were amazed by the majesty of the snow-covered mountains.",
+"form": "majesty",
+"example_ja": "訪問者たちは雪をいただく山々の荘厳さに驚嘆した。",
+"level": 3,
+"derived": [
+"majestic 形 威厳のある"
+],
+"dj": [
+"静けさ",
+"貧しさ",
+"親しみ"
+],
+"de": [
+"majority",
+"modesty",
+"mystery"
+]
+},
+{
+"word": "maneuver",
+"pos": "動",
+"meaning": "〜を巧みに操る、策略を用いる",
+"ipa": "/məˈnuːvər/",
+"example": "The driver managed to maneuver the large truck through the narrow street.",
+"form": "maneuver",
+"example_ja": "運転手は大型トラックを狭い通りで巧みに操縦した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を破壊する",
+"〜を点検する",
+"〜を譲渡する"
+],
+"de": [
+"manure",
+"manner",
+"manipulate"
+]
+},
+{
+"word": "manual",
+"pos": "形",
+"meaning": "手動の、手を使う",
+"ipa": "/ˈmænjuəl/",
+"example": "Many people prefer manual work to sitting at a desk all day.",
+"form": "manual",
+"example_ja": "一日中机に向かうより肉体労働を好む人は多い。",
+"level": 2,
+"derived": [
+"manually 副 手作業で"
+],
+"dj": [
+"自動の",
+"精神的な",
+"年次の"
+],
+"de": [
+"annual",
+"mutual",
+"menial"
+]
+},
+{
+"word": "marvel",
+"pos": "動",
+"meaning": "驚嘆する",
+"ipa": "/ˈmɑːrvəl/",
+"example": "Tourists marvel at the size of the ancient temples.",
+"form": "marvel",
+"example_ja": "観光客は古代寺院の大きさに驚嘆する。",
+"level": 3,
+"derived": [
+"marvelous 形 驚くべき"
+],
+"dj": [
+"落胆する",
+"当惑する",
+"抗議する"
+],
+"de": [
+"marble",
+"travel",
+"marital"
+]
+},
+{
+"word": "mask",
+"pos": "名",
+"meaning": "仮面、マスク",
+"ipa": "/mæsk/",
+"example": "The dancer wore a colorful mask during the festival.",
+"form": "mask",
+"example_ja": "踊り手は祭りの間、色鮮やかな仮面をつけていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"手袋",
+"帽子",
+"旗"
+],
+"de": [
+"task",
+"mark",
+"mass"
+]
+},
+{
+"word": "meantime",
+"pos": "名",
+"meaning": "合間、その間",
+"ipa": "/ˈmiːntaɪm/",
+"example": "The bus comes in ten minutes, and in the meantime we can have a drink.",
+"form": "meantime",
+"example_ja": "バスは10分後に来るので、その間に飲み物を飲める。",
+"level": 2,
+"derived": [],
+"dj": [
+"将来",
+"終点",
+"時刻表"
+],
+"de": [
+"meanwhile",
+"mealtime",
+"sometime"
+]
+},
+{
+"word": "meek",
+"pos": "形",
+"meaning": "おとなしい、従順な",
+"ipa": "/miːk/",
+"example": "The meek boy never argued with his older brothers.",
+"form": "meek",
+"example_ja": "そのおとなしい少年は兄たちと決して口論しなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"攻撃的な",
+"傲慢な",
+"貪欲な"
+],
+"de": [
+"week",
+"seek",
+"weak"
+]
+},
+{
+"word": "mellow",
+"pos": "形",
+"meaning": "円熟した、まろやかな",
+"ipa": "/ˈmeloʊ/",
+"example": "He became more mellow as he grew older and stopped worrying about small things.",
+"form": "mellow",
+"example_ja": "彼は年を取るにつれて円熟し、些細なことを気にしなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"未熟な",
+"辛辣な",
+"頑固な"
+],
+"de": [
+"yellow",
+"fellow",
+"hollow"
+]
+},
+{
+"word": "membrane",
+"pos": "名",
+"meaning": "膜、薄膜",
+"ipa": "/ˈmembreɪn/",
+"example": "Every living cell is surrounded by a thin membrane.",
+"form": "membrane",
+"example_ja": "すべての生きた細胞は薄い膜で包まれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"核",
+"骨格",
+"血管"
+],
+"de": [
+"memory",
+"remembrance",
+"terrain"
+]
+},
+{
+"word": "memoir",
+"pos": "名",
+"meaning": "回顧録、伝記",
+"ipa": "/ˈmemwɑːr/",
+"example": "The former president wrote a memoir about his years in office.",
+"form": "memoir",
+"example_ja": "元大統領は在任中の年月について回顧録を書いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"予算案",
+"天気予報",
+"契約書"
+],
+"de": [
+"memory",
+"memo",
+"mirror"
+]
+},
+{
+"word": "mend",
+"pos": "動",
+"meaning": "〜を修繕する、〜を直す",
+"ipa": "/mend/",
+"example": "My grandmother taught me how to mend a torn shirt.",
+"form": "mend",
+"example_ja": "祖母は破れたシャツの繕い方を教えてくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を汚す",
+"〜を作る",
+"〜を捨てる"
+],
+"de": [
+"lend",
+"tend",
+"bend"
+]
+},
+{
+"word": "mighty",
+"pos": "形",
+"meaning": "強大な、力強い",
+"ipa": "/ˈmaɪti/",
+"example": "The mighty river flows through several countries before reaching the sea.",
+"form": "mighty",
+"example_ja": "その大河はいくつもの国を流れてから海に達する。",
+"level": 2,
+"derived": [
+"might 名 力、勢力"
+],
+"dj": [
+"か弱い",
+"穏やかな",
+"浅い"
+],
+"de": [
+"flighty",
+"nightly",
+"almighty"
+]
+},
+{
+"word": "mingle",
+"pos": "動",
+"meaning": "混ざる、交わる",
+"ipa": "/ˈmɪŋɡəl/",
+"example": "At the party, guests began to mingle and talk with one another.",
+"form": "mingle",
+"example_ja": "パーティーで客たちは交流し、互いに話し始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"離れる",
+"隠れる",
+"対立する"
+],
+"de": [
+"single",
+"tingle",
+"jungle"
+]
+},
+{
+"word": "miniature",
+"pos": "形",
+"meaning": "小型の、縮小した",
+"ipa": "/ˈmɪniətʃər/",
+"example": "He collects miniature cars and keeps them on a shelf.",
+"form": "miniature",
+"example_ja": "彼はミニチュアの車を集め、棚に飾っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"巨大な",
+"旧式の",
+"高価な"
+],
+"de": [
+"minimum",
+"literature",
+"temperature"
+]
+},
+{
+"word": "misery",
+"pos": "名",
+"meaning": "悲惨さ、苦しみ",
+"ipa": "/ˈmɪzəri/",
+"example": "The war brought great misery to ordinary people.",
+"form": "misery",
+"example_ja": "戦争は一般の人々に大きな苦しみをもたらした。",
+"level": 2,
+"derived": [
+"miserable 形 惨めな"
+],
+"dj": [
+"幸福",
+"退屈",
+"自由"
+],
+"de": [
+"mystery",
+"history",
+"memory"
+]
+},
+{
+"word": "mission",
+"pos": "名",
+"meaning": "任務、使節団",
+"ipa": "/ˈmɪʃən/",
+"example": "The astronauts completed their mission and returned safely to Earth.",
+"form": "mission",
+"example_ja": "宇宙飛行士たちは任務を終え、無事に地球へ戻った。",
+"level": 2,
+"derived": [
+"missionary 名 宣教師"
+],
+"dj": [
+"失敗",
+"休暇",
+"訓練"
+],
+"de": [
+"vision",
+"mansion",
+"passion"
+]
+},
+{
+"word": "misuse",
+"pos": "名",
+"meaning": "誤用、乱用",
+"ipa": "/ˌmɪsˈjuːs/",
+"example": "The misuse of antibiotics has led to drug-resistant bacteria.",
+"form": "misuse",
+"example_ja": "抗生物質の乱用が薬剤耐性菌を生んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"有効活用",
+"節約",
+"再利用"
+],
+"de": [
+"mistake",
+"misery",
+"abuse"
+]
+},
+{
+"word": "mob",
+"pos": "名",
+"meaning": "暴徒、群衆",
+"ipa": "/mɑːb/",
+"example": "An angry mob gathered outside the government building.",
+"form": "mob",
+"example_ja": "怒った群衆が政府の建物の外に集まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"軍隊",
+"委員会",
+"家族"
+],
+"de": [
+"mop",
+"mod",
+"job"
+]
+},
+{
+"word": "mobilize",
+"pos": "動",
+"meaning": "〜を動員する、結集させる",
+"ipa": "/ˈmoʊbəlaɪz/",
+"example": "The government tried to mobilize public support for the new policy.",
+"form": "mobilize",
+"example_ja": "政府は新政策への国民の支持を結集しようとした。",
+"level": 3,
+"derived": [
+"mobilization 名 動員"
+],
+"dj": [
+"〜を解散させる",
+"〜を禁止する",
+"〜を記録する"
+],
+"de": [
+"mobile",
+"modernize",
+"mobility"
+]
+},
+{
+"word": "mock",
+"pos": "動",
+"meaning": "〜をあざける、〜をばかにする",
+"ipa": "/mɑːk/",
+"example": "Some students mock classmates who speak with a strong accent.",
+"form": "mock",
+"example_ja": "強いなまりで話すクラスメートをあざける生徒もいる。",
+"level": 3,
+"derived": [
+"mockery 名 あざけり"
+],
+"dj": [
+"〜を称賛する",
+"〜を慰める",
+"〜を許す"
+],
+"de": [
+"lock",
+"knock",
+"shock"
+]
+},
+{
+"word": "moan",
+"pos": "動",
+"meaning": "うめく、不平を言う",
+"ipa": "/moʊn/",
+"example": "The injured player began to moan in pain on the field.",
+"form": "moan",
+"example_ja": "けがをした選手はグラウンドで痛みにうめき始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"叫ぶ",
+"微笑む",
+"眠る"
+],
+"de": [
+"loan",
+"groan",
+"mourn"
+]
+},
+{
+"word": "mode",
+"pos": "名",
+"meaning": "方式、様式",
+"ipa": "/moʊd/",
+"example": "Cars are only one mode of transportation in a big city.",
+"form": "mode",
+"example_ja": "車は大都市における交通手段の一つにすぎない。",
+"level": 2,
+"derived": [],
+"dj": [
+"速度",
+"費用",
+"目的地"
+],
+"de": [
+"mood",
+"code",
+"model"
+]
+},
+{
+"word": "modification",
+"pos": "名",
+"meaning": "修正、変更",
+"ipa": "/ˌmɑːdəfɪˈkeɪʃən/",
+"example": "The plan needs some modification before we can start the project.",
+"form": "modification",
+"example_ja": "プロジェクトを始める前に、計画には多少の修正が必要だ。",
+"level": 3,
+"derived": [
+"modify 動 〜を修正する"
+],
+"dj": [
+"確認",
+"廃止",
+"提出"
+],
+"de": [
+"notification",
+"identification",
+"moderation"
+]
+},
+{
+"word": "monotonous",
+"pos": "形",
+"meaning": "単調な、退屈な",
+"ipa": "/məˈnɑːtənəs/",
+"example": "The monotonous work made him feel sleepy every afternoon.",
+"form": "monotonous",
+"example_ja": "その単調な仕事のせいで、彼は毎日午後に眠くなった。",
+"level": 3,
+"derived": [
+"monotony 名 単調さ"
+],
+"dj": [
+"刺激的な",
+"複雑な",
+"危険な"
+],
+"de": [
+"enormous",
+"anonymous",
+"monstrous"
+]
+},
+{
+"word": "mourning",
+"pos": "名",
+"meaning": "喪、悲嘆",
+"ipa": "/ˈmɔːrnɪŋ/",
+"example": "The whole country was in mourning after the sudden death of the leader.",
+"form": "mourning",
+"example_ja": "指導者の突然の死を受けて、国中が喪に服した。",
+"level": 3,
+"derived": [],
+"dj": [
+"祝賀",
+"沈黙",
+"抗議"
+],
+"de": [
+"morning",
+"warning",
+"burning"
+]
+},
+{
+"word": "mound",
+"pos": "名",
+"meaning": "小山、塚",
+"ipa": "/maʊnd/",
+"example": "A mound of earth was piled up beside the hole.",
+"form": "mound",
+"example_ja": "穴のそばに土の小山が積み上げられていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"谷",
+"洞窟",
+"堀"
+],
+"de": [
+"round",
+"wound",
+"mount"
+]
+},
+{
+"word": "muddle",
+"pos": "名",
+"meaning": "混乱、ごちゃごちゃ",
+"ipa": "/ˈmʌdl/",
+"example": "My notes were in such a muddle that I could not find the answer.",
+"form": "muddle",
+"example_ja": "ノートがひどく混乱していて、答えを見つけられなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"整理",
+"節約",
+"失望"
+],
+"de": [
+"puddle",
+"middle",
+"huddle"
+]
+},
+{
+"word": "multitude",
+"pos": "名",
+"meaning": "多数、大勢",
+"ipa": "/ˈmʌltɪtuːd/",
+"example": "A multitude of stars were shining in the clear night sky.",
+"form": "multitude",
+"example_ja": "澄んだ夜空に無数の星が輝いていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"少数",
+"全体",
+"中心"
+],
+"de": [
+"attitude",
+"magnitude",
+"solitude"
+]
+},
+{
+"word": "mutter",
+"pos": "動",
+"meaning": "ぶつぶつ言う",
+"ipa": "/ˈmʌtər/",
+"example": "He began to mutter to himself while he searched for his keys.",
+"form": "mutter",
+"example_ja": "彼は鍵を探しながら独り言をつぶやき始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"大声で叫ぶ",
+"はっきり述べる",
+"ささやき返す"
+],
+"de": [
+"butter",
+"mumble",
+"matter"
+]
+},
+{
+"word": "myriad",
+"pos": "形",
+"meaning": "無数の",
+"ipa": "/ˈmɪriəd/",
+"example": "The internet gives students access to myriad sources of information.",
+"form": "myriad",
+"example_ja": "インターネットのおかげで、生徒は無数の情報源にアクセスできる。",
+"level": 3,
+"derived": [],
+"dj": [
+"わずかな",
+"貴重な",
+"唯一の"
+],
+"de": [
+"myth",
+"period",
+"miracle"
+]
+},
+{
+"word": "mutiny",
+"pos": "名",
+"meaning": "反乱、暴動",
+"ipa": "/ˈmjuːtəni/",
+"example": "The sailors planned a mutiny against their cruel captain.",
+"form": "mutiny",
+"example_ja": "水夫たちは残酷な船長に対する反乱を計画した。",
+"level": 3,
+"derived": [],
+"dj": [
+"協定",
+"選挙",
+"航海"
+],
+"de": [
+"mutual",
+"mutation",
+"destiny"
+]
+},
+{
+"word": "murky",
+"pos": "形",
+"meaning": "濁った、暗い",
+"ipa": "/ˈmɜːrki/",
+"example": "We could not see the bottom of the murky pond.",
+"form": "murky",
+"example_ja": "濁った池の底は見えなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"澄んだ",
+"深い",
+"冷たい"
+],
+"de": [
+"mucky",
+"lucky",
+"turkey"
+]
+},
+{
+"word": "muse",
+"pos": "動",
+"meaning": "物思いにふける",
+"ipa": "/mjuːz/",
+"example": "She sat by the window and began to muse on her future.",
+"form": "muse",
+"example_ja": "彼女は窓辺に座り、自分の将来について思いにふけった。",
+"level": 3,
+"derived": [],
+"dj": [
+"急いで走る",
+"大声で笑う",
+"激しく怒る"
+],
+"de": [
+"amuse",
+"mouse",
+"mute"
+]
+},
+{
+"word": "mimic",
+"pos": "動",
+"meaning": "〜のまねをする",
+"ipa": "/ˈmɪmɪk/",
+"example": "Parrots can mimic human voices very well.",
+"form": "mimic",
+"example_ja": "オウムは人間の声を非常に上手にまねできる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を恐れる",
+"〜を教える",
+"〜を無視する"
+],
+"de": [
+"minute",
+"magic",
+"mimicry"
+]
+},
+{
+"word": "mindful",
+"pos": "形",
+"meaning": "気にかけて、留意して",
+"ipa": "/ˈmaɪndfəl/",
+"example": "Drivers should be mindful of children near the school.",
+"form": "mindful",
+"example_ja": "運転手は学校の近くにいる子どもたちに注意すべきだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"無関心で",
+"腹を立てて",
+"誇りに思って"
+],
+"de": [
+"mindless",
+"helpful",
+"forgetful"
+]
+},
+{
+"word": "milestone",
+"pos": "名",
+"meaning": "画期的な出来事、節目",
+"ipa": "/ˈmaɪlstoʊn/",
+"example": "Graduating from college was an important milestone in her life.",
+"form": "milestone",
+"example_ja": "大学卒業は彼女の人生における重要な節目だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"障害",
+"失敗",
+"終点"
+],
+"de": [
+"landmark",
+"gemstone",
+"mileage"
+]
+},
+{
+"word": "method",
+"pos": "名",
+"meaning": "方法、手法",
+"ipa": "/ˈmeθəd/",
+"example": "Scientists tested a new method for cleaning polluted water.",
+"form": "method",
+"example_ja": "科学者たちは汚染水を浄化する新しい方法を試した。",
+"level": 1,
+"derived": [
+"methodology 名 方法論"
+],
+"dj": [
+"結果",
+"原因",
+"材料"
+],
+"de": [
+"mentor",
+"moment",
+"metal"
+]
+},
+{
+"word": "matrix",
+"pos": "名",
+"meaning": "母体、基盤、行列",
+"ipa": "/ˈmeɪtrɪks/",
+"example": "The mathematics class studied how to multiply a matrix by a number.",
+"form": "matrix",
+"example_ja": "数学の授業では、行列に数をかける方法を学んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"方程式",
+"定理",
+"図形"
+],
+"de": [
+"metrics",
+"mattress",
+"maximum"
+]
+},
+{
+"word": "maxim",
+"pos": "名",
+"meaning": "格言、金言",
+"ipa": "/ˈmæksɪm/",
+"example": "My father often repeated the old maxim that honesty is the best policy.",
+"form": "maxim",
+"example_ja": "父は「正直は最善の策」という古い格言をよく繰り返した。",
+"level": 3,
+"derived": [],
+"dj": [
+"規則",
+"命令",
+"秘密"
+],
+"de": [
+"maximum",
+"axiom",
+"magazine"
+]
+},
+{
+"word": "mania",
+"pos": "名",
+"meaning": "熱狂、躁病",
+"ipa": "/ˈmeɪniə/",
+"example": "The mania for the new video game spread quickly among teenagers.",
+"form": "mania",
+"example_ja": "その新作ゲームへの熱狂は十代の若者の間で急速に広がった。",
+"level": 3,
+"derived": [],
+"dj": [
+"無関心",
+"恐怖",
+"偏見"
+],
+"de": [
+"manner",
+"mantra",
+"phobia"
+]
+},
+{
+"word": "mainland",
+"pos": "名",
+"meaning": "本土",
+"ipa": "/ˈmeɪnlænd/",
+"example": "A ferry runs between the island and the mainland twice a day.",
+"form": "mainland",
+"example_ja": "島と本土の間をフェリーが1日2往復している。",
+"level": 2,
+"derived": [],
+"dj": [
+"半島",
+"群島",
+"海岸"
+],
+"de": [
+"mainstream",
+"homeland",
+"island"
+]
+},
+{
+"word": "maiden",
+"pos": "形",
+"meaning": "最初の、初めての",
+"ipa": "/ˈmeɪdn/",
+"example": "The ship set out on its maiden voyage across the Atlantic.",
+"form": "maiden",
+"example_ja": "その船は大西洋を横断する処女航海に出発した。",
+"level": 3,
+"derived": [],
+"dj": [
+"最後の",
+"危険な",
+"長期の"
+],
+"de": [
+"hidden",
+"madden",
+"maintain"
+]
+},
+{
+"word": "mercenary",
+"pos": "形",
+"meaning": "金目当ての、報酬のための",
+"ipa": "/ˈmɜːrsəneri/",
+"example": "His mercenary attitude made it hard for others to trust him.",
+"form": "mercenary",
+"example_ja": "彼の金目当ての態度のせいで、周りは彼を信用しにくかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"献身的な",
+"勇敢な",
+"消極的な"
+],
+"de": [
+"merciful",
+"necessary",
+"temporary"
+]
+},
+{
+"word": "merciful",
+"pos": "形",
+"meaning": "慈悲深い、情け深い",
+"ipa": "/ˈmɜːrsɪfəl/",
+"example": "The judge was merciful and gave the young man a second chance.",
+"form": "merciful",
+"example_ja": "裁判官は慈悲深く、その青年にもう一度機会を与えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"冷酷な",
+"公平な",
+"厳格な"
+],
+"de": [
+"mercenary",
+"careful",
+"useful"
+]
+},
+{
+"word": "merry",
+"pos": "形",
+"meaning": "陽気な、楽しい",
+"ipa": "/ˈmeri/",
+"example": "The children sang merry songs around the Christmas tree.",
+"form": "merry",
+"example_ja": "子どもたちはクリスマスツリーの周りで陽気な歌を歌った。",
+"level": 2,
+"derived": [],
+"dj": [
+"悲しい",
+"静かな",
+"厳しい"
+],
+"de": [
+"marry",
+"berry",
+"mercy"
+]
+},
+{
+"word": "mess",
+"pos": "名",
+"meaning": "散らかった状態、混乱",
+"ipa": "/mes/",
+"example": "His room was in such a mess that he could not find his homework.",
+"form": "mess",
+"example_ja": "彼の部屋はひどく散らかっていて、宿題が見つからなかった。",
+"level": 1,
+"derived": [
+"messy 形 散らかった"
+],
+"dj": [
+"整頓",
+"清潔",
+"空き"
+],
+"de": [
+"mass",
+"miss",
+"moss"
+]
+},
+{
+"word": "mishap",
+"pos": "名",
+"meaning": "不運な出来事、事故",
+"ipa": "/ˈmɪshæp/",
+"example": "After a small mishap with the luggage, we finally reached the hotel.",
+"form": "mishap",
+"example_ja": "荷物でちょっとしたトラブルがあったが、私たちはようやくホテルに着いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"幸運",
+"発見",
+"約束"
+],
+"de": [
+"mistake",
+"mischief",
+"happen"
+]
+},
+{
+"word": "mistrust",
+"pos": "名",
+"meaning": "不信、疑い",
+"ipa": "/ˌmɪsˈtrʌst/",
+"example": "There is deep mistrust between the two neighboring countries.",
+"form": "mistrust",
+"example_ja": "隣り合う二国の間には深い不信感がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"友好",
+"同盟",
+"尊敬"
+],
+"de": [
+"distrust",
+"mistake",
+"entrust"
+]
+},
+{
+"word": "momentary",
+"pos": "形",
+"meaning": "つかの間の、一時的な",
+"ipa": "/ˈmoʊmənteri/",
+"example": "She felt a momentary fear when the lights suddenly went out.",
+"form": "momentary",
+"example_ja": "突然明かりが消えて、彼女は一瞬恐怖を感じた。",
+"level": 3,
+"derived": [
+"momentarily 副 一瞬"
+],
+"dj": [
+"永続的な",
+"重大な",
+"突然の"
+],
+"de": [
+"momentous",
+"monetary",
+"temporary"
+]
+},
+{
+"word": "motto",
+"pos": "名",
+"meaning": "モットー、標語",
+"ipa": "/ˈmɑːtoʊ/",
+"example": "Our school's motto is to learn today and lead tomorrow.",
+"form": "motto",
+"example_ja": "私たちの学校のモットーは「今日学び、明日を導く」だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"校則",
+"伝統",
+"制服"
+],
+"de": [
+"motive",
+"lotto",
+"moment"
+]
+},
+{
+"word": "moist",
+"pos": "形",
+"meaning": "湿った、潤いのある",
+"ipa": "/mɔɪst/",
+"example": "Keep the soil moist, but do not give the plant too much water.",
+"form": "moist",
+"example_ja": "土は湿った状態に保つが、水を与えすぎてはいけない。",
+"level": 2,
+"derived": [
+"moisture 名 湿気"
+],
+"dj": [
+"乾燥した",
+"固い",
+"熱い"
+],
+"de": [
+"moss",
+"most",
+"mist"
+]
+},
+{
+"word": "monarch",
+"pos": "名",
+"meaning": "君主、国王",
+"ipa": "/ˈmɑːnərk/",
+"example": "The monarch gave a speech to the nation on New Year's Day.",
+"form": "monarch",
+"example_ja": "君主は元日に国民に向けて演説を行った。",
+"level": 3,
+"derived": [
+"monarchy 名 君主制"
+],
+"dj": [
+"大臣",
+"市民",
+"将軍"
+],
+"de": [
+"march",
+"mayor",
+"monk"
+]
+},
+{
+"word": "meddle",
+"pos": "動",
+"meaning": "干渉する、おせっかいをする",
+"ipa": "/ˈmedl/",
+"example": "Parents should not meddle in every decision their children make.",
+"form": "meddle",
+"example_ja": "親は子どものすべての決定に干渉すべきではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"協力する",
+"傍観する",
+"賛成する"
+],
+"de": [
+"medal",
+"middle",
+"muddle"
+]
+},
+{
+"word": "meaningful",
+"pos": "形",
+"meaning": "意味のある、有意義な",
+"ipa": "/ˈmiːnɪŋfəl/",
+"example": "Volunteering at the hospital was a meaningful experience for her.",
+"form": "meaningful",
+"example_ja": "病院でのボランティアは彼女にとって有意義な経験だった。",
+"level": 2,
+"derived": [
+"meaningless 形 無意味な"
+],
+"dj": [
+"退屈な",
+"危険な",
+"高価な"
+],
+"de": [
+"meaningless",
+"helpful",
+"mindful"
+]
+},
+{
+"word": "misplace",
+"pos": "動",
+"meaning": "〜を置き忘れる、置き違える",
+"ipa": "/ˌmɪsˈpleɪs/",
+"example": "I always misplace my glasses and spend minutes looking for them.",
+"form": "misplace",
+"example_ja": "私はいつも眼鏡を置き忘れて、探すのに何分も費やす。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を壊す",
+"〜を借りる",
+"〜を隠す"
+],
+"de": [
+"replace",
+"displace",
+"misuse"
+]
+},
+{
+"word": "misbehave",
+"pos": "動",
+"meaning": "不作法をする、行儀が悪い",
+"ipa": "/ˌmɪsbɪˈheɪv/",
+"example": "The teacher warned the students not to misbehave during the trip.",
+"form": "misbehave",
+"example_ja": "先生は生徒たちに、旅行中は行儀よくするよう注意した。",
+"level": 3,
+"derived": [],
+"dj": [
+"遅刻する",
+"欠席する",
+"予習する"
+],
+"de": [
+"behave",
+"mislead",
+"misplace"
+]
+},
+{
+"word": "monopolize",
+"pos": "動",
+"meaning": "〜を独占する",
+"ipa": "/məˈnɑːpəlaɪz/",
+"example": "One company tried to monopolize the market for smartphones.",
+"form": "monopolize",
+"example_ja": "1社がスマートフォン市場を独占しようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を分割する",
+"〜を開放する",
+"〜を調査する"
+],
+"de": [
+"monopoly",
+"memorize",
+"modernize"
+]
+},
+{
+"word": "motion",
+"pos": "名",
+"meaning": "動き、運動、動議",
+"ipa": "/ˈmoʊʃən/",
+"example": "The motion of the waves gently rocked the small boat.",
+"form": "motion",
+"example_ja": "波の動きが小さな船をやさしく揺らした。",
+"level": 2,
+"derived": [
+"motionless 形 動かない"
+],
+"dj": [
+"静止",
+"音",
+"温度"
+],
+"de": [
+"emotion",
+"potion",
+"notion"
+]
+},
+{
+"word": "mobile",
+"pos": "形",
+"meaning": "動かせる、移動可能な",
+"ipa": "/ˈmoʊbəl/",
+"example": "A mobile library visits the village once a week.",
+"form": "mobile",
+"example_ja": "移動図書館が週に1回その村を訪れる。",
+"level": 2,
+"derived": [
+"mobility 名 可動性"
+],
+"dj": [
+"固定された",
+"古い",
+"公共の"
+],
+"de": [
+"noble",
+"mobilize",
+"motive"
+]
+},
+{
+"word": "moat",
+"pos": "名",
+"meaning": "堀",
+"ipa": "/moʊt/",
+"example": "The old castle was surrounded by a deep moat.",
+"form": "moat",
+"example_ja": "その古城は深い堀に囲まれていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"塔",
+"門",
+"城壁"
+],
+"de": [
+"boat",
+"coat",
+"moan"
+]
+},
+{
+"word": "malice",
+"pos": "名",
+"meaning": "悪意、敵意",
+"ipa": "/ˈmælɪs/",
+"example": "She spoke without malice, but her words hurt him deeply.",
+"form": "malice",
+"example_ja": "彼女に悪意はなかったが、その言葉は彼を深く傷つけた。",
+"level": 3,
+"derived": [
+"malicious 形 悪意のある"
+],
+"dj": [
+"好意",
+"勇気",
+"同情"
+],
+"de": [
+"palace",
+"police",
+"malaria"
+]
+},
+{
+"word": "mischief",
+"pos": "名",
+"meaning": "いたずら、害",
+"ipa": "/ˈmɪstʃɪf/",
+"example": "The twins were full of mischief and often played tricks on their teacher.",
+"form": "mischief",
+"example_ja": "双子はいたずら好きで、よく先生にいたずらをした。",
+"level": 3,
+"derived": [
+"mischievous 形 いたずら好きな"
+],
+"dj": [
+"勤勉",
+"幸運",
+"忠告"
+],
+"de": [
+"mishap",
+"mistake",
+"achievement"
+]
+},
+{
+"word": "misjudge",
+"pos": "動",
+"meaning": "〜を見誤る、誤解する",
+"ipa": "/ˌmɪsˈdʒʌdʒ/",
+"example": "We misjudged the distance and ran out of water on the hike.",
+"form": "misjudged",
+"example_ja": "私たちは距離を見誤り、ハイキング中に水が尽きた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を計測する",
+"〜を確認する",
+"〜を予約する"
+],
+"de": [
+"misplace",
+"adjust",
+"mislead"
+]
+},
+{
+"word": "mastery",
+"pos": "名",
+"meaning": "熟達、支配",
+"ipa": "/ˈmæstəri/",
+"example": "Mastery of a foreign language takes years of steady practice.",
+"form": "Mastery",
+"example_ja": "外国語の習得には何年にもわたる地道な練習が必要だ。",
+"level": 3,
+"derived": [
+"master 動 〜を習得する"
+],
+"dj": [
+"初心",
+"欠点",
+"発音"
+],
+"de": [
+"mystery",
+"misery",
+"master"
+]
+},
+{
+"word": "midst",
+"pos": "名",
+"meaning": "真っ只中、中央",
+"ipa": "/mɪdst/",
+"example": "The town was in the midst of a severe drought.",
+"form": "midst",
+"example_ja": "その町は深刻な干ばつのさなかにあった。",
+"level": 3,
+"derived": [],
+"dj": [
+"終わり",
+"直後",
+"周辺"
+],
+"de": [
+"amidst",
+"midnight",
+"mist"
+]
+},
+{
+"word": "mythical",
+"pos": "形",
+"meaning": "神話の、架空の",
+"ipa": "/ˈmɪθɪkəl/",
+"example": "The dragon is a mythical creature found in many cultures.",
+"form": "mythical",
+"example_ja": "ドラゴンは多くの文化に見られる神話上の生き物だ。",
+"level": 3,
+"derived": [
+"myth 名 神話"
+],
+"dj": [
+"実在の",
+"絶滅した",
+"凶暴な"
+],
+"de": [
+"mystical",
+"medical",
+"musical"
+]
+},
+{
+"word": "monotony",
+"pos": "名",
+"meaning": "単調さ、退屈",
+"ipa": "/məˈnɑːtəni/",
+"example": "She traveled abroad to escape the monotony of daily life.",
+"form": "monotony",
+"example_ja": "彼女は日常生活の単調さから逃れるために海外へ旅行した。",
+"level": 3,
+"derived": [
+"monotonous 形 単調な"
+],
+"dj": [
+"興奮",
+"多様性",
+"孤独"
+],
+"de": [
+"monopoly",
+"harmony",
+"economy"
+]
+},
+{
+"word": "manifestation",
+"pos": "名",
+"meaning": "表れ、兆候",
+"ipa": "/ˌmænəfeˈsteɪʃən/",
+"example": "The rise in protests is a manifestation of public anger.",
+"form": "manifestation",
+"example_ja": "抗議活動の増加は国民の怒りの表れである。",
+"level": 3,
+"derived": [
+"manifest 動 〜を明らかにする"
+],
+"dj": [
+"原因",
+"抑制",
+"否定"
+],
+"de": [
+"manifesto",
+"demonstration",
+"examination"
+]
+},
+{
+"word": "mileage",
+"pos": "名",
+"meaning": "走行距離、マイル数",
+"ipa": "/ˈmaɪlɪdʒ/",
+"example": "The used car had a low mileage, so it was quite expensive.",
+"form": "mileage",
+"example_ja": "その中古車は走行距離が少なかったので、かなり高かった。",
+"level": 3,
+"derived": [],
+"dj": [
+"燃料",
+"速度",
+"重量"
+],
+"de": [
+"message",
+"milestone",
+"village"
+]
+},
+{
+"word": "mattress",
+"pos": "名",
+"meaning": "マットレス",
+"ipa": "/ˈmætrəs/",
+"example": "I bought a new mattress because my old bed was uncomfortable.",
+"form": "mattress",
+"example_ja": "古いベッドが寝心地悪かったので、新しいマットレスを買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"枕",
+"毛布",
+"カーテン"
+],
+"de": [
+"matrix",
+"mistress",
+"address"
+]
+},
+{
+"word": "makeshift",
+"pos": "形",
+"meaning": "間に合わせの、仮の",
+"ipa": "/ˈmeɪkʃɪft/",
+"example": "The campers built a makeshift shelter from branches and leaves.",
+"form": "makeshift",
+"example_ja": "キャンパーたちは枝と葉で間に合わせの避難所を作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"頑丈な",
+"豪華な",
+"恒久的な"
+],
+"de": [
+"shift",
+"handmade",
+"makeover"
+]
+},
+{
+"word": "maze",
+"pos": "名",
+"meaning": "迷路、迷宮",
+"ipa": "/meɪz/",
+"example": "The children got lost in the maze at the amusement park.",
+"form": "maze",
+"example_ja": "子どもたちは遊園地の迷路で迷子になった。",
+"level": 2,
+"derived": [],
+"dj": [
+"遊具",
+"行列",
+"出口"
+],
+"de": [
+"haze",
+"gaze",
+"mace"
+]
+},
+{
+"word": "mistaken",
+"pos": "形",
+"meaning": "誤った、思い違いをした",
+"ipa": "/mɪˈsteɪkən/",
+"example": "If you think the test will be easy, you are mistaken.",
+"form": "mistaken",
+"example_ja": "テストが簡単だと思っているなら、それは思い違いだ。",
+"level": 2,
+"derived": [
+"mistake 名 間違い"
+],
+"dj": [
+"正確な",
+"確実な",
+"公平な"
+],
+"de": [
+"mistake",
+"mistrust",
+"forsaken"
+]
+}
+]

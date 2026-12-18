@@ -1,0 +1,2468 @@
+[
+ {
+  "word": "average",
+  "pos": "名",
+  "meaning": "平均、標準",
+  "ipa": "/ˈævərɪdʒ/",
+  "example": "The average score of the class rose by five points this year.",
+  "form": "average",
+  "example_ja": "そのクラスの平均点は今年5点上がった。",
+  "level": 2,
+  "derived": [
+   "averagely 副 平均して"
+  ],
+  "dj": [
+   "合計",
+   "順位",
+   "最高点"
+  ],
+  "de": [
+   "total",
+   "rank",
+   "peak"
+  ]
+ },
+ {
+  "word": "ratio",
+  "pos": "名",
+  "meaning": "比、比率",
+  "ipa": "/ˈreɪʃioʊ/",
+  "example": "The ratio of boys to girls in our school is about one to one.",
+  "form": "ratio",
+  "example_ja": "私たちの学校の男子と女子の比率はおよそ1対1だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "理由",
+   "動機",
+   "根拠"
+  ],
+  "de": [
+   "ration",
+   "radio",
+   "rate"
+  ]
+ },
+ {
+  "word": "percentage",
+  "pos": "名",
+  "meaning": "百分率、割合",
+  "ipa": "/pərˈsentɪdʒ/",
+  "example": "A large percentage of students walk to school every day.",
+  "form": "percentage",
+  "example_ja": "多くの割合の生徒が毎日歩いて通学している。",
+  "level": 2,
+  "derived": [
+   "percent 名 パーセント"
+  ],
+  "dj": [
+   "年齢",
+   "段階",
+   "人数"
+  ],
+  "de": [
+   "passage",
+   "package",
+   "parentage"
+  ]
+ },
+ {
+  "word": "fraction",
+  "pos": "名",
+  "meaning": "分数、ごく一部",
+  "ipa": "/ˈfrækʃən/",
+  "example": "He finished the test in a fraction of the time allowed.",
+  "form": "fraction",
+  "example_ja": "彼は制限時間のほんの一部で試験を終えた。",
+  "level": 3,
+  "derived": [
+   "fractional 形 わずかな"
+  ],
+  "dj": [
+   "摩擦",
+   "機能",
+   "反応"
+  ],
+  "de": [
+   "friction",
+   "faction",
+   "traction"
+  ]
+ },
+ {
+  "word": "decimal",
+  "pos": "名",
+  "meaning": "小数",
+  "ipa": "/ˈdesɪməl/",
+  "example": "Write the answer as a decimal with two digits after the point.",
+  "form": "decimal",
+  "example_ja": "答えを小数点以下2桁の小数で書きなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "分数",
+   "方程式",
+   "整数"
+  ],
+  "de": [
+   "digital",
+   "medical",
+   "dismal"
+  ]
+ },
+ {
+  "word": "integer",
+  "pos": "名",
+  "meaning": "整数",
+  "ipa": "/ˈɪntɪdʒər/",
+  "example": "Seven is an integer, but seven and a half is not.",
+  "form": "integer",
+  "example_ja": "7は整数だが、7と2分の1は違う。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "小数",
+   "分数",
+   "定数"
+  ],
+  "de": [
+   "interior",
+   "integrity",
+   "intruder"
+  ]
+ },
+ {
+  "word": "equation",
+  "pos": "名",
+  "meaning": "方程式、等式",
+  "ipa": "/ɪˈkweɪʒən/",
+  "example": "Solve the equation to find the value of x.",
+  "form": "equation",
+  "example_ja": "xの値を求めるためにその方程式を解きなさい。",
+  "level": 2,
+  "derived": [
+   "equate 動 同等とみなす"
+  ],
+  "dj": [
+   "赤道",
+   "平等",
+   "均衡"
+  ],
+  "de": [
+   "equator",
+   "equality",
+   "education"
+  ]
+ },
+ {
+  "word": "formula",
+  "pos": "名",
+  "meaning": "公式、方式",
+  "ipa": "/ˈfɔːrmjələ/",
+  "example": "You need to memorize the formula for the area of a circle.",
+  "form": "formula",
+  "example_ja": "円の面積の公式を暗記する必要がある。",
+  "level": 2,
+  "derived": [
+   "formulate 動 公式化する"
+  ],
+  "dj": [
+   "図表",
+   "定義",
+   "規則"
+  ],
+  "de": [
+   "format",
+   "formal",
+   "fortune"
+  ]
+ },
+ {
+  "word": "diagram",
+  "pos": "名",
+  "meaning": "図、図表",
+  "ipa": "/ˈdaɪəɡræm/",
+  "example": "The teacher drew a diagram on the board to explain the process.",
+  "form": "diagram",
+  "example_ja": "先生は過程を説明するために黒板に図を描いた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "議事録",
+   "日記",
+   "辞書"
+  ],
+  "de": [
+   "diameter",
+   "dialogue",
+   "program"
+  ]
+ },
+ {
+  "word": "digit",
+  "pos": "名",
+  "meaning": "数字の桁、1桁の数",
+  "ipa": "/ˈdɪdʒɪt/",
+  "example": "A phone number in Japan has ten or eleven digits.",
+  "form": "digits",
+  "example_ja": "日本の電話番号は10桁か11桁ある。",
+  "level": 2,
+  "derived": [
+   "digital 形 デジタルの"
+  ],
+  "dj": [
+   "指輪",
+   "足",
+   "番号札"
+  ],
+  "de": [
+   "diet",
+   "dispute",
+   "dignity"
+  ]
+ },
+ {
+  "word": "angle",
+  "pos": "名",
+  "meaning": "角度、観点",
+  "ipa": "/ˈæŋɡəl/",
+  "example": "The angles of a triangle add up to 180 degrees.",
+  "form": "angles",
+  "example_ja": "三角形の角の和は180度になる。",
+  "level": 2,
+  "derived": [
+   "angular 形 角のある"
+  ],
+  "dj": [
+   "天使",
+   "怒り",
+   "足首"
+  ],
+  "de": [
+   "angel",
+   "anger",
+   "ankle"
+  ]
+ },
+ {
+  "word": "triangle",
+  "pos": "名",
+  "meaning": "三角形",
+  "ipa": "/ˈtraɪæŋɡəl/",
+  "example": "Draw a triangle whose three sides are all equal in length.",
+  "form": "triangle",
+  "example_ja": "3辺の長さがすべて等しい三角形を描きなさい。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "四角形",
+   "円柱",
+   "円"
+  ],
+  "de": [
+   "tricycle",
+   "trial",
+   "triumph"
+  ]
+ },
+ {
+  "word": "circle",
+  "pos": "名",
+  "meaning": "円、輪",
+  "ipa": "/ˈsɜːrkəl/",
+  "example": "The children sat in a circle and sang songs together.",
+  "form": "circle",
+  "example_ja": "子どもたちは輪になって座り一緒に歌を歌った。",
+  "level": 1,
+  "derived": [
+   "circular 形 円形の"
+  ],
+  "dj": [
+   "曲線",
+   "円柱",
+   "円周"
+  ],
+  "de": [
+   "circus",
+   "circuit",
+   "cycle"
+  ]
+ },
+ {
+  "word": "radius",
+  "pos": "名",
+  "meaning": "半径",
+  "ipa": "/ˈreɪdiəs/",
+  "example": "The radius of the circle is half of its diameter.",
+  "form": "radius",
+  "example_ja": "円の半径は直径の半分である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "直径",
+   "周囲",
+   "面積"
+  ],
+  "de": [
+   "radio",
+   "radical",
+   "ratio"
+  ]
+ },
+ {
+  "word": "diameter",
+  "pos": "名",
+  "meaning": "直径",
+  "ipa": "/daɪˈæmɪtər/",
+  "example": "A circle with a diameter of ten centimeters has a radius of five.",
+  "form": "diameter",
+  "example_ja": "直径10センチの円の半径は5である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "半径",
+   "円周",
+   "高さ"
+  ],
+  "de": [
+   "diagram",
+   "dimension",
+   "diamond"
+  ]
+ },
+ {
+  "word": "volume",
+  "pos": "名",
+  "meaning": "体積、量、音量",
+  "ipa": "/ˈvɑːljuːm/",
+  "example": "Calculate the volume of a box that is two meters long.",
+  "form": "volume",
+  "example_ja": "長さ2メートルの箱の体積を計算しなさい。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "面積",
+   "重さ",
+   "速度"
+  ],
+  "de": [
+   "volunteer",
+   "column",
+   "valve"
+  ]
+ },
+ {
+  "word": "probability",
+  "pos": "名",
+  "meaning": "確率、見込み",
+  "ipa": "/ˌprɑːbəˈbɪləti/",
+  "example": "The probability of rolling a six with one die is one in six.",
+  "form": "probability",
+  "example_ja": "サイコロ1個で6が出る確率は6分の1だ。",
+  "level": 3,
+  "derived": [
+   "probable 形 ありそうな"
+  ],
+  "dj": [
+   "可能性の低さ",
+   "責任",
+   "能力"
+  ],
+  "de": [
+   "possibility",
+   "probation",
+   "property"
+  ]
+ },
+ {
+  "word": "sample",
+  "pos": "名",
+  "meaning": "標本、見本",
+  "ipa": "/ˈsæmpəl/",
+  "example": "The researchers studied a sample of one thousand adults.",
+  "form": "sample",
+  "example_ja": "研究者たちは1000人の成人の標本を調べた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "母集団",
+   "全体",
+   "記録"
+  ],
+  "de": [
+   "simple",
+   "example",
+   "symbol"
+  ]
+ },
+ {
+  "word": "survey",
+  "pos": "名",
+  "meaning": "調査",
+  "ipa": "/ˈsɜːrveɪ/",
+  "example": "A recent survey shows that many teenagers sleep too little.",
+  "form": "survey",
+  "example_ja": "最近の調査では多くの十代が睡眠不足だと分かる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "実験",
+   "分析",
+   "報告"
+  ],
+  "de": [
+   "server",
+   "surf",
+   "surgery"
+  ]
+ },
+ {
+  "word": "questionnaire",
+  "pos": "名",
+  "meaning": "アンケート",
+  "ipa": "/ˌkwestʃəˈner/",
+  "example": "Please fill out the questionnaire before you leave the room.",
+  "form": "questionnaire",
+  "example_ja": "部屋を出る前にアンケートに記入してください。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "試験",
+   "質問",
+   "投票"
+  ],
+  "de": [
+   "question",
+   "equipment",
+   "quotation"
+  ]
+ },
+ {
+  "word": "quantity",
+  "pos": "名",
+  "meaning": "量、数量",
+  "ipa": "/ˈkwɑːntəti/",
+  "example": "The shop sells rice in large quantities at a lower price.",
+  "form": "quantities",
+  "example_ja": "その店は米を大量に安い価格で売っている。",
+  "level": 2,
+  "derived": [
+   "quantify 動 数値化する"
+  ],
+  "dj": [
+   "品質",
+   "四角",
+   "質問"
+  ],
+  "de": [
+   "quality",
+   "quarter",
+   "quantum"
+  ]
+ },
+ {
+  "word": "numeral",
+  "pos": "名",
+  "meaning": "数字、数詞",
+  "ipa": "/ˈnuːmərəl/",
+  "example": "Roman numerals are sometimes used on clock faces.",
+  "form": "numerals",
+  "example_ja": "ローマ数字は時計の文字盤に使われることがある。",
+  "level": 3,
+  "derived": [
+   "numerous 形 多数の"
+  ],
+  "dj": [
+   "数学者",
+   "看護師",
+   "番号札"
+  ],
+  "de": [
+   "numeric",
+   "general",
+   "mineral"
+  ]
+ },
+ {
+  "word": "calculation",
+  "pos": "名",
+  "meaning": "計算、予測",
+  "ipa": "/ˌkælkjəˈleɪʃən/",
+  "example": "Her calculation turned out to be wrong by a small amount.",
+  "form": "calculation",
+  "example_ja": "彼女の計算はわずかに間違っていると分かった。",
+  "level": 2,
+  "derived": [
+   "calculator 名 計算機"
+  ],
+  "dj": [
+   "収集",
+   "祝賀",
+   "循環"
+  ],
+  "de": [
+   "collection",
+   "celebration",
+   "circulation"
+  ]
+ },
+ {
+  "word": "multiplication",
+  "pos": "名",
+  "meaning": "掛け算、増加",
+  "ipa": "/ˌmʌltɪplɪˈkeɪʃən/",
+  "example": "Children memorize the multiplication table in elementary school.",
+  "form": "multiplication",
+  "example_ja": "子どもたちは小学校で九九の表を暗記する。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "引き算",
+   "割り算",
+   "足し算"
+  ],
+  "de": [
+   "application",
+   "publication",
+   "replication"
+  ]
+ },
+ {
+  "word": "division",
+  "pos": "名",
+  "meaning": "割り算、分割、部門",
+  "ipa": "/dɪˈvɪʒən/",
+  "example": "Long division is difficult for many young students.",
+  "form": "division",
+  "example_ja": "筆算の割り算は多くの幼い生徒にとって難しい。",
+  "level": 2,
+  "derived": [
+   "divisible 形 割り切れる"
+  ],
+  "dj": [
+   "決定",
+   "視力",
+   "改訂"
+  ],
+  "de": [
+   "decision",
+   "vision",
+   "revision"
+  ]
+ },
+ {
+  "word": "subtraction",
+  "pos": "名",
+  "meaning": "引き算",
+  "ipa": "/səbˈtrækʃən/",
+  "example": "Addition and subtraction are the first skills taught in math.",
+  "form": "subtraction",
+  "example_ja": "足し算と引き算は数学で最初に教わる技能だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "抽出",
+   "牽引",
+   "反応"
+  ],
+  "de": [
+   "extraction",
+   "attraction",
+   "abstraction"
+  ]
+ },
+ {
+  "word": "addition",
+  "pos": "名",
+  "meaning": "足し算、追加",
+  "ipa": "/əˈdɪʃən/",
+  "example": "In addition to math, she studies physics and chemistry.",
+  "form": "addition",
+  "example_ja": "数学に加えて、彼女は物理と化学を学んでいる。",
+  "level": 2,
+  "derived": [
+   "additional 形 追加の"
+  ],
+  "dj": [
+   "版",
+   "条件",
+   "伝統"
+  ],
+  "de": [
+   "edition",
+   "condition",
+   "tradition"
+  ]
+ },
+ {
+  "word": "quotient",
+  "pos": "名",
+  "meaning": "商",
+  "ipa": "/ˈkwoʊʃənt/",
+  "example": "The quotient of twelve divided by three is four.",
+  "form": "quotient",
+  "example_ja": "12を3で割った商は4である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "積",
+   "和",
+   "差"
+  ],
+  "de": [
+   "quote",
+   "patient",
+   "coefficient"
+  ]
+ },
+ {
+  "word": "remainder",
+  "pos": "名",
+  "meaning": "余り、残り",
+  "ipa": "/rɪˈmeɪndər/",
+  "example": "Divide seventeen by five and the remainder is two.",
+  "form": "remainder",
+  "example_ja": "17を5で割ると余りは2になる。",
+  "level": 3,
+  "derived": [
+   "remain 動 残る"
+  ],
+  "dj": [
+   "思い出させるもの",
+   "注文",
+   "提案"
+  ],
+  "de": [
+   "reminder",
+   "reminiscence",
+   "renderer"
+  ]
+ },
+ {
+  "word": "multiple",
+  "pos": "名",
+  "meaning": "倍数",
+  "ipa": "/ˈmʌltɪpəl/",
+  "example": "Twelve is a multiple of both three and four.",
+  "form": "multiple",
+  "example_ja": "12は3と4の両方の倍数である。",
+  "level": 3,
+  "derived": [
+   "multiply 動 掛ける"
+  ],
+  "dj": [
+   "約数",
+   "素数",
+   "平均"
+  ],
+  "de": [
+   "multitude",
+   "multiply",
+   "mutual"
+  ]
+ },
+ {
+  "word": "minimum",
+  "pos": "名",
+  "meaning": "最小、最低限",
+  "ipa": "/ˈmɪnɪməm/",
+  "example": "You need a minimum of sixty points to pass the exam.",
+  "form": "minimum",
+  "example_ja": "試験に合格するには最低60点が必要だ。",
+  "level": 2,
+  "derived": [
+   "minimize 動 最小にする"
+  ],
+  "dj": [
+   "最大",
+   "平均",
+   "中間"
+  ],
+  "de": [
+   "minimal",
+   "minister",
+   "miniature"
+  ]
+ },
+ {
+  "word": "maximum",
+  "pos": "名",
+  "meaning": "最大、最高限",
+  "ipa": "/ˈmæksɪməm/",
+  "example": "The elevator can carry a maximum of eight people.",
+  "form": "maximum",
+  "example_ja": "そのエレベーターは最大8人まで乗れる。",
+  "level": 2,
+  "derived": [
+   "maximize 動 最大にする"
+  ],
+  "dj": [
+   "最小",
+   "全体",
+   "半分"
+  ],
+  "de": [
+   "mammoth",
+   "maxim",
+   "medium"
+  ]
+ },
+ {
+  "word": "median",
+  "pos": "名",
+  "meaning": "中央値",
+  "ipa": "/ˈmiːdiən/",
+  "example": "The median of the numbers three, five and nine is five.",
+  "form": "median",
+  "example_ja": "3、5、9の中央値は5である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "平均値",
+   "最頻値",
+   "合計"
+  ],
+  "de": [
+   "mediator",
+   "medium",
+   "medal"
+  ]
+ },
+ {
+  "word": "deviation",
+  "pos": "名",
+  "meaning": "偏差、逸脱",
+  "ipa": "/ˌdiːviˈeɪʃən/",
+  "example": "The standard deviation shows how widely the scores are spread.",
+  "form": "deviation",
+  "example_ja": "標準偏差は得点がどれほど広く散らばるかを示す。",
+  "level": 3,
+  "derived": [
+   "deviate 動 外れる"
+  ],
+  "dj": [
+   "目的地",
+   "減少",
+   "誘導"
+  ],
+  "de": [
+   "derivation",
+   "devotion",
+   "devastation"
+  ]
+ },
+ {
+  "word": "distribution",
+  "pos": "名",
+  "meaning": "分布、配布",
+  "ipa": "/ˌdɪstrɪˈbjuːʃən/",
+  "example": "The graph shows the distribution of ages in the town.",
+  "form": "distribution",
+  "example_ja": "そのグラフは町の年齢の分布を示している。",
+  "level": 3,
+  "derived": [
+   "distribute 動 配る"
+  ],
+  "dj": [
+   "貢献",
+   "制度",
+   "構造"
+  ],
+  "de": [
+   "contribution",
+   "destruction",
+   "institution"
+  ]
+ },
+ {
+  "word": "curve",
+  "pos": "名",
+  "meaning": "曲線、カーブ",
+  "ipa": "/kɜːrv/",
+  "example": "The curve on the graph rises sharply after the third year.",
+  "form": "curve",
+  "example_ja": "グラフの曲線は3年目以降に急に上昇する。",
+  "level": 2,
+  "derived": [
+   "curved 形 曲がった"
+  ],
+  "dj": [
+   "直線",
+   "角",
+   "斜面"
+  ],
+  "de": [
+   "curb",
+   "cure",
+   "carve"
+  ]
+ },
+ {
+  "word": "slope",
+  "pos": "名",
+  "meaning": "傾き、斜面",
+  "ipa": "/sloʊp/",
+  "example": "The slope of the line shows how fast the value changes.",
+  "form": "slope",
+  "example_ja": "その直線の傾きは値の変化の速さを示す。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "切片",
+   "頂点",
+   "端"
+  ],
+  "de": [
+   "scope",
+   "slip",
+   "slop"
+  ]
+ },
+ {
+  "word": "axis",
+  "pos": "名",
+  "meaning": "軸、中心線",
+  "ipa": "/ˈæksɪs/",
+  "example": "The horizontal axis of the graph shows the years.",
+  "form": "axis",
+  "example_ja": "グラフの横軸は年を表している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "斧",
+   "弓",
+   "的"
+  ],
+  "de": [
+   "ax",
+   "axe",
+   "exit"
+  ]
+ },
+ {
+  "word": "coordinate",
+  "pos": "名",
+  "meaning": "座標",
+  "ipa": "/koʊˈɔːrdɪnət/",
+  "example": "Find the point whose coordinates are two and five.",
+  "form": "coordinates",
+  "example_ja": "座標が(2,5)の点を見つけなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "温度",
+   "方向",
+   "距離"
+  ],
+  "de": [
+   "coordinator",
+   "cooperate",
+   "subordinate"
+  ]
+ },
+ {
+  "word": "geometry",
+  "pos": "名",
+  "meaning": "幾何学",
+  "ipa": "/dʒiˈɑːmətri/",
+  "example": "We learned how to prove statements in geometry class.",
+  "form": "geometry",
+  "example_ja": "私たちは幾何の授業で命題の証明の仕方を学んだ。",
+  "level": 2,
+  "derived": [
+   "geometric 形 幾何学の"
+  ],
+  "dj": [
+   "地理学",
+   "地質学",
+   "生物学"
+  ],
+  "de": [
+   "geography",
+   "geology",
+   "biology"
+  ]
+ },
+ {
+  "word": "algebra",
+  "pos": "名",
+  "meaning": "代数",
+  "ipa": "/ˈældʒɪbrə/",
+  "example": "Algebra uses letters to stand for unknown numbers.",
+  "form": "Algebra",
+  "example_ja": "代数は未知の数を表すのに文字を使う。",
+  "level": 2,
+  "derived": [
+   "algebraic 形 代数の"
+  ],
+  "dj": [
+   "三角法",
+   "微積分",
+   "統計"
+  ],
+  "de": [
+   "algae",
+   "alibi",
+   "alphabet"
+  ]
+ },
+ {
+  "word": "arithmetic",
+  "pos": "名",
+  "meaning": "算数、計算",
+  "ipa": "/əˈrɪθmətɪk/",
+  "example": "Basic arithmetic is a skill everyone needs in daily life.",
+  "form": "arithmetic",
+  "example_ja": "基本的な計算は誰もが日常で必要とする技能だ。",
+  "level": 3,
+  "derived": [
+   "arithmetical 形 算数の"
+  ],
+  "dj": [
+   "修辞学",
+   "論理学",
+   "美学"
+  ],
+  "de": [
+   "rhetoric",
+   "logistic",
+   "athletic"
+  ]
+ },
+ {
+  "word": "logic",
+  "pos": "名",
+  "meaning": "論理、道理",
+  "ipa": "/ˈlɑːdʒɪk/",
+  "example": "There is no logic in his argument, so nobody believed it.",
+  "form": "logic",
+  "example_ja": "彼の主張には筋が通っておらず、誰も信じなかった。",
+  "level": 2,
+  "derived": [
+   "logical 形 論理的な"
+  ],
+  "dj": [
+   "魔法",
+   "感情",
+   "物流"
+  ],
+  "de": [
+   "magic",
+   "logo",
+   "lodge"
+  ]
+ },
+ {
+  "word": "fallacy",
+  "pos": "名",
+  "meaning": "誤り、誤った推論",
+  "ipa": "/ˈfæləsi/",
+  "example": "It is a fallacy that bigger always means better.",
+  "form": "fallacy",
+  "example_ja": "大きければ常に良いというのは誤った考えだ。",
+  "level": 3,
+  "derived": [
+   "fallacious 形 誤った"
+  ],
+  "dj": [
+   "信憑性",
+   "才能",
+   "事実"
+  ],
+  "de": [
+   "facility",
+   "faculty",
+   "fantasy"
+  ]
+ },
+ {
+  "word": "axiom",
+  "pos": "名",
+  "meaning": "公理、自明の理",
+  "ipa": "/ˈæksiəm/",
+  "example": "Mathematicians build their proofs on a small set of axioms.",
+  "form": "axioms",
+  "example_ja": "数学者は少数の公理の上に証明を組み立てる。",
+  "level": 3,
+  "derived": [
+   "axiomatic 形 自明の"
+  ],
+  "dj": [
+   "格言",
+   "事故",
+   "目的"
+  ],
+  "de": [
+   "maxim",
+   "axis",
+   "idiom"
+  ]
+ },
+ {
+  "word": "theorem",
+  "pos": "名",
+  "meaning": "定理",
+  "ipa": "/ˈθɪrəm/",
+  "example": "The Pythagorean theorem relates the sides of a right triangle.",
+  "form": "theorem",
+  "example_ja": "ピタゴラスの定理は直角三角形の辺の関係を表す。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "理論",
+   "仮説",
+   "実験"
+  ],
+  "de": [
+   "theory",
+   "thermometer",
+   "therapy"
+  ]
+ },
+ {
+  "word": "proposition",
+  "pos": "名",
+  "meaning": "命題、提案",
+  "ipa": "/ˌprɑːpəˈzɪʃən/",
+  "example": "The proposition that all swans are white was proved false.",
+  "form": "proposition",
+  "example_ja": "すべての白鳥は白いという命題は偽だと証明された。",
+  "level": 3,
+  "derived": [
+   "propose 動 提案する"
+  ],
+  "dj": [
+   "位置",
+   "割合",
+   "財産"
+  ],
+  "de": [
+   "position",
+   "proportion",
+   "property"
+  ]
+ },
+ {
+  "word": "counterexample",
+  "pos": "名",
+  "meaning": "反例",
+  "ipa": "/ˈkaʊntərɪɡˌzæmpəl/",
+  "example": "One counterexample is enough to disprove the claim.",
+  "form": "counterexample",
+  "example_ja": "反例が1つあればその主張を覆すのに十分だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "見本",
+   "実例",
+   "標本"
+  ],
+  "de": [
+   "counterpart",
+   "counterfeit",
+   "counterattack"
+  ]
+ },
+ {
+  "word": "contradiction",
+  "pos": "名",
+  "meaning": "矛盾",
+  "ipa": "/ˌkɑːntrəˈdɪkʃən/",
+  "example": "There is a clear contradiction between his words and his actions.",
+  "form": "contradiction",
+  "example_ja": "彼の言葉と行動の間には明らかな矛盾がある。",
+  "level": 3,
+  "derived": [
+   "contradictory 形 矛盾した"
+  ],
+  "dj": [
+   "貢献",
+   "制約",
+   "抵抗"
+  ],
+  "de": [
+   "contribution",
+   "restriction",
+   "distinction"
+  ]
+ },
+ {
+  "word": "analogy",
+  "pos": "名",
+  "meaning": "類推、類似",
+  "ipa": "/əˈnælədʒi/",
+  "example": "The teacher used an analogy to explain how electricity flows.",
+  "form": "analogy",
+  "example_ja": "先生は電気の流れを説明するのに類推を用いた。",
+  "level": 3,
+  "derived": [
+   "analogous 形 類似した"
+  ],
+  "dj": [
+   "分析",
+   "解剖",
+   "天文学"
+  ],
+  "de": [
+   "analysis",
+   "anatomy",
+   "astronomy"
+  ]
+ },
+ {
+  "word": "anomaly",
+  "pos": "名",
+  "meaning": "異常、例外",
+  "ipa": "/əˈnɑːməli/",
+  "example": "The sudden jump in the data was an anomaly that needed checking.",
+  "form": "anomaly",
+  "example_ja": "データの突然の急増は確認が必要な異常だった。",
+  "level": 3,
+  "derived": [
+   "anomalous 形 異例の"
+  ],
+  "dj": [
+   "匿名",
+   "動物",
+   "年報"
+  ],
+  "de": [
+   "anonymity",
+   "animal",
+   "annual"
+  ]
+ },
+ {
+  "word": "outlier",
+  "pos": "名",
+  "meaning": "外れ値",
+  "ipa": "/ˈaʊtlaɪər/",
+  "example": "One outlier can greatly change the average of a small group.",
+  "form": "outlier",
+  "example_ja": "1つの外れ値が小集団の平均を大きく変えうる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "中央値",
+   "平均値",
+   "標準"
+  ],
+  "de": [
+   "outline",
+   "outsider",
+   "outlaw"
+  ]
+ },
+ {
+  "word": "accuracy",
+  "pos": "名",
+  "meaning": "正確さ",
+  "ipa": "/ˈækjərəsi/",
+  "example": "The accuracy of the measurement depends on the tool you use.",
+  "form": "accuracy",
+  "example_ja": "測定の正確さは使う道具に左右される。",
+  "level": 2,
+  "derived": [
+   "accurate 形 正確な"
+  ],
+  "dj": [
+   "速さ",
+   "効率",
+   "鋭さ"
+  ],
+  "de": [
+   "accuse",
+   "accessory",
+   "adequacy"
+  ]
+ },
+ {
+  "word": "precision",
+  "pos": "名",
+  "meaning": "精密さ、正確さ",
+  "ipa": "/prɪˈsɪʒən/",
+  "example": "The machine cuts metal with great precision.",
+  "form": "precision",
+  "example_ja": "その機械は非常な精密さで金属を切断する。",
+  "level": 3,
+  "derived": [
+   "precise 形 正確な"
+  ],
+  "dj": [
+   "予測",
+   "決定",
+   "圧力"
+  ],
+  "de": [
+   "prevision",
+   "provision",
+   "prescription"
+  ]
+ },
+ {
+  "word": "compute",
+  "pos": "動",
+  "meaning": "〜を計算する",
+  "ipa": "/kəmˈpjuːt/",
+  "example": "The program can compute the result in less than a second.",
+  "form": "compute",
+  "example_ja": "そのプログラムは1秒足らずで結果を計算できる。",
+  "level": 3,
+  "derived": [
+   "computation 名 計算"
+  ],
+  "dj": [
+   "〜を比較する",
+   "〜を作曲する",
+   "〜を競う"
+  ],
+  "de": [
+   "compete",
+   "compose",
+   "compare"
+  ]
+ },
+ {
+  "word": "calculate",
+  "pos": "動",
+  "meaning": "〜を計算する、〜を見積もる",
+  "ipa": "/ˈkælkjəleɪt/",
+  "example": "Use a calculator to calculate the total cost of the trip.",
+  "form": "calculate",
+  "example_ja": "旅行の総費用を計算するのに電卓を使いなさい。",
+  "level": 2,
+  "derived": [
+   "calculation 名 計算"
+  ],
+  "dj": [
+   "〜を祝う",
+   "〜を集める",
+   "〜を循環させる"
+  ],
+  "de": [
+   "celebrate",
+   "collect",
+   "circulate"
+  ]
+ },
+ {
+  "word": "measure",
+  "pos": "動",
+  "meaning": "〜を測る",
+  "ipa": "/ˈmeʒər/",
+  "example": "Scientists measure the temperature of the ocean every day.",
+  "form": "measure",
+  "example_ja": "科学者は毎日海の温度を測る。",
+  "level": 2,
+  "derived": [
+   "measurement 名 測定"
+  ],
+  "dj": [
+   "〜を混ぜる",
+   "〜を覚える",
+   "〜を会う"
+  ],
+  "de": [
+   "mix",
+   "meet",
+   "treasure"
+  ]
+ },
+ {
+  "word": "quantify",
+  "pos": "動",
+  "meaning": "〜を数量化する",
+  "ipa": "/ˈkwɑːntɪfaɪ/",
+  "example": "It is hard to quantify the value of friendship.",
+  "form": "quantify",
+  "example_ja": "友情の価値を数値で表すのは難しい。",
+  "level": 3,
+  "derived": [
+   "quantification 名 定量化"
+  ],
+  "dj": [
+   "〜を資格づける",
+   "〜を満足させる",
+   "〜を分類する"
+  ],
+  "de": [
+   "qualify",
+   "satisfy",
+   "classify"
+  ]
+ },
+ {
+  "word": "multiply",
+  "pos": "動",
+  "meaning": "〜を掛ける、増える",
+  "ipa": "/ˈmʌltɪplaɪ/",
+  "example": "If you multiply six by seven, you get forty-two.",
+  "form": "multiply",
+  "example_ja": "6に7を掛けると42になる。",
+  "level": 2,
+  "derived": [
+   "multiplication 名 掛け算"
+  ],
+  "dj": [
+   "〜を割る",
+   "〜を引く",
+   "〜を減らす"
+  ],
+  "de": [
+   "supply",
+   "apply",
+   "imply"
+  ]
+ },
+ {
+  "word": "divide",
+  "pos": "動",
+  "meaning": "〜を割る、〜を分ける",
+  "ipa": "/dɪˈvaɪd/",
+  "example": "Divide twenty by four to find how many groups you can make.",
+  "form": "Divide",
+  "example_ja": "20を4で割ってできるグループの数を求めなさい。",
+  "level": 1,
+  "derived": [
+   "division 名 割り算"
+  ],
+  "dj": [
+   "〜を掛ける",
+   "〜を決める",
+   "〜を見つける"
+  ],
+  "de": [
+   "decide",
+   "devise",
+   "provide"
+  ]
+ },
+ {
+  "word": "subtract",
+  "pos": "動",
+  "meaning": "〜を引く",
+  "ipa": "/səbˈtrækt/",
+  "example": "Subtract three from ten and you will get seven.",
+  "form": "Subtract",
+  "example_ja": "10から3を引けば7になる。",
+  "level": 3,
+  "derived": [
+   "subtraction 名 引き算"
+  ],
+  "dj": [
+   "〜を足す",
+   "〜を抽出する",
+   "〜を魅了する"
+  ],
+  "de": [
+   "abstract",
+   "attract",
+   "extract"
+  ]
+ },
+ {
+  "word": "approximate",
+  "pos": "形",
+  "meaning": "おおよその、近似の",
+  "ipa": "/əˈprɑːksɪmət/",
+  "example": "The approximate population of the city is two million.",
+  "form": "approximate",
+  "example_ja": "その市のおおよその人口は200万人である。",
+  "level": 3,
+  "derived": [
+   "approximately 副 およそ"
+  ],
+  "dj": [
+   "正確な",
+   "完全な",
+   "適切な"
+  ],
+  "de": [
+   "appropriate",
+   "approving",
+   "proximate"
+  ]
+ },
+ {
+  "word": "exponential",
+  "pos": "形",
+  "meaning": "指数の、急激な",
+  "ipa": "/ˌekspəˈnenʃəl/",
+  "example": "The number of users showed exponential growth in two years.",
+  "form": "exponential",
+  "example_ja": "利用者数は2年間で急激な増加を示した。",
+  "level": 3,
+  "derived": [
+   "exponent 名 指数"
+  ],
+  "dj": [
+   "一時的な",
+   "遅い",
+   "安定した"
+  ],
+  "de": [
+   "exceptional",
+   "potential",
+   "experimental"
+  ]
+ },
+ {
+  "word": "infinite",
+  "pos": "形",
+  "meaning": "無限の",
+  "ipa": "/ˈɪnfɪnət/",
+  "example": "There are infinite numbers between zero and one.",
+  "form": "infinite",
+  "example_ja": "0と1の間には無限の数がある。",
+  "level": 2,
+  "derived": [
+   "infinity 名 無限"
+  ],
+  "dj": [
+   "限られた",
+   "最小の",
+   "不確かな"
+  ],
+  "de": [
+   "infinitive",
+   "infant",
+   "infirm"
+  ]
+ },
+ {
+  "word": "finite",
+  "pos": "形",
+  "meaning": "有限の",
+  "ipa": "/ˈfaɪnaɪt/",
+  "example": "The Earth has only a finite amount of fresh water.",
+  "form": "finite",
+  "example_ja": "地球には有限の量の淡水しかない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "無限の",
+   "豊富な",
+   "最終の"
+  ],
+  "de": [
+   "fine",
+   "final",
+   "definite"
+  ]
+ },
+ {
+  "word": "numerical",
+  "pos": "形",
+  "meaning": "数の、数値の",
+  "ipa": "/nuːˈmerɪkəl/",
+  "example": "The results were shown in numerical form in the table.",
+  "form": "numerical",
+  "example_ja": "結果は表の中で数値の形で示された。",
+  "level": 3,
+  "derived": [
+   "numerically 副 数の上で"
+  ],
+  "dj": [
+   "言語の",
+   "物理の",
+   "化学の"
+  ],
+  "de": [
+   "numerous",
+   "nutritional",
+   "numeral"
+  ]
+ },
+ {
+  "word": "statistical",
+  "pos": "形",
+  "meaning": "統計の、統計上の",
+  "ipa": "/stəˈtɪstɪkəl/",
+  "example": "The statistical difference between the two groups was very small.",
+  "form": "statistical",
+  "example_ja": "2つの集団の統計上の差は非常に小さかった。",
+  "level": 3,
+  "derived": [
+   "statistically 副 統計的に"
+  ],
+  "dj": [
+   "科学的な",
+   "経済の",
+   "歴史の"
+  ],
+  "de": [
+   "static",
+   "statistic",
+   "statuesque"
+  ]
+ },
+ {
+  "word": "random",
+  "pos": "形",
+  "meaning": "無作為の、でたらめな",
+  "ipa": "/ˈrændəm/",
+  "example": "The winner was chosen by a random draw from all entries.",
+  "form": "random",
+  "example_ja": "当選者は全応募者から無作為の抽選で選ばれた。",
+  "level": 2,
+  "derived": [
+   "randomly 副 無作為に"
+  ],
+  "dj": [
+   "予定された",
+   "規則的な",
+   "特別な"
+  ],
+  "de": [
+   "rampant",
+   "ransom",
+   "rapid"
+  ]
+ },
+ {
+  "word": "binary",
+  "pos": "形",
+  "meaning": "2進法の、二つの",
+  "ipa": "/ˈbaɪnəri/",
+  "example": "Computers store information in binary code made of zeros and ones.",
+  "form": "binary",
+  "example_ja": "コンピューターは0と1でできた2進コードで情報を保存する。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "10進法の",
+   "三つの",
+   "単一の"
+  ],
+  "de": [
+   "bonus",
+   "library",
+   "primary"
+  ]
+ },
+ {
+  "word": "linear",
+  "pos": "形",
+  "meaning": "直線の、線形の",
+  "ipa": "/ˈlɪniər/",
+  "example": "The graph of a linear function is a straight line.",
+  "form": "linear",
+  "example_ja": "1次関数のグラフは直線である。",
+  "level": 3,
+  "derived": [
+   "line 名 線"
+  ],
+  "dj": [
+   "円形の",
+   "曲線の",
+   "平行な"
+  ],
+  "de": [
+   "liner",
+   "lineage",
+   "similar"
+  ]
+ },
+ {
+  "word": "vertical",
+  "pos": "形",
+  "meaning": "垂直の、縦の",
+  "ipa": "/ˈvɜːrtɪkəl/",
+  "example": "Draw a vertical line from the top of the page to the bottom.",
+  "form": "vertical",
+  "example_ja": "ページの上から下まで垂直な線を引きなさい。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "水平の",
+   "斜めの",
+   "平行な"
+  ],
+  "de": [
+   "virtual",
+   "vertex",
+   "tropical"
+  ]
+ },
+ {
+  "word": "horizontal",
+  "pos": "形",
+  "meaning": "水平の、横の",
+  "ipa": "/ˌhɔːrɪˈzɑːntl/",
+  "example": "The horizontal bar is set at the height of the shoulders.",
+  "form": "horizontal",
+  "example_ja": "その水平な棒は肩の高さに設置されている。",
+  "level": 2,
+  "derived": [
+   "horizon 名 水平線"
+  ],
+  "dj": [
+   "垂直の",
+   "円形の",
+   "斜めの"
+  ],
+  "de": [
+   "hormonal",
+   "horrible",
+   "historical"
+  ]
+ },
+ {
+  "word": "parallel",
+  "pos": "形",
+  "meaning": "平行の、類似の",
+  "ipa": "/ˈperəlel/",
+  "example": "The two roads run parallel to each other for ten kilometers.",
+  "form": "parallel",
+  "example_ja": "その2本の道は10キロにわたって互いに平行に走っている。",
+  "level": 3,
+  "derived": [
+   "parallelism 名 平行"
+  ],
+  "dj": [
+   "交差した",
+   "垂直の",
+   "曲がった"
+  ],
+  "de": [
+   "paralyze",
+   "parable",
+   "parasol"
+  ]
+ },
+ {
+  "word": "diagonal",
+  "pos": "形",
+  "meaning": "斜めの、対角線の",
+  "ipa": "/daɪˈæɡənl/",
+  "example": "She drew a diagonal line from one corner to the opposite corner.",
+  "form": "diagonal",
+  "example_ja": "彼女は一方の角から向かいの角へ斜めの線を引いた。",
+  "level": 3,
+  "derived": [
+   "diagonally 副 斜めに"
+  ],
+  "dj": [
+   "円形の",
+   "垂直の",
+   "端の"
+  ],
+  "de": [
+   "diagram",
+   "dialogue",
+   "original"
+  ]
+ },
+ {
+  "word": "symmetrical",
+  "pos": "形",
+  "meaning": "対称的な",
+  "ipa": "/sɪˈmetrɪkəl/",
+  "example": "A butterfly's wings are almost perfectly symmetrical.",
+  "form": "symmetrical",
+  "example_ja": "チョウの羽はほぼ完全に左右対称である。",
+  "level": 3,
+  "derived": [
+   "symmetry 名 対称"
+  ],
+  "dj": [
+   "不規則な",
+   "大きな",
+   "薄い"
+  ],
+  "de": [
+   "asymmetrical",
+   "metrical",
+   "geometrical"
+  ]
+ },
+ {
+  "word": "identical",
+  "pos": "形",
+  "meaning": "まったく同じ、同一の",
+  "ipa": "/aɪˈdentɪkəl/",
+  "example": "The twins are so identical that even their teachers cannot tell them apart.",
+  "form": "identical",
+  "example_ja": "その双子は非常にそっくりで先生でさえ見分けられない。",
+  "level": 2,
+  "derived": [
+   "identity 名 同一性"
+  ],
+  "dj": [
+   "似た",
+   "反対の",
+   "異なる"
+  ],
+  "de": [
+   "ideal",
+   "identify",
+   "idle"
+  ]
+ },
+ {
+  "word": "equivalent",
+  "pos": "形",
+  "meaning": "同等の、相当する",
+  "ipa": "/ɪˈkwɪvələnt/",
+  "example": "One kilogram is equivalent to about two point two pounds.",
+  "form": "equivalent",
+  "example_ja": "1キログラムは約2.2ポンドに相当する。",
+  "level": 3,
+  "derived": [
+   "equivalence 名 同等"
+  ],
+  "dj": [
+   "等しくない",
+   "異なる",
+   "劣った"
+  ],
+  "de": [
+   "equal",
+   "equipment",
+   "evident"
+  ]
+ },
+ {
+  "word": "consecutive",
+  "pos": "形",
+  "meaning": "連続した",
+  "ipa": "/kənˈsekjətɪv/",
+  "example": "The team won five consecutive games this season.",
+  "form": "consecutive",
+  "example_ja": "そのチームは今季5連勝した。",
+  "level": 3,
+  "derived": [
+   "consecutively 副 連続して"
+  ],
+  "dj": [
+   "不規則な",
+   "決定的な",
+   "断続的な"
+  ],
+  "de": [
+   "conservative",
+   "consequent",
+   "constructive"
+  ]
+ },
+ {
+  "word": "odd",
+  "pos": "形",
+  "meaning": "奇数の、奇妙な",
+  "ipa": "/ɑːd/",
+  "example": "Three, five and seven are odd numbers.",
+  "form": "odd",
+  "example_ja": "3、5、7は奇数である。",
+  "level": 2,
+  "derived": [
+   "oddly 副 奇妙に"
+  ],
+  "dj": [
+   "偶数の",
+   "素数の",
+   "小さい"
+  ],
+  "de": [
+   "add",
+   "old",
+   "order"
+  ]
+ },
+ {
+  "word": "even",
+  "pos": "形",
+  "meaning": "偶数の、平らな",
+  "ipa": "/ˈiːvən/",
+  "example": "Two, four and six are even numbers.",
+  "form": "even",
+  "example_ja": "2、4、6は偶数である。",
+  "level": 2,
+  "derived": [
+   "evenly 副 均等に"
+  ],
+  "dj": [
+   "奇数の",
+   "負の",
+   "急な"
+  ],
+  "de": [
+   "event",
+   "seven",
+   "heaven"
+  ]
+ },
+ {
+  "word": "negative",
+  "pos": "形",
+  "meaning": "負の、否定的な",
+  "ipa": "/ˈneɡətɪv/",
+  "example": "The temperature was a negative number, minus five degrees.",
+  "form": "negative",
+  "example_ja": "気温は負の数で、マイナス5度だった。",
+  "level": 2,
+  "derived": [
+   "negatively 副 否定的に"
+  ],
+  "dj": [
+   "正の",
+   "可能な",
+   "積極的な"
+  ],
+  "de": [
+   "native",
+   "negotiate",
+   "narrative"
+  ]
+ },
+ {
+  "word": "positive",
+  "pos": "形",
+  "meaning": "正の、肯定的な",
+  "ipa": "/ˈpɑːzətɪv/",
+  "example": "Any positive number is greater than zero.",
+  "form": "positive",
+  "example_ja": "どんな正の数もゼロより大きい。",
+  "level": 2,
+  "derived": [
+   "positively 副 肯定的に"
+  ],
+  "dj": [
+   "負の",
+   "極端な",
+   "無関心な"
+  ],
+  "de": [
+   "possible",
+   "passive",
+   "positional"
+  ]
+ },
+ {
+  "word": "precise",
+  "pos": "形",
+  "meaning": "正確な、精密な",
+  "ipa": "/prɪˈsaɪs/",
+  "example": "Please give me a precise answer, not a rough guess.",
+  "form": "precise",
+  "example_ja": "大まかな推測ではなく正確な答えをください。",
+  "level": 3,
+  "derived": [
+   "precisely 副 正確に"
+  ],
+  "dj": [
+   "あいまいな",
+   "短い",
+   "価値のある"
+  ],
+  "de": [
+   "precious",
+   "concise",
+   "previous"
+  ]
+ },
+ {
+  "word": "accurate",
+  "pos": "形",
+  "meaning": "正確な",
+  "ipa": "/ˈækjərət/",
+  "example": "An accurate map is essential for hikers in the mountains.",
+  "form": "accurate",
+  "example_ja": "正確な地図は山を歩く人に不可欠だ。",
+  "level": 2,
+  "derived": [
+   "accurately 副 正確に"
+  ],
+  "dj": [
+   "急な",
+   "有益な",
+   "最新の"
+  ],
+  "de": [
+   "accurse",
+   "adequate",
+   "acute"
+  ]
+ },
+ {
+  "word": "valid",
+  "pos": "形",
+  "meaning": "有効な、妥当な",
+  "ipa": "/ˈvælɪd/",
+  "example": "Your ticket is valid for three days after the purchase date.",
+  "form": "valid",
+  "example_ja": "あなたの切符は購入日から3日間有効である。",
+  "level": 2,
+  "derived": [
+   "validity 名 妥当性"
+  ],
+  "dj": [
+   "無効な",
+   "貴重な",
+   "価値のある"
+  ],
+  "de": [
+   "vivid",
+   "solid",
+   "valued"
+  ]
+ },
+ {
+  "word": "invalid",
+  "pos": "形",
+  "meaning": "無効な、根拠のない",
+  "ipa": "/ɪnˈvælɪd/",
+  "example": "The test result was invalid because the rules were broken.",
+  "form": "invalid",
+  "example_ja": "規則が破られたのでその試験結果は無効だった。",
+  "level": 3,
+  "derived": [
+   "invalidate 動 無効にする"
+  ],
+  "dj": [
+   "無駄な",
+   "目に見えない",
+   "不可能な"
+  ],
+  "de": [
+   "inviting",
+   "invisible",
+   "involved"
+  ]
+ },
+ {
+  "word": "deductive",
+  "pos": "形",
+  "meaning": "演繹的な",
+  "ipa": "/dɪˈdʌktɪv/",
+  "example": "Deductive reasoning moves from general rules to specific cases.",
+  "form": "Deductive",
+  "example_ja": "演繹的推論は一般的な規則から個別の事例へ進む。",
+  "level": 3,
+  "derived": [
+   "deduction 名 演繹"
+  ],
+  "dj": [
+   "帰納的な",
+   "創造的な",
+   "感情的な"
+  ],
+  "de": [
+   "productive",
+   "destructive",
+   "defective"
+  ]
+ },
+ {
+  "word": "inductive",
+  "pos": "形",
+  "meaning": "帰納的な",
+  "ipa": "/ɪnˈdʌktɪv/",
+  "example": "Inductive reasoning draws a general rule from many examples.",
+  "form": "Inductive",
+  "example_ja": "帰納的推論は多くの例から一般的な規則を導く。",
+  "level": 3,
+  "derived": [
+   "induction 名 帰納"
+  ],
+  "dj": [
+   "演繹的な",
+   "論理的な",
+   "直感的な"
+  ],
+  "de": [
+   "instructive",
+   "indicative",
+   "inclusive"
+  ]
+ },
+ {
+  "word": "plot",
+  "pos": "動",
+  "meaning": "〜を図に描く、たくらむ",
+  "ipa": "/plɑːt/",
+  "example": "Plot the points on the graph and connect them with a line.",
+  "form": "Plot",
+  "example_ja": "その点をグラフ上に描いて線でつなぎなさい。",
+  "level": 3,
+  "derived": [
+   "plot 名 筋、陰謀"
+  ],
+  "dj": [
+   "〜を耕す",
+   "〜を印刷する",
+   "〜を計画する"
+  ],
+  "de": [
+   "plug",
+   "plant",
+   "plow"
+  ]
+ },
+ {
+  "word": "sum",
+  "pos": "名",
+  "meaning": "合計、金額",
+  "ipa": "/sʌm/",
+  "example": "The sum of two and three is five.",
+  "form": "sum",
+  "example_ja": "2と3の合計は5である。",
+  "level": 2,
+  "derived": [
+   "summation 名 加算"
+  ],
+  "dj": [
+   "差",
+   "積",
+   "平均"
+  ],
+  "de": [
+   "some",
+   "sun",
+   "sign"
+  ]
+ },
+ {
+  "word": "data",
+  "pos": "名",
+  "meaning": "データ、資料",
+  "ipa": "/ˈdeɪtə/",
+  "example": "The data was collected from over two hundred schools.",
+  "form": "data",
+  "example_ja": "そのデータは200校以上から集められた。",
+  "level": 2,
+  "derived": [
+   "database 名 データベース"
+  ],
+  "dj": [
+   "日付",
+   "資格",
+   "締め切り"
+  ],
+  "de": [
+   "date",
+   "dad",
+   "delta"
+  ]
+ },
+ {
+  "word": "figure",
+  "pos": "名",
+  "meaning": "数字、図、人物",
+  "ipa": "/ˈfɪɡjər/",
+  "example": "The sales figures for last year were much higher than expected.",
+  "form": "figures",
+  "example_ja": "昨年の売上の数字は予想よりはるかに高かった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "顔",
+   "財布",
+   "旗"
+  ],
+  "de": [
+   "finger",
+   "feature",
+   "fiber"
+  ]
+ },
+ {
+  "word": "chart",
+  "pos": "名",
+  "meaning": "図表、グラフ",
+  "ipa": "/tʃɑːrt/",
+  "example": "The chart compares the prices of food in five countries.",
+  "form": "chart",
+  "example_ja": "その図表は5か国の食料価格を比べている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "地図",
+   "小切手",
+   "手紙"
+  ],
+  "de": [
+   "charm",
+   "charge",
+   "cart"
+  ]
+ },
+ {
+  "word": "perimeter",
+  "pos": "名",
+  "meaning": "周囲の長さ、周辺",
+  "ipa": "/pəˈrɪmɪtər/",
+  "example": "Walk around the perimeter of the field to measure it.",
+  "form": "perimeter",
+  "example_ja": "それを測るために野原の周囲を歩きなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "面積",
+   "体積",
+   "中心"
+  ],
+  "de": [
+   "parameter",
+   "thermometer",
+   "barometer"
+  ]
+ },
+ {
+  "word": "circumference",
+  "pos": "名",
+  "meaning": "円周",
+  "ipa": "/sərˈkʌmfərəns/",
+  "example": "The circumference of a circle is about three times its diameter.",
+  "form": "circumference",
+  "example_ja": "円周は直径のおよそ3倍である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "半径",
+   "直径",
+   "面積"
+  ],
+  "de": [
+   "circumstance",
+   "conference",
+   "preference"
+  ]
+ },
+ {
+  "word": "rectangle",
+  "pos": "名",
+  "meaning": "長方形",
+  "ipa": "/ˈrektæŋɡəl/",
+  "example": "The classroom floor is a rectangle ten meters long and six wide.",
+  "form": "rectangle",
+  "example_ja": "教室の床は長さ10メートル幅6メートルの長方形だ。",
+  "level": 2,
+  "derived": [
+   "rectangular 形 長方形の"
+  ],
+  "dj": [
+   "三角形",
+   "円",
+   "楕円"
+  ],
+  "de": [
+   "recital",
+   "receipt",
+   "reptile"
+  ]
+ },
+ {
+  "word": "variance",
+  "pos": "名",
+  "meaning": "分散、相違",
+  "ipa": "/ˈveriəns/",
+  "example": "A high variance means the scores are widely spread out.",
+  "form": "variance",
+  "example_ja": "分散が大きいと得点が広く散らばっていることを意味する。",
+  "level": 3,
+  "derived": [
+   "vary 動 変わる"
+  ],
+  "dj": [
+   "平均",
+   "変数",
+   "確率"
+  ],
+  "de": [
+   "variation",
+   "variety",
+   "variable"
+  ]
+ },
+ {
+  "word": "incidence",
+  "pos": "名",
+  "meaning": "発生率、頻度",
+  "ipa": "/ˈɪnsɪdəns/",
+  "example": "The incidence of the disease fell sharply after the vaccine appeared.",
+  "form": "incidence",
+  "example_ja": "ワクチンの登場後、その病気の発生率は急激に下がった。",
+  "level": 3,
+  "derived": [
+   "incident 名 出来事"
+  ],
+  "dj": [
+   "偶然",
+   "収入",
+   "事故"
+  ],
+  "de": [
+   "accident",
+   "coincidence",
+   "insistence"
+  ]
+ },
+ {
+  "word": "estimation",
+  "pos": "名",
+  "meaning": "見積もり、評価",
+  "ipa": "/ˌestɪˈmeɪʃən/",
+  "example": "By my estimation the trip will take about three hours.",
+  "form": "estimation",
+  "example_ja": "私の見積もりでは旅行は約3時間かかる。",
+  "level": 3,
+  "derived": [
+   "estimate 動 見積もる"
+  ],
+  "dj": [
+   "創造",
+   "教育",
+   "刺激"
+  ],
+  "de": [
+   "estimate",
+   "estuary",
+   "stimulation"
+  ]
+ },
+ {
+  "word": "interval",
+  "pos": "名",
+  "meaning": "間隔、区間",
+  "ipa": "/ˈɪntərvəl/",
+  "example": "Buses leave the station at ten minute intervals.",
+  "form": "intervals",
+  "example_ja": "バスは10分間隔で駅を出発する。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "交差点",
+   "出口",
+   "距離"
+  ],
+  "de": [
+   "interview",
+   "interface",
+   "internal"
+  ]
+ },
+ {
+  "word": "frequency",
+  "pos": "名",
+  "meaning": "頻度、周波数",
+  "ipa": "/ˈfriːkwənsi/",
+  "example": "The frequency of earthquakes in this area is very high.",
+  "form": "frequency",
+  "example_ja": "この地域の地震の頻度は非常に高い。",
+  "level": 3,
+  "derived": [
+   "frequent 形 頻繁な"
+  ],
+  "dj": [
+   "流暢さ",
+   "速度",
+   "確率"
+  ],
+  "de": [
+   "fluency",
+   "sequence",
+   "consequence"
+  ]
+ },
+ {
+  "word": "parameter",
+  "pos": "名",
+  "meaning": "媒介変数、基準",
+  "ipa": "/pəˈræmɪtər/",
+  "example": "Change one parameter at a time to see how the result varies.",
+  "form": "parameter",
+  "example_ja": "結果がどう変わるか見るため、一度に1つの変数だけ変えなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "周囲",
+   "速度計",
+   "温度計"
+  ],
+  "de": [
+   "perimeter",
+   "barometer",
+   "diameter"
+  ]
+ },
+ {
+  "word": "constant",
+  "pos": "名",
+  "meaning": "定数",
+  "ipa": "/ˈkɑːnstənt/",
+  "example": "In this equation, pi is a constant and does not change.",
+  "form": "constant",
+  "example_ja": "この式では、円周率は定数で変わらない。",
+  "level": 3,
+  "derived": [
+   "constantly 副 絶えず"
+  ],
+  "dj": [
+   "変数",
+   "係数",
+   "指数"
+  ],
+  "de": [
+   "content",
+   "constraint",
+   "consonant"
+  ]
+ },
+ {
+  "word": "coefficient",
+  "pos": "名",
+  "meaning": "係数",
+  "ipa": "/ˌkoʊɪˈfɪʃənt/",
+  "example": "The coefficient of x in this equation is three.",
+  "form": "coefficient",
+  "example_ja": "この式のxの係数は3である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "効率",
+   "商",
+   "成分"
+  ],
+  "de": [
+   "efficient",
+   "deficient",
+   "coincident"
+  ]
+ },
+ {
+  "word": "derivative",
+  "pos": "名",
+  "meaning": "導関数、派生物",
+  "ipa": "/dɪˈrɪvətɪv/",
+  "example": "The derivative of a function shows its rate of change.",
+  "form": "derivative",
+  "example_ja": "関数の導関数はその変化率を示す。",
+  "level": 3,
+  "derived": [
+   "derive 動 導く"
+  ],
+  "dj": [
+   "積分",
+   "方程式",
+   "定数"
+  ],
+  "de": [
+   "derivation",
+   "deposit",
+   "detective"
+  ]
+ },
+ {
+  "word": "round",
+  "pos": "動",
+  "meaning": "〜を四捨五入する、〜を丸める",
+  "ipa": "/raʊnd/",
+  "example": "Round the answer to the nearest whole number.",
+  "form": "Round",
+  "example_ja": "答えを最も近い整数に四捨五入しなさい。",
+  "level": 2,
+  "derived": [
+   "rounding 名 四捨五入"
+  ],
+  "dj": [
+   "〜を切り捨てる",
+   "〜を数える",
+   "〜を並べる"
+  ],
+  "de": [
+   "ground",
+   "sound",
+   "wound"
+  ]
+ },
+ {
+  "word": "tabulate",
+  "pos": "動",
+  "meaning": "〜を表にする",
+  "ipa": "/ˈtæbjəleɪt/",
+  "example": "The students tabulated the survey results in a simple table.",
+  "form": "tabulated",
+  "example_ja": "生徒たちは調査結果を簡単な表にまとめた。",
+  "level": 3,
+  "derived": [
+   "tabulation 名 表にすること"
+  ],
+  "dj": [
+   "〜を計算する",
+   "〜を操作する",
+   "〜を許可する"
+  ],
+  "de": [
+   "tabloid",
+   "translate",
+   "tolerate"
+  ]
+ },
+ {
+  "word": "enumerate",
+  "pos": "動",
+  "meaning": "〜を列挙する、〜を数える",
+  "ipa": "/ɪˈnuːməreɪt/",
+  "example": "The report enumerates the main causes of the accident.",
+  "form": "enumerates",
+  "example_ja": "その報告書は事故の主な原因を列挙している。",
+  "level": 3,
+  "derived": [
+   "enumeration 名 列挙"
+  ],
+  "dj": [
+   "〜を発音する",
+   "〜を除外する",
+   "〜を推定する"
+  ],
+  "de": [
+   "enunciate",
+   "evaluate",
+   "emigrate"
+  ]
+ },
+ {
+  "word": "extrapolate",
+  "pos": "動",
+  "meaning": "〜を外挿する、〜を推定する",
+  "ipa": "/ɪkˈstræpəleɪt/",
+  "example": "We can extrapolate future trends from the existing data.",
+  "form": "extrapolate",
+  "example_ja": "既存のデータから将来の傾向を推定できる。",
+  "level": 3,
+  "derived": [
+   "extrapolation 名 外挿"
+  ],
+  "dj": [
+   "〜を補間する",
+   "〜を修正する",
+   "〜を収集する"
+  ],
+  "de": [
+   "interpolate",
+   "extract",
+   "exaggerate"
+  ]
+ },
+ {
+  "word": "aggregate",
+  "pos": "名",
+  "meaning": "総計、集合体",
+  "ipa": "/ˈæɡrɪɡət/",
+  "example": "The aggregate of all the scores was higher than last year.",
+  "form": "aggregate",
+  "example_ja": "全得点の総計は昨年より高かった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "平均",
+   "一部",
+   "差"
+  ],
+  "de": [
+   "aggression",
+   "aggravate",
+   "segregate"
+  ]
+ }
+]

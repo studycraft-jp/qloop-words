@@ -1,0 +1,2380 @@
+[
+{
+"word": "bake",
+"pos": "動",
+"meaning": "〜を焼く、〜をオーブンで焼く",
+"ipa": "/beɪk/",
+"example": "She likes to bake cookies for her friends on weekends.",
+"form": "bake",
+"example_ja": "彼女は週末に友達のためにクッキーを焼くのが好きだ。",
+"level": 1,
+"derived": [
+"bakery 名 パン屋"
+],
+"dj": [
+"〜を煮る",
+"〜を冷やす",
+"〜を包む"
+],
+"de": [
+"bark",
+"break",
+"bite"
+]
+},
+{
+"word": "boil",
+"pos": "動",
+"meaning": "〜を沸かす、〜をゆでる、沸騰する",
+"ipa": "/bɔɪl/",
+"example": "Boil the eggs for ten minutes before you peel them.",
+"form": "Boil",
+"example_ja": "卵の殻をむく前に10分ゆでなさい。",
+"level": 1,
+"derived": [
+"boiling 形 沸騰している"
+],
+"dj": [
+"〜を凍らせる",
+"〜を刻む",
+"〜を混ぜる"
+],
+"de": [
+"spoil",
+"coil",
+"soil"
+]
+},
+{
+"word": "chop",
+"pos": "動",
+"meaning": "〜を刻む、〜を切り刻む",
+"ipa": "/tʃɑːp/",
+"example": "He chopped the onions and added them to the soup.",
+"form": "chopped",
+"example_ja": "彼はタマネギを刻んでスープに加えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を注ぐ",
+"〜をむく",
+"〜を並べる"
+],
+"de": [
+"chip",
+"shop",
+"chap"
+]
+},
+{
+"word": "fry",
+"pos": "動",
+"meaning": "〜を油で炒める、〜を揚げる",
+"ipa": "/fraɪ/",
+"example": "Fry the vegetables in a little oil for five minutes.",
+"form": "Fry",
+"example_ja": "野菜を少量の油で5分間炒めなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を蒸す",
+"〜を干す",
+"〜を溶かす"
+],
+"de": [
+"try",
+"fly",
+"dry"
+]
+},
+{
+"word": "roast",
+"pos": "動",
+"meaning": "〜を焼く、〜をあぶる、〜をいる",
+"ipa": "/roʊst/",
+"example": "We roasted a chicken for dinner on Sunday.",
+"form": "roasted",
+"example_ja": "日曜日の夕食に私たちは鶏肉を丸焼きにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を漬ける",
+"〜を薄く切る",
+"〜を冷凍する"
+],
+"de": [
+"boast",
+"toast",
+"coast"
+]
+},
+{
+"word": "stir",
+"pos": "動",
+"meaning": "〜をかき混ぜる、〜を動かす",
+"ipa": "/stɜːr/",
+"example": "Stir the sauce slowly so that it does not burn.",
+"form": "Stir",
+"example_ja": "焦げないようにソースをゆっくりかき混ぜなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を温める",
+"〜を味見する",
+"〜を絞る"
+],
+"de": [
+"star",
+"stare",
+"steer"
+]
+},
+{
+"word": "slice",
+"pos": "動",
+"meaning": "〜を薄く切る",
+"ipa": "/slaɪs/",
+"example": "Please slice the bread and put it on the table.",
+"form": "slice",
+"example_ja": "パンを薄く切ってテーブルに置いてください。",
+"level": 1,
+"derived": [
+"slice 名 薄切り、一切れ"
+],
+"dj": [
+"〜を焼く",
+"〜をつぶす",
+"〜をふりかける"
+],
+"de": [
+"slide",
+"slight",
+"spice"
+]
+},
+{
+"word": "peel",
+"pos": "動",
+"meaning": "〜の皮をむく、はがれる",
+"ipa": "/piːl/",
+"example": "My little brother cannot peel an orange by himself yet.",
+"form": "peel",
+"example_ja": "弟はまだ自分でオレンジの皮をむけない。",
+"level": 1,
+"derived": [
+"peel 名 果物の皮"
+],
+"dj": [
+"〜を絞る",
+"〜を包む",
+"〜を洗う"
+],
+"de": [
+"peek",
+"feel",
+"steal"
+]
+},
+{
+"word": "pour",
+"pos": "動",
+"meaning": "〜を注ぐ、激しく降る",
+"ipa": "/pɔːr/",
+"example": "He poured some milk into the glass and drank it.",
+"form": "poured",
+"example_ja": "彼はグラスに牛乳を注いで飲んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をこぼす",
+"〜を飲み込む",
+"〜を混ぜる"
+],
+"de": [
+"pull",
+"power",
+"pose"
+]
+},
+{
+"word": "melt",
+"pos": "動",
+"meaning": "溶ける、〜を溶かす",
+"ipa": "/melt/",
+"example": "The ice cream began to melt in the hot sun.",
+"form": "melt",
+"example_ja": "アイスクリームは暑い日差しの中で溶け始めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"固まる",
+"腐る",
+"沸く"
+],
+"de": [
+"mend",
+"meet",
+"belt"
+]
+},
+{
+"word": "spoil",
+"pos": "動",
+"meaning": "腐る、〜をだめにする、〜を甘やかす",
+"ipa": "/spɔɪl/",
+"example": "Fish will spoil quickly if you leave it in a warm room.",
+"form": "spoil",
+"example_ja": "魚は暖かい部屋に置くとすぐに腐る。",
+"level": 2,
+"derived": [
+"spoiled 形 甘やかされた"
+],
+"dj": [
+"発酵する",
+"凍る",
+"乾く"
+],
+"de": [
+"spill",
+"soil",
+"boil"
+]
+},
+{
+"word": "rotten",
+"pos": "形",
+"meaning": "腐った、ひどい",
+"ipa": "/ˈrɑːtn/",
+"example": "There was a rotten smell coming from the old refrigerator.",
+"form": "rotten",
+"example_ja": "古い冷蔵庫から腐ったにおいがしていた。",
+"level": 2,
+"derived": [
+"rot 動 腐る"
+],
+"dj": [
+"新鮮な",
+"熟した",
+"甘い"
+],
+"de": [
+"rotary",
+"gotten",
+"rugged"
+]
+},
+{
+"word": "ripe",
+"pos": "形",
+"meaning": "熟した、機が熟した",
+"ipa": "/raɪp/",
+"example": "These peaches are ripe, so you should eat them today.",
+"form": "ripe",
+"example_ja": "この桃は熟しているので、今日食べるべきだ。",
+"level": 2,
+"derived": [
+"ripen 動 熟す"
+],
+"dj": [
+"青い",
+"腐った",
+"硬い"
+],
+"de": [
+"rich",
+"ripple",
+"wipe"
+]
+},
+{
+"word": "raw",
+"pos": "形",
+"meaning": "生の、加工していない",
+"ipa": "/rɔː/",
+"example": "Many people in Japan enjoy eating raw fish.",
+"form": "raw",
+"example_ja": "日本では多くの人が生の魚を食べて楽しむ。",
+"level": 1,
+"derived": [],
+"dj": [
+"焼いた",
+"冷たい",
+"塩辛い"
+],
+"de": [
+"row",
+"law",
+"rare"
+]
+},
+{
+"word": "bitter",
+"pos": "形",
+"meaning": "苦い、つらい、激しい",
+"ipa": "/ˈbɪtər/",
+"example": "The medicine tasted so bitter that the child refused to take it.",
+"form": "bitter",
+"example_ja": "その薬はとても苦くて、子どもは飲むのを嫌がった。",
+"level": 2,
+"derived": [
+"bitterly 副 苦々しく"
+],
+"dj": [
+"甘い",
+"辛い",
+"酸っぱい"
+],
+"de": [
+"better",
+"butter",
+"batter"
+]
+},
+{
+"word": "sour",
+"pos": "形",
+"meaning": "酸っぱい、すえた",
+"ipa": "/ˈsaʊər/",
+"example": "This lemon is too sour to eat without sugar.",
+"form": "sour",
+"example_ja": "このレモンは酸っぱすぎて砂糖なしでは食べられない。",
+"level": 2,
+"derived": [],
+"dj": [
+"苦い",
+"塩辛い",
+"香ばしい"
+],
+"de": [
+"sore",
+"source",
+"soar"
+]
+},
+{
+"word": "spicy",
+"pos": "形",
+"meaning": "香辛料のきいた、辛い",
+"ipa": "/ˈspaɪsi/",
+"example": "I cannot eat spicy food because it hurts my stomach.",
+"form": "spicy",
+"example_ja": "私は辛い食べ物を食べられない。おなかが痛くなるからだ。",
+"level": 1,
+"derived": [
+"spice 名 香辛料"
+],
+"dj": [
+"薄味の",
+"脂っこい",
+"冷たい"
+],
+"de": [
+"spacy",
+"icy",
+"juicy"
+]
+},
+{
+"word": "flavor",
+"pos": "名",
+"meaning": "風味、味",
+"ipa": "/ˈfleɪvər/",
+"example": "Fresh herbs give the soup a wonderful flavor.",
+"form": "flavor",
+"example_ja": "新鮮なハーブがスープにすばらしい風味を与える。",
+"level": 2,
+"derived": [
+"flavorful 形 風味豊かな"
+],
+"dj": [
+"食感",
+"色合い",
+"香水"
+],
+"de": [
+"favor",
+"flower",
+"floor"
+]
+},
+{
+"word": "beverage",
+"pos": "名",
+"meaning": "飲み物",
+"ipa": "/ˈbevərɪdʒ/",
+"example": "Hot and cold beverages are sold at the station.",
+"form": "beverages",
+"example_ja": "駅では温かい飲み物と冷たい飲み物が売られている。",
+"level": 2,
+"derived": [],
+"dj": [
+"調味料",
+"前菜",
+"食器"
+],
+"de": [
+"average",
+"beverly",
+"leverage"
+]
+},
+{
+"word": "snack",
+"pos": "名",
+"meaning": "軽食、おやつ",
+"ipa": "/snæk/",
+"example": "I usually eat a small snack after school.",
+"form": "snack",
+"example_ja": "私はたいてい放課後に軽いおやつを食べる。",
+"level": 1,
+"derived": [],
+"dj": [
+"朝食",
+"正餐",
+"弁当箱"
+],
+"de": [
+"snake",
+"smack",
+"stack"
+]
+},
+{
+"word": "grain",
+"pos": "名",
+"meaning": "穀物、粒",
+"ipa": "/ɡreɪn/",
+"example": "Rice is the main grain grown in many Asian countries.",
+"form": "grain",
+"example_ja": "米は多くのアジアの国々で栽培される主要な穀物だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"果物",
+"野菜",
+"肉類"
+],
+"de": [
+"grin",
+"brain",
+"drain"
+]
+},
+{
+"word": "flour",
+"pos": "名",
+"meaning": "小麦粉、粉",
+"ipa": "/ˈflaʊər/",
+"example": "You need two cups of flour to make this cake.",
+"form": "flour",
+"example_ja": "このケーキを作るには小麦粉が2カップ必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"砂糖",
+"塩",
+"油"
+],
+"de": [
+"flower",
+"floor",
+"flavor"
+]
+},
+{
+"word": "sauce",
+"pos": "名",
+"meaning": "ソース、たれ",
+"ipa": "/sɔːs/",
+"example": "He poured tomato sauce over the pasta.",
+"form": "sauce",
+"example_ja": "彼はパスタにトマトソースをかけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"皿",
+"具",
+"衣"
+],
+"de": [
+"source",
+"sausage",
+"saucer"
+]
+},
+{
+"word": "seasoning",
+"pos": "名",
+"meaning": "調味料、味付け",
+"ipa": "/ˈsiːzənɪŋ/",
+"example": "A little seasoning makes simple dishes taste much better.",
+"form": "seasoning",
+"example_ja": "少しの調味料でシンプルな料理がずっとおいしくなる。",
+"level": 3,
+"derived": [
+"season 動 〜に味をつける"
+],
+"dj": [
+"保存料",
+"食材",
+"盛り付け"
+],
+"de": [
+"reasoning",
+"seasonal",
+"sensing"
+]
+},
+{
+"word": "spice",
+"pos": "名",
+"meaning": "香辛料、スパイス",
+"ipa": "/spaɪs/",
+"example": "Curry gets its strong smell from many kinds of spice.",
+"form": "spice",
+"example_ja": "カレーの強い香りは多くの種類の香辛料から来ている。",
+"level": 2,
+"derived": [
+"spicy 形 香辛料のきいた"
+],
+"dj": [
+"野菜",
+"穀物",
+"砂糖"
+],
+"de": [
+"slice",
+"space",
+"price"
+]
+},
+{
+"word": "seafood",
+"pos": "名",
+"meaning": "魚介類、海産物",
+"ipa": "/ˈsiːfuːd/",
+"example": "This restaurant is famous for its fresh seafood.",
+"form": "seafood",
+"example_ja": "このレストランは新鮮な魚介類で有名だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"乳製品",
+"穀物",
+"肉料理"
+],
+"de": [
+"seaside",
+"feed",
+"seaweed"
+]
+},
+{
+"word": "mushroom",
+"pos": "名",
+"meaning": "キノコ",
+"ipa": "/ˈmʌʃruːm/",
+"example": "Some wild mushrooms are poisonous and dangerous to eat.",
+"form": "mushrooms",
+"example_ja": "野生のキノコには毒があり食べると危険なものもある。",
+"level": 1,
+"derived": [],
+"dj": [
+"海藻",
+"木の実",
+"根菜"
+],
+"de": [
+"mustard",
+"bedroom",
+"museum"
+]
+},
+{
+"word": "cabbage",
+"pos": "名",
+"meaning": "キャベツ",
+"ipa": "/ˈkæbɪdʒ/",
+"example": "My mother cut the cabbage into thin pieces.",
+"form": "cabbage",
+"example_ja": "母はキャベツを細く切った。",
+"level": 1,
+"derived": [],
+"dj": [
+"ホウレンソウ",
+"ニンジン",
+"カボチャ"
+],
+"de": [
+"cottage",
+"package",
+"baggage"
+]
+},
+{
+"word": "pumpkin",
+"pos": "名",
+"meaning": "カボチャ",
+"ipa": "/ˈpʌmpkɪn/",
+"example": "Children in America make lanterns from pumpkins at Halloween.",
+"form": "pumpkins",
+"example_ja": "アメリカの子どもたちはハロウィーンにカボチャでランタンを作る。",
+"level": 1,
+"derived": [],
+"dj": [
+"サツマイモ",
+"トウモロコシ",
+"大根"
+],
+"de": [
+"bumpkin",
+"napkin",
+"hunkin"
+]
+},
+{
+"word": "honey",
+"pos": "名",
+"meaning": "ハチミツ",
+"ipa": "/ˈhʌni/",
+"example": "Bees make honey from the nectar of flowers.",
+"form": "honey",
+"example_ja": "ミツバチは花の蜜からハチミツを作る。",
+"level": 1,
+"derived": [],
+"dj": [
+"砂糖",
+"牛乳",
+"ジャム"
+],
+"de": [
+"money",
+"hobby",
+"funny"
+]
+},
+{
+"word": "chew",
+"pos": "動",
+"meaning": "〜をかむ、〜をかみ砕く",
+"ipa": "/tʃuː/",
+"example": "You should chew your food well before you swallow it.",
+"form": "chew",
+"example_ja": "飲み込む前に食べ物をよくかむべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をなめる",
+"〜を吐き出す",
+"〜を味わう"
+],
+"de": [
+"choose",
+"chop",
+"chase"
+]
+},
+{
+"word": "swallow",
+"pos": "動",
+"meaning": "〜を飲み込む、〜を鵜呑みにする",
+"ipa": "/ˈswɑːloʊ/",
+"example": "It hurt to swallow because she had a bad cold.",
+"form": "swallow",
+"example_ja": "ひどい風邪をひいていたので、彼女は飲み込むと痛かった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をかむ",
+"〜を吐く",
+"〜をかじる"
+],
+"de": [
+"follow",
+"wallow",
+"allow"
+]
+},
+{
+"word": "digest",
+"pos": "動",
+"meaning": "〜を消化する、〜を理解する",
+"ipa": "/daɪˈdʒest/",
+"example": "Some people cannot digest milk without feeling sick.",
+"form": "digest",
+"example_ja": "気分が悪くならずに牛乳を消化できない人もいる。",
+"level": 3,
+"derived": [
+"digestion 名 消化"
+],
+"dj": [
+"〜を吸収する",
+"〜を排出する",
+"〜を調理する"
+],
+"de": [
+"divest",
+"suggest",
+"digit"
+]
+},
+{
+"word": "starve",
+"pos": "動",
+"meaning": "飢える、餓死する",
+"ipa": "/stɑːrv/",
+"example": "Many animals starve during the long cold winter.",
+"form": "starve",
+"example_ja": "長く寒い冬の間に多くの動物が飢える。",
+"level": 3,
+"derived": [
+"starvation 名 飢餓"
+],
+"dj": [
+"渇く",
+"太る",
+"疲れ果てる"
+],
+"de": [
+"carve",
+"serve",
+"starch"
+]
+},
+{
+"word": "feast",
+"pos": "名",
+"meaning": "ごちそう、祝宴",
+"ipa": "/fiːst/",
+"example": "The villagers held a big feast to celebrate the harvest.",
+"form": "feast",
+"example_ja": "村人たちは収穫を祝って盛大な宴を開いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"断食",
+"軽食",
+"配給"
+],
+"de": [
+"fist",
+"least",
+"beast"
+]
+},
+{
+"word": "calorie",
+"pos": "名",
+"meaning": "カロリー、熱量",
+"ipa": "/ˈkæləri/",
+"example": "Fried food has more calories than boiled food.",
+"form": "calories",
+"example_ja": "揚げ物はゆでた食べ物よりカロリーが高い。",
+"level": 2,
+"derived": [],
+"dj": [
+"体重",
+"糖分",
+"塩分"
+],
+"de": [
+"gallery",
+"salary",
+"colony"
+]
+},
+{
+"word": "protein",
+"pos": "名",
+"meaning": "たんぱく質",
+"ipa": "/ˈproʊtiːn/",
+"example": "Eggs, beans, and fish are all good sources of protein.",
+"form": "protein",
+"example_ja": "卵、豆、魚はどれも良いたんぱく質源だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"脂肪",
+"炭水化物",
+"繊維"
+],
+"de": [
+"protest",
+"protect",
+"proton"
+]
+},
+{
+"word": "edible",
+"pos": "形",
+"meaning": "食べられる、食用の",
+"ipa": "/ˈedəbl/",
+"example": "Not all wild plants in the forest are edible.",
+"form": "edible",
+"example_ja": "森の野生植物がすべて食べられるわけではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"有毒な",
+"保存できる",
+"栄養のある"
+],
+"de": [
+"eligible",
+"audible",
+"credible"
+]
+},
+{
+"word": "organic",
+"pos": "形",
+"meaning": "有機栽培の、有機の",
+"ipa": "/ɔːrˈɡænɪk/",
+"example": "She buys organic vegetables because they are grown without chemicals.",
+"form": "organic",
+"example_ja": "化学薬品を使わずに育てられるので、彼女は有機野菜を買う。",
+"level": 2,
+"derived": [
+"organism 名 生物"
+],
+"dj": [
+"冷凍の",
+"加工された",
+"輸入された"
+],
+"de": [
+"organize",
+"oceanic",
+"energetic"
+]
+},
+{
+"word": "leftover",
+"pos": "名",
+"meaning": "残り物、食べ残し",
+"ipa": "/ˈleftoʊvər/",
+"example": "We ate the leftovers from last night for lunch.",
+"form": "leftovers",
+"example_ja": "私たちは昨夜の残り物を昼食に食べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"注文品",
+"見本",
+"贈り物"
+],
+"de": [
+"takeover",
+"hangover",
+"turnover"
+]
+},
+{
+"word": "portion",
+"pos": "名",
+"meaning": "一人前、部分、分け前",
+"ipa": "/ˈpɔːrʃn/",
+"example": "The portions at this restaurant are too large for me.",
+"form": "portions",
+"example_ja": "このレストランの一人前の量は私には多すぎる。",
+"level": 2,
+"derived": [],
+"dj": [
+"値段",
+"席",
+"割引"
+],
+"de": [
+"potion",
+"position",
+"proportion"
+]
+},
+{
+"word": "garment",
+"pos": "名",
+"meaning": "衣服、衣類",
+"ipa": "/ˈɡɑːrmənt/",
+"example": "This garment is made by hand from natural materials.",
+"form": "garment",
+"example_ja": "この衣服は天然素材から手作業で作られている。",
+"level": 3,
+"derived": [],
+"dj": [
+"布地",
+"装飾品",
+"履物"
+],
+"de": [
+"garden",
+"garlic",
+"government"
+]
+},
+{
+"word": "fabric",
+"pos": "名",
+"meaning": "布地、織物、構造",
+"ipa": "/ˈfæbrɪk/",
+"example": "The fabric of this shirt is soft and comfortable.",
+"form": "fabric",
+"example_ja": "このシャツの生地は柔らかくて着心地がよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"工場",
+"糸",
+"模様"
+],
+"de": [
+"fabulous",
+"factory",
+"frantic"
+]
+},
+{
+"word": "cotton",
+"pos": "名",
+"meaning": "綿、木綿",
+"ipa": "/ˈkɑːtn/",
+"example": "Cotton shirts are comfortable to wear in summer.",
+"form": "Cotton",
+"example_ja": "綿のシャツは夏に着ると快適だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"絹",
+"羊毛",
+"麻"
+],
+"de": [
+"button",
+"bottom",
+"cottage"
+]
+},
+{
+"word": "wool",
+"pos": "名",
+"meaning": "羊毛、毛織物",
+"ipa": "/wʊl/",
+"example": "My grandmother knitted a warm sweater from soft wool.",
+"form": "wool",
+"example_ja": "祖母は柔らかい羊毛で暖かいセーターを編んでくれた。",
+"level": 1,
+"derived": [
+"woolen 形 羊毛の"
+],
+"dj": [
+"革",
+"綿",
+"ゴム"
+],
+"de": [
+"wood",
+"wolf",
+"pool"
+]
+},
+{
+"word": "silk",
+"pos": "名",
+"meaning": "絹、絹織物",
+"ipa": "/sɪlk/",
+"example": "The dress was made of pure silk and looked very elegant.",
+"form": "silk",
+"example_ja": "そのドレスは純粋な絹でできていて、とても上品に見えた。",
+"level": 1,
+"derived": [
+"silky 形 絹のような"
+],
+"dj": [
+"麻",
+"ナイロン",
+"毛皮"
+],
+"de": [
+"milk",
+"sick",
+"skill"
+]
+},
+{
+"word": "leather",
+"pos": "名",
+"meaning": "革、皮革",
+"ipa": "/ˈleðər/",
+"example": "He bought a pair of leather shoes for the interview.",
+"form": "leather",
+"example_ja": "彼は面接のために革靴を一足買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"ゴム",
+"ビニール",
+"綿"
+],
+"de": [
+"feather",
+"weather",
+"lather"
+]
+},
+{
+"word": "fashion",
+"pos": "名",
+"meaning": "流行、ファッション、方法",
+"ipa": "/ˈfæʃn/",
+"example": "Young people are often interested in the latest fashion.",
+"form": "fashion",
+"example_ja": "若者はしばしば最新の流行に関心がある。",
+"level": 1,
+"derived": [
+"fashionable 形 流行の"
+],
+"dj": [
+"伝統",
+"化粧",
+"値段"
+],
+"de": [
+"passion",
+"fascinate",
+"cushion"
+]
+},
+{
+"word": "costume",
+"pos": "名",
+"meaning": "衣装、民族衣装、仮装",
+"ipa": "/ˈkɑːstuːm/",
+"example": "The children wore costumes at the school festival.",
+"form": "costumes",
+"example_ja": "子どもたちは学園祭で衣装を着た。",
+"level": 2,
+"derived": [],
+"dj": [
+"制服",
+"下着",
+"作業着"
+],
+"de": [
+"custom",
+"customer",
+"consume"
+]
+},
+{
+"word": "outfit",
+"pos": "名",
+"meaning": "服装一式、装備",
+"ipa": "/ˈaʊtfɪt/",
+"example": "She chose a bright outfit for the party.",
+"form": "outfit",
+"example_ja": "彼女はパーティーのために明るい服装を選んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"化粧",
+"髪型",
+"持ち物"
+],
+"de": [
+"output",
+"outlet",
+"outline"
+]
+},
+{
+"word": "sleeve",
+"pos": "名",
+"meaning": "そで",
+"ipa": "/sliːv/",
+"example": "He rolled up his sleeves and began to wash the dishes.",
+"form": "sleeves",
+"example_ja": "彼はそでをまくって皿を洗い始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"えり",
+"ポケット",
+"すそ"
+],
+"de": [
+"sleep",
+"steel",
+"leave"
+]
+},
+{
+"word": "collar",
+"pos": "名",
+"meaning": "えり、首輪",
+"ipa": "/ˈkɑːlər/",
+"example": "The collar of his shirt was dirty after the long day.",
+"form": "collar",
+"example_ja": "長い一日のあと、彼のシャツのえりは汚れていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"そで",
+"ボタン",
+"ひも"
+],
+"de": [
+"color",
+"collect",
+"dollar"
+]
+},
+{
+"word": "pocket",
+"pos": "名",
+"meaning": "ポケット、所持金",
+"ipa": "/ˈpɑːkɪt/",
+"example": "He put the key in his pocket and left the house.",
+"form": "pocket",
+"example_ja": "彼は鍵をポケットに入れて家を出た。",
+"level": 1,
+"derived": [],
+"dj": [
+"財布",
+"かばん",
+"引き出し"
+],
+"de": [
+"packet",
+"rocket",
+"socket"
+]
+},
+{
+"word": "button",
+"pos": "名",
+"meaning": "ボタン、ボタンを押す",
+"ipa": "/ˈbʌtn/",
+"example": "A button came off my coat while I was walking.",
+"form": "button",
+"example_ja": "歩いているときにコートのボタンが取れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ひも",
+"針",
+"留め金"
+],
+"de": [
+"butter",
+"cotton",
+"bottom"
+]
+},
+{
+"word": "zipper",
+"pos": "名",
+"meaning": "ファスナー、チャック",
+"ipa": "/ˈzɪpər/",
+"example": "The zipper on my bag is broken and will not close.",
+"form": "zipper",
+"example_ja": "私のかばんのファスナーが壊れて閉まらない。",
+"level": 2,
+"derived": [],
+"dj": [
+"ベルト",
+"えり",
+"ひも"
+],
+"de": [
+"zero",
+"ripper",
+"slipper"
+]
+},
+{
+"word": "glove",
+"pos": "名",
+"meaning": "手袋",
+"ipa": "/ɡlʌv/",
+"example": "It was so cold that I had to wear gloves.",
+"form": "gloves",
+"example_ja": "とても寒かったので手袋をはめなければならなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"靴下",
+"帽子",
+"長靴"
+],
+"de": [
+"love",
+"globe",
+"grove"
+]
+},
+{
+"word": "scarf",
+"pos": "名",
+"meaning": "マフラー、スカーフ",
+"ipa": "/skɑːrf/",
+"example": "She wrapped a red scarf around her neck.",
+"form": "scarf",
+"example_ja": "彼女は赤いマフラーを首に巻いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"手袋",
+"帽子",
+"ネクタイ"
+],
+"de": [
+"scar",
+"scare",
+"scarce"
+]
+},
+{
+"word": "sweater",
+"pos": "名",
+"meaning": "セーター",
+"ipa": "/ˈswetər/",
+"example": "Put on a sweater because it is cold outside.",
+"form": "sweater",
+"example_ja": "外は寒いからセーターを着なさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"上着",
+"下着",
+"水着"
+],
+"de": [
+"sweeter",
+"weather",
+"swearer"
+]
+},
+{
+"word": "stitch",
+"pos": "名",
+"meaning": "ひと針、縫い目",
+"ipa": "/stɪtʃ/",
+"example": "A small stitch can fix the hole in your sock.",
+"form": "stitch",
+"example_ja": "ひと針縫えば靴下の穴は直せる。",
+"level": 3,
+"derived": [],
+"dj": [
+"しわ",
+"折り目",
+"結び目"
+],
+"de": [
+"switch",
+"sketch",
+"stretch"
+]
+},
+{
+"word": "sew",
+"pos": "動",
+"meaning": "〜を縫う、縫い物をする",
+"ipa": "/soʊ/",
+"example": "My mother taught me how to sew a button.",
+"form": "sew",
+"example_ja": "母はボタンの縫い付け方を教えてくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を編む",
+"〜を染める",
+"〜をほどく"
+],
+"de": [
+"sow",
+"saw",
+"sue"
+]
+},
+{
+"word": "tailor",
+"pos": "名",
+"meaning": "仕立て屋",
+"ipa": "/ˈteɪlər/",
+"example": "The tailor made a suit that fit him perfectly.",
+"form": "tailor",
+"example_ja": "仕立て屋は彼にぴったり合うスーツを作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"洗濯屋",
+"靴屋",
+"呉服商"
+],
+"de": [
+"trailer",
+"tailgate",
+"taylor"
+]
+},
+{
+"word": "wardrobe",
+"pos": "名",
+"meaning": "洋服だんす、持ち衣装",
+"ipa": "/ˈwɔːrdroʊb/",
+"example": "She hung her coat in the wardrobe.",
+"form": "wardrobe",
+"example_ja": "彼女はコートを洋服だんすにかけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"靴箱",
+"食器棚",
+"本棚"
+],
+"de": [
+"warden",
+"wardroom",
+"wardress"
+]
+},
+{
+"word": "jewelry",
+"pos": "名",
+"meaning": "宝石類、装身具",
+"ipa": "/ˈdʒuːəlri/",
+"example": "She keeps her jewelry in a small wooden box.",
+"form": "jewelry",
+"example_ja": "彼女は宝石類を小さな木の箱にしまっている。",
+"level": 2,
+"derived": [
+"jewel 名 宝石"
+],
+"dj": [
+"化粧品",
+"衣類",
+"食器"
+],
+"de": [
+"jury",
+"journey",
+"luxury"
+]
+},
+{
+"word": "stylish",
+"pos": "形",
+"meaning": "おしゃれな、流行の",
+"ipa": "/ˈstaɪlɪʃ/",
+"example": "He always wears stylish clothes to work.",
+"form": "stylish",
+"example_ja": "彼はいつもおしゃれな服を着て仕事に行く。",
+"level": 2,
+"derived": [
+"style 名 様式"
+],
+"dj": [
+"地味な",
+"丈夫な",
+"安価な"
+],
+"de": [
+"selfish",
+"stable",
+"stormy"
+]
+},
+{
+"word": "shabby",
+"pos": "形",
+"meaning": "みすぼらしい、着古した",
+"ipa": "/ˈʃæbi/",
+"example": "The old man wore a shabby coat in the cold.",
+"form": "shabby",
+"example_ja": "その老人は寒い中、みすぼらしいコートを着ていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"上品な",
+"清潔な",
+"派手な"
+],
+"de": [
+"shady",
+"sloppy",
+"shaky"
+]
+},
+{
+"word": "wrinkle",
+"pos": "名",
+"meaning": "しわ",
+"ipa": "/ˈrɪŋkl/",
+"example": "Iron your shirt to remove the wrinkles.",
+"form": "wrinkles",
+"example_ja": "しわを取るためにシャツにアイロンをかけなさい。",
+"level": 2,
+"derived": [
+"wrinkled 形 しわの寄った"
+],
+"dj": [
+"しみ",
+"ほつれ",
+"折り目"
+],
+"de": [
+"twinkle",
+"sprinkle",
+"wrinkly"
+]
+},
+{
+"word": "apartment",
+"pos": "名",
+"meaning": "アパート、マンションの一室",
+"ipa": "/əˈpɑːrtmənt/",
+"example": "They live in a small apartment near the station.",
+"form": "apartment",
+"example_ja": "彼らは駅の近くの小さなアパートに住んでいる。",
+"level": 1,
+"derived": [],
+"dj": [
+"一戸建て",
+"寮",
+"別荘"
+],
+"de": [
+"department",
+"appointment",
+"argument"
+]
+},
+{
+"word": "landlord",
+"pos": "名",
+"meaning": "家主、大家",
+"ipa": "/ˈlændlɔːrd/",
+"example": "The landlord asked us to pay the rent by Friday.",
+"form": "landlord",
+"example_ja": "大家は私たちに金曜日までに家賃を払うよう求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"借家人",
+"不動産屋",
+"管理人"
+],
+"de": [
+"landmark",
+"landlady",
+"warlord"
+]
+},
+{
+"word": "tenant",
+"pos": "名",
+"meaning": "借家人、テナント",
+"ipa": "/ˈtenənt/",
+"example": "The tenant complained that the heater did not work.",
+"form": "tenant",
+"example_ja": "借家人は暖房が動かないと苦情を言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"家主",
+"隣人",
+"客人"
+],
+"de": [
+"tendon",
+"tenor",
+"tenet"
+]
+},
+{
+"word": "rent",
+"pos": "名",
+"meaning": "家賃、使用料",
+"ipa": "/rent/",
+"example": "The rent in big cities is very high these days.",
+"form": "rent",
+"example_ja": "最近は大都市の家賃がとても高い。",
+"level": 1,
+"derived": [
+"rent 動 〜を賃借りする"
+],
+"dj": [
+"税金",
+"頭金",
+"光熱費"
+],
+"de": [
+"rest",
+"rant",
+"vent"
+]
+},
+{
+"word": "mortgage",
+"pos": "名",
+"meaning": "住宅ローン、抵当",
+"ipa": "/ˈmɔːrɡɪdʒ/",
+"example": "They took out a mortgage to buy their first house.",
+"form": "mortgage",
+"example_ja": "彼らは初めての家を買うために住宅ローンを組んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"保険",
+"預金",
+"遺産"
+],
+"de": [
+"message",
+"marriage",
+"mileage"
+]
+},
+{
+"word": "residence",
+"pos": "名",
+"meaning": "住居、居住",
+"ipa": "/ˈrezɪdəns/",
+"example": "The president's official residence is guarded day and night.",
+"form": "residence",
+"example_ja": "大統領の公邸は昼も夜も警備されている。",
+"level": 3,
+"derived": [
+"resident 名 居住者"
+],
+"dj": [
+"事務所",
+"別荘",
+"病院"
+],
+"de": [
+"resistance",
+"evidence",
+"presidency"
+]
+},
+{
+"word": "cottage",
+"pos": "名",
+"meaning": "小さな家、山小屋風の家",
+"ipa": "/ˈkɑːtɪdʒ/",
+"example": "We rented a cottage by the lake for the summer.",
+"form": "cottage",
+"example_ja": "私たちは夏の間、湖畔の小さな家を借りた。",
+"level": 2,
+"derived": [],
+"dj": [
+"宮殿",
+"高層ビル",
+"倉庫"
+],
+"de": [
+"cabbage",
+"courage",
+"cotter"
+]
+},
+{
+"word": "mansion",
+"pos": "名",
+"meaning": "大邸宅、豪邸",
+"ipa": "/ˈmænʃn/",
+"example": "The rich man lives in a huge mansion on the hill.",
+"form": "mansion",
+"example_ja": "その金持ちは丘の上の巨大な邸宅に住んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"小屋",
+"団地",
+"城壁"
+],
+"de": [
+"mission",
+"tension",
+"passion"
+]
+},
+{
+"word": "roof",
+"pos": "名",
+"meaning": "屋根",
+"ipa": "/ruːf/",
+"example": "The roof of the old house was covered with snow.",
+"form": "roof",
+"example_ja": "古い家の屋根は雪でおおわれていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"壁",
+"床",
+"天窓"
+],
+"de": [
+"proof",
+"hoof",
+"rood"
+]
+},
+{
+"word": "chimney",
+"pos": "名",
+"meaning": "煙突",
+"ipa": "/ˈtʃɪmni/",
+"example": "Smoke was rising from the chimney of the small house.",
+"form": "chimney",
+"example_ja": "小さな家の煙突から煙が立ちのぼっていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"暖炉",
+"換気扇",
+"排水管"
+],
+"de": [
+"chimpanzee",
+"kidney",
+"chemistry"
+]
+},
+{
+"word": "attic",
+"pos": "名",
+"meaning": "屋根裏部屋",
+"ipa": "/ˈætɪk/",
+"example": "We found some old photos in the attic.",
+"form": "attic",
+"example_ja": "私たちは屋根裏部屋で古い写真を見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地下室",
+"物置",
+"寝室"
+],
+"de": [
+"atlas",
+"attack",
+"antique"
+]
+},
+{
+"word": "corridor",
+"pos": "名",
+"meaning": "廊下、通路",
+"ipa": "/ˈkɔːrɪdɔːr/",
+"example": "Students are not allowed to run in the school corridor.",
+"form": "corridor",
+"example_ja": "生徒は学校の廊下を走ってはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"階段",
+"玄関",
+"出口"
+],
+"de": [
+"correct",
+"collider",
+"coordinate"
+]
+},
+{
+"word": "porch",
+"pos": "名",
+"meaning": "ポーチ、玄関先",
+"ipa": "/pɔːrtʃ/",
+"example": "The old man sat on the porch and read the newspaper.",
+"form": "porch",
+"example_ja": "老人はポーチに座って新聞を読んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"地下室",
+"裏庭",
+"車庫"
+],
+"de": [
+"perch",
+"torch",
+"poach"
+]
+},
+{
+"word": "lawn",
+"pos": "名",
+"meaning": "芝生",
+"ipa": "/lɔːn/",
+"example": "My father cuts the lawn every Sunday morning.",
+"form": "lawn",
+"example_ja": "父は毎週日曜の朝に芝を刈る。",
+"level": 2,
+"derived": [],
+"dj": [
+"花壇",
+"菜園",
+"池"
+],
+"de": [
+"loan",
+"lawyer",
+"dawn"
+]
+},
+{
+"word": "plumbing",
+"pos": "名",
+"meaning": "配管、水道設備",
+"ipa": "/ˈplʌmɪŋ/",
+"example": "The plumbing in this old building often breaks down.",
+"form": "plumbing",
+"example_ja": "この古い建物の配管はよく故障する。",
+"level": 3,
+"derived": [
+"plumber 名 配管工"
+],
+"dj": [
+"電気配線",
+"暖房設備",
+"屋根板"
+],
+"de": [
+"plumage",
+"planning",
+"plugging"
+]
+},
+{
+"word": "faucet",
+"pos": "名",
+"meaning": "蛇口",
+"ipa": "/ˈfɔːsɪt/",
+"example": "Please turn off the faucet when you brush your teeth.",
+"form": "faucet",
+"example_ja": "歯を磨くときは蛇口を閉めてください。",
+"level": 3,
+"derived": [],
+"dj": [
+"排水口",
+"栓抜き",
+"給水塔"
+],
+"de": [
+"fossil",
+"faculty",
+"forfeit"
+]
+},
+{
+"word": "stove",
+"pos": "名",
+"meaning": "コンロ、ストーブ",
+"ipa": "/stoʊv/",
+"example": "Do not leave the stove on when you go out.",
+"form": "stove",
+"example_ja": "外出するときはコンロをつけっぱなしにしてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"冷蔵庫",
+"食器棚",
+"流し台"
+],
+"de": [
+"store",
+"stone",
+"stroke"
+]
+},
+{
+"word": "oven",
+"pos": "名",
+"meaning": "オーブン、天火",
+"ipa": "/ˈʌvn/",
+"example": "Heat the oven to 200 degrees before you put in the pie.",
+"form": "oven",
+"example_ja": "パイを入れる前にオーブンを200度に温めなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"電子レンジ",
+"冷凍庫",
+"炊飯器"
+],
+"de": [
+"open",
+"over",
+"even"
+]
+},
+{
+"word": "curtain",
+"pos": "名",
+"meaning": "カーテン、幕",
+"ipa": "/ˈkɜːrtn/",
+"example": "She closed the curtains to keep the sunlight out.",
+"form": "curtains",
+"example_ja": "彼女は日光をさえぎるためにカーテンを閉めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ガラス戸",
+"ブラインド",
+"網戸"
+],
+"de": [
+"certain",
+"curtail",
+"cushion"
+]
+},
+{
+"word": "carpet",
+"pos": "名",
+"meaning": "じゅうたん、カーペット",
+"ipa": "/ˈkɑːrpɪt/",
+"example": "A thick carpet covers the floor of the living room.",
+"form": "carpet",
+"example_ja": "厚いじゅうたんが居間の床を覆っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"畳",
+"壁紙",
+"座布団"
+],
+"de": [
+"carpenter",
+"carrot",
+"cabinet"
+]
+},
+{
+"word": "drawer",
+"pos": "名",
+"meaning": "引き出し",
+"ipa": "/drɔːr/",
+"example": "He kept his passport in the top drawer of the desk.",
+"form": "drawer",
+"example_ja": "彼はパスポートを机の一番上の引き出しに入れていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"鍵",
+"棚",
+"箱"
+],
+"de": [
+"draw",
+"drawing",
+"dryer"
+]
+},
+{
+"word": "closet",
+"pos": "名",
+"meaning": "クローゼット、押し入れ",
+"ipa": "/ˈklɑːzɪt/",
+"example": "She keeps winter clothes in the closet in the hall.",
+"form": "closet",
+"example_ja": "彼女は冬服を廊下のクローゼットにしまっている。",
+"level": 2,
+"derived": [],
+"dj": [
+"金庫",
+"地下室",
+"物干し台"
+],
+"de": [
+"closer",
+"cabinet",
+"closure"
+]
+},
+{
+"word": "vacuum",
+"pos": "名",
+"meaning": "真空、電気掃除機",
+"ipa": "/ˈvækjuːm/",
+"example": "He used a vacuum to clean the carpet in the room.",
+"form": "vacuum",
+"example_ja": "彼は部屋のカーペットを掃除機できれいにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"ほうき",
+"洗濯機",
+"加湿器"
+],
+"de": [
+"volume",
+"valuable",
+"vacation"
+]
+},
+{
+"word": "sweep",
+"pos": "動",
+"meaning": "〜を掃く、〜を一掃する",
+"ipa": "/swiːp/",
+"example": "Every morning she sweeps the leaves from the front yard.",
+"form": "sweeps",
+"example_ja": "毎朝彼女は前庭の落ち葉を掃く。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を拭く",
+"〜を磨く",
+"〜を捨てる"
+],
+"de": [
+"sweat",
+"sleep",
+"swing"
+]
+},
+{
+"word": "scrub",
+"pos": "動",
+"meaning": "〜をごしごし洗う、こする",
+"ipa": "/skrʌb/",
+"example": "He scrubbed the dirty floor with a hard brush.",
+"form": "scrubbed",
+"example_ja": "彼は硬いブラシで汚れた床をごしごし洗った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をすすぐ",
+"〜を乾かす",
+"〜をなでる"
+],
+"de": [
+"scrap",
+"shrub",
+"scratch"
+]
+},
+{
+"word": "renovate",
+"pos": "動",
+"meaning": "〜を改装する、〜を修復する",
+"ipa": "/ˈrenəveɪt/",
+"example": "They plan to renovate the kitchen next spring.",
+"form": "renovate",
+"example_ja": "彼らは来春に台所を改装するつもりだ。",
+"level": 3,
+"derived": [
+"renovation 名 改装"
+],
+"dj": [
+"〜を取り壊す",
+"〜を売却する",
+"〜を設計する"
+],
+"de": [
+"innovate",
+"renew",
+"remove"
+]
+},
+{
+"word": "spacious",
+"pos": "形",
+"meaning": "広々とした、ゆとりのある",
+"ipa": "/ˈspeɪʃəs/",
+"example": "The new apartment has a spacious living room.",
+"form": "spacious",
+"example_ja": "その新しいアパートには広々とした居間がある。",
+"level": 2,
+"derived": [
+"space 名 空間"
+],
+"dj": [
+"狭苦しい",
+"薄暗い",
+"豪華な"
+],
+"de": [
+"special",
+"gracious",
+"specious"
+]
+},
+{
+"word": "cozy",
+"pos": "形",
+"meaning": "居心地のよい、こぢんまりした",
+"ipa": "/ˈkoʊzi/",
+"example": "We spent a cozy evening by the fire.",
+"form": "cozy",
+"example_ja": "私たちは暖炉のそばで居心地のよい夜を過ごした。",
+"level": 2,
+"derived": [],
+"dj": [
+"騒がしい",
+"寒々とした",
+"古めかしい"
+],
+"de": [
+"crazy",
+"cloudy",
+"dozy"
+]
+},
+{
+"word": "tidy",
+"pos": "形",
+"meaning": "きちんとした、整頓された",
+"ipa": "/ˈtaɪdi/",
+"example": "Please keep your room tidy so you can find things easily.",
+"form": "tidy",
+"example_ja": "物を簡単に見つけられるよう、部屋を整頓しておきなさい。",
+"level": 2,
+"derived": [
+"tidy 動 〜を片付ける"
+],
+"dj": [
+"散らかった",
+"古びた",
+"暗い"
+],
+"de": [
+"tiny",
+"tight",
+"dirty"
+]
+},
+{
+"word": "vacant",
+"pos": "形",
+"meaning": "空いている、空室の",
+"ipa": "/ˈveɪkənt/",
+"example": "There are no vacant rooms in the hotel tonight.",
+"form": "vacant",
+"example_ja": "今夜そのホテルに空室はない。",
+"level": 3,
+"derived": [
+"vacancy 名 空室"
+],
+"dj": [
+"満員の",
+"予約済みの",
+"貸出中の"
+],
+"de": [
+"vacuum",
+"valiant",
+"variant"
+]
+},
+{
+"word": "shelter",
+"pos": "名",
+"meaning": "避難所、雨宿りの場所、保護",
+"ipa": "/ˈʃeltər/",
+"example": "We found shelter from the rain under a big tree.",
+"form": "shelter",
+"example_ja": "私たちは大きな木の下で雨宿りをした。",
+"level": 2,
+"derived": [],
+"dj": [
+"日よけ",
+"出口",
+"囲い"
+],
+"de": [
+"shelf",
+"shatter",
+"filter"
+]
+},
+{
+"word": "brick",
+"pos": "名",
+"meaning": "レンガ",
+"ipa": "/brɪk/",
+"example": "The old school building was made of red brick.",
+"form": "brick",
+"example_ja": "古い校舎は赤いレンガで造られていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"丸太",
+"瓦",
+"コンクリート"
+],
+"de": [
+"brink",
+"brisk",
+"trick"
+]
+},
+{
+"word": "purchase",
+"pos": "動",
+"meaning": "〜を購入する",
+"ipa": "/ˈpɜːrtʃəs/",
+"example": "You can purchase tickets at the door.",
+"form": "purchase",
+"example_ja": "チケットは入口で購入できる。",
+"level": 2,
+"derived": [
+"purchase 名 購入"
+],
+"dj": [
+"〜を売る",
+"〜を返品する",
+"〜を予約する"
+],
+"de": [
+"purpose",
+"pursue",
+"purchasing"
+]
+},
+{
+"word": "merchant",
+"pos": "名",
+"meaning": "商人、貿易商",
+"ipa": "/ˈmɜːrtʃənt/",
+"example": "The merchant sold silk and spices from distant countries.",
+"form": "merchant",
+"example_ja": "その商人は遠い国々の絹や香辛料を売っていた。",
+"level": 3,
+"derived": [
+"merchandise 名 商品"
+],
+"dj": [
+"職人",
+"銀行家",
+"農民"
+],
+"de": [
+"mercy",
+"marching",
+"mechanic"
+]
+},
+{
+"word": "retail",
+"pos": "名",
+"meaning": "小売り",
+"ipa": "/ˈriːteɪl/",
+"example": "The retail price is higher than the price in the factory.",
+"form": "retail",
+"example_ja": "小売価格は工場での価格よりも高い。",
+"level": 3,
+"derived": [
+"retailer 名 小売業者"
+],
+"dj": [
+"卸売り",
+"輸出",
+"通販"
+],
+"de": [
+"detail",
+"retain",
+"remail"
+]
+},
+{
+"word": "wholesale",
+"pos": "名",
+"meaning": "卸売り",
+"ipa": "/ˈhoʊlseɪl/",
+"example": "The shop buys goods at wholesale and sells them cheaply.",
+"form": "wholesale",
+"example_ja": "その店は卸売りで商品を買い、安く売っている。",
+"level": 3,
+"derived": [
+"wholesaler 名 卸売業者"
+],
+"dj": [
+"小売り",
+"特売",
+"委託販売"
+],
+"de": [
+"wholesome",
+"holiday",
+"hotsale"
+]
+},
+{
+"word": "afford",
+"pos": "動",
+"meaning": "〜する余裕がある、〜を買う金がある",
+"ipa": "/əˈfɔːrd/",
+"example": "I cannot afford a new computer this month.",
+"form": "afford",
+"example_ja": "私は今月は新しいパソコンを買う余裕がない。",
+"level": 2,
+"derived": [
+"affordable 形 手ごろな"
+],
+"dj": [
+"〜を節約する",
+"〜を貯める",
+"〜を借りる"
+],
+"de": [
+"offend",
+"effort",
+"award"
+]
+},
+{
+"word": "costly",
+"pos": "形",
+"meaning": "高価な、犠牲の大きい",
+"ipa": "/ˈkɔːstli/",
+"example": "Repairing the old car would be too costly.",
+"form": "costly",
+"example_ja": "その古い車を修理するのは費用がかかりすぎるだろう。",
+"level": 2,
+"derived": [],
+"dj": [
+"安価な",
+"手ごろな",
+"無料の"
+],
+"de": [
+"ghostly",
+"mostly",
+"cautious"
+]
+},
+{
+"word": "brand",
+"pos": "名",
+"meaning": "ブランド、銘柄",
+"ipa": "/brænd/",
+"example": "Many teenagers want clothes from a famous brand.",
+"form": "brand",
+"example_ja": "多くの10代は有名ブランドの服を欲しがる。",
+"level": 1,
+"derived": [],
+"dj": [
+"商標登録",
+"店舗",
+"型番"
+],
+"de": [
+"bland",
+"brain",
+"grand"
+]
+},
+{
+"word": "coupon",
+"pos": "名",
+"meaning": "クーポン券、割引券",
+"ipa": "/ˈkuːpɑːn/",
+"example": "I used a coupon to get ten percent off the price.",
+"form": "coupon",
+"example_ja": "私はクーポンを使って値段を1割引にしてもらった。",
+"level": 2,
+"derived": [],
+"dj": [
+"領収書",
+"会員証",
+"切符"
+],
+"de": [
+"couple",
+"coupe",
+"cushion"
+]
+},
+{
+"word": "aisle",
+"pos": "名",
+"meaning": "通路",
+"ipa": "/aɪl/",
+"example": "The milk is in the third aisle of the supermarket.",
+"form": "aisle",
+"example_ja": "牛乳はスーパーの3番目の通路にある。",
+"level": 3,
+"derived": [],
+"dj": [
+"入口",
+"売り場",
+"階段"
+],
+"de": [
+"isle",
+"aloe",
+"ail"
+]
+},
+{
+"word": "vendor",
+"pos": "名",
+"meaning": "売り手、露店商",
+"ipa": "/ˈvendər/",
+"example": "A street vendor was selling hot snacks near the park.",
+"form": "vendor",
+"example_ja": "公園の近くで露店商が温かい軽食を売っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"買い手",
+"配達員",
+"店長"
+],
+"de": [
+"vendetta",
+"venture",
+"verdict"
+]
+},
+{
+"word": "defective",
+"pos": "形",
+"meaning": "欠陥のある、不良の",
+"ipa": "/dɪˈfektɪv/",
+"example": "I returned the defective toaster and got a new one.",
+"form": "defective",
+"example_ja": "私は欠陥のあるトースターを返品し、新しいものをもらった。",
+"level": 3,
+"derived": [
+"defect 名 欠陥"
+],
+"dj": [
+"高性能の",
+"中古の",
+"割引の"
+],
+"de": [
+"effective",
+"detective",
+"defensive"
+]
+},
+{
+"word": "warranty",
+"pos": "名",
+"meaning": "保証、保証書",
+"ipa": "/ˈwɔːrənti/",
+"example": "The camera comes with a one-year warranty.",
+"form": "warranty",
+"example_ja": "そのカメラには1年間の保証がついている。",
+"level": 3,
+"derived": [],
+"dj": [
+"説明書",
+"領収書",
+"契約"
+],
+"de": [
+"warrant",
+"warrior",
+"warranted"
+]
+}
+]

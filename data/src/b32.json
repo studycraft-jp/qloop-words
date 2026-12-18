@@ -1,0 +1,2364 @@
+[
+ {
+  "word": "nutrient",
+  "pos": "名",
+  "meaning": "栄養素、養分",
+  "ipa": "/ˈnuːtriənt/",
+  "example": "Fresh vegetables provide many important nutrients that our bodies need every day.",
+  "form": "nutrients",
+  "example_ja": "新鮮な野菜は、私たちの体が毎日必要とする大切な栄養素をたくさん与えてくれる。",
+  "level": 2,
+  "derived": [
+   "nutrition 名 栄養",
+   "nutritious 形 栄養のある"
+  ],
+  "dj": [
+   "調味料",
+   "添加物",
+   "燃料"
+  ],
+  "de": [
+   "nutrition",
+   "nuisance",
+   "nursery"
+  ]
+ },
+ {
+  "word": "protein",
+  "pos": "名",
+  "meaning": "タンパク質",
+  "ipa": "/ˈproʊtiːn/",
+  "example": "Beans and fish are good sources of protein for growing teenagers.",
+  "form": "protein",
+  "example_ja": "豆や魚は成長期の十代にとって良いタンパク質の源だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "脂肪",
+   "糖分",
+   "塩分"
+  ],
+  "de": [
+   "proton",
+   "protest",
+   "protect"
+  ]
+ },
+ {
+  "word": "calorie",
+  "pos": "名",
+  "meaning": "カロリー、熱量",
+  "ipa": "/ˈkæləri/",
+  "example": "Fried food usually contains more calories than boiled food.",
+  "form": "calories",
+  "example_ja": "揚げ物は通常、ゆでた食べ物よりカロリーが高い。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "体重",
+   "食欲",
+   "栄養"
+  ],
+  "de": [
+   "gallery",
+   "celery",
+   "salary"
+  ]
+ },
+ {
+  "word": "carbohydrate",
+  "pos": "名",
+  "meaning": "炭水化物",
+  "ipa": "/ˌkɑːrboʊˈhaɪdreɪt/",
+  "example": "Athletes often eat rice or pasta because these foods are rich in carbohydrates.",
+  "form": "carbohydrates",
+  "example_ja": "運動選手は、炭水化物が豊富なのでよく米やパスタを食べる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "ビタミン",
+   "タンパク質",
+   "脂質"
+  ],
+  "de": [
+   "hydrogen",
+   "cholesterol",
+   "carbon"
+  ]
+ },
+ {
+  "word": "fiber",
+  "pos": "名",
+  "meaning": "繊維、食物繊維",
+  "ipa": "/ˈfaɪbər/",
+  "example": "Eating enough fiber helps keep your stomach healthy.",
+  "form": "fiber",
+  "example_ja": "十分な食物繊維を摂ると、胃腸を健康に保つのに役立つ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "油脂",
+   "鉄分",
+   "水分"
+  ],
+  "de": [
+   "fever",
+   "fibre",
+   "fabric"
+  ]
+ },
+ {
+  "word": "cholesterol",
+  "pos": "名",
+  "meaning": "コレステロール",
+  "ipa": "/kəˈlestəroʊl/",
+  "example": "Doctors warned him that high cholesterol could damage his heart.",
+  "form": "cholesterol",
+  "example_ja": "医師は、高いコレステロールが心臓を傷めかねないと彼に警告した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "血圧",
+   "体温",
+   "血糖"
+  ],
+  "de": [
+   "carbohydrate",
+   "chronic",
+   "chemical"
+  ]
+ },
+ {
+  "word": "digest",
+  "pos": "動",
+  "meaning": "〜を消化する、〜を理解する",
+  "ipa": "/daɪˈdʒest/",
+  "example": "It takes several hours for the body to digest a heavy meal.",
+  "form": "digest",
+  "example_ja": "体が重い食事を消化するには数時間かかる。",
+  "level": 2,
+  "derived": [
+   "digestion 名 消化",
+   "digestive 形 消化の"
+  ],
+  "dj": [
+   "〜を吸収する",
+   "〜を排出する",
+   "〜を調理する"
+  ],
+  "de": [
+   "divest",
+   "digress",
+   "disguise"
+  ]
+ },
+ {
+  "word": "swallow",
+  "pos": "動",
+  "meaning": "〜を飲み込む、〜を信じ込む",
+  "ipa": "/ˈswɑːloʊ/",
+  "example": "The little girl found it hard to swallow the bitter medicine.",
+  "form": "swallow",
+  "example_ja": "その少女は苦い薬を飲み込むのが難しいと感じた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を噛む",
+   "〜を吐き出す",
+   "〜をかき混ぜる"
+  ],
+  "de": [
+   "follow",
+   "wallow",
+   "shallow"
+  ]
+ },
+ {
+  "word": "chew",
+  "pos": "動",
+  "meaning": "〜を噛む",
+  "ipa": "/tʃuː/",
+  "example": "You should chew your food slowly before you swallow it.",
+  "form": "chew",
+  "example_ja": "飲み込む前に食べ物をゆっくり噛むべきだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を味わう",
+   "〜を砕く",
+   "〜を切る"
+  ],
+  "de": [
+   "choose",
+   "chop",
+   "chase"
+  ]
+ },
+ {
+  "word": "flavor",
+  "pos": "名",
+  "meaning": "風味、味",
+  "ipa": "/ˈfleɪvər/",
+  "example": "Fresh herbs add a wonderful flavor to simple dishes.",
+  "form": "flavor",
+  "example_ja": "新鮮なハーブは、簡単な料理にすばらしい風味を加える。",
+  "level": 2,
+  "derived": [
+   "flavorful 形 風味豊かな"
+  ],
+  "dj": [
+   "香水",
+   "色合い",
+   "食感"
+  ],
+  "de": [
+   "favor",
+   "flower",
+   "labor"
+  ]
+ },
+ {
+  "word": "spice",
+  "pos": "名",
+  "meaning": "香辛料、スパイス",
+  "ipa": "/spaɪs/",
+  "example": "Many Indian dishes use a variety of spices such as pepper and cinnamon.",
+  "form": "spices",
+  "example_ja": "インド料理の多くはコショウやシナモンなど様々な香辛料を使う。",
+  "level": 2,
+  "derived": [
+   "spicy 形 香辛料のきいた、辛い"
+  ],
+  "dj": [
+   "砂糖",
+   "調理器具",
+   "保存食"
+  ],
+  "de": [
+   "space",
+   "spike",
+   "slice"
+  ]
+ },
+ {
+  "word": "sauce",
+  "pos": "名",
+  "meaning": "ソース、調味汁",
+  "ipa": "/sɔːs/",
+  "example": "She poured tomato sauce over the pasta and served it hot.",
+  "form": "sauce",
+  "example_ja": "彼女はパスタにトマトソースをかけて、熱いうちに出した。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "スープ",
+   "皿",
+   "缶詰"
+  ],
+  "de": [
+   "source",
+   "sauna",
+   "saucer"
+  ]
+ },
+ {
+  "word": "flour",
+  "pos": "名",
+  "meaning": "小麦粉、粉",
+  "ipa": "/flaʊr/",
+  "example": "Mix the flour with eggs and milk to make a smooth batter.",
+  "form": "flour",
+  "example_ja": "小麦粉を卵と牛乳と混ぜて、なめらかな生地を作りなさい。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "砂糖",
+   "種",
+   "穀物"
+  ],
+  "de": [
+   "flower",
+   "floor",
+   "flavor"
+  ]
+ },
+ {
+  "word": "grain",
+  "pos": "名",
+  "meaning": "穀物、粒",
+  "ipa": "/greɪn/",
+  "example": "Rice is the main grain grown and eaten across much of Asia.",
+  "form": "grain",
+  "example_ja": "米はアジアの多くの地域で栽培され食べられている主要な穀物だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "野菜",
+   "果実",
+   "肥料"
+  ],
+  "de": [
+   "brain",
+   "drain",
+   "groan"
+  ]
+ },
+ {
+  "word": "wheat",
+  "pos": "名",
+  "meaning": "小麦",
+  "ipa": "/wiːt/",
+  "example": "Farmers in the region grow wheat and barley on their wide fields.",
+  "form": "wheat",
+  "example_ja": "その地域の農家は広い畑で小麦と大麦を育てている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "米",
+   "大豆",
+   "とうもろこし"
+  ],
+  "de": [
+   "wheel",
+   "heat",
+   "sweat"
+  ]
+ },
+ {
+  "word": "livestock",
+  "pos": "名",
+  "meaning": "家畜",
+  "ipa": "/ˈlaɪvstɑːk/",
+  "example": "Heavy snow made it difficult to feed the livestock on the mountain farm.",
+  "form": "livestock",
+  "example_ja": "大雪のせいで、山の農場では家畜に餌をやるのが難しかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "野生動物",
+   "穀物",
+   "在庫品"
+  ],
+  "de": [
+   "lifestyle",
+   "wildlife",
+   "stockpile"
+  ]
+ },
+ {
+  "word": "cattle",
+  "pos": "名",
+  "meaning": "牛、畜牛",
+  "ipa": "/ˈkætl/",
+  "example": "Thousands of cattle were raised on the huge ranch.",
+  "form": "cattle",
+  "example_ja": "その広大な牧場では何千頭もの牛が育てられていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "羊",
+   "馬",
+   "豚"
+  ],
+  "de": [
+   "kettle",
+   "battle",
+   "cuttle"
+  ]
+ },
+ {
+  "word": "poultry",
+  "pos": "名",
+  "meaning": "家禽、鶏肉",
+  "ipa": "/ˈpoʊltri/",
+  "example": "The farm raises poultry and sells eggs to nearby shops.",
+  "form": "poultry",
+  "example_ja": "その農場は家禽を育て、近くの店に卵を売っている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "牛肉",
+   "魚介",
+   "乳製品"
+  ],
+  "de": [
+   "pottery",
+   "poetry",
+   "paltry"
+  ]
+ },
+ {
+  "word": "dairy",
+  "pos": "形",
+  "meaning": "乳製品の、酪農の",
+  "ipa": "/ˈderi/",
+  "example": "Cheese, butter, and yogurt are all dairy products.",
+  "form": "dairy",
+  "example_ja": "チーズ、バター、ヨーグルトはすべて乳製品だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "日々の",
+   "畜産の",
+   "農業の"
+  ],
+  "de": [
+   "daily",
+   "diary",
+   "dire"
+  ]
+ },
+ {
+  "word": "organic",
+  "pos": "形",
+  "meaning": "有機栽培の、有機的な",
+  "ipa": "/ɔːrˈɡænɪk/",
+  "example": "More people are buying organic vegetables grown without chemicals.",
+  "form": "organic",
+  "example_ja": "化学物質を使わずに育てた有機野菜を買う人が増えている。",
+  "level": 2,
+  "derived": [
+   "organism 名 生物"
+  ],
+  "dj": [
+   "人工的な",
+   "加工された",
+   "冷凍の"
+  ],
+  "de": [
+   "organize",
+   "original",
+   "oriental"
+  ]
+ },
+ {
+  "word": "ripe",
+  "pos": "形",
+  "meaning": "熟した、円熟した",
+  "ipa": "/raɪp/",
+  "example": "These peaches are ripe and ready to eat.",
+  "form": "ripe",
+  "example_ja": "この桃は熟していて食べ頃だ。",
+  "level": 2,
+  "derived": [
+   "ripen 動 熟す"
+  ],
+  "dj": [
+   "新鮮な",
+   "腐った",
+   "酸っぱい"
+  ],
+  "de": [
+   "rip",
+   "ripple",
+   "rope"
+  ]
+ },
+ {
+  "word": "rotten",
+  "pos": "形",
+  "meaning": "腐った、ひどい",
+  "ipa": "/ˈrɑːtn/",
+  "example": "The kitchen smelled terrible because of the rotten eggs in the fridge.",
+  "form": "rotten",
+  "example_ja": "冷蔵庫の腐った卵のせいで台所はひどい臭いがした。",
+  "level": 3,
+  "derived": [
+   "rot 動 腐る"
+  ],
+  "dj": [
+   "古びた",
+   "生の",
+   "乾燥した"
+  ],
+  "de": [
+   "rotate",
+   "gotten",
+   "wooden"
+  ]
+ },
+ {
+  "word": "nutritious",
+  "pos": "形",
+  "meaning": "栄養のある",
+  "ipa": "/nuːˈtrɪʃəs/",
+  "example": "School lunches should be both nutritious and delicious.",
+  "form": "nutritious",
+  "example_ja": "学校給食は栄養があっておいしくあるべきだ。",
+  "level": 2,
+  "derived": [
+   "nutrition 名 栄養"
+  ],
+  "dj": [
+   "高価な",
+   "低カロリーの",
+   "消化しにくい"
+  ],
+  "de": [
+   "nutrition",
+   "ambitious",
+   "delicious"
+  ]
+ },
+ {
+  "word": "edible",
+  "pos": "形",
+  "meaning": "食べられる、食用の",
+  "ipa": "/ˈedəbl/",
+  "example": "Not all wild mushrooms are edible, and some are very dangerous.",
+  "form": "edible",
+  "example_ja": "野生のキノコがすべて食べられるわけではなく、非常に危険なものもある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "有毒な",
+   "栽培された",
+   "保存できる"
+  ],
+  "de": [
+   "credible",
+   "eligible",
+   "audible"
+  ]
+ },
+ {
+  "word": "perishable",
+  "pos": "形",
+  "meaning": "腐りやすい",
+  "ipa": "/ˈperɪʃəbl/",
+  "example": "Perishable goods such as fish must be kept in a cold place.",
+  "form": "Perishable",
+  "example_ja": "魚のような腐りやすい品は冷所に保管しなければならない。",
+  "level": 3,
+  "derived": [
+   "perish 動 滅びる、腐る"
+  ],
+  "dj": [
+   "壊れやすい",
+   "貴重な",
+   "輸入された"
+  ],
+  "de": [
+   "peripheral",
+   "punishable",
+   "preferable"
+  ]
+ },
+ {
+  "word": "ferment",
+  "pos": "動",
+  "meaning": "発酵する、〜を発酵させる",
+  "ipa": "/fərˈment/",
+  "example": "Soybeans are allowed to ferment to make traditional Japanese foods.",
+  "form": "ferment",
+  "example_ja": "大豆を発酵させて、日本の伝統的な食品が作られる。",
+  "level": 3,
+  "derived": [
+   "fermentation 名 発酵"
+  ],
+  "dj": [
+   "腐敗する",
+   "蒸発する",
+   "凍結する"
+  ],
+  "de": [
+   "torment",
+   "foment",
+   "fragment"
+  ]
+ },
+ {
+  "word": "bake",
+  "pos": "動",
+  "meaning": "〜を焼く",
+  "ipa": "/beɪk/",
+  "example": "My grandmother likes to bake bread every Sunday morning.",
+  "form": "bake",
+  "example_ja": "祖母は毎週日曜の朝にパンを焼くのが好きだ。",
+  "level": 1,
+  "derived": [
+   "bakery 名 パン屋"
+  ],
+  "dj": [
+   "〜を煮る",
+   "〜を揚げる",
+   "〜を蒸す"
+  ],
+  "de": [
+   "bark",
+   "bike",
+   "brake"
+  ]
+ },
+ {
+  "word": "boil",
+  "pos": "動",
+  "meaning": "〜を沸かす、〜をゆでる",
+  "ipa": "/bɔɪl/",
+  "example": "Boil the potatoes for about fifteen minutes until they are soft.",
+  "form": "Boil",
+  "example_ja": "ジャガイモが柔らかくなるまで15分ほどゆでなさい。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "〜を冷やす",
+   "〜を焦がす",
+   "〜を炒める"
+  ],
+  "de": [
+   "boll",
+   "foil",
+   "spoil"
+  ]
+ },
+ {
+  "word": "roast",
+  "pos": "動",
+  "meaning": "〜を焼く、〜をあぶる",
+  "ipa": "/roʊst/",
+  "example": "They roast a whole chicken in the oven for family dinners.",
+  "form": "roast",
+  "example_ja": "彼らは家族の夕食のためにオーブンで鶏を丸ごと焼く。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を漬ける",
+   "〜を蒸す",
+   "〜を凍らせる"
+  ],
+  "de": [
+   "toast",
+   "coast",
+   "roam"
+  ]
+ },
+ {
+  "word": "stir",
+  "pos": "動",
+  "meaning": "〜をかき混ぜる、〜を動かす",
+  "ipa": "/stɜːr/",
+  "example": "Stir the soup gently so that it does not burn at the bottom.",
+  "form": "Stir",
+  "example_ja": "底が焦げないようにスープをやさしくかき混ぜなさい。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を注ぐ",
+   "〜を味見する",
+   "〜を冷ます"
+  ],
+  "de": [
+   "star",
+   "stare",
+   "stern"
+  ]
+ },
+ {
+  "word": "slice",
+  "pos": "動",
+  "meaning": "〜を薄く切る",
+  "ipa": "/slaɪs/",
+  "example": "Please slice the tomatoes thinly and put them on the salad.",
+  "form": "slice",
+  "example_ja": "トマトを薄く切ってサラダにのせてください。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜をすりおろす",
+   "〜を丸ごと焼く",
+   "〜を混ぜる"
+  ],
+  "de": [
+   "spice",
+   "slide",
+   "slight"
+  ]
+ },
+ {
+  "word": "peel",
+  "pos": "動",
+  "meaning": "〜の皮をむく、はがれる",
+  "ipa": "/piːl/",
+  "example": "He used a small knife to peel the apples for the pie.",
+  "form": "peel",
+  "example_ja": "彼はパイのために小さなナイフでリンゴの皮をむいた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を刻む",
+   "〜を絞る",
+   "〜を洗う"
+  ],
+  "de": [
+   "peal",
+   "peek",
+   "pill"
+  ]
+ },
+ {
+  "word": "starve",
+  "pos": "動",
+  "meaning": "飢える、餓死する",
+  "ipa": "/stɑːrv/",
+  "example": "Many people could starve if the crops fail again this year.",
+  "form": "starve",
+  "example_ja": "今年も作物が不作なら、多くの人が飢える可能性がある。",
+  "level": 3,
+  "derived": [
+   "starvation 名 飢餓"
+  ],
+  "dj": [
+   "断食する",
+   "痩せる",
+   "衰弱する"
+  ],
+  "de": [
+   "carve",
+   "serve",
+   "stare"
+  ]
+ },
+ {
+  "word": "famine",
+  "pos": "名",
+  "meaning": "飢饉",
+  "ipa": "/ˈfæmɪn/",
+  "example": "A terrible famine struck the country after several years of drought.",
+  "form": "famine",
+  "example_ja": "数年にわたる干ばつの後、その国をひどい飢饉が襲った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "洪水",
+   "疫病",
+   "暴動"
+  ],
+  "de": [
+   "feminine",
+   "famous",
+   "fame"
+  ]
+ },
+ {
+  "word": "hunger",
+  "pos": "名",
+  "meaning": "空腹、飢え",
+  "ipa": "/ˈhʌŋɡər/",
+  "example": "Hunger is still a serious problem in many parts of the world.",
+  "form": "Hunger",
+  "example_ja": "飢えは今も世界の多くの地域で深刻な問題だ。",
+  "level": 2,
+  "derived": [
+   "hungry 形 空腹の"
+  ],
+  "dj": [
+   "貧困",
+   "疲労",
+   "孤独"
+  ],
+  "de": [
+   "hunter",
+   "anger",
+   "hanger"
+  ]
+ },
+ {
+  "word": "thirst",
+  "pos": "名",
+  "meaning": "のどの渇き、渇望",
+  "ipa": "/θɜːrst/",
+  "example": "After the long walk, he drank a glass of water to satisfy his thirst.",
+  "form": "thirst",
+  "example_ja": "長く歩いた後、彼はのどの渇きを癒すために水を一杯飲んだ。",
+  "level": 2,
+  "derived": [
+   "thirsty 形 のどが渇いた"
+  ],
+  "dj": [
+   "空腹",
+   "疲れ",
+   "眠気"
+  ],
+  "de": [
+   "first",
+   "thrust",
+   "thirty"
+  ]
+ },
+ {
+  "word": "malnutrition",
+  "pos": "名",
+  "meaning": "栄養失調",
+  "ipa": "/ˌmælnuːˈtrɪʃn/",
+  "example": "Malnutrition affects the growth of children in poor areas.",
+  "form": "Malnutrition",
+  "example_ja": "栄養失調は貧しい地域の子どもたちの成長に影響を与える。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肥満",
+   "食中毒",
+   "脱水症状"
+  ],
+  "de": [
+   "malfunction",
+   "nutrition",
+   "malpractice"
+  ]
+ },
+ {
+  "word": "beverage",
+  "pos": "名",
+  "meaning": "飲み物",
+  "ipa": "/ˈbevərɪdʒ/",
+  "example": "The restaurant offers a wide range of hot and cold beverages.",
+  "form": "beverages",
+  "example_ja": "そのレストランは温かい飲み物と冷たい飲み物を幅広く提供している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "前菜",
+   "食器",
+   "調味料"
+  ],
+  "de": [
+   "average",
+   "coverage",
+   "beverly"
+  ]
+ },
+ {
+  "word": "alcohol",
+  "pos": "名",
+  "meaning": "アルコール、酒",
+  "ipa": "/ˈælkəhɔːl/",
+  "example": "Drinking too much alcohol can seriously damage your liver.",
+  "form": "alcohol",
+  "example_ja": "酒を飲みすぎると肝臓を深刻に傷めることがある。",
+  "level": 2,
+  "derived": [
+   "alcoholic 形 アルコールの"
+  ],
+  "dj": [
+   "薬物",
+   "カフェイン",
+   "炭酸水"
+  ],
+  "de": [
+   "alcove",
+   "algebra",
+   "aluminum"
+  ]
+ },
+ {
+  "word": "caffeine",
+  "pos": "名",
+  "meaning": "カフェイン",
+  "ipa": "/kæˈfiːn/",
+  "example": "Too much caffeine in the evening may keep you awake at night.",
+  "form": "caffeine",
+  "example_ja": "夕方にカフェインを摂りすぎると、夜眠れなくなるかもしれない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "糖分",
+   "香料",
+   "ニコチン"
+  ],
+  "de": [
+   "cafeteria",
+   "caffeinate",
+   "carbine"
+  ]
+ },
+ {
+  "word": "vegetarian",
+  "pos": "名",
+  "meaning": "菜食主義者",
+  "ipa": "/ˌvedʒəˈteriən/",
+  "example": "My cousin became a vegetarian and no longer eats meat or fish.",
+  "form": "vegetarian",
+  "example_ja": "いとこは菜食主義者になり、もう肉も魚も食べない。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "美食家",
+   "栄養士",
+   "農業従事者"
+  ],
+  "de": [
+   "veteran",
+   "vegetable",
+   "librarian"
+  ]
+ },
+ {
+  "word": "portion",
+  "pos": "名",
+  "meaning": "一人前、部分",
+  "ipa": "/ˈpɔːrʃn/",
+  "example": "The portions at that restaurant are so large that I can never finish mine.",
+  "form": "portions",
+  "example_ja": "あのレストランは一人前の量が多すぎて、私はいつも食べきれない。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "値段",
+   "注文",
+   "種類"
+  ],
+  "de": [
+   "potion",
+   "position",
+   "proportion"
+  ]
+ },
+ {
+  "word": "snack",
+  "pos": "名",
+  "meaning": "軽食、おやつ",
+  "ipa": "/snæk/",
+  "example": "He usually eats a light snack after school before dinner.",
+  "form": "snack",
+  "example_ja": "彼はたいてい放課後、夕食前に軽いおやつを食べる。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "朝食",
+   "弁当",
+   "夜食の主菜"
+  ],
+  "de": [
+   "snake",
+   "smack",
+   "stack"
+  ]
+ },
+ {
+  "word": "feast",
+  "pos": "名",
+  "meaning": "ごちそう、祝宴",
+  "ipa": "/fiːst/",
+  "example": "The villagers held a great feast to celebrate the end of the harvest.",
+  "form": "feast",
+  "example_ja": "村人たちは収穫の終わりを祝って盛大な宴を開いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "断食",
+   "行列",
+   "競技会"
+  ],
+  "de": [
+   "fast",
+   "beast",
+   "least"
+  ]
+ },
+ {
+  "word": "cereal",
+  "pos": "名",
+  "meaning": "穀物、シリアル",
+  "ipa": "/ˈsɪriəl/",
+  "example": "Many children eat cereal with milk for breakfast.",
+  "form": "cereal",
+  "example_ja": "多くの子どもたちは朝食にミルクをかけたシリアルを食べる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "連続物",
+   "豆類",
+   "缶詰"
+  ],
+  "de": [
+   "serial",
+   "series",
+   "surreal"
+  ]
+ },
+ {
+  "word": "seed",
+  "pos": "名",
+  "meaning": "種、種子",
+  "ipa": "/siːd/",
+  "example": "Farmers plant seeds in spring and wait for the rain.",
+  "form": "seeds",
+  "example_ja": "農家は春に種をまき、雨を待つ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "芽",
+   "根",
+   "枝"
+  ],
+  "de": [
+   "seat",
+   "seek",
+   "speed"
+  ]
+ },
+ {
+  "word": "plow",
+  "pos": "動",
+  "meaning": "〜を耕す",
+  "ipa": "/plaʊ/",
+  "example": "They plow the fields in early spring before planting rice.",
+  "form": "plow",
+  "example_ja": "彼らは稲を植える前の早春に田畑を耕す。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜に水をやる",
+   "〜を刈り取る",
+   "〜を植える"
+  ],
+  "de": [
+   "plug",
+   "pour",
+   "blow"
+  ]
+ },
+ {
+  "word": "pasture",
+  "pos": "名",
+  "meaning": "牧草地",
+  "ipa": "/ˈpæstʃər/",
+  "example": "The cows spend the whole summer in the green pasture.",
+  "form": "pasture",
+  "example_ja": "牛たちは夏の間ずっと緑の牧草地で過ごす。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "果樹園",
+   "農場",
+   "砂漠"
+  ],
+  "de": [
+   "posture",
+   "pastry",
+   "picture"
+  ]
+ },
+ {
+  "word": "orchard",
+  "pos": "名",
+  "meaning": "果樹園",
+  "ipa": "/ˈɔːrtʃərd/",
+  "example": "Apple blossoms cover the orchard every April.",
+  "form": "orchard",
+  "example_ja": "毎年4月になると、リンゴの花が果樹園をおおう。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "牧場",
+   "菜園",
+   "温室"
+  ],
+  "de": [
+   "orchestra",
+   "orchid",
+   "archer"
+  ]
+ },
+ {
+  "word": "weed",
+  "pos": "名",
+  "meaning": "雑草",
+  "ipa": "/wiːd/",
+  "example": "We spent the morning pulling weeds out of the vegetable garden.",
+  "form": "weeds",
+  "example_ja": "私たちは午前中ずっと菜園の雑草を抜いて過ごした。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "害虫",
+   "肥料",
+   "枯れ葉"
+  ],
+  "de": [
+   "wheat",
+   "week",
+   "wild"
+  ]
+ },
+ {
+  "word": "pest",
+  "pos": "名",
+  "meaning": "害虫、厄介者",
+  "ipa": "/pest/",
+  "example": "Insects and other pests can destroy an entire crop in a few days.",
+  "form": "pests",
+  "example_ja": "昆虫などの害虫は、数日で作物全体をだめにしてしまうことがある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "益虫",
+   "病原菌",
+   "雑草"
+  ],
+  "de": [
+   "post",
+   "pet",
+   "past"
+  ]
+ },
+ {
+  "word": "fertile",
+  "pos": "形",
+  "meaning": "肥沃な、繁殖力のある",
+  "ipa": "/ˈfɜːrtl/",
+  "example": "The river valley has fertile soil that is ideal for growing wheat.",
+  "form": "fertile",
+  "example_ja": "その川沿いの谷は肥沃な土壌で、小麦の栽培に理想的だ。",
+  "level": 3,
+  "derived": [
+   "fertility 名 肥沃さ、生殖力"
+  ],
+  "dj": [
+   "乾燥した",
+   "酸性の",
+   "浅い"
+  ],
+  "de": [
+   "futile",
+   "fertilize",
+   "hostile"
+  ]
+ },
+ {
+  "word": "barren",
+  "pos": "形",
+  "meaning": "不毛の、実を結ばない",
+  "ipa": "/ˈbærən/",
+  "example": "The land was barren, and nothing could grow there without water.",
+  "form": "barren",
+  "example_ja": "その土地は不毛で、水がなければ何も育たなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "広大な",
+   "湿った",
+   "険しい"
+  ],
+  "de": [
+   "baron",
+   "barrel",
+   "barely"
+  ]
+ },
+ {
+  "word": "pollinate",
+  "pos": "動",
+  "meaning": "〜に授粉する",
+  "ipa": "/ˈpɑːləneɪt/",
+  "example": "Bees pollinate many of the flowers and fruit trees in the area.",
+  "form": "pollinate",
+  "example_ja": "ミツバチはその地域の多くの花や果樹に授粉する。",
+  "level": 3,
+  "derived": [
+   "pollen 名 花粉"
+  ],
+  "dj": [
+   "〜を接ぎ木する",
+   "〜を剪定する",
+   "〜を汚染する"
+  ],
+  "de": [
+   "pollute",
+   "populate",
+   "dominate"
+  ]
+ },
+ {
+  "word": "herb",
+  "pos": "名",
+  "meaning": "ハーブ、薬草",
+  "ipa": "/ɜːrb/",
+  "example": "She grows basil and other herbs in pots on her balcony.",
+  "form": "herbs",
+  "example_ja": "彼女はバルコニーの鉢でバジルなどのハーブを育てている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "雑草",
+   "穀物",
+   "野菜"
+  ],
+  "de": [
+   "hero",
+   "herd",
+   "harm"
+  ]
+ },
+ {
+  "word": "beef",
+  "pos": "名",
+  "meaning": "牛肉",
+  "ipa": "/biːf/",
+  "example": "Beef is more expensive than chicken in most supermarkets.",
+  "form": "Beef",
+  "example_ja": "ほとんどのスーパーで牛肉は鶏肉より高い。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "豚肉",
+   "羊肉",
+   "魚肉"
+  ],
+  "de": [
+   "beep",
+   "beer",
+   "brief"
+  ]
+ },
+ {
+  "word": "seafood",
+  "pos": "名",
+  "meaning": "魚介類",
+  "ipa": "/ˈsiːfuːd/",
+  "example": "The town is famous for its fresh seafood caught every morning.",
+  "form": "seafood",
+  "example_ja": "その町は毎朝水揚げされる新鮮な魚介類で有名だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "海藻",
+   "海産物の缶詰",
+   "肉料理"
+  ],
+  "de": [
+   "seaside",
+   "seashore",
+   "seaweed"
+  ]
+ },
+ {
+  "word": "fishery",
+  "pos": "名",
+  "meaning": "漁業、漁場",
+  "ipa": "/ˈfɪʃəri/",
+  "example": "Overfishing has seriously damaged the fishery in this area.",
+  "form": "fishery",
+  "example_ja": "乱獲がこの地域の漁業に深刻な打撃を与えた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "養殖",
+   "水族館",
+   "釣り道具"
+  ],
+  "de": [
+   "fishing",
+   "finery",
+   "factory"
+  ]
+ },
+ {
+  "word": "sour",
+  "pos": "形",
+  "meaning": "酸っぱい、不機嫌な",
+  "ipa": "/ˈsaʊər/",
+  "example": "The milk smelled sour, so she threw it away.",
+  "form": "sour",
+  "example_ja": "牛乳が酸っぱい臭いがしたので、彼女は捨てた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "甘い",
+   "苦い",
+   "辛い"
+  ],
+  "de": [
+   "sore",
+   "soar",
+   "sure"
+  ]
+ },
+ {
+  "word": "bitter",
+  "pos": "形",
+  "meaning": "苦い、つらい",
+  "ipa": "/ˈbɪtər/",
+  "example": "Many children dislike the bitter taste of green tea.",
+  "form": "bitter",
+  "example_ja": "多くの子どもは緑茶の苦い味を嫌う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "甘い",
+   "塩辛い",
+   "酸っぱい"
+  ],
+  "de": [
+   "butter",
+   "better",
+   "batter"
+  ]
+ },
+ {
+  "word": "salty",
+  "pos": "形",
+  "meaning": "塩辛い、塩気のある",
+  "ipa": "/ˈsɔːlti/",
+  "example": "The soup was too salty for me to finish.",
+  "form": "salty",
+  "example_ja": "そのスープは塩辛すぎて、私は飲みきれなかった。",
+  "level": 1,
+  "derived": [
+   "salt 名 塩"
+  ],
+  "dj": [
+   "薄味の",
+   "甘い",
+   "油っこい"
+  ],
+  "de": [
+   "salary",
+   "sulky",
+   "faulty"
+  ]
+ },
+ {
+  "word": "greasy",
+  "pos": "形",
+  "meaning": "脂っこい、油でぎとぎとの",
+  "ipa": "/ˈɡriːsi/",
+  "example": "Greasy food like fried chicken is not good for your stomach.",
+  "form": "Greasy",
+  "example_ja": "フライドチキンのような脂っこい食べ物は胃によくない。",
+  "level": 3,
+  "derived": [
+   "grease 名 油脂"
+  ],
+  "dj": [
+   "辛い",
+   "硬い",
+   "冷たい"
+  ],
+  "de": [
+   "greedy",
+   "grassy",
+   "gracious"
+  ]
+ },
+ {
+  "word": "tender",
+  "pos": "形",
+  "meaning": "柔らかい、優しい",
+  "ipa": "/ˈtendər/",
+  "example": "The meat was cooked slowly until it became soft and tender.",
+  "form": "tender",
+  "example_ja": "肉は柔らかくなるまでゆっくり調理された。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "硬い",
+   "生の",
+   "新鮮な"
+  ],
+  "de": [
+   "tenant",
+   "tend",
+   "tinder"
+  ]
+ },
+ {
+  "word": "stomach",
+  "pos": "名",
+  "meaning": "胃、腹",
+  "ipa": "/ˈstʌmək/",
+  "example": "I have a pain in my stomach because I ate too much.",
+  "form": "stomach",
+  "example_ja": "食べすぎたせいで、胃が痛い。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "心臓",
+   "肺",
+   "背中"
+  ],
+  "de": [
+   "stomp",
+   "stoma",
+   "stitch"
+  ]
+ },
+ {
+  "word": "intestine",
+  "pos": "名",
+  "meaning": "腸",
+  "ipa": "/ɪnˈtestɪn/",
+  "example": "Most nutrients from food are absorbed in the small intestine.",
+  "form": "intestine",
+  "example_ja": "食べ物の栄養の大半は小腸で吸収される。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肝臓",
+   "食道",
+   "腎臓"
+  ],
+  "de": [
+   "interest",
+   "intention",
+   "investigate"
+  ]
+ },
+ {
+  "word": "kidney",
+  "pos": "名",
+  "meaning": "腎臓",
+  "ipa": "/ˈkɪdni/",
+  "example": "The kidneys clean the blood and remove waste from the body.",
+  "form": "kidneys",
+  "example_ja": "腎臓は血液をきれいにし、体から老廃物を取り除く。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肺",
+   "膵臓",
+   "脾臓"
+  ],
+  "de": [
+   "kidnap",
+   "kinship",
+   "kingdom"
+  ]
+ },
+ {
+  "word": "liver",
+  "pos": "名",
+  "meaning": "肝臓、レバー",
+  "ipa": "/ˈlɪvər/",
+  "example": "The liver plays an important role in breaking down harmful substances.",
+  "form": "liver",
+  "example_ja": "肝臓は有害物質を分解する重要な役割を果たしている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "腎臓",
+   "胃",
+   "心臓"
+  ],
+  "de": [
+   "lever",
+   "river",
+   "deliver"
+  ]
+ },
+ {
+  "word": "artery",
+  "pos": "名",
+  "meaning": "動脈、幹線道路",
+  "ipa": "/ˈɑːrtəri/",
+  "example": "Fatty food can block the arteries and cause heart disease.",
+  "form": "arteries",
+  "example_ja": "脂肪の多い食べ物は動脈を詰まらせ、心臓病を引き起こすことがある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "静脈",
+   "神経",
+   "筋肉"
+  ],
+  "de": [
+   "artisan",
+   "article",
+   "arthritis"
+  ]
+ },
+ {
+  "word": "pulse",
+  "pos": "名",
+  "meaning": "脈拍、鼓動",
+  "ipa": "/pʌls/",
+  "example": "The nurse checked the patient's pulse and blood pressure.",
+  "form": "pulse",
+  "example_ja": "看護師は患者の脈拍と血圧を調べた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "体温",
+   "呼吸",
+   "視力"
+  ],
+  "de": [
+   "pulp",
+   "purse",
+   "pause"
+  ]
+ },
+ {
+  "word": "diabetes",
+  "pos": "名",
+  "meaning": "糖尿病",
+  "ipa": "/ˌdaɪəˈbiːtiːz/",
+  "example": "People with diabetes must be careful about how much sugar they eat.",
+  "form": "diabetes",
+  "example_ja": "糖尿病の人は、どれだけ糖分を摂るかに注意しなければならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "高血圧",
+   "貧血",
+   "喘息"
+  ],
+  "de": [
+   "diagnosis",
+   "diameter",
+   "dialect"
+  ]
+ },
+ {
+  "word": "cancer",
+  "pos": "名",
+  "meaning": "がん",
+  "ipa": "/ˈkænsər/",
+  "example": "Scientists are working hard to find a cure for cancer.",
+  "form": "cancer",
+  "example_ja": "科学者たちはがんの治療法を見つけようと懸命に研究している。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "心臓病",
+   "感染症",
+   "糖尿病"
+  ],
+  "de": [
+   "cancel",
+   "candor",
+   "canker"
+  ]
+ },
+ {
+  "word": "nausea",
+  "pos": "名",
+  "meaning": "吐き気",
+  "ipa": "/ˈnɔːziə/",
+  "example": "The strong smell of the medicine made her feel nausea.",
+  "form": "nausea",
+  "example_ja": "薬の強い臭いのせいで、彼女は吐き気を感じた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "めまい",
+   "頭痛",
+   "悪寒"
+  ],
+  "de": [
+   "noise",
+   "nuisance",
+   "navy"
+  ]
+ },
+ {
+  "word": "fever",
+  "pos": "名",
+  "meaning": "熱、発熱、熱狂",
+  "ipa": "/ˈfiːvər/",
+  "example": "The boy stayed home from school because he had a high fever.",
+  "form": "fever",
+  "example_ja": "その少年は高熱があったので学校を休んだ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "咳",
+   "傷",
+   "痛み"
+  ],
+  "de": [
+   "fiber",
+   "feather",
+   "favor"
+  ]
+ },
+ {
+  "word": "cough",
+  "pos": "動",
+  "meaning": "咳をする",
+  "ipa": "/kɔːf/",
+  "example": "She began to cough loudly as soon as she entered the dusty room.",
+  "form": "cough",
+  "example_ja": "ほこりっぽい部屋に入るとすぐ、彼女は大きく咳をし始めた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "くしゃみをする",
+   "あくびをする",
+   "息を切らす"
+  ],
+  "de": [
+   "cow",
+   "couch",
+   "caught"
+  ]
+ },
+ {
+  "word": "sneeze",
+  "pos": "動",
+  "meaning": "くしゃみをする",
+  "ipa": "/sniːz/",
+  "example": "Pollen in spring makes many people sneeze and cry.",
+  "form": "sneeze",
+  "example_ja": "春の花粉は多くの人にくしゃみをさせ、涙を流させる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "咳をする",
+   "うめく",
+   "鼻をすする"
+  ],
+  "de": [
+   "squeeze",
+   "freeze",
+   "snooze"
+  ]
+ },
+ {
+  "word": "dizzy",
+  "pos": "形",
+  "meaning": "めまいがする",
+  "ipa": "/ˈdɪzi/",
+  "example": "He felt dizzy after standing up too quickly.",
+  "form": "dizzy",
+  "example_ja": "急に立ち上がったあと、彼はめまいがした。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "眠い",
+   "吐き気がする",
+   "寒い"
+  ],
+  "de": [
+   "dusty",
+   "busy",
+   "dizzily"
+  ]
+ },
+ {
+  "word": "swell",
+  "pos": "動",
+  "meaning": "腫れる、膨らむ",
+  "ipa": "/swel/",
+  "example": "His ankle began to swell soon after he fell on the stairs.",
+  "form": "swell",
+  "example_ja": "階段で転んだ直後に、彼の足首が腫れ始めた。",
+  "level": 3,
+  "derived": [
+   "swelling 名 腫れ"
+  ],
+  "dj": [
+   "しびれる",
+   "縮む",
+   "出血する"
+  ],
+  "de": [
+   "smell",
+   "spell",
+   "shell"
+  ]
+ },
+ {
+  "word": "bleed",
+  "pos": "動",
+  "meaning": "出血する",
+  "ipa": "/bliːd/",
+  "example": "The cut on his finger continued to bleed for several minutes.",
+  "form": "bleed",
+  "example_ja": "指の切り傷は数分間出血し続けた。",
+  "level": 2,
+  "derived": [
+   "blood 名 血"
+  ],
+  "dj": [
+   "かさぶたになる",
+   "腫れる",
+   "痛む"
+  ],
+  "de": [
+   "bless",
+   "blend",
+   "breed"
+  ]
+ },
+ {
+  "word": "bruise",
+  "pos": "名",
+  "meaning": "あざ、打撲傷",
+  "ipa": "/bruːz/",
+  "example": "She had a large bruise on her leg after the soccer game.",
+  "form": "bruise",
+  "example_ja": "サッカーの試合のあと、彼女の脚には大きなあざができていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "やけど",
+   "切り傷",
+   "発疹"
+  ],
+  "de": [
+   "brute",
+   "cruise",
+   "bruin"
+  ]
+ },
+ {
+  "word": "wound",
+  "pos": "名",
+  "meaning": "傷、負傷",
+  "ipa": "/wuːnd/",
+  "example": "The nurse cleaned the wound carefully and covered it with a bandage.",
+  "form": "wound",
+  "example_ja": "看護師は傷を丁寧に洗い、包帯で覆った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "病気",
+   "骨折",
+   "打撲"
+  ],
+  "de": [
+   "would",
+   "sound",
+   "round"
+  ]
+ },
+ {
+  "word": "fracture",
+  "pos": "名",
+  "meaning": "骨折、ひび",
+  "ipa": "/ˈfræktʃər/",
+  "example": "The X-ray showed a fracture in his left arm.",
+  "form": "fracture",
+  "example_ja": "レントゲンで彼の左腕の骨折が分かった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "捻挫",
+   "脱臼",
+   "腫瘍"
+  ],
+  "de": [
+   "fraction",
+   "feature",
+   "structure"
+  ]
+ },
+ {
+  "word": "ache",
+  "pos": "名",
+  "meaning": "痛み、うずき",
+  "ipa": "/eɪk/",
+  "example": "A dull ache in his back kept him awake all night.",
+  "form": "ache",
+  "example_ja": "背中の鈍い痛みのせいで、彼は一晩中眠れなかった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "かゆみ",
+   "熱",
+   "しびれ"
+  ],
+  "de": [
+   "each",
+   "ace",
+   "age"
+  ]
+ },
+ {
+  "word": "sore",
+  "pos": "形",
+  "meaning": "痛い、ひりひりする",
+  "ipa": "/sɔːr/",
+  "example": "My throat is sore, so I think I caught a cold.",
+  "form": "sore",
+  "example_ja": "のどが痛いので、風邪をひいたのだと思う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "乾いた",
+   "腫れた",
+   "かゆい"
+  ],
+  "de": [
+   "sour",
+   "sure",
+   "soar"
+  ]
+ },
+ {
+  "word": "cramp",
+  "pos": "名",
+  "meaning": "けいれん、こむら返り",
+  "ipa": "/kræmp/",
+  "example": "The swimmer suddenly got a cramp in his leg and needed help.",
+  "form": "cramp",
+  "example_ja": "そのスイマーは突然脚がつり、助けが必要になった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "捻挫",
+   "骨折",
+   "疲労"
+  ],
+  "de": [
+   "crime",
+   "crumb",
+   "clamp"
+  ]
+ },
+ {
+  "word": "sweat",
+  "pos": "名",
+  "meaning": "汗",
+  "ipa": "/swet/",
+  "example": "Sweat ran down his face as he finished the marathon.",
+  "form": "Sweat",
+  "example_ja": "マラソンを走り終えるとき、汗が彼の顔を流れ落ちた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "涙",
+   "唾液",
+   "血液"
+  ],
+  "de": [
+   "sweet",
+   "swear",
+   "sweep"
+  ]
+ },
+ {
+  "word": "breathe",
+  "pos": "動",
+  "meaning": "呼吸する、息をする",
+  "ipa": "/briːð/",
+  "example": "Doctors told him to breathe deeply and slowly to relax.",
+  "form": "breathe",
+  "example_ja": "医師は、リラックスするために深くゆっくり呼吸するよう彼に言った。",
+  "level": 1,
+  "derived": [
+   "breath 名 息"
+  ],
+  "dj": [
+   "あえぐ",
+   "咳をする",
+   "ため息をつく"
+  ],
+  "de": [
+   "bathe",
+   "breed",
+   "breath"
+  ]
+ },
+ {
+  "word": "inhale",
+  "pos": "動",
+  "meaning": "〜を吸い込む",
+  "ipa": "/ɪnˈheɪl/",
+  "example": "Workers must wear masks so they do not inhale the dust.",
+  "form": "inhale",
+  "example_ja": "作業員はほこりを吸い込まないようにマスクをつけなければならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を吐き出す",
+   "〜を飲み込む",
+   "〜を嗅ぐ"
+  ],
+  "de": [
+   "inherit",
+   "enhance",
+   "enable"
+  ]
+ },
+ {
+  "word": "exhale",
+  "pos": "動",
+  "meaning": "息を吐く、〜を吐き出す",
+  "ipa": "/eksˈheɪl/",
+  "example": "Inhale slowly through your nose and then exhale through your mouth.",
+  "form": "exhale",
+  "example_ja": "鼻からゆっくり吸って、それから口から息を吐きなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "息を吸う",
+   "息を止める",
+   "あくびをする"
+  ],
+  "de": [
+   "exhaust",
+   "exhibit",
+   "exclaim"
+  ]
+ },
+ {
+  "word": "overweight",
+  "pos": "形",
+  "meaning": "太りすぎの、重量超過の",
+  "ipa": "/ˌoʊvərˈweɪt/",
+  "example": "Doctors say that being overweight increases the risk of many diseases.",
+  "form": "overweight",
+  "example_ja": "医師は、太りすぎは多くの病気の危険を高めると言う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "やせすぎの",
+   "筋肉質の",
+   "背の高い"
+  ],
+  "de": [
+   "overwhelm",
+   "overseas",
+   "oversleep"
+  ]
+ },
+ {
+  "word": "slim",
+  "pos": "形",
+  "meaning": "ほっそりした、わずかな",
+  "ipa": "/slɪm/",
+  "example": "She stays slim by walking to work every day.",
+  "form": "slim",
+  "example_ja": "彼女は毎日歩いて通勤することでスリムな体型を保っている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "背の高い",
+   "丈夫な",
+   "太った"
+  ],
+  "de": [
+   "slip",
+   "slime",
+   "slam"
+  ]
+ },
+ {
+  "word": "fitness",
+  "pos": "名",
+  "meaning": "健康、体力、適合",
+  "ipa": "/ˈfɪtnəs/",
+  "example": "Regular exercise is the key to good physical fitness.",
+  "form": "fitness",
+  "example_ja": "定期的な運動は体力を維持するための鍵だ。",
+  "level": 2,
+  "derived": [
+   "fit 形 健康な"
+  ],
+  "dj": [
+   "肥満",
+   "柔軟さ",
+   "病弱さ"
+  ],
+  "de": [
+   "witness",
+   "fitting",
+   "faintness"
+  ]
+ },
+ {
+  "word": "stamina",
+  "pos": "名",
+  "meaning": "スタミナ、持久力",
+  "ipa": "/ˈstæmɪnə/",
+  "example": "Marathon runners need great stamina to keep running for hours.",
+  "form": "stamina",
+  "example_ja": "マラソン選手は何時間も走り続けるために大きなスタミナが必要だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "瞬発力",
+   "柔軟性",
+   "筋力"
+  ],
+  "de": [
+   "stamen",
+   "stadium",
+   "stanza"
+  ]
+ },
+ {
+  "word": "wholesome",
+  "pos": "形",
+  "meaning": "健康によい、健全な",
+  "ipa": "/ˈhoʊlsəm/",
+  "example": "Her mother always prepared wholesome meals for the family.",
+  "form": "wholesome",
+  "example_ja": "彼女の母はいつも家族のために体によい食事を用意した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "高価な",
+   "豪華な",
+   "辛い"
+  ],
+  "de": [
+   "handsome",
+   "awesome",
+   "tiresome"
+  ]
+ },
+ {
+  "word": "sanitary",
+  "pos": "形",
+  "meaning": "衛生的な、衛生上の",
+  "ipa": "/ˈsænəteri/",
+  "example": "Restaurants must keep their kitchens clean and sanitary.",
+  "form": "sanitary",
+  "example_ja": "レストランは厨房を清潔で衛生的に保たなければならない。",
+  "level": 3,
+  "derived": [
+   "sanitation 名 公衆衛生"
+  ],
+  "dj": [
+   "伝染性の",
+   "有害な",
+   "無菌の"
+  ],
+  "de": [
+   "sanity",
+   "salary",
+   "stationary"
+  ]
+ },
+ {
+  "word": "poison",
+  "pos": "名",
+  "meaning": "毒、毒物",
+  "ipa": "/ˈpɔɪzn/",
+  "example": "Some wild plants contain a deadly poison.",
+  "form": "poison",
+  "example_ja": "野生の植物の中には猛毒を含むものがある。",
+  "level": 2,
+  "derived": [
+   "poisonous 形 有毒な"
+  ],
+  "dj": [
+   "薬",
+   "麻酔",
+   "酸"
+  ],
+  "de": [
+   "prison",
+   "poise",
+   "person"
+  ]
+ },
+ {
+  "word": "tablet",
+  "pos": "名",
+  "meaning": "錠剤、板状のもの",
+  "ipa": "/ˈtæblət/",
+  "example": "Take one tablet with water after each meal.",
+  "form": "tablet",
+  "example_ja": "毎食後に水で錠剤を1錠飲んでください。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "粉薬",
+   "注射",
+   "塗り薬"
+  ],
+  "de": [
+   "table",
+   "tackle",
+   "tapestry"
+  ]
+ },
+ {
+  "word": "ointment",
+  "pos": "名",
+  "meaning": "軟膏",
+  "ipa": "/ˈɔɪntmənt/",
+  "example": "The doctor gave her an ointment to put on the burn.",
+  "form": "ointment",
+  "example_ja": "医師は彼女にやけどに塗る軟膏を渡した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "包帯",
+   "目薬",
+   "錠剤"
+  ],
+  "de": [
+   "appointment",
+   "anointment",
+   "instrument"
+  ]
+ },
+ {
+  "word": "syrup",
+  "pos": "名",
+  "meaning": "シロップ",
+  "ipa": "/ˈsɪrəp/",
+  "example": "He poured maple syrup over his pancakes.",
+  "form": "syrup",
+  "example_ja": "彼はパンケーキにメープルシロップをかけた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "バター",
+   "ジャム",
+   "蜂蜜"
+  ],
+  "de": [
+   "surplus",
+   "sorrow",
+   "stirrup"
+  ]
+ },
+ {
+  "word": "stew",
+  "pos": "名",
+  "meaning": "シチュー、煮込み料理",
+  "ipa": "/stuː/",
+  "example": "On cold days, we often eat beef stew with bread.",
+  "form": "stew",
+  "example_ja": "寒い日には、私たちはよくパンと一緒にビーフシチューを食べる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "サラダ",
+   "焼き物",
+   "揚げ物"
+  ],
+  "de": [
+   "stone",
+   "steward",
+   "stove"
+  ]
+ },
+ {
+  "word": "crisp",
+  "pos": "形",
+  "meaning": "パリパリした、さわやかな",
+  "ipa": "/krɪsp/",
+  "example": "The fresh lettuce was cool and crisp.",
+  "form": "crisp",
+  "example_ja": "新鮮なレタスは冷たくてパリパリしていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "しなびた",
+   "柔らかい",
+   "ねばねばした"
+  ],
+  "de": [
+   "crimson",
+   "crisis",
+   "cramp"
+  ]
+ },
+ {
+  "word": "mild",
+  "pos": "形",
+  "meaning": "穏やかな、まろやかな",
+  "ipa": "/maɪld/",
+  "example": "This curry is mild, so even small children can enjoy it.",
+  "form": "mild",
+  "example_ja": "このカレーはまろやかなので、小さな子どもでも楽しめる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "激辛の",
+   "濃厚な",
+   "冷たい"
+  ],
+  "de": [
+   "mind",
+   "mile",
+   "mold"
+  ]
+ },
+ {
+  "word": "bland",
+  "pos": "形",
+  "meaning": "味気ない、風味のない",
+  "ipa": "/blænd/",
+  "example": "Hospital food is often bland because it contains little salt.",
+  "form": "bland",
+  "example_ja": "病院の食事は塩分が少ないので、味気ないことが多い。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "刺激的な",
+   "濃厚な",
+   "熱い"
+  ],
+  "de": [
+   "blend",
+   "blank",
+   "blond"
+  ]
+ },
+ {
+  "word": "chef",
+  "pos": "名",
+  "meaning": "料理長、シェフ",
+  "ipa": "/ʃef/",
+  "example": "The chef prepared a special dish for the guests of honor.",
+  "form": "chef",
+  "example_ja": "料理長は来賓のために特別な一皿を用意した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "給仕",
+   "栄養士",
+   "店主"
+  ],
+  "de": [
+   "chief",
+   "chaff",
+   "check"
+  ]
+ },
+ {
+  "word": "menu",
+  "pos": "名",
+  "meaning": "メニュー、献立",
+  "ipa": "/ˈmenjuː/",
+  "example": "I looked at the menu for a long time before I chose a dish.",
+  "form": "menu",
+  "example_ja": "私は料理を選ぶ前に長い間メニューを見ていた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "請求書",
+   "予約",
+   "勘定"
+  ],
+  "de": [
+   "menace",
+   "mean",
+   "venue"
+  ]
+ },
+ {
+  "word": "tobacco",
+  "pos": "名",
+  "meaning": "タバコ",
+  "ipa": "/təˈbækoʊ/",
+  "example": "Tobacco is a major cause of lung disease around the world.",
+  "form": "Tobacco",
+  "example_ja": "タバコは世界中で肺の病気の大きな原因となっている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "麻薬",
+   "酒",
+   "砂糖"
+  ],
+  "de": [
+   "tomato",
+   "tobogganing",
+   "tabloid"
+  ]
+ },
+ {
+  "word": "ration",
+  "pos": "名",
+  "meaning": "配給量、割り当て",
+  "ipa": "/ˈræʃn/",
+  "example": "During the war, each family received a small ration of sugar and flour.",
+  "form": "ration",
+  "example_ja": "戦時中、各家庭には砂糖と小麦粉の少量の配給があった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "税金",
+   "報酬",
+   "在庫"
+  ],
+  "de": [
+   "nation",
+   "ratio",
+   "station"
+  ]
+ },
+ {
+  "word": "pickle",
+  "pos": "名",
+  "meaning": "漬物、ピクルス",
+  "ipa": "/ˈpɪkl/",
+  "example": "She put a slice of pickle in the sandwich.",
+  "form": "pickle",
+  "example_ja": "彼女はサンドイッチにピクルスを一切れ入れた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "塩辛",
+   "干物",
+   "缶詰"
+  ],
+  "de": [
+   "pickup",
+   "tickle",
+   "puzzle"
+  ]
+ },
+ {
+  "word": "mill",
+  "pos": "名",
+  "meaning": "製粉所、工場",
+  "ipa": "/mɪl/",
+  "example": "The old mill grinds wheat into flour for the whole village.",
+  "form": "mill",
+  "example_ja": "その古い製粉所は村中のために小麦をひいて粉にする。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "倉庫",
+   "市場",
+   "鉱山"
+  ],
+  "de": [
+   "mail",
+   "mild",
+   "mall"
+  ]
+ },
+ {
+  "word": "barn",
+  "pos": "名",
+  "meaning": "納屋、家畜小屋",
+  "ipa": "/bɑːrn/",
+  "example": "The farmer stored the hay in the large barn behind his house.",
+  "form": "barn",
+  "example_ja": "農夫は家の裏の大きな納屋に干し草をしまった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "温室",
+   "井戸",
+   "風車"
+  ],
+  "de": [
+   "bark",
+   "burn",
+   "born"
+  ]
+ },
+ {
+  "word": "tractor",
+  "pos": "名",
+  "meaning": "トラクター",
+  "ipa": "/ˈtræktər/",
+  "example": "He drove the tractor across the field to prepare the soil.",
+  "form": "tractor",
+  "example_ja": "彼は土を整えるためにトラクターで畑を横切った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "収穫機",
+   "耕運の道具",
+   "荷車"
+  ],
+  "de": [
+   "tracker",
+   "traitor",
+   "factor"
+  ]
+ }
+]

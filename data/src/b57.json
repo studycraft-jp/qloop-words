@@ -1,0 +1,2473 @@
+[
+{
+"word": "abide",
+"pos": "動",
+"meaning": "(規則など)に従う、我慢する",
+"ipa": "/əˈbaɪd/",
+"example": "All members must abide by the rules of the club.",
+"form": "abide",
+"example_ja": "全会員がクラブの規則に従わなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を放棄する",
+"〜を吸収する",
+"〜を修正する"
+],
+"de": [
+"abode",
+"abuse",
+"absorb"
+]
+},
+{
+"word": "accumulate",
+"pos": "動",
+"meaning": "〜を蓄積する、たまる",
+"ipa": "/əˈkjuːmjəleɪt/",
+"example": "Dust had accumulated on the shelves over the years.",
+"form": "accumulated",
+"example_ja": "何年もの間に棚にほこりがたまっていた。",
+"level": 3,
+"derived": [
+"accumulation 名 蓄積"
+],
+"dj": [
+"〜を分配する",
+"〜を計算する",
+"〜を非難する"
+],
+"de": [
+"calculate",
+"cumulate",
+"accelerate"
+]
+},
+{
+"word": "acknowledge",
+"pos": "動",
+"meaning": "〜を認める、〜に感謝する",
+"ipa": "/əkˈnɑːlɪdʒ/",
+"example": "She acknowledged that she had made a serious mistake.",
+"form": "acknowledged",
+"example_ja": "彼女は重大な間違いをしたことを認めた。",
+"level": 3,
+"derived": [
+"acknowledgment 名 承認、謝辞"
+],
+"dj": [
+"〜を知らせる",
+"〜を否定する",
+"〜を推測する"
+],
+"de": [
+"acquaint",
+"knowledge",
+"announce"
+]
+},
+{
+"word": "acquire",
+"pos": "動",
+"meaning": "〜を習得する、〜を獲得する",
+"ipa": "/əˈkwaɪər/",
+"example": "Children acquire language naturally by listening to adults.",
+"form": "acquire",
+"example_ja": "子どもは大人の話を聞いて自然に言語を身につける。",
+"level": 3,
+"derived": [
+"acquisition 名 習得、獲得"
+],
+"dj": [
+"〜を要求する",
+"〜を調査する",
+"〜を引退する"
+],
+"de": [
+"require",
+"inquire",
+"admire"
+]
+},
+{
+"word": "adjust",
+"pos": "動",
+"meaning": "〜を調節する、順応する",
+"ipa": "/əˈdʒʌst/",
+"example": "It took him a few weeks to adjust to the new school.",
+"form": "adjust",
+"example_ja": "彼が新しい学校に慣れるまで数週間かかった。",
+"level": 2,
+"derived": [
+"adjustment 名 調整、適応"
+],
+"dj": [
+"〜を判断する",
+"〜を追加する",
+"〜を主張する"
+],
+"de": [
+"adapt",
+"adjourn",
+"adopt"
+]
+},
+{
+"word": "advance",
+"pos": "動",
+"meaning": "進む、〜を進歩させる",
+"ipa": "/ədˈvæns/",
+"example": "Medical science has advanced greatly in the past century.",
+"form": "advanced",
+"example_ja": "医学はこの100年で大きく進歩した。",
+"level": 2,
+"derived": [
+"advancement 名 進歩",
+"advantage 名 利点"
+],
+"dj": [
+"後退する",
+"〜を宣伝する",
+"〜を警告する"
+],
+"de": [
+"advocate",
+"adventure",
+"advise"
+]
+},
+{
+"word": "afflict",
+"pos": "動",
+"meaning": "〜を苦しめる",
+"ipa": "/əˈflɪkt/",
+"example": "Many people in the region are afflicted with a rare disease.",
+"form": "afflicted",
+"example_ja": "その地域の多くの人が珍しい病気に苦しんでいる。",
+"level": 3,
+"derived": [
+"affliction 名 苦悩、苦しみ"
+],
+"dj": [
+"〜を影響する",
+"〜を慰める",
+"〜を訴える"
+],
+"de": [
+"inflict",
+"affect",
+"conflict"
+]
+},
+{
+"word": "aggravate",
+"pos": "動",
+"meaning": "〜を悪化させる",
+"ipa": "/ˈæɡrəveɪt/",
+"example": "Stress can aggravate many health problems.",
+"form": "aggravate",
+"example_ja": "ストレスは多くの健康問題を悪化させうる。",
+"level": 3,
+"derived": [
+"aggravation 名 悪化"
+],
+"dj": [
+"〜を改善する",
+"〜を攻撃する",
+"〜を集める"
+],
+"de": [
+"aggregate",
+"agitate",
+"accelerate"
+]
+},
+{
+"word": "alienate",
+"pos": "動",
+"meaning": "〜を遠ざける、疎外する",
+"ipa": "/ˈeɪliəneɪt/",
+"example": "His rude remarks alienated many of his old friends.",
+"form": "alienated",
+"example_ja": "彼の無礼な発言は多くの旧友を遠ざけた。",
+"level": 3,
+"derived": [
+"alienation 名 疎外",
+"alien 形 異質な"
+],
+"dj": [
+"〜を団結させる",
+"〜を同化させる",
+"〜を紹介する"
+],
+"de": [
+"alternate",
+"assimilate",
+"allocate"
+]
+},
+{
+"word": "amplify",
+"pos": "動",
+"meaning": "〜を増幅する、拡大する",
+"ipa": "/ˈæmplɪfaɪ/",
+"example": "The speakers amplify the sound so everyone can hear.",
+"form": "amplify",
+"example_ja": "スピーカーが音を増幅するので全員に聞こえる。",
+"level": 3,
+"derived": [
+"amplifier 名 増幅器"
+],
+"dj": [
+"〜を弱める",
+"〜を簡素化する",
+"〜を録音する"
+],
+"de": [
+"simplify",
+"amplitude",
+"clarify"
+]
+},
+{
+"word": "appease",
+"pos": "動",
+"meaning": "〜をなだめる、〜を満足させる",
+"ipa": "/əˈpiːz/",
+"example": "The manager tried to appease the angry customers.",
+"form": "appease",
+"example_ja": "店長は怒った客をなだめようとした。",
+"level": 3,
+"derived": [
+"appeasement 名 なだめること"
+],
+"dj": [
+"〜を怒らせる",
+"〜を任命する",
+"〜を訴える"
+],
+"de": [
+"appeal",
+"appoint",
+"please"
+]
+},
+{
+"word": "ascribe",
+"pos": "動",
+"meaning": "〜を(原因などに)帰する",
+"ipa": "/əˈskraɪb/",
+"example": "Scientists ascribe the change to rising temperatures.",
+"form": "ascribe",
+"example_ja": "科学者はその変化を気温の上昇のせいだと考える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を記述する",
+"〜を登録する",
+"〜を処方する"
+],
+"de": [
+"describe",
+"subscribe",
+"inscribe"
+]
+},
+{
+"word": "aspire",
+"pos": "動",
+"meaning": "切望する、志す",
+"ipa": "/əˈspaɪər/",
+"example": "Many young people aspire to become professional athletes.",
+"form": "aspire",
+"example_ja": "多くの若者がプロの選手になることを志す。",
+"level": 3,
+"derived": [
+"aspiration 名 大志"
+],
+"dj": [
+"息を吸う",
+"〜を鼓舞する",
+"〜を断念する"
+],
+"de": [
+"inspire",
+"expire",
+"conspire"
+]
+},
+{
+"word": "attest",
+"pos": "動",
+"meaning": "〜を証明する、証言する",
+"ipa": "/əˈtest/",
+"example": "Her many awards attest to her talent as a writer.",
+"form": "attest",
+"example_ja": "数々の受賞が作家としての彼女の才能を証明している。",
+"level": 3,
+"derived": [
+"attestation 名 証明"
+],
+"dj": [
+"〜を試験する",
+"〜を否認する",
+"〜を主張する"
+],
+"de": [
+"protest",
+"testify",
+"detest"
+]
+},
+{
+"word": "augment",
+"pos": "動",
+"meaning": "〜を増大させる",
+"ipa": "/ɔːɡˈment/",
+"example": "He took a part-time job to augment his income.",
+"form": "augment",
+"example_ja": "彼は収入を増やすためにアルバイトをした。",
+"level": 3,
+"derived": [
+"augmentation 名 増加"
+],
+"dj": [
+"〜を減らす",
+"〜を議論する",
+"〜を授与する"
+],
+"de": [
+"argument",
+"segment",
+"enlarge"
+]
+},
+{
+"word": "bolster",
+"pos": "動",
+"meaning": "〜を強化する、支える",
+"ipa": "/ˈboʊlstər/",
+"example": "The new evidence bolstered the defendant's story.",
+"form": "bolstered",
+"example_ja": "新たな証拠が被告の主張を裏付けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を暴露する",
+"〜を爆発させる",
+"〜を崩す"
+],
+"de": [
+"bolt",
+"boost",
+"blister"
+]
+},
+{
+"word": "breach",
+"pos": "動",
+"meaning": "(約束・法)を破る、〜に穴を開ける",
+"ipa": "/briːtʃ/",
+"example": "The company breached the contract by delivering late.",
+"form": "breached",
+"example_ja": "その会社は納品が遅れて契約に違反した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を更新する",
+"〜を締結する",
+"〜を説教する"
+],
+"de": [
+"breathe",
+"reach",
+"preach"
+]
+},
+{
+"word": "bestow",
+"pos": "動",
+"meaning": "〜を授ける、与える",
+"ipa": "/bɪˈstoʊ/",
+"example": "The king bestowed a medal on the brave soldier.",
+"form": "bestowed",
+"example_ja": "王は勇敢な兵士に勲章を授けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を奪う",
+"〜を隠す",
+"〜を貯蔵する"
+],
+"de": [
+"bestir",
+"endow",
+"stow"
+]
+},
+{
+"word": "captivate",
+"pos": "動",
+"meaning": "〜の心を奪う、魅了する",
+"ipa": "/ˈkæptɪveɪt/",
+"example": "The magician captivated the audience with his tricks.",
+"form": "captivated",
+"example_ja": "その手品師は技で観客を魅了した。",
+"level": 3,
+"derived": [
+"captivating 形 魅力的な"
+],
+"dj": [
+"〜を退屈させる",
+"〜を捕まえる",
+"〜を興奮させる"
+],
+"de": [
+"captive",
+"cultivate",
+"motivate"
+]
+},
+{
+"word": "cease",
+"pos": "動",
+"meaning": "やむ、〜をやめる",
+"ipa": "/siːs/",
+"example": "The noise from the street did not cease all night.",
+"form": "cease",
+"example_ja": "通りの騒音は一晩中やまなかった。",
+"level": 3,
+"derived": [
+"ceaseless 形 絶え間ない"
+],
+"dj": [
+"〜を始める",
+"〜を押収する",
+"〜を譲る"
+],
+"de": [
+"seize",
+"cede",
+"decrease"
+]
+},
+{
+"word": "coincide",
+"pos": "動",
+"meaning": "同時に起こる、一致する",
+"ipa": "/ˌkoʊɪnˈsaɪd/",
+"example": "The festival coincides with the end of the harvest.",
+"form": "coincides",
+"example_ja": "その祭りは収穫の終わりと重なる。",
+"level": 3,
+"derived": [
+"coincidence 名 偶然の一致"
+],
+"dj": [
+"衝突する",
+"分かれる",
+"〜を決定する"
+],
+"de": [
+"collide",
+"decide",
+"coexist"
+]
+},
+{
+"word": "commemorate",
+"pos": "動",
+"meaning": "〜を記念する、追悼する",
+"ipa": "/kəˈmeməreɪt/",
+"example": "The statue was built to commemorate the war heroes.",
+"form": "commemorate",
+"example_ja": "その像は戦争の英雄たちを記念して建てられた。",
+"level": 3,
+"derived": [
+"commemoration 名 記念"
+],
+"dj": [
+"〜を祝賀する",
+"〜を忘れる",
+"〜を推薦する"
+],
+"de": [
+"memorize",
+"commend",
+"celebrate"
+]
+},
+{
+"word": "commence",
+"pos": "動",
+"meaning": "始まる、〜を始める",
+"ipa": "/kəˈmens/",
+"example": "The ceremony will commence at ten o'clock sharp.",
+"form": "commence",
+"example_ja": "式典はちょうど10時に始まる。",
+"level": 3,
+"derived": [
+"commencement 名 開始、卒業式"
+],
+"dj": [
+"〜を終える",
+"〜を委託する",
+"〜を比較する"
+],
+"de": [
+"commerce",
+"commend",
+"comment"
+]
+},
+{
+"word": "compile",
+"pos": "動",
+"meaning": "〜を編集する、集めて作る",
+"ipa": "/kəmˈpaɪl/",
+"example": "She compiled a list of useful websites for students.",
+"form": "compiled",
+"example_ja": "彼女は学生向けの便利なサイトの一覧を作った。",
+"level": 3,
+"derived": [
+"compilation 名 編集"
+],
+"dj": [
+"〜を積み重ねる",
+"〜を従わせる",
+"〜を複雑にする"
+],
+"de": [
+"compete",
+"complain",
+"comply"
+]
+},
+{
+"word": "complement",
+"pos": "動",
+"meaning": "〜を補完する",
+"ipa": "/ˈkɑːmplɪment/",
+"example": "The red wine complements the rich flavor of the steak.",
+"form": "complements",
+"example_ja": "その赤ワインはステーキの濃い味を引き立てる。",
+"level": 3,
+"derived": [
+"complementary 形 補完的な"
+],
+"dj": [
+"〜を褒める",
+"〜を妨げる",
+"〜を実行する"
+],
+"de": [
+"compliment",
+"implement",
+"supplement"
+]
+},
+{
+"word": "condemn",
+"pos": "動",
+"meaning": "〜を非難する、〜に刑を宣告する",
+"ipa": "/kənˈdem/",
+"example": "World leaders condemned the attack in strong terms.",
+"form": "condemned",
+"example_ja": "世界の指導者たちはその攻撃を強く非難した。",
+"level": 3,
+"derived": [
+"condemnation 名 非難"
+],
+"dj": [
+"〜を擁護する",
+"〜を要約する",
+"〜を濃縮する"
+],
+"de": [
+"condense",
+"contend",
+"convene"
+]
+},
+{
+"word": "confer",
+"pos": "動",
+"meaning": "協議する、〜を授与する",
+"ipa": "/kənˈfɜːr/",
+"example": "The university conferred an honorary degree on the scientist.",
+"form": "conferred",
+"example_ja": "大学はその科学者に名誉学位を授与した。",
+"level": 3,
+"derived": [
+"conference 名 会議"
+],
+"dj": [
+"〜を確認する",
+"〜を委ねる",
+"〜を拒否する"
+],
+"de": [
+"infer",
+"defer",
+"refer"
+]
+},
+{
+"word": "confront",
+"pos": "動",
+"meaning": "〜に立ち向かう、直面する",
+"ipa": "/kənˈfrʌnt/",
+"example": "We must confront the problem instead of ignoring it.",
+"form": "confront",
+"example_ja": "私たちは問題を無視せず立ち向かわねばならない。",
+"level": 3,
+"derived": [
+"confrontation 名 対立"
+],
+"dj": [
+"〜を避ける",
+"〜を混同する",
+"〜を励ます"
+],
+"de": [
+"confirm",
+"conform",
+"affront"
+]
+},
+{
+"word": "consolidate",
+"pos": "動",
+"meaning": "〜を強固にする、統合する",
+"ipa": "/kənˈsɑːlɪdeɪt/",
+"example": "The two banks merged to consolidate their power in the market.",
+"form": "consolidate",
+"example_ja": "その2つの銀行は市場での力を固めるため合併した。",
+"level": 3,
+"derived": [
+"consolidation 名 統合"
+],
+"dj": [
+"〜を分割する",
+"〜を慰める",
+"〜を相談する"
+],
+"de": [
+"console",
+"consult",
+"solidify"
+]
+},
+{
+"word": "constrain",
+"pos": "動",
+"meaning": "〜を制約する、強いる",
+"ipa": "/kənˈstreɪn/",
+"example": "A small budget constrained what the team could do.",
+"form": "constrained",
+"example_ja": "少ない予算がチームにできることを制約した。",
+"level": 3,
+"derived": [
+"constraint 名 制約"
+],
+"dj": [
+"〜を解放する",
+"〜を建設する",
+"〜を引き締める"
+],
+"de": [
+"restrain",
+"construct",
+"strain"
+]
+},
+{
+"word": "convene",
+"pos": "動",
+"meaning": "〜を招集する、集まる",
+"ipa": "/kənˈviːn/",
+"example": "The committee will convene next Monday to vote.",
+"form": "convene",
+"example_ja": "委員会は投票のため来週月曜に集まる。",
+"level": 3,
+"derived": [
+"convention 名 大会、慣習"
+],
+"dj": [
+"〜を解散する",
+"〜を納得させる",
+"〜を伝える"
+],
+"de": [
+"convince",
+"convey",
+"condemn"
+]
+},
+{
+"word": "convert",
+"pos": "動",
+"meaning": "〜を変換する、改宗させる",
+"ipa": "/kənˈvɜːrt/",
+"example": "The old factory was converted into a museum.",
+"form": "converted",
+"example_ja": "その古い工場は博物館に改装された。",
+"level": 2,
+"derived": [
+"conversion 名 転換"
+],
+"dj": [
+"〜を会話する",
+"〜を保存する",
+"〜を運ぶ"
+],
+"de": [
+"convey",
+"convict",
+"divert"
+]
+},
+{
+"word": "curtail",
+"pos": "動",
+"meaning": "〜を削減する、切り詰める",
+"ipa": "/kɜːrˈteɪl/",
+"example": "The government curtailed spending to reduce the deficit.",
+"form": "curtailed",
+"example_ja": "政府は赤字を減らすため支出を切り詰めた。",
+"level": 3,
+"derived": [
+"curtailment 名 削減"
+],
+"dj": [
+"〜を拡大する",
+"〜を詳述する",
+"〜を覆い隠す"
+],
+"de": [
+"curtain",
+"retail",
+"detail"
+]
+},
+{
+"word": "decline",
+"pos": "動",
+"meaning": "減少する、〜を断る",
+"ipa": "/dɪˈklaɪn/",
+"example": "The number of young farmers has declined sharply.",
+"form": "declined",
+"example_ja": "若い農家の数は急激に減少した。",
+"level": 2,
+"derived": [
+"declination 名 傾斜"
+],
+"dj": [
+"増加する",
+"〜を宣言する",
+"〜を宣伝する"
+],
+"de": [
+"incline",
+"recline",
+"decay"
+]
+},
+{
+"word": "denote",
+"pos": "動",
+"meaning": "〜を表す、意味する",
+"ipa": "/dɪˈnoʊt/",
+"example": "In maps, a blue line usually denotes a river.",
+"form": "denotes",
+"example_ja": "地図では通常、青い線が川を表す。",
+"level": 3,
+"derived": [
+"denotation 名 明示的意味"
+],
+"dj": [
+"〜を注目する",
+"〜を寄付する",
+"〜を否定する"
+],
+"de": [
+"donate",
+"connote",
+"devote"
+]
+},
+{
+"word": "depict",
+"pos": "動",
+"meaning": "〜を描写する、描く",
+"ipa": "/dɪˈpɪkt/",
+"example": "The painting depicts a quiet village in winter.",
+"form": "depicts",
+"example_ja": "その絵は冬の静かな村を描いている。",
+"level": 3,
+"derived": [
+"depiction 名 描写"
+],
+"dj": [
+"〜を預ける",
+"〜を減らす",
+"〜を捨てる"
+],
+"de": [
+"deploy",
+"predict",
+"deprive"
+]
+},
+{
+"word": "deter",
+"pos": "動",
+"meaning": "〜を思いとどまらせる",
+"ipa": "/dɪˈtɜːr/",
+"example": "High prices deter many people from buying new cars.",
+"form": "deter",
+"example_ja": "高い価格が多くの人に新車購入を思いとどまらせる。",
+"level": 3,
+"derived": [
+"deterrent 名 抑止力"
+],
+"dj": [
+"〜を促す",
+"〜を決定する",
+"〜を悪化させる"
+],
+"de": [
+"detect",
+"deteriorate",
+"determine"
+]
+},
+{
+"word": "devise",
+"pos": "動",
+"meaning": "〜を考案する",
+"ipa": "/dɪˈvaɪz/",
+"example": "Engineers devised a new method to save energy.",
+"form": "devised",
+"example_ja": "技術者たちはエネルギーを節約する新方法を考案した。",
+"level": 3,
+"derived": [
+"device 名 装置"
+],
+"dj": [
+"〜を分割する",
+"〜を改訂する",
+"〜を破壊する"
+],
+"de": [
+"divide",
+"revise",
+"advise"
+]
+},
+{
+"word": "dictate",
+"pos": "動",
+"meaning": "〜を書き取らせる、命令する",
+"ipa": "/ˈdɪkteɪt/",
+"example": "The weather will dictate whether we go hiking.",
+"form": "dictate",
+"example_ja": "ハイキングに行くかは天気次第で決まる。",
+"level": 3,
+"derived": [
+"dictator 名 独裁者",
+"dictation 名 書き取り"
+],
+"dj": [
+"〜を辞書で引く",
+"〜を議論する",
+"〜を区別する"
+],
+"de": [
+"indicate",
+"predict",
+"dedicate"
+]
+},
+{
+"word": "dismiss",
+"pos": "動",
+"meaning": "〜を解雇する、〜を退ける",
+"ipa": "/dɪsˈmɪs/",
+"example": "The teacher dismissed the class ten minutes early.",
+"form": "dismissed",
+"example_ja": "先生は10分早く授業を終わらせた。",
+"level": 2,
+"derived": [
+"dismissal 名 解雇"
+],
+"dj": [
+"〜を見逃す",
+"〜を分散させる",
+"〜を失望させる"
+],
+"de": [
+"dispose",
+"dismay",
+"disperse"
+]
+},
+{
+"word": "disperse",
+"pos": "動",
+"meaning": "散らばる、〜を散らす",
+"ipa": "/dɪˈspɜːrs/",
+"example": "The crowd began to disperse after the concert ended.",
+"form": "disperse",
+"example_ja": "コンサートが終わると群衆は散り始めた。",
+"level": 3,
+"derived": [
+"dispersal 名 分散"
+],
+"dj": [
+"集まる",
+"〜を分析する",
+"〜を処分する"
+],
+"de": [
+"disrupt",
+"dispense",
+"disclose"
+]
+},
+{
+"word": "dwell",
+"pos": "動",
+"meaning": "住む、くよくよ考える",
+"ipa": "/dwel/",
+"example": "Small animals dwell in the roots of the old tree.",
+"form": "dwell",
+"example_ja": "小動物たちがその古い木の根に住んでいる。",
+"level": 3,
+"derived": [
+"dwelling 名 住居"
+],
+"dj": [
+"〜を掘る",
+"〜を育てる",
+"〜を急ぐ"
+],
+"de": [
+"swell",
+"dwindle",
+"well"
+]
+},
+{
+"word": "embody",
+"pos": "動",
+"meaning": "〜を体現する、具体化する",
+"ipa": "/ɪmˈbɑːdi/",
+"example": "She embodies the spirit of the whole team.",
+"form": "embodies",
+"example_ja": "彼女はチーム全体の精神を体現している。",
+"level": 3,
+"derived": [
+"embodiment 名 具現"
+],
+"dj": [
+"〜を放棄する",
+"〜を埋める",
+"〜を抱きしめる"
+],
+"de": [
+"embrace",
+"imply",
+"empower"
+]
+},
+{
+"word": "embrace",
+"pos": "動",
+"meaning": "〜を抱きしめる、〜を受け入れる",
+"ipa": "/ɪmˈbreɪs/",
+"example": "Many schools have embraced new technology in classrooms.",
+"form": "embraced",
+"example_ja": "多くの学校が教室で新しい技術を取り入れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を拒む",
+"〜を恥じる",
+"〜を勇気づける"
+],
+"de": [
+"embark",
+"embody",
+"brace"
+]
+},
+{
+"word": "endeavor",
+"pos": "動",
+"meaning": "努力する",
+"ipa": "/ɪnˈdevər/",
+"example": "He endeavored to finish the report before the deadline.",
+"form": "endeavored",
+"example_ja": "彼は締め切り前に報告書を仕上げようと努めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を我慢する",
+"〜を逃れる",
+"〜を冒険する"
+],
+"de": [
+"endure",
+"endow",
+"adventure"
+]
+},
+{
+"word": "endorse",
+"pos": "動",
+"meaning": "〜を支持する、〜に裏書きする",
+"ipa": "/ɪnˈdɔːrs/",
+"example": "Several famous athletes endorse this brand of shoes.",
+"form": "endorse",
+"example_ja": "数人の有名選手がこの靴のブランドを推奨している。",
+"level": 3,
+"derived": [
+"endorsement 名 支持、承認"
+],
+"dj": [
+"〜を批判する",
+"〜を輸入する",
+"〜を支払う"
+],
+"de": [
+"enforce",
+"enrich",
+"endow"
+]
+},
+{
+"word": "endure",
+"pos": "動",
+"meaning": "〜に耐える、持続する",
+"ipa": "/ɪnˈdʊr/",
+"example": "The villagers endured a long, cold winter without power.",
+"form": "endured",
+"example_ja": "村人は電気のない長く寒い冬に耐えた。",
+"level": 3,
+"derived": [
+"endurance 名 忍耐力"
+],
+"dj": [
+"〜を確保する",
+"〜を楽しむ",
+"〜を保険に入れる"
+],
+"de": [
+"ensure",
+"insure",
+"enjoy"
+]
+},
+{
+"word": "entail",
+"pos": "動",
+"meaning": "〜を伴う、必要とする",
+"ipa": "/ɪnˈteɪl/",
+"example": "Learning a new language entails a lot of practice.",
+"form": "entails",
+"example_ja": "新しい言語の習得には多くの練習が必要となる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を入力する",
+"〜を楽しませる",
+"〜を詳しく述べる"
+],
+"de": [
+"detail",
+"retail",
+"entitle"
+]
+},
+{
+"word": "entrust",
+"pos": "動",
+"meaning": "〜を委ねる、任せる",
+"ipa": "/ɪnˈtrʌst/",
+"example": "They entrusted the child to her grandmother's care.",
+"form": "entrusted",
+"example_ja": "彼らは子どもを祖母の世話に託した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を疑う",
+"〜を侵入する",
+"〜を信頼しない"
+],
+"de": [
+"intrude",
+"distrust",
+"entitle"
+]
+},
+{
+"word": "envision",
+"pos": "動",
+"meaning": "〜を思い描く",
+"ipa": "/ɪnˈvɪʒn/",
+"example": "Few people could envision such a bright future for the town.",
+"form": "envision",
+"example_ja": "町にそんな明るい未来を思い描ける人はほとんどいなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をうらやむ",
+"〜を見落とす",
+"〜を見直す"
+],
+"de": [
+"envy",
+"revise",
+"provision"
+]
+},
+{
+"word": "erode",
+"pos": "動",
+"meaning": "〜を浸食する、徐々に損なう",
+"ipa": "/ɪˈroʊd/",
+"example": "Heavy rain has eroded the soil on the hillside.",
+"form": "eroded",
+"example_ja": "大雨が丘の斜面の土を浸食した。",
+"level": 3,
+"derived": [
+"erosion 名 浸食"
+],
+"dj": [
+"〜を肥やす",
+"〜を取り除く",
+"〜を誤る"
+],
+"de": [
+"explode",
+"erase",
+"corrode"
+]
+},
+{
+"word": "evade",
+"pos": "動",
+"meaning": "〜を逃れる、回避する",
+"ipa": "/ɪˈveɪd/",
+"example": "The politician evaded the question during the interview.",
+"form": "evaded",
+"example_ja": "その政治家はインタビューで質問をかわした。",
+"level": 3,
+"derived": [
+"evasion 名 回避"
+],
+"dj": [
+"〜に侵入する",
+"〜を評価する",
+"〜を避難させる"
+],
+"de": [
+"invade",
+"evaluate",
+"evacuate"
+]
+},
+{
+"word": "exert",
+"pos": "動",
+"meaning": "(力・影響)を及ぼす、働かせる",
+"ipa": "/ɪɡˈzɜːrt/",
+"example": "Parents exert a strong influence on their children.",
+"form": "exert",
+"example_ja": "親は子どもに強い影響を及ぼす。",
+"level": 3,
+"derived": [
+"exertion 名 努力"
+],
+"dj": [
+"〜を引き出す",
+"〜を除外する",
+"〜を披露する"
+],
+"de": [
+"expert",
+"assert",
+"exempt"
+]
+},
+{
+"word": "expel",
+"pos": "動",
+"meaning": "〜を追い出す、退学させる",
+"ipa": "/ɪkˈspel/",
+"example": "The student was expelled for cheating on the exam.",
+"form": "expelled",
+"example_ja": "その生徒は試験でカンニングをして退学になった。",
+"level": 3,
+"derived": [
+"expulsion 名 追放"
+],
+"dj": [
+"〜を受け入れる",
+"〜を説明する",
+"〜を輸出する"
+],
+"de": [
+"compel",
+"repel",
+"expend"
+]
+},
+{
+"word": "fluctuate",
+"pos": "動",
+"meaning": "変動する、上下する",
+"ipa": "/ˈflʌktʃueɪt/",
+"example": "Oil prices fluctuate depending on world events.",
+"form": "fluctuate",
+"example_ja": "石油価格は世界情勢によって変動する。",
+"level": 3,
+"derived": [
+"fluctuation 名 変動"
+],
+"dj": [
+"安定する",
+"流れ出る",
+"〜を反映する"
+],
+"de": [
+"evaluate",
+"float",
+"fluent"
+]
+},
+{
+"word": "forfeit",
+"pos": "動",
+"meaning": "〜を失う、没収される",
+"ipa": "/ˈfɔːrfɪt/",
+"example": "The team forfeited the match because it had too few players.",
+"form": "forfeited",
+"example_ja": "そのチームは選手不足で試合を放棄した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を獲得する",
+"〜を予想する",
+"〜を偽造する"
+],
+"de": [
+"forget",
+"forge",
+"forecast"
+]
+},
+{
+"word": "formulate",
+"pos": "動",
+"meaning": "〜を考案する、明確に述べる",
+"ipa": "/ˈfɔːrmjəleɪt/",
+"example": "The committee formulated a plan to protect the river.",
+"form": "formulated",
+"example_ja": "委員会は川を守る計画を練り上げた。",
+"level": 3,
+"derived": [
+"formula 名 公式"
+],
+"dj": [
+"〜を形成する",
+"〜を変形する",
+"〜を招待する"
+],
+"de": [
+"formalize",
+"stimulate",
+"fabricate"
+]
+},
+{
+"word": "fulfill",
+"pos": "動",
+"meaning": "〜を果たす、満たす",
+"ipa": "/fʊlˈfɪl/",
+"example": "She worked hard to fulfill her dream of becoming a doctor.",
+"form": "fulfill",
+"example_ja": "彼女は医者になる夢をかなえようと懸命に努力した。",
+"level": 2,
+"derived": [
+"fulfillment 名 達成"
+],
+"dj": [
+"〜を満杯にする",
+"〜を無視する",
+"〜を失敗する"
+],
+"de": [
+"fill",
+"refill",
+"foretell"
+]
+},
+{
+"word": "gauge",
+"pos": "動",
+"meaning": "〜を測定する、評価する",
+"ipa": "/ɡeɪdʒ/",
+"example": "It is hard to gauge how people will react to the news.",
+"form": "gauge",
+"example_ja": "人々がその知らせにどう反応するかは見極めにくい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を賭ける",
+"〜を獲得する",
+"〜を詰め込む"
+],
+"de": [
+"gaze",
+"gain",
+"gauze"
+]
+},
+{
+"word": "harness",
+"pos": "動",
+"meaning": "〜を活用する、利用する",
+"ipa": "/ˈhɑːrnɪs/",
+"example": "The town harnesses wind power to produce electricity.",
+"form": "harnesses",
+"example_ja": "その町は風力を利用して電気を作っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を妨害する",
+"〜を傷つける",
+"〜を収穫する"
+],
+"de": [
+"harvest",
+"harm",
+"hamper"
+]
+},
+{
+"word": "hamper",
+"pos": "動",
+"meaning": "〜を妨げる",
+"ipa": "/ˈhæmpər/",
+"example": "Bad weather hampered the rescue work.",
+"form": "hampered",
+"example_ja": "悪天候が救助活動を妨げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を促進する",
+"〜を飼い慣らす",
+"〜を捕まえる"
+],
+"de": [
+"hammer",
+"tamper",
+"hammock"
+]
+},
+{
+"word": "hinge",
+"pos": "動",
+"meaning": "(〜に)かかっている",
+"ipa": "/hɪndʒ/",
+"example": "The success of the plan hinges on public support.",
+"form": "hinges",
+"example_ja": "計画の成否は国民の支持にかかっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をぶら下げる",
+"〜を暗示する",
+"〜を阻止する"
+],
+"de": [
+"hang",
+"hinder",
+"singe"
+]
+},
+{
+"word": "hone",
+"pos": "動",
+"meaning": "〜を磨く、研ぎ澄ます",
+"ipa": "/hoʊn/",
+"example": "She honed her skills by practicing every day.",
+"form": "honed",
+"example_ja": "彼女は毎日練習して技術を磨いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を誇る",
+"〜を恋しがる",
+"〜を尊敬する"
+],
+"de": [
+"hope",
+"hold",
+"hover"
+]
+},
+{
+"word": "impair",
+"pos": "動",
+"meaning": "〜を損なう、悪くする",
+"ipa": "/ɪmˈper/",
+"example": "Lack of sleep can impair your ability to think clearly.",
+"form": "impair",
+"example_ja": "睡眠不足ははっきり考える能力を損なうことがある。",
+"level": 3,
+"derived": [
+"impairment 名 障害"
+],
+"dj": [
+"〜を修理する",
+"〜を対にする",
+"〜を輸入する"
+],
+"de": [
+"repair",
+"impart",
+"compare"
+]
+},
+{
+"word": "impede",
+"pos": "動",
+"meaning": "〜を妨げる、遅らせる",
+"ipa": "/ɪmˈpiːd/",
+"example": "Fallen trees impeded the progress of the rescue team.",
+"form": "impeded",
+"example_ja": "倒木が救助隊の前進を妨げた。",
+"level": 3,
+"derived": [
+"impediment 名 障害"
+],
+"dj": [
+"〜を促進する",
+"〜を暗示する",
+"〜を急がせる"
+],
+"de": [
+"implied",
+"impel",
+"precede"
+]
+},
+{
+"word": "impart",
+"pos": "動",
+"meaning": "〜を伝える、与える",
+"ipa": "/ɪmˈpɑːrt/",
+"example": "Good teachers impart knowledge and a love of learning.",
+"form": "impart",
+"example_ja": "良い教師は知識と学ぶ喜びを伝える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を分離する",
+"〜を受け取る",
+"〜を妨害する"
+],
+"de": [
+"import",
+"impair",
+"depart"
+]
+},
+{
+"word": "implement",
+"pos": "動",
+"meaning": "〜を実行する、実施する",
+"ipa": "/ˈɪmplɪment/",
+"example": "The city plans to implement the new traffic rules in April.",
+"form": "implement",
+"example_ja": "市は4月に新しい交通規則を実施する予定だ。",
+"level": 3,
+"derived": [
+"implementation 名 実施"
+],
+"dj": [
+"〜を暗示する",
+"〜を補う",
+"〜を提案する"
+],
+"de": [
+"complement",
+"supplement",
+"imply"
+]
+},
+{
+"word": "induce",
+"pos": "動",
+"meaning": "〜を引き起こす、誘発する",
+"ipa": "/ɪnˈduːs/",
+"example": "Some medicines can induce sleep within minutes.",
+"form": "induce",
+"example_ja": "眠気を数分で引き起こす薬もある。",
+"level": 3,
+"derived": [
+"inducement 名 誘因"
+],
+"dj": [
+"〜を導入する",
+"〜を抑える",
+"〜を生産する"
+],
+"de": [
+"deduce",
+"reduce",
+"introduce"
+]
+},
+{
+"word": "infringe",
+"pos": "動",
+"meaning": "〜を侵害する、違反する",
+"ipa": "/ɪnˈfrɪndʒ/",
+"example": "The new law may infringe on people's right to privacy.",
+"form": "infringe",
+"example_ja": "新法は人々のプライバシーの権利を侵害するかもしれない。",
+"level": 3,
+"derived": [
+"infringement 名 侵害"
+],
+"dj": [
+"〜を守る",
+"〜を輸入する",
+"〜を飾る"
+],
+"de": [
+"fringe",
+"inflict",
+"impinge"
+]
+},
+{
+"word": "instill",
+"pos": "動",
+"meaning": "(考えなど)を徐々に教え込む",
+"ipa": "/ɪnˈstɪl/",
+"example": "Parents try to instill good manners in their children.",
+"form": "instill",
+"example_ja": "親は子どもに礼儀作法を徐々に身につけさせようとする。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を設置する",
+"〜を取り除く",
+"〜を落ち着かせる"
+],
+"de": [
+"install",
+"distill",
+"instruct"
+]
+},
+{
+"word": "intervene",
+"pos": "動",
+"meaning": "介入する、仲裁に入る",
+"ipa": "/ˌɪntərˈviːn/",
+"example": "The teacher intervened when the two boys began to fight.",
+"form": "intervened",
+"example_ja": "2人の少年がけんかを始めたとき、先生が仲裁に入った。",
+"level": 3,
+"derived": [
+"intervention 名 介入"
+],
+"dj": [
+"〜を妨害する",
+"〜を発明する",
+"〜を面接する"
+],
+"de": [
+"interfere",
+"invent",
+"interview"
+]
+},
+{
+"word": "invoke",
+"pos": "動",
+"meaning": "〜を持ち出す、(法など)に訴える",
+"ipa": "/ɪnˈvoʊk/",
+"example": "The lawyer invoked an old law to defend his client.",
+"form": "invoked",
+"example_ja": "弁護士は依頼人を守るため古い法律を持ち出した。",
+"level": 3,
+"derived": [
+"invocation 名 祈願"
+],
+"dj": [
+"〜を無視する",
+"〜を請求する",
+"〜を巻き込む"
+],
+"de": [
+"involve",
+"revoke",
+"provoke"
+]
+},
+{
+"word": "isolate",
+"pos": "動",
+"meaning": "〜を孤立させる、隔離する",
+"ipa": "/ˈaɪsəleɪt/",
+"example": "Patients with the disease were isolated from the others.",
+"form": "isolated",
+"example_ja": "その病気の患者は他の人から隔離された。",
+"level": 2,
+"derived": [
+"isolation 名 孤立"
+],
+"dj": [
+"〜を統合する",
+"〜を連れ戻す",
+"〜を断熱する"
+],
+"de": [
+"insulate",
+"irritate",
+"isolation"
+]
+},
+{
+"word": "linger",
+"pos": "動",
+"meaning": "なかなか去らない、長居する",
+"ipa": "/ˈlɪŋɡər/",
+"example": "The smell of smoke lingered in the room for days.",
+"form": "lingered",
+"example_ja": "煙のにおいが何日も部屋に残っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"急いで去る",
+"〜を並べる",
+"〜を探す"
+],
+"de": [
+"finger",
+"longer",
+"wander"
+]
+},
+{
+"word": "manifest",
+"pos": "動",
+"meaning": "〜を明らかにする、現れる",
+"ipa": "/ˈmænɪfest/",
+"example": "The disease may not manifest itself for several years.",
+"form": "manifest",
+"example_ja": "その病気は数年間症状が現れないこともある。",
+"level": 3,
+"derived": [
+"manifestation 名 表れ"
+],
+"dj": [
+"〜を隠す",
+"〜を製造する",
+"〜を維持する"
+],
+"de": [
+"manifold",
+"maintain",
+"manipulate"
+]
+},
+{
+"word": "manipulate",
+"pos": "動",
+"meaning": "〜を巧みに操る、操作する",
+"ipa": "/məˈnɪpjəleɪt/",
+"example": "Some advertisements manipulate people's emotions to sell products.",
+"form": "manipulate",
+"example_ja": "商品を売るために人々の感情を操る広告もある。",
+"level": 3,
+"derived": [
+"manipulation 名 操作"
+],
+"dj": [
+"〜を管理する",
+"〜を製造する",
+"〜を手伝う"
+],
+"de": [
+"manifest",
+"manufacture",
+"maneuver"
+]
+},
+{
+"word": "nurture",
+"pos": "動",
+"meaning": "〜を育てる、育成する",
+"ipa": "/ˈnɜːrtʃər/",
+"example": "Teachers should nurture the creativity of every student.",
+"form": "nurture",
+"example_ja": "教師はすべての生徒の創造性を育てるべきだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無視する",
+"〜を栄養補給する",
+"〜を抑える"
+],
+"de": [
+"nature",
+"nourish",
+"capture"
+]
+},
+{
+"word": "obstruct",
+"pos": "動",
+"meaning": "〜を妨げる、ふさぐ",
+"ipa": "/əbˈstrʌkt/",
+"example": "A parked truck obstructed the narrow road.",
+"form": "obstructed",
+"example_ja": "駐車中のトラックが狭い道をふさいでいた。",
+"level": 3,
+"derived": [
+"obstruction 名 妨害"
+],
+"dj": [
+"〜を建設する",
+"〜を観察する",
+"〜を取得する"
+],
+"de": [
+"construct",
+"instruct",
+"obscure"
+]
+},
+{
+"word": "omit",
+"pos": "動",
+"meaning": "〜を省く、(〜し)忘れる",
+"ipa": "/oʊˈmɪt/",
+"example": "Please do not omit any important details from your report.",
+"form": "omit",
+"example_ja": "報告書に重要な詳細を省かないでください。",
+"level": 3,
+"derived": [
+"omission 名 省略"
+],
+"dj": [
+"〜を送る",
+"〜を許可する",
+"〜を提出する"
+],
+"de": [
+"admit",
+"emit",
+"commit"
+]
+},
+{
+"word": "permeate",
+"pos": "動",
+"meaning": "〜に染み込む、行き渡る",
+"ipa": "/ˈpɜːrmieɪt/",
+"example": "The smell of fresh bread permeated the whole house.",
+"form": "permeated",
+"example_ja": "焼きたてのパンの香りが家中に広がった。",
+"level": 3,
+"derived": [
+"permeable 形 浸透性のある"
+],
+"dj": [
+"〜を許可する",
+"〜を貫通する",
+"〜を混ぜる"
+],
+"de": [
+"perspire",
+"permit",
+"pervade"
+]
+},
+{
+"word": "perpetuate",
+"pos": "動",
+"meaning": "〜を永続させる",
+"ipa": "/pərˈpetʃueɪt/",
+"example": "Such stories only perpetuate harmful stereotypes.",
+"form": "perpetuate",
+"example_ja": "そのような話は有害な固定観念を存続させるだけだ。",
+"level": 3,
+"derived": [
+"perpetual 形 永遠の"
+],
+"dj": [
+"〜を犯す",
+"〜を実行する",
+"〜を終わらせる"
+],
+"de": [
+"perpetrate",
+"penetrate",
+"perpetual"
+]
+},
+{
+"word": "pervade",
+"pos": "動",
+"meaning": "〜に広がる、行き渡る",
+"ipa": "/pərˈveɪd/",
+"example": "A sense of fear pervaded the whole city.",
+"form": "pervaded",
+"example_ja": "恐怖の感情が町全体に広がった。",
+"level": 3,
+"derived": [
+"pervasive 形 行き渡る"
+],
+"dj": [
+"〜に侵入する",
+"〜を説得する",
+"〜を回避する"
+],
+"de": [
+"invade",
+"evade",
+"persuade"
+]
+},
+{
+"word": "pursue",
+"pos": "動",
+"meaning": "〜を追求する、追跡する",
+"ipa": "/pərˈsuː/",
+"example": "He moved abroad to pursue a career in music.",
+"form": "pursue",
+"example_ja": "彼は音楽の道を追求するため海外へ移った。",
+"level": 2,
+"derived": [
+"pursuit 名 追求"
+],
+"dj": [
+"〜を放棄する",
+"〜を説得する",
+"〜を購入する"
+],
+"de": [
+"persuade",
+"peruse",
+"perceive"
+]
+},
+{
+"word": "provoke",
+"pos": "動",
+"meaning": "〜を引き起こす、挑発する",
+"ipa": "/prəˈvoʊk/",
+"example": "His careless comment provoked an angry response.",
+"form": "provoked",
+"example_ja": "彼の軽率な発言が怒りの反応を引き起こした。",
+"level": 3,
+"derived": [
+"provocation 名 挑発"
+],
+"dj": [
+"〜を提供する",
+"〜を証明する",
+"〜をなだめる"
+],
+"de": [
+"provide",
+"evoke",
+"revoke"
+]
+},
+{
+"word": "refrain",
+"pos": "動",
+"meaning": "控える、慎む",
+"ipa": "/rɪˈfreɪn/",
+"example": "Visitors are asked to refrain from taking photographs.",
+"form": "refrain",
+"example_ja": "来場者は写真撮影をお控えください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を繰り返す",
+"〜を訓練する",
+"〜を修復する"
+],
+"de": [
+"retain",
+"restrain",
+"remain"
+]
+},
+{
+"word": "refute",
+"pos": "動",
+"meaning": "〜に反論する、論破する",
+"ipa": "/rɪˈfjuːt/",
+"example": "The scientist refuted the claim with clear evidence.",
+"form": "refuted",
+"example_ja": "その科学者は明確な証拠でその主張に反論した。",
+"level": 3,
+"derived": [
+"refutation 名 反論"
+],
+"dj": [
+"〜を支持する",
+"〜を断る",
+"〜を改善する"
+],
+"de": [
+"refuse",
+"repute",
+"reform"
+]
+},
+{
+"word": "reiterate",
+"pos": "動",
+"meaning": "〜を繰り返して言う",
+"ipa": "/riˈɪtəreɪt/",
+"example": "The teacher reiterated the importance of finishing homework on time.",
+"form": "reiterated",
+"example_ja": "先生は宿題を期限内に終える重要性を繰り返し述べた。",
+"level": 3,
+"derived": [
+"reiteration 名 反復"
+],
+"dj": [
+"〜を要約する",
+"〜を訂正する",
+"〜を暗記する"
+],
+"de": [
+"iterate",
+"reinforce",
+"recite"
+]
+},
+{
+"word": "relinquish",
+"pos": "動",
+"meaning": "〜を手放す、放棄する",
+"ipa": "/rɪˈlɪŋkwɪʃ/",
+"example": "The king refused to relinquish control of the army.",
+"form": "relinquish",
+"example_ja": "王は軍の統制を手放すのを拒んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を維持する",
+"〜を要求する",
+"〜を和らげる"
+],
+"de": [
+"relieve",
+"distinguish",
+"relish"
+]
+},
+{
+"word": "relegate",
+"pos": "動",
+"meaning": "〜を格下げする、追いやる",
+"ipa": "/ˈreləɡeɪt/",
+"example": "The team was relegated to the lower league after losing.",
+"form": "relegated",
+"example_ja": "そのチームは敗れて下位リーグに降格した。",
+"level": 3,
+"derived": [
+"relegation 名 降格"
+],
+"dj": [
+"〜を昇格させる",
+"〜を委任する",
+"〜を規制する"
+],
+"de": [
+"delegate",
+"regulate",
+"relocate"
+]
+},
+{
+"word": "renounce",
+"pos": "動",
+"meaning": "〜を放棄する、(正式に)捨てる",
+"ipa": "/rɪˈnaʊns/",
+"example": "He renounced his claim to the family property.",
+"form": "renounced",
+"example_ja": "彼は家の財産に対する権利を放棄した。",
+"level": 3,
+"derived": [
+"renunciation 名 放棄"
+],
+"dj": [
+"〜を主張する",
+"〜を発音する",
+"〜を改名する"
+],
+"de": [
+"announce",
+"denounce",
+"pronounce"
+]
+},
+{
+"word": "replenish",
+"pos": "動",
+"meaning": "〜を補充する、再び満たす",
+"ipa": "/rɪˈplenɪʃ/",
+"example": "Farmers replenish the soil with natural fertilizer.",
+"form": "replenish",
+"example_ja": "農家は天然の肥料で土壌を補う。",
+"level": 3,
+"derived": [
+"replenishment 名 補充"
+],
+"dj": [
+"〜を空にする",
+"〜を磨く",
+"〜を置き換える"
+],
+"de": [
+"replace",
+"refurbish",
+"relish"
+]
+},
+{
+"word": "resolve",
+"pos": "動",
+"meaning": "〜を解決する、決意する",
+"ipa": "/rɪˈzɑːlv/",
+"example": "The two countries resolved the dispute through talks.",
+"form": "resolved",
+"example_ja": "両国は話し合いで紛争を解決した。",
+"level": 2,
+"derived": [
+"resolution 名 決意、解決"
+],
+"dj": [
+"〜を溶かす",
+"〜を分析する",
+"〜を延期する"
+],
+"de": [
+"dissolve",
+"revolve",
+"resort"
+]
+},
+{
+"word": "retrieve",
+"pos": "動",
+"meaning": "〜を取り戻す、回収する",
+"ipa": "/rɪˈtriːv/",
+"example": "The diver retrieved the lost ring from the bottom of the lake.",
+"form": "retrieved",
+"example_ja": "ダイバーは湖底から失くした指輪を回収した。",
+"level": 3,
+"derived": [
+"retrieval 名 回収"
+],
+"dj": [
+"〜を隠す",
+"〜を引退させる",
+"〜を退却する"
+],
+"de": [
+"receive",
+"relieve",
+"reprieve"
+]
+},
+{
+"word": "reverse",
+"pos": "動",
+"meaning": "〜を逆にする、覆す",
+"ipa": "/rɪˈvɜːrs/",
+"example": "The court reversed the earlier decision.",
+"form": "reversed",
+"example_ja": "裁判所は以前の判決を覆した。",
+"level": 2,
+"derived": [
+"reversal 名 逆転"
+],
+"dj": [
+"〜を見直す",
+"〜を反復する",
+"〜を予約する"
+],
+"de": [
+"revise",
+"rehearse",
+"reserve"
+]
+},
+{
+"word": "scrutinize",
+"pos": "動",
+"meaning": "〜を詳しく調べる",
+"ipa": "/ˈskruːtənaɪz/",
+"example": "Experts scrutinized the document for any signs of forgery.",
+"form": "scrutinized",
+"example_ja": "専門家は偽造の形跡がないか文書を精査した。",
+"level": 3,
+"derived": [
+"scrutiny 名 精査"
+],
+"dj": [
+"〜を軽く見る",
+"〜を暗唱する",
+"〜を削る"
+],
+"de": [
+"scratch",
+"sanitize",
+"scrub"
+]
+},
+{
+"word": "shed",
+"pos": "動",
+"meaning": "〜を流す、〜を脱ぎ捨てる",
+"ipa": "/ʃed/",
+"example": "Trees shed their leaves in the autumn.",
+"form": "shed",
+"example_ja": "木々は秋に葉を落とす。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を覆う",
+"〜を縮める"
+],
+"de": [
+"shred",
+"shade",
+"spread"
+]
+},
+{
+"word": "stem",
+"pos": "動",
+"meaning": "(〜から)生じる",
+"ipa": "/stem/",
+"example": "Many of her fears stem from a bad experience in childhood.",
+"form": "stem",
+"example_ja": "彼女の恐怖の多くは子ども時代のつらい経験に由来する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を広げる",
+"〜を結果にする",
+"〜に立ち向かう"
+],
+"de": [
+"steam",
+"stir",
+"stress"
+]
+},
+{
+"word": "subdue",
+"pos": "動",
+"meaning": "〜を征服する、抑える",
+"ipa": "/səbˈduː/",
+"example": "Police subdued the man and took him away.",
+"form": "subdued",
+"example_ja": "警察はその男を取り押さえて連行した。",
+"level": 3,
+"derived": [
+"subdued 形 抑えた"
+],
+"dj": [
+"〜を刺激する",
+"〜を提出する",
+"〜を引き算する"
+],
+"de": [
+"subtract",
+"reduce",
+"submit"
+]
+},
+{
+"word": "subside",
+"pos": "動",
+"meaning": "静まる、おさまる",
+"ipa": "/səbˈsaɪd/",
+"example": "The flood waters slowly subsided after two days.",
+"form": "subsided",
+"example_ja": "洪水の水は2日後にゆっくり引いた。",
+"level": 3,
+"derived": [
+"subsidence 名 沈下"
+],
+"dj": [
+"高まる",
+"隣接する",
+"補助金を出す"
+],
+"de": [
+"subsidize",
+"reside",
+"subscribe"
+]
+},
+{
+"word": "succumb",
+"pos": "動",
+"meaning": "屈する、(病気で)亡くなる",
+"ipa": "/səˈkʌm/",
+"example": "He finally succumbed to the temptation of eating the cake.",
+"form": "succumbed",
+"example_ja": "彼はついにケーキを食べる誘惑に負けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に抵抗する",
+"〜に成功する",
+"〜を集計する"
+],
+"de": [
+"succeed",
+"consume",
+"summon"
+]
+},
+{
+"word": "suppress",
+"pos": "動",
+"meaning": "〜を抑える、鎮圧する",
+"ipa": "/səˈpres/",
+"example": "The army suppressed the rebellion within a week.",
+"form": "suppressed",
+"example_ja": "軍は1週間以内に反乱を鎮圧した。",
+"level": 3,
+"derived": [
+"suppression 名 抑圧"
+],
+"dj": [
+"〜を扇動する",
+"〜を支持する",
+"〜を押し出す"
+],
+"de": [
+"oppress",
+"express",
+"depress"
+]
+},
+{
+"word": "tackle",
+"pos": "動",
+"meaning": "〜に取り組む",
+"ipa": "/ˈtækl/",
+"example": "The government must tackle the problem of rising prices.",
+"form": "tackle",
+"example_ja": "政府は物価上昇の問題に取り組まねばならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜を結ぶ",
+"〜を引っ掛ける"
+],
+"de": [
+"tickle",
+"handle",
+"tangle"
+]
+},
+{
+"word": "thrive",
+"pos": "動",
+"meaning": "繁栄する、よく育つ",
+"ipa": "/θraɪv/",
+"example": "Many rare plants thrive in the warm, wet forest.",
+"form": "thrive",
+"example_ja": "多くの珍しい植物が暖かく湿った森でよく育つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"衰える",
+"震える",
+"〜を投げる"
+],
+"de": [
+"thirst",
+"strive",
+"drive"
+]
+},
+{
+"word": "thwart",
+"pos": "動",
+"meaning": "〜を阻止する、くじく",
+"ipa": "/θwɔːrt/",
+"example": "Bad weather thwarted our plans for a picnic.",
+"form": "thwarted",
+"example_ja": "悪天候でピクニックの計画がつぶれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を促進する",
+"〜を投げつける",
+"〜を完成する"
+],
+"de": [
+"swarm",
+"thaw",
+"stunt"
+]
+},
+{
+"word": "transcend",
+"pos": "動",
+"meaning": "〜を超える、超越する",
+"ipa": "/trænˈsend/",
+"example": "Great music can transcend language and culture.",
+"form": "transcend",
+"example_ja": "優れた音楽は言語や文化を超えることができる。",
+"level": 3,
+"derived": [
+"transcendent 形 超越した"
+],
+"dj": [
+"〜を翻訳する",
+"〜を下降する",
+"〜を移す"
+],
+"de": [
+"transfer",
+"descend",
+"transform"
+]
+},
+{
+"word": "transmit",
+"pos": "動",
+"meaning": "〜を伝える、送信する",
+"ipa": "/trænzˈmɪt/",
+"example": "Mosquitoes can transmit diseases to humans.",
+"form": "transmit",
+"example_ja": "蚊は人間に病気を伝染させうる。",
+"level": 3,
+"derived": [
+"transmission 名 伝達"
+],
+"dj": [
+"〜を受信する",
+"〜を翻訳する",
+"〜を変形する"
+],
+"de": [
+"transmute",
+"submit",
+"permit"
+]
+},
+{
+"word": "trigger",
+"pos": "動",
+"meaning": "〜を引き起こす、きっかけとなる",
+"ipa": "/ˈtrɪɡər/",
+"example": "Certain foods can trigger allergic reactions in children.",
+"form": "trigger",
+"example_ja": "特定の食べ物が子どもにアレルギー反応を引き起こすことがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を防ぐ",
+"〜を引きずる",
+"〜を整頓する"
+],
+"de": [
+"trickle",
+"tinker",
+"trim"
+]
+},
+{
+"word": "unveil",
+"pos": "動",
+"meaning": "〜を発表する、除幕する",
+"ipa": "/ʌnˈveɪl/",
+"example": "The company will unveil its new smartphone next month.",
+"form": "unveil",
+"example_ja": "その会社は来月新型スマートフォンを発表する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を隠す",
+"〜を取り下げる",
+"〜を廃止する"
+],
+"de": [
+"reveal",
+"unfold",
+"unload"
+]
+},
+{
+"word": "vanish",
+"pos": "動",
+"meaning": "消える、消滅する",
+"ipa": "/ˈvænɪʃ/",
+"example": "The magician made the coin vanish in front of our eyes.",
+"form": "vanish",
+"example_ja": "手品師は私たちの目の前でコインを消してみせた。",
+"level": 2,
+"derived": [],
+"dj": [
+"現れる",
+"〜を磨く",
+"〜を飾る"
+],
+"de": [
+"varnish",
+"banish",
+"vary"
+]
+},
+{
+"word": "waive",
+"pos": "動",
+"meaning": "(権利・要求)を放棄する、免除する",
+"ipa": "/weɪv/",
+"example": "The school agreed to waive the fee for poor students.",
+"form": "waive",
+"example_ja": "学校は経済的に苦しい生徒の費用を免除することに同意した。",
+"level": 3,
+"derived": [
+"waiver 名 権利放棄"
+],
+"dj": [
+"〜を手を振る",
+"〜を要求する",
+"〜を課す"
+],
+"de": [
+"wave",
+"weave",
+"waver"
+]
+}
+]

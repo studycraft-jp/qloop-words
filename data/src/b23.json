@@ -1,0 +1,2562 @@
+[
+{
+"word": "communicate",
+"pos": "動",
+"meaning": "意思を伝え合う、〜を伝える",
+"ipa": "/kəˈmjuːnəˌkeɪt/",
+"example": "Many people communicate with their friends through messaging apps every day.",
+"form": "communicate",
+"example_ja": "多くの人が毎日メッセージアプリで友達と連絡を取り合っている。",
+"level": 2,
+"derived": [
+"communication 名 意思疎通",
+"communicative 形 話好きな"
+],
+"dj": [
+"〜を比較する",
+"〜を計算する",
+"〜を収集する"
+],
+"de": [
+"commute",
+"communist",
+"compensate"
+]
+},
+{
+"word": "inform",
+"pos": "動",
+"meaning": "〜に知らせる、通知する",
+"ipa": "/ɪnˈfɔːrm/",
+"example": "Please inform the teacher if you are going to be absent tomorrow.",
+"form": "inform",
+"example_ja": "明日欠席する場合は先生に知らせてください。",
+"level": 2,
+"derived": [
+"information 名 情報",
+"informed 形 情報を得た"
+],
+"dj": [
+"〜を形成する",
+"〜を確認する",
+"〜を改革する"
+],
+"de": [
+"perform",
+"reform",
+"conform"
+]
+},
+{
+"word": "notify",
+"pos": "動",
+"meaning": "〜に通知する、届け出る",
+"ipa": "/ˈnoʊtəˌfaɪ/",
+"example": "The school will notify parents by email if classes are canceled.",
+"form": "notify",
+"example_ja": "授業が中止になれば、学校は保護者にメールで通知する。",
+"level": 2,
+"derived": [
+"notification 名 通知",
+"notice 名 通知"
+],
+"dj": [
+"〜を修正する",
+"〜を否定する",
+"〜を証明する"
+],
+"de": [
+"notice",
+"modify",
+"nullify"
+]
+},
+{
+"word": "transmit",
+"pos": "動",
+"meaning": "〜を送信する、伝える",
+"ipa": "/trænzˈmɪt/",
+"example": "The satellite transmits images of the storm to the weather center.",
+"form": "transmits",
+"example_ja": "その衛星は嵐の画像を気象センターに送信する。",
+"level": 3,
+"derived": [
+"transmission 名 伝達",
+"transmitter 名 送信機"
+],
+"dj": [
+"〜を翻訳する",
+"〜を変形させる",
+"〜を許可する"
+],
+"de": [
+"transfer",
+"submit",
+"transform"
+]
+},
+{
+"word": "report",
+"pos": "動",
+"meaning": "〜を報告する、報道する",
+"ipa": "/rɪˈpɔːrt/",
+"example": "Several newspapers reported that the mayor would resign next month.",
+"form": "reported",
+"example_ja": "数紙が、市長が来月辞任すると報じた。",
+"level": 1,
+"derived": [
+"reporter 名 記者",
+"reportedly 副 伝えられるところでは"
+],
+"dj": [
+"〜を輸出する",
+"〜を支持する",
+"〜を輸送する"
+],
+"de": [
+"export",
+"support",
+"deport"
+]
+},
+{
+"word": "reply",
+"pos": "動",
+"meaning": "返事をする、答える",
+"ipa": "/rɪˈplaɪ/",
+"example": "She never replied to my message, so I called her yesterday.",
+"form": "replied",
+"example_ja": "彼女は私のメッセージに返事をくれなかったので、昨日電話した。",
+"level": 1,
+"derived": [
+"reply 名 返事",
+"replier 名 返答者"
+],
+"dj": [
+"〜に頼る",
+"〜を応用する",
+"〜を複雑にする"
+],
+"de": [
+"rely",
+"apply",
+"imply"
+]
+},
+{
+"word": "respond",
+"pos": "動",
+"meaning": "反応する、応答する",
+"ipa": "/rɪˈspɑːnd/",
+"example": "The company responded quickly to the complaints from its customers.",
+"form": "responded",
+"example_ja": "その会社は顧客からの苦情にすぐ対応した。",
+"level": 2,
+"derived": [
+"response 名 返答",
+"responsive 形 反応のよい"
+],
+"dj": [
+"〜に同意する",
+"〜を要求する",
+"〜を後援する"
+],
+"de": [
+"correspond",
+"respect",
+"expand"
+]
+},
+{
+"word": "whisper",
+"pos": "動",
+"meaning": "ささやく、小声で話す",
+"ipa": "/ˈwɪspər/",
+"example": "He leaned over and whispered the answer in my ear.",
+"form": "whispered",
+"example_ja": "彼は身を乗り出して私の耳元で答えをささやいた。",
+"level": 2,
+"derived": [
+"whisper 名 ささやき声"
+],
+"dj": [
+"叫ぶ",
+"口笛を吹く",
+"うなる"
+],
+"de": [
+"whistle",
+"whip",
+"whisk"
+]
+},
+{
+"word": "murmur",
+"pos": "動",
+"meaning": "ぼそぼそ言う、つぶやく",
+"ipa": "/ˈmɜːrmər/",
+"example": "The audience began to murmur when the speaker made a strange joke.",
+"form": "murmur",
+"example_ja": "講演者が奇妙な冗談を言うと、聴衆はざわつき始めた。",
+"level": 3,
+"derived": [
+"murmur 名 ささやき、ざわめき"
+],
+"dj": [
+"拍手する",
+"大声で笑う",
+"歓声を上げる"
+],
+"de": [
+"murder",
+"mumble",
+"humor"
+]
+},
+{
+"word": "mumble",
+"pos": "動",
+"meaning": "もごもご言う",
+"ipa": "/ˈmʌmbəl/",
+"example": "Don't mumble, because nobody can hear what you are saying.",
+"form": "mumble",
+"example_ja": "もごもご言わないで。誰も君の言うことが聞こえないよ。",
+"level": 3,
+"derived": [
+"mumble 名 つぶやき"
+],
+"dj": [
+"はっきり発音する",
+"大声で歌う",
+"ていねいに説明する"
+],
+"de": [
+"tumble",
+"mutter",
+"humble"
+]
+},
+{
+"word": "utter",
+"pos": "動",
+"meaning": "(声・言葉を)発する、口にする",
+"ipa": "/ˈʌtər/",
+"example": "She was so shocked that she could not utter a single word.",
+"form": "utter",
+"example_ja": "彼女はあまりに衝撃を受けて、一言も発することができなかった。",
+"level": 3,
+"derived": [
+"utterance 名 発言",
+"utter 形 完全な"
+],
+"dj": [
+"〜を隠す",
+"〜を書き留める",
+"〜を暗記する"
+],
+"de": [
+"butter",
+"outer",
+"otter"
+]
+},
+{
+"word": "remark",
+"pos": "動",
+"meaning": "〜と述べる、意見を言う",
+"ipa": "/rɪˈmɑːrk/",
+"example": "The teacher remarked that the class had improved a great deal.",
+"form": "remarked",
+"example_ja": "先生はクラスが大いに進歩したと述べた。",
+"level": 2,
+"derived": [
+"remark 名 発言",
+"remarkable 形 注目すべき"
+],
+"dj": [
+"〜に印を付ける",
+"〜を再び市場に出す",
+"〜を思い出す"
+],
+"de": [
+"remake",
+"demand",
+"remove"
+]
+},
+{
+"word": "quote",
+"pos": "動",
+"meaning": "〜を引用する",
+"ipa": "/kwoʊt/",
+"example": "The student quoted a famous poem in her speech.",
+"form": "quoted",
+"example_ja": "その生徒はスピーチの中で有名な詩を引用した。",
+"level": 2,
+"derived": [
+"quotation 名 引用",
+"quote 名 引用文"
+],
+"dj": [
+"〜を暗唱する",
+"〜を翻訳する",
+"〜を批判する"
+],
+"de": [
+"quit",
+"quota",
+"vote"
+]
+},
+{
+"word": "cite",
+"pos": "動",
+"meaning": "〜を引き合いに出す、引用する",
+"ipa": "/saɪt/",
+"example": "The author cited several studies to support her argument.",
+"form": "cited",
+"example_ja": "著者は自説を裏づけるためにいくつかの研究を引用した。",
+"level": 3,
+"derived": [
+"citation 名 引用",
+"cite 名 引用"
+],
+"dj": [
+"〜を見る",
+"〜を設置する",
+"〜を決める"
+],
+"de": [
+"site",
+"sight",
+"incite"
+]
+},
+{
+"word": "summarize",
+"pos": "動",
+"meaning": "〜を要約する",
+"ipa": "/ˈsʌməˌraɪz/",
+"example": "Can you summarize the main points of this article in three sentences?",
+"form": "summarize",
+"example_ja": "この記事の要点を3文で要約してくれますか。",
+"level": 2,
+"derived": [
+"summary 名 要約",
+"summarization 名 要約すること"
+],
+"dj": [
+"〜を拡大する",
+"〜を比較する",
+"〜を分類する"
+],
+"de": [
+"summon",
+"emphasize",
+"sympathize"
+]
+},
+{
+"word": "clarify",
+"pos": "動",
+"meaning": "〜を明らかにする、明確にする",
+"ipa": "/ˈklærəˌfaɪ/",
+"example": "The minister tried to clarify his position at the press conference.",
+"form": "clarify",
+"example_ja": "大臣は記者会見で自分の立場を明確にしようとした。",
+"level": 3,
+"derived": [
+"clarification 名 解明",
+"clarity 名 明快さ"
+],
+"dj": [
+"〜を分類する",
+"〜を拡大する",
+"〜を保証する"
+],
+"de": [
+"classify",
+"clarity",
+"purify"
+]
+},
+{
+"word": "hint",
+"pos": "動",
+"meaning": "それとなく示す、ほのめかす",
+"ipa": "/hɪnt/",
+"example": "He hinted that he might leave the team at the end of the season.",
+"form": "hinted",
+"example_ja": "彼はシーズン終了後にチームを去るかもしれないとほのめかした。",
+"level": 2,
+"derived": [
+"hint 名 ヒント"
+],
+"dj": [
+"きっぱり断言する",
+"大声で宣言する",
+"強く否定する"
+],
+"de": [
+"hunt",
+"hand",
+"lint"
+]
+},
+{
+"word": "exaggerate",
+"pos": "動",
+"meaning": "〜を誇張する、大げさに言う",
+"ipa": "/ɪɡˈzædʒəˌreɪt/",
+"example": "Some advertisements exaggerate the effects of their products.",
+"form": "exaggerate",
+"example_ja": "広告の中には商品の効果を誇張するものがある。",
+"level": 3,
+"derived": [
+"exaggeration 名 誇張",
+"exaggerated 形 誇張された"
+],
+"dj": [
+"〜を過小評価する",
+"〜を正確に記録する",
+"〜を簡潔にまとめる"
+],
+"de": [
+"exacerbate",
+"generate",
+"execute"
+]
+},
+{
+"word": "mislead",
+"pos": "動",
+"meaning": "〜を誤解させる、惑わす",
+"ipa": "/mɪsˈliːd/",
+"example": "The title of the article may mislead readers about its real content.",
+"form": "mislead",
+"example_ja": "その記事の題名は読者に内容を誤解させるかもしれない。",
+"level": 3,
+"derived": [
+"misleading 形 誤解を招く"
+],
+"dj": [
+"〜を案内する",
+"〜を説得する",
+"〜を教育する"
+],
+"de": [
+"misread",
+"mislay",
+"misuse"
+]
+},
+{
+"word": "deceive",
+"pos": "動",
+"meaning": "〜をだます、欺く",
+"ipa": "/dɪˈsiːv/",
+"example": "The fake website was designed to deceive people into giving their passwords.",
+"form": "deceive",
+"example_ja": "その偽サイトは人々をだましてパスワードを教えさせるように作られていた。",
+"level": 3,
+"derived": [
+"deception 名 欺瞞",
+"deceptive 形 人を欺く"
+],
+"dj": [
+"〜を受け取る",
+"〜を認識する",
+"〜を宣言する"
+],
+"de": [
+"receive",
+"perceive",
+"conceive"
+]
+},
+{
+"word": "interrupt",
+"pos": "動",
+"meaning": "〜をさえぎる、邪魔する",
+"ipa": "/ˌɪntəˈrʌpt/",
+"example": "It is rude to interrupt someone while they are speaking.",
+"form": "interrupt",
+"example_ja": "話している人をさえぎるのは失礼だ。",
+"level": 2,
+"derived": [
+"interruption 名 中断",
+"interrupted 形 中断された"
+],
+"dj": [
+"〜を紹介する",
+"〜を解釈する",
+"〜を中継する"
+],
+"de": [
+"corrupt",
+"erupt",
+"disrupt"
+]
+},
+{
+"word": "greet",
+"pos": "動",
+"meaning": "〜にあいさつする、迎える",
+"ipa": "/ɡriːt/",
+"example": "The guide greeted the tourists with a warm smile.",
+"form": "greeted",
+"example_ja": "ガイドは温かい笑顔で観光客を迎えた。",
+"level": 1,
+"derived": [
+"greeting 名 あいさつ"
+],
+"dj": [
+"〜を見送る",
+"〜を招待する",
+"〜を祝う"
+],
+"de": [
+"great",
+"greed",
+"treat"
+]
+},
+{
+"word": "stammer",
+"pos": "動",
+"meaning": "どもる、口ごもる",
+"ipa": "/ˈstæmər/",
+"example": "He began to stammer when the teacher asked him a difficult question.",
+"form": "stammer",
+"example_ja": "先生に難しい質問をされて、彼は口ごもり始めた。",
+"level": 3,
+"derived": [
+"stammer 名 どもり"
+],
+"dj": [
+"流暢に話す",
+"大声で叫ぶ",
+"歌うように話す"
+],
+"de": [
+"stagger",
+"hammer",
+"stutter"
+]
+},
+{
+"word": "preach",
+"pos": "動",
+"meaning": "説教する、〜を説く",
+"ipa": "/priːtʃ/",
+"example": "The priest preached about kindness to a crowded church.",
+"form": "preached",
+"example_ja": "司祭は満員の教会で親切について説いた。",
+"level": 3,
+"derived": [
+"preacher 名 説教師",
+"sermon 名 説教"
+],
+"dj": [
+"〜を実行する",
+"〜を懇願する",
+"〜を予想する"
+],
+"de": [
+"teach",
+"breach",
+"reach"
+]
+},
+{
+"word": "urge",
+"pos": "動",
+"meaning": "〜を強く促す、勧める",
+"ipa": "/ɜːrdʒ/",
+"example": "Doctors urge people to get enough sleep every night.",
+"form": "urge",
+"example_ja": "医師たちは人々に毎晩十分な睡眠をとるよう強く勧めている。",
+"level": 2,
+"derived": [
+"urgent 形 緊急の",
+"urgency 名 緊急"
+],
+"dj": [
+"〜を禁止する",
+"〜を許可する",
+"〜に反対する"
+],
+"de": [
+"surge",
+"merge",
+"verge"
+]
+},
+{
+"word": "address",
+"pos": "動",
+"meaning": "〜に演説する、取り組む",
+"ipa": "/əˈdres/",
+"example": "The president will address the nation on television tonight.",
+"form": "address",
+"example_ja": "大統領は今夜テレビで国民に向けて演説する。",
+"level": 2,
+"derived": [
+"address 名 住所、演説",
+"addressee 名 名宛人"
+],
+"dj": [
+"〜を拒絶する",
+"〜を添付する",
+"〜を調整する"
+],
+"de": [
+"adjust",
+"dress",
+"redress"
+]
+},
+{
+"word": "document",
+"pos": "動",
+"meaning": "〜を記録する、文書で証明する",
+"ipa": "/ˈdɑːkjəˌment/",
+"example": "The photographer documented the daily lives of the villagers for ten years.",
+"form": "documented",
+"example_ja": "その写真家は10年間、村人の日常生活を記録した。",
+"level": 3,
+"derived": [
+"document 名 文書",
+"documentation 名 文書化"
+],
+"dj": [
+"〜を上演する",
+"〜を削除する",
+"〜を想像する"
+],
+"de": [
+"documentary",
+"monument",
+"argument"
+]
+},
+{
+"word": "edit",
+"pos": "動",
+"meaning": "〜を編集する",
+"ipa": "/ˈedɪt/",
+"example": "She edited the video before posting it online.",
+"form": "edited",
+"example_ja": "彼女はそのビデオを編集してからネットに投稿した。",
+"level": 2,
+"derived": [
+"editor 名 編集者",
+"edition 名 版"
+],
+"dj": [
+"〜を撮影する",
+"〜を複製する",
+"〜を放送する"
+],
+"de": [
+"audit",
+"credit",
+"exhibit"
+]
+},
+{
+"word": "browse",
+"pos": "動",
+"meaning": "(ネットや本を)見て回る、閲覧する",
+"ipa": "/braʊz/",
+"example": "I like to browse the shelves of the bookstore on weekends.",
+"form": "browse",
+"example_ja": "私は週末に書店の棚を見て回るのが好きだ。",
+"level": 2,
+"derived": [
+"browser 名 ブラウザ"
+],
+"dj": [
+"〜を購入する",
+"〜を暗記する",
+"〜を書き写す"
+],
+"de": [
+"brow",
+"bruise",
+"drown"
+]
+},
+{
+"word": "download",
+"pos": "動",
+"meaning": "〜をダウンロードする",
+"ipa": "/ˈdaʊnˌloʊd/",
+"example": "You can download the free app from the school website.",
+"form": "download",
+"example_ja": "その無料アプリは学校のウェブサイトからダウンロードできる。",
+"level": 1,
+"derived": [
+"download 名 ダウンロード",
+"upload 動 アップロードする"
+],
+"dj": [
+"〜を削除する",
+"〜を印刷する",
+"〜を保存する"
+],
+"de": [
+"upload",
+"overload",
+"downfall"
+]
+},
+{
+"word": "retrieve",
+"pos": "動",
+"meaning": "〜を取り戻す、検索して取り出す",
+"ipa": "/rɪˈtriːv/",
+"example": "The system can retrieve any file within a few seconds.",
+"form": "retrieve",
+"example_ja": "そのシステムはどんなファイルも数秒で取り出せる。",
+"level": 3,
+"derived": [
+"retrieval 名 回収、検索"
+],
+"dj": [
+"〜を削除する",
+"〜を暗号化する",
+"〜を複製する"
+],
+"de": [
+"retire",
+"receive",
+"relieve"
+]
+},
+{
+"word": "fabricate",
+"pos": "動",
+"meaning": "〜をでっち上げる、捏造する",
+"ipa": "/ˈfæbrɪˌkeɪt/",
+"example": "The reporter was fired for fabricating quotes in his story.",
+"form": "fabricating",
+"example_ja": "その記者は記事の中の発言を捏造したために解雇された。",
+"level": 3,
+"derived": [
+"fabrication 名 でっち上げ",
+"fabric 名 布"
+],
+"dj": [
+"〜を修理する",
+"〜を装飾する",
+"〜を訂正する"
+],
+"de": [
+"fabric",
+"fascinate",
+"fabulous"
+]
+},
+{
+"word": "narrate",
+"pos": "動",
+"meaning": "〜を語る、ナレーションをする",
+"ipa": "/ˈnæreɪt/",
+"example": "An actor narrated the documentary about the ocean.",
+"form": "narrated",
+"example_ja": "ある俳優が海についてのドキュメンタリーのナレーションを務めた。",
+"level": 3,
+"derived": [
+"narrator 名 語り手",
+"narrative 名 物語"
+],
+"dj": [
+"〜を演じる",
+"〜を批評する",
+"〜を翻訳する"
+],
+"de": [
+"narrow",
+"navigate",
+"nominate"
+]
+},
+{
+"word": "communication",
+"pos": "名",
+"meaning": "意思疎通、通信",
+"ipa": "/kəˌmjuːnɪˈkeɪʃən/",
+"example": "Good communication is the key to a happy family.",
+"form": "communication",
+"example_ja": "良好な意思疎通は幸せな家庭の鍵である。",
+"level": 2,
+"derived": [
+"communicate 動 伝え合う",
+"communicative 形 話好きな"
+],
+"dj": [
+"共同体",
+"比較",
+"交通"
+],
+"de": [
+"community",
+"commission",
+"communion"
+]
+},
+{
+"word": "message",
+"pos": "名",
+"meaning": "伝言、メッセージ",
+"ipa": "/ˈmesɪdʒ/",
+"example": "I left a message on his phone, but he has not called back.",
+"form": "message",
+"example_ja": "彼の電話に伝言を残したが、折り返しの電話はない。",
+"level": 1,
+"derived": [
+"messenger 名 使者"
+],
+"dj": [
+"混乱",
+"手紙の封筒",
+"地図"
+],
+"de": [
+"massage",
+"passage",
+"image"
+]
+},
+{
+"word": "information",
+"pos": "名",
+"meaning": "情報、知らせ",
+"ipa": "/ˌɪnfərˈmeɪʃən/",
+"example": "You can find useful information about the university on its website.",
+"form": "information",
+"example_ja": "その大学についての有益な情報はウェブサイトで見つかる。",
+"level": 1,
+"derived": [
+"inform 動 知らせる",
+"informative 形 有益な"
+],
+"dj": [
+"変形",
+"改革",
+"確認"
+],
+"de": [
+"formation",
+"reformation",
+"inflation"
+]
+},
+{
+"word": "media",
+"pos": "名",
+"meaning": "マスメディア、報道機関",
+"ipa": "/ˈmiːdiə/",
+"example": "The media paid close attention to the election results.",
+"form": "media",
+"example_ja": "マスメディアは選挙結果に注目した。",
+"level": 2,
+"derived": [
+"medium 名 媒体",
+"mass media 名 マスメディア"
+],
+"dj": [
+"平均",
+"医学",
+"中間"
+],
+"de": [
+"medal",
+"medic",
+"median"
+]
+},
+{
+"word": "newspaper",
+"pos": "名",
+"meaning": "新聞",
+"ipa": "/ˈnuːzˌpeɪpər/",
+"example": "My grandfather reads the newspaper every morning with his coffee.",
+"form": "newspaper",
+"example_ja": "祖父は毎朝コーヒーを飲みながら新聞を読む。",
+"level": 1,
+"derived": [
+"news 名 ニュース"
+],
+"dj": [
+"雑誌",
+"手帳",
+"広告用紙"
+],
+"de": [
+"wallpaper",
+"paperback",
+"notepaper"
+]
+},
+{
+"word": "magazine",
+"pos": "名",
+"meaning": "雑誌",
+"ipa": "/ˈmæɡəˌziːn/",
+"example": "She bought a fashion magazine at the station.",
+"form": "magazine",
+"example_ja": "彼女は駅でファッション雑誌を買った。",
+"level": 1,
+"derived": [
+"magazine 名 弾倉、倉庫"
+],
+"dj": [
+"新聞",
+"辞書",
+"教科書"
+],
+"de": [
+"machine",
+"margin",
+"imagine"
+]
+},
+{
+"word": "journal",
+"pos": "名",
+"meaning": "専門誌、日誌",
+"ipa": "/ˈdʒɜːrnəl/",
+"example": "The research was published in a well-known scientific journal.",
+"form": "journal",
+"example_ja": "その研究は有名な科学専門誌に掲載された。",
+"level": 3,
+"derived": [
+"journalist 名 記者",
+"journalism 名 報道"
+],
+"dj": [
+"旅行",
+"日用品",
+"出張"
+],
+"de": [
+"journey",
+"tournament",
+"jewel"
+]
+},
+{
+"word": "article",
+"pos": "名",
+"meaning": "記事、条項",
+"ipa": "/ˈɑːrtɪkəl/",
+"example": "I read an interesting article about climate change last night.",
+"form": "article",
+"example_ja": "昨夜、気候変動についての興味深い記事を読んだ。",
+"level": 1,
+"derived": [
+"articulate 形 明瞭な"
+],
+"dj": [
+"広告",
+"手紙",
+"見出し"
+],
+"de": [
+"particle",
+"artifact",
+"arch"
+]
+},
+{
+"word": "reporter",
+"pos": "名",
+"meaning": "記者、レポーター",
+"ipa": "/rɪˈpɔːrtər/",
+"example": "A reporter asked the athlete how he felt after the game.",
+"form": "reporter",
+"example_ja": "記者がその選手に試合後の気持ちを尋ねた。",
+"level": 1,
+"derived": [
+"report 動 報道する"
+],
+"dj": [
+"編集者",
+"広告主",
+"評論家"
+],
+"de": [
+"porter",
+"importer",
+"reproducer"
+]
+},
+{
+"word": "journalist",
+"pos": "名",
+"meaning": "ジャーナリスト、報道人",
+"ipa": "/ˈdʒɜːrnəlɪst/",
+"example": "The journalist spent a year investigating the company.",
+"form": "journalist",
+"example_ja": "そのジャーナリストは1年かけてその会社を調査した。",
+"level": 2,
+"derived": [
+"journalism 名 報道",
+"journal 名 専門誌"
+],
+"dj": [
+"小説家",
+"弁護士",
+"科学者"
+],
+"de": [
+"journey",
+"naturalist",
+"specialist"
+]
+},
+{
+"word": "press",
+"pos": "名",
+"meaning": "報道機関、報道陣",
+"ipa": "/pres/",
+"example": "The press gathered outside the court to wait for the verdict.",
+"form": "press",
+"example_ja": "報道陣は判決を待って裁判所の外に集まった。",
+"level": 2,
+"derived": [
+"press 動 押す",
+"pressure 名 圧力"
+],
+"dj": [
+"印象",
+"圧縮機",
+"競争"
+],
+"de": [
+"dress",
+"stress",
+"prize"
+]
+},
+{
+"word": "conversation",
+"pos": "名",
+"meaning": "会話、対話",
+"ipa": "/ˌkɑːnvərˈseɪʃən/",
+"example": "We had a long conversation about our plans for the future.",
+"form": "conversation",
+"example_ja": "私たちは将来の計画について長い会話をした。",
+"level": 1,
+"derived": [
+"converse 動 会話する",
+"conversational 形 会話の"
+],
+"dj": [
+"保存",
+"変換",
+"会議"
+],
+"de": [
+"conservation",
+"conversion",
+"convention"
+]
+},
+{
+"word": "dialogue",
+"pos": "名",
+"meaning": "対話、会話文",
+"ipa": "/ˈdaɪəˌlɔːɡ/",
+"example": "The two countries agreed to open a dialogue on trade.",
+"form": "dialogue",
+"example_ja": "両国は貿易についての対話を始めることで合意した。",
+"level": 2,
+"derived": [
+"monologue 名 独白"
+],
+"dj": [
+"論争",
+"演説",
+"通訳"
+],
+"de": [
+"catalogue",
+"diagnosis",
+"dialect"
+]
+},
+{
+"word": "speech",
+"pos": "名",
+"meaning": "演説、話し言葉",
+"ipa": "/spiːtʃ/",
+"example": "The principal gave a short speech at the graduation ceremony.",
+"form": "speech",
+"example_ja": "校長は卒業式で短いスピーチをした。",
+"level": 1,
+"derived": [
+"speak 動 話す",
+"speaker 名 話し手"
+],
+"dj": [
+"討論",
+"会議",
+"報告書"
+],
+"de": [
+"speed",
+"beach",
+"spice"
+]
+},
+{
+"word": "statement",
+"pos": "名",
+"meaning": "声明、陳述",
+"ipa": "/ˈsteɪtmənt/",
+"example": "The company issued a statement about the accident.",
+"form": "statement",
+"example_ja": "その会社は事故についての声明を出した。",
+"level": 2,
+"derived": [
+"state 動 述べる"
+],
+"dj": [
+"契約",
+"命令",
+"約束"
+],
+"de": [
+"settlement",
+"statue",
+"treatment"
+]
+},
+{
+"word": "announcement",
+"pos": "名",
+"meaning": "発表、お知らせ",
+"ipa": "/əˈnaʊnsmənt/",
+"example": "The announcement of the winner surprised everyone in the room.",
+"form": "announcement",
+"example_ja": "勝者の発表は部屋にいた全員を驚かせた。",
+"level": 2,
+"derived": [
+"announce 動 発表する",
+"announcer 名 アナウンサー"
+],
+"dj": [
+"提案",
+"発言の撤回",
+"発見"
+],
+"de": [
+"pronouncement",
+"enhancement",
+"appointment"
+]
+},
+{
+"word": "advertisement",
+"pos": "名",
+"meaning": "広告、宣伝",
+"ipa": "/ˌædvərˈtaɪzmənt/",
+"example": "I saw an advertisement for a new smartphone on the train.",
+"form": "advertisement",
+"example_ja": "電車で新しいスマートフォンの広告を見た。",
+"level": 2,
+"derived": [
+"advertise 動 宣伝する",
+"advertiser 名 広告主"
+],
+"dj": [
+"予告",
+"警告",
+"忠告"
+],
+"de": [
+"advertising",
+"advancement",
+"advice"
+]
+},
+{
+"word": "slogan",
+"pos": "名",
+"meaning": "スローガン、標語",
+"ipa": "/ˈsloʊɡən/",
+"example": "The candidate's slogan was easy to remember and became popular.",
+"form": "slogan",
+"example_ja": "その候補者のスローガンは覚えやすく、人気になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"肖像",
+"署名",
+"約束"
+],
+"de": [
+"slope",
+"logo",
+"slow"
+]
+},
+{
+"word": "signal",
+"pos": "名",
+"meaning": "合図、信号",
+"ipa": "/ˈsɪɡnəl/",
+"example": "The weak signal made it difficult to make a phone call.",
+"form": "signal",
+"example_ja": "電波が弱くて電話をかけるのが難しかった。",
+"level": 2,
+"derived": [
+"signal 動 合図する",
+"signature 名 署名"
+],
+"dj": [
+"署名",
+"看板",
+"記念碑"
+],
+"de": [
+"single",
+"sign",
+"signature"
+]
+},
+{
+"word": "correspondence",
+"pos": "名",
+"meaning": "文通、手紙のやりとり",
+"ipa": "/ˌkɔːrəˈspɑːndəns/",
+"example": "Their correspondence continued for more than thirty years.",
+"form": "correspondence",
+"example_ja": "二人の文通は30年以上続いた。",
+"level": 3,
+"derived": [
+"correspond 動 文通する、一致する",
+"correspondent 名 特派員"
+],
+"dj": [
+"陰謀",
+"対立",
+"偶然の一致"
+],
+"de": [
+"respondence",
+"correspondent",
+"dependence"
+]
+},
+{
+"word": "publication",
+"pos": "名",
+"meaning": "出版、出版物",
+"ipa": "/ˌpʌbləˈkeɪʃən/",
+"example": "The publication of her first novel made her famous.",
+"form": "publication",
+"example_ja": "最初の小説の出版が彼女を有名にした。",
+"level": 2,
+"derived": [
+"publish 動 出版する",
+"publisher 名 出版社"
+],
+"dj": [
+"図書館",
+"印刷機",
+"購読"
+],
+"de": [
+"publicity",
+"application",
+"duplication"
+]
+},
+{
+"word": "author",
+"pos": "名",
+"meaning": "著者、作家",
+"ipa": "/ˈɔːθər/",
+"example": "The author signed copies of her book at the bookstore.",
+"form": "author",
+"example_ja": "著者は書店で自著にサインをした。",
+"level": 1,
+"derived": [
+"authority 名 権威",
+"authorize 動 認可する"
+],
+"dj": [
+"編集者",
+"出版者",
+"翻訳者"
+],
+"de": [
+"actor",
+"authority",
+"anchor"
+]
+},
+{
+"word": "narrative",
+"pos": "名",
+"meaning": "物語、語り",
+"ipa": "/ˈnærətɪv/",
+"example": "The film follows a simple narrative about a boy and his dog.",
+"form": "narrative",
+"example_ja": "その映画は少年と犬についての単純な物語を追っている。",
+"level": 3,
+"derived": [
+"narrate 動 語る",
+"narrator 名 語り手"
+],
+"dj": [
+"解説",
+"挿絵",
+"批評"
+],
+"de": [
+"narrow",
+"negative",
+"native"
+]
+},
+{
+"word": "plot",
+"pos": "名",
+"meaning": "(小説・映画の)筋、陰謀",
+"ipa": "/plɑːt/",
+"example": "The plot of the movie was so complicated that I got lost.",
+"form": "plot",
+"example_ja": "その映画の筋はとても複雑で、私は分からなくなった。",
+"level": 2,
+"derived": [
+"plot 動 たくらむ"
+],
+"dj": [
+"登場人物",
+"場面",
+"結末"
+],
+"de": [
+"plan",
+"slot",
+"pilot"
+]
+},
+{
+"word": "summary",
+"pos": "名",
+"meaning": "要約、概要",
+"ipa": "/ˈsʌməri/",
+"example": "Write a short summary of the story in your own words.",
+"form": "summary",
+"example_ja": "その物語の短い要約を自分の言葉で書きなさい。",
+"level": 2,
+"derived": [
+"summarize 動 要約する"
+],
+"dj": [
+"感想",
+"題名",
+"目次"
+],
+"de": [
+"summit",
+"summer",
+"symmetry"
+]
+},
+{
+"word": "caption",
+"pos": "名",
+"meaning": "(写真の)説明文、字幕",
+"ipa": "/ˈkæpʃən/",
+"example": "The caption under the photo explained when it was taken.",
+"form": "caption",
+"example_ja": "写真の下の説明文には、それがいつ撮られたかが書かれていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"見出し",
+"署名",
+"額縁"
+],
+"de": [
+"capture",
+"option",
+"caution"
+]
+},
+{
+"word": "feedback",
+"pos": "名",
+"meaning": "感想、意見、反応",
+"ipa": "/ˈfiːdˌbæk/",
+"example": "Our teacher gave us helpful feedback on our essays.",
+"form": "feedback",
+"example_ja": "先生は私たちの小論文に役立つ意見をくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"背景",
+"返金",
+"背面"
+],
+"de": [
+"feedstock",
+"flashback",
+"setback"
+]
+},
+{
+"word": "inquiry",
+"pos": "名",
+"meaning": "問い合わせ、調査",
+"ipa": "/ɪnˈkwaɪəri/",
+"example": "The hotel received many inquiries about the event.",
+"form": "inquiries",
+"example_ja": "ホテルはそのイベントについて多くの問い合わせを受けた。",
+"level": 3,
+"derived": [
+"inquire 動 尋ねる"
+],
+"dj": [
+"苦情",
+"予約",
+"注文"
+],
+"de": [
+"injury",
+"enquiry",
+"industry"
+]
+},
+{
+"word": "database",
+"pos": "名",
+"meaning": "データベース",
+"ipa": "/ˈdeɪtəˌbeɪs/",
+"example": "The library keeps all its records in a large database.",
+"form": "database",
+"example_ja": "図書館はすべての記録を大きなデータベースに保管している。",
+"level": 2,
+"derived": [
+"data 名 データ"
+],
+"dj": [
+"図書目録",
+"暗号",
+"画面"
+],
+"de": [
+"datum",
+"debate",
+"dateline"
+]
+},
+{
+"word": "archive",
+"pos": "名",
+"meaning": "記録保管所、保存記録",
+"ipa": "/ˈɑːrkaɪv/",
+"example": "Old newspapers are stored in the city archive.",
+"form": "archive",
+"example_ja": "古い新聞は市の記録保管所に保存されている。",
+"level": 3,
+"derived": [
+"archive 動 保管する"
+],
+"dj": [
+"展示室",
+"倉庫",
+"図書館員"
+],
+"de": [
+"archer",
+"arch",
+"achieve"
+]
+},
+{
+"word": "bulletin",
+"pos": "名",
+"meaning": "公報、短いニュース",
+"ipa": "/ˈbʊlətɪn/",
+"example": "The radio station broadcasts a news bulletin every hour.",
+"form": "bulletin",
+"example_ja": "そのラジオ局は1時間ごとにニュース速報を放送している。",
+"level": 3,
+"derived": [],
+"dj": [
+"社説",
+"漫画",
+"天気図"
+],
+"de": [
+"bullet",
+"bulletproof",
+"bulky"
+]
+},
+{
+"word": "brochure",
+"pos": "名",
+"meaning": "パンフレット",
+"ipa": "/broʊˈʃʊr/",
+"example": "I picked up a brochure about the school at the entrance.",
+"form": "brochure",
+"example_ja": "私は入り口でその学校のパンフレットをもらった。",
+"level": 3,
+"derived": [],
+"dj": [
+"切符",
+"契約書",
+"時刻表"
+],
+"de": [
+"brooch",
+"broker",
+"procedure"
+]
+},
+{
+"word": "poster",
+"pos": "名",
+"meaning": "ポスター、貼り紙",
+"ipa": "/ˈpoʊstər/",
+"example": "Students put up posters about the school festival in the hallway.",
+"form": "posters",
+"example_ja": "生徒たちは廊下に文化祭のポスターを貼った。",
+"level": 1,
+"derived": [
+"post 動 掲示する"
+],
+"dj": [
+"看板",
+"広告主",
+"郵便配達員"
+],
+"de": [
+"poser",
+"pastor",
+"roster"
+]
+},
+{
+"word": "symbol",
+"pos": "名",
+"meaning": "象徴、記号",
+"ipa": "/ˈsɪmbəl/",
+"example": "The dove is a symbol of peace in many cultures.",
+"form": "symbol",
+"example_ja": "ハトは多くの文化で平和の象徴である。",
+"level": 2,
+"derived": [
+"symbolic 形 象徴的な",
+"symbolize 動 象徴する"
+],
+"dj": [
+"証拠",
+"象形文字",
+"標本"
+],
+"de": [
+"symptom",
+"simple",
+"cymbal"
+]
+},
+{
+"word": "gesture",
+"pos": "名",
+"meaning": "身振り、しぐさ",
+"ipa": "/ˈdʒestʃər/",
+"example": "He made a gesture to show that he wanted us to be quiet.",
+"form": "gesture",
+"example_ja": "彼は私たちに静かにするよう身振りで示した。",
+"level": 2,
+"derived": [
+"gesture 動 身振りで示す"
+],
+"dj": [
+"姿勢",
+"表情",
+"足取り"
+],
+"de": [
+"jester",
+"gestation",
+"posture"
+]
+},
+{
+"word": "expression",
+"pos": "名",
+"meaning": "表現、表情",
+"ipa": "/ɪkˈspreʃən/",
+"example": "The expression on her face showed that she was disappointed.",
+"form": "expression",
+"example_ja": "彼女の表情は、がっかりしていることを示していた。",
+"level": 2,
+"derived": [
+"express 動 表現する",
+"expressive 形 表現力豊かな"
+],
+"dj": [
+"圧力",
+"印象",
+"抑圧"
+],
+"de": [
+"impression",
+"depression",
+"suppression"
+]
+},
+{
+"word": "pronunciation",
+"pos": "名",
+"meaning": "発音",
+"ipa": "/prəˌnʌnsiˈeɪʃən/",
+"example": "Her English pronunciation is clear and easy to understand.",
+"form": "pronunciation",
+"example_ja": "彼女の英語の発音は明瞭で分かりやすい。",
+"level": 2,
+"derived": [
+"pronounce 動 発音する"
+],
+"dj": [
+"綴り",
+"文法",
+"語彙"
+],
+"de": [
+"pronouncement",
+"renunciation",
+"proposition"
+]
+},
+{
+"word": "sentence",
+"pos": "名",
+"meaning": "文、判決",
+"ipa": "/ˈsentəns/",
+"example": "Please translate this sentence into Japanese.",
+"form": "sentence",
+"example_ja": "この文を日本語に訳してください。",
+"level": 1,
+"derived": [
+"sentence 動 判決を下す"
+],
+"dj": [
+"段落",
+"単語",
+"句読点"
+],
+"de": [
+"sentiment",
+"sequence",
+"sentient"
+]
+},
+{
+"word": "narrator",
+"pos": "名",
+"meaning": "語り手、ナレーター",
+"ipa": "/ˈnæreɪtər/",
+"example": "The narrator of the novel is a young girl.",
+"form": "narrator",
+"example_ja": "その小説の語り手は少女である。",
+"level": 3,
+"derived": [
+"narrate 動 語る",
+"narrative 名 物語"
+],
+"dj": [
+"主人公",
+"作者",
+"読者"
+],
+"de": [
+"narrative",
+"navigator",
+"operator"
+]
+},
+{
+"word": "speaker",
+"pos": "名",
+"meaning": "話し手、講演者",
+"ipa": "/ˈspiːkər/",
+"example": "The guest speaker talked about her life as a scientist.",
+"form": "speaker",
+"example_ja": "ゲスト講演者は科学者としての人生について語った。",
+"level": 1,
+"derived": [
+"speak 動 話す"
+],
+"dj": [
+"聞き手",
+"司会者",
+"通訳者"
+],
+"de": [
+"speaking",
+"sneaker",
+"spiker"
+]
+},
+{
+"word": "spokesperson",
+"pos": "名",
+"meaning": "広報担当者、代弁者",
+"ipa": "/ˈspoʊksˌpɜːrsən/",
+"example": "A spokesperson for the company denied the rumor.",
+"form": "spokesperson",
+"example_ja": "会社の広報担当者はそのうわさを否定した。",
+"level": 3,
+"derived": [
+"spokesman 名 代弁者"
+],
+"dj": [
+"経営者",
+"弁護士",
+"従業員"
+],
+"de": [
+"spokesman",
+"salesperson",
+"chairperson"
+]
+},
+{
+"word": "critic",
+"pos": "名",
+"meaning": "批評家、評論家",
+"ipa": "/ˈkrɪtɪk/",
+"example": "The film critic gave the movie four stars.",
+"form": "critic",
+"example_ja": "映画評論家はその映画に星4つをつけた。",
+"level": 2,
+"derived": [
+"criticism 名 批評",
+"critical 形 批判的な"
+],
+"dj": [
+"俳優",
+"監督",
+"観客"
+],
+"de": [
+"critique",
+"cynic",
+"comic"
+]
+},
+{
+"word": "review",
+"pos": "名",
+"meaning": "批評、論評、復習",
+"ipa": "/rɪˈvjuː/",
+"example": "The book got a good review in the newspaper.",
+"form": "review",
+"example_ja": "その本は新聞で好意的な批評を受けた。",
+"level": 2,
+"derived": [
+"review 動 再検討する",
+"reviewer 名 批評家"
+],
+"dj": [
+"予告",
+"広告",
+"要約"
+],
+"de": [
+"revenue",
+"preview",
+"revive"
+]
+},
+{
+"word": "privacy",
+"pos": "名",
+"meaning": "プライバシー、私生活",
+"ipa": "/ˈpraɪvəsi/",
+"example": "Many people worry about their privacy on social media.",
+"form": "privacy",
+"example_ja": "多くの人がSNS上のプライバシーを心配している。",
+"level": 2,
+"derived": [
+"private 形 私的な"
+],
+"dj": [
+"特権",
+"安全",
+"孤独"
+],
+"de": [
+"privilege",
+"piracy",
+"primacy"
+]
+},
+{
+"word": "copyright",
+"pos": "名",
+"meaning": "著作権",
+"ipa": "/ˈkɑːpiˌraɪt/",
+"example": "Copying music without permission may break copyright law.",
+"form": "copyright",
+"example_ja": "許可なく音楽をコピーすると著作権法に違反する恐れがある。",
+"level": 3,
+"derived": [
+"copyright 形 著作権のある"
+],
+"dj": [
+"特許",
+"商標",
+"所有権"
+],
+"de": [
+"copy",
+"birthright",
+"upright"
+]
+},
+{
+"word": "plagiarism",
+"pos": "名",
+"meaning": "盗作、剽窃",
+"ipa": "/ˈpleɪdʒəˌrɪzəm/",
+"example": "Plagiarism is a serious problem in many universities.",
+"form": "Plagiarism",
+"example_ja": "剽窃は多くの大学で深刻な問題である。",
+"level": 3,
+"derived": [
+"plagiarize 動 盗用する"
+],
+"dj": [
+"試験の不正",
+"遅刻",
+"欠席"
+],
+"de": [
+"plagiarize",
+"pluralism",
+"paganism"
+]
+},
+{
+"word": "hoax",
+"pos": "名",
+"meaning": "でっち上げ、いたずらの偽情報",
+"ipa": "/hoʊks/",
+"example": "The story about the lost island turned out to be a hoax.",
+"form": "hoax",
+"example_ja": "失われた島の話はでっち上げだと分かった。",
+"level": 3,
+"derived": [],
+"dj": [
+"伝説",
+"事故",
+"予言"
+],
+"de": [
+"hawk",
+"coax",
+"hook"
+]
+},
+{
+"word": "gossip",
+"pos": "名",
+"meaning": "うわさ話、ゴシップ",
+"ipa": "/ˈɡɑːsəp/",
+"example": "She does not like to listen to gossip about her neighbors.",
+"form": "gossip",
+"example_ja": "彼女は近所の人についてのうわさ話を聞くのが好きではない。",
+"level": 2,
+"derived": [
+"gossip 動 うわさ話をする"
+],
+"dj": [
+"手紙",
+"秘密",
+"自慢話"
+],
+"de": [
+"gossamer",
+"gospel",
+"grasp"
+]
+},
+{
+"word": "comment",
+"pos": "名",
+"meaning": "意見、論評、コメント",
+"ipa": "/ˈkɑːment/",
+"example": "The mayor refused to make any comment on the matter.",
+"form": "comment",
+"example_ja": "市長はその件について一切コメントすることを拒んだ。",
+"level": 2,
+"derived": [
+"commentary 名 解説",
+"commentator 名 解説者"
+],
+"dj": [
+"命令",
+"約束",
+"承認"
+],
+"de": [
+"comet",
+"commitment",
+"moment"
+]
+},
+{
+"word": "leaflet",
+"pos": "名",
+"meaning": "ちらし、小冊子",
+"ipa": "/ˈliːflət/",
+"example": "A man was handing out leaflets in front of the station.",
+"form": "leaflets",
+"example_ja": "駅前で男性がちらしを配っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"切手",
+"葉書",
+"封筒"
+],
+"de": [
+"leaf",
+"booklet",
+"bullet"
+]
+},
+{
+"word": "rhetoric",
+"pos": "名",
+"meaning": "修辞、巧みな言葉",
+"ipa": "/ˈretərɪk/",
+"example": "The politician's rhetoric impressed the crowd, but his plan was unclear.",
+"form": "rhetoric",
+"example_ja": "その政治家の巧みな言葉は群衆に感銘を与えたが、計画は不明確だった。",
+"level": 3,
+"derived": [
+"rhetorical 形 修辞的な"
+],
+"dj": [
+"革命",
+"哲学",
+"論理"
+],
+"de": [
+"rhythm",
+"metric",
+"historic"
+]
+},
+{
+"word": "anecdote",
+"pos": "名",
+"meaning": "逸話、エピソード",
+"ipa": "/ˈænɪkˌdoʊt/",
+"example": "The speaker began with a funny anecdote about his childhood.",
+"form": "anecdote",
+"example_ja": "講演者は子どもの頃のおかしな逸話から話を始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"格言",
+"寓話",
+"統計"
+],
+"de": [
+"antidote",
+"anthem",
+"epidemic"
+]
+},
+{
+"word": "slang",
+"pos": "名",
+"meaning": "俗語、スラング",
+"ipa": "/slæŋ/",
+"example": "Teenagers often use slang that adults do not understand.",
+"form": "slang",
+"example_ja": "十代の若者はよく、大人が理解できない俗語を使う。",
+"level": 2,
+"derived": [],
+"dj": [
+"方言",
+"敬語",
+"専門用語"
+],
+"de": [
+"slant",
+"slam",
+"sling"
+]
+},
+{
+"word": "proverb",
+"pos": "名",
+"meaning": "ことわざ",
+"ipa": "/ˈprɑːvɜːrb/",
+"example": "There is an old proverb that says time is money.",
+"form": "proverb",
+"example_ja": "時は金なりという古いことわざがある。",
+"level": 2,
+"derived": [
+"proverbial 形 ことわざの"
+],
+"dj": [
+"詩",
+"呪文",
+"暗号"
+],
+"de": [
+"verb",
+"provoke",
+"provide"
+]
+},
+{
+"word": "tone",
+"pos": "名",
+"meaning": "口調、音色",
+"ipa": "/toʊn/",
+"example": "I did not like the angry tone of his voice.",
+"form": "tone",
+"example_ja": "私は彼の怒ったような口調が好きではなかった。",
+"level": 2,
+"derived": [
+"tone 動 調子を整える"
+],
+"dj": [
+"音量",
+"話題",
+"速度"
+],
+"de": [
+"tune",
+"tong",
+"stone"
+]
+},
+{
+"word": "concise",
+"pos": "形",
+"meaning": "簡潔な",
+"ipa": "/kənˈsaɪs/",
+"example": "Please keep your answer concise and to the point.",
+"form": "concise",
+"example_ja": "答えは簡潔に要点を押さえてください。",
+"level": 3,
+"derived": [
+"concisely 副 簡潔に"
+],
+"dj": [
+"正確な",
+"詳細な",
+"丁寧な"
+],
+"de": [
+"precise",
+"concrete",
+"conscious"
+]
+},
+{
+"word": "brief",
+"pos": "形",
+"meaning": "短い、簡潔な",
+"ipa": "/briːf/",
+"example": "The teacher gave a brief explanation of the rules.",
+"form": "brief",
+"example_ja": "先生は規則について簡単な説明をした。",
+"level": 1,
+"derived": [
+"briefly 副 手短に",
+"briefing 名 状況説明"
+],
+"dj": [
+"退屈な",
+"複雑な",
+"長い"
+],
+"de": [
+"belief",
+"grief",
+"brisk"
+]
+},
+{
+"word": "eloquent",
+"pos": "形",
+"meaning": "雄弁な、説得力のある",
+"ipa": "/ˈeləkwənt/",
+"example": "She gave an eloquent speech about the importance of education.",
+"form": "eloquent",
+"example_ja": "彼女は教育の重要性について雄弁な演説をした。",
+"level": 3,
+"derived": [
+"eloquence 名 雄弁"
+],
+"dj": [
+"口下手な",
+"退屈な",
+"無口な"
+],
+"de": [
+"elegant",
+"eminent",
+"frequent"
+]
+},
+{
+"word": "informative",
+"pos": "形",
+"meaning": "情報量の多い、有益な",
+"ipa": "/ɪnˈfɔːrmətɪv/",
+"example": "The documentary was both interesting and informative.",
+"form": "informative",
+"example_ja": "そのドキュメンタリーは面白くて、しかも得るところが多かった。",
+"level": 2,
+"derived": [
+"inform 動 知らせる",
+"information 名 情報"
+],
+"dj": [
+"退屈な",
+"誤解を招く",
+"秘密の"
+],
+"de": [
+"informal",
+"innovative",
+"initiative"
+]
+},
+{
+"word": "offensive",
+"pos": "形",
+"meaning": "不快な、攻撃的な",
+"ipa": "/əˈfensɪv/",
+"example": "Many people found his joke offensive.",
+"form": "offensive",
+"example_ja": "多くの人が彼の冗談を不快に感じた。",
+"level": 3,
+"derived": [
+"offend 動 怒らせる",
+"offense 名 違反"
+],
+"dj": [
+"愉快な",
+"防御的な",
+"控えめな"
+],
+"de": [
+"defensive",
+"expensive",
+"extensive"
+]
+},
+{
+"word": "candid",
+"pos": "形",
+"meaning": "率直な、ありのままの",
+"ipa": "/ˈkændɪd/",
+"example": "I appreciate your candid opinion about my plan.",
+"form": "candid",
+"example_ja": "私の計画についての率直な意見をありがたく思う。",
+"level": 3,
+"derived": [
+"candidly 副 率直に"
+],
+"dj": [
+"慎重な",
+"秘密の",
+"お世辞の"
+],
+"de": [
+"candidate",
+"handy",
+"splendid"
+]
+},
+{
+"word": "blunt",
+"pos": "形",
+"meaning": "ぶっきらぼうな、鈍い",
+"ipa": "/blʌnt/",
+"example": "His blunt remarks sometimes hurt his friends' feelings.",
+"form": "blunt",
+"example_ja": "彼のぶっきらぼうな発言は、ときどき友人の気持ちを傷つけた。",
+"level": 3,
+"derived": [
+"bluntly 副 ずけずけと"
+],
+"dj": [
+"鋭い",
+"穏やかな",
+"丁寧な"
+],
+"de": [
+"blind",
+"blunder",
+"brunt"
+]
+},
+{
+"word": "sarcastic",
+"pos": "形",
+"meaning": "皮肉な、嫌みな",
+"ipa": "/sɑːrˈkæstɪk/",
+"example": "He gave a sarcastic reply when I asked for his help.",
+"form": "sarcastic",
+"example_ja": "私が助けを求めると、彼は皮肉な返事をした。",
+"level": 3,
+"derived": [
+"sarcasm 名 皮肉"
+],
+"dj": [
+"親切な",
+"正直な",
+"感傷的な"
+],
+"de": [
+"sarcasm",
+"fantastic",
+"drastic"
+]
+},
+{
+"word": "ironic",
+"pos": "形",
+"meaning": "皮肉な、予想に反した",
+"ipa": "/aɪˈrɑːnɪk/",
+"example": "It is ironic that the fire station burned down last night.",
+"form": "ironic",
+"example_ja": "昨夜その消防署が焼け落ちたとは皮肉なことだ。",
+"level": 3,
+"derived": [
+"irony 名 皮肉"
+],
+"dj": [
+"当然の",
+"悲劇的な",
+"金属製の"
+],
+"de": [
+"iconic",
+"chronic",
+"ironical"
+]
+},
+{
+"word": "oral",
+"pos": "形",
+"meaning": "口頭の、口の",
+"ipa": "/ˈɔːrəl/",
+"example": "The students took an oral test in English.",
+"form": "oral",
+"example_ja": "生徒たちは英語の口頭試験を受けた。",
+"level": 2,
+"derived": [
+"orally 副 口頭で"
+],
+"dj": [
+"筆記の",
+"視覚の",
+"書面の"
+],
+"de": [
+"moral",
+"aural",
+"coral"
+]
+},
+{
+"word": "visual",
+"pos": "形",
+"meaning": "視覚の、目に見える",
+"ipa": "/ˈvɪʒuəl/",
+"example": "Visual aids such as charts help the audience understand the data.",
+"form": "Visual",
+"example_ja": "図表のような視覚教材は聴衆がデータを理解する助けになる。",
+"level": 2,
+"derived": [
+"visualize 動 思い描く",
+"vision 名 視力"
+],
+"dj": [
+"聴覚の",
+"触覚の",
+"口頭の"
+],
+"de": [
+"virtual",
+"usual",
+"visible"
+]
+},
+{
+"word": "audible",
+"pos": "形",
+"meaning": "聞こえる、聞き取れる",
+"ipa": "/ˈɔːdəbəl/",
+"example": "His voice was barely audible over the noise of the crowd.",
+"form": "audible",
+"example_ja": "群衆の騒音で彼の声はほとんど聞き取れなかった。",
+"level": 3,
+"derived": [
+"audio 名 音声"
+],
+"dj": [
+"見える",
+"理解できる",
+"信頼できる"
+],
+"de": [
+"edible",
+"audience",
+"eligible"
+]
+},
+{
+"word": "accurate",
+"pos": "形",
+"meaning": "正確な",
+"ipa": "/ˈækjərət/",
+"example": "The news report was not accurate, so the station corrected it.",
+"form": "accurate",
+"example_ja": "そのニュースは正確ではなかったので、放送局は訂正した。",
+"level": 2,
+"derived": [
+"accuracy 名 正確さ",
+"accurately 副 正確に"
+],
+"dj": [
+"曖昧な",
+"偏った",
+"最新の"
+],
+"de": [
+"adequate",
+"accuse",
+"curious"
+]
+},
+{
+"word": "impartial",
+"pos": "形",
+"meaning": "公平な、偏りのない",
+"ipa": "/ɪmˈpɑːrʃəl/",
+"example": "A judge must remain impartial during the trial.",
+"form": "impartial",
+"example_ja": "裁判官は裁判の間、公平でなければならない。",
+"level": 3,
+"derived": [
+"impartiality 名 公平"
+],
+"dj": [
+"部分的な",
+"感情的な",
+"厳格な"
+],
+"de": [
+"partial",
+"imperial",
+"immortal"
+]
+},
+{
+"word": "vivid",
+"pos": "形",
+"meaning": "鮮明な、生き生きした",
+"ipa": "/ˈvɪvɪd/",
+"example": "The writer gave a vivid description of life in the city.",
+"form": "vivid",
+"example_ja": "作家はその都市での生活を生き生きと描写した。",
+"level": 2,
+"derived": [
+"vividly 副 鮮やかに"
+],
+"dj": [
+"曖昧な",
+"暗い",
+"退屈な"
+],
+"de": [
+"vital",
+"livid",
+"rapid"
+]
+},
+{
+"word": "outspoken",
+"pos": "形",
+"meaning": "遠慮なく発言する、率直な",
+"ipa": "/ˌaʊtˈspoʊkən/",
+"example": "She is an outspoken critic of the new policy.",
+"form": "outspoken",
+"example_ja": "彼女は新しい政策に対して歯に衣着せず批判する人物だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"内気な",
+"穏やかな",
+"無口な"
+],
+"de": [
+"outbreak",
+"outspread",
+"soft-spoken"
+]
+},
+{
+"word": "fake",
+"pos": "形",
+"meaning": "偽の、にせの",
+"ipa": "/feɪk/",
+"example": "Fake news spreads quickly on social media.",
+"form": "Fake",
+"example_ja": "偽のニュースはSNS上で速く広まる。",
+"level": 2,
+"derived": [
+"fake 名 偽物"
+],
+"dj": [
+"古い",
+"最新の",
+"無料の"
+],
+"de": [
+"fate",
+"flake",
+"false"
+]
+},
+{
+"word": "talkative",
+"pos": "形",
+"meaning": "おしゃべりな",
+"ipa": "/ˈtɔːkətɪv/",
+"example": "My little brother is very talkative at dinner.",
+"form": "talkative",
+"example_ja": "弟は夕食のときとてもおしゃべりだ。",
+"level": 2,
+"derived": [
+"talk 動 話す"
+],
+"dj": [
+"内気な",
+"聞き上手な",
+"正直な"
+],
+"de": [
+"tentative",
+"talented",
+"attractive"
+]
+},
+{
+"word": "informal",
+"pos": "形",
+"meaning": "形式ばらない、くだけた",
+"ipa": "/ɪnˈfɔːrməl/",
+"example": "The meeting was informal, so everyone wore casual clothes.",
+"form": "informal",
+"example_ja": "会合は形式ばらないものだったので、みんな普段着で来た。",
+"level": 2,
+"derived": [
+"informally 副 くだけて"
+],
+"dj": [
+"公式の",
+"厳粛な",
+"正式な"
+],
+"de": [
+"informative",
+"uniform",
+"inform"
+]
+},
+{
+"word": "colloquial",
+"pos": "形",
+"meaning": "口語の、話し言葉の",
+"ipa": "/kəˈloʊkwiəl/",
+"example": "The novel is written in colloquial English.",
+"form": "colloquial",
+"example_ja": "その小説は口語的な英語で書かれている。",
+"level": 3,
+"derived": [
+"colloquialism 名 口語表現"
+],
+"dj": [
+"文語の",
+"古風な",
+"専門的な"
+],
+"de": [
+"colonial",
+"local",
+"eloquent"
+]
+},
+{
+"word": "aloud",
+"pos": "副",
+"meaning": "声に出して",
+"ipa": "/əˈlaʊd/",
+"example": "The teacher asked him to read the poem aloud.",
+"form": "aloud",
+"example_ja": "先生は彼にその詩を声に出して読むよう言った。",
+"level": 2,
+"derived": [
+"loud 形 大声の"
+],
+"dj": [
+"静かに",
+"ゆっくりと",
+"正確に"
+],
+"de": [
+"allowed",
+"abroad",
+"cloud"
+]
+},
+{
+"word": "frankly",
+"pos": "副",
+"meaning": "率直に、正直に言って",
+"ipa": "/ˈfræŋkli/",
+"example": "Frankly, I do not think this plan will work.",
+"form": "Frankly",
+"example_ja": "率直に言って、この計画はうまくいかないと思う。",
+"level": 2,
+"derived": [
+"frank 形 率直な"
+],
+"dj": [
+"突然に",
+"たびたび",
+"まれに"
+],
+"de": [
+"frankfurter",
+"freely",
+"firmly"
+]
+}
+]

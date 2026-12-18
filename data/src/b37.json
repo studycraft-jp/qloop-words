@@ -1,0 +1,2571 @@
+[
+{
+"word": "society",
+"pos": "名",
+"meaning": "社会、(上流)社会、協会",
+"ipa": "/səˈsaɪəti/",
+"example": "Modern society depends heavily on technology and the cooperation of its members.",
+"form": "society",
+"example_ja": "現代社会は技術と構成員の協力に大きく依存している。",
+"level": 1,
+"derived": [
+"social 形 社会の",
+"sociable 形 社交的な"
+],
+"dj": [
+"経済、財政",
+"文明、教養",
+"政府、行政"
+],
+"de": [
+"science",
+"sobriety",
+"safety"
+]
+},
+{
+"word": "humanity",
+"pos": "名",
+"meaning": "人類、人間性、人間愛",
+"ipa": "/hjuːˈmænəti/",
+"example": "The war was a crime against humanity that shocked the whole world.",
+"form": "humanity",
+"example_ja": "その戦争は全世界に衝撃を与えた人類に対する犯罪だった。",
+"level": 2,
+"derived": [
+"human 形 人間の",
+"humane 形 人道的な"
+],
+"dj": [
+"動物、生物",
+"天才、才能",
+"慈善、寄付"
+],
+"de": [
+"vanity",
+"humidity",
+"humility"
+]
+},
+{
+"word": "morality",
+"pos": "名",
+"meaning": "道徳、倫理観",
+"ipa": "/məˈræləti/",
+"example": "Parents play an important role in teaching children morality at home.",
+"form": "morality",
+"example_ja": "親は家庭で子供に道徳を教える上で重要な役割を果たす。",
+"level": 2,
+"derived": [
+"moral 形 道徳的な",
+"immoral 形 不道徳な"
+],
+"dj": [
+"死亡率、死者数",
+"士気、やる気",
+"現実、実態"
+],
+"de": [
+"mortality",
+"morale",
+"reality"
+]
+},
+{
+"word": "charity",
+"pos": "名",
+"meaning": "慈善(団体)、慈善行為",
+"ipa": "/ˈtʃærəti/",
+"example": "She donated all the money from the concert to a local charity.",
+"form": "charity",
+"example_ja": "彼女はコンサートの収益をすべて地元の慈善団体に寄付した。",
+"level": 2,
+"derived": [
+"charitable 形 慈悲深い、慈善の"
+],
+"dj": [
+"清潔、衛生",
+"明確さ、透明性",
+"礼儀、作法"
+],
+"de": [
+"clarity",
+"chastity",
+"charm"
+]
+},
+{
+"word": "duty",
+"pos": "名",
+"meaning": "義務、職務、関税",
+"ipa": "/ˈduːti/",
+"example": "Citizens have a duty to pay taxes and obey the law.",
+"form": "duty",
+"example_ja": "市民には納税し法に従う義務がある。",
+"level": 1,
+"derived": [
+"dutiful 形 忠実な"
+],
+"dj": [
+"権利、特権",
+"休暇、余暇",
+"才能、素質"
+],
+"de": [
+"debt",
+"dusk",
+"deity"
+]
+},
+{
+"word": "faith",
+"pos": "名",
+"meaning": "信頼、信仰、信念",
+"ipa": "/feɪθ/",
+"example": "Many people lost faith in the government after the scandal.",
+"form": "faith",
+"example_ja": "その不祥事の後、多くの人々が政府への信頼を失った。",
+"level": 2,
+"derived": [
+"faithful 形 忠実な",
+"faithless 形 不誠実な"
+],
+"dj": [
+"恐怖、不安",
+"運命、宿命",
+"失敗、欠陥"
+],
+"de": [
+"fate",
+"fault",
+"fear"
+]
+},
+{
+"word": "loyalty",
+"pos": "名",
+"meaning": "忠誠、忠実、愛着",
+"ipa": "/ˈlɔɪəlti/",
+"example": "The company rewards employees who show loyalty over many years.",
+"form": "loyalty",
+"example_ja": "その会社は長年忠誠心を示す従業員に報いる。",
+"level": 2,
+"derived": [
+"loyal 形 忠実な",
+"disloyal 形 不忠実な"
+],
+"dj": [
+"法律、規則",
+"王族、王室",
+"特権、優遇"
+],
+"de": [
+"royalty",
+"legality",
+"liberty"
+]
+},
+{
+"word": "hospitality",
+"pos": "名",
+"meaning": "親切なもてなし、歓待",
+"ipa": "/ˌhɑːspɪˈtæləti/",
+"example": "We were touched by the warm hospitality of the local villagers.",
+"form": "hospitality",
+"example_ja": "私たちは地元の村人たちの温かいもてなしに心を打たれた。",
+"level": 2,
+"derived": [
+"hospitable 形 もてなしのよい",
+"hospital 名 病院"
+],
+"dj": [
+"入院、療養",
+"敵意、反感",
+"寛大さ、気前よさ"
+],
+"de": [
+"hostility",
+"hospitalization",
+"hostage"
+]
+},
+{
+"word": "courtesy",
+"pos": "名",
+"meaning": "礼儀、丁寧さ、好意",
+"ipa": "/ˈkɜːrtəsi/",
+"example": "It is a common courtesy to say thank you when someone helps you.",
+"form": "courtesy",
+"example_ja": "誰かが助けてくれたらお礼を言うのは当然の礼儀だ。",
+"level": 2,
+"derived": [
+"courteous 形 礼儀正しい"
+],
+"dj": [
+"裁判所、法廷",
+"好奇心、探究心",
+"特技、才能"
+],
+"de": [
+"curiosity",
+"courage",
+"custody"
+]
+},
+{
+"word": "etiquette",
+"pos": "名",
+"meaning": "礼儀作法、エチケット",
+"ipa": "/ˈetɪkət/",
+"example": "Good table etiquette is important when you eat with business partners.",
+"form": "etiquette",
+"example_ja": "取引先と食事をするときは良い食事作法が大切だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"倫理学、道徳",
+"語源、由来",
+"流行、ファッション"
+],
+"de": [
+"ethics",
+"etymology",
+"ethnicity"
+]
+},
+{
+"word": "decency",
+"pos": "名",
+"meaning": "礼儀正しさ、品位、良識",
+"ipa": "/ˈdiːsnsi/",
+"example": "He did not even have the decency to apologize for his mistake.",
+"form": "decency",
+"example_ja": "彼は自分の過ちを謝る良識さえ持ち合わせていなかった。",
+"level": 3,
+"derived": [
+"decent 形 きちんとした、まともな"
+],
+"dj": [
+"10年間、十年",
+"能力、効率",
+"衰退、腐敗"
+],
+"de": [
+"decade",
+"efficiency",
+"decay"
+]
+},
+{
+"word": "dignity",
+"pos": "名",
+"meaning": "尊厳、威厳、品位",
+"ipa": "/ˈdɪɡnəti/",
+"example": "Every person deserves to be treated with dignity and respect.",
+"form": "dignity",
+"example_ja": "すべての人は尊厳と敬意をもって扱われるに値する。",
+"level": 2,
+"derived": [
+"dignify 動 〜に威厳を与える"
+],
+"dj": [
+"勤勉、努力",
+"危険、脅威",
+"相違、不一致"
+],
+"de": [
+"diligence",
+"danger",
+"divinity"
+]
+},
+{
+"word": "honor",
+"pos": "名",
+"meaning": "名誉、光栄、敬意",
+"ipa": "/ˈɑːnər/",
+"example": "It was a great honor for the young scientist to receive the prize.",
+"form": "honor",
+"example_ja": "その若い科学者にとって賞を受けることは大変な名誉だった。",
+"level": 2,
+"derived": [
+"honorable 形 名誉ある",
+"honest 形 正直な"
+],
+"dj": [
+"恐怖、恐れ",
+"労働、仕事",
+"恥、不名誉"
+],
+"de": [
+"horror",
+"labor",
+"humor"
+]
+},
+{
+"word": "shame",
+"pos": "名",
+"meaning": "恥、恥辱、残念なこと",
+"ipa": "/ʃeɪm/",
+"example": "She felt deep shame when her lie was discovered by her friends.",
+"form": "shame",
+"example_ja": "嘘が友人に見つかったとき、彼女は深い恥を感じた。",
+"level": 2,
+"derived": [
+"ashamed 形 恥じて",
+"shameful 形 恥ずべき"
+],
+"dj": [
+"誇り、自尊心",
+"罪、有罪",
+"悲しみ、悲嘆"
+],
+"de": [
+"shade",
+"shape",
+"share"
+]
+},
+{
+"word": "pride",
+"pos": "名",
+"meaning": "誇り、自尊心、うぬぼれ",
+"ipa": "/praɪd/",
+"example": "The villagers take great pride in their traditional festival.",
+"form": "pride",
+"example_ja": "村人たちは伝統的な祭りに大きな誇りを持っている。",
+"level": 1,
+"derived": [
+"proud 形 誇りに思う"
+],
+"dj": [
+"偏見、先入観",
+"価格、値段",
+"特権、特典"
+],
+"de": [
+"price",
+"prize",
+"pray"
+]
+},
+{
+"word": "trust",
+"pos": "名",
+"meaning": "信頼、信用、委託",
+"ipa": "/trʌst/",
+"example": "Trust between neighbors makes a community safe and friendly.",
+"form": "Trust",
+"example_ja": "隣人同士の信頼が地域社会を安全で親しみやすいものにする。",
+"level": 1,
+"derived": [
+"trustworthy 形 信頼できる",
+"distrust 名 不信"
+],
+"dj": [
+"真実、事実",
+"試練、裁判",
+"傾向、流行"
+],
+"de": [
+"thrust",
+"trend",
+"truth"
+]
+},
+{
+"word": "fairness",
+"pos": "名",
+"meaning": "公平、公正さ",
+"ipa": "/ˈfernəs/",
+"example": "The judge was praised for his fairness in handling the difficult case.",
+"form": "fairness",
+"example_ja": "その裁判官は難しい事件の扱いにおける公平さを称賛された。",
+"level": 2,
+"derived": [
+"fair 形 公平な",
+"unfair 形 不公平な"
+],
+"dj": [
+"速さ、迅速さ",
+"美しさ、美貌",
+"豊かさ、裕福さ"
+],
+"de": [
+"fortune",
+"fitness",
+"farness"
+]
+},
+{
+"word": "freedom",
+"pos": "名",
+"meaning": "自由、解放",
+"ipa": "/ˈfriːdəm/",
+"example": "Freedom of speech is one of the basic rights in a democracy.",
+"form": "Freedom",
+"example_ja": "言論の自由は民主主義における基本的権利のひとつだ。",
+"level": 1,
+"derived": [
+"free 形 自由な"
+],
+"dj": [
+"平等、均等",
+"孤独、一人",
+"支配、統治"
+],
+"de": [
+"kingdom",
+"wisdom",
+"fraud"
+]
+},
+{
+"word": "responsibility",
+"pos": "名",
+"meaning": "責任、責務",
+"ipa": "/rɪˌspɑːnsəˈbɪləti/",
+"example": "Parents share the responsibility for raising their children well.",
+"form": "responsibility",
+"example_ja": "親は子供をきちんと育てる責任を分かち合っている。",
+"level": 2,
+"derived": [
+"responsible 形 責任のある",
+"irresponsible 形 無責任な"
+],
+"dj": [
+"能力、可能性",
+"反応、応答",
+"信頼性、確実さ"
+],
+"de": [
+"possibility",
+"responsiveness",
+"reliability"
+]
+},
+{
+"word": "cooperation",
+"pos": "名",
+"meaning": "協力、協同",
+"ipa": "/koʊˌɑːpəˈreɪʃn/",
+"example": "International cooperation is necessary to solve global environmental problems.",
+"form": "cooperation",
+"example_ja": "地球環境問題を解決するには国際協力が必要だ。",
+"level": 2,
+"derived": [
+"cooperative 形 協力的な"
+],
+"dj": [
+"競争、対抗",
+"運営、経営",
+"調整、調和"
+],
+"de": [
+"corporation",
+"operation",
+"coordination"
+]
+},
+{
+"word": "collaboration",
+"pos": "名",
+"meaning": "共同作業、共同研究、協力",
+"ipa": "/kəˌlæbəˈreɪʃn/",
+"example": "The book is the result of a close collaboration between two scholars.",
+"form": "collaboration",
+"example_ja": "その本は二人の学者の緊密な共同作業の成果だ。",
+"level": 3,
+"derived": [
+"collaborate 動 共同で働く",
+"collaborator 名 協力者"
+],
+"dj": [
+"競争、対立",
+"労働、勤労",
+"収集、蓄積"
+],
+"de": [
+"collection",
+"elaboration",
+"corporation"
+]
+},
+{
+"word": "harmony",
+"pos": "名",
+"meaning": "調和、和合、和音",
+"ipa": "/ˈhɑːrməni/",
+"example": "People of different cultures live together in harmony in this city.",
+"form": "harmony",
+"example_ja": "この都市では異なる文化の人々が調和して暮らしている。",
+"level": 2,
+"derived": [
+"harmonize 動 調和する",
+"harmonious 形 調和した"
+],
+"dj": [
+"損害、害",
+"困難、苦労",
+"旋律、メロディー"
+],
+"de": [
+"harm",
+"hormone",
+"memory"
+]
+},
+{
+"word": "unity",
+"pos": "名",
+"meaning": "団結、統一、一致",
+"ipa": "/ˈjuːnəti/",
+"example": "The president called for national unity after the disaster.",
+"form": "unity",
+"example_ja": "大統領は災害の後、国民の団結を呼びかけた。",
+"level": 2,
+"derived": [
+"unite 動 団結する",
+"unify 動 統一する"
+],
+"dj": [
+"単位、部門",
+"大学、学園",
+"独自性、個性"
+],
+"de": [
+"unit",
+"community",
+"immunity"
+]
+},
+{
+"word": "isolation",
+"pos": "名",
+"meaning": "孤立、隔離、孤独",
+"ipa": "/ˌaɪsəˈleɪʃn/",
+"example": "Many elderly people suffer from isolation after their families move away.",
+"form": "isolation",
+"example_ja": "家族が引っ越した後、孤立に苦しむ高齢者は多い。",
+"level": 3,
+"derived": [
+"isolate 動 〜を孤立させる",
+"isolated 形 孤立した"
+],
+"dj": [
+"断熱、絶縁",
+"孤児、みなしご",
+"自給自足"
+],
+"de": [
+"insulation",
+"invitation",
+"irrigation"
+]
+},
+{
+"word": "alienation",
+"pos": "名",
+"meaning": "疎外(感)、疎遠",
+"ipa": "/ˌeɪliəˈneɪʃn/",
+"example": "Some young people feel a sense of alienation from the rest of society.",
+"form": "alienation",
+"example_ja": "一部の若者は社会の他の人々から疎外されていると感じる。",
+"level": 3,
+"derived": [
+"alien 形 異質の、外国の",
+"alienate 動 〜を疎外する"
+],
+"dj": [
+"同化、吸収",
+"整列、一直線",
+"宇宙人の襲来"
+],
+"de": [
+"assimilation",
+"alignment",
+"allocation"
+]
+},
+{
+"word": "conformity",
+"pos": "名",
+"meaning": "順応、画一性、適合",
+"ipa": "/kənˈfɔːrməti/",
+"example": "Some schools put too much emphasis on conformity rather than creativity.",
+"form": "conformity",
+"example_ja": "創造性よりも画一性を重視しすぎる学校もある。",
+"level": 3,
+"derived": [
+"conform 動 従う",
+"conformist 名 順応主義者"
+],
+"dj": [
+"確認、確証",
+"対立、衝突",
+"形式、書式"
+],
+"de": [
+"confirmation",
+"conflict",
+"formality"
+]
+},
+{
+"word": "rebellion",
+"pos": "名",
+"meaning": "反乱、反抗、謀反",
+"ipa": "/rɪˈbeljən/",
+"example": "The rebellion against the king spread quickly across the country.",
+"form": "rebellion",
+"example_ja": "王に対する反乱は国中に急速に広がった。",
+"level": 3,
+"derived": [
+"rebel 動 反抗する",
+"rebellious 形 反抗的な"
+],
+"dj": [
+"革命、変革",
+"再会、団結",
+"評判、名声"
+],
+"de": [
+"revolution",
+"reunion",
+"reputation"
+]
+},
+{
+"word": "convention",
+"pos": "名",
+"meaning": "慣習、しきたり、条約、大会",
+"ipa": "/kənˈvenʃn/",
+"example": "In Japan, it is a social convention to bow when you meet someone.",
+"form": "convention",
+"example_ja": "日本では人に会ったときにお辞儀をするのが社会的な慣習だ。",
+"level": 3,
+"derived": [
+"conventional 形 慣習的な"
+],
+"dj": [
+"会話、対話",
+"便利さ、利便",
+"確信、信念"
+],
+"de": [
+"conversion",
+"convenience",
+"conviction"
+]
+},
+{
+"word": "taboo",
+"pos": "名",
+"meaning": "タブー、禁忌",
+"ipa": "/tæˈbuː/",
+"example": "Talking about death was once a taboo in many societies.",
+"form": "taboo",
+"example_ja": "死について語ることはかつて多くの社会でタブーだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"伝統、慣例",
+"冗談、笑い話",
+"儀式、礼拝"
+],
+"de": [
+"tattoo",
+"tribe",
+"tradition"
+]
+},
+{
+"word": "folklore",
+"pos": "名",
+"meaning": "民間伝承、民話",
+"ipa": "/ˈfoʊklɔːr/",
+"example": "Many stories in local folklore explain the origin of the mountains.",
+"form": "folklore",
+"example_ja": "地元の民間伝承の多くの話が山の起源を説明している。",
+"level": 3,
+"derived": [
+"folk 名 人々"
+],
+"dj": [
+"神話学、神話",
+"方言、なまり",
+"文学、文芸"
+],
+"de": [
+"mythology",
+"dialect",
+"literature"
+]
+},
+{
+"word": "kinship",
+"pos": "名",
+"meaning": "親族関係、親近感",
+"ipa": "/ˈkɪnʃɪp/",
+"example": "In many cultures, kinship ties are more important than friendship.",
+"form": "kinship",
+"example_ja": "多くの文化では親族の絆は友情よりも重要だ。",
+"level": 3,
+"derived": [
+"kin 名 親族"
+],
+"dj": [
+"王位、王権",
+"奨学金、助成",
+"仲間意識、連帯"
+],
+"de": [
+"kingship",
+"scholarship",
+"friendship"
+]
+},
+{
+"word": "lineage",
+"pos": "名",
+"meaning": "血統、家系、系統",
+"ipa": "/ˈlɪniɪdʒ/",
+"example": "The family proudly traced its lineage back to a famous samurai.",
+"form": "lineage",
+"example_ja": "その一族は有名な侍まで家系をさかのぼれることを誇りにしていた。",
+"level": 3,
+"derived": [
+"lineal 形 直系の"
+],
+"dj": [
+"線路、路線",
+"遺伝子、遺伝",
+"世代、同年代"
+],
+"de": [
+"language",
+"linkage",
+"luggage"
+]
+},
+{
+"word": "household",
+"pos": "名",
+"meaning": "世帯、家族、家庭",
+"ipa": "/ˈhaʊshoʊld/",
+"example": "The average household in this town has three members.",
+"form": "household",
+"example_ja": "この町の平均的な世帯は3人で構成されている。",
+"level": 2,
+"derived": [
+"householder 名 世帯主"
+],
+"dj": [
+"家具、調度品",
+"住宅、住居",
+"家事、雑用"
+],
+"de": [
+"housework",
+"housing",
+"threshold"
+]
+},
+{
+"word": "marriage",
+"pos": "名",
+"meaning": "結婚、結婚生活",
+"ipa": "/ˈmerɪdʒ/",
+"example": "The number of late marriages has increased in recent years.",
+"form": "marriages",
+"example_ja": "近年、晩婚の件数が増えている。",
+"level": 1,
+"derived": [
+"marry 動 結婚する",
+"married 形 既婚の"
+],
+"dj": [
+"葬式、葬儀",
+"誕生、出産",
+"離婚、別居"
+],
+"de": [
+"carriage",
+"mortgage",
+"message"
+]
+},
+{
+"word": "divorce",
+"pos": "名",
+"meaning": "離婚、分離",
+"ipa": "/dɪˈvɔːrs/",
+"example": "The divorce rate has risen steadily over the past fifty years.",
+"form": "divorce",
+"example_ja": "離婚率は過去50年間で着実に上昇している。",
+"level": 2,
+"derived": [
+"divorced 形 離婚した"
+],
+"dj": [
+"結婚、婚約",
+"遺産、相続",
+"別居、距離"
+],
+"de": [
+"divide",
+"device",
+"dessert"
+]
+},
+{
+"word": "adolescence",
+"pos": "名",
+"meaning": "思春期、青年期",
+"ipa": "/ˌædəˈlesns/",
+"example": "Adolescence is a period when young people search for their identity.",
+"form": "Adolescence",
+"example_ja": "思春期は若者が自己のアイデンティティを探す時期だ。",
+"level": 3,
+"derived": [
+"adolescent 名 思春期の若者"
+],
+"dj": [
+"幼年期、幼児期",
+"老年期、高齢",
+"誕生、起源"
+],
+"de": [
+"absence",
+"adherence",
+"acquaintance"
+]
+},
+{
+"word": "childhood",
+"pos": "名",
+"meaning": "子供時代、幼年期",
+"ipa": "/ˈtʃaɪldhʊd/",
+"example": "He spent his childhood in a small fishing village by the sea.",
+"form": "childhood",
+"example_ja": "彼は子供時代を海辺の小さな漁村で過ごした。",
+"level": 1,
+"derived": [
+"child 名 子供",
+"childish 形 子供っぽい"
+],
+"dj": [
+"育児、保育",
+"青年期、青春",
+"学生時代、学業"
+],
+"de": [
+"parenthood",
+"neighborhood",
+"likelihood"
+]
+},
+{
+"word": "maturity",
+"pos": "名",
+"meaning": "成熟、円熟、(支払)満期",
+"ipa": "/məˈtʃʊrəti/",
+"example": "Emotional maturity is as important as academic ability for success.",
+"form": "maturity",
+"example_ja": "成功には学力と同じくらい精神的成熟が重要だ。",
+"level": 3,
+"derived": [
+"mature 形 成熟した",
+"immature 形 未熟な"
+],
+"dj": [
+"多数、過半数",
+"少数派",
+"現実、現状"
+],
+"de": [
+"majority",
+"minority",
+"security"
+]
+},
+{
+"word": "seniority",
+"pos": "名",
+"meaning": "年功、先輩であること、上位",
+"ipa": "/ˌsiːnˈjɔːrəti/",
+"example": "In some companies, promotion depends more on seniority than on ability.",
+"form": "seniority",
+"example_ja": "会社によっては昇進が能力より年功に左右される。",
+"level": 3,
+"derived": [
+"senior 形 年上の、上級の"
+],
+"dj": [
+"優先順位",
+"孤独、単独",
+"専門、得意分野"
+],
+"de": [
+"majority",
+"priority",
+"serenity"
+]
+},
+{
+"word": "retirement",
+"pos": "名",
+"meaning": "退職、引退",
+"ipa": "/rɪˈtaɪərmənt/",
+"example": "Many people look forward to a quiet retirement after years of hard work.",
+"form": "retirement",
+"example_ja": "長年懸命に働いた後の静かな退職生活を楽しみにしている人は多い。",
+"level": 2,
+"derived": [
+"retire 動 退職する",
+"retired 形 退職した"
+],
+"dj": [
+"採用、雇用",
+"転職、異動",
+"疲労、消耗"
+],
+"de": [
+"requirement",
+"retreat",
+"recruitment"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpenʃn/",
+"example": "The government is worried about how to pay pensions in an aging society.",
+"form": "pensions",
+"example_ja": "政府は高齢化社会でどう年金を支払うかを懸念している。",
+"level": 2,
+"derived": [
+"pensioner 名 年金受給者"
+],
+"dj": [
+"給料、賃金",
+"貯金、預金",
+"保険、補償"
+],
+"de": [
+"tension",
+"mansion",
+"pressure"
+]
+},
+{
+"word": "unemployment",
+"pos": "名",
+"meaning": "失業(率)、失業状態",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"example": "High unemployment among young people is a serious social problem.",
+"form": "unemployment",
+"example_ja": "若者の高い失業率は深刻な社会問題だ。",
+"level": 2,
+"derived": [
+"unemployed 形 失業した",
+"employ 動 雇う"
+],
+"dj": [
+"就職、雇用",
+"退職、引退",
+"転勤、異動"
+],
+"de": [
+"employment",
+"enjoyment",
+"enrollment"
+]
+},
+{
+"word": "employment",
+"pos": "名",
+"meaning": "雇用、就職、仕事",
+"ipa": "/ɪmˈplɔɪmənt/",
+"example": "The new factory will provide employment for more than a thousand people.",
+"form": "employment",
+"example_ja": "その新工場は1000人以上に雇用を提供するだろう。",
+"level": 2,
+"derived": [
+"employ 動 雇う",
+"employer 名 雇い主"
+],
+"dj": [
+"失業、無職",
+"楽しみ、娯楽",
+"改善、向上"
+],
+"de": [
+"enjoyment",
+"deployment",
+"engagement"
+]
+},
+{
+"word": "labor",
+"pos": "名",
+"meaning": "労働、労働者、骨折り",
+"ipa": "/ˈleɪbər/",
+"example": "The country is facing a shortage of labor in the farming industry.",
+"form": "labor",
+"example_ja": "その国は農業分野で労働力不足に直面している。",
+"level": 2,
+"derived": [
+"laborer 名 労働者",
+"laborious 形 骨の折れる"
+],
+"dj": [
+"実験室、研究所",
+"怠惰、無気力",
+"余暇、自由時間"
+],
+"de": [
+"laboratory",
+"labyrinth",
+"leisure"
+]
+},
+{
+"word": "wage",
+"pos": "名",
+"meaning": "賃金、給料",
+"ipa": "/weɪdʒ/",
+"example": "Workers asked the company to raise the minimum wage.",
+"form": "wage",
+"example_ja": "労働者たちは会社に最低賃金を引き上げるよう求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"年齢、時代",
+"家賃、地代",
+"税金、関税"
+],
+"de": [
+"wave",
+"wagon",
+"page"
+]
+},
+{
+"word": "class",
+"pos": "名",
+"meaning": "階級、階層、授業",
+"ipa": "/klæs/",
+"example": "The gap between the upper class and the working class is growing.",
+"form": "class",
+"example_ja": "上流階級と労働者階級の格差が広がっている。",
+"level": 1,
+"derived": [
+"classify 動 分類する",
+"classic 形 古典的な"
+],
+"dj": [
+"学年、成績",
+"種類、型",
+"卒業生、同窓"
+],
+"de": [
+"clause",
+"clash",
+"glass"
+]
+},
+{
+"word": "elite",
+"pos": "名",
+"meaning": "エリート、選ばれた人々",
+"ipa": "/eɪˈliːt/",
+"example": "The political elite often fail to understand the lives of ordinary people.",
+"form": "elite",
+"example_ja": "政治エリートはしばしば一般の人々の暮らしを理解できない。",
+"level": 3,
+"derived": [
+"elitism 名 エリート主義"
+],
+"dj": [
+"庶民、大衆",
+"専門家、権威",
+"候補者、志願者"
+],
+"de": [
+"elect",
+"elegance",
+"exile"
+]
+},
+{
+"word": "aristocracy",
+"pos": "名",
+"meaning": "貴族(階級)、貴族政治",
+"ipa": "/ˌærɪˈstɑːkrəsi/",
+"example": "The aristocracy lost much of its power after the revolution.",
+"form": "aristocracy",
+"example_ja": "貴族階級は革命の後、その力の多くを失った。",
+"level": 3,
+"derived": [
+"aristocrat 名 貴族"
+],
+"dj": [
+"民主主義、民主政",
+"独裁、専制",
+"官僚制、官僚主義"
+],
+"de": [
+"democracy",
+"bureaucracy",
+"autocracy"
+]
+},
+{
+"word": "injustice",
+"pos": "名",
+"meaning": "不正、不公平、不当",
+"ipa": "/ɪnˈdʒʌstɪs/",
+"example": "He spent his life fighting against racial injustice in his country.",
+"form": "injustice",
+"example_ja": "彼は母国での人種的不正と闘うことに生涯を費やした。",
+"level": 3,
+"derived": [
+"unjust 形 不当な"
+],
+"dj": [
+"裁判、司法",
+"傷害、負傷",
+"無罪、潔白"
+],
+"de": [
+"justice",
+"injury",
+"justification"
+]
+},
+{
+"word": "oppression",
+"pos": "名",
+"meaning": "抑圧、圧迫、虐げ",
+"ipa": "/əˈpreʃn/",
+"example": "People rose up against the oppression of the military government.",
+"form": "oppression",
+"example_ja": "人々は軍事政権の抑圧に対して立ち上がった。",
+"level": 3,
+"derived": [
+"oppress 動 抑圧する",
+"oppressive 形 圧政的な"
+],
+"dj": [
+"反対、抵抗",
+"表現、表情",
+"圧縮、圧力"
+],
+"de": [
+"opposition",
+"expression",
+"depression"
+]
+},
+{
+"word": "exploitation",
+"pos": "名",
+"meaning": "搾取、(資源の)開発、利用",
+"ipa": "/ˌeksplɔɪˈteɪʃn/",
+"example": "The report revealed the exploitation of child workers in the factories.",
+"form": "exploitation",
+"example_ja": "その報告書は工場での児童労働者の搾取を明らかにした。",
+"level": 3,
+"derived": [
+"exploit 動 搾取する、利用する"
+],
+"dj": [
+"探検、調査",
+"爆発、急増",
+"展示、展覧会"
+],
+"de": [
+"exploration",
+"explosion",
+"exhibition"
+]
+},
+{
+"word": "crime",
+"pos": "名",
+"meaning": "犯罪、罪",
+"ipa": "/kraɪm/",
+"example": "The city has worked hard to reduce crime in recent years.",
+"form": "crime",
+"example_ja": "その市は近年、犯罪を減らすために懸命に取り組んできた。",
+"level": 1,
+"derived": [
+"criminal 名 犯罪者",
+"criminal 形 犯罪の"
+],
+"dj": [
+"刑罰、罰金",
+"事故、災難",
+"危機、難局"
+],
+"de": [
+"crisis",
+"climb",
+"cream"
+]
+},
+{
+"word": "violence",
+"pos": "名",
+"meaning": "暴力、激しさ",
+"ipa": "/ˈvaɪələns/",
+"example": "Violence in schools has become a major concern for many parents.",
+"form": "Violence",
+"example_ja": "学校での暴力は多くの親にとって大きな懸念となっている。",
+"level": 2,
+"derived": [
+"violent 形 暴力的な",
+"violate 動 違反する"
+],
+"dj": [
+"勝利、成功",
+"沈黙、静寂",
+"美徳、長所"
+],
+"de": [
+"silence",
+"virtue",
+"vigilance"
+]
+},
+{
+"word": "offense",
+"pos": "名",
+"meaning": "違反、犯罪、感情を害すること",
+"ipa": "/əˈfens/",
+"example": "Driving without a license is a serious offense in most countries.",
+"form": "offense",
+"example_ja": "無免許運転はほとんどの国で重大な違反だ。",
+"level": 3,
+"derived": [
+"offend 動 怒らせる、罪を犯す",
+"offensive 形 不快な"
+],
+"dj": [
+"防御、守備",
+"申し出、提案",
+"義務、責務"
+],
+"de": [
+"defense",
+"offer",
+"office"
+]
+},
+{
+"word": "delinquency",
+"pos": "名",
+"meaning": "非行、犯罪行為、怠慢",
+"ipa": "/dɪˈlɪŋkwənsi/",
+"example": "Poverty and a lack of education can lead to juvenile delinquency.",
+"form": "delinquency",
+"example_ja": "貧困と教育の欠如は少年非行につながりうる。",
+"level": 3,
+"derived": [
+"delinquent 名 非行少年"
+],
+"dj": [
+"優秀、卓越",
+"遅延、延期",
+"欠乏、不足"
+],
+"de": [
+"frequency",
+"deficiency",
+"dependency"
+]
+},
+{
+"word": "vandalism",
+"pos": "名",
+"meaning": "破壊行為、器物損壊",
+"ipa": "/ˈvændəlɪzəm/",
+"example": "Vandalism in the park cost the city thousands of dollars to repair.",
+"form": "Vandalism",
+"example_ja": "公園での破壊行為は修理に市へ数千ドルの費用をかけさせた。",
+"level": 3,
+"derived": [
+"vandal 名 破壊者"
+],
+"dj": [
+"窃盗、強盗",
+"放火、火災",
+"落書き芸術"
+],
+"de": [
+"vanity",
+"vanishing",
+"villain"
+]
+},
+{
+"word": "morale",
+"pos": "名",
+"meaning": "士気、やる気",
+"ipa": "/məˈræl/",
+"example": "The coach tried to raise the morale of the team after the defeat.",
+"form": "morale",
+"example_ja": "コーチは敗北の後、チームの士気を高めようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"道徳、倫理",
+"死亡率、死者数",
+"教訓、寓意"
+],
+"de": [
+"moral",
+"mortal",
+"motive"
+]
+},
+{
+"word": "ethics",
+"pos": "名",
+"meaning": "倫理、道徳、倫理学",
+"ipa": "/ˈeθɪks/",
+"example": "Medical ethics requires doctors to keep patient information private.",
+"form": "ethics",
+"example_ja": "医療倫理は医師が患者の情報を秘密にすることを求める。",
+"level": 2,
+"derived": [
+"ethical 形 倫理的な",
+"unethical 形 非倫理的な"
+],
+"dj": [
+"民族、人種",
+"礼儀、作法",
+"美学、芸術"
+],
+"de": [
+"ethnics",
+"etiquette",
+"aesthetics"
+]
+},
+{
+"word": "conscience",
+"pos": "名",
+"meaning": "良心、道義心",
+"ipa": "/ˈkɑːnʃəns/",
+"example": "His conscience told him that he had to tell the truth.",
+"form": "conscience",
+"example_ja": "良心が彼に真実を話さなければならないと告げていた。",
+"level": 3,
+"derived": [
+"conscientious 形 良心的な",
+"conscious 形 意識して"
+],
+"dj": [
+"意識、自覚",
+"科学、学問",
+"自信、確信"
+],
+"de": [
+"consciousness",
+"science",
+"confidence"
+]
+},
+{
+"word": "vice",
+"pos": "名",
+"meaning": "悪徳、悪習、欠点",
+"ipa": "/vaɪs/",
+"example": "Gambling is considered a vice in many religious traditions.",
+"form": "vice",
+"example_ja": "ギャンブルは多くの宗教的伝統で悪徳とみなされる。",
+"level": 3,
+"derived": [
+"vicious 形 邪悪な"
+],
+"dj": [
+"美徳、長所",
+"助言、忠告",
+"声、意見"
+],
+"de": [
+"virtue",
+"advice",
+"voice"
+]
+},
+{
+"word": "honesty",
+"pos": "名",
+"meaning": "正直、誠実",
+"ipa": "/ˈɑːnəsti/",
+"example": "Honesty is the best policy when you build trust with others.",
+"form": "Honesty",
+"example_ja": "他人との信頼を築くときは正直さが最善の策だ。",
+"level": 1,
+"derived": [
+"honest 形 正直な",
+"dishonest 形 不正直な"
+],
+"dj": [
+"名誉、光栄",
+"親切、優しさ",
+"忠実、誠実な愛着"
+],
+"de": [
+"honor",
+"modesty",
+"hostility"
+]
+},
+{
+"word": "generosity",
+"pos": "名",
+"meaning": "寛大さ、気前のよさ",
+"ipa": "/ˌdʒenəˈrɑːsəti/",
+"example": "We were surprised by the generosity of the people who gave us shelter.",
+"form": "generosity",
+"example_ja": "私たちは宿を貸してくれた人々の気前のよさに驚いた。",
+"level": 2,
+"derived": [
+"generous 形 気前のよい"
+],
+"dj": [
+"世代、同世代",
+"独創性、創造力",
+"一般性、概要"
+],
+"de": [
+"generation",
+"curiosity",
+"generality"
+]
+},
+{
+"word": "kindness",
+"pos": "名",
+"meaning": "親切、優しさ",
+"ipa": "/ˈkaɪndnəs/",
+"example": "A small act of kindness can make someone's day much brighter.",
+"form": "kindness",
+"example_ja": "ささやかな親切が誰かの一日をずっと明るくすることがある。",
+"level": 1,
+"derived": [
+"kind 形 親切な",
+"unkind 形 不親切な"
+],
+"dj": [
+"種類、分類",
+"悲しみ、哀れみ",
+"静けさ、穏やかさ"
+],
+"de": [
+"blindness",
+"kindergarten",
+"coldness"
+]
+},
+{
+"word": "compassion",
+"pos": "名",
+"meaning": "思いやり、同情、哀れみ",
+"ipa": "/kəmˈpæʃn/",
+"example": "The nurse showed great compassion for the suffering patients.",
+"form": "compassion",
+"example_ja": "その看護師は苦しむ患者たちに深い思いやりを示した。",
+"level": 3,
+"derived": [
+"compassionate 形 思いやりのある"
+],
+"dj": [
+"情熱、熱意",
+"比較、対照",
+"補償、賠償"
+],
+"de": [
+"passion",
+"comparison",
+"compensation"
+]
+},
+{
+"word": "sympathy",
+"pos": "名",
+"meaning": "同情、共感、支持",
+"ipa": "/ˈsɪmpəθi/",
+"example": "Many people expressed their sympathy for the victims of the flood.",
+"form": "sympathy",
+"example_ja": "多くの人々が洪水の被災者への同情を表明した。",
+"level": 2,
+"derived": [
+"sympathize 動 同情する",
+"sympathetic 形 同情的な"
+],
+"dj": [
+"交響曲、調和",
+"症状、兆候",
+"対称、均整"
+],
+"de": [
+"symphony",
+"symptom",
+"symmetry"
+]
+},
+{
+"word": "tolerance",
+"pos": "名",
+"meaning": "寛容、忍耐、許容",
+"ipa": "/ˈtɑːlərəns/",
+"example": "Schools should teach tolerance toward people with different beliefs.",
+"form": "tolerance",
+"example_ja": "学校は異なる信念を持つ人々への寛容を教えるべきだ。",
+"level": 2,
+"derived": [
+"tolerate 動 我慢する",
+"tolerant 形 寛容な"
+],
+"dj": [
+"傲慢、横柄",
+"疲労、消耗",
+"強欲、貪欲"
+],
+"de": [
+"turbulence",
+"tolerate",
+"temperature"
+]
+},
+{
+"word": "intolerance",
+"pos": "名",
+"meaning": "不寛容、偏狭、耐えられないこと",
+"ipa": "/ɪnˈtɑːlərəns/",
+"example": "Religious intolerance has caused many wars throughout history.",
+"form": "intolerance",
+"example_ja": "宗教的不寛容は歴史を通じて多くの戦争を引き起こしてきた。",
+"level": 3,
+"derived": [
+"intolerant 形 不寛容な"
+],
+"dj": [
+"無関心、冷淡",
+"不注意、怠慢",
+"不平等、格差"
+],
+"de": [
+"indifference",
+"ignorance",
+"intelligence"
+]
+},
+{
+"word": "bigotry",
+"pos": "名",
+"meaning": "頑迷、偏見、偏狭",
+"ipa": "/ˈbɪɡətri/",
+"example": "The speech was a clear example of bigotry against immigrants.",
+"form": "bigotry",
+"example_ja": "その演説は移民に対する偏見の明らかな例だった。",
+"level": 3,
+"derived": [
+"bigot 名 頑固な偏見者"
+],
+"dj": [
+"大規模、巨大さ",
+"悪事、不正",
+"勇気、大胆さ"
+],
+"de": [
+"burglary",
+"bravery",
+"bureaucracy"
+]
+},
+{
+"word": "racism",
+"pos": "名",
+"meaning": "人種差別(主義)",
+"ipa": "/ˈreɪsɪzəm/",
+"example": "Racism still exists in many parts of the world today.",
+"form": "Racism",
+"example_ja": "人種差別は今日でも世界の多くの地域に存在する。",
+"level": 2,
+"derived": [
+"racist 名 人種差別主義者",
+"racial 形 人種の"
+],
+"dj": [
+"性差別",
+"愛国心、国家主義",
+"宗教的信仰"
+],
+"de": [
+"sexism",
+"nationalism",
+"realism"
+]
+},
+{
+"word": "sexism",
+"pos": "名",
+"meaning": "性差別",
+"ipa": "/ˈseksɪzəm/",
+"example": "The actress spoke openly about the sexism she faced in the film industry.",
+"form": "sexism",
+"example_ja": "その女優は映画業界で直面した性差別について率直に語った。",
+"level": 3,
+"derived": [
+"sexist 形 性差別的な"
+],
+"dj": [
+"人種差別",
+"年齢差別",
+"階級差別"
+],
+"de": [
+"racism",
+"realism",
+"skepticism"
+]
+},
+{
+"word": "harassment",
+"pos": "名",
+"meaning": "嫌がらせ、いじめ",
+"ipa": "/həˈræsmənt/",
+"example": "The company introduced new rules to prevent harassment in the workplace.",
+"form": "harassment",
+"example_ja": "その会社は職場での嫌がらせを防ぐ新しい規則を導入した。",
+"level": 3,
+"derived": [
+"harass 動 嫌がらせをする"
+],
+"dj": [
+"拘束、監禁",
+"収穫、実り",
+"整理、手配"
+],
+"de": [
+"arrangement",
+"harvest",
+"embarrassment"
+]
+},
+{
+"word": "bullying",
+"pos": "名",
+"meaning": "いじめ、威嚇",
+"ipa": "/ˈbʊliɪŋ/",
+"example": "Teachers must take action immediately when they discover bullying in class.",
+"form": "bullying",
+"example_ja": "教師は教室でいじめを見つけたらすぐに対処しなければならない。",
+"level": 2,
+"derived": [
+"bully 名 いじめっ子"
+],
+"dj": [
+"子守、世話",
+"けんか、口論",
+"からかい、冗談"
+],
+"de": [
+"building",
+"bulleting",
+"bidding"
+]
+},
+{
+"word": "abuse",
+"pos": "名",
+"meaning": "虐待、乱用、悪用",
+"ipa": "/əˈbjuːs/",
+"example": "Child abuse is a crime that society must not ignore.",
+"form": "abuse",
+"example_ja": "児童虐待は社会が無視してはならない犯罪だ。",
+"level": 2,
+"derived": [
+"abusive 形 虐待的な"
+],
+"dj": [
+"使用、用途",
+"利益、恩恵",
+"言い訳、弁解"
+],
+"de": [
+"excuse",
+"amuse",
+"refuse"
+]
+},
+{
+"word": "donation",
+"pos": "名",
+"meaning": "寄付(金)、贈与",
+"ipa": "/doʊˈneɪʃn/",
+"example": "The school received a generous donation from a former student.",
+"form": "donation",
+"example_ja": "その学校は卒業生から多額の寄付を受け取った。",
+"level": 2,
+"derived": [
+"donate 動 寄付する",
+"donor 名 寄贈者"
+],
+"dj": [
+"寄贈本、蔵書",
+"報酬、謝礼",
+"借金、負債"
+],
+"de": [
+"duration",
+"donkey",
+"domination"
+]
+},
+{
+"word": "philanthropy",
+"pos": "名",
+"meaning": "慈善活動、博愛",
+"ipa": "/fɪˈlænθrəpi/",
+"example": "The billionaire is well known for his philanthropy in education.",
+"form": "philanthropy",
+"example_ja": "その億万長者は教育分野での慈善活動でよく知られている。",
+"level": 3,
+"derived": [
+"philanthropist 名 慈善家"
+],
+"dj": [
+"人類学",
+"哲学、人生観",
+"切手収集"
+],
+"de": [
+"anthropology",
+"philosophy",
+"pharmacy"
+]
+},
+{
+"word": "altruism",
+"pos": "名",
+"meaning": "利他主義、愛他心",
+"ipa": "/ˈæltruɪzəm/",
+"example": "Acts of altruism, such as giving blood, help save many lives.",
+"form": "altruism",
+"example_ja": "献血のような利他的行為は多くの命を救う助けとなる。",
+"level": 3,
+"derived": [
+"altruistic 形 利他的な"
+],
+"dj": [
+"利己主義、自己中心",
+"楽観主義",
+"個人主義"
+],
+"de": [
+"optimism",
+"egoism",
+"autism"
+]
+},
+{
+"word": "culture",
+"pos": "名",
+"meaning": "文化、教養、栽培",
+"ipa": "/ˈkʌltʃər/",
+"example": "Learning a foreign language helps you understand another culture.",
+"form": "culture",
+"example_ja": "外国語を学ぶことは別の文化を理解する助けになる。",
+"level": 1,
+"derived": [
+"cultural 形 文化の",
+"cultivate 動 耕す"
+],
+"dj": [
+"農業、農耕",
+"文学、芸術",
+"習慣、癖"
+],
+"de": [
+"culprit",
+"agriculture",
+"couture"
+]
+},
+{
+"word": "assimilation",
+"pos": "名",
+"meaning": "同化、吸収、消化",
+"ipa": "/əˌsɪməˈleɪʃn/",
+"example": "The assimilation of immigrants into a new society takes time.",
+"form": "assimilation",
+"example_ja": "移民が新しい社会に同化するには時間がかかる。",
+"level": 3,
+"derived": [
+"assimilate 動 同化する"
+],
+"dj": [
+"模倣、まね",
+"連合、協会",
+"疎外、孤立"
+],
+"de": [
+"simulation",
+"association",
+"alienation"
+]
+},
+{
+"word": "integration",
+"pos": "名",
+"meaning": "統合、融合、人種差別撤廃",
+"ipa": "/ˌɪntɪˈɡreɪʃn/",
+"example": "The integration of different ethnic groups is a challenge for many countries.",
+"form": "integration",
+"example_ja": "異なる民族集団の統合は多くの国にとって課題だ。",
+"level": 3,
+"derived": [
+"integrate 動 統合する",
+"integral 形 不可欠な"
+],
+"dj": [
+"移民、入国",
+"分離、隔離",
+"革新、改革"
+],
+"de": [
+"segregation",
+"immigration",
+"innovation"
+]
+},
+{
+"word": "segregation",
+"pos": "名",
+"meaning": "分離、隔離、人種隔離",
+"ipa": "/ˌseɡrɪˈɡeɪʃn/",
+"example": "Racial segregation in schools was ended by law in the 1960s.",
+"form": "segregation",
+"example_ja": "学校での人種隔離は1960年代に法律で廃止された。",
+"level": 3,
+"derived": [
+"segregate 動 分離する"
+],
+"dj": [
+"統合、融合",
+"集会、集団",
+"選択、選別"
+],
+"de": [
+"integration",
+"aggregation",
+"separation"
+]
+},
+{
+"word": "exclusion",
+"pos": "名",
+"meaning": "排除、除外、締め出し",
+"ipa": "/ɪkˈskluːʒn/",
+"example": "Social exclusion can lead to poverty and mental health problems.",
+"form": "exclusion",
+"example_ja": "社会的排除は貧困や心の健康問題につながりうる。",
+"level": 3,
+"derived": [
+"exclude 動 除外する",
+"exclusive 形 排他的な"
+],
+"dj": [
+"拡大、拡張",
+"探検、調査",
+"例外、特例"
+],
+"de": [
+"inclusion",
+"exception",
+"explosion"
+]
+},
+{
+"word": "inclusion",
+"pos": "名",
+"meaning": "包含、含めること、受け入れ",
+"ipa": "/ɪnˈkluːʒn/",
+"example": "The school promotes the inclusion of students with disabilities.",
+"form": "inclusion",
+"example_ja": "その学校は障害のある生徒の受け入れを推進している。",
+"level": 3,
+"derived": [
+"include 動 含む",
+"inclusive 形 包括的な"
+],
+"dj": [
+"結論、終結",
+"排除、除外",
+"収入、所得"
+],
+"de": [
+"conclusion",
+"exclusion",
+"illusion"
+]
+},
+{
+"word": "empowerment",
+"pos": "名",
+"meaning": "権限の付与、自立、力をつけること",
+"ipa": "/ɪmˈpaʊərmənt/",
+"example": "Education is a key to the empowerment of women in developing countries.",
+"form": "empowerment",
+"example_ja": "教育は発展途上国の女性が力をつけるための鍵である。",
+"level": 3,
+"derived": [
+"empower 動 権限を与える"
+],
+"dj": [
+"雇用、就職",
+"発電、電力供給",
+"強制、圧力"
+],
+"de": [
+"employment",
+"enforcement",
+"endowment"
+]
+},
+{
+"word": "activism",
+"pos": "名",
+"meaning": "積極行動主義、社会運動",
+"ipa": "/ˈæktɪvɪzəm/",
+"example": "Student activism played a major role in the protests against the war.",
+"form": "activism",
+"example_ja": "学生運動はその戦争への抗議行動で大きな役割を果たした。",
+"level": 3,
+"derived": [
+"activist 名 活動家"
+],
+"dj": [
+"活力、元気",
+"行為、演技",
+"活用、利用"
+],
+"de": [
+"activity",
+"altruism",
+"action"
+]
+},
+{
+"word": "movement",
+"pos": "名",
+"meaning": "運動、動き、動向",
+"ipa": "/ˈmuːvmənt/",
+"example": "The civil rights movement changed American society in many ways.",
+"form": "movement",
+"example_ja": "公民権運動はアメリカ社会を多くの面で変えた。",
+"level": 1,
+"derived": [
+"move 動 動く"
+],
+"dj": [
+"瞬間、一瞬",
+"記念碑、遺跡",
+"動機、理由"
+],
+"de": [
+"moment",
+"monument",
+"motivation"
+]
+},
+{
+"word": "demonstration",
+"pos": "名",
+"meaning": "デモ、実演、論証",
+"ipa": "/ˌdemənˈstreɪʃn/",
+"example": "Thousands of people joined the demonstration in front of the parliament.",
+"form": "demonstration",
+"example_ja": "数千人が国会前のデモに参加した。",
+"level": 2,
+"derived": [
+"demonstrate 動 示す、デモをする"
+],
+"dj": [
+"破壊、解体",
+"宣言、声明",
+"民主化"
+],
+"de": [
+"destruction",
+"declaration",
+"administration"
+]
+},
+{
+"word": "petition",
+"pos": "名",
+"meaning": "請願(書)、嘆願、署名運動",
+"ipa": "/pəˈtɪʃn/",
+"example": "Residents signed a petition asking the city to build a new park.",
+"form": "petition",
+"example_ja": "住民は市に新しい公園の建設を求める請願書に署名した。",
+"level": 3,
+"derived": [],
+"dj": [
+"競争、競技",
+"分割、区画",
+"立候補"
+],
+"de": [
+"partition",
+"competition",
+"position"
+]
+},
+{
+"word": "prestige",
+"pos": "名",
+"meaning": "威信、名声、格式",
+"ipa": "/preˈstiːʒ/",
+"example": "Working for a famous university brings a lot of prestige.",
+"form": "prestige",
+"example_ja": "有名大学で働くことは大きな威信をもたらす。",
+"level": 3,
+"derived": [
+"prestigious 形 名声のある"
+],
+"dj": [
+"特権、優遇",
+"圧力、重圧",
+"評判の悪さ"
+],
+"de": [
+"privilege",
+"pressure",
+"presence"
+]
+},
+{
+"word": "fame",
+"pos": "名",
+"meaning": "名声、評判",
+"ipa": "/feɪm/",
+"example": "The singer achieved fame at the age of seventeen.",
+"form": "fame",
+"example_ja": "その歌手は17歳で名声を手に入れた。",
+"level": 2,
+"derived": [
+"famous 形 有名な",
+"infamous 形 悪名高い"
+],
+"dj": [
+"恥、不名誉",
+"富、財産",
+"幸運、運命"
+],
+"de": [
+"frame",
+"flame",
+"fate"
+]
+},
+{
+"word": "celebrity",
+"pos": "名",
+"meaning": "有名人、名声",
+"ipa": "/səˈlebrəti/",
+"example": "Many young people want to become a celebrity through social media.",
+"form": "celebrity",
+"example_ja": "多くの若者がSNSを通じて有名人になりたがっている。",
+"level": 2,
+"derived": [
+"celebrate 動 祝う",
+"celebration 名 祝賀"
+],
+"dj": [
+"祝祭、儀式",
+"独身者、未婚者",
+"著名な作家"
+],
+"de": [
+"celebration",
+"authority",
+"curiosity"
+]
+},
+{
+"word": "popularity",
+"pos": "名",
+"meaning": "人気、流行、評判",
+"ipa": "/ˌpɑːpjuˈlærəti/",
+"example": "The popularity of online learning has grown rapidly since 2020.",
+"form": "popularity",
+"example_ja": "オンライン学習の人気は2020年以降急速に高まっている。",
+"level": 2,
+"derived": [
+"popular 形 人気のある",
+"popularize 動 普及させる"
+],
+"dj": [
+"人口、住民",
+"特殊性、独自性",
+"普遍性"
+],
+"de": [
+"population",
+"particularity",
+"polarity"
+]
+},
+{
+"word": "influence",
+"pos": "名",
+"meaning": "影響(力)、感化",
+"ipa": "/ˈɪnfluəns/",
+"example": "Parents have a strong influence on the values of their children.",
+"form": "influence",
+"example_ja": "親は子供の価値観に強い影響を与える。",
+"level": 1,
+"derived": [
+"influential 形 影響力のある"
+],
+"dj": [
+"流行性感冒",
+"流入、殺到",
+"情報、知らせ"
+],
+"de": [
+"influenza",
+"inflow",
+"affluence"
+]
+},
+{
+"word": "obedience",
+"pos": "名",
+"meaning": "服従、従順",
+"ipa": "/oʊˈbiːdiəns/",
+"example": "The old school rules demanded complete obedience from all students.",
+"form": "obedience",
+"example_ja": "古い校則はすべての生徒に完全な服従を求めた。",
+"level": 3,
+"derived": [
+"obey 動 従う",
+"obedient 形 従順な"
+],
+"dj": [
+"反抗、抵抗",
+"肥満、太りすぎ",
+"異議、反対"
+],
+"de": [
+"audience",
+"obesity",
+"absence"
+]
+},
+{
+"word": "betrayal",
+"pos": "名",
+"meaning": "裏切り、背信",
+"ipa": "/bɪˈtreɪəl/",
+"example": "She felt a deep sense of betrayal when her best friend told her secret.",
+"form": "betrayal",
+"example_ja": "親友が秘密をばらしたとき、彼女は深い裏切りを感じた。",
+"level": 3,
+"derived": [
+"betray 動 裏切る"
+],
+"dj": [
+"追放、亡命",
+"崩壊、破綻",
+"降伏、屈服"
+],
+"de": [
+"portrayal",
+"survival",
+"arrival"
+]
+},
+{
+"word": "rivalry",
+"pos": "名",
+"meaning": "競争(関係)、敵対",
+"ipa": "/ˈraɪvlri/",
+"example": "The rivalry between the two schools is famous across the country.",
+"form": "rivalry",
+"example_ja": "その2校の競争関係は全国的に有名だ。",
+"level": 3,
+"derived": [
+"rival 名 ライバル"
+],
+"dj": [
+"友情、親交",
+"提携、同盟",
+"革命、反乱"
+],
+"de": [
+"revelry",
+"royalty",
+"reliability"
+]
+},
+{
+"word": "competition",
+"pos": "名",
+"meaning": "競争、競技会、競合相手",
+"ipa": "/ˌkɑːmpəˈtɪʃn/",
+"example": "Competition among companies often leads to lower prices for consumers.",
+"form": "Competition",
+"example_ja": "企業間の競争はしばしば消費者にとっての値下がりにつながる。",
+"level": 1,
+"derived": [
+"compete 動 競う",
+"competitive 形 競争力のある"
+],
+"dj": [
+"完成、終了",
+"協力、共同",
+"構成、作文"
+],
+"de": [
+"completion",
+"composition",
+"petition"
+]
+},
+{
+"word": "partnership",
+"pos": "名",
+"meaning": "提携、協力関係、共同経営",
+"ipa": "/ˈpɑːrtnərʃɪp/",
+"example": "The two countries formed a partnership to fight climate change together.",
+"form": "partnership",
+"example_ja": "その2国は気候変動に共に立ち向かうため提携を結んだ。",
+"level": 2,
+"derived": [
+"partner 名 パートナー"
+],
+"dj": [
+"所有権、持ち主",
+"会員資格",
+"親戚関係"
+],
+"de": [
+"ownership",
+"membership",
+"scholarship"
+]
+},
+{
+"word": "membership",
+"pos": "名",
+"meaning": "会員であること、会員数",
+"ipa": "/ˈmembərʃɪp/",
+"example": "Membership in the club is open to anyone over the age of sixteen.",
+"form": "Membership",
+"example_ja": "そのクラブの会員資格は16歳以上のだれにでも開かれている。",
+"level": 2,
+"derived": [
+"member 名 会員"
+],
+"dj": [
+"記念、追悼",
+"記憶力",
+"暗記、記憶術"
+],
+"de": [
+"memorial",
+"partnership",
+"leadership"
+]
+},
+{
+"word": "citizenship",
+"pos": "名",
+"meaning": "市民権、国籍、市民としての資質",
+"ipa": "/ˈsɪtɪzənʃɪp/",
+"example": "After ten years in the country, she applied for citizenship.",
+"form": "citizenship",
+"example_ja": "その国で10年過ごした後、彼女は市民権を申請した。",
+"level": 2,
+"derived": [
+"citizen 名 市民"
+],
+"dj": [
+"市民運動",
+"移住、移民",
+"都市計画"
+],
+"de": [
+"scholarship",
+"kinship",
+"fellowship"
+]
+},
+{
+"word": "nationality",
+"pos": "名",
+"meaning": "国籍、民族",
+"ipa": "/ˌnæʃəˈnæləti/",
+"example": "The students in our class come from ten different nationalities.",
+"form": "nationalities",
+"example_ja": "私たちのクラスの生徒は10の異なる国籍から来ている。",
+"level": 2,
+"derived": [
+"national 形 国民の",
+"nation 名 国家"
+],
+"dj": [
+"国有化",
+"現実性、実在",
+"個性、人格"
+],
+"de": [
+"nationalism",
+"personality",
+"rationality"
+]
+},
+{
+"word": "patriotism",
+"pos": "名",
+"meaning": "愛国心",
+"ipa": "/ˈpeɪtriətɪzəm/",
+"example": "Patriotism can unite a nation, but it can also lead to conflict.",
+"form": "Patriotism",
+"example_ja": "愛国心は国を団結させるが、対立を生むこともある。",
+"level": 3,
+"derived": [
+"patriot 名 愛国者",
+"patriotic 形 愛国的な"
+],
+"dj": [
+"国家主義、民族主義",
+"父権、家父長制",
+"後援、支援"
+],
+"de": [
+"nationalism",
+"patronage",
+"paternalism"
+]
+},
+{
+"word": "allegiance",
+"pos": "名",
+"meaning": "忠誠、忠義、献身",
+"ipa": "/əˈliːdʒəns/",
+"example": "Soldiers swear allegiance to their country when they join the army.",
+"form": "allegiance",
+"example_ja": "兵士は入隊するときに国への忠誠を誓う。",
+"level": 3,
+"derived": [],
+"dj": [
+"同盟、連合",
+"配分、割当",
+"寛大さ、慈悲"
+],
+"de": [
+"alliance",
+"allowance",
+"allergy"
+]
+},
+{
+"word": "rank",
+"pos": "名",
+"meaning": "階級、地位、順位",
+"ipa": "/ræŋk/",
+"example": "Soldiers of a lower rank must follow the orders of their officers.",
+"form": "rank",
+"example_ja": "下位の階級の兵士は上官の命令に従わなければならない。",
+"level": 2,
+"derived": [
+"ranking 名 順位"
+],
+"dj": [
+"列、行列",
+"悪臭、腐敗",
+"敬意、尊敬"
+],
+"de": [
+"rack",
+"rake",
+"frank"
+]
+},
+{
+"word": "privacy",
+"pos": "名",
+"meaning": "プライバシー、私生活",
+"ipa": "/ˈpraɪvəsi/",
+"example": "Many people worry about the loss of privacy on the Internet.",
+"form": "privacy",
+"example_ja": "多くの人がインターネット上のプライバシーの喪失を心配している。",
+"level": 2,
+"derived": [
+"private 形 私的な"
+],
+"dj": [
+"優先事項",
+"特権、特典",
+"秘密保持契約"
+],
+"de": [
+"piracy",
+"privilege",
+"priority"
+]
+},
+{
+"word": "solitude",
+"pos": "名",
+"meaning": "孤独、一人でいること、静寂",
+"ipa": "/ˈsɑːlətuːd/",
+"example": "He enjoyed the solitude of the mountains and rarely met other people.",
+"form": "solitude",
+"example_ja": "彼は山の静寂を楽しみ、他の人にめったに会わなかった。",
+"level": 3,
+"derived": [
+"solitary 形 孤独な"
+],
+"dj": [
+"連帯、団結",
+"解決、解答",
+"態度、姿勢"
+],
+"de": [
+"solidarity",
+"solution",
+"attitude"
+]
+},
+{
+"word": "loneliness",
+"pos": "名",
+"meaning": "孤独、寂しさ",
+"ipa": "/ˈloʊnlinəs/",
+"example": "Loneliness is a growing problem among elderly people living alone.",
+"form": "Loneliness",
+"example_ja": "孤独は一人暮らしの高齢者の間で深刻化する問題だ。",
+"level": 2,
+"derived": [
+"lonely 形 孤独な"
+],
+"dj": [
+"退屈、倦怠",
+"沈黙、静けさ",
+"自由、解放"
+],
+"de": [
+"loveliness",
+"boredom",
+"likeliness"
+]
+},
+{
+"word": "friendship",
+"pos": "名",
+"meaning": "友情、友人関係",
+"ipa": "/ˈfrendʃɪp/",
+"example": "Their friendship has lasted for more than thirty years.",
+"form": "friendship",
+"example_ja": "彼らの友情は30年以上続いている。",
+"level": 1,
+"derived": [
+"friend 名 友人",
+"friendly 形 親しい"
+],
+"dj": [
+"仲間、団体",
+"関係、血縁",
+"出会い、再会"
+],
+"de": [
+"fellowship",
+"relationship",
+"friction"
+]
+},
+{
+"word": "tragedy",
+"pos": "名",
+"meaning": "悲劇、惨事、不幸",
+"ipa": "/ˈtrædʒədi/",
+"example": "The community came together to help the families affected by the tragedy.",
+"form": "tragedy",
+"example_ja": "地域社会は惨事の影響を受けた家族を助けるために団結した。",
+"level": 2,
+"derived": [
+"tragic 形 悲劇的な"
+],
+"dj": [
+"喜劇、笑い",
+"伝統、慣習",
+"取引、売買"
+],
+"de": [
+"comedy",
+"tradition",
+"strategy"
+]
+},
+{
+"word": "mobility",
+"pos": "名",
+"meaning": "移動性、流動性、動きやすさ",
+"ipa": "/moʊˈbɪləti/",
+"example": "Social mobility means the chance to move to a higher class.",
+"form": "mobility",
+"example_ja": "社会的流動性とは、より上の階層に移る機会のことだ。",
+"level": 3,
+"derived": [
+"mobile 形 動きやすい",
+"immobile 形 動かない"
+],
+"dj": [
+"安定、持続",
+"責任、義務",
+"可能性、潜在力"
+],
+"de": [
+"stability",
+"mortality",
+"nobility"
+]
+},
+{
+"word": "orphan",
+"pos": "名",
+"meaning": "孤児、みなしご",
+"ipa": "/ˈɔːrfn/",
+"example": "The war left thousands of children as orphans in the region.",
+"form": "orphans",
+"example_ja": "戦争はその地域で何千人もの子供を孤児にした。",
+"level": 2,
+"derived": [
+"orphanage 名 孤児院"
+],
+"dj": [
+"難民、避難者",
+"移民、移住者",
+"養子、里子"
+],
+"de": [
+"organ",
+"orchard",
+"urban"
+]
+}
+]

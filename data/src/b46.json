@@ -1,0 +1,2468 @@
+[
+{
+"word": "spouse",
+"pos": "名",
+"meaning": "配偶者",
+"ipa": "/spaʊs/",
+"example": "Employees may bring a spouse to the company dinner next month.",
+"form": "spouse",
+"example_ja": "従業員は来月の会社の夕食会に配偶者を連れてきてもよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"同僚",
+"保証人",
+"雇用主"
+],
+"de": [
+"spice",
+"souse",
+"sprouse"
+]
+},
+{
+"word": "sibling",
+"pos": "名",
+"meaning": "きょうだい（兄弟姉妹）",
+"ipa": "/ˈsɪblɪŋ/",
+"example": "She shares a bedroom with her younger sibling.",
+"form": "sibling",
+"example_ja": "彼女は年下のきょうだいと寝室を共有している。",
+"level": 3,
+"derived": [],
+"dj": [
+"従兄弟",
+"双子",
+"親戚"
+],
+"de": [
+"sibyl",
+"simple",
+"symbol"
+]
+},
+{
+"word": "offspring",
+"pos": "名",
+"meaning": "子、子孫",
+"ipa": "/ˈɔːfsprɪŋ/",
+"example": "Many birds protect their offspring from danger.",
+"form": "offspring",
+"example_ja": "多くの鳥は危険から子を守る。",
+"level": 3,
+"derived": [],
+"dj": [
+"祖先",
+"親",
+"年長者"
+],
+"de": [
+"upspring",
+"outspring",
+"offering"
+]
+},
+{
+"word": "descendant",
+"pos": "名",
+"meaning": "子孫",
+"ipa": "/dɪˈsendənt/",
+"example": "He is a descendant of a famous samurai family.",
+"form": "descendant",
+"example_ja": "彼は有名な武家の子孫だ。",
+"level": 3,
+"derived": [
+"descend 動 降りる"
+],
+"dj": [
+"先祖",
+"相続人",
+"後見人"
+],
+"de": [
+"dependant",
+"descent",
+"defendant"
+]
+},
+{
+"word": "kinship",
+"pos": "名",
+"meaning": "血縁関係、親近感",
+"ipa": "/ˈkɪnʃɪp/",
+"example": "The villagers feel a strong kinship with one another.",
+"form": "kinship",
+"example_ja": "村人たちはお互いに強い親近感を抱いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"敵対関係",
+"主従関係",
+"師弟関係"
+],
+"de": [
+"kingship",
+"friendship",
+"relationship"
+]
+},
+{
+"word": "maternal",
+"pos": "形",
+"meaning": "母の、母方の",
+"ipa": "/məˈtɜːrnl/",
+"example": "Her maternal grandmother lives in a small town in Kyushu.",
+"form": "maternal",
+"example_ja": "彼女の母方の祖母は九州の小さな町に住んでいる。",
+"level": 3,
+"derived": [
+"maternity 名 妊娠、母であること"
+],
+"dj": [
+"父の",
+"兄弟の",
+"年長の"
+],
+"de": [
+"material",
+"eternal",
+"external"
+]
+},
+{
+"word": "paternal",
+"pos": "形",
+"meaning": "父の、父方の",
+"ipa": "/pəˈtɜːrnl/",
+"example": "His paternal uncle runs a restaurant in Osaka.",
+"form": "paternal",
+"example_ja": "彼の父方のおじは大阪でレストランを経営している。",
+"level": 3,
+"derived": [],
+"dj": [
+"母の",
+"姉妹の",
+"親切な"
+],
+"de": [
+"pattern",
+"maternal",
+"internal"
+]
+},
+{
+"word": "widow",
+"pos": "名",
+"meaning": "未亡人",
+"ipa": "/ˈwɪdoʊ/",
+"example": "The widow raised three children on her own.",
+"form": "widow",
+"example_ja": "その未亡人は一人で三人の子どもを育てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"花嫁",
+"独身女性",
+"孤児"
+],
+"de": [
+"window",
+"willow",
+"widen"
+]
+},
+{
+"word": "orphan",
+"pos": "名",
+"meaning": "孤児",
+"ipa": "/ˈɔːrfn/",
+"example": "The orphan was taken in by a kind family.",
+"form": "orphan",
+"example_ja": "その孤児は親切な家族に引き取られた。",
+"level": 3,
+"derived": [
+"orphanage 名 孤児院"
+],
+"dj": [
+"難民",
+"移民",
+"捕虜"
+],
+"de": [
+"orchard",
+"organ",
+"ornament"
+]
+},
+{
+"word": "adolescent",
+"pos": "名",
+"meaning": "青年、思春期の若者",
+"ipa": "/ˌædəˈlesnt/",
+"example": "Many adolescents struggle with their sense of identity.",
+"form": "adolescents",
+"example_ja": "多くの思春期の若者は自己意識に悩む。",
+"level": 3,
+"derived": [
+"adolescence 名 思春期"
+],
+"dj": [
+"幼児",
+"高齢者",
+"成人"
+],
+"de": [
+"adherent",
+"adjacent",
+"adequate"
+]
+},
+{
+"word": "infancy",
+"pos": "名",
+"meaning": "幼児期、初期",
+"ipa": "/ˈɪnfənsi/",
+"example": "Many habits are formed in infancy and last for life.",
+"form": "infancy",
+"example_ja": "多くの習慣は幼児期に形成され、生涯続く。",
+"level": 3,
+"derived": [
+"infant 名 乳児"
+],
+"dj": [
+"老年期",
+"青年期",
+"全盛期"
+],
+"de": [
+"fluency",
+"vacancy",
+"tendency"
+]
+},
+{
+"word": "upbringing",
+"pos": "名",
+"meaning": "しつけ、養育",
+"ipa": "/ˈʌpbrɪŋɪŋ/",
+"example": "His strict upbringing taught him to respect others.",
+"form": "upbringing",
+"example_ja": "厳しいしつけのおかげで彼は他人を敬うことを学んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"教育制度",
+"昇進",
+"就職"
+],
+"de": [
+"uprising",
+"upgrading",
+"outcome"
+]
+},
+{
+"word": "nurture",
+"pos": "動",
+"meaning": "〜を育てる、養う",
+"ipa": "/ˈnɜːrtʃər/",
+"example": "Good teachers nurture the talents of every student.",
+"form": "nurture",
+"example_ja": "良い教師はすべての生徒の才能を育てる。",
+"level": 3,
+"derived": [
+"nurturing 形 育む"
+],
+"dj": [
+"〜を抑える",
+"〜を無視する",
+"〜を罰する"
+],
+"de": [
+"nature",
+"mature",
+"venture"
+]
+},
+{
+"word": "guardian",
+"pos": "名",
+"meaning": "保護者、後見人",
+"ipa": "/ˈɡɑːrdiən/",
+"example": "A guardian must sign this form for students under eighteen.",
+"form": "guardian",
+"example_ja": "18歳未満の生徒には保護者の署名が必要だ。",
+"level": 3,
+"derived": [
+"guard 動 守る"
+],
+"dj": [
+"審査員",
+"管理人",
+"受取人"
+],
+"de": [
+"gradient",
+"guidance",
+"guardhouse"
+]
+},
+{
+"word": "custody",
+"pos": "名",
+"meaning": "親権、保護、拘留",
+"ipa": "/ˈkʌstədi/",
+"example": "The court gave the mother custody of the children.",
+"form": "custody",
+"example_ja": "裁判所は母親に子どもの親権を与えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"習慣",
+"税関",
+"相続"
+],
+"de": [
+"customs",
+"custom",
+"costly"
+]
+},
+{
+"word": "divorce",
+"pos": "名",
+"meaning": "離婚",
+"ipa": "/dɪˈvɔːrs/",
+"example": "The number of divorces has risen in recent decades.",
+"form": "divorces",
+"example_ja": "離婚の件数はここ数十年で増えている。",
+"level": 2,
+"derived": [
+"divorce 動 離婚する"
+],
+"dj": [
+"結婚",
+"婚約",
+"別居"
+],
+"de": [
+"divert",
+"device",
+"divine"
+]
+},
+{
+"word": "marital",
+"pos": "形",
+"meaning": "結婚の、夫婦の",
+"ipa": "/ˈmærɪtl/",
+"example": "The form asks about your marital status.",
+"form": "marital",
+"example_ja": "その用紙には婚姻状況を尋ねる欄がある。",
+"level": 3,
+"derived": [
+"marriage 名 結婚"
+],
+"dj": [
+"軍事の",
+"海の",
+"市民の"
+],
+"de": [
+"martial",
+"marginal",
+"maternal"
+]
+},
+{
+"word": "bride",
+"pos": "名",
+"meaning": "花嫁",
+"ipa": "/braɪd/",
+"example": "The bride walked slowly down the aisle with her father.",
+"form": "bride",
+"example_ja": "花嫁は父親とともにゆっくりと通路を歩いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"花婿",
+"来賓",
+"司会者"
+],
+"de": [
+"bridge",
+"pride",
+"bribe"
+]
+},
+{
+"word": "elderly",
+"pos": "形",
+"meaning": "年配の、高齢の",
+"ipa": "/ˈeldərli/",
+"example": "Volunteers visit elderly people who live alone.",
+"form": "elderly",
+"example_ja": "ボランティアが一人暮らしの高齢者を訪問する。",
+"level": 2,
+"derived": [],
+"dj": [
+"幼い",
+"病弱な",
+"裕福な"
+],
+"de": [
+"orderly",
+"elder",
+"early"
+]
+},
+{
+"word": "retirement",
+"pos": "名",
+"meaning": "退職、引退",
+"ipa": "/rɪˈtaɪərmənt/",
+"example": "He moved to the countryside after his retirement.",
+"form": "retirement",
+"example_ja": "彼は退職後に田舎へ移り住んだ。",
+"level": 2,
+"derived": [
+"retire 動 退職する"
+],
+"dj": [
+"就職",
+"転勤",
+"昇進"
+],
+"de": [
+"requirement",
+"retreat",
+"replacement"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpenʃn/",
+"example": "Many elderly people depend on a small pension.",
+"form": "pension",
+"example_ja": "多くの高齢者はわずかな年金に頼っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"貯金",
+"保険",
+"給料"
+],
+"de": [
+"tension",
+"pressure",
+"mansion"
+]
+},
+{
+"word": "caregiver",
+"pos": "名",
+"meaning": "介護者、世話をする人",
+"ipa": "/ˈkerɡɪvər/",
+"example": "Caregivers often suffer from stress and lack of sleep.",
+"form": "Caregivers",
+"example_ja": "介護者はしばしばストレスや睡眠不足に苦しむ。",
+"level": 3,
+"derived": [],
+"dj": [
+"寄付者",
+"相談役",
+"看護学生"
+],
+"de": [
+"caretaker",
+"giver",
+"career"
+]
+},
+{
+"word": "dependent",
+"pos": "形",
+"meaning": "頼っている、依存した",
+"ipa": "/dɪˈpendənt/",
+"example": "Young children are completely dependent on their parents.",
+"form": "dependent",
+"example_ja": "幼い子どもは親に完全に頼っている。",
+"level": 2,
+"derived": [
+"dependence 名 依存"
+],
+"dj": [
+"独立した",
+"無関係な",
+"反抗的な"
+],
+"de": [
+"dependable",
+"descendant",
+"defendant"
+]
+},
+{
+"word": "disability",
+"pos": "名",
+"meaning": "障害、無力",
+"ipa": "/ˌdɪsəˈbɪləti/",
+"example": "The law protects people with a disability from unfair treatment.",
+"form": "disability",
+"example_ja": "その法律は障害のある人々を不当な扱いから守る。",
+"level": 3,
+"derived": [
+"disabled 形 障害のある"
+],
+"dj": [
+"能力",
+"才能",
+"責任"
+],
+"de": [
+"inability",
+"capability",
+"disaster"
+]
+},
+{
+"word": "handicap",
+"pos": "名",
+"meaning": "不利な条件、障害",
+"ipa": "/ˈhændikæp/",
+"example": "Poor eyesight was a handicap in his job.",
+"form": "handicap",
+"example_ja": "視力の悪さは彼の仕事では不利な条件だった。",
+"level": 3,
+"derived": [
+"handicapped 形 障害のある"
+],
+"dj": [
+"利点",
+"特技",
+"報酬"
+],
+"de": [
+"handicraft",
+"hardship",
+"handout"
+]
+},
+{
+"word": "impairment",
+"pos": "名",
+"meaning": "障害、損傷",
+"ipa": "/ɪmˈpermənt/",
+"example": "Hearing impairment can make learning more difficult.",
+"form": "impairment",
+"example_ja": "聴覚障害は学習をより難しくすることがある。",
+"level": 3,
+"derived": [
+"impair 動 損なう"
+],
+"dj": [
+"改善",
+"治療",
+"予防"
+],
+"de": [
+"improvement",
+"appointment",
+"implement"
+]
+},
+{
+"word": "accessible",
+"pos": "形",
+"meaning": "利用しやすい、近づきやすい",
+"ipa": "/əkˈsesəbl/",
+"example": "The new station is accessible to wheelchair users.",
+"form": "accessible",
+"example_ja": "新しい駅は車いす利用者にも利用しやすい。",
+"level": 3,
+"derived": [
+"access 名 利用、接近"
+],
+"dj": [
+"入手不可能な",
+"立入禁止の",
+"高価な"
+],
+"de": [
+"acceptable",
+"accountable",
+"available"
+]
+},
+{
+"word": "inclusive",
+"pos": "形",
+"meaning": "包括的な、誰も排除しない",
+"ipa": "/ɪnˈkluːsɪv/",
+"example": "The school aims to create an inclusive environment for all children.",
+"form": "inclusive",
+"example_ja": "その学校はすべての子どもにとって誰も排除しない環境を目指している。",
+"level": 3,
+"derived": [
+"inclusion 名 包含"
+],
+"dj": [
+"排他的な",
+"独占的な",
+"限定的な"
+],
+"de": [
+"exclusive",
+"conclusive",
+"intensive"
+]
+},
+{
+"word": "homeless",
+"pos": "形",
+"meaning": "家のない",
+"ipa": "/ˈhoʊmləs/",
+"example": "The city opened a new center for homeless people.",
+"form": "homeless",
+"example_ja": "市は家のない人々のための新しいセンターを開設した。",
+"level": 2,
+"derived": [
+"homelessness 名 ホームレス状態"
+],
+"dj": [
+"仕事のない",
+"身寄りのない",
+"言葉の通じない"
+],
+"de": [
+"homesick",
+"hopeless",
+"harmless"
+]
+},
+{
+"word": "shelter",
+"pos": "名",
+"meaning": "避難所、保護",
+"ipa": "/ˈʃeltər/",
+"example": "The shelter provides food and a bed for families in need.",
+"form": "shelter",
+"example_ja": "その避難所は困窮した家族に食事と寝床を提供する。",
+"level": 2,
+"derived": [
+"shelter 動 〜をかくまう"
+],
+"dj": [
+"工場",
+"役所",
+"店"
+],
+"de": [
+"shelf",
+"shalter",
+"sheltie"
+]
+},
+{
+"word": "charity",
+"pos": "名",
+"meaning": "慈善、慈善団体",
+"ipa": "/ˈtʃærəti/",
+"example": "The concert raised money for charity.",
+"form": "charity",
+"example_ja": "そのコンサートは慈善のための資金を集めた。",
+"level": 2,
+"derived": [
+"charitable 形 慈悲深い"
+],
+"dj": [
+"喜劇",
+"特権",
+"投資"
+],
+"de": [
+"clarity",
+"charm",
+"chastity"
+]
+},
+{
+"word": "donate",
+"pos": "動",
+"meaning": "〜を寄付する",
+"ipa": "/ˈdoʊneɪt/",
+"example": "Many students donated their old books to the library.",
+"form": "donated",
+"example_ja": "多くの生徒が古い本を図書館に寄付した。",
+"level": 2,
+"derived": [
+"donation 名 寄付",
+"donor 名 寄付者"
+],
+"dj": [
+"〜を貸す",
+"〜を売る",
+"〜を借りる"
+],
+"de": [
+"dominate",
+"denote",
+"donkey"
+]
+},
+{
+"word": "donation",
+"pos": "名",
+"meaning": "寄付（金）",
+"ipa": "/doʊˈneɪʃn/",
+"example": "The hospital relies on donations from local residents.",
+"form": "donations",
+"example_ja": "その病院は地元住民からの寄付に頼っている。",
+"level": 2,
+"derived": [
+"donate 動 寄付する"
+],
+"dj": [
+"寄贈本",
+"請求書",
+"報酬"
+],
+"de": [
+"domination",
+"duration",
+"dilation"
+]
+},
+{
+"word": "philanthropy",
+"pos": "名",
+"meaning": "慈善事業、博愛",
+"ipa": "/fɪˈlænθrəpi/",
+"example": "The businessman is well known for his philanthropy.",
+"form": "philanthropy",
+"example_ja": "その実業家は慈善事業でよく知られている。",
+"level": 3,
+"derived": [
+"philanthropist 名 慈善家"
+],
+"dj": [
+"人類学",
+"哲学",
+"経済学"
+],
+"de": [
+"anthropology",
+"philosophy",
+"philately"
+]
+},
+{
+"word": "allowance",
+"pos": "名",
+"meaning": "手当、小遣い、許容",
+"ipa": "/əˈlaʊəns/",
+"example": "She gets a monthly allowance from her parents.",
+"form": "allowance",
+"example_ja": "彼女は両親から毎月小遣いをもらっている。",
+"level": 2,
+"derived": [
+"allow 動 許す"
+],
+"dj": [
+"税金",
+"借金",
+"罰金"
+],
+"de": [
+"alliance",
+"allegiance",
+"assurance"
+]
+},
+{
+"word": "destitute",
+"pos": "形",
+"meaning": "極貧の、困窮した",
+"ipa": "/ˈdestɪtuːt/",
+"example": "The war left thousands of families destitute.",
+"form": "destitute",
+"example_ja": "戦争によって何千もの家族が極貧状態になった。",
+"level": 3,
+"derived": [
+"destitution 名 極貧"
+],
+"dj": [
+"堕落した",
+"無実の",
+"孤独な"
+],
+"de": [
+"constitute",
+"substitute",
+"institute"
+]
+},
+{
+"word": "needy",
+"pos": "形",
+"meaning": "貧しい、困窮している",
+"ipa": "/ˈniːdi/",
+"example": "The program provides free meals to needy students.",
+"form": "needy",
+"example_ja": "そのプログラムは困窮した生徒に無料の食事を提供する。",
+"level": 3,
+"derived": [],
+"dj": [
+"怠惰な",
+"偏食の",
+"貪欲な"
+],
+"de": [
+"greedy",
+"speedy",
+"needle"
+]
+},
+{
+"word": "impoverished",
+"pos": "形",
+"meaning": "貧困化した、貧しい",
+"ipa": "/ɪmˈpɑːvərɪʃt/",
+"example": "Aid workers visited the impoverished villages in the north.",
+"form": "impoverished",
+"example_ja": "援助職員は北部の貧しい村々を訪れた。",
+"level": 3,
+"derived": [
+"impoverish 動 〜を貧しくする"
+],
+"dj": [
+"繁栄した",
+"人口の多い",
+"孤立した"
+],
+"de": [
+"improvised",
+"distinguished",
+"established"
+]
+},
+{
+"word": "underprivileged",
+"pos": "形",
+"meaning": "恵まれない",
+"ipa": "/ˌʌndərˈprɪvəlɪdʒd/",
+"example": "The group offers free lessons to underprivileged children.",
+"form": "underprivileged",
+"example_ja": "そのグループは恵まれない子どもたちに無料の授業を行っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"早熟な",
+"才能ある",
+"年少の"
+],
+"de": [
+"underestimated",
+"overprivileged",
+"undeveloped"
+]
+},
+{
+"word": "entitlement",
+"pos": "名",
+"meaning": "受給資格、権利",
+"ipa": "/ɪnˈtaɪtlmənt/",
+"example": "Workers have an entitlement to paid holidays.",
+"form": "entitlement",
+"example_ja": "労働者には有給休暇を取る権利がある。",
+"level": 3,
+"derived": [
+"entitle 動 資格を与える"
+],
+"dj": [
+"義務",
+"禁止",
+"免除"
+],
+"de": [
+"entertainment",
+"enrollment",
+"engagement"
+]
+},
+{
+"word": "eligible",
+"pos": "形",
+"meaning": "資格のある",
+"ipa": "/ˈelɪdʒəbl/",
+"example": "Only citizens over eighteen are eligible to vote.",
+"form": "eligible",
+"example_ja": "18歳を超える市民だけが投票する資格がある。",
+"level": 3,
+"derived": [
+"eligibility 名 資格"
+],
+"dj": [
+"義務づけられた",
+"禁じられた",
+"得意な"
+],
+"de": [
+"legible",
+"illegal",
+"elegant"
+]
+},
+{
+"word": "feminism",
+"pos": "名",
+"meaning": "フェミニズム、男女同権主義",
+"ipa": "/ˈfemɪnɪzəm/",
+"example": "Feminism has changed how society views working women.",
+"form": "Feminism",
+"example_ja": "フェミニズムは社会が働く女性を見る目を変えてきた。",
+"level": 3,
+"derived": [
+"feminist 名 フェミニスト"
+],
+"dj": [
+"民主主義",
+"人道主義",
+"個人主義"
+],
+"de": [
+"feminine",
+"feudalism",
+"federalism"
+]
+},
+{
+"word": "feminist",
+"pos": "名",
+"meaning": "フェミニスト、男女同権論者",
+"ipa": "/ˈfemɪnɪst/",
+"example": "The author was a feminist who fought for women's voting rights.",
+"form": "feminist",
+"example_ja": "その作家は女性の参政権のために闘ったフェミニストだった。",
+"level": 3,
+"derived": [
+"feminism 名 フェミニズム"
+],
+"dj": [
+"自由主義者",
+"改革者",
+"平和主義者"
+],
+"de": [
+"feminine",
+"federalist",
+"finalist"
+]
+},
+{
+"word": "sexism",
+"pos": "名",
+"meaning": "性差別",
+"ipa": "/ˈseksɪzəm/",
+"example": "Sexism still exists in many workplaces.",
+"form": "Sexism",
+"example_ja": "多くの職場では今も性差別が存在する。",
+"level": 3,
+"derived": [
+"sexist 形 性差別の"
+],
+"dj": [
+"人種差別",
+"年齢差別",
+"宗教差別"
+],
+"de": [
+"sexton",
+"racism",
+"sensism"
+]
+},
+{
+"word": "masculine",
+"pos": "形",
+"meaning": "男性の、男らしい",
+"ipa": "/ˈmæskjəlɪn/",
+"example": "He disliked the idea that crying is not masculine.",
+"form": "masculine",
+"example_ja": "彼は泣くのは男らしくないという考えを好まなかった。",
+"level": 3,
+"derived": [
+"masculinity 名 男らしさ"
+],
+"dj": [
+"女性の",
+"中性の",
+"幼稚な"
+],
+"de": [
+"mascular",
+"feminine",
+"muscular"
+]
+},
+{
+"word": "feminine",
+"pos": "形",
+"meaning": "女性の、女らしい",
+"ipa": "/ˈfemənɪn/",
+"example": "Pink is often seen as a feminine color in Japan.",
+"form": "feminine",
+"example_ja": "日本ではピンクはしばしば女性的な色と見なされる。",
+"level": 3,
+"derived": [
+"femininity 名 女らしさ"
+],
+"dj": [
+"男性の",
+"中性の",
+"若々しい"
+],
+"de": [
+"feminist",
+"masculine",
+"famine"
+]
+},
+{
+"word": "masculinity",
+"pos": "名",
+"meaning": "男らしさ",
+"ipa": "/ˌmæskjuˈlɪnəti/",
+"example": "Some boys feel pressure to prove their masculinity.",
+"form": "masculinity",
+"example_ja": "男の子の中には男らしさを証明しなければというプレッシャーを感じる者もいる。",
+"level": 3,
+"derived": [
+"masculine 形 男性の"
+],
+"dj": [
+"女らしさ",
+"筋力",
+"若さ"
+],
+"de": [
+"femininity",
+"muscularity",
+"maturity"
+]
+},
+{
+"word": "orientation",
+"pos": "名",
+"meaning": "志向、方向づけ、オリエンテーション",
+"ipa": "/ˌɔːriənˈteɪʃn/",
+"example": "Discrimination based on sexual orientation is illegal in many countries.",
+"form": "orientation",
+"example_ja": "性的指向に基づく差別は多くの国で違法だ。",
+"level": 3,
+"derived": [
+"orient 動 向ける"
+],
+"dj": [
+"東洋",
+"観察",
+"組織"
+],
+"de": [
+"origination",
+"operation",
+"organization"
+]
+},
+{
+"word": "harassment",
+"pos": "名",
+"meaning": "嫌がらせ、ハラスメント",
+"ipa": "/həˈræsmənt/",
+"example": "The company has strict rules against workplace harassment.",
+"form": "harassment",
+"example_ja": "その会社には職場でのハラスメントに対する厳しい規則がある。",
+"level": 3,
+"derived": [
+"harass 動 悩ませる"
+],
+"dj": [
+"収穫",
+"競争",
+"援助"
+],
+"de": [
+"embarrassment",
+"arrangement",
+"harassing"
+]
+},
+{
+"word": "abuse",
+"pos": "名",
+"meaning": "虐待、乱用",
+"ipa": "/əˈbjuːs/",
+"example": "The teacher reported a case of child abuse to the police.",
+"form": "abuse",
+"example_ja": "教師は児童虐待の事例を警察に報告した。",
+"level": 3,
+"derived": [
+"abuse 動 虐待する",
+"abusive 形 虐待的な"
+],
+"dj": [
+"利用",
+"慈悲",
+"教育"
+],
+"de": [
+"amuse",
+"accuse",
+"abduct"
+]
+},
+{
+"word": "assault",
+"pos": "名",
+"meaning": "暴行、襲撃",
+"ipa": "/əˈsɔːlt/",
+"example": "He was arrested for assault after the fight.",
+"form": "assault",
+"example_ja": "彼はけんかの後で暴行罪で逮捕された。",
+"level": 3,
+"derived": [
+"assault 動 襲う"
+],
+"dj": [
+"窃盗",
+"詐欺",
+"放火"
+],
+"de": [
+"assemble",
+"asset",
+"insult"
+]
+},
+{
+"word": "violation",
+"pos": "名",
+"meaning": "違反、侵害",
+"ipa": "/ˌvaɪəˈleɪʃn/",
+"example": "Torture is a serious violation of human rights.",
+"form": "violation",
+"example_ja": "拷問は人権の重大な侵害である。",
+"level": 3,
+"derived": [
+"violate 動 違反する"
+],
+"dj": [
+"保護",
+"承認",
+"改正"
+],
+"de": [
+"variation",
+"violence",
+"vibration"
+]
+},
+{
+"word": "exploitation",
+"pos": "名",
+"meaning": "搾取、開発",
+"ipa": "/ˌeksplɔɪˈteɪʃn/",
+"example": "Child labor is a form of exploitation.",
+"form": "exploitation",
+"example_ja": "児童労働は搾取の一形態である。",
+"level": 3,
+"derived": [
+"exploit 動 搾取する"
+],
+"dj": [
+"探検",
+"輸出",
+"展示"
+],
+"de": [
+"exploration",
+"explanation",
+"explosion"
+]
+},
+{
+"word": "trafficking",
+"pos": "名",
+"meaning": "不正取引、人身売買",
+"ipa": "/ˈtræfɪkɪŋ/",
+"example": "The government is working to stop human trafficking.",
+"form": "trafficking",
+"example_ja": "政府は人身売買をなくすために取り組んでいる。",
+"level": 3,
+"derived": [
+"traffic 動 不正取引をする"
+],
+"dj": [
+"渋滞",
+"運送",
+"観光"
+],
+"de": [
+"trafficker",
+"traveling",
+"trading"
+]
+},
+{
+"word": "dignity",
+"pos": "名",
+"meaning": "尊厳、品位",
+"ipa": "/ˈdɪɡnəti/",
+"example": "Every person deserves to be treated with dignity.",
+"form": "dignity",
+"example_ja": "すべての人は尊厳をもって扱われるに値する。",
+"level": 3,
+"derived": [
+"dignify 動 威厳を与える"
+],
+"dj": [
+"勤勉",
+"傲慢",
+"忠誠"
+],
+"de": [
+"identity",
+"density",
+"digit"
+]
+},
+{
+"word": "humanitarian",
+"pos": "形",
+"meaning": "人道的な、人道主義の",
+"ipa": "/hjuːˌmænɪˈteriən/",
+"example": "The country sent humanitarian aid to the flooded region.",
+"form": "humanitarian",
+"example_ja": "その国は洪水に見舞われた地域に人道支援を送った。",
+"level": 3,
+"derived": [
+"humanity 名 人類、人間性"
+],
+"dj": [
+"軍事的な",
+"商業的な",
+"宗教的な"
+],
+"de": [
+"humanistic",
+"authoritarian",
+"vegetarian"
+]
+},
+{
+"word": "humane",
+"pos": "形",
+"meaning": "人情のある、慈悲深い",
+"ipa": "/hjuːˈmeɪn/",
+"example": "Many people want more humane treatment of animals.",
+"form": "humane",
+"example_ja": "多くの人が動物へのより人道的な扱いを望んでいる。",
+"level": 3,
+"derived": [
+"inhumane 形 非人道的な"
+],
+"dj": [
+"人間の",
+"冷酷な",
+"自然な"
+],
+"de": [
+"human",
+"humble",
+"humid"
+]
+},
+{
+"word": "compassion",
+"pos": "名",
+"meaning": "思いやり、同情",
+"ipa": "/kəmˈpæʃn/",
+"example": "The nurse treated every patient with compassion.",
+"form": "compassion",
+"example_ja": "その看護師はすべての患者を思いやりをもって扱った。",
+"level": 3,
+"derived": [
+"compassionate 形 思いやりのある"
+],
+"dj": [
+"競争",
+"情熱",
+"好奇心"
+],
+"de": [
+"compression",
+"companion",
+"competition"
+]
+},
+{
+"word": "sympathy",
+"pos": "名",
+"meaning": "同情、共感",
+"ipa": "/ˈsɪmpəθi/",
+"example": "We expressed our sympathy to the family of the victim.",
+"form": "sympathy",
+"example_ja": "私たちは被害者の家族に同情の意を表した。",
+"level": 3,
+"derived": [
+"sympathize 動 同情する"
+],
+"dj": [
+"反感",
+"無関心",
+"嫉妬"
+],
+"de": [
+"symphony",
+"symmetry",
+"synthesis"
+]
+},
+{
+"word": "tolerance",
+"pos": "名",
+"meaning": "寛容、耐性",
+"ipa": "/ˈtɑːlərəns/",
+"example": "Education can promote tolerance between different cultures.",
+"form": "tolerance",
+"example_ja": "教育は異なる文化間の寛容を促進しうる。",
+"level": 3,
+"derived": [
+"intolerance 名 不寛容"
+],
+"dj": [
+"偏見",
+"忍耐力不足",
+"競争"
+],
+"de": [
+"tolerant",
+"tolerate",
+"tolerable"
+]
+},
+{
+"word": "bigotry",
+"pos": "名",
+"meaning": "偏狭、頑迷な偏見",
+"ipa": "/ˈbɪɡətri/",
+"example": "The speech was full of racial bigotry.",
+"form": "bigotry",
+"example_ja": "その演説は人種的な偏見に満ちていた。",
+"level": 3,
+"derived": [
+"bigot 名 頑固者"
+],
+"dj": [
+"寛大",
+"謙虚",
+"勇気"
+],
+"de": [
+"bigamy",
+"bigness",
+"burglary"
+]
+},
+{
+"word": "racism",
+"pos": "名",
+"meaning": "人種差別",
+"ipa": "/ˈreɪsɪzəm/",
+"example": "Many athletes have spoken out against racism in sports.",
+"form": "racism",
+"example_ja": "多くの選手がスポーツにおける人種差別に反対の声を上げてきた。",
+"level": 3,
+"derived": [
+"racist 名 人種差別主義者"
+],
+"dj": [
+"性差別",
+"愛国心",
+"民族自決"
+],
+"de": [
+"racing",
+"realism",
+"raising"
+]
+},
+{
+"word": "segregation",
+"pos": "名",
+"meaning": "分離、隔離",
+"ipa": "/ˌseɡrɪˈɡeɪʃn/",
+"example": "Racial segregation in schools was ended in the 1950s.",
+"form": "segregation",
+"example_ja": "学校における人種隔離は1950年代に廃止された。",
+"level": 3,
+"derived": [
+"segregate 動 分離する"
+],
+"dj": [
+"統合",
+"集会",
+"選択"
+],
+"de": [
+"integration",
+"aggregation",
+"segmentation"
+]
+},
+{
+"word": "suffrage",
+"pos": "名",
+"meaning": "参政権、選挙権",
+"ipa": "/ˈsʌfrɪdʒ/",
+"example": "Women won suffrage in Japan in 1945.",
+"form": "suffrage",
+"example_ja": "日本の女性は1945年に参政権を獲得した。",
+"level": 3,
+"derived": [],
+"dj": [
+"被選挙権",
+"納税義務",
+"兵役"
+],
+"de": [
+"suffering",
+"sufficient",
+"surface"
+]
+},
+{
+"word": "petition",
+"pos": "名",
+"meaning": "請願（書）、嘆願",
+"ipa": "/pəˈtɪʃn/",
+"example": "Residents signed a petition against the new highway.",
+"form": "petition",
+"example_ja": "住民は新しい高速道路に反対する請願書に署名した。",
+"level": 3,
+"derived": [
+"petition 動 請願する"
+],
+"dj": [
+"判決",
+"条約",
+"法案"
+],
+"de": [
+"partition",
+"position",
+"repetition"
+]
+},
+{
+"word": "equity",
+"pos": "名",
+"meaning": "公平、公正",
+"ipa": "/ˈekwəti/",
+"example": "The new policy aims to promote equity in education.",
+"form": "equity",
+"example_ja": "新しい政策は教育における公平を促進することを目指している。",
+"level": 3,
+"derived": [
+"equitable 形 公平な"
+],
+"dj": [
+"同一",
+"効率",
+"等級"
+],
+"de": [
+"equality",
+"equation",
+"entity"
+]
+},
+{
+"word": "asylum",
+"pos": "名",
+"meaning": "亡命、保護、収容施設",
+"ipa": "/əˈsaɪləm/",
+"example": "The writer applied for asylum in a neighboring country.",
+"form": "asylum",
+"example_ja": "その作家は隣国に亡命を申請した。",
+"level": 3,
+"derived": [],
+"dj": [
+"旅行",
+"留学",
+"就労"
+],
+"de": [
+"asthma",
+"assume",
+"as well"
+]
+},
+{
+"word": "persecute",
+"pos": "動",
+"meaning": "〜を迫害する",
+"ipa": "/ˈpɜːrsɪkjuːt/",
+"example": "Many people were persecuted for their religious beliefs.",
+"form": "persecuted",
+"example_ja": "多くの人々が宗教的信念のために迫害された。",
+"level": 3,
+"derived": [
+"persecution 名 迫害"
+],
+"dj": [
+"〜を追跡する",
+"〜を弁護する",
+"〜を訴える"
+],
+"de": [
+"prosecute",
+"execute",
+"pursue"
+]
+},
+{
+"word": "persecution",
+"pos": "名",
+"meaning": "迫害",
+"ipa": "/ˌpɜːrsɪˈkjuːʃn/",
+"example": "They fled their country to escape political persecution.",
+"form": "persecution",
+"example_ja": "彼らは政治的迫害を逃れるために国を離れた。",
+"level": 3,
+"derived": [
+"persecute 動 迫害する"
+],
+"dj": [
+"起訴",
+"処刑",
+"追跡"
+],
+"de": [
+"prosecution",
+"execution",
+"perception"
+]
+},
+{
+"word": "detain",
+"pos": "動",
+"meaning": "〜を拘留する、引き止める",
+"ipa": "/dɪˈteɪn/",
+"example": "The police detained the man for questioning.",
+"form": "detained",
+"example_ja": "警察は取り調べのためにその男を拘留した。",
+"level": 3,
+"derived": [
+"detention 名 拘留"
+],
+"dj": [
+"〜を釈放する",
+"〜を逮捕する",
+"〜を告発する"
+],
+"de": [
+"retain",
+"obtain",
+"contain"
+]
+},
+{
+"word": "torture",
+"pos": "名",
+"meaning": "拷問、苦痛",
+"ipa": "/ˈtɔːrtʃər/",
+"example": "The treaty bans the use of torture.",
+"form": "torture",
+"example_ja": "その条約は拷問の使用を禁止している。",
+"level": 3,
+"derived": [
+"torture 動 拷問にかける"
+],
+"dj": [
+"処刑",
+"尋問",
+"裁判"
+],
+"de": [
+"torment",
+"texture",
+"fracture"
+]
+},
+{
+"word": "humiliate",
+"pos": "動",
+"meaning": "〜に恥をかかせる",
+"ipa": "/hjuːˈmɪlieɪt/",
+"example": "The boss humiliated him in front of his colleagues.",
+"form": "humiliated",
+"example_ja": "上司は同僚の前で彼に恥をかかせた。",
+"level": 3,
+"derived": [
+"humiliation 名 屈辱"
+],
+"dj": [
+"〜を励ます",
+"〜を昇進させる",
+"〜を褒める"
+],
+"de": [
+"humidify",
+"humble",
+"illuminate"
+]
+},
+{
+"word": "degrade",
+"pos": "動",
+"meaning": "〜の品位を落とす、劣化させる",
+"ipa": "/dɪˈɡreɪd/",
+"example": "Such jokes degrade women and should not be allowed.",
+"form": "degrade",
+"example_ja": "そのような冗談は女性の品位を落とすので許されるべきではない。",
+"level": 3,
+"derived": [
+"degrading 形 品位を傷つける"
+],
+"dj": [
+"〜を評価する",
+"〜を昇格させる",
+"〜を改良する"
+],
+"de": [
+"upgrade",
+"degree",
+"decorate"
+]
+},
+{
+"word": "taboo",
+"pos": "名",
+"meaning": "タブー、禁忌",
+"ipa": "/tæˈbuː/",
+"example": "In some cultures, talking about death is a taboo.",
+"form": "taboo",
+"example_ja": "文化によっては死について話すことはタブーだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"儀式",
+"慣習",
+"伝説"
+],
+"de": [
+"tattoo",
+"tycoon",
+"tabloid"
+]
+},
+{
+"word": "mourn",
+"pos": "動",
+"meaning": "〜を悼む、嘆き悲しむ",
+"ipa": "/mɔːrn/",
+"example": "The whole town mourned the death of the old teacher.",
+"form": "mourned",
+"example_ja": "町全体がその老教師の死を悼んだ。",
+"level": 3,
+"derived": [
+"mourning 名 喪"
+],
+"dj": [
+"〜を祝う",
+"〜を忘れる",
+"〜を恨む"
+],
+"de": [
+"morn",
+"mourner",
+"moan"
+]
+},
+{
+"word": "funeral",
+"pos": "名",
+"meaning": "葬式",
+"ipa": "/ˈfjuːnərəl/",
+"example": "Hundreds of people attended the funeral.",
+"form": "funeral",
+"example_ja": "何百人もの人が葬式に参列した。",
+"level": 2,
+"derived": [],
+"dj": [
+"結婚式",
+"記念日",
+"卒業式"
+],
+"de": [
+"festival",
+"general",
+"funnel"
+]
+},
+{
+"word": "inheritance",
+"pos": "名",
+"meaning": "相続（財産）、遺産",
+"ipa": "/ɪnˈherɪtəns/",
+"example": "She used her inheritance to start a small business.",
+"form": "inheritance",
+"example_ja": "彼女は相続した財産で小さな事業を始めた。",
+"level": 3,
+"derived": [
+"inherit 動 相続する"
+],
+"dj": [
+"投資",
+"貯蓄",
+"収入"
+],
+"de": [
+"inhabitance",
+"inheritor",
+"interference"
+]
+},
+{
+"word": "heir",
+"pos": "名",
+"meaning": "相続人、後継者",
+"ipa": "/er/",
+"example": "The king had no heir to take the throne.",
+"form": "heir",
+"example_ja": "王には王位を継ぐ後継者がいなかった。",
+"level": 3,
+"derived": [
+"heiress 名 女性の相続人"
+],
+"dj": [
+"執事",
+"大臣",
+"友人"
+],
+"de": [
+"hair",
+"hear",
+"air"
+]
+},
+{
+"word": "lineage",
+"pos": "名",
+"meaning": "血統、家系",
+"ipa": "/ˈlɪniɪdʒ/",
+"example": "The family traces its lineage back to the twelfth century.",
+"form": "lineage",
+"example_ja": "その一族は12世紀まで家系をさかのぼる。",
+"level": 3,
+"derived": [],
+"dj": [
+"旅程",
+"地図",
+"伝記"
+],
+"de": [
+"linkage",
+"language",
+"luggage"
+]
+},
+{
+"word": "clan",
+"pos": "名",
+"meaning": "一族、氏族",
+"ipa": "/klæn/",
+"example": "The clan gathers every year to honor its ancestors.",
+"form": "clan",
+"example_ja": "一族は毎年集まって先祖をしのぶ。",
+"level": 3,
+"derived": [],
+"dj": [
+"政党",
+"軍隊",
+"学級"
+],
+"de": [
+"clam",
+"clap",
+"plan"
+]
+},
+{
+"word": "household",
+"pos": "名",
+"meaning": "世帯、家族",
+"ipa": "/ˈhaʊshoʊld/",
+"example": "The average household spends more on food than before.",
+"form": "household",
+"example_ja": "平均的な世帯は以前より食費に多く支出している。",
+"level": 2,
+"derived": [],
+"dj": [
+"住宅",
+"家賃",
+"家具"
+],
+"de": [
+"housing",
+"threshold",
+"housekeeper"
+]
+},
+{
+"word": "housework",
+"pos": "名",
+"meaning": "家事",
+"ipa": "/ˈhaʊswɜːrk/",
+"example": "Men should share the housework equally with women.",
+"form": "housework",
+"example_ja": "男性は女性と平等に家事を分担すべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"宿題",
+"大工仕事",
+"畑仕事"
+],
+"de": [
+"homework",
+"handwork",
+"framework"
+]
+},
+{
+"word": "chore",
+"pos": "名",
+"meaning": "雑用、家事",
+"ipa": "/tʃɔːr/",
+"example": "Washing the dishes is his daily chore.",
+"form": "chore",
+"example_ja": "皿洗いは彼の毎日の雑用だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"趣味",
+"特技",
+"楽しみ"
+],
+"de": [
+"chorus",
+"chose",
+"shore"
+]
+},
+{
+"word": "childcare",
+"pos": "名",
+"meaning": "育児、保育",
+"ipa": "/ˈtʃaɪldker/",
+"example": "Affordable childcare helps parents return to work.",
+"form": "childcare",
+"example_ja": "手頃な保育は親が職場に復帰するのを助ける。",
+"level": 3,
+"derived": [],
+"dj": [
+"児童虐待",
+"幼児教育",
+"出産費用"
+],
+"de": [
+"childhood",
+"healthcare",
+"daycare"
+]
+},
+{
+"word": "maternity",
+"pos": "名",
+"meaning": "妊娠、母性",
+"ipa": "/məˈtɜːrnəti/",
+"example": "She took maternity leave for six months.",
+"form": "maternity",
+"example_ja": "彼女は6か月間の産休を取った。",
+"level": 3,
+"derived": [
+"maternal 形 母の"
+],
+"dj": [
+"病気",
+"育児",
+"介護"
+],
+"de": [
+"paternity",
+"maturity",
+"eternity"
+]
+},
+{
+"word": "parenthood",
+"pos": "名",
+"meaning": "親であること",
+"ipa": "/ˈperənthʊd/",
+"example": "Parenthood changed his view of life completely.",
+"form": "Parenthood",
+"example_ja": "親になったことで彼の人生観は完全に変わった。",
+"level": 3,
+"derived": [
+"parent 名 親"
+],
+"dj": [
+"子ども時代",
+"結婚生活",
+"独身生活"
+],
+"de": [
+"parentage",
+"neighborhood",
+"childhood"
+]
+},
+{
+"word": "toddler",
+"pos": "名",
+"meaning": "よちよち歩きの幼児",
+"ipa": "/ˈtɑːdlər/",
+"example": "The toddler took his first steps across the room.",
+"form": "toddler",
+"example_ja": "その幼児は部屋を横切って初めての歩みを踏み出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"新生児",
+"小学生",
+"十代の若者"
+],
+"de": [
+"toddy",
+"tackler",
+"tattler"
+]
+},
+{
+"word": "infant",
+"pos": "名",
+"meaning": "乳児、幼児",
+"ipa": "/ˈɪnfənt/",
+"example": "Infants need a lot of sleep to grow.",
+"form": "Infants",
+"example_ja": "乳児は成長のためにたくさんの睡眠が必要だ。",
+"level": 2,
+"derived": [
+"infancy 名 幼児期"
+],
+"dj": [
+"老人",
+"親",
+"若者"
+],
+"de": [
+"infer",
+"infect",
+"inform"
+]
+},
+{
+"word": "minor",
+"pos": "名",
+"meaning": "未成年者",
+"ipa": "/ˈmaɪnər/",
+"example": "Minors cannot buy alcohol in this country.",
+"form": "Minors",
+"example_ja": "この国では未成年者は酒を買うことができない。",
+"level": 3,
+"derived": [
+"minority 名 少数派"
+],
+"dj": [
+"成人",
+"学長",
+"専門家"
+],
+"de": [
+"miner",
+"manor",
+"mirror"
+]
+},
+{
+"word": "juvenile",
+"pos": "形",
+"meaning": "少年少女の、未成年の",
+"ipa": "/ˈdʒuːvənaɪl/",
+"example": "The number of juvenile crimes has fallen in recent years.",
+"form": "juvenile",
+"example_ja": "少年犯罪の件数は近年減少している。",
+"level": 3,
+"derived": [],
+"dj": [
+"老齢の",
+"女性の",
+"国際的な"
+],
+"de": [
+"juvenal",
+"jovial",
+"journal"
+]
+},
+{
+"word": "delinquent",
+"pos": "形",
+"meaning": "非行の、怠慢な",
+"ipa": "/dɪˈlɪŋkwənt/",
+"example": "The program helps delinquent teenagers return to school.",
+"form": "delinquent",
+"example_ja": "そのプログラムは非行少年が学校に戻るのを助ける。",
+"level": 3,
+"derived": [
+"delinquency 名 非行"
+],
+"dj": [
+"優秀な",
+"病弱な",
+"内気な"
+],
+"de": [
+"eloquent",
+"frequent",
+"relevant"
+]
+},
+{
+"word": "bully",
+"pos": "動",
+"meaning": "〜をいじめる、脅す",
+"ipa": "/ˈbʊli/",
+"example": "Some students bully classmates who look different.",
+"form": "bully",
+"example_ja": "違って見えるクラスメートをいじめる生徒もいる。",
+"level": 2,
+"derived": [
+"bullying 名 いじめ"
+],
+"dj": [
+"〜をほめる",
+"〜を助ける",
+"〜を無視する"
+],
+"de": [
+"bury",
+"bulk",
+"bullet"
+]
+},
+{
+"word": "affection",
+"pos": "名",
+"meaning": "愛情",
+"ipa": "/əˈfekʃn/",
+"example": "The old man showed great affection for his grandchildren.",
+"form": "affection",
+"example_ja": "その老人は孫たちに深い愛情を示した。",
+"level": 3,
+"derived": [
+"affectionate 形 愛情深い"
+],
+"dj": [
+"影響",
+"注意",
+"尊敬"
+],
+"de": [
+"infection",
+"affectation",
+"attraction"
+]
+},
+{
+"word": "intimate",
+"pos": "形",
+"meaning": "親密な、内輪の",
+"ipa": "/ˈɪntɪmət/",
+"example": "They have been intimate friends since childhood.",
+"form": "intimate",
+"example_ja": "彼らは子どもの頃からの親しい友人だ。",
+"level": 3,
+"derived": [
+"intimacy 名 親密さ"
+],
+"dj": [
+"敵対的な",
+"形式的な",
+"一時的な"
+],
+"de": [
+"ultimate",
+"estimate",
+"intimidate"
+]
+},
+{
+"word": "companion",
+"pos": "名",
+"meaning": "仲間、連れ",
+"ipa": "/kəmˈpænjən/",
+"example": "The dog was her faithful companion for many years.",
+"form": "companion",
+"example_ja": "その犬は長年彼女の忠実な仲間だった。",
+"level": 3,
+"derived": [
+"companionship 名 交友"
+],
+"dj": [
+"競争相手",
+"支配者",
+"観客"
+],
+"de": [
+"company",
+"champion",
+"compassion"
+]
+},
+{
+"word": "bond",
+"pos": "名",
+"meaning": "きずな、結びつき、債券",
+"ipa": "/bɑːnd/",
+"example": "A strong bond develops between mothers and their babies.",
+"form": "bond",
+"example_ja": "母親と赤ちゃんの間には強いきずなが生まれる。",
+"level": 3,
+"derived": [
+"bond 動 結びつく"
+],
+"dj": [
+"対立",
+"距離",
+"違い"
+],
+"de": [
+"bound",
+"bend",
+"band"
+]
+},
+{
+"word": "reconcile",
+"pos": "動",
+"meaning": "〜を和解させる、調和させる",
+"ipa": "/ˈrekənsaɪl/",
+"example": "After years apart, the two brothers finally reconciled.",
+"form": "reconciled",
+"example_ja": "何年も離れていた後、二人の兄弟はついに和解した。",
+"level": 3,
+"derived": [
+"reconciliation 名 和解"
+],
+"dj": [
+"〜を分断する",
+"〜を再編する",
+"〜を後悔する"
+],
+"de": [
+"reconsider",
+"recognize",
+"recycle"
+]
+},
+{
+"word": "rift",
+"pos": "名",
+"meaning": "不和、亀裂",
+"ipa": "/rɪft/",
+"example": "The argument over money created a rift in the family.",
+"form": "rift",
+"example_ja": "お金をめぐる口論が家族の間に亀裂を生んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"協力",
+"合意",
+"結婚"
+],
+"de": [
+"gift",
+"drift",
+"rifle"
+]
+},
+{
+"word": "quarrel",
+"pos": "名",
+"meaning": "口論、けんか",
+"ipa": "/ˈkwɔːrəl/",
+"example": "The couple had a quarrel about money last night.",
+"form": "quarrel",
+"example_ja": "そのカップルは昨夜お金のことで口論した。",
+"level": 2,
+"derived": [
+"quarrel 動 口論する"
+],
+"dj": [
+"約束",
+"告白",
+"相談"
+],
+"de": [
+"quarry",
+"square",
+"quartet"
+]
+},
+{
+"word": "grief",
+"pos": "名",
+"meaning": "深い悲しみ",
+"ipa": "/ɡriːf/",
+"example": "She was overcome with grief when her husband died.",
+"form": "grief",
+"example_ja": "夫が亡くなったとき彼女は深い悲しみに打ちのめされた。",
+"level": 3,
+"derived": [
+"grieve 動 悲しむ"
+],
+"dj": [
+"怒り",
+"喜び",
+"恐怖"
+],
+"de": [
+"brief",
+"grease",
+"greed"
+]
+},
+{
+"word": "advocacy",
+"pos": "名",
+"meaning": "擁護、支持活動",
+"ipa": "/ˈædvəkəsi/",
+"example": "Her advocacy for refugees earned her an international award.",
+"form": "advocacy",
+"example_ja": "難民を擁護する活動によって彼女は国際的な賞を受けた。",
+"level": 3,
+"derived": [
+"advocate 動 唱道する"
+],
+"dj": [
+"反対",
+"弁護士",
+"広告"
+],
+"de": [
+"adequacy",
+"accuracy",
+"autocracy"
+]
+},
+{
+"word": "empower",
+"pos": "動",
+"meaning": "〜に力を与える、権限を与える",
+"ipa": "/ɪmˈpaʊər/",
+"example": "Education can empower women to make their own choices.",
+"form": "empower",
+"example_ja": "教育は女性が自分で選択する力を与えうる。",
+"level": 3,
+"derived": [
+"empowerment 名 権限付与"
+],
+"dj": [
+"〜を支配する",
+"〜を制限する",
+"〜を従わせる"
+],
+"de": [
+"empire",
+"employ",
+"enforce"
+]
+},
+{
+"word": "livelihood",
+"pos": "名",
+"meaning": "生計、暮らし",
+"ipa": "/ˈlaɪvlihʊd/",
+"example": "Fishing is the main livelihood of the island's residents.",
+"form": "livelihood",
+"example_ja": "漁業は島の住民の主な生計手段だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"娯楽",
+"寿命",
+"生活環境"
+],
+"de": [
+"likelihood",
+"livestock",
+"lifelong"
+]
+},
+{
+"word": "beneficiary",
+"pos": "名",
+"meaning": "受益者、受取人",
+"ipa": "/ˌbenɪˈfɪʃieri/",
+"example": "Low-income families were the main beneficiaries of the program.",
+"form": "beneficiaries",
+"example_ja": "低所得世帯がそのプログラムの主な受益者だった。",
+"level": 3,
+"derived": [
+"benefit 名 利益"
+],
+"dj": [
+"寄付者",
+"被害者",
+"提案者"
+],
+"de": [
+"benefactor",
+"beneficial",
+"financier"
+]
+},
+{
+"word": "fertility",
+"pos": "名",
+"meaning": "出生力、肥沃",
+"ipa": "/fərˈtɪləti/",
+"example": "Japan's fertility rate has fallen below two for decades.",
+"form": "fertility",
+"example_ja": "日本の出生率は数十年にわたり2を下回っている。",
+"level": 3,
+"derived": [
+"fertile 形 肥沃な"
+],
+"dj": [
+"死亡率",
+"人口密度",
+"失業率"
+],
+"de": [
+"futility",
+"facility",
+"hostility"
+]
+},
+{
+"word": "abortion",
+"pos": "名",
+"meaning": "妊娠中絶",
+"ipa": "/əˈbɔːrʃn/",
+"example": "The debate over abortion divides many societies.",
+"form": "abortion",
+"example_ja": "中絶をめぐる議論は多くの社会を二分している。",
+"level": 3,
+"derived": [],
+"dj": [
+"出産",
+"避妊",
+"流行"
+],
+"de": [
+"adoption",
+"absorption",
+"aversion"
+]
+},
+{
+"word": "surrogate",
+"pos": "形",
+"meaning": "代理の",
+"ipa": "/ˈsɜːrəɡət/",
+"example": "The couple hired a surrogate mother to carry their child.",
+"form": "surrogate",
+"example_ja": "その夫婦は子どもを産んでもらうため代理母を雇った。",
+"level": 3,
+"derived": [],
+"dj": [
+"実の",
+"義理の",
+"育ての"
+],
+"de": [
+"surrender",
+"surplus",
+"segregate"
+]
+},
+{
+"word": "patriarchy",
+"pos": "名",
+"meaning": "家父長制、男性中心社会",
+"ipa": "/ˈpeɪtriɑːrki/",
+"example": "Some scholars argue that patriarchy still shapes our society.",
+"form": "patriarchy",
+"example_ja": "一部の学者は家父長制が今も私たちの社会を形作っていると主張する。",
+"level": 3,
+"derived": [],
+"dj": [
+"君主制",
+"民主制",
+"母系社会"
+],
+"de": [
+"monarchy",
+"hierarchy",
+"patriotism"
+]
+},
+{
+"word": "civic",
+"pos": "形",
+"meaning": "市民の、公民の",
+"ipa": "/ˈsɪvɪk/",
+"example": "Volunteering is an important part of civic life.",
+"form": "civic",
+"example_ja": "ボランティア活動は市民生活の重要な一部だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"軍事の",
+"私的な",
+"国際的な"
+],
+"de": [
+"civil",
+"cynic",
+"clinic"
+]
+},
+{
+"word": "bachelor",
+"pos": "名",
+"meaning": "独身男性、学士",
+"ipa": "/ˈbætʃələr/",
+"example": "He remained a bachelor until he was fifty.",
+"form": "bachelor",
+"example_ja": "彼は50歳になるまで独身だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"夫",
+"未亡人",
+"修道士"
+],
+"de": [
+"bachelorette",
+"batcher",
+"butcher"
+]
+}
+]

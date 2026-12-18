@@ -1,0 +1,2564 @@
+[
+{
+"word": "frequently",
+"pos": "副",
+"meaning": "頻繁に、しばしば",
+"ipa": "/ˈfriːkwəntli/",
+"example": "She frequently visits the library to study for her entrance exams.",
+"form": "frequently",
+"example_ja": "彼女は入試勉強のためにしばしば図書館を訪れる。",
+"level": 1,
+"derived": [
+"frequent 形 頻繁な",
+"frequency 名 頻度"
+],
+"dj": [
+"たまに",
+"突然に",
+"ほとんど〜ない"
+],
+"de": [
+"fluently",
+"frankly",
+"freely"
+]
+},
+{
+"word": "occasionally",
+"pos": "副",
+"meaning": "ときどき、たまに",
+"ipa": "/əˈkeɪʒənəli/",
+"example": "My uncle occasionally sends us fresh fruit from his farm.",
+"form": "occasionally",
+"example_ja": "おじは自分の農場からときどき新鮮な果物を送ってくれる。",
+"level": 1,
+"derived": [
+"occasional 形 時折の",
+"occasion 名 場合、機会"
+],
+"dj": [
+"いつも",
+"一度も〜ない",
+"すぐに"
+],
+"de": [
+"accidentally",
+"casually",
+"additionally"
+]
+},
+{
+"word": "seldom",
+"pos": "副",
+"meaning": "めったに〜ない",
+"ipa": "/ˈseldəm/",
+"example": "We seldom eat out because my mother enjoys cooking at home.",
+"form": "seldom",
+"example_ja": "母は家で料理するのが好きなので、私たちはめったに外食しない。",
+"level": 1,
+"derived": [],
+"dj": [
+"しょっちゅう",
+"たいてい",
+"まもなく"
+],
+"de": [
+"solemnly",
+"sometimes",
+"sullenly"
+]
+},
+{
+"word": "rarely",
+"pos": "副",
+"meaning": "まれに、ほとんど〜しない",
+"ipa": "/ˈrerli/",
+"example": "Snow rarely falls in this part of the country.",
+"form": "rarely",
+"example_ja": "この地方ではめったに雪が降らない。",
+"level": 1,
+"derived": [
+"rare 形 まれな"
+],
+"dj": [
+"頻繁に",
+"しばらくの間",
+"突然"
+],
+"de": [
+"barely",
+"rarity",
+"rashly"
+]
+},
+{
+"word": "constantly",
+"pos": "副",
+"meaning": "絶えず、いつも",
+"ipa": "/ˈkɑːnstəntli/",
+"example": "The baby cried constantly throughout the long flight.",
+"form": "constantly",
+"example_ja": "赤ちゃんは長いフライトの間ずっと泣き続けた。",
+"level": 2,
+"derived": [
+"constant 形 絶え間ない"
+],
+"dj": [
+"ときどき",
+"偶然に",
+"簡単に"
+],
+"de": [
+"consistently",
+"constructively",
+"instantly"
+]
+},
+{
+"word": "continually",
+"pos": "副",
+"meaning": "繰り返し、何度も",
+"ipa": "/kənˈtɪnjuəli/",
+"example": "The telephone rang continually while we were having dinner.",
+"form": "continually",
+"example_ja": "夕食中、電話が何度も鳴り続けた。",
+"level": 3,
+"derived": [
+"continual 形 頻繁に繰り返される"
+],
+"dj": [
+"ほんの一度だけ",
+"間をあけずに完全に",
+"ついに"
+],
+"de": [
+"continuously",
+"eventually",
+"conveniently"
+]
+},
+{
+"word": "continuously",
+"pos": "副",
+"meaning": "途切れなく、連続して",
+"ipa": "/kənˈtɪnjuəsli/",
+"example": "It rained continuously for three days, and the river rose.",
+"form": "continuously",
+"example_ja": "3日間雨が降り続け、川が増水した。",
+"level": 2,
+"derived": [
+"continuous 形 連続的な",
+"continue 動 続ける"
+],
+"dj": [
+"断続的に",
+"まれに",
+"一時的に"
+],
+"de": [
+"continually",
+"conspicuously",
+"consciously"
+]
+},
+{
+"word": "permanently",
+"pos": "副",
+"meaning": "永久に、永続的に",
+"ipa": "/ˈpɜːrmənəntli/",
+"example": "The old factory was permanently closed last spring.",
+"form": "permanently",
+"example_ja": "その古い工場は昨春、完全に閉鎖された。",
+"level": 2,
+"derived": [
+"permanent 形 永続的な"
+],
+"dj": [
+"一時的に",
+"ほぼ毎日",
+"ときどき"
+],
+"de": [
+"prominently",
+"primarily",
+"patiently"
+]
+},
+{
+"word": "temporarily",
+"pos": "副",
+"meaning": "一時的に、仮に",
+"ipa": "/ˌtempəˈrerəli/",
+"example": "The old bridge near our school is temporarily closed for repairs this month.",
+"form": "temporarily",
+"example_ja": "学校の近くの古い橋は、今月修理のため一時的に閉鎖されている。",
+"level": 2,
+"derived": [
+"temporary 形 一時的な"
+],
+"dj": [
+"永久に",
+"最終的に",
+"徹底的に"
+],
+"de": [
+"temperately",
+"tentatively",
+"contemporarily"
+]
+},
+{
+"word": "previously",
+"pos": "副",
+"meaning": "以前に、前もって",
+"ipa": "/ˈpriːviəsli/",
+"example": "The house was previously owned by a famous painter.",
+"form": "previously",
+"example_ja": "その家は以前、有名な画家が所有していた。",
+"level": 2,
+"derived": [
+"previous 形 以前の"
+],
+"dj": [
+"のちに",
+"同時に",
+"目下"
+],
+"de": [
+"precisely",
+"presently",
+"preciously"
+]
+},
+{
+"word": "formerly",
+"pos": "副",
+"meaning": "以前は、かつては",
+"ipa": "/ˈfɔːrmərli/",
+"example": "This restaurant was formerly a small post office.",
+"form": "formerly",
+"example_ja": "このレストランはかつては小さな郵便局だった。",
+"level": 2,
+"derived": [
+"former 形 以前の"
+],
+"dj": [
+"現在は",
+"正式に",
+"まもなく"
+],
+"de": [
+"formally",
+"fortunately",
+"firmly"
+]
+},
+{
+"word": "lately",
+"pos": "副",
+"meaning": "最近、近ごろ",
+"ipa": "/ˈleɪtli/",
+"example": "I have been feeling tired lately because of the heavy homework.",
+"form": "lately",
+"example_ja": "宿題が多いので、最近疲れを感じている。",
+"level": 2,
+"derived": [
+"late 形 遅い"
+],
+"dj": [
+"昔は",
+"遅れて",
+"将来"
+],
+"de": [
+"lastly",
+"latterly",
+"largely"
+]
+},
+{
+"word": "nowadays",
+"pos": "副",
+"meaning": "近ごろは、今日では",
+"ipa": "/ˈnaʊədeɪz/",
+"example": "Nowadays many students use tablets instead of paper textbooks.",
+"form": "Nowadays",
+"example_ja": "今日では多くの生徒が紙の教科書の代わりにタブレットを使う。",
+"level": 2,
+"derived": [],
+"dj": [
+"かつては",
+"毎日",
+"将来は"
+],
+"de": [
+"someday",
+"workdays",
+"anyway"
+]
+},
+{
+"word": "presently",
+"pos": "副",
+"meaning": "まもなく、現在",
+"ipa": "/ˈprezəntli/",
+"example": "The doctor will see you presently, so please wait here.",
+"form": "presently",
+"example_ja": "医師がまもなく診察しますので、こちらでお待ちください。",
+"level": 3,
+"derived": [
+"present 形 現在の"
+],
+"dj": [
+"かつて",
+"永久に",
+"いつも"
+],
+"de": [
+"previously",
+"pleasantly",
+"presumably"
+]
+},
+{
+"word": "shortly",
+"pos": "副",
+"meaning": "まもなく、すぐに",
+"ipa": "/ˈʃɔːrtli/",
+"example": "The train will arrive shortly at platform two.",
+"form": "shortly",
+"example_ja": "電車はまもなく2番線に到着します。",
+"level": 2,
+"derived": [
+"short 形 短い"
+],
+"dj": [
+"ずっと前に",
+"ゆっくりと",
+"ついに"
+],
+"de": [
+"shyly",
+"sharply",
+"shortage"
+]
+},
+{
+"word": "annually",
+"pos": "副",
+"meaning": "毎年、年に一度",
+"ipa": "/ˈænjuəli/",
+"example": "The school festival is held annually in October.",
+"form": "annually",
+"example_ja": "文化祭は毎年10月に開かれる。",
+"level": 2,
+"derived": [
+"annual 形 毎年の"
+],
+"dj": [
+"毎月",
+"毎週",
+"隔年で"
+],
+"de": [
+"annoyingly",
+"manually",
+"unusually"
+]
+},
+{
+"word": "regularly",
+"pos": "副",
+"meaning": "定期的に、規則正しく",
+"ipa": "/ˈreɡjələrli/",
+"example": "You should exercise regularly if you want to stay healthy for a long time.",
+"form": "regularly",
+"example_ja": "長く健康でいたいなら、定期的に運動すべきだ。",
+"level": 1,
+"derived": [
+"regular 形 規則的な"
+],
+"dj": [
+"不規則に",
+"まれに",
+"一度だけ"
+],
+"de": [
+"regretfully",
+"rarely",
+"reluctantly"
+]
+},
+{
+"word": "repeatedly",
+"pos": "副",
+"meaning": "繰り返し、何度も",
+"ipa": "/rɪˈpiːtɪdli/",
+"example": "The teacher repeatedly told us to check our answers.",
+"form": "repeatedly",
+"example_ja": "先生は私たちに答えを見直すよう何度も言った。",
+"level": 2,
+"derived": [
+"repeat 動 繰り返す",
+"repetition 名 繰り返し"
+],
+"dj": [
+"一度だけ",
+"こっそりと",
+"すぐに"
+],
+"de": [
+"reputedly",
+"repeatable",
+"respectively"
+]
+},
+{
+"word": "initially",
+"pos": "副",
+"meaning": "最初は、当初は",
+"ipa": "/ɪˈnɪʃəli/",
+"example": "Initially, I found the new school very difficult to adjust to.",
+"form": "Initially",
+"example_ja": "当初、私は新しい学校になじむのがとても難しいと感じた。",
+"level": 2,
+"derived": [
+"initial 形 最初の",
+"initiate 動 始める"
+],
+"dj": [
+"最終的に",
+"突然",
+"同時に"
+],
+"de": [
+"essentially",
+"initiatively",
+"immediately"
+]
+},
+{
+"word": "originally",
+"pos": "副",
+"meaning": "もともと、元来",
+"ipa": "/əˈrɪdʒənəli/",
+"example": "The tea ceremony originally came from China and later spread across Japan.",
+"form": "originally",
+"example_ja": "茶の湯はもともと中国から伝わり、のちに日本中に広まった。",
+"level": 2,
+"derived": [
+"original 形 最初の、独創的な",
+"origin 名 起源"
+],
+"dj": [
+"最終的に",
+"次第に",
+"偶然"
+],
+"de": [
+"originality",
+"orderly",
+"ordinarily"
+]
+},
+{
+"word": "ultimately",
+"pos": "副",
+"meaning": "最終的に、結局は",
+"ipa": "/ˈʌltɪmətli/",
+"example": "Ultimately, the decision about your future is yours to make, not ours.",
+"form": "Ultimately",
+"example_ja": "結局、あなたの将来についての決定は私たちではなくあなた自身が下すものだ。",
+"level": 2,
+"derived": [
+"ultimate 形 最終的な"
+],
+"dj": [
+"最初は",
+"一時的に",
+"ほとんど"
+],
+"de": [
+"ultimatum",
+"unanimously",
+"unfortunately"
+]
+},
+{
+"word": "subsequently",
+"pos": "副",
+"meaning": "その後、のちに",
+"ipa": "/ˈsʌbsɪkwəntli/",
+"example": "He was arrested and subsequently released without charge.",
+"form": "subsequently",
+"example_ja": "彼は逮捕されたが、その後起訴されることなく釈放された。",
+"level": 3,
+"derived": [
+"subsequent 形 その後の"
+],
+"dj": [
+"それ以前に",
+"同時に",
+"ほとんど〜ない"
+],
+"de": [
+"consequently",
+"substantially",
+"sequentially"
+]
+},
+{
+"word": "simultaneously",
+"pos": "副",
+"meaning": "同時に",
+"ipa": "/ˌsaɪməlˈteɪniəsli/",
+"example": "The interpreter translated the speech into English simultaneously as the speaker talked.",
+"form": "simultaneously",
+"example_ja": "通訳者は話者が話すのと同時にスピーチを英語に訳した。",
+"level": 3,
+"derived": [
+"simultaneous 形 同時の"
+],
+"dj": [
+"続けて順番に",
+"のちほど",
+"ひそかに"
+],
+"de": [
+"spontaneously",
+"simply",
+"similarly"
+]
+},
+{
+"word": "promptly",
+"pos": "副",
+"meaning": "迅速に、即座に",
+"ipa": "/ˈprɑːmptli/",
+"example": "Please reply to the invitation promptly so that we can book enough seats.",
+"form": "promptly",
+"example_ja": "席を十分に予約できるよう、招待状にはすぐに返事をください。",
+"level": 3,
+"derived": [
+"prompt 形 迅速な"
+],
+"dj": [
+"ゆっくりと",
+"丁寧に",
+"しぶしぶ"
+],
+"de": [
+"promisingly",
+"prominently",
+"properly"
+]
+},
+{
+"word": "instantly",
+"pos": "副",
+"meaning": "即座に、たちまち",
+"ipa": "/ˈɪnstəntli/",
+"example": "The singer was instantly recognized by the crowd.",
+"form": "instantly",
+"example_ja": "その歌手は観衆にすぐ気づかれた。",
+"level": 2,
+"derived": [
+"instant 形 即座の",
+"instance 名 例"
+],
+"dj": [
+"徐々に",
+"のちほど",
+"ときどき"
+],
+"de": [
+"constantly",
+"instinctively",
+"intently"
+]
+},
+{
+"word": "abruptly",
+"pos": "副",
+"meaning": "突然に、唐突に",
+"ipa": "/əˈbrʌptli/",
+"example": "The meeting ended abruptly when the power went out.",
+"form": "abruptly",
+"example_ja": "停電したため、会議は突然終わった。",
+"level": 3,
+"derived": [
+"abrupt 形 突然の"
+],
+"dj": [
+"徐々に",
+"予定どおり",
+"丁寧に"
+],
+"de": [
+"absurdly",
+"abundantly",
+"corruptly"
+]
+},
+{
+"word": "rapidly",
+"pos": "副",
+"meaning": "急速に、速く",
+"ipa": "/ˈræpɪdli/",
+"example": "The city is rapidly growing because of new industries.",
+"form": "rapidly",
+"example_ja": "新しい産業のおかげで、その都市は急速に成長している。",
+"level": 2,
+"derived": [
+"rapid 形 急速な"
+],
+"dj": [
+"ゆっくりと",
+"偶然に",
+"永遠に"
+],
+"de": [
+"rapturously",
+"randomly",
+"rigidly"
+]
+},
+{
+"word": "steadily",
+"pos": "副",
+"meaning": "着実に、絶えず",
+"ipa": "/ˈstedɪli/",
+"example": "The number of foreign visitors has steadily increased.",
+"form": "steadily",
+"example_ja": "外国人訪問者の数は着実に増え続けている。",
+"level": 2,
+"derived": [
+"steady 形 着実な"
+],
+"dj": [
+"急激に",
+"ときどき",
+"不意に"
+],
+"de": [
+"readily",
+"stealthily",
+"steeply"
+]
+},
+{
+"word": "increasingly",
+"pos": "副",
+"meaning": "ますます、次第に",
+"ipa": "/ɪnˈkriːsɪŋli/",
+"example": "Online shopping is becoming increasingly popular among older people.",
+"form": "increasingly",
+"example_ja": "ネット通販は高齢者の間でもますます人気になっている。",
+"level": 2,
+"derived": [
+"increase 動 増える"
+],
+"dj": [
+"かろうじて",
+"いまだに",
+"わずかに"
+],
+"de": [
+"incredibly",
+"decreasingly",
+"inevitably"
+]
+},
+{
+"word": "partially",
+"pos": "副",
+"meaning": "部分的に、一部は",
+"ipa": "/ˈpɑːrʃəli/",
+"example": "The old castle was partially destroyed by the earthquake.",
+"form": "partially",
+"example_ja": "その古城は地震で部分的に破壊された。",
+"level": 2,
+"derived": [
+"partial 形 部分的な",
+"part 名 部分"
+],
+"dj": [
+"完全に",
+"公平に",
+"ほぼ毎年"
+],
+"de": [
+"particularly",
+"partly",
+"practically"
+]
+},
+{
+"word": "slightly",
+"pos": "副",
+"meaning": "わずかに、少し",
+"ipa": "/ˈslaɪtli/",
+"example": "The test was slightly easier than I had expected.",
+"form": "slightly",
+"example_ja": "そのテストは予想より少しだけ易しかった。",
+"level": 1,
+"derived": [
+"slight 形 わずかな"
+],
+"dj": [
+"非常に",
+"まったく",
+"ひどく"
+],
+"de": [
+"slowly",
+"lightly",
+"slimly"
+]
+},
+{
+"word": "considerably",
+"pos": "副",
+"meaning": "かなり、相当に",
+"ipa": "/kənˈsɪdərəbli/",
+"example": "Prices have risen considerably over the past decade.",
+"form": "considerably",
+"example_ja": "過去10年で物価はかなり上昇した。",
+"level": 2,
+"derived": [
+"considerable 形 かなりの",
+"consider 動 考慮する"
+],
+"dj": [
+"わずかに",
+"思慮深く",
+"突然"
+],
+"de": [
+"considerately",
+"comfortably",
+"conveniently"
+]
+},
+{
+"word": "substantially",
+"pos": "副",
+"meaning": "大幅に、実質的に",
+"ipa": "/səbˈstænʃəli/",
+"example": "The company has substantially reduced its energy use.",
+"form": "substantially",
+"example_ja": "その会社はエネルギー使用量を大幅に減らした。",
+"level": 3,
+"derived": [
+"substantial 形 相当な",
+"substance 名 物質"
+],
+"dj": [
+"ごくわずかに",
+"一時的に",
+"ようやく"
+],
+"de": [
+"subsequently",
+"sufficiently",
+"substitutionally"
+]
+},
+{
+"word": "significantly",
+"pos": "副",
+"meaning": "著しく、意味深く",
+"ipa": "/sɪɡˈnɪfɪkəntli/",
+"example": "Lack of sleep significantly affects how well students learn new things at school.",
+"form": "significantly",
+"example_ja": "睡眠不足は、生徒が学校で新しいことをどれだけ学べるかに大きく影響する。",
+"level": 2,
+"derived": [
+"significant 形 重要な",
+"significance 名 重要性"
+],
+"dj": [
+"ほとんど変わらず",
+"静かに",
+"たまたま"
+],
+"de": [
+"significance",
+"magnificently",
+"signally"
+]
+},
+{
+"word": "drastically",
+"pos": "副",
+"meaning": "大幅に、思い切って",
+"ipa": "/ˈdræstɪkli/",
+"example": "The population of the village has drastically declined.",
+"form": "drastically",
+"example_ja": "その村の人口は激減した。",
+"level": 3,
+"derived": [
+"drastic 形 抜本的な"
+],
+"dj": [
+"わずかに",
+"少しずつ",
+"安定して"
+],
+"de": [
+"dramatically",
+"plastically",
+"fantastically"
+]
+},
+{
+"word": "dramatically",
+"pos": "副",
+"meaning": "劇的に、目覚ましく",
+"ipa": "/drəˈmætɪkli/",
+"example": "Technology has dramatically changed the way we communicate.",
+"form": "dramatically",
+"example_ja": "技術は私たちのコミュニケーションの方法を劇的に変えた。",
+"level": 2,
+"derived": [
+"dramatic 形 劇的な",
+"drama 名 劇"
+],
+"dj": [
+"ほんの少し",
+"退屈そうに",
+"ゆっくりと"
+],
+"de": [
+"drastically",
+"systematically",
+"automatically"
+]
+},
+{
+"word": "tremendously",
+"pos": "副",
+"meaning": "非常に、途方もなく",
+"ipa": "/trɪˈmendəsli/",
+"example": "I enjoyed the school concert tremendously, and so did all of my friends.",
+"form": "tremendously",
+"example_ja": "私は学校のコンサートを大いに楽しんだし、友人たち全員もそうだった。",
+"level": 3,
+"derived": [
+"tremendous 形 途方もない"
+],
+"dj": [
+"ほんの少し",
+"やや",
+"めったに〜ない"
+],
+"de": [
+"tremblingly",
+"enormously",
+"treacherously"
+]
+},
+{
+"word": "remarkably",
+"pos": "副",
+"meaning": "著しく、驚くほど",
+"ipa": "/rɪˈmɑːrkəbli/",
+"example": "The little girl played the piano remarkably well.",
+"form": "remarkably",
+"example_ja": "その少女は驚くほど上手にピアノを弾いた。",
+"level": 2,
+"derived": [
+"remarkable 形 注目すべき",
+"remark 名 発言"
+],
+"dj": [
+"普通に",
+"下手に",
+"偶然"
+],
+"de": [
+"reasonably",
+"remotely",
+"respectably"
+]
+},
+{
+"word": "deeply",
+"pos": "副",
+"meaning": "深く、非常に",
+"ipa": "/ˈdiːpli/",
+"example": "Her speech deeply moved everyone in the room.",
+"form": "deeply",
+"example_ja": "彼女のスピーチは部屋の全員を深く感動させた。",
+"level": 1,
+"derived": [
+"deep 形 深い",
+"depth 名 深さ"
+],
+"dj": [
+"浅く",
+"軽く",
+"いくらか"
+],
+"de": [
+"dearly",
+"deftly",
+"decently"
+]
+},
+{
+"word": "fully",
+"pos": "副",
+"meaning": "十分に、完全に",
+"ipa": "/ˈfʊli/",
+"example": "I do not fully understand the rules of this game.",
+"form": "fully",
+"example_ja": "私はこのゲームのルールを完全には理解していない。",
+"level": 1,
+"derived": [
+"full 形 いっぱいの"
+],
+"dj": [
+"部分的に",
+"おおよそ",
+"わずかに"
+],
+"de": [
+"fairly",
+"fondly",
+"fiercely"
+]
+},
+{
+"word": "utterly",
+"pos": "副",
+"meaning": "まったく、完全に",
+"ipa": "/ˈʌtərli/",
+"example": "The plan was utterly impossible to carry out.",
+"form": "utterly",
+"example_ja": "その計画は実行がまったく不可能だった。",
+"level": 3,
+"derived": [
+"utter 形 まったくの"
+],
+"dj": [
+"やや",
+"たぶん",
+"ほとんど〜ない"
+],
+"de": [
+"utterance",
+"bitterly",
+"urgently"
+]
+},
+{
+"word": "completely",
+"pos": "副",
+"meaning": "完全に、すっかり",
+"ipa": "/kəmˈpliːtli/",
+"example": "I completely forgot about the dentist appointment until my mother reminded me.",
+"form": "completely",
+"example_ja": "母に言われるまで、私は歯医者の予約をすっかり忘れていた。",
+"level": 1,
+"derived": [
+"complete 形 完全な",
+"completion 名 完成"
+],
+"dj": [
+"少しだけ",
+"部分的に",
+"半分ほど"
+],
+"de": [
+"competitively",
+"completing",
+"comfortably"
+]
+},
+{
+"word": "absolutely",
+"pos": "副",
+"meaning": "完全に、絶対に",
+"ipa": "/ˈæbsəluːtli/",
+"example": "You absolutely must wear a helmet when riding a bike.",
+"form": "absolutely",
+"example_ja": "自転車に乗るときは必ずヘルメットをかぶらなければならない。",
+"level": 2,
+"derived": [
+"absolute 形 絶対的な"
+],
+"dj": [
+"おそらく",
+"わずかに",
+"一時的に"
+],
+"de": [
+"absently",
+"absurdly",
+"abruptly"
+]
+},
+{
+"word": "thoroughly",
+"pos": "副",
+"meaning": "徹底的に、完全に",
+"ipa": "/ˈθɜːroʊli/",
+"example": "Wash your hands thoroughly with soap before you start to prepare the meal.",
+"form": "thoroughly",
+"example_ja": "食事の準備を始める前に、石けんで手をよく洗いなさい。",
+"level": 2,
+"derived": [
+"thorough 形 徹底的な"
+],
+"dj": [
+"ざっと",
+"急いで",
+"ときどき"
+],
+"de": [
+"throughout",
+"thoughtfully",
+"thoroughbred"
+]
+},
+{
+"word": "virtually",
+"pos": "副",
+"meaning": "事実上、ほとんど",
+"ipa": "/ˈvɜːrtʃuəli/",
+"example": "Virtually all the students passed the English exam.",
+"form": "Virtually",
+"example_ja": "ほぼすべての生徒が英語の試験に合格した。",
+"level": 3,
+"derived": [
+"virtual 形 事実上の"
+],
+"dj": [
+"ほんの一部は",
+"まれに",
+"完全に否定的に"
+],
+"de": [
+"vertically",
+"visually",
+"virtuously"
+]
+},
+{
+"word": "practically",
+"pos": "副",
+"meaning": "ほとんど、実際的に",
+"ipa": "/ˈpræktɪkli/",
+"example": "There is practically no food left in the refrigerator.",
+"form": "practically",
+"example_ja": "冷蔵庫にはほとんど食べ物が残っていない。",
+"level": 2,
+"derived": [
+"practical 形 実用的な",
+"practice 名 練習"
+],
+"dj": [
+"たっぷりと",
+"理論上は",
+"ちょうど"
+],
+"de": [
+"practicably",
+"particularly",
+"pragmatically"
+]
+},
+{
+"word": "roughly",
+"pos": "副",
+"meaning": "おおよそ、乱暴に",
+"ipa": "/ˈrʌfli/",
+"example": "The trip takes roughly two hours by bus.",
+"form": "roughly",
+"example_ja": "バスでの移動はおよそ2時間かかる。",
+"level": 2,
+"derived": [
+"rough 形 粗い"
+],
+"dj": [
+"きっちり正確に",
+"丁寧に",
+"ほぼ毎日"
+],
+"de": [
+"rigidly",
+"rudely",
+"thoroughly"
+]
+},
+{
+"word": "approximately",
+"pos": "副",
+"meaning": "おおよそ、約",
+"ipa": "/əˈprɑːksɪmətli/",
+"example": "Approximately fifty people attended the lecture on climate change last Friday.",
+"form": "Approximately",
+"example_ja": "先週金曜日の気候変動についての講義には、およそ50人が出席した。",
+"level": 3,
+"derived": [
+"approximate 形 おおよその"
+],
+"dj": [
+"ちょうど",
+"ほとんどいない",
+"最低でも"
+],
+"de": [
+"appropriately",
+"apparently",
+"accurately"
+]
+},
+{
+"word": "relatively",
+"pos": "副",
+"meaning": "比較的、相対的に",
+"ipa": "/ˈrelətɪvli/",
+"example": "The exam was relatively easy compared with last year's.",
+"form": "relatively",
+"example_ja": "その試験は昨年に比べて比較的易しかった。",
+"level": 2,
+"derived": [
+"relative 形 相対的な",
+"relation 名 関係"
+],
+"dj": [
+"絶対的に",
+"極端に",
+"まったく"
+],
+"de": [
+"relentlessly",
+"reluctantly",
+"respectively"
+]
+},
+{
+"word": "somewhat",
+"pos": "副",
+"meaning": "いくらか、やや",
+"ipa": "/ˈsʌmwʌt/",
+"example": "The movie was somewhat disappointing, but the music was lovely.",
+"form": "somewhat",
+"example_ja": "映画はやや期待外れだったが、音楽は素敵だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"非常に",
+"まったく",
+"どこかで"
+],
+"de": [
+"somehow",
+"somewhere",
+"sometime"
+]
+},
+{
+"word": "moderately",
+"pos": "副",
+"meaning": "適度に、ほどほどに",
+"ipa": "/ˈmɑːdərətli/",
+"example": "Eating moderately is important for a healthy life.",
+"form": "moderately",
+"example_ja": "適度に食べることは健康な生活にとって大切だ。",
+"level": 3,
+"derived": [
+"moderate 形 適度な",
+"moderation 名 節度"
+],
+"dj": [
+"極端に",
+"まったく〜ない",
+"大いに"
+],
+"de": [
+"modestly",
+"modernly",
+"remotely"
+]
+},
+{
+"word": "mostly",
+"pos": "副",
+"meaning": "たいてい、主に",
+"ipa": "/ˈmoʊstli/",
+"example": "The audience was mostly made up of young people.",
+"form": "mostly",
+"example_ja": "観客は主に若者で構成されていた。",
+"level": 1,
+"derived": [
+"most 形 大部分の"
+],
+"dj": [
+"ほんの少し",
+"まれに",
+"ただ一人だけ"
+],
+"de": [
+"moistly",
+"mistakenly",
+"modestly"
+]
+},
+{
+"word": "largely",
+"pos": "副",
+"meaning": "主として、大部分は",
+"ipa": "/ˈlɑːrdʒli/",
+"example": "The success of the project was largely due to teamwork.",
+"form": "largely",
+"example_ja": "そのプロジェクトの成功は主にチームワークのおかげだった。",
+"level": 2,
+"derived": [
+"large 形 大きい"
+],
+"dj": [
+"わずかに",
+"偶然",
+"堂々と"
+],
+"de": [
+"lastly",
+"lately",
+"largish"
+]
+},
+{
+"word": "primarily",
+"pos": "副",
+"meaning": "主として、第一に",
+"ipa": "/praɪˈmerəli/",
+"example": "This website is designed primarily for high school students.",
+"form": "primarily",
+"example_ja": "このウェブサイトは主に高校生向けに作られている。",
+"level": 2,
+"derived": [
+"primary 形 主要な",
+"prime 形 最も重要な"
+],
+"dj": [
+"ついでに",
+"最後に",
+"時折"
+],
+"de": [
+"primitively",
+"precisely",
+"presumably"
+]
+},
+{
+"word": "solely",
+"pos": "副",
+"meaning": "ただ〜だけ、単独で",
+"ipa": "/ˈsoʊlli/",
+"example": "He was chosen solely because of his excellent grades.",
+"form": "solely",
+"example_ja": "彼は優れた成績だけを理由に選ばれた。",
+"level": 3,
+"derived": [
+"sole 形 唯一の"
+],
+"dj": [
+"主として",
+"たまたま",
+"部分的に"
+],
+"de": [
+"slowly",
+"soberly",
+"solidly"
+]
+},
+{
+"word": "scarcely",
+"pos": "副",
+"meaning": "ほとんど〜ない、かろうじて",
+"ipa": "/ˈskersli/",
+"example": "I could scarcely believe the news when I heard it.",
+"form": "scarcely",
+"example_ja": "その知らせを聞いたとき、私はほとんど信じられなかった。",
+"level": 3,
+"derived": [
+"scarce 形 乏しい",
+"scarcity 名 不足"
+],
+"dj": [
+"十分に",
+"喜んで",
+"容易に"
+],
+"de": [
+"scarily",
+"scarcity",
+"sparsely"
+]
+},
+{
+"word": "almost",
+"pos": "副",
+"meaning": "ほとんど、もう少しで",
+"ipa": "/ˈɔːlmoʊst/",
+"example": "I almost missed the last train home because the meeting lasted so long.",
+"form": "almost",
+"example_ja": "会議が長引いたので、私はもう少しで帰りの終電を逃すところだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"ちょうど",
+"すでに",
+"決して〜ない"
+],
+"de": [
+"also",
+"albeit",
+"alone"
+]
+},
+{
+"word": "greatly",
+"pos": "副",
+"meaning": "大いに、非常に",
+"ipa": "/ˈɡreɪtli/",
+"example": "We greatly appreciate your help with the project.",
+"form": "greatly",
+"example_ja": "プロジェクトでのご協力に大変感謝しています。",
+"level": 2,
+"derived": [
+"great 形 大きな",
+"greatness 名 偉大さ"
+],
+"dj": [
+"わずかに",
+"ときどき",
+"やや"
+],
+"de": [
+"gratefully",
+"gravely",
+"gladly"
+]
+},
+{
+"word": "extensively",
+"pos": "副",
+"meaning": "広範囲に、幅広く",
+"ipa": "/ɪkˈstensɪvli/",
+"example": "The author has traveled extensively in Southeast Asia.",
+"form": "extensively",
+"example_ja": "その作家は東南アジアを広く旅してきた。",
+"level": 3,
+"derived": [
+"extensive 形 広範囲な",
+"extend 動 広げる"
+],
+"dj": [
+"ほんの短期間",
+"こっそりと",
+"急いで"
+],
+"de": [
+"expensively",
+"intensively",
+"extremely"
+]
+},
+{
+"word": "excessively",
+"pos": "副",
+"meaning": "過度に、極端に",
+"ipa": "/ɪkˈsesɪvli/",
+"example": "He worried excessively about what other people thought.",
+"form": "excessively",
+"example_ja": "彼は他人がどう思うかを過度に心配した。",
+"level": 3,
+"derived": [
+"excessive 形 過度の",
+"excess 名 超過"
+],
+"dj": [
+"ほどよく",
+"まったく〜ない",
+"穏やかに"
+],
+"de": [
+"exclusively",
+"successively",
+"expressively"
+]
+},
+{
+"word": "precisely",
+"pos": "副",
+"meaning": "正確に、まさに",
+"ipa": "/prɪˈsaɪsli/",
+"example": "The meeting begins at precisely nine o'clock, so please do not be late.",
+"form": "precisely",
+"example_ja": "会議はちょうど9時に始まるので、遅れないでください。",
+"level": 2,
+"derived": [
+"precise 形 正確な",
+"precision 名 正確さ"
+],
+"dj": [
+"おおよそ",
+"遅れて",
+"たいてい"
+],
+"de": [
+"previously",
+"preciously",
+"precariously"
+]
+},
+{
+"word": "strictly",
+"pos": "副",
+"meaning": "厳しく、厳密に",
+"ipa": "/ˈstrɪktli/",
+"example": "Smoking is strictly prohibited in this building, including the roof and the garden.",
+"form": "strictly",
+"example_ja": "屋上と庭を含め、この建物内での喫煙は固く禁じられている。",
+"level": 2,
+"derived": [
+"strict 形 厳格な"
+],
+"dj": [
+"ゆるやかに",
+"たまに",
+"おそらく"
+],
+"de": [
+"straightly",
+"strikingly",
+"stridently"
+]
+},
+{
+"word": "sufficiently",
+"pos": "副",
+"meaning": "十分に、足りるほど",
+"ipa": "/səˈfɪʃəntli/",
+"example": "The soup was not sufficiently hot, so I heated it again.",
+"form": "sufficiently",
+"example_ja": "スープが十分に熱くなかったので、もう一度温めた。",
+"level": 3,
+"derived": [
+"sufficient 形 十分な",
+"suffice 動 足りる"
+],
+"dj": [
+"過度に",
+"わずかに",
+"すぐに"
+],
+"de": [
+"efficiently",
+"sufficiency",
+"suddenly"
+]
+},
+{
+"word": "frequent",
+"pos": "形",
+"meaning": "頻繁な、たびたびの",
+"ipa": "/ˈfriːkwənt/",
+"example": "Frequent exercise can help you reduce stress and sleep better at night.",
+"form": "Frequent",
+"example_ja": "頻繁な運動は、ストレスを減らし夜によく眠るのに役立つ。",
+"level": 2,
+"derived": [
+"frequently 副 頻繁に",
+"frequency 名 頻度"
+],
+"dj": [
+"まれな",
+"一時的な",
+"突然の"
+],
+"de": [
+"fluent",
+"fragrant",
+"frequency"
+]
+},
+{
+"word": "occasional",
+"pos": "形",
+"meaning": "時折の、たまの",
+"ipa": "/əˈkeɪʒənl/",
+"example": "We had a few occasional showers during the afternoon.",
+"form": "occasional",
+"example_ja": "午後は時折にわか雨が降った。",
+"level": 2,
+"derived": [
+"occasionally 副 ときどき"
+],
+"dj": [
+"絶え間ない",
+"毎日の",
+"永続的な"
+],
+"de": [
+"accidental",
+"occupational",
+"emotional"
+]
+},
+{
+"word": "constant",
+"pos": "形",
+"meaning": "絶え間ない、一定の",
+"ipa": "/ˈkɑːnstənt/",
+"example": "The constant noise from the road made it hard to sleep.",
+"form": "constant",
+"example_ja": "道路からの絶え間ない騒音で眠りにくかった。",
+"level": 2,
+"derived": [
+"constantly 副 絶えず"
+],
+"dj": [
+"まれな",
+"一時的な",
+"突然の"
+],
+"de": [
+"consistent",
+"content",
+"instant"
+]
+},
+{
+"word": "continual",
+"pos": "形",
+"meaning": "頻繁に繰り返される",
+"ipa": "/kənˈtɪnjuəl/",
+"example": "The continual interruptions made it hard to finish the report.",
+"form": "continual",
+"example_ja": "何度も繰り返される邪魔のせいで報告書を仕上げにくかった。",
+"level": 3,
+"derived": [
+"continually 副 繰り返し"
+],
+"dj": [
+"ただ一度の",
+"完全に途切れない",
+"最終的な"
+],
+"de": [
+"continuous",
+"conventional",
+"continent"
+]
+},
+{
+"word": "continuous",
+"pos": "形",
+"meaning": "途切れない、連続した",
+"ipa": "/kənˈtɪnjuəs/",
+"example": "A continuous line of cars stretched along the highway.",
+"form": "continuous",
+"example_ja": "高速道路沿いに車の列が途切れなく続いていた。",
+"level": 3,
+"derived": [
+"continuously 副 連続して"
+],
+"dj": [
+"断続的な",
+"ごくまれな",
+"一時的な"
+],
+"de": [
+"continual",
+"conscious",
+"contiguous"
+]
+},
+{
+"word": "permanent",
+"pos": "形",
+"meaning": "永久の、常設の",
+"ipa": "/ˈpɜːrmənənt/",
+"example": "He finally found a permanent job at a local hospital.",
+"form": "permanent",
+"example_ja": "彼はついに地元の病院で正社員の職を見つけた。",
+"level": 2,
+"derived": [
+"permanently 副 永久に"
+],
+"dj": [
+"一時的な",
+"見習いの",
+"短期の"
+],
+"de": [
+"prominent",
+"pertinent",
+"persistent"
+]
+},
+{
+"word": "temporary",
+"pos": "形",
+"meaning": "一時的な、臨時の",
+"ipa": "/ˈtempəreri/",
+"example": "The temporary bridge will be replaced next year.",
+"form": "temporary",
+"example_ja": "その仮設の橋は来年架け替えられる。",
+"level": 2,
+"derived": [
+"temporarily 副 一時的に"
+],
+"dj": [
+"永続的な",
+"古代の",
+"定期的な"
+],
+"de": [
+"contemporary",
+"temporal",
+"tentative"
+]
+},
+{
+"word": "brief",
+"pos": "形",
+"meaning": "短い、簡潔な",
+"ipa": "/briːf/",
+"example": "The guide gave us a brief history of the temple.",
+"form": "brief",
+"example_ja": "ガイドはその寺の歴史を手短に説明してくれた。",
+"level": 2,
+"derived": [
+"briefly 副 手短に"
+],
+"dj": [
+"長たらしい",
+"詳細な",
+"永久の"
+],
+"de": [
+"brave",
+"brisk",
+"bright"
+]
+},
+{
+"word": "prolonged",
+"pos": "形",
+"meaning": "長引く、長期の",
+"ipa": "/prəˈlɔːŋd/",
+"example": "Prolonged exposure to sunlight can damage your skin.",
+"form": "Prolonged",
+"example_ja": "長時間日光にさらされると肌を傷めることがある。",
+"level": 3,
+"derived": [
+"prolong 動 延ばす"
+],
+"dj": [
+"短時間の",
+"ごくわずかな",
+"まれな"
+],
+"de": [
+"profound",
+"prolific",
+"protracted"
+]
+},
+{
+"word": "sudden",
+"pos": "形",
+"meaning": "突然の、急な",
+"ipa": "/ˈsʌdn/",
+"example": "A sudden change in the weather ruined our picnic.",
+"form": "sudden",
+"example_ja": "急な天候の変化でピクニックが台無しになった。",
+"level": 1,
+"derived": [
+"suddenly 副 突然"
+],
+"dj": [
+"予想された",
+"緩やかな",
+"段階的な"
+],
+"de": [
+"sullen",
+"sodden",
+"sadden"
+]
+},
+{
+"word": "rapid",
+"pos": "形",
+"meaning": "急速な、素早い",
+"ipa": "/ˈræpɪd/",
+"example": "The country has experienced rapid economic growth over the past thirty years.",
+"form": "rapid",
+"example_ja": "その国は過去30年にわたり急速な経済成長を経験してきた。",
+"level": 2,
+"derived": [
+"rapidly 副 急速に"
+],
+"dj": [
+"緩やかな",
+"わずかな",
+"安定した"
+],
+"de": [
+"rabid",
+"vivid",
+"rigid"
+]
+},
+{
+"word": "gradual",
+"pos": "形",
+"meaning": "段階的な、緩やかな",
+"ipa": "/ˈɡrædʒuəl/",
+"example": "There has been a gradual improvement in her English.",
+"form": "gradual",
+"example_ja": "彼女の英語は少しずつ上達してきた。",
+"level": 2,
+"derived": [
+"gradually 副 徐々に",
+"grade 名 段階"
+],
+"dj": [
+"突然の",
+"急激な",
+"劇的な"
+],
+"de": [
+"gradient",
+"graduate",
+"gracious"
+]
+},
+{
+"word": "steady",
+"pos": "形",
+"meaning": "着実な、安定した",
+"ipa": "/ˈstedi/",
+"example": "He made steady progress in math throughout the year.",
+"form": "steady",
+"example_ja": "彼は一年を通して数学で着実に進歩した。",
+"level": 2,
+"derived": [
+"steadily 副 着実に"
+],
+"dj": [
+"急激な",
+"不安定な",
+"一時的な"
+],
+"de": [
+"sturdy",
+"study",
+"stealthy"
+]
+},
+{
+"word": "periodic",
+"pos": "形",
+"meaning": "定期的な、周期的な",
+"ipa": "/ˌpɪriˈɑːdɪk/",
+"example": "The machine needs periodic checks to work safely.",
+"form": "periodic",
+"example_ja": "その機械は安全に動かすために定期的な点検が必要だ。",
+"level": 3,
+"derived": [
+"period 名 期間",
+"periodically 副 定期的に"
+],
+"dj": [
+"一度きりの",
+"不規則な",
+"突然の"
+],
+"de": [
+"periodical",
+"poetic",
+"pathetic"
+]
+},
+{
+"word": "annual",
+"pos": "形",
+"meaning": "毎年の、年1回の",
+"ipa": "/ˈænjuəl/",
+"example": "The annual sports day is held in the fall.",
+"form": "annual",
+"example_ja": "毎年恒例の運動会は秋に開かれる。",
+"level": 1,
+"derived": [
+"annually 副 毎年",
+"anniversary 名 記念日"
+],
+"dj": [
+"毎月の",
+"毎日の",
+"毎週の"
+],
+"de": [
+"manual",
+"annoying",
+"usual"
+]
+},
+{
+"word": "immediate",
+"pos": "形",
+"meaning": "即座の、直接の",
+"ipa": "/ɪˈmiːdiət/",
+"example": "The injured patient needs immediate medical attention before he is moved to the hospital.",
+"form": "immediate",
+"example_ja": "けがをした患者は、病院に運ばれる前にすぐに応急処置を受ける必要がある。",
+"level": 2,
+"derived": [
+"immediately 副 すぐに"
+],
+"dj": [
+"将来の",
+"遅れた",
+"段階的な"
+],
+"de": [
+"intermediate",
+"immense",
+"imminent"
+]
+},
+{
+"word": "simultaneous",
+"pos": "形",
+"meaning": "同時の",
+"ipa": "/ˌsaɪməlˈteɪniəs/",
+"example": "The two explosions were almost simultaneous, and the whole building shook at once.",
+"form": "simultaneous",
+"example_ja": "2つの爆発はほぼ同時で、建物全体が一度に揺れた。",
+"level": 3,
+"derived": [
+"simultaneously 副 同時に"
+],
+"dj": [
+"連続した",
+"別々の",
+"前後した"
+],
+"de": [
+"spontaneous",
+"simulated",
+"subsequent"
+]
+},
+{
+"word": "subsequent",
+"pos": "形",
+"meaning": "その後の、後続の",
+"ipa": "/ˈsʌbsɪkwənt/",
+"example": "The subsequent events proved that his warning was correct.",
+"form": "subsequent",
+"example_ja": "その後の出来事は彼の警告が正しかったことを証明した。",
+"level": 3,
+"derived": [
+"subsequently 副 その後"
+],
+"dj": [
+"以前の",
+"同時の",
+"最初の"
+],
+"de": [
+"consequent",
+"sequent",
+"substantial"
+]
+},
+{
+"word": "initial",
+"pos": "形",
+"meaning": "最初の、初期の",
+"ipa": "/ɪˈnɪʃl/",
+"example": "The initial reaction to the new rule was negative.",
+"form": "initial",
+"example_ja": "新しい規則に対する最初の反応は否定的だった。",
+"level": 2,
+"derived": [
+"initially 副 最初は",
+"initiate 動 始める"
+],
+"dj": [
+"最後の",
+"中間の",
+"最終的な"
+],
+"de": [
+"essential",
+"official",
+"inertial"
+]
+},
+{
+"word": "original",
+"pos": "形",
+"meaning": "最初の、独創的な",
+"ipa": "/əˈrɪdʒənl/",
+"example": "The original plan had to be changed because of the rain.",
+"form": "original",
+"example_ja": "雨のため、当初の計画を変更しなければならなかった。",
+"level": 1,
+"derived": [
+"originally 副 もともと",
+"origin 名 起源"
+],
+"dj": [
+"模倣の",
+"最終の",
+"ありふれた"
+],
+"de": [
+"ordinal",
+"originate",
+"regional"
+]
+},
+{
+"word": "prior",
+"pos": "形",
+"meaning": "前の、事前の",
+"ipa": "/ˈpraɪər/",
+"example": "You need prior permission to use this room.",
+"form": "prior",
+"example_ja": "この部屋を使うには事前の許可が必要だ。",
+"level": 3,
+"derived": [
+"priority 名 優先事項"
+],
+"dj": [
+"その後の",
+"正式な",
+"最終の"
+],
+"de": [
+"primary",
+"prime",
+"private"
+]
+},
+{
+"word": "overdue",
+"pos": "形",
+"meaning": "期限を過ぎた、遅れている",
+"ipa": "/ˌoʊvərˈduː/",
+"example": "The library book is now two weeks overdue, so I must return it today.",
+"form": "overdue",
+"example_ja": "その図書館の本は返却期限を2週間過ぎているので、今日返さなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"まだ早い",
+"余分の",
+"期限内の"
+],
+"de": [
+"overdone",
+"overdose",
+"outdated"
+]
+},
+{
+"word": "premature",
+"pos": "形",
+"meaning": "時期尚早の、早すぎる",
+"ipa": "/ˌpriːməˈtʊr/",
+"example": "It is premature to judge the results of the experiment.",
+"form": "premature",
+"example_ja": "その実験の結果を判断するのは時期尚早だ。",
+"level": 3,
+"derived": [
+"prematurely 副 早まって"
+],
+"dj": [
+"遅すぎる",
+"成熟した",
+"適切な"
+],
+"de": [
+"primitive",
+"immature",
+"pregnant"
+]
+},
+{
+"word": "timely",
+"pos": "形",
+"meaning": "時宜を得た、タイムリーな",
+"ipa": "/ˈtaɪmli/",
+"example": "Thanks to her timely advice, I avoided a serious mistake.",
+"form": "timely",
+"example_ja": "彼女のタイムリーな助言のおかげで、大きな間違いを避けられた。",
+"level": 3,
+"derived": [
+"time 名 時間"
+],
+"dj": [
+"時代遅れの",
+"遅すぎる",
+"一時的な"
+],
+"de": [
+"timid",
+"tidy",
+"lively"
+]
+},
+{
+"word": "endless",
+"pos": "形",
+"meaning": "終わりのない、果てしない",
+"ipa": "/ˈendləs/",
+"example": "The endless rain made the outdoor festival unpleasant for everyone who came.",
+"form": "endless",
+"example_ja": "降り止まない雨のせいで、屋外の祭りは来た人みんなにとって不快なものになった。",
+"level": 2,
+"derived": [
+"end 名 終わり"
+],
+"dj": [
+"短い",
+"一時的な",
+"限られた"
+],
+"de": [
+"restless",
+"needless",
+"endangered"
+]
+},
+{
+"word": "lengthy",
+"pos": "形",
+"meaning": "長たらしい、長い",
+"ipa": "/ˈleŋθi/",
+"example": "The lengthy speech made many people fall asleep.",
+"form": "lengthy",
+"example_ja": "長い演説のせいで多くの人が眠ってしまった。",
+"level": 3,
+"derived": [
+"length 名 長さ",
+"lengthen 動 長くする"
+],
+"dj": [
+"手短な",
+"力強い",
+"不意の"
+],
+"de": [
+"lengthwise",
+"healthy",
+"lenient"
+]
+},
+{
+"word": "enormous",
+"pos": "形",
+"meaning": "巨大な、莫大な",
+"ipa": "/ɪˈnɔːrməs/",
+"example": "The company made an enormous profit last year.",
+"form": "enormous",
+"example_ja": "その会社は昨年莫大な利益を上げた。",
+"level": 2,
+"derived": [
+"enormously 副 非常に"
+],
+"dj": [
+"ごくわずかな",
+"標準の",
+"適度な"
+],
+"de": [
+"enormity",
+"ominous",
+"immense"
+]
+},
+{
+"word": "immense",
+"pos": "形",
+"meaning": "広大な、計り知れない",
+"ipa": "/ɪˈmens/",
+"example": "The artist's work had an immense influence on later generations.",
+"form": "immense",
+"example_ja": "その芸術家の作品は後世に計り知れない影響を与えた。",
+"level": 3,
+"derived": [
+"immensely 副 非常に"
+],
+"dj": [
+"ごくわずかな",
+"一時的な",
+"目に見えない"
+],
+"de": [
+"intense",
+"immediate",
+"dense"
+]
+},
+{
+"word": "tremendous",
+"pos": "形",
+"meaning": "途方もない、すさまじい",
+"ipa": "/trɪˈmendəs/",
+"example": "The new library is a tremendous help to local students.",
+"form": "tremendous",
+"example_ja": "新しい図書館は地元の学生にとって大きな助けとなっている。",
+"level": 3,
+"derived": [
+"tremendously 副 非常に"
+],
+"dj": [
+"ほんのわずかな",
+"退屈な",
+"形だけの"
+],
+"de": [
+"tremulous",
+"enormous",
+"treacherous"
+]
+},
+{
+"word": "massive",
+"pos": "形",
+"meaning": "巨大な、大規模な",
+"ipa": "/ˈmæsɪv/",
+"example": "A massive wave hit the small fishing boat.",
+"form": "massive",
+"example_ja": "巨大な波が小さな漁船を襲った。",
+"level": 2,
+"derived": [
+"mass 名 塊、大量"
+],
+"dj": [
+"小さな",
+"軽い",
+"穏やかな"
+],
+"de": [
+"passive",
+"missive",
+"massage"
+]
+},
+{
+"word": "vast",
+"pos": "形",
+"meaning": "広大な、膨大な",
+"ipa": "/væst/",
+"example": "A vast desert lies to the north of the city.",
+"form": "vast",
+"example_ja": "その都市の北には広大な砂漠が広がっている。",
+"level": 2,
+"derived": [
+"vastly 副 非常に"
+],
+"dj": [
+"狭い",
+"乏しい",
+"荒れた"
+],
+"de": [
+"vest",
+"vain",
+"vague"
+]
+},
+{
+"word": "considerable",
+"pos": "形",
+"meaning": "かなりの、相当な",
+"ipa": "/kənˈsɪdərəbl/",
+"example": "The project required a considerable amount of time and money.",
+"form": "considerable",
+"example_ja": "そのプロジェクトにはかなりの時間と費用が必要だった。",
+"level": 2,
+"derived": [
+"considerably 副 かなり",
+"consider 動 考慮する"
+],
+"dj": [
+"思いやりのある",
+"わずかな",
+"考慮された"
+],
+"de": [
+"considerate",
+"comfortable",
+"reasonable"
+]
+},
+{
+"word": "significant",
+"pos": "形",
+"meaning": "重要な、著しい",
+"ipa": "/sɪɡˈnɪfɪkənt/",
+"example": "There was a significant difference between the two groups.",
+"form": "significant",
+"example_ja": "2つのグループの間には著しい差があった。",
+"level": 2,
+"derived": [
+"significantly 副 著しく",
+"significance 名 重要性"
+],
+"dj": [
+"取るに足らない",
+"明らかな",
+"疑わしい"
+],
+"de": [
+"magnificent",
+"insignificant",
+"signature"
+]
+},
+{
+"word": "moderate",
+"pos": "形",
+"meaning": "適度な、穏健な",
+"ipa": "/ˈmɑːdərət/",
+"example": "Moderate exercise is good for both the body and the mind.",
+"form": "Moderate",
+"example_ja": "適度な運動は心身ともに良い。",
+"level": 2,
+"derived": [
+"moderately 副 適度に",
+"moderation 名 節度"
+],
+"dj": [
+"極端な",
+"激しい",
+"まったくない"
+],
+"de": [
+"modest",
+"modern",
+"remote"
+]
+},
+{
+"word": "partial",
+"pos": "形",
+"meaning": "部分的な、不公平な",
+"ipa": "/ˈpɑːrʃl/",
+"example": "The company reached only a partial agreement with the union.",
+"form": "partial",
+"example_ja": "会社は組合と部分的な合意に達しただけだった。",
+"level": 2,
+"derived": [
+"partially 副 部分的に",
+"part 名 部分"
+],
+"dj": [
+"完全な",
+"永久的な",
+"公式の"
+],
+"de": [
+"particular",
+"impartial",
+"martial"
+]
+},
+{
+"word": "minimal",
+"pos": "形",
+"meaning": "最小限の、ごくわずかな",
+"ipa": "/ˈmɪnɪml/",
+"example": "The storm caused only minimal damage to the town.",
+"form": "minimal",
+"example_ja": "嵐が町に与えた被害はごくわずかだった。",
+"level": 3,
+"derived": [
+"minimum 名 最小限",
+"minimize 動 最小にする"
+],
+"dj": [
+"最大限の",
+"深刻な",
+"平均的な"
+],
+"de": [
+"minimum",
+"criminal",
+"minor"
+]
+},
+{
+"word": "extreme",
+"pos": "形",
+"meaning": "極端な、極度の",
+"ipa": "/ɪkˈstriːm/",
+"example": "The climbers faced extreme cold near the top of the mountain.",
+"form": "extreme",
+"example_ja": "登山者たちは山頂付近で極度の寒さに直面した。",
+"level": 2,
+"derived": [
+"extremely 副 極端に"
+],
+"dj": [
+"穏やかな",
+"平均的な",
+"外部の"
+],
+"de": [
+"extra",
+"external",
+"supreme"
+]
+},
+{
+"word": "excessive",
+"pos": "形",
+"meaning": "過度の、行き過ぎた",
+"ipa": "/ɪkˈsesɪv/",
+"example": "Excessive use of smartphones can harm your eyesight.",
+"form": "Excessive",
+"example_ja": "スマートフォンの使いすぎは視力を損なうことがある。",
+"level": 3,
+"derived": [
+"excess 名 超過",
+"excessively 副 過度に"
+],
+"dj": [
+"適度な",
+"不十分な",
+"ごくまれな"
+],
+"de": [
+"exclusive",
+"successive",
+"expressive"
+]
+},
+{
+"word": "absolute",
+"pos": "形",
+"meaning": "絶対的な、完全な",
+"ipa": "/ˈæbsəluːt/",
+"example": "The test requires absolute silence from all students.",
+"form": "absolute",
+"example_ja": "試験では全生徒が完全に静かにしていなければならない。",
+"level": 2,
+"derived": [
+"absolutely 副 絶対に"
+],
+"dj": [
+"相対的な",
+"条件つきの",
+"ほぼ完全な"
+],
+"de": [
+"absorbent",
+"abstract",
+"resolute"
+]
+},
+{
+"word": "complete",
+"pos": "形",
+"meaning": "完全な、全部そろった",
+"ipa": "/kəmˈpliːt/",
+"example": "The students handed in a complete set of the documents.",
+"form": "complete",
+"example_ja": "生徒たちは書類一式をそろえて提出した。",
+"level": 1,
+"derived": [
+"completely 副 完全に",
+"completion 名 完成"
+],
+"dj": [
+"不十分な",
+"部分的な",
+"ほぼ終わった"
+],
+"de": [
+"complex",
+"compete",
+"compact"
+]
+},
+{
+"word": "perfect",
+"pos": "形",
+"meaning": "完璧な、申し分ない",
+"ipa": "/ˈpɜːrfɪkt/",
+"example": "Today is a perfect day for a walk in the park.",
+"form": "perfect",
+"example_ja": "今日は公園を散歩するのに申し分のない日だ。",
+"level": 1,
+"derived": [
+"perfectly 副 完璧に",
+"perfection 名 完璧"
+],
+"dj": [
+"欠点だらけの",
+"まあまあの",
+"ほぼ十分な"
+],
+"de": [
+"perfume",
+"prefect",
+"effect"
+]
+},
+{
+"word": "utter",
+"pos": "形",
+"meaning": "まったくの、完全な",
+"ipa": "/ˈʌtər/",
+"example": "The room was in utter darkness when the lights went out.",
+"form": "utter",
+"example_ja": "明かりが消えると、部屋は真っ暗になった。",
+"level": 3,
+"derived": [
+"utterly 副 まったく",
+"utterance 名 発言"
+],
+"dj": [
+"やや薄暗い",
+"部分的な",
+"ごく短い"
+],
+"de": [
+"outer",
+"otter",
+"bitter"
+]
+},
+{
+"word": "mild",
+"pos": "形",
+"meaning": "穏やかな、軽度の",
+"ipa": "/maɪld/",
+"example": "The winters in this region are usually mild.",
+"form": "mild",
+"example_ja": "この地方の冬はたいてい穏やかだ。",
+"level": 1,
+"derived": [
+"mildly 副 穏やかに"
+],
+"dj": [
+"厳しい",
+"極端な",
+"長い"
+],
+"de": [
+"mind",
+"mile",
+"wild"
+]
+},
+{
+"word": "drastic",
+"pos": "形",
+"meaning": "抜本的な、思い切った",
+"ipa": "/ˈdræstɪk/",
+"example": "The government took drastic measures to control prices.",
+"form": "drastic",
+"example_ja": "政府は物価を抑えるために抜本的な対策を講じた。",
+"level": 3,
+"derived": [
+"drastically 副 大幅に"
+],
+"dj": [
+"ごくわずかな",
+"慎重な",
+"一時的な"
+],
+"de": [
+"dramatic",
+"elastic",
+"plastic"
+]
+},
+{
+"word": "dramatic",
+"pos": "形",
+"meaning": "劇的な、目覚ましい",
+"ipa": "/drəˈmætɪk/",
+"example": "The city has seen a dramatic rise in the number of tourists.",
+"form": "dramatic",
+"example_ja": "その都市では観光客の数が劇的に増えた。",
+"level": 2,
+"derived": [
+"dramatically 副 劇的に",
+"drama 名 劇"
+],
+"dj": [
+"わずかな",
+"平凡な",
+"計画された"
+],
+"de": [
+"drastic",
+"automatic",
+"problematic"
+]
+},
+{
+"word": "marginal",
+"pos": "形",
+"meaning": "わずかな、周辺的な",
+"ipa": "/ˈmɑːrdʒɪnl/",
+"example": "There was only a marginal improvement in sales this quarter.",
+"form": "marginal",
+"example_ja": "今期の売り上げはわずかしか改善しなかった。",
+"level": 3,
+"derived": [
+"margin 名 余白、差"
+],
+"dj": [
+"大幅な",
+"中心的な",
+"決定的な"
+],
+"de": [
+"original",
+"regional",
+"virginal"
+]
+},
+{
+"word": "negligible",
+"pos": "形",
+"meaning": "無視できるほどの、取るに足らない",
+"ipa": "/ˈneɡlɪdʒəbl/",
+"example": "The cost of the repair was negligible compared with the benefits.",
+"form": "negligible",
+"example_ja": "修理費用は利益に比べれば無視できる程度だった。",
+"level": 3,
+"derived": [
+"neglect 動 怠る"
+],
+"dj": [
+"莫大な",
+"許容できない",
+"目立つ"
+],
+"de": [
+"negligent",
+"eligible",
+"legible"
+]
+}
+]

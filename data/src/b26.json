@@ -1,0 +1,2481 @@
+[
+{
+"word": "diploma",
+"pos": "名",
+"meaning": "卒業証書、免状",
+"ipa": "/dɪˈploʊmə/",
+"example": "She received her high school diploma in March and started working in April.",
+"form": "diploma",
+"example_ja": "彼女は3月に高校の卒業証書を受け取り、4月から働き始めた。",
+"level": 2,
+"derived": [
+"diplomat 名 外交官"
+],
+"dj": [
+"契約書",
+"領収書",
+"通行許可証"
+],
+"de": [
+"diplomat",
+"doctrine",
+"dilemma"
+]
+},
+{
+"word": "campus",
+"pos": "名",
+"meaning": "（大学の）構内、キャンパス",
+"ipa": "/ˈkæmpəs/",
+"example": "The campus is so large that many students ride bicycles between classes.",
+"form": "campus",
+"example_ja": "キャンパスはとても広いので、多くの学生が授業の合間に自転車に乗る。",
+"level": 1,
+"derived": [],
+"dj": [
+"寮の部屋",
+"学生食堂",
+"入学式"
+],
+"de": [
+"canvas",
+"camper",
+"compass"
+]
+},
+{
+"word": "undergraduate",
+"pos": "名",
+"meaning": "（大学の）学部生",
+"ipa": "/ˌʌndərˈɡrædʒuət/",
+"example": "As an undergraduate, he spent a year studying abroad in Canada.",
+"form": "undergraduate",
+"example_ja": "学部生のとき、彼は1年間カナダに留学した。",
+"level": 3,
+"derived": [],
+"dj": [
+"大学院生",
+"卒業生",
+"聴講生"
+],
+"de": [
+"postgraduate",
+"underground",
+"upgrade"
+]
+},
+{
+"word": "professor",
+"pos": "名",
+"meaning": "教授",
+"ipa": "/prəˈfesər/",
+"example": "The professor asked us to read three chapters before the next class.",
+"form": "professor",
+"example_ja": "教授は私たちに次の授業までに3章を読んでくるよう求めた。",
+"level": 1,
+"derived": [
+"profess 動 〜を公言する"
+],
+"dj": [
+"事務員",
+"校長",
+"図書館員"
+],
+"de": [
+"processor",
+"producer",
+"professional"
+]
+},
+{
+"word": "tutor",
+"pos": "名",
+"meaning": "家庭教師、個別指導教員",
+"ipa": "/ˈtuːtər/",
+"example": "My tutor helps me with math every Wednesday after school.",
+"form": "tutor",
+"example_ja": "家庭教師が毎週水曜の放課後に数学を教えてくれる。",
+"level": 2,
+"derived": [
+"tutorial 名 個別指導の時間"
+],
+"dj": [
+"通訳",
+"保護者",
+"運転手"
+],
+"de": [
+"tumor",
+"tuner",
+"mentor"
+]
+},
+{
+"word": "syllabus",
+"pos": "名",
+"meaning": "講義要綱、シラバス",
+"ipa": "/ˈsɪləbəs/",
+"example": "The syllabus explains how the final grade will be decided.",
+"form": "syllabus",
+"example_ja": "シラバスには最終成績がどのように決まるかが説明されている。",
+"level": 3,
+"derived": [],
+"dj": [
+"試験会場",
+"卒業論文",
+"時間割表の変更"
+],
+"de": [
+"syllable",
+"symbol",
+"surplus"
+]
+},
+{
+"word": "scholar",
+"pos": "名",
+"meaning": "学者",
+"ipa": "/ˈskɑːlər/",
+"example": "The scholar spent twenty years studying ancient Japanese poetry.",
+"form": "scholar",
+"example_ja": "その学者は20年間、古代日本の詩を研究した。",
+"level": 2,
+"derived": [
+"scholarly 形 学問的な"
+],
+"dj": [
+"教師",
+"作家",
+"発明家"
+],
+"de": [
+"scholarship",
+"scalar",
+"schooler"
+]
+},
+{
+"word": "research",
+"pos": "名",
+"meaning": "研究、調査",
+"ipa": "/ˈriːsɜːrtʃ/",
+"example": "Recent research shows that sleep is important for memory.",
+"form": "research",
+"example_ja": "最近の研究は、睡眠が記憶にとって重要であることを示している。",
+"level": 1,
+"derived": [
+"researcher 名 研究者"
+],
+"dj": [
+"復習",
+"報告",
+"宣伝"
+],
+"de": [
+"resource",
+"reserve",
+"resident"
+]
+},
+{
+"word": "pupil",
+"pos": "名",
+"meaning": "生徒、児童",
+"ipa": "/ˈpjuːpl/",
+"example": "Every pupil in the class was asked to bring a dictionary.",
+"form": "pupil",
+"example_ja": "クラスの生徒全員が辞書を持ってくるよう言われた。",
+"level": 2,
+"derived": [],
+"dj": [
+"校長",
+"卒業生",
+"保護者"
+],
+"de": [
+"people",
+"pulpit",
+"puzzle"
+]
+},
+{
+"word": "kindergarten",
+"pos": "名",
+"meaning": "幼稚園",
+"ipa": "/ˈkɪndərɡɑːrtn/",
+"example": "My little sister goes to kindergarten three days a week.",
+"form": "kindergarten",
+"example_ja": "妹は週に3日幼稚園に通っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"保育士",
+"託児所の先生",
+"小学校"
+],
+"de": [
+"kindness",
+"kingdom",
+"garden"
+]
+},
+{
+"word": "plagiarism",
+"pos": "名",
+"meaning": "盗作、剽窃",
+"ipa": "/ˈpleɪdʒərɪzəm/",
+"example": "Plagiarism is taken very seriously at most universities.",
+"form": "Plagiarism",
+"example_ja": "ほとんどの大学で、盗作は非常に深刻に受け止められる。",
+"level": 3,
+"derived": [
+"plagiarize 動 〜を盗用する"
+],
+"dj": [
+"著作権",
+"要約",
+"引用文献"
+],
+"de": [
+"pilgrimage",
+"plasticity",
+"plagiarist"
+]
+},
+{
+"word": "cite",
+"pos": "動",
+"meaning": "〜を引用する、〜を引き合いに出す",
+"ipa": "/saɪt/",
+"example": "You must cite every source you use in your report.",
+"form": "cite",
+"example_ja": "レポートで使う資料はすべて引用元を示さなければならない。",
+"level": 3,
+"derived": [
+"citation 名 引用"
+],
+"dj": [
+"〜を要約する",
+"〜を訂正する",
+"〜を翻訳する"
+],
+"de": [
+"site",
+"sight",
+"incite"
+]
+},
+{
+"word": "citation",
+"pos": "名",
+"meaning": "引用（文）、引用箇所",
+"ipa": "/saɪˈteɪʃn/",
+"example": "Each citation in the paper must include the author and the year.",
+"form": "citation",
+"example_ja": "論文中の各引用には、著者名と年を入れなければならない。",
+"level": 3,
+"derived": [
+"cite 動 〜を引用する"
+],
+"dj": [
+"脚注の削除",
+"題名",
+"目次"
+],
+"de": [
+"situation",
+"vacation",
+"creation"
+]
+},
+{
+"word": "dissertation",
+"pos": "名",
+"meaning": "（博士）論文",
+"ipa": "/ˌdɪsərˈteɪʃn/",
+"example": "She is writing her dissertation on climate change in coastal cities.",
+"form": "dissertation",
+"example_ja": "彼女は沿岸都市の気候変動についての博士論文を書いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"講義ノート",
+"入学願書",
+"研究費"
+],
+"de": [
+"dispensation",
+"dissatisfaction",
+"dedication"
+]
+},
+{
+"word": "survey",
+"pos": "名",
+"meaning": "（アンケート）調査",
+"ipa": "/ˈsɜːrveɪ/",
+"example": "A survey of high school students found that most of them sleep too little.",
+"form": "survey",
+"example_ja": "高校生を対象にした調査で、大半が睡眠不足だとわかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"実験",
+"統計表",
+"試験"
+],
+"de": [
+"servant",
+"surgery",
+"survival"
+]
+},
+{
+"word": "questionnaire",
+"pos": "名",
+"meaning": "アンケート用紙、質問票",
+"ipa": "/ˌkwestʃəˈner/",
+"example": "Please fill out the questionnaire before you leave the room.",
+"form": "questionnaire",
+"example_ja": "部屋を出る前にアンケートに記入してください。",
+"level": 3,
+"derived": [],
+"dj": [
+"願書",
+"答案",
+"招待状"
+],
+"de": [
+"question",
+"quotation",
+"questioner"
+]
+},
+{
+"word": "sample",
+"pos": "名",
+"meaning": "標本、見本、サンプル",
+"ipa": "/ˈsæmpl/",
+"example": "The scientists collected a sample of water from the river.",
+"form": "sample",
+"example_ja": "科学者たちは川から水のサンプルを採取した。",
+"level": 2,
+"derived": [],
+"dj": [
+"報告書",
+"地図",
+"道具"
+],
+"de": [
+"simple",
+"temple",
+"ample"
+]
+},
+{
+"word": "methodology",
+"pos": "名",
+"meaning": "研究方法、方法論",
+"ipa": "/ˌmeθəˈdɑːlədʒi/",
+"example": "The methodology of this study has been criticized by several experts.",
+"form": "methodology",
+"example_ja": "この研究の方法論は、複数の専門家に批判されてきた。",
+"level": 3,
+"derived": [
+"method 名 方法"
+],
+"dj": [
+"結論",
+"参考文献",
+"仮説"
+],
+"de": [
+"meteorology",
+"mythology",
+"technology"
+]
+},
+{
+"word": "journal",
+"pos": "名",
+"meaning": "学術雑誌、日誌",
+"ipa": "/ˈdʒɜːrnl/",
+"example": "Her findings were published in a well-known scientific journal.",
+"form": "journal",
+"example_ja": "彼女の研究成果は有名な科学雑誌に掲載された。",
+"level": 2,
+"derived": [
+"journalist 名 記者"
+],
+"dj": [
+"新聞の広告",
+"教科書",
+"辞書"
+],
+"de": [
+"journey",
+"jargon",
+"tournament"
+]
+},
+{
+"word": "revise",
+"pos": "動",
+"meaning": "〜を改訂する、〜を見直す、復習する",
+"ipa": "/rɪˈvaɪz/",
+"example": "The teacher asked us to revise our essays before handing them in.",
+"form": "revise",
+"example_ja": "先生は、提出する前にエッセイを見直すよう私たちに言った。",
+"level": 2,
+"derived": [
+"revision 名 改訂、復習"
+],
+"dj": [
+"〜を暗記する",
+"〜を採点する",
+"〜を中断する"
+],
+"de": [
+"devise",
+"advise",
+"review"
+]
+},
+{
+"word": "submit",
+"pos": "動",
+"meaning": "〜を提出する、服従する",
+"ipa": "/səbˈmɪt/",
+"example": "Students must submit their reports by noon on Friday.",
+"form": "submit",
+"example_ja": "学生は金曜の正午までにレポートを提出しなければならない。",
+"level": 2,
+"derived": [
+"submission 名 提出"
+],
+"dj": [
+"〜を発表する",
+"〜を返却する",
+"〜を破棄する"
+],
+"de": [
+"admit",
+"summit",
+"permit"
+]
+},
+{
+"word": "memorize",
+"pos": "動",
+"meaning": "〜を暗記する",
+"ipa": "/ˈmeməraɪz/",
+"example": "I tried to memorize fifty new words before the test.",
+"form": "memorize",
+"example_ja": "私はテストの前に新しい単語を50個暗記しようとした。",
+"level": 1,
+"derived": [
+"memory 名 記憶"
+],
+"dj": [
+"〜を翻訳する",
+"〜を採点する",
+"〜を発音する"
+],
+"de": [
+"memorial",
+"summarize",
+"minimize"
+]
+},
+{
+"word": "cram",
+"pos": "動",
+"meaning": "詰め込み勉強をする、〜を詰め込む",
+"ipa": "/kræm/",
+"example": "He stayed up all night to cram for the history exam.",
+"form": "cram",
+"example_ja": "彼は歴史の試験のために徹夜で詰め込み勉強をした。",
+"level": 3,
+"derived": [],
+"dj": [
+"遅刻する",
+"カンニングする",
+"復習を省略する"
+],
+"de": [
+"clam",
+"crash",
+"cream"
+]
+},
+{
+"word": "diligent",
+"pos": "形",
+"meaning": "勤勉な、熱心な",
+"ipa": "/ˈdɪlɪdʒənt/",
+"example": "She is a diligent student who never skips her homework.",
+"form": "diligent",
+"example_ja": "彼女は宿題を決して怠らない勤勉な生徒だ。",
+"level": 3,
+"derived": [
+"diligence 名 勤勉"
+],
+"dj": [
+"怠惰な",
+"臆病な",
+"気まぐれな"
+],
+"de": [
+"different",
+"intelligent",
+"negligent"
+]
+},
+{
+"word": "curious",
+"pos": "形",
+"meaning": "好奇心の強い、不思議な",
+"ipa": "/ˈkjʊriəs/",
+"example": "Young children are naturally curious about the world around them.",
+"form": "curious",
+"example_ja": "幼い子どもは周りの世界に対して生まれつき好奇心が強い。",
+"level": 1,
+"derived": [
+"curiosity 名 好奇心"
+],
+"dj": [
+"退屈な",
+"用心深い",
+"無関心な"
+],
+"de": [
+"serious",
+"furious",
+"cautious"
+]
+},
+{
+"word": "gifted",
+"pos": "形",
+"meaning": "才能のある",
+"ipa": "/ˈɡɪftɪd/",
+"example": "The school offers special classes for gifted children.",
+"form": "gifted",
+"example_ja": "その学校は才能のある子ども向けの特別クラスを設けている。",
+"level": 2,
+"derived": [
+"gift 名 才能、贈り物"
+],
+"dj": [
+"年上の",
+"寛大な",
+"障害のある"
+],
+"de": [
+"lifted",
+"drifted",
+"shifted"
+]
+},
+{
+"word": "intelligence",
+"pos": "名",
+"meaning": "知能、知性、情報",
+"ipa": "/ɪnˈtelɪdʒəns/",
+"example": "Intelligence cannot be measured by a single test alone.",
+"form": "Intelligence",
+"example_ja": "知能は1回のテストだけでは測れない。",
+"level": 2,
+"derived": [
+"intelligent 形 聡明な"
+],
+"dj": [
+"体力",
+"忍耐",
+"想像力の欠如"
+],
+"de": [
+"intelligible",
+"intention",
+"intellect"
+]
+},
+{
+"word": "intelligent",
+"pos": "形",
+"meaning": "知能の高い、聡明な",
+"ipa": "/ɪnˈtelɪdʒənt/",
+"example": "Dolphins are known to be highly intelligent animals.",
+"form": "intelligent",
+"example_ja": "イルカは非常に知能の高い動物として知られている。",
+"level": 2,
+"derived": [
+"intelligence 名 知能"
+],
+"dj": [
+"勇敢な",
+"従順な",
+"騒がしい"
+],
+"de": [
+"intelligible",
+"diligent",
+"intellectual"
+]
+},
+{
+"word": "knowledge",
+"pos": "名",
+"meaning": "知識",
+"ipa": "/ˈnɑːlɪdʒ/",
+"example": "Reading books is a good way to gain knowledge about other cultures.",
+"form": "knowledge",
+"example_ja": "読書は他の文化についての知識を得るよい方法だ。",
+"level": 1,
+"derived": [
+"knowledgeable 形 博識な"
+],
+"dj": [
+"経験",
+"技術",
+"意見"
+],
+"de": [
+"acknowledge",
+"college",
+"language"
+]
+},
+{
+"word": "talent",
+"pos": "名",
+"meaning": "才能、才能のある人",
+"ipa": "/ˈtælənt/",
+"example": "He has a real talent for drawing and wants to attend art school.",
+"form": "talent",
+"example_ja": "彼には絵の本当の才能があり、美術学校に通いたいと思っている。",
+"level": 1,
+"derived": [
+"talented 形 才能のある"
+],
+"dj": [
+"努力",
+"運",
+"習慣"
+],
+"de": [
+"tolerant",
+"talon",
+"tablet"
+]
+},
+{
+"word": "comprehend",
+"pos": "動",
+"meaning": "〜を理解する",
+"ipa": "/ˌkɑːmprɪˈhend/",
+"example": "Young children cannot comprehend such very complex ideas.",
+"form": "comprehend",
+"example_ja": "幼い子どもはそのような非常に複雑な考えを理解できない。",
+"level": 3,
+"derived": [
+"comprehension 名 理解"
+],
+"dj": [
+"〜を包含する",
+"〜を記録する",
+"〜を否定する"
+],
+"de": [
+"apprehend",
+"comprise",
+"reprehend"
+]
+},
+{
+"word": "comprehension",
+"pos": "名",
+"meaning": "理解（力）",
+"ipa": "/ˌkɑːmprɪˈhenʃn/",
+"example": "The reading comprehension section of the exam was very difficult.",
+"form": "comprehension",
+"example_ja": "試験の読解問題はとても難しかった。",
+"level": 3,
+"derived": [
+"comprehend 動 〜を理解する"
+],
+"dj": [
+"圧縮",
+"補償",
+"暗唱"
+],
+"de": [
+"apprehension",
+"compression",
+"competition"
+]
+},
+{
+"word": "instruct",
+"pos": "動",
+"meaning": "〜を教える、〜に指示する",
+"ipa": "/ɪnˈstrʌkt/",
+"example": "The coach instructed the players to run five laps around the field.",
+"form": "instructed",
+"example_ja": "コーチは選手たちにグラウンドを5周走るよう指示した。",
+"level": 2,
+"derived": [
+"instruction 名 指示",
+"instructor 名 指導者"
+],
+"dj": [
+"〜を妨げる",
+"〜を建設する",
+"〜を観察する"
+],
+"de": [
+"construct",
+"destruct",
+"obstruct"
+]
+},
+{
+"word": "instructor",
+"pos": "名",
+"meaning": "指導者、講師、インストラクター",
+"ipa": "/ɪnˈstrʌktər/",
+"example": "Our swimming instructor is patient and kind to beginners.",
+"form": "instructor",
+"example_ja": "私たちの水泳の指導員は初心者に辛抱強く親切だ。",
+"level": 2,
+"derived": [
+"instruct 動 〜を教える"
+],
+"dj": [
+"建築士",
+"運転手",
+"案内人"
+],
+"de": [
+"instrument",
+"constructor",
+"inspector"
+]
+},
+{
+"word": "tutorial",
+"pos": "名",
+"meaning": "個別指導（の時間）、使い方の解説",
+"ipa": "/tuːˈtɔːriəl/",
+"example": "We have a small tutorial every Thursday to discuss our essays.",
+"form": "tutorial",
+"example_ja": "私たちは毎週木曜に少人数の個別指導で、エッセイについて話し合う。",
+"level": 3,
+"derived": [
+"tutor 名 家庭教師"
+],
+"dj": [
+"総合試験",
+"春期講習",
+"卒業式"
+],
+"de": [
+"territorial",
+"editorial",
+"memorial"
+]
+},
+{
+"word": "seminar",
+"pos": "名",
+"meaning": "ゼミ、演習、セミナー",
+"ipa": "/ˈsemɪnɑːr/",
+"example": "Each student gave a short presentation in the seminar.",
+"form": "seminar",
+"example_ja": "ゼミでは、各学生が短い発表を行った。",
+"level": 2,
+"derived": [],
+"dj": [
+"入学試験",
+"運動会",
+"面接"
+],
+"de": [
+"seminary",
+"similar",
+"summer"
+]
+},
+{
+"word": "conference",
+"pos": "名",
+"meaning": "会議、学会",
+"ipa": "/ˈkɑːnfərəns/",
+"example": "Researchers from many countries attended the international conference in Kyoto.",
+"form": "conference",
+"example_ja": "多くの国の研究者が京都での国際会議に出席した。",
+"level": 2,
+"derived": [
+"confer 動 協議する"
+],
+"dj": [
+"講義",
+"展覧会",
+"祝賀会"
+],
+"de": [
+"confidence",
+"conscience",
+"preference"
+]
+},
+{
+"word": "degree",
+"pos": "名",
+"meaning": "学位、程度、（温度・角度の）度",
+"ipa": "/dɪˈɡriː/",
+"example": "He earned a master's degree in physics from a famous university.",
+"form": "degree",
+"example_ja": "彼は有名な大学で物理学の修士号を取得した。",
+"level": 1,
+"derived": [],
+"dj": [
+"奨学金",
+"単位の数",
+"資格試験"
+],
+"de": [
+"decree",
+"agree",
+"degrade"
+]
+},
+{
+"word": "major",
+"pos": "名",
+"meaning": "専攻（科目）",
+"ipa": "/ˈmeɪdʒər/",
+"example": "My major is economics, but I am also interested in art history.",
+"form": "major",
+"example_ja": "私の専攻は経済学だが、美術史にも興味がある。",
+"level": 2,
+"derived": [
+"majority 名 大多数"
+],
+"dj": [
+"必修科目",
+"卒業年度",
+"成績評価"
+],
+"de": [
+"mayor",
+"manner",
+"minor"
+]
+},
+{
+"word": "elective",
+"pos": "名",
+"meaning": "選択科目",
+"ipa": "/ɪˈlektɪv/",
+"example": "I chose French as my elective because I want to visit Paris someday.",
+"form": "elective",
+"example_ja": "いつかパリを訪れたいので、選択科目にフランス語を選んだ。",
+"level": 3,
+"derived": [
+"elect 動 〜を選ぶ"
+],
+"dj": [
+"必修科目",
+"補習授業",
+"特別講義"
+],
+"de": [
+"effective",
+"selective",
+"collective"
+]
+},
+{
+"word": "compulsory",
+"pos": "形",
+"meaning": "義務的な、必修の",
+"ipa": "/kəmˈpʌlsəri/",
+"example": "Education is compulsory for children between six and fifteen years old.",
+"form": "compulsory",
+"example_ja": "6歳から15歳の子どもにとって教育は義務である。",
+"level": 3,
+"derived": [
+"compel 動 〜を強いる"
+],
+"dj": [
+"自発的な",
+"任意の",
+"一時的な"
+],
+"de": [
+"compulsive",
+"complementary",
+"compensatory"
+]
+},
+{
+"word": "mandatory",
+"pos": "形",
+"meaning": "義務的な、強制の",
+"ipa": "/ˈmændətɔːri/",
+"example": "Attendance at the first lecture is mandatory for all new students.",
+"form": "mandatory",
+"example_ja": "最初の講義への出席は新入生全員に義務づけられている。",
+"level": 3,
+"derived": [
+"mandate 名 命令、権限"
+],
+"dj": [
+"推奨される",
+"秘密の",
+"臨時の"
+],
+"de": [
+"voluntary",
+"mandolin",
+"monetary"
+]
+},
+{
+"word": "attendance",
+"pos": "名",
+"meaning": "出席、出席者数",
+"ipa": "/əˈtendəns/",
+"example": "Good attendance is important if you want to pass this course.",
+"form": "attendance",
+"example_ja": "この科目に合格したいなら、きちんと出席することが重要だ。",
+"level": 2,
+"derived": [
+"attend 動 出席する"
+],
+"dj": [
+"欠点",
+"成績",
+"入場料"
+],
+"de": [
+"attention",
+"acceptance",
+"assistance"
+]
+},
+{
+"word": "absence",
+"pos": "名",
+"meaning": "欠席、不在、欠如",
+"ipa": "/ˈæbsəns/",
+"example": "His absence from class for two weeks worried his teachers.",
+"form": "absence",
+"example_ja": "彼が2週間授業を欠席したので、先生たちは心配した。",
+"level": 2,
+"derived": [
+"absent 形 欠席の"
+],
+"dj": [
+"到着",
+"存在",
+"遅刻"
+],
+"de": [
+"absorb",
+"essence",
+"abstract"
+]
+},
+{
+"word": "punctual",
+"pos": "形",
+"meaning": "時間を守る、時間厳守の",
+"ipa": "/ˈpʌŋktʃuəl/",
+"example": "Our teacher is always punctual and starts class exactly on time.",
+"form": "punctual",
+"example_ja": "先生はいつも時間に正確で、ちょうど時間通りに授業を始める。",
+"level": 3,
+"derived": [
+"punctuality 名 時間厳守"
+],
+"dj": [
+"几帳面な",
+"厳格な",
+"おおらかな"
+],
+"de": [
+"practical",
+"punctured",
+"actual"
+]
+},
+{
+"word": "admission",
+"pos": "名",
+"meaning": "入学（許可）、入場、承認",
+"ipa": "/ədˈmɪʃn/",
+"example": "Admission to the university depends mainly on the entrance exam.",
+"form": "Admission",
+"example_ja": "その大学への入学は、主に入学試験によって決まる。",
+"level": 2,
+"derived": [
+"admit 動 〜を認める"
+],
+"dj": [
+"卒業",
+"退学",
+"転校"
+],
+"de": [
+"permission",
+"submission",
+"emission"
+]
+},
+{
+"word": "applicant",
+"pos": "名",
+"meaning": "応募者、志願者",
+"ipa": "/ˈæplɪkənt/",
+"example": "Over a thousand applicants took the entrance exam this year.",
+"form": "applicants",
+"example_ja": "今年は1000人以上の志願者が入学試験を受けた。",
+"level": 2,
+"derived": [
+"apply 動 申し込む",
+"application 名 申込み"
+],
+"dj": [
+"採用担当者",
+"合格者",
+"保証人"
+],
+"de": [
+"appliance",
+"appointment",
+"opponent"
+]
+},
+{
+"word": "qualification",
+"pos": "名",
+"meaning": "資格、適性",
+"ipa": "/ˌkwɑːlɪfɪˈkeɪʃn/",
+"example": "A teaching qualification is required to work at a public school.",
+"form": "qualification",
+"example_ja": "公立学校で働くには教員資格が必要だ。",
+"level": 3,
+"derived": [
+"qualify 動 資格を得る"
+],
+"dj": [
+"品質",
+"数量",
+"一覧表"
+],
+"de": [
+"quantification",
+"clarification",
+"justification"
+]
+},
+{
+"word": "certificate",
+"pos": "名",
+"meaning": "証明書、免許状",
+"ipa": "/sərˈtɪfɪkət/",
+"example": "He received a certificate for finishing the English course.",
+"form": "certificate",
+"example_ja": "彼は英語講座の修了証を受け取った。",
+"level": 2,
+"derived": [
+"certify 動 〜を証明する"
+],
+"dj": [
+"招待状",
+"保険証",
+"許可なしの入場"
+],
+"de": [
+"certain",
+"certainty",
+"cigarette"
+]
+},
+{
+"word": "fellowship",
+"pos": "名",
+"meaning": "研究奨励金、仲間意識、交友",
+"ipa": "/ˈfeloʊʃɪp/",
+"example": "She won a fellowship to continue her research in Germany.",
+"form": "fellowship",
+"example_ja": "彼女はドイツで研究を続けるための奨励金を獲得した。",
+"level": 3,
+"derived": [
+"fellow 名 仲間"
+],
+"dj": [
+"留学の申込書",
+"学費の免除通知",
+"卒業式の招待"
+],
+"de": [
+"friendship",
+"scholarship",
+"citizenship"
+]
+},
+{
+"word": "grant",
+"pos": "名",
+"meaning": "補助金、助成金",
+"ipa": "/ɡrænt/",
+"example": "The research team received a large grant from the government.",
+"form": "grant",
+"example_ja": "研究チームは政府から多額の助成金を受け取った。",
+"level": 2,
+"derived": [],
+"dj": [
+"罰金",
+"借金",
+"手数料"
+],
+"de": [
+"grand",
+"grind",
+"grunt"
+]
+},
+{
+"word": "sponsor",
+"pos": "動",
+"meaning": "〜を後援する、〜に資金を出す",
+"ipa": "/ˈspɑːnsər/",
+"example": "A local company agreed to sponsor the school science fair.",
+"form": "sponsor",
+"example_ja": "地元の会社が学校の科学フェアを後援することに同意した。",
+"level": 2,
+"derived": [
+"sponsorship 名 後援"
+],
+"dj": [
+"〜を中止する",
+"〜を批判する",
+"〜を運営する"
+],
+"de": [
+"sponge",
+"spouse",
+"spinster"
+]
+},
+{
+"word": "observe",
+"pos": "動",
+"meaning": "〜を観察する、〜に気づく、〜を守る",
+"ipa": "/əbˈzɜːrv/",
+"example": "The students observed how the plant grew over several weeks.",
+"form": "observed",
+"example_ja": "生徒たちは数週間にわたり、その植物がどう育つかを観察した。",
+"level": 2,
+"derived": [
+"observation 名 観察"
+],
+"dj": [
+"〜を記録する",
+"〜を妨害する",
+"〜を予想する"
+],
+"de": [
+"absorb",
+"reserve",
+"deserve"
+]
+},
+{
+"word": "observation",
+"pos": "名",
+"meaning": "観察、観測、意見",
+"ipa": "/ˌɑːbzərˈveɪʃn/",
+"example": "Careful observation of the stars led her to an important discovery.",
+"form": "observation",
+"example_ja": "星を注意深く観察したことで、彼女は重要な発見をした。",
+"level": 2,
+"derived": [
+"observe 動 〜を観察する"
+],
+"dj": [
+"実験",
+"計算",
+"推測"
+],
+"de": [
+"reservation",
+"conservation",
+"observance"
+]
+},
+{
+"word": "measure",
+"pos": "動",
+"meaning": "〜を測る、〜の寸法がある",
+"ipa": "/ˈmeʒər/",
+"example": "Scientists use special tools to measure the temperature of the ocean.",
+"form": "measure",
+"example_ja": "科学者は特別な道具を使って海の温度を測る。",
+"level": 1,
+"derived": [
+"measurement 名 測定"
+],
+"dj": [
+"〜を比べる",
+"〜を切る",
+"〜を混ぜる"
+],
+"de": [
+"pleasure",
+"treasure",
+"mature"
+]
+},
+{
+"word": "calculate",
+"pos": "動",
+"meaning": "〜を計算する、〜を見積もる",
+"ipa": "/ˈkælkjuleɪt/",
+"example": "Can you calculate the area of this triangle without a calculator?",
+"form": "calculate",
+"example_ja": "電卓なしでこの三角形の面積を計算できますか。",
+"level": 2,
+"derived": [
+"calculation 名 計算",
+"calculator 名 計算機"
+],
+"dj": [
+"〜を予言する",
+"〜を記入する",
+"〜を整理する"
+],
+"de": [
+"circulate",
+"calendar",
+"accumulate"
+]
+},
+{
+"word": "equation",
+"pos": "名",
+"meaning": "方程式、等式",
+"ipa": "/ɪˈkweɪʒn/",
+"example": "The students worked together to solve the difficult equation.",
+"form": "equation",
+"example_ja": "生徒たちは協力してその難しい方程式を解いた。",
+"level": 2,
+"derived": [
+"equal 形 等しい"
+],
+"dj": [
+"図形",
+"定理",
+"分数"
+],
+"de": [
+"education",
+"equator",
+"equality"
+]
+},
+{
+"word": "formula",
+"pos": "名",
+"meaning": "公式、方式",
+"ipa": "/ˈfɔːrmjələ/",
+"example": "You need to memorize this formula to solve the problem quickly.",
+"form": "formula",
+"example_ja": "この問題を素早く解くには、この公式を暗記する必要がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"定義",
+"証拠",
+"問題集"
+],
+"de": [
+"format",
+"former",
+"fortune"
+]
+},
+{
+"word": "geometry",
+"pos": "名",
+"meaning": "幾何学",
+"ipa": "/dʒiˈɑːmətri/",
+"example": "We learned in geometry that the angles of a triangle add up to 180 degrees.",
+"form": "geometry",
+"example_ja": "幾何学で、三角形の角の和は180度になることを習った。",
+"level": 2,
+"derived": [],
+"dj": [
+"代数学",
+"地理学",
+"統計学"
+],
+"de": [
+"geography",
+"geology",
+"symmetry"
+]
+},
+{
+"word": "algebra",
+"pos": "名",
+"meaning": "代数（学）",
+"ipa": "/ˈældʒɪbrə/",
+"example": "Algebra uses letters such as x and y to represent unknown numbers.",
+"form": "Algebra",
+"example_ja": "代数ではxやyなどの文字を使って未知の数を表す。",
+"level": 2,
+"derived": [],
+"dj": [
+"幾何学",
+"微積分",
+"確率論"
+],
+"de": [
+"algae",
+"alphabet",
+"algorithm"
+]
+},
+{
+"word": "arithmetic",
+"pos": "名",
+"meaning": "算数、算術",
+"ipa": "/əˈrɪθmətɪk/",
+"example": "Children first learn basic arithmetic, such as adding and subtracting.",
+"form": "arithmetic",
+"example_ja": "子どもたちはまず、足し算や引き算などの基本的な算数を学ぶ。",
+"level": 3,
+"derived": [],
+"dj": [
+"作文",
+"理科の実験",
+"書道"
+],
+"de": [
+"aromatic",
+"asthmatic",
+"alphabetic"
+]
+},
+{
+"word": "calculus",
+"pos": "名",
+"meaning": "微積分（学）",
+"ipa": "/ˈkælkjələs/",
+"example": "Calculus is used to study how things change over time.",
+"form": "Calculus",
+"example_ja": "微積分は、物事が時間とともにどう変化するかを調べるのに使われる。",
+"level": 3,
+"derived": [],
+"dj": [
+"幾何学",
+"論理学",
+"天文学"
+],
+"de": [
+"calendar",
+"callus",
+"culture"
+]
+},
+{
+"word": "probability",
+"pos": "名",
+"meaning": "確率、見込み",
+"ipa": "/ˌprɑːbəˈbɪləti/",
+"example": "The probability of getting heads when you toss a coin is one half.",
+"form": "probability",
+"example_ja": "コインを投げて表が出る確率は2分の1だ。",
+"level": 2,
+"derived": [
+"probable 形 ありそうな"
+],
+"dj": [
+"平均値",
+"誤差",
+"割合の合計"
+],
+"de": [
+"possibility",
+"responsibility",
+"property"
+]
+},
+{
+"word": "logic",
+"pos": "名",
+"meaning": "論理、論理学",
+"ipa": "/ˈlɑːdʒɪk/",
+"example": "There is no logic in his argument, so nobody believed him.",
+"form": "logic",
+"example_ja": "彼の主張には筋が通っていないので、誰も信じなかった。",
+"level": 2,
+"derived": [
+"logical 形 論理的な"
+],
+"dj": [
+"感情",
+"直感",
+"記憶"
+],
+"de": [
+"logo",
+"magic",
+"legend"
+]
+},
+{
+"word": "theorem",
+"pos": "名",
+"meaning": "定理",
+"ipa": "/ˈθiːərəm/",
+"example": "The teacher showed us how to prove the famous theorem step by step.",
+"form": "theorem",
+"example_ja": "先生は、その有名な定理を一歩ずつ証明する方法を示してくれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"定義",
+"公式の暗記法",
+"仮説の撤回"
+],
+"de": [
+"theory",
+"thermos",
+"therapy"
+]
+},
+{
+"word": "biology",
+"pos": "名",
+"meaning": "生物学",
+"ipa": "/baɪˈɑːlədʒi/",
+"example": "In biology class, we studied how cells divide.",
+"form": "biology",
+"example_ja": "生物の授業で、私たちは細胞がどのように分裂するかを学んだ。",
+"level": 1,
+"derived": [
+"biologist 名 生物学者"
+],
+"dj": [
+"地質学",
+"物理学",
+"天文学"
+],
+"de": [
+"biography",
+"ecology",
+"geology"
+]
+},
+{
+"word": "chemistry",
+"pos": "名",
+"meaning": "化学",
+"ipa": "/ˈkemɪstri/",
+"example": "Chemistry is the study of what substances are made of.",
+"form": "Chemistry",
+"example_ja": "化学は、物質が何でできているかを研究する学問だ。",
+"level": 1,
+"derived": [
+"chemist 名 化学者"
+],
+"dj": [
+"薬学",
+"生物学",
+"工学"
+],
+"de": [
+"chemical",
+"history",
+"mystery"
+]
+},
+{
+"word": "physics",
+"pos": "名",
+"meaning": "物理学",
+"ipa": "/ˈfɪzɪks/",
+"example": "Physics explains why objects fall to the ground.",
+"form": "Physics",
+"example_ja": "物理学は、物体がなぜ地面に落ちるかを説明する。",
+"level": 1,
+"derived": [
+"physicist 名 物理学者"
+],
+"dj": [
+"体育",
+"医学",
+"数学"
+],
+"de": [
+"physician",
+"physical",
+"topics"
+]
+},
+{
+"word": "geography",
+"pos": "名",
+"meaning": "地理（学）",
+"ipa": "/dʒiˈɑːɡrəfi/",
+"example": "Our geography teacher showed us maps of every continent.",
+"form": "geography",
+"example_ja": "地理の先生は私たちにすべての大陸の地図を見せてくれた。",
+"level": 1,
+"derived": [
+"geographical 形 地理的な"
+],
+"dj": [
+"歴史",
+"地質学",
+"天文学"
+],
+"de": [
+"geometry",
+"biography",
+"photography"
+]
+},
+{
+"word": "geology",
+"pos": "名",
+"meaning": "地質学",
+"ipa": "/dʒiˈɑːlədʒi/",
+"example": "Geology helps us understand how mountains and valleys were formed.",
+"form": "Geology",
+"example_ja": "地質学は、山や谷がどのようにできたかを理解する助けとなる。",
+"level": 3,
+"derived": [
+"geologist 名 地質学者"
+],
+"dj": [
+"気象学",
+"生態学",
+"考古学"
+],
+"de": [
+"geography",
+"geometry",
+"ecology"
+]
+},
+{
+"word": "psychology",
+"pos": "名",
+"meaning": "心理学、心理",
+"ipa": "/saɪˈkɑːlədʒi/",
+"example": "She wants to study psychology to understand why people behave differently.",
+"form": "psychology",
+"example_ja": "彼女は、人がなぜ違う行動をとるのかを理解するために心理学を学びたいと思っている。",
+"level": 2,
+"derived": [
+"psychologist 名 心理学者"
+],
+"dj": [
+"社会学",
+"生理学",
+"哲学"
+],
+"de": [
+"psychiatry",
+"technology",
+"pathology"
+]
+},
+{
+"word": "sociology",
+"pos": "名",
+"meaning": "社会学",
+"ipa": "/ˌsoʊsiˈɑːlədʒi/",
+"example": "Sociology examines how people live and work together in groups.",
+"form": "Sociology",
+"example_ja": "社会学は、人々が集団の中でどのように共に暮らし働くかを研究する。",
+"level": 3,
+"derived": [
+"sociologist 名 社会学者"
+],
+"dj": [
+"心理学",
+"経済学",
+"人類学"
+],
+"de": [
+"society",
+"biology",
+"sociable"
+]
+},
+{
+"word": "economics",
+"pos": "名",
+"meaning": "経済学",
+"ipa": "/ˌekəˈnɑːmɪks/",
+"example": "He studied economics at university and now works at a bank.",
+"form": "economics",
+"example_ja": "彼は大学で経済学を学び、今は銀行で働いている。",
+"level": 2,
+"derived": [
+"economy 名 経済",
+"economist 名 経済学者"
+],
+"dj": [
+"会計",
+"商業",
+"家政学"
+],
+"de": [
+"economy",
+"electronics",
+"ethics"
+]
+},
+{
+"word": "humanities",
+"pos": "名",
+"meaning": "人文科学",
+"ipa": "/hjuːˈmænətiz/",
+"example": "Students in the humanities often study history, literature, and philosophy.",
+"form": "humanities",
+"example_ja": "人文科学の学生は、しばしば歴史、文学、哲学を学ぶ。",
+"level": 3,
+"derived": [
+"humanity 名 人類"
+],
+"dj": [
+"自然科学",
+"工学",
+"社会福祉"
+],
+"de": [
+"humanity",
+"humidity",
+"humility"
+]
+},
+{
+"word": "encyclopedia",
+"pos": "名",
+"meaning": "百科事典",
+"ipa": "/ɪnˌsaɪkləˈpiːdiə/",
+"example": "I looked up the word in the encyclopedia in the school library.",
+"form": "encyclopedia",
+"example_ja": "私は学校図書館の百科事典でその言葉を調べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"年鑑",
+"地図帳",
+"電話帳"
+],
+"de": [
+"epidemic",
+"encyclical",
+"enterprise"
+]
+},
+{
+"word": "dictionary",
+"pos": "名",
+"meaning": "辞書、辞典",
+"ipa": "/ˈdɪkʃəneri/",
+"example": "If you do not know a word, look it up in a dictionary.",
+"form": "dictionary",
+"example_ja": "言葉がわからなければ、辞書で調べなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"日記帳",
+"参考書",
+"問題集"
+],
+"de": [
+"diary",
+"direction",
+"dictation"
+]
+},
+{
+"word": "footnote",
+"pos": "名",
+"meaning": "脚注",
+"ipa": "/ˈfʊtnoʊt/",
+"example": "The author explained the difficult term in a footnote at the bottom of the page.",
+"form": "footnote",
+"example_ja": "著者はそのページの下の脚注で、難しい用語を説明した。",
+"level": 3,
+"derived": [],
+"dj": [
+"見出し",
+"索引",
+"余白"
+],
+"de": [
+"footprint",
+"foothold",
+"endnote"
+]
+},
+{
+"word": "manuscript",
+"pos": "名",
+"meaning": "原稿、写本",
+"ipa": "/ˈmænjuskrɪpt/",
+"example": "The writer sent the manuscript to the publisher last month.",
+"form": "manuscript",
+"example_ja": "その作家は先月、出版社に原稿を送った。",
+"level": 3,
+"derived": [],
+"dj": [
+"広告",
+"契約書",
+"目録"
+],
+"de": [
+"monument",
+"transcript",
+"manufacture"
+]
+},
+{
+"word": "scholarly",
+"pos": "形",
+"meaning": "学問的な、学者らしい",
+"ipa": "/ˈskɑːlərli/",
+"example": "The professor has published many scholarly articles about medieval history.",
+"form": "scholarly",
+"example_ja": "その教授は中世史に関する多くの学術論文を発表している。",
+"level": 3,
+"derived": [
+"scholar 名 学者"
+],
+"dj": [
+"大衆的な",
+"娯楽的な",
+"政治的な"
+],
+"de": [
+"scholarship",
+"early",
+"solitary"
+]
+},
+{
+"word": "inquiry",
+"pos": "名",
+"meaning": "調査、問い合わせ、探究",
+"ipa": "/ɪnˈkwaɪəri/",
+"example": "Scientific inquiry begins with asking a good question.",
+"form": "inquiry",
+"example_ja": "科学的な探究は、よい問いを立てることから始まる。",
+"level": 3,
+"derived": [
+"inquire 動 尋ねる"
+],
+"dj": [
+"回答",
+"試験",
+"議論の終結"
+],
+"de": [
+"enquiry",
+"injury",
+"inquest"
+]
+},
+{
+"word": "explore",
+"pos": "動",
+"meaning": "〜を探検する、〜を探究する",
+"ipa": "/ɪkˈsplɔːr/",
+"example": "The class will explore the causes of the war in today's discussion.",
+"form": "explore",
+"example_ja": "クラスは今日の議論で、その戦争の原因を探る。",
+"level": 1,
+"derived": [
+"exploration 名 探検"
+],
+"dj": [
+"〜を暗記する",
+"〜を輸出する",
+"〜を爆発させる"
+],
+"de": [
+"explode",
+"explain",
+"implore"
+]
+},
+{
+"word": "conduct",
+"pos": "動",
+"meaning": "〜を行う、〜を指揮する",
+"ipa": "/kənˈdʌkt/",
+"example": "The team conducted an experiment to test the new method.",
+"form": "conducted",
+"example_ja": "チームは新しい方法を試すために実験を行った。",
+"level": 2,
+"derived": [
+"conductor 名 指揮者"
+],
+"dj": [
+"〜を中止する",
+"〜を提案する",
+"〜を禁止する"
+],
+"de": [
+"conduce",
+"contact",
+"deduct"
+]
+},
+{
+"word": "replicate",
+"pos": "動",
+"meaning": "〜を再現する、〜を複製する",
+"ipa": "/ˈreplɪkeɪt/",
+"example": "Other scientists could not replicate the results of the original study.",
+"form": "replicate",
+"example_ja": "他の科学者は、元の研究の結果を再現できなかった。",
+"level": 3,
+"derived": [
+"replica 名 複製"
+],
+"dj": [
+"〜を修正する",
+"〜を否定する",
+"〜を隠す"
+],
+"de": [
+"replicable",
+"duplicate",
+"implicate"
+]
+},
+{
+"word": "validate",
+"pos": "動",
+"meaning": "〜の正しさを立証する、〜を有効にする",
+"ipa": "/ˈvælɪdeɪt/",
+"example": "Further tests were needed to validate the results of the survey.",
+"form": "validate",
+"example_ja": "調査結果の正しさを立証するには、さらなるテストが必要だった。",
+"level": 3,
+"derived": [
+"valid 形 有効な"
+],
+"dj": [
+"〜を無効にする",
+"〜を延期する",
+"〜を数える"
+],
+"de": [
+"validity",
+"evaluate",
+"invalidate"
+]
+},
+{
+"word": "reliable",
+"pos": "形",
+"meaning": "信頼できる、頼りになる",
+"ipa": "/rɪˈlaɪəbl/",
+"example": "You should use reliable sources when you write a research paper.",
+"form": "reliable",
+"example_ja": "研究論文を書くときは、信頼できる資料を使うべきだ。",
+"level": 2,
+"derived": [
+"rely 動 頼る",
+"reliability 名 信頼性"
+],
+"dj": [
+"古い",
+"有名な",
+"高価な"
+],
+"de": [
+"reliant",
+"relevant",
+"reasonable"
+]
+},
+{
+"word": "accurate",
+"pos": "形",
+"meaning": "正確な、精密な",
+"ipa": "/ˈækjərət/",
+"example": "The map was so accurate that we never got lost.",
+"form": "accurate",
+"example_ja": "その地図はとても正確だったので、私たちは一度も道に迷わなかった。",
+"level": 2,
+"derived": [
+"accuracy 名 正確さ"
+],
+"dj": [
+"大まかな",
+"最新の",
+"便利な"
+],
+"de": [
+"accustom",
+"adequate",
+"acute"
+]
+},
+{
+"word": "precise",
+"pos": "形",
+"meaning": "正確な、まさにその",
+"ipa": "/prɪˈsaɪs/",
+"example": "The scientist gave a precise description of how the machine works.",
+"form": "precise",
+"example_ja": "その科学者は、機械がどう動くかを正確に説明した。",
+"level": 3,
+"derived": [
+"precisely 副 正確に",
+"precision 名 正確さ"
+],
+"dj": [
+"簡単な",
+"長い",
+"おおよその"
+],
+"de": [
+"precious",
+"prevent",
+"preside"
+]
+},
+{
+"word": "rigorous",
+"pos": "形",
+"meaning": "厳密な、厳しい",
+"ipa": "/ˈrɪɡərəs/",
+"example": "The study followed a rigorous process to avoid mistakes.",
+"form": "rigorous",
+"example_ja": "その研究は、誤りを避けるために厳密な手順に従った。",
+"level": 3,
+"derived": [
+"rigor 名 厳密さ"
+],
+"dj": [
+"気楽な",
+"偶然の",
+"大胆な"
+],
+"de": [
+"vigorous",
+"rigid",
+"righteous"
+]
+},
+{
+"word": "thorough",
+"pos": "形",
+"meaning": "徹底的な、完全な",
+"ipa": "/ˈθɜːroʊ/",
+"example": "The detective made a thorough search of the room.",
+"form": "thorough",
+"example_ja": "探偵は部屋を徹底的に捜索した。",
+"level": 2,
+"derived": [
+"thoroughly 副 徹底的に"
+],
+"dj": [
+"一時的な",
+"秘密の",
+"手短な"
+],
+"de": [
+"through",
+"though",
+"thought"
+]
+},
+{
+"word": "bibliography",
+"pos": "名",
+"meaning": "参考文献一覧",
+"ipa": "/ˌbɪbliˈɑːɡrəfi/",
+"example": "Please add a bibliography at the end of your paper.",
+"form": "bibliography",
+"example_ja": "論文の最後に参考文献一覧を付けてください。",
+"level": 3,
+"derived": [],
+"dj": [
+"索引",
+"目次",
+"謝辞"
+],
+"de": [
+"biography",
+"autobiography",
+"geography"
+]
+},
+{
+"word": "academy",
+"pos": "名",
+"meaning": "学院、学会、専門学校",
+"ipa": "/əˈkædəmi/",
+"example": "He entered a music academy at the age of sixteen.",
+"form": "academy",
+"example_ja": "彼は16歳で音楽学院に入学した。",
+"level": 2,
+"derived": [
+"academic 形 学問の"
+],
+"dj": [
+"図書館",
+"博物館",
+"市役所"
+],
+"de": [
+"academic",
+"economy",
+"anatomy"
+]
+},
+{
+"word": "institution",
+"pos": "名",
+"meaning": "機関、施設、制度",
+"ipa": "/ˌɪnstɪˈtuːʃn/",
+"example": "The university is one of the oldest educational institutions in Japan.",
+"form": "institutions",
+"example_ja": "その大学は日本で最も古い教育機関の一つだ。",
+"level": 2,
+"derived": [
+"institute 名 研究所"
+],
+"dj": [
+"革命",
+"習慣の一種",
+"建設工事"
+],
+"de": [
+"constitution",
+"substitution",
+"instruction"
+]
+},
+{
+"word": "institute",
+"pos": "名",
+"meaning": "研究所、協会",
+"ipa": "/ˈɪnstɪtuːt/",
+"example": "She works at a research institute that studies marine life.",
+"form": "institute",
+"example_ja": "彼女は海洋生物を研究する研究所で働いている。",
+"level": 2,
+"derived": [
+"institution 名 機関"
+],
+"dj": [
+"工場",
+"政党",
+"商店街"
+],
+"de": [
+"constitute",
+"substitute",
+"instinct"
+]
+},
+{
+"word": "acquire",
+"pos": "動",
+"meaning": "〜を習得する、〜を手に入れる",
+"ipa": "/əˈkwaɪər/",
+"example": "Children acquire their first language without formal lessons.",
+"form": "acquire",
+"example_ja": "子どもは正式な授業なしに母語を身につける。",
+"level": 2,
+"derived": [
+"acquisition 名 習得"
+],
+"dj": [
+"〜を放棄する",
+"〜を忘れる",
+"〜を教える"
+],
+"de": [
+"inquire",
+"require",
+"admire"
+]
+},
+{
+"word": "absorb",
+"pos": "動",
+"meaning": "〜を吸収する、〜を夢中にさせる",
+"ipa": "/əbˈzɔːrb/",
+"example": "Young children absorb new information and words very quickly.",
+"form": "absorb",
+"example_ja": "幼い子どもは新しい情報や言葉をとても速く吸収する。",
+"level": 2,
+"derived": [
+"absorption 名 吸収"
+],
+"dj": [
+"〜を放出する",
+"〜を拒む",
+"〜を分類する"
+],
+"de": [
+"observe",
+"abstract",
+"adsorb"
+]
+},
+{
+"word": "master",
+"pos": "動",
+"meaning": "〜を習得する、〜を征服する",
+"ipa": "/ˈmæstər/",
+"example": "It takes years of practice to master a musical instrument.",
+"form": "master",
+"example_ja": "楽器を習得するには何年もの練習が必要だ。",
+"level": 2,
+"derived": [
+"mastery 名 熟達"
+],
+"dj": [
+"〜を壊す",
+"〜を借りる",
+"〜を放棄する"
+],
+"de": [
+"muster",
+"matter",
+"mature"
+]
+},
+{
+"word": "review",
+"pos": "動",
+"meaning": "〜を復習する、〜を見直す、〜を批評する",
+"ipa": "/rɪˈvjuː/",
+"example": "I review my notes every evening before going to bed.",
+"form": "review",
+"example_ja": "私は毎晩寝る前にノートを復習する。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を予習する",
+"〜を破棄する",
+"〜を書き写す"
+],
+"de": [
+"revise",
+"reveal",
+"preview"
+]
+},
+{
+"word": "quiz",
+"pos": "名",
+"meaning": "小テスト、クイズ",
+"ipa": "/kwɪz/",
+"example": "We have a short quiz on vocabulary every Monday morning.",
+"form": "quiz",
+"example_ja": "毎週月曜の朝に、単語の小テストがある。",
+"level": 1,
+"derived": [],
+"dj": [
+"期末試験",
+"面談",
+"宿題"
+],
+"de": [
+"queue",
+"quilt",
+"quit"
+]
+},
+{
+"word": "pursue",
+"pos": "動",
+"meaning": "〜を追求する、〜を追跡する",
+"ipa": "/pərˈsuː/",
+"example": "She decided to pursue a career in science after graduating.",
+"form": "pursue",
+"example_ja": "彼女は卒業後、科学の道に進むことを決めた。",
+"level": 2,
+"derived": [
+"pursuit 名 追求"
+],
+"dj": [
+"〜を断念する",
+"〜を避ける",
+"〜を妨げる"
+],
+"de": [
+"pursuit",
+"persuade",
+"peruse"
+]
+},
+{
+"word": "skim",
+"pos": "動",
+"meaning": "〜にざっと目を通す、〜をかすめる",
+"ipa": "/skɪm/",
+"example": "I skimmed the article quickly to find the main point.",
+"form": "skimmed",
+"example_ja": "私は要点を見つけるために、記事にざっと目を通した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を熟読する",
+"〜を暗記する",
+"〜を書き写す"
+],
+"de": [
+"skip",
+"skin",
+"slim"
+]
+},
+{
+"word": "annotate",
+"pos": "動",
+"meaning": "〜に注釈をつける",
+"ipa": "/ˈænəteɪt/",
+"example": "Please annotate the text with your own comments as you read.",
+"form": "annotate",
+"example_ja": "読みながら、本文にあなた自身のコメントで注釈をつけてください。",
+"level": 3,
+"derived": [
+"annotation 名 注釈"
+],
+"dj": [
+"〜を削除する",
+"〜を朗読する",
+"〜を製本する"
+],
+"de": [
+"anticipate",
+"nominate",
+"dominate"
+]
+},
+{
+"word": "summarize",
+"pos": "動",
+"meaning": "〜を要約する",
+"ipa": "/ˈsʌməraɪz/",
+"example": "Can you summarize the main points of the lecture in three sentences?",
+"form": "summarize",
+"example_ja": "講義の要点を3文で要約してもらえますか。",
+"level": 2,
+"derived": [
+"summary 名 要約"
+],
+"dj": [
+"〜を引き伸ばす",
+"〜を暗唱する",
+"〜を批判する"
+],
+"de": [
+"memorize",
+"summon",
+"emphasize"
+]
+},
+{
+"word": "outline",
+"pos": "名",
+"meaning": "概要、大筋、輪郭",
+"ipa": "/ˈaʊtlaɪn/",
+"example": "Write an outline of your essay before you start the first draft.",
+"form": "outline",
+"example_ja": "最初の下書きを始める前に、エッセイの概要を書きなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"結論",
+"清書",
+"題名"
+],
+"de": [
+"outcome",
+"outlet",
+"outlook"
+]
+},
+{
+"word": "diagram",
+"pos": "名",
+"meaning": "図、図表",
+"ipa": "/ˈdaɪəɡræm/",
+"example": "The teacher drew a diagram on the board to explain the process.",
+"form": "diagram",
+"example_ja": "先生はその過程を説明するために、黒板に図を描いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"写真",
+"年表",
+"手紙"
+],
+"de": [
+"diameter",
+"program",
+"dialogue"
+]
+},
+{
+"word": "literate",
+"pos": "形",
+"meaning": "読み書きのできる、教養のある",
+"ipa": "/ˈlɪtərət/",
+"example": "Almost every adult in the country is literate today.",
+"form": "literate",
+"example_ja": "今日、その国のほとんどすべての大人が読み書きできる。",
+"level": 3,
+"derived": [
+"literacy 名 読み書き能力"
+],
+"dj": [
+"文学的な",
+"文字通りの",
+"地方の"
+],
+"de": [
+"literary",
+"literal",
+"liberate"
+]
+},
+{
+"word": "mathematics",
+"pos": "名",
+"meaning": "数学",
+"ipa": "/ˌmæθəˈmætɪks/",
+"example": "Mathematics is her favorite subject because there is always a clear answer.",
+"form": "Mathematics",
+"example_ja": "数学は、いつも明確な答えがあるので、彼女の大好きな科目だ。",
+"level": 1,
+"derived": [
+"mathematical 形 数学の"
+],
+"dj": [
+"理科",
+"音楽",
+"体育"
+],
+"de": [
+"mathematical",
+"mechanics",
+"metaphysics"
+]
+},
+{
+"word": "lecturer",
+"pos": "名",
+"meaning": "講師、講演者",
+"ipa": "/ˈlektʃərər/",
+"example": "The guest lecturer spoke about the future of space travel.",
+"form": "lecturer",
+"example_ja": "ゲスト講師は宇宙旅行の未来について話した。",
+"level": 2,
+"derived": [
+"lecture 名 講義"
+],
+"dj": [
+"司会者",
+"受講者",
+"通訳者"
+],
+"de": [
+"lecture",
+"lecturing",
+"lectern"
+]
+},
+{
+"word": "brilliant",
+"pos": "形",
+"meaning": "すばらしい、聡明な、輝かしい",
+"ipa": "/ˈbrɪljənt/",
+"example": "She came up with a brilliant idea for the science project.",
+"form": "brilliant",
+"example_ja": "彼女は科学の課題のためにすばらしい案を思いついた。",
+"level": 2,
+"derived": [
+"brilliance 名 輝き、才気"
+],
+"dj": [
+"平凡な",
+"危険な",
+"不可能な"
+],
+"de": [
+"brillant",
+"reliant",
+"vibrant"
+]
+},
+{
+"word": "ignorant",
+"pos": "形",
+"meaning": "無知な、知らない",
+"ipa": "/ˈɪɡnərənt/",
+"example": "He was ignorant of the rules, so he made a mistake.",
+"form": "ignorant",
+"example_ja": "彼は規則を知らなかったので、間違いを犯した。",
+"level": 2,
+"derived": [
+"ignorance 名 無知",
+"ignore 動 〜を無視する"
+],
+"dj": [
+"博識な",
+"傲慢な",
+"慎重な"
+],
+"de": [
+"ignore",
+"ignite",
+"arrogant"
+]
+},
+{
+"word": "enlighten",
+"pos": "動",
+"meaning": "〜を啓発する、〜に教える",
+"ipa": "/ɪnˈlaɪtn/",
+"example": "The documentary enlightened many viewers about the problem of plastic waste.",
+"form": "enlightened",
+"example_ja": "そのドキュメンタリーは、プラスチックごみの問題について多くの視聴者を啓発した。",
+"level": 3,
+"derived": [
+"enlightenment 名 啓蒙"
+],
+"dj": [
+"〜を混乱させる",
+"〜を楽しませる",
+"〜を脅かす"
+],
+"de": [
+"lighten",
+"frighten",
+"enliven"
+]
+}
+]

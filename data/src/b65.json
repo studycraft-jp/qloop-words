@@ -1,0 +1,1658 @@
+[
+{
+"word": "baffle",
+"pos": "動",
+"meaning": "〜を当惑させる、〜を困らせる",
+"ipa": "/ˈbæfəl/",
+"example": "The strange results of the experiment baffled even the most experienced scientists.",
+"form": "baffled",
+"example_ja": "その実験の奇妙な結果は、最も経験豊富な科学者たちさえも当惑させた。",
+"level": 3,
+"derived": [
+"baffling 形 当惑させるような"
+],
+"dj": [
+"〜を励ます",
+"〜を感心させる",
+"〜を退屈させる"
+],
+"de": [
+"buffer",
+"beckon",
+"bestow"
+]
+},
+{
+"word": "ban",
+"pos": "動",
+"meaning": "〜を禁止する",
+"ipa": "/bæn/",
+"example": "The school decided to ban mobile phones during classes.",
+"form": "ban",
+"example_ja": "その学校は授業中の携帯電話を禁止することに決めた。",
+"level": 2,
+"derived": [
+"ban 名 禁止"
+],
+"dj": [
+"〜を許可する",
+"〜を延期する",
+"〜を推奨する"
+],
+"de": [
+"bar",
+"bail",
+"bind"
+]
+},
+{
+"word": "banner",
+"pos": "名",
+"meaning": "横断幕、旗",
+"ipa": "/ˈbænɚ/",
+"example": "Students hung a large banner across the gate to welcome the visitors.",
+"form": "banner",
+"example_ja": "生徒たちは訪問者を歓迎するために門に大きな横断幕を掛けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"看板役者",
+"入場券",
+"記念碑"
+],
+"de": [
+"banquet",
+"barrier",
+"border"
+]
+},
+{
+"word": "banquet",
+"pos": "名",
+"meaning": "宴会、晩餐会",
+"ipa": "/ˈbæŋkwɪt/",
+"example": "A grand banquet was held to celebrate the end of the festival.",
+"form": "banquet",
+"example_ja": "祭りの終わりを祝って盛大な宴会が開かれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"会議",
+"記念式典",
+"展覧会"
+],
+"de": [
+"banner",
+"bouquet",
+"blanket"
+]
+},
+{
+"word": "bark",
+"pos": "動",
+"meaning": "ほえる",
+"ipa": "/bɑrk/",
+"example": "The dog began to bark loudly when a stranger came to the door.",
+"form": "bark",
+"example_ja": "見知らぬ人が玄関に来ると、犬は大声でほえ始めた。",
+"level": 2,
+"derived": [
+"bark 名 ほえ声、樹皮"
+],
+"dj": [
+"うなずく",
+"鳴き声を上げずに走る",
+"かみつく"
+],
+"de": [
+"bake",
+"bank",
+"bask"
+]
+},
+{
+"word": "barrel",
+"pos": "名",
+"meaning": "樽、1バレル",
+"ipa": "/ˈbærəl/",
+"example": "The wine was stored in a wooden barrel for several years.",
+"form": "barrel",
+"example_ja": "そのワインは数年間、木の樽で保存された。",
+"level": 2,
+"derived": [],
+"dj": [
+"瓶",
+"箱",
+"袋"
+],
+"de": [
+"barrier",
+"barren",
+"battery"
+]
+},
+{
+"word": "basin",
+"pos": "名",
+"meaning": "洗面器、盆地",
+"ipa": "/ˈbeɪsən/",
+"example": "She filled the basin with warm water and washed her face.",
+"form": "basin",
+"example_ja": "彼女は洗面器にぬるま湯を入れて顔を洗った。",
+"level": 3,
+"derived": [],
+"dj": [
+"浴室",
+"丘陵",
+"滝"
+],
+"de": [
+"basis",
+"basement",
+"bacon"
+]
+},
+{
+"word": "bat",
+"pos": "名",
+"meaning": "コウモリ、バット",
+"ipa": "/bæt/",
+"example": "A bat flew out of the cave just after the sun went down.",
+"form": "bat",
+"example_ja": "日が沈んだ直後、洞窟からコウモリが飛び出してきた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ネズミ",
+"フクロウ",
+"ハチ"
+],
+"de": [
+"bet",
+"bait",
+"bit"
+]
+},
+{
+"word": "beckon",
+"pos": "動",
+"meaning": "〜に手招きする、〜を誘う",
+"ipa": "/ˈbekən/",
+"example": "The teacher beckoned to the boy to come closer to her desk.",
+"form": "beckoned",
+"example_ja": "先生はその少年に、机の近くに来るよう手招きした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を叱る",
+"〜を追い払う",
+"〜に別れを告げる"
+],
+"de": [
+"bacon",
+"beacon",
+"bestow"
+]
+},
+{
+"word": "beg",
+"pos": "動",
+"meaning": "〜を懇願する、物乞いをする",
+"ipa": "/beg/",
+"example": "The little girl begged her parents to let her keep the puppy.",
+"form": "begged",
+"example_ja": "その少女は子犬を飼わせてくれるよう両親に懇願した。",
+"level": 2,
+"derived": [
+"beggar 名 物乞い"
+],
+"dj": [
+"〜を命令する",
+"〜を拒否する",
+"〜を約束する"
+],
+"de": [
+"bag",
+"bug",
+"bid"
+]
+},
+{
+"word": "behalf",
+"pos": "名",
+"meaning": "利益、味方（on behalf of 〜で「〜を代表して」）",
+"ipa": "/bɪˈhæf/",
+"example": "The captain made a speech on behalf of the whole team.",
+"form": "behalf",
+"example_ja": "主将はチーム全員を代表してスピーチをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"責任",
+"代わり映えのしなさ",
+"反対側"
+],
+"de": [
+"behavior",
+"belief",
+"beneficiary"
+]
+},
+{
+"word": "belly",
+"pos": "名",
+"meaning": "腹、胃",
+"ipa": "/ˈbeli/",
+"example": "The baby laughed when her father tickled her belly.",
+"form": "belly",
+"example_ja": "父親におなかをくすぐられて、赤ちゃんは笑った。",
+"level": 2,
+"derived": [],
+"dj": [
+"背中",
+"胸",
+"首"
+],
+"de": [
+"bully",
+"jelly",
+"belt"
+]
+},
+{
+"word": "belt",
+"pos": "名",
+"meaning": "ベルト、帯状の地帯",
+"ipa": "/belt/",
+"example": "Please fasten your seat belt before the plane takes off.",
+"form": "belt",
+"example_ja": "飛行機が離陸する前にシートベルトを締めてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"手袋",
+"帽子",
+"靴下"
+],
+"de": [
+"bolt",
+"bell",
+"built"
+]
+},
+{
+"word": "bench",
+"pos": "名",
+"meaning": "ベンチ、長椅子",
+"ipa": "/bentʃ/",
+"example": "An old man was sitting on a bench in the park reading a newspaper.",
+"form": "bench",
+"example_ja": "老人が公園のベンチに座って新聞を読んでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"噴水",
+"階段",
+"屋根"
+],
+"de": [
+"branch",
+"bunch",
+"bend"
+]
+},
+{
+"word": "bind",
+"pos": "動",
+"meaning": "〜を縛る、〜を結びつける",
+"ipa": "/baɪnd/",
+"example": "A shared love of music binds the members of the club together.",
+"form": "binds",
+"example_ja": "音楽への共通の愛が、クラブの部員たちを結びつけている。",
+"level": 3,
+"derived": [
+"binding 形 拘束力のある"
+],
+"dj": [
+"〜を解く",
+"〜を切る",
+"〜を壊す"
+],
+"de": [
+"bend",
+"bond",
+"blind"
+]
+},
+{
+"word": "birth",
+"pos": "名",
+"meaning": "誕生、出生",
+"ipa": "/bɜrθ/",
+"example": "The birth of the internet changed the way people communicate.",
+"form": "birth",
+"example_ja": "インターネットの誕生は、人々のコミュニケーションの仕方を変えた。",
+"level": 2,
+"derived": [],
+"dj": [
+"死",
+"成長",
+"結婚"
+],
+"de": [
+"berth",
+"breath",
+"bath"
+]
+},
+{
+"word": "bizarre",
+"pos": "形",
+"meaning": "奇妙な、風変わりな",
+"ipa": "/bɪˈzɑr/",
+"example": "The story had such a bizarre ending that nobody could believe it.",
+"form": "bizarre",
+"example_ja": "その物語はあまりに奇妙な結末だったので、誰も信じられなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"退屈な",
+"ありふれた",
+"魅力的な"
+],
+"de": [
+"brisk",
+"bleak",
+"barren"
+]
+},
+{
+"word": "blade",
+"pos": "名",
+"meaning": "刃、(草・プロペラの)葉",
+"ipa": "/bleɪd/",
+"example": "Be careful with the blade of that knife because it is very sharp.",
+"form": "blade",
+"example_ja": "そのナイフの刃はとても鋭いので気をつけなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"柄",
+"鞘",
+"針"
+],
+"de": [
+"blame",
+"blaze",
+"bland"
+]
+},
+{
+"word": "blast",
+"pos": "名",
+"meaning": "爆発、突風",
+"ipa": "/blæst/",
+"example": "The blast from the explosion could be heard from several kilometers away.",
+"form": "blast",
+"example_ja": "爆発の音は数キロ離れたところからも聞こえた。",
+"level": 3,
+"derived": [
+"blast 動 〜を爆破する"
+],
+"dj": [
+"沈黙",
+"火災",
+"地震"
+],
+"de": [
+"boast",
+"blaze",
+"burst"
+]
+},
+{
+"word": "blend",
+"pos": "動",
+"meaning": "〜を混ぜる、調和する",
+"ipa": "/blend/",
+"example": "The chef blended the eggs and sugar until the mixture became smooth.",
+"form": "blended",
+"example_ja": "料理人は、混合物がなめらかになるまで卵と砂糖を混ぜた。",
+"level": 3,
+"derived": [
+"blend 名 混合"
+],
+"dj": [
+"〜を分ける",
+"〜を冷やす",
+"〜を焦がす"
+],
+"de": [
+"bend",
+"blind",
+"bleed"
+]
+},
+{
+"word": "blur",
+"pos": "動",
+"meaning": "〜をぼやけさせる",
+"ipa": "/blɜr/",
+"example": "Tears blurred her vision as she read the letter from her friend.",
+"form": "blurred",
+"example_ja": "友人からの手紙を読むと、涙で彼女の視界はぼやけた。",
+"level": 3,
+"derived": [
+"blurry 形 ぼやけた"
+],
+"dj": [
+"〜を鮮明にする",
+"〜を照らす",
+"〜を拡大する"
+],
+"de": [
+"blush",
+"blink",
+"blast"
+]
+},
+{
+"word": "blush",
+"pos": "動",
+"meaning": "顔を赤らめる",
+"ipa": "/blʌʃ/",
+"example": "He began to blush when everyone in the room started to sing for him.",
+"form": "blush",
+"example_ja": "部屋の全員が彼のために歌い始めると、彼は顔を赤らめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"顔をそむける",
+"青ざめる",
+"ため息をつく"
+],
+"de": [
+"brush",
+"blur",
+"bloom"
+]
+},
+{
+"word": "bolt",
+"pos": "名",
+"meaning": "ボルト、かんぬき、稲妻",
+"ipa": "/boʊlt/",
+"example": "He slid the bolt across the door to make sure no one could enter.",
+"form": "bolt",
+"example_ja": "誰も入れないように、彼はドアのかんぬきを掛けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"鍵穴",
+"蝶番",
+"取っ手"
+],
+"de": [
+"belt",
+"boat",
+"bold"
+]
+},
+{
+"word": "bounce",
+"pos": "動",
+"meaning": "はずむ、〜をはずませる",
+"ipa": "/baʊns/",
+"example": "The ball bounced twice before rolling into the street.",
+"form": "bounced",
+"example_ja": "ボールは2回はずんでから道路に転がっていった。",
+"level": 2,
+"derived": [
+"bounce 名 はずみ"
+],
+"dj": [
+"沈む",
+"破裂する",
+"転がる"
+],
+"de": [
+"bound",
+"bunch",
+"bonus"
+]
+},
+{
+"word": "boundary",
+"pos": "名",
+"meaning": "境界、限界",
+"ipa": "/ˈbaʊndri/",
+"example": "The river forms the boundary between the two countries.",
+"form": "boundary",
+"example_ja": "その川が二国間の境界をなしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"中心",
+"入口",
+"合意"
+],
+"de": [
+"border",
+"boundless",
+"bounty"
+]
+},
+{
+"word": "bravery",
+"pos": "名",
+"meaning": "勇敢さ",
+"ipa": "/ˈbreɪvəri/",
+"example": "The firefighter received an award for his bravery during the rescue.",
+"form": "bravery",
+"example_ja": "その消防士は救助の際の勇敢さに対して賞を受けた。",
+"level": 3,
+"derived": [
+"brave 形 勇敢な"
+],
+"dj": [
+"慎重さ",
+"臆病",
+"謙虚さ"
+],
+"de": [
+"bribery",
+"brevity",
+"bravado"
+]
+},
+{
+"word": "breadth",
+"pos": "名",
+"meaning": "幅、(知識などの)広さ",
+"ipa": "/bredθ/",
+"example": "The breadth of her knowledge surprised everyone in the class.",
+"form": "breadth",
+"example_ja": "彼女の知識の広さに、クラスの全員が驚いた。",
+"level": 3,
+"derived": [
+"broad 形 幅の広い"
+],
+"dj": [
+"深さ",
+"高さ",
+"正確さ"
+],
+"de": [
+"breath",
+"length",
+"bread"
+]
+},
+{
+"word": "brew",
+"pos": "動",
+"meaning": "(お茶・ビールなど)を入れる、醸造する",
+"ipa": "/bru/",
+"example": "My grandfather likes to brew a pot of green tea every morning.",
+"form": "brew",
+"example_ja": "祖父は毎朝、ポットいっぱいの緑茶を入れるのが好きだ。",
+"level": 3,
+"derived": [
+"brewery 名 醸造所"
+],
+"dj": [
+"〜を冷やす",
+"〜を捨てる",
+"〜を砕く"
+],
+"de": [
+"brow",
+"brush",
+"brood"
+]
+},
+{
+"word": "bronze",
+"pos": "名",
+"meaning": "青銅、銅メダル",
+"ipa": "/brɑnz/",
+"example": "She won a bronze medal at the national swimming championships.",
+"form": "bronze",
+"example_ja": "彼女は全国水泳選手権で銅メダルを獲得した。",
+"level": 2,
+"derived": [],
+"dj": [
+"金メダル",
+"鉄",
+"陶器"
+],
+"de": [
+"brass",
+"bond",
+"bonus"
+]
+},
+{
+"word": "brutal",
+"pos": "形",
+"meaning": "残忍な、容赦ない",
+"ipa": "/ˈbrutəl/",
+"example": "The brutal treatment of prisoners shocked people around the world.",
+"form": "brutal",
+"example_ja": "囚人に対する残忍な扱いは世界中の人々に衝撃を与えた。",
+"level": 3,
+"derived": [
+"brutality 名 残忍さ"
+],
+"dj": [
+"寛大な",
+"退屈な",
+"慎重な"
+],
+"de": [
+"brutish",
+"burial",
+"brittle"
+]
+},
+{
+"word": "bubble",
+"pos": "名",
+"meaning": "泡、気泡",
+"ipa": "/ˈbʌbəl/",
+"example": "The child blew a large soap bubble and watched it float away.",
+"form": "bubble",
+"example_ja": "子どもは大きなシャボン玉を吹き、それが漂っていくのを見つめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"雲",
+"波",
+"煙"
+],
+"de": [
+"bundle",
+"bucket",
+"bumble"
+]
+},
+{
+"word": "bucket",
+"pos": "名",
+"meaning": "バケツ",
+"ipa": "/ˈbʌkɪt/",
+"example": "He carried a bucket of water from the well to the garden.",
+"form": "bucket",
+"example_ja": "彼は井戸から庭までバケツ一杯の水を運んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"じょうろ",
+"やかん",
+"樽"
+],
+"de": [
+"basket",
+"bullet",
+"budget"
+]
+},
+{
+"word": "bulb",
+"pos": "名",
+"meaning": "電球、球根",
+"ipa": "/bʌlb/",
+"example": "The light bulb in the kitchen burned out last night.",
+"form": "bulb",
+"example_ja": "台所の電球が昨夜切れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"蛍光管",
+"スイッチ",
+"電池"
+],
+"de": [
+"bulk",
+"blub",
+"bump"
+]
+},
+{
+"word": "bump",
+"pos": "動",
+"meaning": "ぶつかる、〜をぶつける",
+"ipa": "/bʌmp/",
+"example": "I bumped into my old classmate at the station yesterday.",
+"form": "bumped",
+"example_ja": "昨日、駅で昔の同級生にばったり出会った。",
+"level": 2,
+"derived": [
+"bump 名 衝突、でこぼこ"
+],
+"dj": [
+"〜を避ける",
+"〜を追い越す",
+"〜を押しのける"
+],
+"de": [
+"bulb",
+"bunch",
+"burst"
+]
+},
+{
+"word": "bunch",
+"pos": "名",
+"meaning": "房、束、一団",
+"ipa": "/bʌntʃ/",
+"example": "He bought a bunch of flowers for his mother's birthday.",
+"form": "bunch",
+"example_ja": "彼は母親の誕生日に花束を買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"一輪",
+"種",
+"かご"
+],
+"de": [
+"bench",
+"branch",
+"bundle"
+]
+},
+{
+"word": "bundle",
+"pos": "名",
+"meaning": "束、包み",
+"ipa": "/ˈbʌndl/",
+"example": "She tied the old letters into a bundle with a red ribbon.",
+"form": "bundle",
+"example_ja": "彼女は古い手紙を赤いリボンで束ねた。",
+"level": 3,
+"derived": [
+"bundle 動 〜を束ねる"
+],
+"dj": [
+"封筒",
+"一通",
+"箱"
+],
+"de": [
+"bubble",
+"bunch",
+"burden"
+]
+},
+{
+"word": "burst",
+"pos": "動",
+"meaning": "破裂する、突然〜する",
+"ipa": "/bɜrst/",
+"example": "The balloon burst with a loud bang and scared the baby.",
+"form": "burst",
+"example_ja": "風船が大きな音を立てて破裂し、赤ちゃんを驚かせた。",
+"level": 2,
+"derived": [
+"burst 名 破裂、突発"
+],
+"dj": [
+"しぼむ",
+"燃える",
+"浮かぶ"
+],
+"de": [
+"blast",
+"bust",
+"bruise"
+]
+},
+{
+"word": "bypass",
+"pos": "動",
+"meaning": "〜を迂回する、〜を避ける",
+"ipa": "/ˈbaɪˌpæs/",
+"example": "The new road allows drivers to bypass the crowded city center.",
+"form": "bypass",
+"example_ja": "新しい道路のおかげで、運転手は混雑した市の中心部を迂回できる。",
+"level": 3,
+"derived": [
+"bypass 名 バイパス、迂回路"
+],
+"dj": [
+"〜を通過する",
+"〜を封鎖する",
+"〜を建設する"
+],
+"de": [
+"bypath",
+"surpass",
+"bestow"
+]
+},
+{
+"word": "besiege",
+"pos": "動",
+"meaning": "〜を包囲する、〜に殺到する",
+"ipa": "/bɪˈsidʒ/",
+"example": "Reporters besieged the actor as soon as he left the hotel.",
+"form": "besieged",
+"example_ja": "その俳優がホテルを出るやいなや、記者たちが彼に殺到した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を解放する",
+"〜を無視する",
+"〜を護衛する"
+],
+"de": [
+"beseech",
+"betray",
+"bestow"
+]
+},
+{
+"word": "bewilder",
+"pos": "動",
+"meaning": "〜をまごつかせる",
+"ipa": "/bɪˈwɪldɚ/",
+"example": "The complicated rules of the game bewildered the new players.",
+"form": "bewildered",
+"example_ja": "そのゲームの複雑なルールは、新しい参加者たちをまごつかせた。",
+"level": 3,
+"derived": [
+"bewildered 形 当惑した"
+],
+"dj": [
+"〜を安心させる",
+"〜を説得する",
+"〜を楽しませる"
+],
+"de": [
+"beguile",
+"bestow",
+"betray"
+]
+},
+{
+"word": "bout",
+"pos": "名",
+"meaning": "(病気などの)発作、一試合",
+"ipa": "/baʊt/",
+"example": "He stayed in bed for a week after a bad bout of the flu.",
+"form": "bout",
+"example_ja": "彼はひどいインフルエンザにかかった後、1週間寝込んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"予防",
+"回復",
+"治療"
+],
+"de": [
+"boat",
+"bound",
+"bolt"
+]
+},
+{
+"word": "bearing",
+"pos": "名",
+"meaning": "関係、影響、態度",
+"ipa": "/ˈberɪŋ/",
+"example": "Your past experience has no bearing on this decision.",
+"form": "bearing",
+"example_ja": "あなたの過去の経験は、この決定とは関係がない。",
+"level": 3,
+"derived": [
+"bear 動 〜に耐える、〜を産む"
+],
+"dj": [
+"反対",
+"背景",
+"理由"
+],
+"de": [
+"beaming",
+"boring",
+"burying"
+]
+},
+{
+"word": "bleach",
+"pos": "動",
+"meaning": "〜を漂白する",
+"ipa": "/blitʃ/",
+"example": "The strong sunlight had bleached the curtains until they were almost white.",
+"form": "bleached",
+"example_ja": "強い日差しでカーテンはほとんど白くなるまで色あせていた。",
+"level": 3,
+"derived": [
+"bleach 名 漂白剤"
+],
+"dj": [
+"〜を染める",
+"〜を縫う",
+"〜を洗濯する"
+],
+"de": [
+"breach",
+"beach",
+"bleed"
+]
+},
+{
+"word": "blaze",
+"pos": "名",
+"meaning": "炎、猛火",
+"ipa": "/bleɪz/",
+"example": "Firefighters worked all night to put out the blaze in the factory.",
+"form": "blaze",
+"example_ja": "消防士たちは工場の猛火を消すため一晩中働いた。",
+"level": 3,
+"derived": [
+"blaze 動 燃え上がる"
+],
+"dj": [
+"煙",
+"灰",
+"火花"
+],
+"de": [
+"blade",
+"blame",
+"blast"
+]
+},
+{
+"word": "blessing",
+"pos": "名",
+"meaning": "恩恵、祝福",
+"ipa": "/ˈblesɪŋ/",
+"example": "Good health is a blessing that many people take for granted.",
+"form": "blessing",
+"example_ja": "健康は、多くの人が当然だと思っている恩恵である。",
+"level": 3,
+"derived": [
+"bless 動 〜を祝福する"
+],
+"dj": [
+"呪い",
+"損失",
+"試練"
+],
+"de": [
+"blasting",
+"bleeding",
+"blessed"
+]
+},
+{
+"word": "blindly",
+"pos": "副",
+"meaning": "盲目的に、手探りで",
+"ipa": "/ˈblaɪndli/",
+"example": "You should not blindly believe everything you read on the internet.",
+"form": "blindly",
+"example_ja": "インターネットで読むことをすべて盲目的に信じてはいけない。",
+"level": 3,
+"derived": [
+"blind 形 目の見えない"
+],
+"dj": [
+"慎重に",
+"熱心に",
+"しぶしぶ"
+],
+"de": [
+"bluntly",
+"briefly",
+"boldly"
+]
+},
+{
+"word": "blunder",
+"pos": "名",
+"meaning": "大失敗、へま",
+"ipa": "/ˈblʌndɚ/",
+"example": "The manager admitted that hiring him had been a terrible blunder.",
+"form": "blunder",
+"example_ja": "部長は彼を雇ったのはとんでもない大失敗だったと認めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"大成功",
+"偶然",
+"計画"
+],
+"de": [
+"burden",
+"blunt",
+"bundle"
+]
+},
+{
+"word": "brink",
+"pos": "名",
+"meaning": "瀬戸際、縁",
+"ipa": "/brɪŋk/",
+"example": "The company was on the brink of collapse after losing its biggest customer.",
+"form": "brink",
+"example_ja": "その会社は最大の顧客を失い、倒産の瀬戸際にあった。",
+"level": 3,
+"derived": [],
+"dj": [
+"中心",
+"始まり",
+"頂点"
+],
+"de": [
+"brim",
+"brick",
+"bring"
+]
+},
+{
+"word": "broad",
+"pos": "形",
+"meaning": "広い、幅広い",
+"ipa": "/brɔd/",
+"example": "The hotel is located along a broad street lined with tall trees.",
+"form": "broad",
+"example_ja": "そのホテルは、高い木が並ぶ広い通り沿いにある。",
+"level": 2,
+"derived": [
+"broaden 動 〜を広げる",
+"breadth 名 幅"
+],
+"dj": [
+"狭い",
+"短い",
+"急な"
+],
+"de": [
+"board",
+"brood",
+"bold"
+]
+},
+{
+"word": "brutality",
+"pos": "名",
+"meaning": "残忍さ、蛮行",
+"ipa": "/bruˈtæləti/",
+"example": "The report described the brutality of the war in terrible detail.",
+"form": "brutality",
+"example_ja": "その報告書は戦争の残忍さをひどく詳細に描いていた。",
+"level": 3,
+"derived": [
+"brutal 形 残忍な"
+],
+"dj": [
+"慈悲",
+"勇気",
+"退屈"
+],
+"de": [
+"bravery",
+"brevity",
+"mortality"
+]
+},
+{
+"word": "bureaucratic",
+"pos": "形",
+"meaning": "官僚的な、お役所的な",
+"ipa": "/ˌbjʊrəˈkrætɪk/",
+"example": "The bureaucratic process made it difficult to start a small business.",
+"form": "bureaucratic",
+"example_ja": "官僚的な手続きのせいで、小さな事業を始めるのが難しかった。",
+"level": 3,
+"derived": [
+"bureaucracy 名 官僚制",
+"bureaucrat 名 官僚"
+],
+"dj": [
+"民主的な",
+"革新的な",
+"経済的な"
+],
+"de": [
+"democratic",
+"aristocratic",
+"bureau"
+]
+},
+{
+"word": "buffer",
+"pos": "名",
+"meaning": "緩衝材、緩衝地帯",
+"ipa": "/ˈbʌfɚ/",
+"example": "Savings can act as a buffer against sudden financial trouble.",
+"form": "buffer",
+"example_ja": "貯金は、突然の経済的困難に対する緩衝材となりうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"引き金",
+"原因",
+"利益"
+],
+"de": [
+"bluffer",
+"butter",
+"bluff"
+]
+},
+{
+"word": "buoyant",
+"pos": "形",
+"meaning": "浮力のある、活気のある",
+"ipa": "/ˈbɔɪənt/",
+"example": "The economy stayed buoyant despite the global crisis.",
+"form": "buoyant",
+"example_ja": "世界的な危機にもかかわらず、経済は好調を維持した。",
+"level": 3,
+"derived": [],
+"dj": [
+"沈みやすい",
+"停滞した",
+"不安定な"
+],
+"de": [
+"brilliant",
+"bountiful",
+"bulky"
+]
+},
+{
+"word": "burial",
+"pos": "名",
+"meaning": "埋葬",
+"ipa": "/ˈberiəl/",
+"example": "The burial took place in a small village cemetery on a rainy morning.",
+"form": "burial",
+"example_ja": "埋葬は雨の朝、小さな村の墓地で行われた。",
+"level": 3,
+"derived": [
+"bury 動 〜を埋める"
+],
+"dj": [
+"結婚",
+"発掘",
+"追悼"
+],
+"de": [
+"burden",
+"burglar",
+"burnout"
+]
+},
+{
+"word": "bustle",
+"pos": "動",
+"meaning": "忙しく動き回る",
+"ipa": "/ˈbʌsəl/",
+"example": "Shoppers bustled through the market, looking for last-minute gifts.",
+"form": "bustled",
+"example_ja": "買い物客たちは直前のプレゼントを探して市場を忙しく動き回った。",
+"level": 3,
+"derived": [
+"bustling 形 にぎやかな"
+],
+"dj": [
+"のんびり歩く",
+"立ち止まる",
+"静かに座る"
+],
+"de": [
+"hustle",
+"burst",
+"bristle"
+]
+},
+{
+"word": "butcher",
+"pos": "名",
+"meaning": "肉屋、精肉店",
+"ipa": "/ˈbʊtʃɚ/",
+"example": "My mother buys fresh meat from the butcher near our house.",
+"form": "butcher",
+"example_ja": "母は家の近くの肉屋で新鮮な肉を買う。",
+"level": 2,
+"derived": [],
+"dj": [
+"八百屋",
+"パン屋",
+"魚屋"
+],
+"de": [
+"banker",
+"brewer",
+"baker"
+]
+},
+{
+"word": "buzz",
+"pos": "動",
+"meaning": "ブンブンいう、ざわめく",
+"ipa": "/bʌz/",
+"example": "Bees buzzed around the flowers in the warm spring air.",
+"form": "buzzed",
+"example_ja": "暖かい春の空気の中で、ハチが花の周りをブンブン飛んでいた。",
+"level": 2,
+"derived": [
+"buzz 名 ブンブンいう音"
+],
+"dj": [
+"静まり返る",
+"ささやく",
+"うなる"
+],
+"de": [
+"bust",
+"bump",
+"bazaar"
+]
+},
+{
+"word": "backbone",
+"pos": "名",
+"meaning": "背骨、支柱",
+"ipa": "/ˈbækˌboʊn/",
+"example": "Small businesses are the backbone of the local economy.",
+"form": "backbone",
+"example_ja": "中小企業は地域経済の支柱である。",
+"level": 3,
+"derived": [],
+"dj": [
+"障害",
+"利益",
+"負担"
+],
+"de": [
+"background",
+"backdrop",
+"bone"
+]
+},
+{
+"word": "backdrop",
+"pos": "名",
+"meaning": "背景、(舞台の)背景幕",
+"ipa": "/ˈbækˌdrɑp/",
+"example": "The story is set against a backdrop of political unrest.",
+"form": "backdrop",
+"example_ja": "その物語は政情不安を背景にしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"結末",
+"主題",
+"登場人物"
+],
+"de": [
+"background",
+"backbone",
+"backup"
+]
+},
+{
+"word": "backward",
+"pos": "形",
+"meaning": "後ろ向きの、遅れた",
+"ipa": "/ˈbækwɚd/",
+"example": "Taking a backward step in the negotiations would upset both sides.",
+"form": "backward",
+"example_ja": "交渉で後退することは双方を動揺させるだろう。",
+"level": 2,
+"derived": [
+"backward 副 後ろへ"
+],
+"dj": [
+"前向きの",
+"横向きの",
+"積極的な"
+],
+"de": [
+"awkward",
+"forward",
+"bashful"
+]
+},
+{
+"word": "barbarian",
+"pos": "名",
+"meaning": "野蛮人",
+"ipa": "/bɑrˈberiən/",
+"example": "The ancient Romans called the tribes beyond their borders barbarians.",
+"form": "barbarians",
+"example_ja": "古代ローマ人は国境の外の部族を野蛮人と呼んだ。",
+"level": 3,
+"derived": [
+"barbaric 形 野蛮な"
+],
+"dj": [
+"旅行者",
+"兵士",
+"貴族"
+],
+"de": [
+"librarian",
+"barbecue",
+"bacterium"
+]
+},
+{
+"word": "biased",
+"pos": "形",
+"meaning": "偏った、偏見のある",
+"ipa": "/ˈbaɪəst/",
+"example": "The newspaper was criticized for its biased report on the election.",
+"form": "biased",
+"example_ja": "その新聞は選挙についての偏った報道を批判された。",
+"level": 3,
+"derived": [
+"bias 名 偏見"
+],
+"dj": [
+"公平な",
+"詳細な",
+"最新の"
+],
+"de": [
+"biassed",
+"bilingual",
+"bitter"
+]
+},
+{
+"word": "bitterly",
+"pos": "副",
+"meaning": "ひどく、苦々しく",
+"ipa": "/ˈbɪtɚli/",
+"example": "He complained bitterly about the unfair decision of the referee.",
+"form": "bitterly",
+"example_ja": "彼は審判の不公平な判定をひどく不満に思った。",
+"level": 3,
+"derived": [
+"bitter 形 苦い"
+],
+"dj": [
+"静かに",
+"おそるおそる",
+"うれしそうに"
+],
+"de": [
+"bluntly",
+"briefly",
+"barely"
+]
+},
+{
+"word": "blank",
+"pos": "形",
+"meaning": "空白の、ぼんやりした",
+"ipa": "/blæŋk/",
+"example": "She stared at the blank sheet of paper and could not think of anything to write.",
+"form": "blank",
+"example_ja": "彼女は白紙を見つめ、何も書くことが思いつかなかった。",
+"level": 2,
+"derived": [
+"blank 名 空白"
+],
+"dj": [
+"汚れた",
+"破れた",
+"色付きの"
+],
+"de": [
+"blink",
+"blanket",
+"bland"
+]
+},
+{
+"word": "blatant",
+"pos": "形",
+"meaning": "露骨な、あからさまな",
+"ipa": "/ˈbleɪtnt/",
+"example": "The judge was angry about the blatant lie told by the witness.",
+"form": "blatant",
+"example_ja": "裁判官は証人のあからさまな嘘に腹を立てた。",
+"level": 3,
+"derived": [
+"blatantly 副 露骨に"
+],
+"dj": [
+"巧妙な",
+"無意識の",
+"ささいな"
+],
+"de": [
+"blunt",
+"brilliant",
+"latent"
+]
+},
+{
+"word": "boon",
+"pos": "名",
+"meaning": "恩恵、ありがたいもの",
+"ipa": "/bun/",
+"example": "The new bridge was a great boon to the people of the island.",
+"form": "boon",
+"example_ja": "新しい橋は島の人々にとって大きな恩恵だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"障害",
+"負担",
+"危険"
+],
+"de": [
+"boom",
+"boost",
+"bond"
+]
+},
+{
+"word": "bore",
+"pos": "動",
+"meaning": "〜を退屈させる、〜に穴を開ける",
+"ipa": "/bɔr/",
+"example": "The long speech bored the audience, and some of them fell asleep.",
+"form": "bored",
+"example_ja": "長い演説は聴衆を退屈させ、眠ってしまう人もいた。",
+"level": 2,
+"derived": [
+"boredom 名 退屈",
+"boring 形 退屈な"
+],
+"dj": [
+"〜を興奮させる",
+"〜を驚かせる",
+"〜を怒らせる"
+],
+"de": [
+"bother",
+"borrow",
+"bare"
+]
+},
+{
+"word": "brag",
+"pos": "動",
+"meaning": "自慢する",
+"ipa": "/bræɡ/",
+"example": "He likes to brag about his high scores on every test.",
+"form": "brag",
+"example_ja": "彼はあらゆるテストでの高得点を自慢するのが好きだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"謝る",
+"反省する",
+"秘密にする"
+],
+"de": [
+"boast",
+"drag",
+"bray"
+]
+},
+{
+"word": "breathtaking",
+"pos": "形",
+"meaning": "息をのむような",
+"ipa": "/ˈbreθˌteɪkɪŋ/",
+"example": "From the top of the mountain, we enjoyed a breathtaking view of the sea.",
+"form": "breathtaking",
+"example_ja": "山頂から、私たちは息をのむような海の眺めを楽しんだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"退屈な",
+"ありふれた",
+"恐ろしい"
+],
+"de": [
+"breathless",
+"heartbreaking",
+"breathing"
+]
+},
+{
+"word": "brevity",
+"pos": "名",
+"meaning": "簡潔さ、短さ",
+"ipa": "/ˈbrevəti/",
+"example": "The brevity of his speech pleased the tired audience.",
+"form": "brevity",
+"example_ja": "彼のスピーチの簡潔さは、疲れた聴衆を喜ばせた。",
+"level": 3,
+"derived": [
+"brief 形 簡潔な"
+],
+"dj": [
+"長さ",
+"複雑さ",
+"正確さ"
+],
+"de": [
+"bravery",
+"levity",
+"brutality"
+]
+},
+{
+"word": "bribery",
+"pos": "名",
+"meaning": "賄賂、贈賄",
+"ipa": "/ˈbraɪbəri/",
+"example": "The mayor was arrested on charges of bribery and corruption.",
+"form": "bribery",
+"example_ja": "市長は贈賄と汚職の容疑で逮捕された。",
+"level": 3,
+"derived": [
+"bribe 名 賄賂"
+],
+"dj": [
+"詐欺",
+"窃盗",
+"脱税"
+],
+"de": [
+"bravery",
+"burglary",
+"bigotry"
+]
+},
+{
+"word": "brim",
+"pos": "名",
+"meaning": "縁、(帽子の)つば",
+"ipa": "/brɪm/",
+"example": "She filled the cup to the brim with hot chocolate.",
+"form": "brim",
+"example_ja": "彼女はカップの縁までホットチョコレートを注いだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"底",
+"取っ手",
+"蓋"
+],
+"de": [
+"brink",
+"trim",
+"brine"
+]
+},
+{
+"word": "brittle",
+"pos": "形",
+"meaning": "もろい、壊れやすい",
+"ipa": "/ˈbrɪtl/",
+"example": "The old paper was so brittle that it broke when I touched it.",
+"form": "brittle",
+"example_ja": "その古い紙はとてももろく、触れると崩れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"丈夫な",
+"柔らかい",
+"なめらかな"
+],
+"de": [
+"bristle",
+"little",
+"brutal"
+]
+},
+{
+"word": "bulky",
+"pos": "形",
+"meaning": "かさばる、大きい",
+"ipa": "/ˈbʌlki/",
+"example": "The bulky package was too big to fit through the narrow door.",
+"form": "bulky",
+"example_ja": "そのかさばる荷物は大きすぎて、狭いドアを通らなかった。",
+"level": 3,
+"derived": [
+"bulk 名 大きさ、大半"
+],
+"dj": [
+"軽い",
+"壊れやすい",
+"高価な"
+],
+"de": [
+"bunchy",
+"sulky",
+"burly"
+]
+},
+{
+"word": "bask",
+"pos": "動",
+"meaning": "日なたぼっこをする、(恩恵に)浴する",
+"ipa": "/bæsk/",
+"example": "Lizards like to bask on warm rocks in the morning sun.",
+"form": "bask",
+"example_ja": "トカゲは朝日を浴びて暖かい岩の上で日なたぼっこをするのが好きだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"隠れる",
+"眠る",
+"走り回る"
+],
+"de": [
+"basket",
+"brisk",
+"bake"
+]
+}
+]

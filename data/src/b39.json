@@ -1,0 +1,2609 @@
+[
+ {
+  "word": "expand",
+  "pos": "動",
+  "meaning": "〜を拡大する、拡大する",
+  "ipa": "/ɪkˈspænd/",
+  "example": "The company plans to expand its business into Asia next year.",
+  "form": "expand",
+  "example_ja": "その会社は来年、事業をアジアに拡大する計画だ。",
+  "level": 1,
+  "derived": [
+   "expansion 名 拡大",
+   "expansive 形 広範な"
+  ],
+  "dj": [
+   "〜を縮小する",
+   "〜を省略する",
+   "〜を放棄する"
+  ],
+  "de": [
+   "abandon",
+   "compress",
+   "exclude"
+  ]
+ },
+ {
+  "word": "extend",
+  "pos": "動",
+  "meaning": "〜を延ばす、広がる",
+  "ipa": "/ɪkˈstend/",
+  "example": "The museum decided to extend its opening hours during the summer.",
+  "form": "extend",
+  "example_ja": "その博物館は夏の間、開館時間を延長することにした。",
+  "level": 1,
+  "derived": [
+   "extension 名 延長",
+   "extensive 形 広範囲の"
+  ],
+  "dj": [
+   "〜を遮る",
+   "〜を短縮する",
+   "〜を中止する"
+  ],
+  "de": [
+   "extract",
+   "expend",
+   "intend"
+  ]
+ },
+ {
+  "word": "increase",
+  "pos": "動",
+  "meaning": "増える、〜を増やす",
+  "ipa": "/ɪnˈkriːs/",
+  "example": "The number of foreign visitors continues to increase every year.",
+  "form": "increase",
+  "example_ja": "外国人観光客の数は毎年増え続けている。",
+  "level": 1,
+  "derived": [
+   "increasing 形 増加する",
+   "increasingly 副 ますます"
+  ],
+  "dj": [
+   "減る",
+   "〜を禁止する",
+   "〜を決定する"
+  ],
+  "de": [
+   "decrease",
+   "increment",
+   "release"
+  ]
+ },
+ {
+  "word": "decrease",
+  "pos": "動",
+  "meaning": "減少する、〜を減らす",
+  "ipa": "/dɪˈkriːs/",
+  "example": "Sales of paper books have decreased over the past decade.",
+  "form": "decreased",
+  "example_ja": "紙の本の売り上げは過去10年で減少した。",
+  "level": 1,
+  "derived": [
+   "decreasing 形 減少する"
+  ],
+  "dj": [
+   "増加する",
+   "〜を作る",
+   "〜を記録する"
+  ],
+  "de": [
+   "decease",
+   "degrade",
+   "discrete"
+  ]
+ },
+ {
+  "word": "decline",
+  "pos": "動",
+  "meaning": "衰える、減少する、〜を断る",
+  "ipa": "/dɪˈklaɪn/",
+  "example": "The town's population began to decline after the factory closed.",
+  "form": "decline",
+  "example_ja": "工場が閉鎖された後、その町の人口は減少し始めた。",
+  "level": 2,
+  "derived": [
+   "declining 形 衰退する"
+  ],
+  "dj": [
+   "成長する",
+   "〜を宣言する",
+   "〜を傾ける"
+  ],
+  "de": [
+   "incline",
+   "recline",
+   "resign"
+  ]
+ },
+ {
+  "word": "grow",
+  "pos": "動",
+  "meaning": "成長する、増大する、〜を栽培する",
+  "ipa": "/ɡroʊ/",
+  "example": "Children grow quickly during their first few years of life.",
+  "form": "grow",
+  "example_ja": "子どもは生後数年の間に急速に成長する。",
+  "level": 1,
+  "derived": [
+   "growth 名 成長",
+   "grown 形 成長した"
+  ],
+  "dj": [
+   "〜を失う",
+   "〜を数える",
+   "〜を投げる"
+  ],
+  "de": [
+   "glow",
+   "groan",
+   "grip"
+  ]
+ },
+ {
+  "word": "shrink",
+  "pos": "動",
+  "meaning": "縮む、減少する、〜を縮ませる",
+  "ipa": "/ʃrɪŋk/",
+  "example": "My wool sweater shrank badly when I washed it in hot water.",
+  "form": "shrank",
+  "example_ja": "私のウールのセーターは熱いお湯で洗ったらひどく縮んだ。",
+  "level": 2,
+  "derived": [
+   "shrinkage 名 縮小",
+   "shrunken 形 縮んだ"
+  ],
+  "dj": [
+   "膨らむ",
+   "〜を縛る",
+   "〜を輝かす"
+  ],
+  "de": [
+   "shrug",
+   "shrine",
+   "shred"
+  ]
+ },
+ {
+  "word": "soar",
+  "pos": "動",
+  "meaning": "急上昇する、高く舞い上がる",
+  "ipa": "/sɔːr/",
+  "example": "Food prices soared after the long period of bad weather.",
+  "form": "soared",
+  "example_ja": "長く続いた悪天候のあと、食料品価格が急上昇した。",
+  "level": 3,
+  "derived": [
+   "soaring 形 急上昇する"
+  ],
+  "dj": [
+   "急落する",
+   "〜を耕す",
+   "〜を悲しむ"
+  ],
+  "de": [
+   "sore",
+   "soak",
+   "roar"
+  ]
+ },
+ {
+  "word": "plunge",
+  "pos": "動",
+  "meaning": "急落する、飛び込む、〜を突っ込む",
+  "ipa": "/plʌndʒ/",
+  "example": "Stock prices plunged when the bank announced its huge loss.",
+  "form": "plunged",
+  "example_ja": "銀行が巨額の損失を発表すると、株価は急落した。",
+  "level": 3,
+  "derived": [
+   "plunger 名 吸引具"
+  ],
+  "dj": [
+   "急上昇する",
+   "〜を計画する",
+   "〜を略奪する"
+  ],
+  "de": [
+   "plug",
+   "plunder",
+   "plod"
+  ]
+ },
+ {
+  "word": "surge",
+  "pos": "動",
+  "meaning": "急増する、押し寄せる",
+  "ipa": "/sɜːrdʒ/",
+  "example": "Demand for electric cars has surged in the last few years.",
+  "form": "surged",
+  "example_ja": "電気自動車の需要はここ数年で急増した。",
+  "level": 3,
+  "derived": [
+   "upsurge 名 急上昇"
+  ],
+  "dj": [
+   "ゆっくり減る",
+   "〜を浄化する",
+   "〜を急がせる"
+  ],
+  "de": [
+   "purge",
+   "merge",
+   "urge"
+  ]
+ },
+ {
+  "word": "fluctuate",
+  "pos": "動",
+  "meaning": "変動する、上下する",
+  "ipa": "/ˈflʌktʃueɪt/",
+  "example": "The price of oil tends to fluctuate depending on world events.",
+  "form": "fluctuate",
+  "example_ja": "石油価格は世界情勢によって変動しがちだ。",
+  "level": 3,
+  "derived": [
+   "fluctuation 名 変動",
+   "fluctuating 形 変動する"
+  ],
+  "dj": [
+   "安定する",
+   "〜を輝かせる",
+   "〜を流す"
+  ],
+  "de": [
+   "fluoresce",
+   "fascinate",
+   "obtain"
+  ]
+ },
+ {
+  "word": "vary",
+  "pos": "動",
+  "meaning": "異なる、変わる、〜を変える",
+  "ipa": "/ˈveri/",
+  "example": "Opinions about the new law vary widely among citizens.",
+  "form": "vary",
+  "example_ja": "新しい法律についての意見は市民の間で大きく異なる。",
+  "level": 2,
+  "derived": [
+   "variety 名 多様性",
+   "various 形 さまざまな"
+  ],
+  "dj": [
+   "似ている",
+   "〜を運ぶ",
+   "〜を埋める"
+  ],
+  "de": [
+   "carry",
+   "marry",
+   "vanish"
+  ]
+ },
+ {
+  "word": "alter",
+  "pos": "動",
+  "meaning": "〜を変える、変わる",
+  "ipa": "/ˈɔːltər/",
+  "example": "We had to alter our plans because of the heavy snow.",
+  "form": "alter",
+  "example_ja": "大雪のため、私たちは計画を変更しなければならなかった。",
+  "level": 2,
+  "derived": [
+   "alteration 名 変更",
+   "alternate 動 交互に起こる"
+  ],
+  "dj": [
+   "〜を保つ",
+   "〜を祈る",
+   "〜を高くする"
+  ],
+  "de": [
+   "altar",
+   "alert",
+   "alternate"
+  ]
+ },
+ {
+  "word": "modify",
+  "pos": "動",
+  "meaning": "〜を修正する、〜を変更する",
+  "ipa": "/ˈmɑːdɪfaɪ/",
+  "example": "Engineers modified the design to make the car safer.",
+  "form": "modified",
+  "example_ja": "技術者たちは車をより安全にするため設計を修正した。",
+  "level": 2,
+  "derived": [
+   "modification 名 修正",
+   "modifier 名 修飾語"
+  ],
+  "dj": [
+   "〜を証明する",
+   "〜を動機づける",
+   "〜を固定する"
+  ],
+  "de": [
+   "modernize",
+   "notify",
+   "justify"
+  ]
+ },
+ {
+  "word": "transform",
+  "pos": "動",
+  "meaning": "〜を一変させる、変わる",
+  "ipa": "/trænsˈfɔːrm/",
+  "example": "The internet has transformed the way people communicate.",
+  "form": "transformed",
+  "example_ja": "インターネットは人々の意思疎通の方法を一変させた。",
+  "level": 2,
+  "derived": [
+   "transformation 名 変化",
+   "transformer 名 変圧器"
+  ],
+  "dj": [
+   "〜を輸送する",
+   "〜を訳す",
+   "〜を形成する"
+  ],
+  "de": [
+   "transfer",
+   "transmit",
+   "conform"
+  ]
+ },
+ {
+  "word": "convert",
+  "pos": "動",
+  "meaning": "〜を転換する、〜を換算する、改宗する",
+  "ipa": "/kənˈvɜːrt/",
+  "example": "They converted an old factory into a modern art gallery.",
+  "form": "converted",
+  "example_ja": "彼らは古い工場を現代的な美術館に改装した。",
+  "level": 2,
+  "derived": [
+   "conversion 名 転換",
+   "convertible 形 転換できる"
+  ],
+  "dj": [
+   "〜を会話する",
+   "〜を説得する",
+   "〜を確信する"
+  ],
+  "de": [
+   "convey",
+   "convict",
+   "convene"
+  ]
+ },
+ {
+  "word": "adapt",
+  "pos": "動",
+  "meaning": "適応する、〜を適応させる",
+  "ipa": "/əˈdæpt/",
+  "example": "Many animals adapt to cold climates by growing thick fur.",
+  "form": "adapt",
+  "example_ja": "多くの動物は厚い毛を生やして寒冷な気候に適応する。",
+  "level": 2,
+  "derived": [
+   "adaptation 名 適応",
+   "adaptable 形 順応できる"
+  ],
+  "dj": [
+   "〜を採用する",
+   "〜を受け入れる",
+   "〜を添える"
+  ],
+  "de": [
+   "adopt",
+   "adept",
+   "obtain"
+  ]
+ },
+ {
+  "word": "adjust",
+  "pos": "動",
+  "meaning": "〜を調整する、順応する",
+  "ipa": "/əˈdʒʌst/",
+  "example": "You can adjust the height of the chair with this lever.",
+  "form": "adjust",
+  "example_ja": "このレバーで椅子の高さを調整できます。",
+  "level": 2,
+  "derived": [
+   "adjustment 名 調整",
+   "adjustable 形 調節可能な"
+  ],
+  "dj": [
+   "〜を乱す",
+   "〜を判断する",
+   "〜を主張する"
+  ],
+  "de": [
+   "adjoin",
+   "adhere",
+   "adjourn"
+  ]
+ },
+ {
+  "word": "switch",
+  "pos": "動",
+  "meaning": "切り替える、〜を交換する",
+  "ipa": "/swɪtʃ/",
+  "example": "She decided to switch from a car to a bicycle for commuting.",
+  "form": "switch",
+  "example_ja": "彼女は通勤を車から自転車に切り替えることにした。",
+  "level": 2,
+  "derived": [
+   "switchover 名 切り替え"
+  ],
+  "dj": [
+   "〜を揺らす",
+   "〜を振る",
+   "〜を誓う"
+  ],
+  "de": [
+   "swing",
+   "twitch",
+   "stitch"
+  ]
+ },
+ {
+  "word": "swell",
+  "pos": "動",
+  "meaning": "膨らむ、増大する、〜を膨らませる",
+  "ipa": "/swel/",
+  "example": "Her ankle began to swell after she fell down the stairs.",
+  "form": "swell",
+  "example_ja": "階段から落ちたあと、彼女の足首は腫れ始めた。",
+  "level": 3,
+  "derived": [
+   "swelling 名 腫れ",
+   "swollen 形 膨らんだ"
+  ],
+  "dj": [
+   "しぼむ",
+   "〜を払う",
+   "〜を泳ぐ"
+  ],
+  "de": [
+   "sweep",
+   "spell",
+   "smell"
+  ]
+ },
+ {
+  "word": "multiply",
+  "pos": "動",
+  "meaning": "〜を掛ける、増加する、〜を増やす",
+  "ipa": "/ˈmʌltɪplaɪ/",
+  "example": "Rabbits multiply very quickly when food is plentiful.",
+  "form": "multiply",
+  "example_ja": "食べ物が豊富だとウサギは非常に速く繁殖する。",
+  "level": 2,
+  "derived": [
+   "multiplication 名 掛け算",
+   "multiple 形 多数の"
+  ],
+  "dj": [
+   "〜を割る",
+   "〜を引く",
+   "〜を単純化する"
+  ],
+  "de": [
+   "simplify",
+   "multiple",
+   "magnify"
+  ]
+ },
+ {
+  "word": "boost",
+  "pos": "動",
+  "meaning": "〜を押し上げる、〜を促進する",
+  "ipa": "/buːst/",
+  "example": "Tax cuts may boost consumer spending in the short term.",
+  "form": "boost",
+  "example_ja": "減税は短期的には消費者支出を押し上げるかもしれない。",
+  "level": 2,
+  "derived": [
+   "booster 名 後押しする人"
+  ],
+  "dj": [
+   "〜を妨げる",
+   "〜を測る",
+   "〜を蹴る"
+  ],
+  "de": [
+   "boast",
+   "boot",
+   "roost"
+  ]
+ },
+ {
+  "word": "amplify",
+  "pos": "動",
+  "meaning": "〜を増幅する、〜を拡大する",
+  "ipa": "/ˈæmplɪfaɪ/",
+  "example": "The speaker is used to amplify the singer's voice in the hall.",
+  "form": "amplify",
+  "example_ja": "そのスピーカーはホールで歌手の声を増幅するために使われる。",
+  "level": 3,
+  "derived": [
+   "amplifier 名 増幅器",
+   "amplification 名 増幅"
+  ],
+  "dj": [
+   "〜を簡素化する",
+   "〜を単純化する",
+   "〜を遮る"
+  ],
+  "de": [
+   "amend",
+   "apply",
+   "obtain"
+  ]
+ },
+ {
+  "word": "intensify",
+  "pos": "動",
+  "meaning": "〜を強める、激しくなる",
+  "ipa": "/ɪnˈtensɪfaɪ/",
+  "example": "The government intensified its efforts to reduce traffic accidents.",
+  "form": "intensified",
+  "example_ja": "政府は交通事故を減らす取り組みを強化した。",
+  "level": 3,
+  "derived": [
+   "intensity 名 強さ",
+   "intensive 形 集中的な"
+  ],
+  "dj": [
+   "〜を弱める",
+   "〜を意図する",
+   "〜を満足させる"
+  ],
+  "de": [
+   "intend",
+   "identify",
+   "intersect"
+  ]
+ },
+ {
+  "word": "escalate",
+  "pos": "動",
+  "meaning": "段階的に拡大する、悪化する",
+  "ipa": "/ˈeskəleɪt/",
+  "example": "The small argument quickly escalated into a serious fight.",
+  "form": "escalated",
+  "example_ja": "小さな口論はたちまち深刻なけんかへと発展した。",
+  "level": 3,
+  "derived": [
+   "escalation 名 拡大",
+   "escalator 名 エスカレーター"
+  ],
+  "dj": [
+   "沈静化する",
+   "〜を計算する",
+   "〜を祝う"
+  ],
+  "de": [
+   "escape",
+   "calculate",
+   "evaluate"
+  ]
+ },
+ {
+  "word": "accelerate",
+  "pos": "動",
+  "meaning": "加速する、〜を速める",
+  "ipa": "/əkˈseləreɪt/",
+  "example": "The car began to accelerate as it left the city.",
+  "form": "accelerate",
+  "example_ja": "その車は市街地を出ると加速し始めた。",
+  "level": 3,
+  "derived": [
+   "acceleration 名 加速",
+   "accelerator 名 アクセル"
+  ],
+  "dj": [
+   "〜を受け入れる",
+   "〜を祝う",
+   "〜を蓄積する"
+  ],
+  "de": [
+   "accumulate",
+   "celebrate",
+   "obtain"
+  ]
+ },
+ {
+  "word": "lessen",
+  "pos": "動",
+  "meaning": "〜を減らす、減る",
+  "ipa": "/ˈlesn/",
+  "example": "Regular exercise can lessen the risk of heart disease.",
+  "form": "lessen",
+  "example_ja": "定期的な運動は心臓病の危険を減らすことができる。",
+  "level": 3,
+  "derived": [
+   "less 形 より少ない",
+   "lesser 形 より小さい"
+  ],
+  "dj": [
+   "〜を教える",
+   "〜を貸す",
+   "〜を叱る"
+  ],
+  "de": [
+   "lesson",
+   "listen",
+   "loosen"
+  ]
+ },
+ {
+  "word": "shorten",
+  "pos": "動",
+  "meaning": "〜を短くする、短くなる",
+  "ipa": "/ˈʃɔːrtn/",
+  "example": "The new highway will shorten the trip to the coast by an hour.",
+  "form": "shorten",
+  "example_ja": "新しい高速道路で海岸までの所要時間が1時間短くなる。",
+  "level": 2,
+  "derived": [
+   "short 形 短い",
+   "shortage 名 不足"
+  ],
+  "dj": [
+   "〜を伸ばす",
+   "〜を撃つ",
+   "〜を見せる"
+  ],
+  "de": [
+   "sharpen",
+   "shatter",
+   "obtain"
+  ]
+ },
+ {
+  "word": "lengthen",
+  "pos": "動",
+  "meaning": "〜を長くする、長くなる",
+  "ipa": "/ˈleŋkθən/",
+  "example": "Days begin to lengthen after the winter solstice.",
+  "form": "lengthen",
+  "example_ja": "冬至を過ぎると日が長くなり始める。",
+  "level": 3,
+  "derived": [
+   "length 名 長さ",
+   "lengthy 形 長ったらしい"
+  ],
+  "dj": [
+   "〜を縮める",
+   "〜を強める",
+   "〜を測る"
+  ],
+  "de": [
+   "strengthen",
+   "loosen",
+   "lessen"
+  ]
+ },
+ {
+  "word": "widen",
+  "pos": "動",
+  "meaning": "〜を広げる、広がる",
+  "ipa": "/ˈwaɪdn/",
+  "example": "The city plans to widen the road to ease traffic jams.",
+  "form": "widen",
+  "example_ja": "市は渋滞を緩和するため道路を拡幅する計画だ。",
+  "level": 2,
+  "derived": [
+   "wide 形 広い",
+   "width 名 幅"
+  ],
+  "dj": [
+   "〜を狭める",
+   "〜を勝つ",
+   "〜を巻く"
+  ],
+  "de": [
+   "wind",
+   "whiten",
+   "obtain"
+  ]
+ },
+ {
+  "word": "narrow",
+  "pos": "動",
+  "meaning": "〜を狭める、狭くなる",
+  "ipa": "/ˈnæroʊ/",
+  "example": "The police narrowed the list of suspects to three people.",
+  "form": "narrowed",
+  "example_ja": "警察は容疑者のリストを3人に絞り込んだ。",
+  "level": 2,
+  "derived": [
+   "narrowly 副 かろうじて"
+  ],
+  "dj": [
+   "〜を広げる",
+   "〜を耕す",
+   "〜を矢で射る"
+  ],
+  "de": [
+   "arrow",
+   "harrow",
+   "marrow"
+  ]
+ },
+ {
+  "word": "broaden",
+  "pos": "動",
+  "meaning": "〜を広げる、広がる",
+  "ipa": "/ˈbrɔːdn/",
+  "example": "Traveling abroad can broaden your view of the world.",
+  "form": "broaden",
+  "example_ja": "海外旅行は世界に対する視野を広げてくれる。",
+  "level": 2,
+  "derived": [
+   "broad 形 広い",
+   "breadth 名 幅"
+  ],
+  "dj": [
+   "〜を狭くする",
+   "〜を放送する",
+   "〜を折る"
+  ],
+  "de": [
+   "brighten",
+   "broadcast",
+   "border"
+  ]
+ },
+ {
+  "word": "deepen",
+  "pos": "動",
+  "meaning": "〜を深める、深まる",
+  "ipa": "/ˈdiːpən/",
+  "example": "The crisis deepened as more banks reported heavy losses.",
+  "form": "deepened",
+  "example_ja": "さらに多くの銀行が巨額の損失を報告し、危機は深まった。",
+  "level": 2,
+  "derived": [
+   "deep 形 深い",
+   "depth 名 深さ"
+  ],
+  "dj": [
+   "〜を浅くする",
+   "〜を守る",
+   "〜を欺く"
+  ],
+  "de": [
+   "deposit",
+   "depend",
+   "obtain"
+  ]
+ },
+ {
+  "word": "heighten",
+  "pos": "動",
+  "meaning": "〜を高める、強まる",
+  "ipa": "/ˈhaɪtn/",
+  "example": "The news only heightened her anxiety about the exam.",
+  "form": "heightened",
+  "example_ja": "その知らせは試験に対する彼女の不安を高めただけだった。",
+  "level": 3,
+  "derived": [
+   "height 名 高さ",
+   "high 形 高い"
+  ],
+  "dj": [
+   "〜を下げる",
+   "〜を軽くする",
+   "〜を隠す"
+  ],
+  "de": [
+   "hasten",
+   "hearten",
+   "lighten"
+  ]
+ },
+ {
+  "word": "strengthen",
+  "pos": "動",
+  "meaning": "〜を強化する、強まる",
+  "ipa": "/ˈstreŋkθən/",
+  "example": "Exercise helps strengthen the muscles around the knee.",
+  "form": "strengthen",
+  "example_ja": "運動は膝の周りの筋肉を強化するのに役立つ。",
+  "level": 2,
+  "derived": [
+   "strength 名 強さ",
+   "strong 形 強い"
+  ],
+  "dj": [
+   "〜を引き伸ばす",
+   "〜を締める",
+   "〜を悩ませる"
+  ],
+  "de": [
+   "straighten",
+   "lengthen",
+   "threaten"
+  ]
+ },
+ {
+  "word": "weaken",
+  "pos": "動",
+  "meaning": "〜を弱める、弱まる",
+  "ipa": "/ˈwiːkən/",
+  "example": "Long illness can weaken the body's ability to fight infection.",
+  "form": "weaken",
+  "example_ja": "長い病気は感染と闘う体の力を弱めることがある。",
+  "level": 2,
+  "derived": [
+   "weak 形 弱い",
+   "weakness 名 弱点"
+  ],
+  "dj": [
+   "〜を強める",
+   "〜を目覚めさせる",
+   "〜を着る"
+  ],
+  "de": [
+   "waken",
+   "weather",
+   "obtain"
+  ]
+ },
+ {
+  "word": "fade",
+  "pos": "動",
+  "meaning": "薄れる、色あせる、消えていく",
+  "ipa": "/feɪd/",
+  "example": "The colors of the old photograph have faded over the years.",
+  "form": "faded",
+  "example_ja": "その古い写真の色は年月とともに色あせた。",
+  "level": 2,
+  "derived": [
+   "fading 形 色あせる",
+   "faded 形 色あせた"
+  ],
+  "dj": [
+   "輝く",
+   "〜を描く",
+   "〜を失敗する"
+  ],
+  "de": [
+   "fate",
+   "fake",
+   "fare"
+  ]
+ },
+ {
+  "word": "wither",
+  "pos": "動",
+  "meaning": "しおれる、衰える",
+  "ipa": "/ˈwɪðər/",
+  "example": "The flowers withered because nobody watered them for a week.",
+  "form": "withered",
+  "example_ja": "1週間誰も水をやらなかったので花はしおれた。",
+  "level": 3,
+  "derived": [
+   "withered 形 しおれた",
+   "withering 形 衰えさせる"
+  ],
+  "dj": [
+   "花開く",
+   "〜を飾る",
+   "〜を耐える"
+  ],
+  "de": [
+   "weather",
+   "whether",
+   "obtain"
+  ]
+ },
+ {
+  "word": "decay",
+  "pos": "動",
+  "meaning": "腐る、衰える",
+  "ipa": "/dɪˈkeɪ/",
+  "example": "Sugary drinks can cause teeth to decay if you do not brush them.",
+  "form": "decay",
+  "example_ja": "歯を磨かないと、甘い飲み物は虫歯の原因になりうる。",
+  "level": 3,
+  "derived": [
+   "decayed 形 腐った"
+  ],
+  "dj": [
+   "成長する",
+   "〜を飾る",
+   "〜を遅らせる"
+  ],
+  "de": [
+   "delay",
+   "decoy",
+   "decree"
+  ]
+ },
+ {
+  "word": "dwindle",
+  "pos": "動",
+  "meaning": "だんだん減る、小さくなる",
+  "ipa": "/ˈdwɪndl/",
+  "example": "The village's population has dwindled as young people leave.",
+  "form": "dwindled",
+  "example_ja": "若者が出ていくにつれ、その村の人口は次第に減った。",
+  "level": 3,
+  "derived": [
+   "dwindling 形 減少していく"
+  ],
+  "dj": [
+   "だんだん増える",
+   "〜を結ぶ",
+   "〜を燃やす"
+  ],
+  "de": [
+   "kindle",
+   "swindle",
+   "twinkle"
+  ]
+ },
+ {
+  "word": "contract",
+  "pos": "動",
+  "meaning": "縮む、〜を縮める、〜に感染する",
+  "ipa": "/kənˈtrækt/",
+  "example": "Metal contracts as it cools and expands as it heats up.",
+  "form": "contracts",
+  "example_ja": "金属は冷えると縮み、熱せられると膨張する。",
+  "level": 3,
+  "derived": [
+   "contraction 名 収縮",
+   "contractor 名 請負人"
+  ],
+  "dj": [
+   "膨張する",
+   "〜を構築する",
+   "〜を比較する"
+  ],
+  "de": [
+   "contrast",
+   "construct",
+   "obtain"
+  ]
+ },
+ {
+  "word": "enlarge",
+  "pos": "動",
+  "meaning": "〜を拡大する、大きくなる",
+  "ipa": "/ɪnˈlɑːrdʒ/",
+  "example": "I asked the shop to enlarge the photo to poster size.",
+  "form": "enlarge",
+  "example_ja": "私は店にその写真をポスターの大きさに引き伸ばすよう頼んだ。",
+  "level": 2,
+  "derived": [
+   "enlargement 名 拡大",
+   "large 形 大きい"
+  ],
+  "dj": [
+   "〜を縮小する",
+   "〜を負わせる",
+   "〜を告発する"
+  ],
+  "de": [
+   "engage",
+   "discharge",
+   "obtain"
+  ]
+ },
+ {
+  "word": "magnify",
+  "pos": "動",
+  "meaning": "〜を拡大する、〜を誇張する",
+  "ipa": "/ˈmæɡnɪfaɪ/",
+  "example": "A microscope can magnify tiny objects hundreds of times.",
+  "form": "magnify",
+  "example_ja": "顕微鏡は小さな物体を何百倍にも拡大できる。",
+  "level": 3,
+  "derived": [
+   "magnification 名 拡大",
+   "magnifying 形 拡大する"
+  ],
+  "dj": [
+   "〜を縮める",
+   "〜を磨く",
+   "〜を貼る"
+  ],
+  "de": [
+   "magnet",
+   "modify",
+   "obtain"
+  ]
+ },
+ {
+  "word": "inflate",
+  "pos": "動",
+  "meaning": "〜を膨らませる、〜を水増しする",
+  "ipa": "/ɪnˈfleɪt/",
+  "example": "He used a pump to inflate the tires of his bicycle.",
+  "form": "inflate",
+  "example_ja": "彼はポンプで自転車のタイヤを膨らませた。",
+  "level": 3,
+  "derived": [
+   "inflation 名 膨張",
+   "inflated 形 膨らんだ"
+  ],
+  "dj": [
+   "〜の空気を抜く",
+   "〜を投げる",
+   "〜を含める"
+  ],
+  "de": [
+   "inflict",
+   "influence",
+   "infect"
+  ]
+ },
+ {
+  "word": "ascend",
+  "pos": "動",
+  "meaning": "上る、〜を登る",
+  "ipa": "/əˈsend/",
+  "example": "The balloon slowly ascended into the clear morning sky.",
+  "form": "ascended",
+  "example_ja": "気球は晴れた朝の空へゆっくりと上昇した。",
+  "level": 3,
+  "derived": [
+   "ascent 名 上昇",
+   "ascending 形 上昇する"
+  ],
+  "dj": [
+   "下る",
+   "〜に付け加える",
+   "〜を主張する"
+  ],
+  "de": [
+   "assent",
+   "ascent",
+   "attend"
+  ]
+ },
+ {
+  "word": "descend",
+  "pos": "動",
+  "meaning": "下る、降りる",
+  "ipa": "/dɪˈsend/",
+  "example": "The plane began to descend as it approached the airport.",
+  "form": "descend",
+  "example_ja": "飛行機は空港に近づくと降下し始めた。",
+  "level": 3,
+  "derived": [
+   "descent 名 下降",
+   "descendant 名 子孫"
+  ],
+  "dj": [
+   "上る",
+   "〜を設計する",
+   "〜を弁護する"
+  ],
+  "de": [
+   "depend",
+   "defend",
+   "deceive"
+  ]
+ },
+ {
+  "word": "advance",
+  "pos": "動",
+  "meaning": "進む、進歩する、〜を進める",
+  "ipa": "/ədˈvæns/",
+  "example": "Medical technology has advanced greatly in the last fifty years.",
+  "form": "advanced",
+  "example_ja": "医療技術は過去50年で大きく進歩した。",
+  "level": 2,
+  "derived": [
+   "advanced 形 進歩した"
+  ],
+  "dj": [
+   "後退する",
+   "〜を避ける",
+   "〜を妨げる"
+  ],
+  "de": [
+   "advise",
+   "advent",
+   "avenge"
+  ]
+ },
+ {
+  "word": "progress",
+  "pos": "動",
+  "meaning": "進歩する、前進する",
+  "ipa": "/prəˈɡres/",
+  "example": "Students progress quickly when they review lessons every day.",
+  "form": "progress",
+  "example_ja": "毎日復習すれば生徒はすぐに上達する。",
+  "level": 2,
+  "derived": [
+   "progressive 形 進歩的な"
+  ],
+  "dj": [
+   "後退する",
+   "〜を禁止する",
+   "〜を生産する"
+  ],
+  "de": [
+   "process",
+   "proceed",
+   "protest"
+  ]
+ },
+ {
+  "word": "proceed",
+  "pos": "動",
+  "meaning": "進む、続ける",
+  "ipa": "/prəˈsiːd/",
+  "example": "After a short break, we proceeded to the next topic.",
+  "form": "proceeded",
+  "example_ja": "短い休憩のあと、私たちは次の話題に進んだ。",
+  "level": 2,
+  "derived": [
+   "procedure 名 手順",
+   "proceeding 名 進行"
+  ],
+  "dj": [
+   "先行する",
+   "〜を生産する",
+   "〜を保証する"
+  ],
+  "de": [
+   "precede",
+   "recede",
+   "exceed"
+  ]
+ },
+ {
+  "word": "mature",
+  "pos": "動",
+  "meaning": "成熟する、〜を成熟させる",
+  "ipa": "/məˈtʃʊr/",
+  "example": "Boys and girls mature at different speeds during their teens.",
+  "form": "mature",
+  "example_ja": "少年少女は十代の間、それぞれ違う速さで成熟する。",
+  "level": 2,
+  "derived": [
+   "maturity 名 成熟"
+  ],
+  "dj": [
+   "若返る",
+   "〜を測定する",
+   "〜を製造する"
+  ],
+  "de": [
+   "manure",
+   "measure",
+   "nature"
+  ]
+ },
+ {
+  "word": "ripen",
+  "pos": "動",
+  "meaning": "熟す、〜を熟させる",
+  "ipa": "/ˈraɪpən/",
+  "example": "Tomatoes ripen faster in warm and sunny weather.",
+  "form": "ripen",
+  "example_ja": "トマトは暖かく晴れた天気だと早く熟す。",
+  "level": 3,
+  "derived": [
+   "ripe 形 熟した",
+   "ripeness 名 熟していること"
+  ],
+  "dj": [
+   "腐る",
+   "〜を摘む",
+   "〜を引き裂く"
+  ],
+  "de": [
+   "ripple",
+   "reap",
+   "obtain"
+  ]
+ },
+ {
+  "word": "bloom",
+  "pos": "動",
+  "meaning": "花が咲く、栄える",
+  "ipa": "/bluːm/",
+  "example": "Cherry trees bloom in Japan from late March to April.",
+  "form": "bloom",
+  "example_ja": "日本では桜が3月下旬から4月にかけて咲く。",
+  "level": 2,
+  "derived": [
+   "blossom 動 花開く"
+  ],
+  "dj": [
+   "しおれる",
+   "〜を吹く",
+   "〜を掃く"
+  ],
+  "de": [
+   "boom",
+   "broom",
+   "gloom"
+  ]
+ },
+ {
+  "word": "thrive",
+  "pos": "動",
+  "meaning": "繁栄する、よく育つ",
+  "ipa": "/θraɪv/",
+  "example": "Some plants thrive in dry soil with very little water.",
+  "form": "thrive",
+  "example_ja": "ほとんど水がない乾いた土でよく育つ植物もある。",
+  "level": 3,
+  "derived": [
+   "thriving 形 繁栄している"
+  ],
+  "dj": [
+   "枯れる",
+   "〜を投げる",
+   "〜を運転する"
+  ],
+  "de": [
+   "strive",
+   "thrill",
+   "drive"
+  ]
+ },
+ {
+  "word": "prosper",
+  "pos": "動",
+  "meaning": "栄える、成功する",
+  "ipa": "/ˈprɑːspər/",
+  "example": "Small towns can prosper when they attract young families.",
+  "form": "prosper",
+  "example_ja": "小さな町も若い家族を引きつければ栄えることができる。",
+  "level": 3,
+  "derived": [
+   "prosperity 名 繁栄",
+   "prosperous 形 繁栄した"
+  ],
+  "dj": [
+   "衰える",
+   "〜を保護する",
+   "〜を約束する"
+  ],
+  "de": [
+   "prospect",
+   "propose",
+   "obtain"
+  ]
+ },
+ {
+  "word": "revise",
+  "pos": "動",
+  "meaning": "〜を改訂する、〜を見直す",
+  "ipa": "/rɪˈvaɪz/",
+  "example": "The teacher asked us to revise our essays before handing them in.",
+  "form": "revise",
+  "example_ja": "先生は提出前に小論文を見直すよう私たちに言った。",
+  "level": 2,
+  "derived": [
+   "revision 名 改訂",
+   "revised 形 改訂された"
+  ],
+  "dj": [
+   "〜を訪問する",
+   "〜を想像する",
+   "〜を見る"
+  ],
+  "de": [
+   "revive",
+   "review",
+   "reverse"
+  ]
+ },
+ {
+  "word": "renew",
+  "pos": "動",
+  "meaning": "〜を更新する、〜を新しくする",
+  "ipa": "/rɪˈnuː/",
+  "example": "You must renew your passport before it expires.",
+  "form": "renew",
+  "example_ja": "パスポートは期限が切れる前に更新しなければならない。",
+  "level": 2,
+  "derived": [
+   "renewal 名 更新",
+   "renewable 形 再生可能な"
+  ],
+  "dj": [
+   "〜を知らせる",
+   "〜を返す",
+   "〜を恨む"
+  ],
+  "de": [
+   "review",
+   "remove",
+   "resume"
+  ]
+ },
+ {
+  "word": "renovate",
+  "pos": "動",
+  "meaning": "〜を改装する、〜を修復する",
+  "ipa": "/ˈrenəveɪt/",
+  "example": "They plan to renovate the old library and open it next spring.",
+  "form": "renovate",
+  "example_ja": "彼らは古い図書館を改装し、来春に開館する予定だ。",
+  "level": 3,
+  "derived": [
+   "renovation 名 改装",
+   "renovated 形 改装された"
+  ],
+  "dj": [
+   "〜を取り壊す",
+   "〜を革新する",
+   "〜を引っ越す"
+  ],
+  "de": [
+   "innovate",
+   "renounce",
+   "relocate"
+  ]
+ },
+ {
+  "word": "restore",
+  "pos": "動",
+  "meaning": "〜を回復する、〜を元に戻す",
+  "ipa": "/rɪˈstɔːr/",
+  "example": "Workers restored the old castle to its original condition.",
+  "form": "restored",
+  "example_ja": "作業員たちはその古城を元の状態に修復した。",
+  "level": 2,
+  "derived": [
+   "restoration 名 修復",
+   "restored 形 修復された"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を貯蔵する",
+   "〜を保存する"
+  ],
+  "de": [
+   "restrain",
+   "restrict",
+   "obtain"
+  ]
+ },
+ {
+  "word": "revive",
+  "pos": "動",
+  "meaning": "〜を復活させる、生き返る",
+  "ipa": "/rɪˈvaɪv/",
+  "example": "The town hopes to revive its economy by attracting tourists.",
+  "form": "revive",
+  "example_ja": "その町は観光客を呼び込んで経済を復活させたいと考えている。",
+  "level": 3,
+  "derived": [
+   "revival 名 復活",
+   "reviving 形 活力を与える"
+  ],
+  "dj": [
+   "〜を衰退させる",
+   "〜を改訂する",
+   "〜を生き延びる"
+  ],
+  "de": [
+   "survive",
+   "derive",
+   "revise"
+  ]
+ },
+ {
+  "word": "rebuild",
+  "pos": "動",
+  "meaning": "〜を再建する、〜を立て直す",
+  "ipa": "/riːˈbɪld/",
+  "example": "The residents worked together to rebuild their homes after the storm.",
+  "form": "rebuild",
+  "example_ja": "住民たちは嵐の後、協力して家を再建した。",
+  "level": 2,
+  "derived": [
+   "rebuilding 名 再建",
+   "rebuilt 形 再建された"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を借りる",
+   "〜を返す"
+  ],
+  "de": [
+   "rebound",
+   "rebel",
+   "rebuke"
+  ]
+ },
+ {
+  "word": "transfer",
+  "pos": "動",
+  "meaning": "移る、〜を移す、〜を乗り換える",
+  "ipa": "/trænsˈfɜːr/",
+  "example": "He transferred to another high school at the end of last year.",
+  "form": "transferred",
+  "example_ja": "彼は昨年末に別の高校へ転校した。",
+  "level": 2,
+  "derived": [
+   "transferable 形 譲渡できる"
+  ],
+  "dj": [
+   "〜を変形する",
+   "〜を訳す",
+   "〜を閉じる"
+  ],
+  "de": [
+   "transform",
+   "transmit",
+   "transport"
+  ]
+ },
+ {
+  "word": "reverse",
+  "pos": "動",
+  "meaning": "〜を逆にする、逆転する",
+  "ipa": "/rɪˈvɜːrs/",
+  "example": "The court reversed its earlier decision after new evidence appeared.",
+  "form": "reversed",
+  "example_ja": "新しい証拠が出ると、裁判所は以前の判決を覆した。",
+  "level": 3,
+  "derived": [
+   "reversal 名 逆転"
+  ],
+  "dj": [
+   "〜を進める",
+   "〜を見直す",
+   "〜を呪う"
+  ],
+  "de": [
+   "rehearse",
+   "reserve",
+   "obtain"
+  ]
+ },
+ {
+  "word": "mold",
+  "pos": "動",
+  "meaning": "〜を形作る、〜を型に入れる",
+  "ipa": "/moʊld/",
+  "example": "Good teachers help to mold the character of their students.",
+  "form": "mold",
+  "example_ja": "優れた教師は生徒の人格を形づくる手助けをする。",
+  "level": 3,
+  "derived": [
+   "molding 名 成形"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を粉にする",
+   "〜を溶かす"
+  ],
+  "de": [
+   "mild",
+   "mock",
+   "hold"
+  ]
+ },
+ {
+  "word": "merge",
+  "pos": "動",
+  "meaning": "合併する、〜を合併させる",
+  "ipa": "/mɜːrdʒ/",
+  "example": "The two banks decided to merge to compete with larger rivals.",
+  "form": "merge",
+  "example_ja": "その2つの銀行は大手のライバルに対抗するため合併を決めた。",
+  "level": 2,
+  "derived": [
+   "merger 名 合併",
+   "emerge 動 現れる"
+  ],
+  "dj": [
+   "分裂する",
+   "〜を浄化する",
+   "〜を急かす"
+  ],
+  "de": [
+   "surge",
+   "verge",
+   "emerge"
+  ]
+ },
+ {
+  "word": "split",
+  "pos": "動",
+  "meaning": "分裂する、〜を割る、〜を分ける",
+  "ipa": "/splɪt/",
+  "example": "The party split into two groups over the tax issue.",
+  "form": "split",
+  "example_ja": "その党は税の問題で二つの派閥に分裂した。",
+  "level": 2,
+  "derived": [
+   "splitting 形 割れるような"
+  ],
+  "dj": [
+   "合体する",
+   "〜を吐く",
+   "〜をこぼす"
+  ],
+  "de": [
+   "spill",
+   "splash",
+   "spit"
+  ]
+ },
+ {
+  "word": "accumulate",
+  "pos": "動",
+  "meaning": "〜を蓄積する、たまる",
+  "ipa": "/əˈkjuːmjəleɪt/",
+  "example": "Dust will accumulate quickly if you do not clean the room.",
+  "form": "accumulate",
+  "example_ja": "部屋を掃除しなければほこりはすぐにたまる。",
+  "level": 3,
+  "derived": [
+   "accumulation 名 蓄積",
+   "accumulative 形 累積的な"
+  ],
+  "dj": [
+   "〜を消費する",
+   "〜を加速する",
+   "〜を非難する"
+  ],
+  "de": [
+   "accelerate",
+   "calculate",
+   "cultivate"
+  ]
+ },
+ {
+  "word": "amass",
+  "pos": "動",
+  "meaning": "〜を大量にためる、〜を集める",
+  "ipa": "/əˈmæs/",
+  "example": "He amassed a huge fortune by investing in real estate.",
+  "form": "amassed",
+  "example_ja": "彼は不動産投資で莫大な財産を築いた。",
+  "level": 3,
+  "derived": [
+   "mass 名 塊",
+   "massive 形 大規模な"
+  ],
+  "dj": [
+   "〜を使い果たす",
+   "〜を壊す",
+   "〜を隠す"
+  ],
+  "de": [
+   "assess",
+   "amaze",
+   "amuse"
+  ]
+ },
+ {
+  "word": "mount",
+  "pos": "動",
+  "meaning": "増える、〜に登る、〜を取り付ける",
+  "ipa": "/maʊnt/",
+  "example": "Pressure on the government to act continued to mount.",
+  "form": "mount",
+  "example_ja": "行動を求める政府への圧力は高まり続けた。",
+  "level": 3,
+  "derived": [
+   "mounting 形 増大する"
+  ],
+  "dj": [
+   "減る",
+   "〜を数える",
+   "〜を悼む"
+  ],
+  "de": [
+   "mourn",
+   "count",
+   "amount"
+  ]
+ },
+ {
+  "word": "plummet",
+  "pos": "動",
+  "meaning": "急落する、墜落する",
+  "ipa": "/ˈplʌmɪt/",
+  "example": "Temperatures plummeted below zero during the night, and the pipes froze.",
+  "form": "plummeted",
+  "example_ja": "夜の間に気温が氷点下まで急落し、水道管が凍った。",
+  "level": 3,
+  "derived": [
+   "plummeting 形 急落する",
+   "plumb 動 測る"
+  ],
+  "dj": [
+   "急上昇する",
+   "〜を羽ばたく",
+   "〜を詰める"
+  ],
+  "de": [
+   "plump",
+   "plunge",
+   "plunder"
+  ]
+ },
+ {
+  "word": "slump",
+  "pos": "動",
+  "meaning": "急に落ち込む、不振になる",
+  "ipa": "/slʌmp/",
+  "example": "Car sales slumped sharply during the economic crisis.",
+  "form": "slumped",
+  "example_ja": "経済危機の間に自動車の売り上げは急激に落ち込んだ。",
+  "level": 3,
+  "derived": [
+   "slumped 形 うなだれた"
+  ],
+  "dj": [
+   "急回復する",
+   "〜を滑らせる",
+   "〜を睡眠する"
+  ],
+  "de": [
+   "slim",
+   "slap",
+   "stump"
+  ]
+ },
+ {
+  "word": "sink",
+  "pos": "動",
+  "meaning": "沈む、下がる、〜を沈める",
+  "ipa": "/sɪŋk/",
+  "example": "The ship began to sink after it hit a large rock.",
+  "form": "sink",
+  "example_ja": "その船は大きな岩にぶつかったあと沈み始めた。",
+  "level": 1,
+  "derived": [
+   "sinking 形 沈みつつある",
+   "sunken 形 沈んだ"
+  ],
+  "dj": [
+   "浮かぶ",
+   "〜を考える",
+   "〜を飲む"
+  ],
+  "de": [
+   "sing",
+   "sync",
+   "stink"
+  ]
+ },
+ {
+  "word": "dip",
+  "pos": "動",
+  "meaning": "少し下がる、〜を浸す",
+  "ipa": "/dɪp/",
+  "example": "Temperatures dip at night even in the middle of summer.",
+  "form": "dip",
+  "example_ja": "真夏でも夜は気温が少し下がる。",
+  "level": 2,
+  "derived": [
+   "dipping 名 浸すこと"
+  ],
+  "dj": [
+   "少し上がる",
+   "〜を掘る",
+   "〜を傾ける"
+  ],
+  "de": [
+   "drip",
+   "dig",
+   "drag"
+  ]
+ },
+ {
+  "word": "tumble",
+  "pos": "動",
+  "meaning": "急落する、転ぶ",
+  "ipa": "/ˈtʌmbl/",
+  "example": "Share prices tumbled after the company reported weak profits.",
+  "form": "tumbled",
+  "example_ja": "その会社が弱い利益を報告すると株価は急落した。",
+  "level": 3,
+  "derived": [
+   "tumbler 名 タンブラー"
+  ],
+  "dj": [
+   "急騰する",
+   "〜をつぶやく",
+   "〜を混ぜる"
+  ],
+  "de": [
+   "mumble",
+   "stumble",
+   "rumble"
+  ]
+ },
+ {
+  "word": "erode",
+  "pos": "動",
+  "meaning": "〜を侵食する、徐々に衰える",
+  "ipa": "/ɪˈroʊd/",
+  "example": "Heavy rain has eroded the soil on the hillside.",
+  "form": "eroded",
+  "example_ja": "大雨が丘の斜面の土を侵食した。",
+  "level": 3,
+  "derived": [
+   "erosion 名 侵食",
+   "eroding 形 侵食する"
+  ],
+  "dj": [
+   "〜を築く",
+   "〜を肥やす",
+   "〜を覆う"
+  ],
+  "de": [
+   "erase",
+   "erupt",
+   "corrode"
+  ]
+ },
+ {
+  "word": "vanish",
+  "pos": "動",
+  "meaning": "消える、見えなくなる",
+  "ipa": "/ˈvænɪʃ/",
+  "example": "The magician made the coin vanish right before our eyes.",
+  "form": "vanish",
+  "example_ja": "手品師は私たちの目の前で硬貨を消してみせた。",
+  "level": 2,
+  "derived": [
+   "vanishing 形 消えゆく",
+   "vanished 形 消えた"
+  ],
+  "dj": [
+   "現れる",
+   "〜を磨く",
+   "〜を罰する"
+  ],
+  "de": [
+   "banish",
+   "varnish",
+   "vary"
+  ]
+ },
+ {
+  "word": "dissolve",
+  "pos": "動",
+  "meaning": "溶ける、〜を溶かす、〜を解散する",
+  "ipa": "/dɪˈzɑːlv/",
+  "example": "Sugar dissolves quickly in hot water, but it takes longer in cold water.",
+  "form": "dissolves",
+  "example_ja": "砂糖は熱いお湯にはすぐ溶けるが、冷水では時間がかかる。",
+  "level": 3,
+  "derived": [
+   "dissolution 名 解消",
+   "dissolved 形 溶けた"
+  ],
+  "dj": [
+   "固まる",
+   "〜を解決する",
+   "〜を決心する"
+  ],
+  "de": [
+   "resolve",
+   "dispose",
+   "absolve"
+  ]
+ },
+ {
+  "word": "melt",
+  "pos": "動",
+  "meaning": "溶ける、〜を溶かす",
+  "ipa": "/melt/",
+  "example": "The snow on the mountain begins to melt in late spring.",
+  "form": "melt",
+  "example_ja": "山の雪は晩春に溶け始める。",
+  "level": 1,
+  "derived": [
+   "molten 形 溶けた",
+   "meltdown 名 炉心溶融"
+  ],
+  "dj": [
+   "凍る",
+   "〜を満たす",
+   "〜を感じる"
+  ],
+  "de": [
+   "belt",
+   "smelt",
+   "mend"
+  ]
+ },
+ {
+  "word": "evaporate",
+  "pos": "動",
+  "meaning": "蒸発する、消え去る",
+  "ipa": "/ɪˈvæpəreɪt/",
+  "example": "Water evaporates from the lake faster in the hot summer.",
+  "form": "evaporates",
+  "example_ja": "暑い夏には湖の水がより速く蒸発する。",
+  "level": 3,
+  "derived": [
+   "evaporation 名 蒸発",
+   "vapor 名 蒸気"
+  ],
+  "dj": [
+   "凝縮する",
+   "〜を避ける",
+   "〜を評価する"
+  ],
+  "de": [
+   "evacuate",
+   "evaluate",
+   "elaborate"
+  ]
+ },
+ {
+  "word": "expire",
+  "pos": "動",
+  "meaning": "期限が切れる、満了する",
+  "ipa": "/ɪkˈspaɪr/",
+  "example": "My library card will expire at the end of this month.",
+  "form": "expire",
+  "example_ja": "私の図書カードは今月末で期限が切れる。",
+  "level": 2,
+  "derived": [
+   "expiration 名 満了",
+   "expiry 名 満期"
+  ],
+  "dj": [
+   "更新される",
+   "〜を探検する",
+   "〜を輸出する"
+  ],
+  "de": [
+   "inspire",
+   "explore",
+   "expel"
+  ]
+ },
+ {
+  "word": "cease",
+  "pos": "動",
+  "meaning": "やむ、〜をやめる",
+  "ipa": "/siːs/",
+  "example": "The factory ceased production after the accident last month.",
+  "form": "ceased",
+  "example_ja": "その工場は先月の事故のあと生産を停止した。",
+  "level": 3,
+  "derived": [
+   "ceaseless 形 絶え間ない",
+   "cease-fire 名 停戦"
+  ],
+  "dj": [
+   "始まる",
+   "〜を奪う",
+   "〜を急ぐ"
+  ],
+  "de": [
+   "seize",
+   "cede",
+   "obtain"
+  ]
+ },
+ {
+  "word": "halt",
+  "pos": "動",
+  "meaning": "止まる、〜を止める",
+  "ipa": "/hɔːlt/",
+  "example": "The heavy snow halted all trains running through the area.",
+  "form": "halted",
+  "example_ja": "大雪はその地域を走るすべての列車を止めた。",
+  "level": 2,
+  "derived": [
+   "halting 形 とぎれがちな"
+  ],
+  "dj": [
+   "〜を進める",
+   "〜を急がせる",
+   "〜を打つ"
+  ],
+  "de": [
+   "halve",
+   "hang",
+   "hurt"
+  ]
+ },
+ {
+  "word": "resume",
+  "pos": "動",
+  "meaning": "〜を再開する、再び始まる",
+  "ipa": "/rɪˈzuːm/",
+  "example": "Classes will resume on Monday after the long holiday.",
+  "form": "resume",
+  "example_ja": "授業は長い休みのあと月曜日に再開される。",
+  "level": 2,
+  "derived": [
+   "resumption 名 再開",
+   "résumé 名 履歴書"
+  ],
+  "dj": [
+   "〜を中断する",
+   "〜を前提とする",
+   "〜を消費する"
+  ],
+  "de": [
+   "presume",
+   "assume",
+   "consume"
+  ]
+ },
+ {
+  "word": "stagnate",
+  "pos": "動",
+  "meaning": "停滞する、よどむ",
+  "ipa": "/ˈstæɡneɪt/",
+  "example": "The economy stagnated for nearly ten years after the crisis.",
+  "form": "stagnated",
+  "example_ja": "経済は危機のあとほぼ10年間停滞した。",
+  "level": 3,
+  "derived": [
+   "stagnation 名 停滞",
+   "stagnant 形 停滞した"
+  ],
+  "dj": [
+   "急成長する",
+   "〜を詰める",
+   "〜を凍らせる"
+  ],
+  "de": [
+   "stagger",
+   "stampede",
+   "negate"
+  ]
+ },
+ {
+  "word": "stall",
+  "pos": "動",
+  "meaning": "行き詰まる、エンストする",
+  "ipa": "/stɔːl/",
+  "example": "Talks between the two countries stalled over trade rules.",
+  "form": "stalled",
+  "example_ja": "貿易ルールをめぐって両国間の交渉は行き詰まった。",
+  "level": 3,
+  "derived": [
+   "stalled 形 停止した"
+  ],
+  "dj": [
+   "進展する",
+   "〜を盗む",
+   "〜を設置する"
+  ],
+  "de": [
+   "stale",
+   "still",
+   "steal"
+  ]
+ },
+ {
+  "word": "recede",
+  "pos": "動",
+  "meaning": "退く、後退する、薄れる",
+  "ipa": "/rɪˈsiːd/",
+  "example": "The flood waters slowly receded after two days.",
+  "form": "receded",
+  "example_ja": "洪水の水は2日後にゆっくりと引いた。",
+  "level": 3,
+  "derived": [
+   "recession 名 後退",
+   "receding 形 後退する"
+  ],
+  "dj": [
+   "近づく",
+   "〜を受け取る",
+   "〜を先行する"
+  ],
+  "de": [
+   "precede",
+   "receive",
+   "proceed"
+  ]
+ },
+ {
+  "word": "subside",
+  "pos": "動",
+  "meaning": "おさまる、静まる",
+  "ipa": "/səbˈsaɪd/",
+  "example": "The pain subsided after he took the medicine.",
+  "form": "subsided",
+  "example_ja": "薬を飲んだ後、彼の痛みはおさまった。",
+  "level": 3,
+  "derived": [
+   "subsidence 名 沈下",
+   "subsidy 名 補助金"
+  ],
+  "dj": [
+   "悪化する",
+   "〜を補助する",
+   "〜を従える"
+  ],
+  "de": [
+   "subsidize",
+   "subscribe",
+   "suppress"
+  ]
+ },
+ {
+  "word": "ease",
+  "pos": "動",
+  "meaning": "〜を和らげる、和らぐ",
+  "ipa": "/iːz/",
+  "example": "This medicine will ease the pain in your back.",
+  "form": "ease",
+  "example_ja": "この薬は背中の痛みを和らげるでしょう。",
+  "level": 2,
+  "derived": [
+   "easy 形 簡単な"
+  ],
+  "dj": [
+   "〜を悪化させる",
+   "〜を消す",
+   "〜を食べる"
+  ],
+  "de": [
+   "erase",
+   "tease",
+   "obtain"
+  ]
+ },
+ {
+  "word": "soften",
+  "pos": "動",
+  "meaning": "〜を柔らかくする、和らぐ",
+  "ipa": "/ˈsɔːfn/",
+  "example": "Add some milk to soften the taste of the strong coffee.",
+  "form": "soften",
+  "example_ja": "濃いコーヒーの味を和らげるために牛乳を足しなさい。",
+  "level": 2,
+  "derived": [
+   "soft 形 柔らかい",
+   "softness 名 柔らかさ"
+  ],
+  "dj": [
+   "〜を固くする",
+   "〜を磨く",
+   "〜を整える"
+  ],
+  "de": [
+   "sharpen",
+   "often",
+   "harden"
+  ]
+ },
+ {
+  "word": "harden",
+  "pos": "動",
+  "meaning": "固まる、〜を固くする",
+  "ipa": "/ˈhɑːrdn/",
+  "example": "The clay hardens as it dries in the sun.",
+  "form": "hardens",
+  "example_ja": "粘土は日光で乾くにつれて固くなる。",
+  "level": 2,
+  "derived": [
+   "hard 形 固い",
+   "hardship 名 苦難"
+  ],
+  "dj": [
+   "柔らかくする",
+   "〜を傷つける",
+   "〜を急がせる"
+  ],
+  "de": [
+   "harbor",
+   "hasten",
+   "widen"
+  ]
+ },
+ {
+  "word": "stabilize",
+  "pos": "動",
+  "meaning": "安定する、〜を安定させる",
+  "ipa": "/ˈsteɪbəlaɪz/",
+  "example": "Doctors worked all night to stabilize the patient's condition after the surgery.",
+  "form": "stabilize",
+  "example_ja": "医師たちは手術後の患者の容態を安定させるため一晩中尽力した。",
+  "level": 3,
+  "derived": [
+   "stability 名 安定",
+   "stable 形 安定した"
+  ],
+  "dj": [
+   "〜を不安定にする",
+   "〜を立てる",
+   "〜を統一する"
+  ],
+  "de": [
+   "stimulate",
+   "sterilize",
+   "stagnate"
+  ]
+ },
+ {
+  "word": "oscillate",
+  "pos": "動",
+  "meaning": "揺れ動く、振動する",
+  "ipa": "/ˈɑːsɪleɪt/",
+  "example": "His mood tends to oscillate between joy and sadness.",
+  "form": "oscillate",
+  "example_ja": "彼の気分は喜びと悲しみの間を揺れ動きがちだ。",
+  "level": 3,
+  "derived": [
+   "oscillation 名 振動",
+   "oscillator 名 発振器"
+  ],
+  "dj": [
+   "固定される",
+   "〜を回転させる",
+   "〜を捨てる"
+  ],
+  "de": [
+   "occupy",
+   "escalate",
+   "circulate"
+  ]
+ },
+ {
+  "word": "trigger",
+  "pos": "動",
+  "meaning": "〜を引き起こす、〜のきっかけとなる",
+  "ipa": "/ˈtrɪɡər/",
+  "example": "A small mistake can trigger a serious problem in the system.",
+  "form": "trigger",
+  "example_ja": "小さなミスがシステムに深刻な問題を引き起こすことがある。",
+  "level": 2,
+  "derived": [
+   "triggered 形 誘発された"
+  ],
+  "dj": [
+   "〜を防ぐ",
+   "〜を縛る",
+   "〜を追う"
+  ],
+  "de": [
+   "trickle",
+   "tackle",
+   "tickle"
+  ]
+ },
+ {
+  "word": "nurture",
+  "pos": "動",
+  "meaning": "〜を育てる、〜を育成する",
+  "ipa": "/ˈnɜːrtʃər/",
+  "example": "Good teachers nurture students' curiosity and creativity in every class.",
+  "form": "nurture",
+  "example_ja": "良い教師はどの授業でも生徒の好奇心と創造性を育てる。",
+  "level": 3,
+  "derived": [
+   "nurturing 形 育む"
+  ],
+  "dj": [
+   "〜を無視する",
+   "〜を発明する",
+   "〜を捕まえる"
+  ],
+  "de": [
+   "nature",
+   "mature",
+   "nurse"
+  ]
+ },
+ {
+  "word": "sprout",
+  "pos": "動",
+  "meaning": "芽を出す、急に現れる",
+  "ipa": "/spraʊt/",
+  "example": "The seeds began to sprout a few days after we planted them.",
+  "form": "sprout",
+  "example_ja": "種は植えて数日後に芽を出し始めた。",
+  "level": 3,
+  "derived": [
+   "sprouting 名 発芽"
+  ],
+  "dj": [
+   "枯れる",
+   "〜を広げる",
+   "〜をまく"
+  ],
+  "de": [
+   "spout",
+   "sprint",
+   "scout"
+  ]
+ },
+ {
+  "word": "originate",
+  "pos": "動",
+  "meaning": "生じる、始まる",
+  "ipa": "/əˈrɪdʒəneɪt/",
+  "example": "The festival originated in a small village over 300 years ago.",
+  "form": "originated",
+  "example_ja": "その祭りは300年以上前の小さな村で始まった。",
+  "level": 3,
+  "derived": [
+   "origin 名 起源",
+   "original 形 最初の"
+  ],
+  "dj": [
+   "終わる",
+   "〜を命じる",
+   "〜を組織する"
+  ],
+  "de": [
+   "organize",
+   "operate",
+   "obtain"
+  ]
+ },
+ {
+  "word": "revolutionize",
+  "pos": "動",
+  "meaning": "〜に革命を起こす、〜を一変させる",
+  "ipa": "/ˌrevəˈluːʃənaɪz/",
+  "example": "The smartphone revolutionized the way we take photographs.",
+  "form": "revolutionized",
+  "example_ja": "スマートフォンは私たちが写真を撮る方法に革命を起こした。",
+  "level": 3,
+  "derived": [
+   "revolution 名 革命",
+   "revolutionary 形 革命的な"
+  ],
+  "dj": [
+   "〜を保守する",
+   "〜を回転させる",
+   "〜を弾圧する"
+  ],
+  "de": [
+   "revolve",
+   "evolve",
+   "resolve"
+  ]
+ },
+ {
+  "word": "reshape",
+  "pos": "動",
+  "meaning": "〜を作り直す、〜の形を変える",
+  "ipa": "/riːˈʃeɪp/",
+  "example": "Social media is reshaping the way young people get news.",
+  "form": "reshaping",
+  "example_ja": "SNSは若者がニュースを得る方法を作り変えつつある。",
+  "level": 3,
+  "derived": [
+   "shape 名 形",
+   "reshaped 形 作り直された"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を分ける",
+   "〜を共有する"
+  ],
+  "de": [
+   "rehearse",
+   "retreat",
+   "obtain"
+  ]
+ },
+ {
+  "word": "disappear",
+  "pos": "動",
+  "meaning": "消える、見えなくなる",
+  "ipa": "/ˌdɪsəˈpɪr/",
+  "example": "The sun disappeared behind the clouds and it grew cold.",
+  "form": "disappeared",
+  "example_ja": "太陽が雲の陰に消えて、寒くなった。",
+  "level": 1,
+  "derived": [
+   "disappearance 名 消失",
+   "appear 動 現れる"
+  ],
+  "dj": [
+   "現れる",
+   "〜に反対する",
+   "〜を失望させる"
+  ],
+  "de": [
+   "disappoint",
+   "disapprove",
+   "discover"
+  ]
+ },
+ {
+  "word": "decelerate",
+  "pos": "動",
+  "meaning": "減速する、〜を減速させる",
+  "ipa": "/diːˈseləreɪt/",
+  "example": "Drivers must decelerate when they enter a school zone.",
+  "form": "decelerate",
+  "example_ja": "運転手は通学路に入ると減速しなければならない。",
+  "level": 3,
+  "derived": [
+   "deceleration 名 減速",
+   "decelerating 形 減速する"
+  ],
+  "dj": [
+   "加速する",
+   "〜を祝う",
+   "〜を妨げる"
+  ],
+  "de": [
+   "decorate",
+   "deliberate",
+   "delegate"
+  ]
+ },
+ {
+  "word": "rise",
+  "pos": "動",
+  "meaning": "上がる、増える、昇る",
+  "ipa": "/raɪz/",
+  "example": "The sea level is expected to rise by several centimeters.",
+  "form": "rise",
+  "example_ja": "海面は数センチ上昇すると予想されている。",
+  "level": 1,
+  "derived": [
+   "rising 形 上昇する"
+  ],
+  "dj": [
+   "下がる",
+   "〜を育てる",
+   "〜を迎える"
+  ],
+  "de": [
+   "raise",
+   "arise",
+   "risk"
+  ]
+ },
+ {
+  "word": "fall",
+  "pos": "動",
+  "meaning": "落ちる、減る、倒れる",
+  "ipa": "/fɔːl/",
+  "example": "Temperatures usually fall sharply after the sun goes down.",
+  "form": "fall",
+  "example_ja": "日が沈むと、気温は通常急激に下がる。",
+  "level": 1,
+  "derived": [
+   "fallen 形 落ちた"
+  ],
+  "dj": [
+   "上がる",
+   "〜を感じる",
+   "〜を満たす"
+  ],
+  "de": [
+   "fail",
+   "fell",
+   "fill"
+  ]
+ },
+ {
+  "word": "slide",
+  "pos": "動",
+  "meaning": "滑る、次第に落ちる",
+  "ipa": "/slaɪd/",
+  "example": "The country's economy began to slide after the war ended.",
+  "form": "slide",
+  "example_ja": "戦争が終わった後、その国の経済は悪化し始めた。",
+  "level": 2,
+  "derived": [
+   "sliding 形 滑る"
+  ],
+  "dj": [
+   "〜を登る",
+   "〜を隠す",
+   "〜を乗る"
+  ],
+  "de": [
+   "glide",
+   "slice",
+   "slip"
+  ]
+ },
+ {
+  "word": "freeze",
+  "pos": "動",
+  "meaning": "凍る、〜を凍らせる、凍結する",
+  "ipa": "/friːz/",
+  "example": "The lake freezes over every winter and people skate on it.",
+  "form": "freezes",
+  "example_ja": "その湖は毎冬凍りつき、人々がスケートをする。",
+  "level": 1,
+  "derived": [
+   "freezing 形 凍える",
+   "frozen 形 凍った"
+  ],
+  "dj": [
+   "溶ける",
+   "〜を解く",
+   "〜を自由にする"
+  ],
+  "de": [
+   "frown",
+   "breeze",
+   "squeeze"
+  ]
+ },
+ {
+  "word": "turn",
+  "pos": "動",
+  "meaning": "変わる、回る、〜を変える",
+  "ipa": "/tɜːrn/",
+  "example": "Leaves turn red and yellow when autumn comes.",
+  "form": "turn",
+  "example_ja": "秋になると木の葉は赤や黄色に変わる。",
+  "level": 1,
+  "derived": [
+   "turning 名 曲がり角"
+  ],
+  "dj": [
+   "〜を保つ",
+   "〜を学ぶ",
+   "〜を燃やす"
+  ],
+  "de": [
+   "burn",
+   "torn",
+   "tune"
+  ]
+ },
+ {
+  "word": "diversify",
+  "pos": "動",
+  "meaning": "多様化する、〜を多様化する",
+  "ipa": "/daɪˈvɜːrsɪfaɪ/",
+  "example": "The company diversified its products to reach more customers.",
+  "form": "diversified",
+  "example_ja": "その会社はより多くの客に届くよう製品を多様化した。",
+  "level": 3,
+  "derived": [
+   "diversity 名 多様性",
+   "diverse 形 多様な"
+  ],
+  "dj": [
+   "〜を統一する",
+   "〜を転換する",
+   "〜を分割する"
+  ],
+  "de": [
+   "diverge",
+   "divert",
+   "obtain"
+  ]
+ },
+ {
+  "word": "dilute",
+  "pos": "動",
+  "meaning": "〜を薄める、〜を弱める",
+  "ipa": "/daɪˈluːt/",
+  "example": "You should dilute the juice with water before giving it to children.",
+  "form": "dilute",
+  "example_ja": "子どもにあげる前にジュースを水で薄めた方がいい。",
+  "level": 3,
+  "derived": [
+   "dilution 名 希釈",
+   "diluted 形 薄めた"
+  ],
+  "dj": [
+   "〜を濃くする",
+   "〜を汚す",
+   "〜を溶かす"
+  ],
+  "de": [
+   "delude",
+   "pollute",
+   "dispute"
+  ]
+ },
+ {
+  "word": "condense",
+  "pos": "動",
+  "meaning": "凝縮する、〜を要約する",
+  "ipa": "/kənˈdens/",
+  "example": "Steam condenses into water when it touches a cold window.",
+  "form": "condenses",
+  "example_ja": "蒸気は冷たい窓に触れると凝縮して水になる。",
+  "level": 3,
+  "derived": [
+   "condensation 名 凝縮",
+   "condensed 形 凝縮した"
+  ],
+  "dj": [
+   "蒸発する",
+   "〜を伝える",
+   "〜を認める"
+  ],
+  "de": [
+   "condemn",
+   "confine",
+   "consent"
+  ]
+ },
+ {
+  "word": "replenish",
+  "pos": "動",
+  "meaning": "〜を補充する、〜を再び満たす",
+  "ipa": "/rɪˈplenɪʃ/",
+  "example": "Farmers replenish the soil with nutrients after each harvest.",
+  "form": "replenish",
+  "example_ja": "農家は収穫のたびに土に栄養分を補う。",
+  "level": 3,
+  "derived": [
+   "replenishment 名 補充",
+   "plenty 名 たくさん"
+  ],
+  "dj": [
+   "〜を使い果たす",
+   "〜を洗う",
+   "〜を磨く"
+  ],
+  "de": [
+   "replace",
+   "relinquish",
+   "refine"
+  ]
+ },
+ {
+  "word": "revert",
+  "pos": "動",
+  "meaning": "元に戻る、立ち返る",
+  "ipa": "/rɪˈvɜːrt/",
+  "example": "After the holiday, the town reverted to its quiet routine.",
+  "form": "reverted",
+  "example_ja": "休日のあと、その町は静かな日常に戻った。",
+  "level": 3,
+  "derived": [
+   "reversion 名 復帰",
+   "reverse 動 逆にする"
+  ],
+  "dj": [
+   "前進する",
+   "〜を見直す",
+   "〜を転換する"
+  ],
+  "de": [
+   "convert",
+   "divert",
+   "revise"
+  ]
+ },
+ {
+  "word": "wane",
+  "pos": "動",
+  "meaning": "衰える、欠ける",
+  "ipa": "/weɪn/",
+  "example": "Public interest in the issue began to wane after a few weeks.",
+  "form": "wane",
+  "example_ja": "その問題への世間の関心は数週間後に衰え始めた。",
+  "level": 3,
+  "derived": [
+   "waning 形 衰えつつある",
+   "wax 動 満ちる"
+  ],
+  "dj": [
+   "強まる",
+   "〜を待つ",
+   "〜を洗う"
+  ],
+  "de": [
+   "wade",
+   "wean",
+   "warn"
+  ]
+ }
+]

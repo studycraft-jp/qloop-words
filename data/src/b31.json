@@ -1,0 +1,2391 @@
+[
+ {
+  "word": "fuel",
+  "pos": "名",
+  "meaning": "燃料",
+  "ipa": "/ˈfjuːəl/",
+  "example": "Many cars still depend on fuel made from oil.",
+  "form": "fuel",
+  "example_ja": "多くの車は今も石油から作られる燃料に頼っている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "肥料",
+   "食料",
+   "資料"
+  ],
+  "de": [
+   "fuse",
+   "fool",
+   "feud"
+  ]
+ },
+ {
+  "word": "coal",
+  "pos": "名",
+  "meaning": "石炭",
+  "ipa": "/koʊl/",
+  "example": "The country produced electricity by burning coal for many years.",
+  "form": "coal",
+  "example_ja": "その国は長年、石炭を燃やして電気を作っていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "石油",
+   "木炭画",
+   "砂利"
+  ],
+  "de": [
+   "coil",
+   "goal",
+   "coat"
+  ]
+ },
+ {
+  "word": "petroleum",
+  "pos": "名",
+  "meaning": "石油",
+  "ipa": "/pəˈtroʊliəm/",
+  "example": "Petroleum is used to make gasoline and plastic.",
+  "form": "Petroleum",
+  "example_ja": "石油はガソリンやプラスチックを作るのに使われる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "石灰",
+   "天然ガス",
+   "鉱石"
+  ],
+  "de": [
+   "petrol",
+   "pedestal",
+   "platinum"
+  ]
+ },
+ {
+  "word": "electricity",
+  "pos": "名",
+  "meaning": "電気、電力",
+  "ipa": "/ɪˌlekˈtrɪsəti/",
+  "example": "The storm cut off the electricity to the whole town.",
+  "form": "electricity",
+  "example_ja": "嵐のせいで町全体の電気が止まった。",
+  "level": 1,
+  "derived": [
+   "electric 形 電気の",
+   "electrical 形 電気に関する"
+  ],
+  "dj": [
+   "磁力",
+   "重力",
+   "電池"
+  ],
+  "de": [
+   "electronics",
+   "elasticity",
+   "electorate"
+  ]
+ },
+ {
+  "word": "solar",
+  "pos": "形",
+  "meaning": "太陽の、太陽光の",
+  "ipa": "/ˈsoʊlər/",
+  "example": "Solar panels on the roof supply most of our power.",
+  "form": "Solar",
+  "example_ja": "屋根の太陽光パネルが私たちの電力の大半をまかなっている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "月の",
+   "惑星の",
+   "宇宙の"
+  ],
+  "de": [
+   "polar",
+   "sonar",
+   "lunar"
+  ]
+ },
+ {
+  "word": "battery",
+  "pos": "名",
+  "meaning": "電池、バッテリー",
+  "ipa": "/ˈbætəri/",
+  "example": "My phone battery runs out quickly when I play games.",
+  "form": "battery",
+  "example_ja": "ゲームをすると携帯の電池がすぐなくなる。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "充電器",
+   "電球",
+   "画面"
+  ],
+  "de": [
+   "bakery",
+   "butter",
+   "battle"
+  ]
+ },
+ {
+  "word": "reactor",
+  "pos": "名",
+  "meaning": "原子炉",
+  "ipa": "/riˈæktər/",
+  "example": "Engineers checked the reactor after the earthquake.",
+  "form": "reactor",
+  "example_ja": "技術者たちは地震の後に原子炉を点検した。",
+  "level": 3,
+  "derived": [
+   "react 動 反応する",
+   "reaction 名 反応"
+  ],
+  "dj": [
+   "発電機",
+   "変圧器",
+   "冷却器"
+  ],
+  "de": [
+   "factor",
+   "reader",
+   "rector"
+  ]
+ },
+ {
+  "word": "turbine",
+  "pos": "名",
+  "meaning": "タービン",
+  "ipa": "/ˈtɜːrbaɪn/",
+  "example": "Wind turbines turn in the breeze and produce clean power.",
+  "form": "turbines",
+  "example_ja": "風力タービンはそよ風で回り、クリーンな電力を生み出す。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "発電所",
+   "煙突",
+   "送電線"
+  ],
+  "de": [
+   "turban",
+   "turmoil",
+   "tribune"
+  ]
+ },
+ {
+  "word": "geothermal",
+  "pos": "形",
+  "meaning": "地熱の",
+  "ipa": "/ˌdʒiːoʊˈθɜːrml/",
+  "example": "Iceland uses geothermal energy to heat many homes.",
+  "form": "geothermal",
+  "example_ja": "アイスランドは多くの家を暖めるのに地熱エネルギーを使っている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "地理の",
+   "地質の",
+   "地震の"
+  ],
+  "de": [
+   "geological",
+   "thermal",
+   "geometric"
+  ]
+ },
+ {
+  "word": "biofuel",
+  "pos": "名",
+  "meaning": "バイオ燃料",
+  "ipa": "/ˈbaɪoʊˌfjuːəl/",
+  "example": "Some biofuel is made from corn or sugar cane.",
+  "form": "biofuel",
+  "example_ja": "バイオ燃料の中にはトウモロコシやサトウキビから作られるものがある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "化石燃料",
+   "天然肥料",
+   "生物兵器"
+  ],
+  "de": [
+   "biology",
+   "biography",
+   "biofeed"
+  ]
+ },
+ {
+  "word": "efficiency",
+  "pos": "名",
+  "meaning": "効率、能率",
+  "ipa": "/ɪˈfɪʃənsi/",
+  "example": "The new engine has higher fuel efficiency than the old one.",
+  "form": "efficiency",
+  "example_ja": "新しいエンジンは古いものより燃費効率が高い。",
+  "level": 2,
+  "derived": [
+   "efficient 形 効率的な",
+   "efficiently 副 効率よく"
+  ],
+  "dj": [
+   "生産",
+   "需要",
+   "速度"
+  ],
+  "de": [
+   "efficacy",
+   "deficiency",
+   "sufficiency"
+  ]
+ },
+ {
+  "word": "efficient",
+  "pos": "形",
+  "meaning": "効率的な、有能な",
+  "ipa": "/ɪˈfɪʃənt/",
+  "example": "Electric trains are more efficient than cars for long trips.",
+  "form": "efficient",
+  "example_ja": "長距離の移動では電車のほうが車より効率的だ。",
+  "level": 2,
+  "derived": [
+   "inefficient 形 非効率な"
+  ],
+  "dj": [
+   "安全な",
+   "便利な",
+   "経済的でない"
+  ],
+  "de": [
+   "sufficient",
+   "proficient",
+   "deficient"
+  ]
+ },
+ {
+  "word": "consume",
+  "pos": "動",
+  "meaning": "〜を消費する、食べ尽くす",
+  "ipa": "/kənˈsuːm/",
+  "example": "Air conditioners consume a great deal of electricity in summer.",
+  "form": "consume",
+  "example_ja": "夏にはエアコンが大量の電力を消費する。",
+  "level": 2,
+  "derived": [
+   "consumer 名 消費者"
+  ],
+  "dj": [
+   "〜を生産する",
+   "〜を節約する",
+   "〜を輸出する"
+  ],
+  "de": [
+   "assume",
+   "resume",
+   "presume"
+  ]
+ },
+ {
+  "word": "conservation",
+  "pos": "名",
+  "meaning": "保護、保全、節約",
+  "ipa": "/ˌkɑːnsərˈveɪʃn/",
+  "example": "Water conservation is important in dry regions.",
+  "form": "conservation",
+  "example_ja": "乾燥地域では水の節約が重要だ。",
+  "level": 3,
+  "derived": [
+   "conservative 形 保守的な"
+  ],
+  "dj": [
+   "汚染",
+   "開発",
+   "消費"
+  ],
+  "de": [
+   "conversation",
+   "observation",
+   "preservation"
+  ]
+ },
+ {
+  "word": "exhaust",
+  "pos": "名",
+  "meaning": "排気ガス、〜を使い果たす",
+  "ipa": "/ɪɡˈzɔːst/",
+  "example": "Exhaust from cars makes the air in big cities dirty.",
+  "form": "Exhaust",
+  "example_ja": "車の排気ガスが大都市の空気を汚している。",
+  "level": 3,
+  "derived": [
+   "exhausted 形 疲れ切った"
+  ],
+  "dj": [
+   "排水",
+   "騒音",
+   "蒸気"
+  ],
+  "de": [
+   "exhibit",
+   "exhale",
+   "expand"
+  ]
+ },
+ {
+  "word": "smog",
+  "pos": "名",
+  "meaning": "スモッグ",
+  "ipa": "/smɑːɡ/",
+  "example": "Heavy smog covered the city and made it hard to breathe.",
+  "form": "smog",
+  "example_ja": "濃いスモッグが街を覆い、呼吸がしづらかった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "霧",
+   "雲",
+   "雨雲"
+  ],
+  "de": [
+   "smug",
+   "smoke",
+   "snag"
+  ]
+ },
+ {
+  "word": "pollutant",
+  "pos": "名",
+  "meaning": "汚染物質",
+  "ipa": "/pəˈluːtnt/",
+  "example": "Factories must reduce the amount of pollutants they release.",
+  "form": "pollutants",
+  "example_ja": "工場は排出する汚染物質の量を減らさなければならない。",
+  "level": 3,
+  "derived": [
+   "pollute 動 汚染する"
+  ],
+  "dj": [
+   "栄養分",
+   "汚染源",
+   "洗剤"
+  ],
+  "de": [
+   "pollinate",
+   "polluted",
+   "populace"
+  ]
+ },
+ {
+  "word": "sewage",
+  "pos": "名",
+  "meaning": "下水、汚水",
+  "ipa": "/ˈsuːɪdʒ/",
+  "example": "Untreated sewage flowed into the river after the heavy rain.",
+  "form": "sewage",
+  "example_ja": "大雨の後、未処理の下水が川に流れ込んだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "雨水",
+   "飲料水",
+   "海水"
+  ],
+  "de": [
+   "message",
+   "salvage",
+   "sausage"
+  ]
+ },
+ {
+  "word": "litter",
+  "pos": "名",
+  "meaning": "ごみ、(ごみを)散らかす",
+  "ipa": "/ˈlɪtər/",
+  "example": "Volunteers picked up litter along the beach on Sunday.",
+  "form": "litter",
+  "example_ja": "ボランティアが日曜に浜辺のごみを拾った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "落ち葉",
+   "砂",
+   "貝殻"
+  ],
+  "de": [
+   "letter",
+   "latter",
+   "liter"
+  ]
+ },
+ {
+  "word": "dump",
+  "pos": "動",
+  "meaning": "〜を投棄する、どさっと置く",
+  "ipa": "/dʌmp/",
+  "example": "It is illegal to dump chemicals into the sea.",
+  "form": "dump",
+  "example_ja": "化学物質を海に投棄するのは違法だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を埋める",
+   "〜を燃やす",
+   "〜を運ぶ"
+  ],
+  "de": [
+   "damp",
+   "jump",
+   "bump"
+  ]
+ },
+ {
+  "word": "incinerate",
+  "pos": "動",
+  "meaning": "〜を焼却する",
+  "ipa": "/ɪnˈsɪnəreɪt/",
+  "example": "The city plans to incinerate its household garbage at a new plant.",
+  "form": "incinerate",
+  "example_ja": "市は新しい施設で家庭ごみを焼却する計画だ。",
+  "level": 3,
+  "derived": [
+   "incinerator 名 焼却炉"
+  ],
+  "dj": [
+   "〜を分別する",
+   "〜を圧縮する",
+   "〜を輸送する"
+  ],
+  "de": [
+   "incline",
+   "insinuate",
+   "initiate"
+  ]
+ },
+ {
+  "word": "decompose",
+  "pos": "動",
+  "meaning": "分解する、腐敗する",
+  "ipa": "/ˌdiːkəmˈpoʊz/",
+  "example": "Leaves decompose slowly and become part of the soil.",
+  "form": "decompose",
+  "example_ja": "葉はゆっくり分解し、土の一部になる。",
+  "level": 3,
+  "derived": [
+   "decomposition 名 分解"
+  ],
+  "dj": [
+   "発酵する",
+   "成長する",
+   "凍結する"
+  ],
+  "de": [
+   "compose",
+   "compound",
+   "decorate"
+  ]
+ },
+ {
+  "word": "biodegradable",
+  "pos": "形",
+  "meaning": "生分解性の、微生物で分解される",
+  "ipa": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+  "example": "Biodegradable bags break down naturally in a few months.",
+  "form": "Biodegradable",
+  "example_ja": "生分解性の袋は数か月で自然に分解される。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "再利用できる",
+   "燃えやすい",
+   "防水の"
+  ],
+  "de": [
+   "biological",
+   "degradable",
+   "biochemical"
+  ]
+ },
+ {
+  "word": "dispose",
+  "pos": "動",
+  "meaning": "処分する(dispose of)、配置する",
+  "ipa": "/dɪˈspoʊz/",
+  "example": "Please dispose of old batteries at the collection box.",
+  "form": "dispose",
+  "example_ja": "古い電池は回収箱で処分してください。",
+  "level": 3,
+  "derived": [
+   "disposal 名 処分"
+  ],
+  "dj": [
+   "〜を提案する",
+   "〜を反対する",
+   "〜を展示する"
+  ],
+  "de": [
+   "propose",
+   "impose",
+   "expose"
+  ]
+ },
+ {
+  "word": "discharge",
+  "pos": "動",
+  "meaning": "〜を排出する、解雇する、退院させる",
+  "ipa": "/dɪsˈtʃɑːrdʒ/",
+  "example": "The plant was fined for discharging waste water into the river.",
+  "form": "discharging",
+  "example_ja": "その工場は川に廃水を排出したとして罰金を科された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を充電する",
+   "〜を吸収する",
+   "〜を浄化する"
+  ],
+  "de": [
+   "charge",
+   "discourage",
+   "disguise"
+  ]
+ },
+ {
+  "word": "leak",
+  "pos": "動",
+  "meaning": "漏れる、〜を漏らす",
+  "ipa": "/liːk/",
+  "example": "Oil began to leak from the damaged tank.",
+  "form": "leak",
+  "example_ja": "傷んだタンクから石油が漏れ始めた。",
+  "level": 2,
+  "derived": [
+   "leakage 名 漏れ"
+  ],
+  "dj": [
+   "あふれる",
+   "蒸発する",
+   "固まる"
+  ],
+  "de": [
+   "leap",
+   "lick",
+   "lean"
+  ]
+ },
+ {
+  "word": "spill",
+  "pos": "動",
+  "meaning": "〜をこぼす、こぼれる",
+  "ipa": "/spɪl/",
+  "example": "A tanker spilled thousands of tons of oil into the ocean.",
+  "form": "spilled",
+  "example_ja": "タンカーが数千トンの石油を海にこぼした。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を注ぐ",
+   "〜をくみ上げる",
+   "〜を混ぜる"
+  ],
+  "de": [
+   "spoil",
+   "spell",
+   "split"
+  ]
+ },
+ {
+  "word": "dam",
+  "pos": "名",
+  "meaning": "ダム",
+  "ipa": "/dæm/",
+  "example": "The new dam provides water and electricity for the region.",
+  "form": "dam",
+  "example_ja": "新しいダムはその地域に水と電気を供給している。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "堤防",
+   "運河",
+   "水路"
+  ],
+  "de": [
+   "dim",
+   "dome",
+   "damp"
+  ]
+ },
+ {
+  "word": "reservoir",
+  "pos": "名",
+  "meaning": "貯水池",
+  "ipa": "/ˈrezərvwɑːr/",
+  "example": "The reservoir was almost empty after the long dry summer.",
+  "form": "reservoir",
+  "example_ja": "長く乾燥した夏の後、貯水池はほぼ空だった。",
+  "level": 3,
+  "derived": [
+   "reserve 名 蓄え"
+  ],
+  "dj": [
+   "温泉",
+   "湖畔",
+   "井戸水"
+  ],
+  "de": [
+   "reservation",
+   "observatory",
+   "repertoire"
+  ]
+ },
+ {
+  "word": "moisture",
+  "pos": "名",
+  "meaning": "湿気、水分",
+  "ipa": "/ˈmɔɪstʃər/",
+  "example": "Plants need moisture in the soil to grow well.",
+  "form": "moisture",
+  "example_ja": "植物がよく育つには土に水分が必要だ。",
+  "level": 2,
+  "derived": [
+   "moist 形 湿った"
+  ],
+  "dj": [
+   "栄養",
+   "日光",
+   "温度"
+  ],
+  "de": [
+   "mixture",
+   "moisten",
+   "posture"
+  ]
+ },
+ {
+  "word": "humid",
+  "pos": "形",
+  "meaning": "湿気の多い、蒸し暑い",
+  "ipa": "/ˈhjuːmɪd/",
+  "example": "Summers in Japan are hot and humid.",
+  "form": "humid",
+  "example_ja": "日本の夏は暑くて湿気が多い。",
+  "level": 2,
+  "derived": [
+   "humidity 名 湿度"
+  ],
+  "dj": [
+   "乾燥した",
+   "涼しい",
+   "曇った"
+  ],
+  "de": [
+   "humble",
+   "rigid",
+   "timid"
+  ]
+ },
+ {
+  "word": "arid",
+  "pos": "形",
+  "meaning": "乾燥した、不毛の",
+  "ipa": "/ˈærɪd/",
+  "example": "Few plants can grow in such an arid region.",
+  "form": "arid",
+  "example_ja": "そんな乾燥した地域では育つ植物はほとんどない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "寒冷な",
+   "湿潤な",
+   "荒れた"
+  ],
+  "de": [
+   "acid",
+   "avid",
+   "amid"
+  ]
+ },
+ {
+  "word": "famine",
+  "pos": "名",
+  "meaning": "飢饉、深刻な食料不足",
+  "ipa": "/ˈfæmɪn/",
+  "example": "A long drought caused a terrible famine in the area.",
+  "form": "famine",
+  "example_ja": "長い干ばつがその地域に深刻な飢饉を引き起こした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "伝染病",
+   "暴動",
+   "洪水"
+  ],
+  "de": [
+   "feminine",
+   "famish",
+   "fumigate"
+  ]
+ },
+ {
+  "word": "wither",
+  "pos": "動",
+  "meaning": "枯れる、しぼむ",
+  "ipa": "/ˈwɪðər/",
+  "example": "The flowers withered because nobody gave them water.",
+  "form": "withered",
+  "example_ja": "誰も水をやらなかったので花が枯れた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "芽吹く",
+   "広がる",
+   "実る"
+  ],
+  "de": [
+   "whether",
+   "weather",
+   "wander"
+  ]
+ },
+ {
+  "word": "blizzard",
+  "pos": "名",
+  "meaning": "猛吹雪",
+  "ipa": "/ˈblɪzərd/",
+  "example": "The blizzard closed schools and stopped all trains.",
+  "form": "blizzard",
+  "example_ja": "猛吹雪で学校が休みになり、電車が全部止まった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "雹",
+   "突風",
+   "霧雨"
+  ],
+  "de": [
+   "lizard",
+   "wizard",
+   "bizarre"
+  ]
+ },
+ {
+  "word": "hurricane",
+  "pos": "名",
+  "meaning": "ハリケーン",
+  "ipa": "/ˈhɜːrəkeɪn/",
+  "example": "The hurricane destroyed hundreds of homes along the coast.",
+  "form": "hurricane",
+  "example_ja": "ハリケーンは沿岸の何百もの家を壊した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "地震",
+   "津波",
+   "雷雨"
+  ],
+  "de": [
+   "hurry",
+   "hurdle",
+   "harvest"
+  ]
+ },
+ {
+  "word": "tornado",
+  "pos": "名",
+  "meaning": "竜巻",
+  "ipa": "/tɔːrˈneɪdoʊ/",
+  "example": "A tornado lifted the roof off the barn.",
+  "form": "tornado",
+  "example_ja": "竜巻が納屋の屋根を吹き飛ばした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "雷",
+   "洪水",
+   "噴火"
+  ],
+  "de": [
+   "tomato",
+   "torpedo",
+   "tournament"
+  ]
+ },
+ {
+  "word": "tsunami",
+  "pos": "名",
+  "meaning": "津波",
+  "ipa": "/tsuːˈnɑːmi/",
+  "example": "The tsunami reached the shore within thirty minutes.",
+  "form": "tsunami",
+  "example_ja": "津波は30分以内に海岸に到達した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "高潮",
+   "渦潮",
+   "大波の音"
+  ],
+  "de": [
+   "salami",
+   "sonata",
+   "tsarina"
+  ]
+ },
+ {
+  "word": "avalanche",
+  "pos": "名",
+  "meaning": "雪崩",
+  "ipa": "/ˈævəlæntʃ/",
+  "example": "An avalanche buried part of the mountain road.",
+  "form": "avalanche",
+  "example_ja": "雪崩が山道の一部を埋めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "地滑り",
+   "落石",
+   "氷河"
+  ],
+  "de": [
+   "avenue",
+   "advance",
+   "ambulance"
+  ]
+ },
+ {
+  "word": "landslide",
+  "pos": "名",
+  "meaning": "地滑り、山崩れ",
+  "ipa": "/ˈlændslaɪd/",
+  "example": "Heavy rain triggered a landslide that blocked the road.",
+  "form": "landslide",
+  "example_ja": "大雨が地滑りを引き起こし、道路をふさいだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "雪崩",
+   "洪水",
+   "地割れ"
+  ],
+  "de": [
+   "landmark",
+   "landscape",
+   "slide"
+  ]
+ },
+ {
+  "word": "thaw",
+  "pos": "動",
+  "meaning": "(雪・氷が)解ける、解凍する",
+  "ipa": "/θɔː/",
+  "example": "The snow began to thaw as spring arrived.",
+  "form": "thaw",
+  "example_ja": "春が来て雪が解け始めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "凍る",
+   "積もる",
+   "蒸発する"
+  ],
+  "de": [
+   "throw",
+   "thrive",
+   "thorn"
+  ]
+ },
+ {
+  "word": "deforestation",
+  "pos": "名",
+  "meaning": "森林伐採、森林破壊",
+  "ipa": "/diːˌfɔːrɪˈsteɪʃn/",
+  "example": "Deforestation has destroyed much of the rainforest.",
+  "form": "Deforestation",
+  "example_ja": "森林伐採により熱帯雨林の多くが失われた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "植林",
+   "砂漠化",
+   "都市化"
+  ],
+  "de": [
+   "reforestation",
+   "deformation",
+   "declaration"
+  ]
+ },
+ {
+  "word": "timber",
+  "pos": "名",
+  "meaning": "木材、材木",
+  "ipa": "/ˈtɪmbər/",
+  "example": "The town was built with timber from nearby forests.",
+  "form": "timber",
+  "example_ja": "その町は近くの森の木材で建てられた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "鉄骨",
+   "石材",
+   "粘土"
+  ],
+  "de": [
+   "tumble",
+   "timer",
+   "limber"
+  ]
+ },
+ {
+  "word": "barren",
+  "pos": "形",
+  "meaning": "不毛の、実を結ばない",
+  "ipa": "/ˈbærən/",
+  "example": "The barren land could not support any crops.",
+  "form": "barren",
+  "example_ja": "その不毛の土地では作物が育たなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肥沃な",
+   "広大な",
+   "起伏のある"
+  ],
+  "de": [
+   "baron",
+   "barrel",
+   "barrier"
+  ]
+ },
+ {
+  "word": "fertile",
+  "pos": "形",
+  "meaning": "肥沃な、繁殖力のある",
+  "ipa": "/ˈfɜːrtl/",
+  "example": "The river valley has fertile soil good for farming.",
+  "form": "fertile",
+  "example_ja": "その川の谷には農業に適した肥沃な土がある。",
+  "level": 3,
+  "derived": [
+   "fertility 名 肥沃さ"
+  ],
+  "dj": [
+   "乾燥した",
+   "酸性の",
+   "岩だらけの"
+  ],
+  "de": [
+   "futile",
+   "fragile",
+   "hostile"
+  ]
+ },
+ {
+  "word": "swamp",
+  "pos": "名",
+  "meaning": "沼地、湿地",
+  "ipa": "/swɑːmp/",
+  "example": "Alligators live in the swamp near the river.",
+  "form": "swamp",
+  "example_ja": "ワニは川の近くの沼地に生息している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "砂丘",
+   "草原",
+   "岩場"
+  ],
+  "de": [
+   "swap",
+   "stamp",
+   "sway"
+  ]
+ },
+ {
+  "word": "coral",
+  "pos": "名",
+  "meaning": "サンゴ",
+  "ipa": "/ˈkɔːrəl/",
+  "example": "Warm seas are damaging the coral near the island.",
+  "form": "coral",
+  "example_ja": "暖かい海が島の近くのサンゴを傷めている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "海藻",
+   "真珠",
+   "貝殻"
+  ],
+  "de": [
+   "choral",
+   "moral",
+   "corral"
+  ]
+ },
+ {
+  "word": "marine",
+  "pos": "形",
+  "meaning": "海の、海洋の",
+  "ipa": "/məˈriːn/",
+  "example": "Plastic waste is a serious threat to marine life.",
+  "form": "marine",
+  "example_ja": "プラスチックごみは海洋生物にとって深刻な脅威だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "河川の",
+   "湖の",
+   "陸上の"
+  ],
+  "de": [
+   "margin",
+   "machine",
+   "maritime"
+  ]
+ },
+ {
+  "word": "aquatic",
+  "pos": "形",
+  "meaning": "水生の、水中の",
+  "ipa": "/əˈkwɑːtɪk/",
+  "example": "Frogs and fish are aquatic animals that need clean water.",
+  "form": "aquatic",
+  "example_ja": "カエルや魚はきれいな水を必要とする水生動物だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "陸生の",
+   "空中の",
+   "地下の"
+  ],
+  "de": [
+   "aquarium",
+   "automatic",
+   "acrobatic"
+  ]
+ },
+ {
+  "word": "polar",
+  "pos": "形",
+  "meaning": "極地の、北極・南極の",
+  "ipa": "/ˈpoʊlər/",
+  "example": "Polar bears depend on sea ice to hunt seals.",
+  "form": "Polar",
+  "example_ja": "ホッキョクグマはアザラシを狩るのに海氷に頼っている。",
+  "level": 2,
+  "derived": [
+   "pole 名 極"
+  ],
+  "dj": [
+   "熱帯の",
+   "温帯の",
+   "高山の"
+  ],
+  "de": [
+   "solar",
+   "popular",
+   "molar"
+  ]
+ },
+ {
+  "word": "tropical",
+  "pos": "形",
+  "meaning": "熱帯の",
+  "ipa": "/ˈtrɑːpɪkl/",
+  "example": "Tropical forests are home to millions of species.",
+  "form": "Tropical",
+  "example_ja": "熱帯の森は何百万もの種の住みかだ。",
+  "level": 2,
+  "derived": [
+   "tropics 名 熱帯地方"
+  ],
+  "dj": [
+   "亜寒帯の",
+   "砂漠の",
+   "温暖な"
+  ],
+  "de": [
+   "topical",
+   "typical",
+   "tragical"
+  ]
+ },
+ {
+  "word": "wilderness",
+  "pos": "名",
+  "meaning": "荒野、手つかずの自然",
+  "ipa": "/ˈwɪldərnəs/",
+  "example": "They spent a week camping in the wilderness.",
+  "form": "wilderness",
+  "example_ja": "彼らは荒野で1週間キャンプをして過ごした。",
+  "level": 3,
+  "derived": [
+   "wild 形 野生の"
+  ],
+  "dj": [
+   "牧場",
+   "公園",
+   "砂浜"
+  ],
+  "de": [
+   "weakness",
+   "wilderment",
+   "witness"
+  ]
+ },
+ {
+  "word": "reserve",
+  "pos": "名",
+  "meaning": "保護区、蓄え、〜を予約する",
+  "ipa": "/rɪˈzɜːrv/",
+  "example": "The nature reserve protects rare birds and plants.",
+  "form": "reserve",
+  "example_ja": "その自然保護区は希少な鳥や植物を守っている。",
+  "level": 2,
+  "derived": [
+   "reservation 名 予約"
+  ],
+  "dj": [
+   "遊園地",
+   "農場",
+   "居住地"
+  ],
+  "de": [
+   "deserve",
+   "preserve",
+   "observe"
+  ]
+ },
+ {
+  "word": "extinction",
+  "pos": "名",
+  "meaning": "絶滅",
+  "ipa": "/ɪkˈstɪŋkʃn/",
+  "example": "Many animals face extinction because of hunting.",
+  "form": "extinction",
+  "example_ja": "多くの動物が狩猟のため絶滅の危機にある。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "繁殖",
+   "進化",
+   "移動"
+  ],
+  "de": [
+   "distinction",
+   "extension",
+   "extraction"
+  ]
+ },
+ {
+  "word": "poach",
+  "pos": "動",
+  "meaning": "密猟する、密漁する",
+  "ipa": "/poʊtʃ/",
+  "example": "Some people poach elephants for their tusks.",
+  "form": "poach",
+  "example_ja": "象牙を目当てに象を密猟する人たちがいる。",
+  "level": 3,
+  "derived": [
+   "poacher 名 密猟者"
+  ],
+  "dj": [
+   "〜を飼育する",
+   "〜を保護する",
+   "〜を放す"
+  ],
+  "de": [
+   "porch",
+   "pouch",
+   "preach"
+  ]
+ },
+ {
+  "word": "breed",
+  "pos": "動",
+  "meaning": "繁殖する、〜を飼育する",
+  "ipa": "/briːd/",
+  "example": "Sea turtles return to the same beach to breed.",
+  "form": "breed",
+  "example_ja": "ウミガメは繁殖のために同じ浜に戻ってくる。",
+  "level": 2,
+  "derived": [
+   "breeding 名 繁殖"
+  ],
+  "dj": [
+   "冬眠する",
+   "脱皮する",
+   "移動する"
+  ],
+  "de": [
+   "bleed",
+   "breeze",
+   "bread"
+  ]
+ },
+ {
+  "word": "herd",
+  "pos": "名",
+  "meaning": "(家畜・動物の)群れ",
+  "ipa": "/hɜːrd/",
+  "example": "A herd of deer crossed the quiet road.",
+  "form": "herd",
+  "example_ja": "シカの群れが静かな道を横切った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "巣",
+   "檻",
+   "縄張り"
+  ],
+  "de": [
+   "heard",
+   "hard",
+   "hurt"
+  ]
+ },
+ {
+  "word": "pollinate",
+  "pos": "動",
+  "meaning": "〜に授粉する",
+  "ipa": "/ˈpɑːləneɪt/",
+  "example": "Bees pollinate many of the crops we eat.",
+  "form": "pollinate",
+  "example_ja": "ミツバチは私たちが食べる多くの作物に授粉する。",
+  "level": 3,
+  "derived": [
+   "pollen 名 花粉"
+  ],
+  "dj": [
+   "〜に水をやる",
+   "〜を刈り取る",
+   "〜に種をまく"
+  ],
+  "de": [
+   "pollute",
+   "populate",
+   "polish"
+  ]
+ },
+ {
+  "word": "organic",
+  "pos": "形",
+  "meaning": "有機の、有機栽培の",
+  "ipa": "/ɔːrˈɡænɪk/",
+  "example": "She buys organic vegetables grown without chemicals.",
+  "form": "organic",
+  "example_ja": "彼女は化学物質なしで育てた有機野菜を買う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "人工の",
+   "冷凍の",
+   "遺伝子組換えの"
+  ],
+  "de": [
+   "organ",
+   "orgasmic",
+   "ceramic"
+  ]
+ },
+ {
+  "word": "mineral",
+  "pos": "名",
+  "meaning": "鉱物、ミネラル",
+  "ipa": "/ˈmɪnərəl/",
+  "example": "The mountains are rich in minerals such as copper.",
+  "form": "minerals",
+  "example_ja": "その山々は銅などの鉱物が豊富だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "化石",
+   "宝石",
+   "土壌"
+  ],
+  "de": [
+   "mingle",
+   "mirror",
+   "material"
+  ]
+ },
+ {
+  "word": "ore",
+  "pos": "名",
+  "meaning": "鉱石",
+  "ipa": "/ɔːr/",
+  "example": "Iron ore is dug out of the ground and sent to steel mills.",
+  "form": "ore",
+  "example_ja": "鉄鉱石は地中から掘り出され製鉄所に送られる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "合金",
+   "原油",
+   "化石"
+  ],
+  "de": [
+   "oar",
+   "are",
+   "owe"
+  ]
+ },
+ {
+  "word": "mine",
+  "pos": "名",
+  "meaning": "鉱山、〜を採掘する",
+  "ipa": "/maɪn/",
+  "example": "The old coal mine closed in 1990.",
+  "form": "mine",
+  "example_ja": "その古い炭鉱は1990年に閉鎖された。",
+  "level": 2,
+  "derived": [
+   "miner 名 鉱夫"
+  ],
+  "dj": [
+   "採石場",
+   "油田",
+   "製鉄所"
+  ],
+  "de": [
+   "mind",
+   "mile",
+   "mild"
+  ]
+ },
+ {
+  "word": "quarry",
+  "pos": "名",
+  "meaning": "採石場",
+  "ipa": "/ˈkwɔːri/",
+  "example": "Stone from the quarry was used to build the bridge.",
+  "form": "quarry",
+  "example_ja": "採石場の石が橋の建設に使われた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "炭鉱",
+   "砂浜",
+   "工事現場"
+  ],
+  "de": [
+   "query",
+   "carry",
+   "quarrel"
+  ]
+ },
+ {
+  "word": "drill",
+  "pos": "動",
+  "meaning": "(穴を)あける、掘削する",
+  "ipa": "/drɪl/",
+  "example": "Companies drill deep into the seabed to find oil.",
+  "form": "drill",
+  "example_ja": "企業は石油を探して海底深くを掘削する。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を埋める",
+   "〜を爆破する",
+   "〜を運ぶ"
+  ],
+  "de": [
+   "drift",
+   "grill",
+   "thrill"
+  ]
+ },
+ {
+  "word": "extract",
+  "pos": "動",
+  "meaning": "〜を取り出す、抽出する",
+  "ipa": "/ɪkˈstrækt/",
+  "example": "Workers extract gold from the rock using machines.",
+  "form": "extract",
+  "example_ja": "作業員は機械で岩から金を取り出す。",
+  "level": 3,
+  "derived": [
+   "extraction 名 抽出"
+  ],
+  "dj": [
+   "〜を加える",
+   "〜を混ぜる",
+   "〜を隠す"
+  ],
+  "de": [
+   "attract",
+   "abstract",
+   "distract"
+  ]
+ },
+ {
+  "word": "supply",
+  "pos": "名",
+  "meaning": "供給、〜を供給する",
+  "ipa": "/səˈplaɪ/",
+  "example": "The town's water supply was cut off for two days.",
+  "form": "supply",
+  "example_ja": "町の水の供給が2日間止まった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "需要",
+   "価格",
+   "輸入"
+  ],
+  "de": [
+   "apply",
+   "reply",
+   "imply"
+  ]
+ },
+ {
+  "word": "shortage",
+  "pos": "名",
+  "meaning": "不足",
+  "ipa": "/ˈʃɔːrtɪdʒ/",
+  "example": "There is a serious shortage of clean water in the area.",
+  "form": "shortage",
+  "example_ja": "その地域ではきれいな水が深刻に不足している。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "過剰",
+   "節約",
+   "配給"
+  ],
+  "de": [
+   "shorten",
+   "storage",
+   "shortcut"
+  ]
+ },
+ {
+  "word": "abundant",
+  "pos": "形",
+  "meaning": "豊富な、あり余るほどの",
+  "ipa": "/əˈbʌndənt/",
+  "example": "Sunlight is abundant in this part of the country.",
+  "form": "abundant",
+  "example_ja": "この国のこの地域は日光が豊富だ。",
+  "level": 3,
+  "derived": [
+   "abundance 名 豊富"
+  ],
+  "dj": [
+   "貴重な",
+   "不足した",
+   "有害な"
+  ],
+  "de": [
+   "redundant",
+   "abandon",
+   "ambitious"
+  ]
+ },
+ {
+  "word": "plentiful",
+  "pos": "形",
+  "meaning": "たっぷりある、豊富な",
+  "ipa": "/ˈplentɪfl/",
+  "example": "Fish were plentiful in the river until the factory opened.",
+  "form": "plentiful",
+  "example_ja": "工場ができるまで、その川には魚がたくさんいた。",
+  "level": 3,
+  "derived": [
+   "plenty 名 たくさん"
+  ],
+  "dj": [
+   "珍しい",
+   "危険な",
+   "新鮮な"
+  ],
+  "de": [
+   "plentitude",
+   "painful",
+   "careful"
+  ]
+ },
+ {
+  "word": "scarce",
+  "pos": "形",
+  "meaning": "乏しい、不足している",
+  "ipa": "/skers/",
+  "example": "Fresh water is scarce in many parts of Africa.",
+  "form": "scarce",
+  "example_ja": "アフリカの多くの地域では真水が乏しい。",
+  "level": 3,
+  "derived": [
+   "scarcely 副 ほとんど〜ない"
+  ],
+  "dj": [
+   "汚れた",
+   "豊富な",
+   "高価な"
+  ],
+  "de": [
+   "scare",
+   "scarf",
+   "scatter"
+  ]
+ },
+ {
+  "word": "finite",
+  "pos": "形",
+  "meaning": "限りのある、有限の",
+  "ipa": "/ˈfaɪnaɪt/",
+  "example": "Oil is a finite resource that will not last forever.",
+  "form": "finite",
+  "example_ja": "石油は永遠には続かない有限な資源だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "無限の",
+   "貴重な",
+   "再生可能な"
+  ],
+  "de": [
+   "infinite",
+   "definite",
+   "fine"
+  ]
+ },
+ {
+  "word": "depletion",
+  "pos": "名",
+  "meaning": "枯渇、消耗",
+  "ipa": "/dɪˈpliːʃn/",
+  "example": "The depletion of fish stocks worries many fishermen.",
+  "form": "depletion",
+  "example_ja": "漁業資源の枯渇を多くの漁師が心配している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "増加",
+   "回復",
+   "保存"
+  ],
+  "de": [
+   "completion",
+   "deletion",
+   "depression"
+  ]
+ },
+ {
+  "word": "ration",
+  "pos": "動",
+  "meaning": "〜を配給制にする、制限する",
+  "ipa": "/ˈræʃn/",
+  "example": "During the drought, the government rationed water.",
+  "form": "rationed",
+  "example_ja": "干ばつの間、政府は水を配給制にした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を無料にする",
+   "〜を輸入する",
+   "〜を貯蔵する"
+  ],
+  "de": [
+   "nation",
+   "ratio",
+   "station"
+  ]
+ },
+ {
+  "word": "hoard",
+  "pos": "動",
+  "meaning": "〜を買いだめする、蓄える",
+  "ipa": "/hɔːrd/",
+  "example": "People began to hoard food before the storm.",
+  "form": "hoard",
+  "example_ja": "嵐の前に人々は食べ物を買いだめし始めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を分け合う",
+   "〜を捨てる",
+   "〜を調理する"
+  ],
+  "de": [
+   "horde",
+   "board",
+   "hoax"
+  ]
+ },
+ {
+  "word": "squander",
+  "pos": "動",
+  "meaning": "〜を浪費する",
+  "ipa": "/ˈskwɑːndər/",
+  "example": "We should not squander precious water on useless things.",
+  "form": "squander",
+  "example_ja": "貴重な水を無駄なことに浪費すべきではない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を節約する",
+   "〜を蓄える",
+   "〜を投資する"
+  ],
+  "de": [
+   "wander",
+   "quarrel",
+   "scatter"
+  ]
+ },
+ {
+  "word": "environment",
+  "pos": "名",
+  "meaning": "環境",
+  "ipa": "/ɪnˈvaɪrənmənt/",
+  "example": "Cutting trees without care can harm the environment.",
+  "form": "environment",
+  "example_ja": "注意なく木を切ると環境を傷つけかねない。",
+  "level": 1,
+  "derived": [
+   "environmental 形 環境の"
+  ],
+  "dj": [
+   "経済",
+   "雰囲気",
+   "設備"
+  ],
+  "de": [
+   "investment",
+   "entertainment",
+   "equipment"
+  ]
+ },
+ {
+  "word": "environmental",
+  "pos": "形",
+  "meaning": "環境の、環境に関する",
+  "ipa": "/ɪnˌvaɪrənˈmentl/",
+  "example": "Environmental problems are discussed in many classes today.",
+  "form": "Environmental",
+  "example_ja": "環境問題は今日多くの授業で取り上げられる。",
+  "level": 2,
+  "derived": [
+   "environmentalist 名 環境保護論者"
+  ],
+  "dj": [
+   "経済の",
+   "政治の",
+   "社会の"
+  ],
+  "de": [
+   "fundamental",
+   "experimental",
+   "governmental"
+  ]
+ },
+ {
+  "word": "pristine",
+  "pos": "形",
+  "meaning": "手つかずの、清らかな",
+  "ipa": "/ˈprɪstiːn/",
+  "example": "The lake remains pristine because few people visit it.",
+  "form": "pristine",
+  "example_ja": "訪れる人が少ないので、その湖は手つかずのままだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "汚れた",
+   "人工の",
+   "混雑した"
+  ],
+  "de": [
+   "prestige",
+   "primitive",
+   "pristle"
+  ]
+ },
+ {
+  "word": "hazardous",
+  "pos": "形",
+  "meaning": "危険な、有害な",
+  "ipa": "/ˈhæzərdəs/",
+  "example": "Hazardous waste must be stored in special containers.",
+  "form": "Hazardous",
+  "example_ja": "有害廃棄物は特別な容器に保管しなければならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "貴重な",
+   "無害な",
+   "不要な"
+  ],
+  "de": [
+   "hazard",
+   "dangerous",
+   "humorous"
+  ]
+ },
+ {
+  "word": "detrimental",
+  "pos": "形",
+  "meaning": "有害な、損害を与える",
+  "ipa": "/ˌdetrɪˈmentl/",
+  "example": "Too much noise is detrimental to the health of wild animals.",
+  "form": "detrimental",
+  "example_ja": "騒音が多すぎると野生動物の健康に悪い。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "有益な",
+   "無関係な",
+   "必須の"
+  ],
+  "de": [
+   "detached",
+   "fundamental",
+   "instrumental"
+  ]
+ },
+ {
+  "word": "degrade",
+  "pos": "動",
+  "meaning": "〜を劣化させる、品位を下げる",
+  "ipa": "/dɪˈɡreɪd/",
+  "example": "Heavy use can degrade the quality of the land.",
+  "form": "degrade",
+  "example_ja": "酷使すると土地の質が劣化することがある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を改良する",
+   "〜を測定する",
+   "〜を広げる"
+  ],
+  "de": [
+   "upgrade",
+   "grade",
+   "decrease"
+  ]
+ },
+ {
+  "word": "degradation",
+  "pos": "名",
+  "meaning": "劣化、悪化",
+  "ipa": "/ˌdeɡrəˈdeɪʃn/",
+  "example": "Soil degradation is a growing problem for farmers.",
+  "form": "degradation",
+  "example_ja": "土壌の劣化は農家にとって深刻化する問題だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "改善",
+   "整備",
+   "拡大"
+  ],
+  "de": [
+   "graduation",
+   "migration",
+   "deprivation"
+  ]
+ },
+ {
+  "word": "emit",
+  "pos": "動",
+  "meaning": "〜を放出する、発する",
+  "ipa": "/iˈmɪt/",
+  "example": "Power plants emit large amounts of carbon dioxide.",
+  "form": "emit",
+  "example_ja": "発電所は大量の二酸化炭素を排出する。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を吸収する",
+   "〜を蓄える",
+   "〜を作る"
+  ],
+  "de": [
+   "omit",
+   "admit",
+   "permit"
+  ]
+ },
+ {
+  "word": "radioactive",
+  "pos": "形",
+  "meaning": "放射性の、放射能のある",
+  "ipa": "/ˌreɪdioʊˈæktɪv/",
+  "example": "Radioactive material must be handled with great care.",
+  "form": "Radioactive",
+  "example_ja": "放射性物質は細心の注意を払って扱わなければならない。",
+  "level": 3,
+  "derived": [
+   "radioactivity 名 放射能"
+  ],
+  "dj": [
+   "可燃性の",
+   "有毒な",
+   "磁気を帯びた"
+  ],
+  "de": [
+   "radical",
+   "reactive",
+   "attractive"
+  ]
+ },
+ {
+  "word": "insulate",
+  "pos": "動",
+  "meaning": "〜を断熱する、絶縁する",
+  "ipa": "/ˈɪnsəleɪt/",
+  "example": "Thick walls insulate the house and save heating costs.",
+  "form": "insulate",
+  "example_ja": "厚い壁が家を断熱して暖房費を節約する。",
+  "level": 3,
+  "derived": [
+   "insulation 名 断熱材"
+  ],
+  "dj": [
+   "〜を補強する",
+   "〜を塗装する",
+   "〜を換気する"
+  ],
+  "de": [
+   "isolate",
+   "insult",
+   "simulate"
+  ]
+ },
+ {
+  "word": "ventilation",
+  "pos": "名",
+  "meaning": "換気",
+  "ipa": "/ˌventlˈeɪʃn/",
+  "example": "Good ventilation keeps the air in a room fresh.",
+  "form": "ventilation",
+  "example_ja": "換気がよいと部屋の空気が新鮮に保たれる。",
+  "level": 3,
+  "derived": [
+   "ventilate 動 換気する"
+  ],
+  "dj": [
+   "冷房",
+   "照明",
+   "暖房"
+  ],
+  "de": [
+   "valuation",
+   "invention",
+   "vaccination"
+  ]
+ },
+ {
+  "word": "thermal",
+  "pos": "形",
+  "meaning": "熱の、熱による",
+  "ipa": "/ˈθɜːrml/",
+  "example": "Thermal power plants produce heat by burning fuel.",
+  "form": "Thermal",
+  "example_ja": "火力発電所は燃料を燃やして熱を生み出す。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "電気の",
+   "化学の",
+   "機械の"
+  ],
+  "de": [
+   "thermos",
+   "formal",
+   "normal"
+  ]
+ },
+ {
+  "word": "generator",
+  "pos": "名",
+  "meaning": "発電機",
+  "ipa": "/ˈdʒenəreɪtər/",
+  "example": "The hospital used a generator during the blackout.",
+  "form": "generator",
+  "example_ja": "病院は停電の間、発電機を使った。",
+  "level": 2,
+  "derived": [
+   "generate 動 〜を生み出す"
+  ],
+  "dj": [
+   "変圧器",
+   "電池",
+   "配電盤"
+  ],
+  "de": [
+   "generation",
+   "operator",
+   "regulator"
+  ]
+ },
+ {
+  "word": "blackout",
+  "pos": "名",
+  "meaning": "停電",
+  "ipa": "/ˈblækaʊt/",
+  "example": "A blackout hit the city when the storm damaged power lines.",
+  "form": "blackout",
+  "example_ja": "嵐が送電線を傷めたとき、街は停電した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "節電",
+   "断水",
+   "渋滞"
+  ],
+  "de": [
+   "backout",
+   "blackboard",
+   "breakout"
+  ]
+ },
+ {
+  "word": "outage",
+  "pos": "名",
+  "meaning": "(電気などの)供給停止",
+  "ipa": "/ˈaʊtɪdʒ/",
+  "example": "Thousands of homes suffered a power outage after the typhoon.",
+  "form": "outage",
+  "example_ja": "台風の後、何千もの家が停電に見舞われた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "節約",
+   "増設",
+   "検査"
+  ],
+  "de": [
+   "outing",
+   "outrage",
+   "output"
+  ]
+ },
+ {
+  "word": "drain",
+  "pos": "動",
+  "meaning": "〜の水を抜く、排水する、消耗させる",
+  "ipa": "/dreɪn/",
+  "example": "Farmers drained the wet field to plant rice.",
+  "form": "drained",
+  "example_ja": "農家は稲を植えるために湿った田の水を抜いた。",
+  "level": 2,
+  "derived": [
+   "drainage 名 排水"
+  ],
+  "dj": [
+   "〜に水を引く",
+   "〜を凍らせる",
+   "〜を耕す"
+  ],
+  "de": [
+   "train",
+   "grain",
+   "brain"
+  ]
+ },
+ {
+  "word": "pump",
+  "pos": "名",
+  "meaning": "ポンプ、〜をくみ上げる",
+  "ipa": "/pʌmp/",
+  "example": "A pump brings water up from a deep well.",
+  "form": "pump",
+  "example_ja": "ポンプが深い井戸から水をくみ上げる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "蛇口",
+   "水道管",
+   "バケツ"
+  ],
+  "de": [
+   "jump",
+   "bump",
+   "plump"
+  ]
+ },
+ {
+  "word": "sewer",
+  "pos": "名",
+  "meaning": "下水道",
+  "ipa": "/ˈsuːər/",
+  "example": "Rats live in the sewer under the old street.",
+  "form": "sewer",
+  "example_ja": "ネズミは古い通りの下の下水道に住んでいる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "水道管",
+   "運河",
+   "貯水槽"
+  ],
+  "de": [
+   "sower",
+   "sewing",
+   "server"
+  ]
+ },
+ {
+  "word": "vapor",
+  "pos": "名",
+  "meaning": "蒸気",
+  "ipa": "/ˈveɪpər/",
+  "example": "Water vapor rises from the hot spring.",
+  "form": "vapor",
+  "example_ja": "温泉から水蒸気が立ちのぼる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "煙",
+   "霧雨",
+   "灰"
+  ],
+  "de": [
+   "vapid",
+   "favor",
+   "paper"
+  ]
+ },
+ {
+  "word": "evaporate",
+  "pos": "動",
+  "meaning": "蒸発する",
+  "ipa": "/ɪˈvæpəreɪt/",
+  "example": "Water evaporates quickly under the hot sun.",
+  "form": "evaporates",
+  "example_ja": "水は強い日差しの下で速く蒸発する。",
+  "level": 2,
+  "derived": [
+   "evaporation 名 蒸発"
+  ],
+  "dj": [
+   "凍る",
+   "沸騰する",
+   "結露する"
+  ],
+  "de": [
+   "evaluate",
+   "evacuate",
+   "elaborate"
+  ]
+ },
+ {
+  "word": "condense",
+  "pos": "動",
+  "meaning": "凝結する、〜を凝縮する",
+  "ipa": "/kənˈdens/",
+  "example": "Water vapor condenses into clouds high in the sky.",
+  "form": "condenses",
+  "example_ja": "水蒸気は空高くで凝結して雲になる。",
+  "level": 3,
+  "derived": [
+   "condensation 名 凝結"
+  ],
+  "dj": [
+   "蒸発する",
+   "膨張する",
+   "溶ける"
+  ],
+  "de": [
+   "condemn",
+   "dense",
+   "consent"
+  ]
+ },
+ {
+  "word": "erode",
+  "pos": "動",
+  "meaning": "〜を侵食する、浸食される",
+  "ipa": "/ɪˈroʊd/",
+  "example": "The river slowly eroded the rock and made a deep canyon.",
+  "form": "eroded",
+  "example_ja": "川は岩を少しずつ侵食し、深い峡谷を作った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を押し固める",
+   "〜を積み上げる",
+   "〜を磨く"
+  ],
+  "de": [
+   "erase",
+   "erupt",
+   "evoke"
+  ]
+ },
+ {
+  "word": "sediment",
+  "pos": "名",
+  "meaning": "堆積物、沈殿物",
+  "ipa": "/ˈsedɪmənt/",
+  "example": "Sediment collects at the bottom of the lake over time.",
+  "form": "Sediment",
+  "example_ja": "堆積物は時間とともに湖の底にたまる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "化石",
+   "溶岩",
+   "微生物"
+  ],
+  "de": [
+   "sentiment",
+   "segment",
+   "settlement"
+  ]
+ },
+ {
+  "word": "terrain",
+  "pos": "名",
+  "meaning": "地形、地勢",
+  "ipa": "/təˈreɪn/",
+  "example": "The rough terrain made it hard to build a road.",
+  "form": "terrain",
+  "example_ja": "険しい地形のため道路の建設は難しかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "気候",
+   "地層",
+   "国境"
+  ],
+  "de": [
+   "terrace",
+   "train",
+   "terror"
+  ]
+ },
+ {
+  "word": "slope",
+  "pos": "名",
+  "meaning": "斜面、坂",
+  "ipa": "/sloʊp/",
+  "example": "Trees were planted on the steep slope to prevent landslides.",
+  "form": "slope",
+  "example_ja": "地滑りを防ぐために急な斜面に木が植えられた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "頂上",
+   "谷底",
+   "平地"
+  ],
+  "de": [
+   "slip",
+   "scope",
+   "slap"
+  ]
+ },
+ {
+  "word": "canyon",
+  "pos": "名",
+  "meaning": "峡谷",
+  "ipa": "/ˈkænjən/",
+  "example": "The river runs through a deep canyon.",
+  "form": "canyon",
+  "example_ja": "川は深い峡谷を流れている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "洞窟",
+   "盆地",
+   "丘陵"
+  ],
+  "de": [
+   "cannon",
+   "canal",
+   "campus"
+  ]
+ },
+ {
+  "word": "cliff",
+  "pos": "名",
+  "meaning": "崖",
+  "ipa": "/klɪf/",
+  "example": "Seabirds make their nests on the high cliff.",
+  "form": "cliff",
+  "example_ja": "海鳥は高い崖に巣を作る。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "砂丘",
+   "岬",
+   "岩礁"
+  ],
+  "de": [
+   "clip",
+   "cleft",
+   "click"
+  ]
+ },
+ {
+  "word": "peninsula",
+  "pos": "名",
+  "meaning": "半島",
+  "ipa": "/pəˈnɪnsələ/",
+  "example": "The peninsula is surrounded by the sea on three sides.",
+  "form": "peninsula",
+  "example_ja": "その半島は三方を海に囲まれている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "群島",
+   "三角州",
+   "海峡"
+  ],
+  "de": [
+   "insulin",
+   "pension",
+   "penalty"
+  ]
+ },
+ {
+  "word": "gulf",
+  "pos": "名",
+  "meaning": "湾、深い隔たり",
+  "ipa": "/ɡʌlf/",
+  "example": "Oil from the gulf covered the beaches.",
+  "form": "gulf",
+  "example_ja": "湾から出た石油が浜辺を覆った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "港",
+   "入り江の岬",
+   "海峡"
+  ],
+  "de": [
+   "gull",
+   "golf",
+   "gulp"
+  ]
+ },
+ {
+  "word": "stream",
+  "pos": "名",
+  "meaning": "小川、流れ",
+  "ipa": "/striːm/",
+  "example": "Children played in the clear stream behind the school.",
+  "form": "stream",
+  "example_ja": "子どもたちは学校の裏のきれいな小川で遊んだ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "滝",
+   "池",
+   "運河"
+  ],
+  "de": [
+   "scream",
+   "steam",
+   "strain"
+  ]
+ },
+ {
+  "word": "pond",
+  "pos": "名",
+  "meaning": "池",
+  "ipa": "/pɑːnd/",
+  "example": "Frogs gathered around the small pond in the garden.",
+  "form": "pond",
+  "example_ja": "カエルが庭の小さな池の周りに集まった。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "湖",
+   "川",
+   "海"
+  ],
+  "de": [
+   "bond",
+   "pound",
+   "fond"
+  ]
+ },
+ {
+  "word": "drizzle",
+  "pos": "名",
+  "meaning": "霧雨、小雨",
+  "ipa": "/ˈdrɪzl/",
+  "example": "A light drizzle fell on the village all morning.",
+  "form": "drizzle",
+  "example_ja": "午前中ずっと村に小雨が降っていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "豪雨",
+   "雹",
+   "雷雨"
+  ],
+  "de": [
+   "dazzle",
+   "puzzle",
+   "drip"
+  ]
+ },
+ {
+  "word": "humidity",
+  "pos": "名",
+  "meaning": "湿度、湿気",
+  "ipa": "/hjuːˈmɪdəti/",
+  "example": "High humidity makes hot days feel even worse.",
+  "form": "humidity",
+  "example_ja": "湿度が高いと暑い日はいっそうつらく感じる。",
+  "level": 2,
+  "derived": [
+   "humid 形 湿気の多い"
+  ],
+  "dj": [
+   "気圧",
+   "気温",
+   "風速"
+  ],
+  "de": [
+   "humility",
+   "humanity",
+   "hostility"
+  ]
+ },
+ {
+  "word": "frost",
+  "pos": "名",
+  "meaning": "霜、氷点下の寒さ",
+  "ipa": "/frɔːst/",
+  "example": "Early frost damaged the apple crop this year.",
+  "form": "frost",
+  "example_ja": "早い霜が今年のリンゴの収穫を傷めた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "露",
+   "霧",
+   "雹"
+  ],
+  "de": [
+   "frozen",
+   "forest",
+   "fist"
+  ]
+ },
+ {
+  "word": "compost",
+  "pos": "名",
+  "meaning": "堆肥",
+  "ipa": "/ˈkɑːmpoʊst/",
+  "example": "We turn kitchen scraps into compost for our garden.",
+  "form": "compost",
+  "example_ja": "私たちは台所の生ごみを庭用の堆肥にする。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "農薬",
+   "種子",
+   "石灰"
+  ],
+  "de": [
+   "compound",
+   "compose",
+   "compass"
+  ]
+ }
+]

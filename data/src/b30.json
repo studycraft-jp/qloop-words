@@ -1,0 +1,2460 @@
+[
+{
+"word": "observe",
+"pos": "動",
+"meaning": "〜を観察する、〜を守る",
+"ipa": "/əbˈzɝːv/",
+"example": "Students observe how the plant grows over two weeks.",
+"form": "observe",
+"example_ja": "生徒たちは2週間かけて植物がどう成長するかを観察する。",
+"level": 2,
+"derived": [
+"observation 名 観察",
+"observer 名 観察者"
+],
+"dj": [
+"〜を妨げる",
+"〜を保存する",
+"〜を報告する"
+],
+"de": [
+"absorb",
+"reserve",
+"deserve"
+]
+},
+{
+"word": "observation",
+"pos": "名",
+"meaning": "観察、意見",
+"ipa": "/ˌɑːbzɚˈveɪʃn/",
+"example": "Careful observation led her to an important discovery.",
+"form": "observation",
+"example_ja": "注意深い観察が彼女を重要な発見へと導いた。",
+"level": 2,
+"derived": [
+"observe 動 観察する"
+],
+"dj": [
+"保存",
+"観測所",
+"予約"
+],
+"de": [
+"reservation",
+"conservation",
+"preservation"
+]
+},
+{
+"word": "measure",
+"pos": "動",
+"meaning": "〜を測る、〜の寸法がある",
+"ipa": "/ˈmeʒɚ/",
+"example": "We measured the length of the table with a ruler.",
+"form": "measured",
+"example_ja": "私たちは定規でテーブルの長さを測った。",
+"level": 1,
+"derived": [
+"measurement 名 測定"
+],
+"dj": [
+"〜を計画する",
+"〜を混ぜる",
+"〜を比べる"
+],
+"de": [
+"treasure",
+"pleasure",
+"mixture"
+]
+},
+{
+"word": "measurement",
+"pos": "名",
+"meaning": "測定、寸法",
+"ipa": "/ˈmeʒɚmənt/",
+"example": "The measurement showed that the water was very cold.",
+"form": "measurement",
+"example_ja": "測定の結果、水はとても冷たいことがわかった。",
+"level": 2,
+"derived": [
+"measure 動 測る"
+],
+"dj": [
+"比較",
+"改善",
+"合意"
+],
+"de": [
+"management",
+"movement",
+"agreement"
+]
+},
+{
+"word": "specimen",
+"pos": "名",
+"meaning": "標本、見本",
+"ipa": "/ˈspesəmən/",
+"example": "The museum keeps a rare specimen of this butterfly.",
+"form": "specimen",
+"example_ja": "博物館はこの蝶の珍しい標本を保管している。",
+"level": 3,
+"derived": [],
+"dj": [
+"専門家",
+"仕様",
+"記念品"
+],
+"de": [
+"specialist",
+"specific",
+"speculation"
+]
+},
+{
+"word": "sample",
+"pos": "名",
+"meaning": "標本、見本、試料",
+"ipa": "/ˈsæmpl/",
+"example": "The doctor took a blood sample from the patient.",
+"form": "sample",
+"example_ja": "医師は患者から血液の試料を採取した。",
+"level": 1,
+"derived": [
+"sample 動 〜を試食する"
+],
+"dj": [
+"例外",
+"単純",
+"段階"
+],
+"de": [
+"example",
+"simple",
+"staple"
+]
+},
+{
+"word": "data",
+"pos": "名",
+"meaning": "データ、資料",
+"ipa": "/ˈdeɪtə/",
+"example": "The data from the survey were analyzed by the team.",
+"form": "data",
+"example_ja": "調査のデータはチームによって分析された。",
+"level": 1,
+"derived": [],
+"dj": [
+"日付",
+"危険",
+"期限"
+],
+"de": [
+"date",
+"danger",
+"datum"
+]
+},
+{
+"word": "accuracy",
+"pos": "名",
+"meaning": "正確さ",
+"ipa": "/ˈækjərəsi/",
+"example": "The accuracy of the machine is checked every morning.",
+"form": "accuracy",
+"example_ja": "その機械の正確さは毎朝確認される。",
+"level": 2,
+"derived": [
+"accurate 形 正確な"
+],
+"dj": [
+"速さ",
+"便利さ",
+"強さ"
+],
+"de": [
+"adequacy",
+"literacy",
+"accusation"
+]
+},
+{
+"word": "accurate",
+"pos": "形",
+"meaning": "正確な",
+"ipa": "/ˈækjərət/",
+"example": "We need accurate information before we make a decision.",
+"form": "accurate",
+"example_ja": "決定する前に私たちは正確な情報が必要だ。",
+"level": 2,
+"derived": [
+"accuracy 名 正確さ",
+"accurately 副 正確に"
+],
+"dj": [
+"急な",
+"曖昧な",
+"慎重な"
+],
+"de": [
+"adequate",
+"accustomed",
+"obscure"
+]
+},
+{
+"word": "precise",
+"pos": "形",
+"meaning": "正確な、精密な",
+"ipa": "/prɪˈsaɪs/",
+"example": "Scientists need precise tools to measure tiny changes.",
+"form": "precise",
+"example_ja": "科学者は小さな変化を測るのに精密な道具を必要とする。",
+"level": 2,
+"derived": [
+"precisely 副 正確に",
+"precision 名 精度"
+],
+"dj": [
+"荒い",
+"貴重な",
+"適度な"
+],
+"de": [
+"precious",
+"concise",
+"previous"
+]
+},
+{
+"word": "calculate",
+"pos": "動",
+"meaning": "〜を計算する、〜を見積もる",
+"ipa": "/ˈkælkjəleɪt/",
+"example": "She calculated the speed of the car from the data.",
+"form": "calculated",
+"example_ja": "彼女はそのデータから車の速度を計算した。",
+"level": 2,
+"derived": [
+"calculation 名 計算",
+"calculator 名 計算機"
+],
+"dj": [
+"〜を比較する",
+"〜を記録する",
+"〜を集める"
+],
+"de": [
+"circulate",
+"celebrate",
+"calendar"
+]
+},
+{
+"word": "formula",
+"pos": "名",
+"meaning": "公式、方式",
+"ipa": "/ˈfɔːrmjələ/",
+"example": "Students must learn this formula for the chemistry test.",
+"form": "formula",
+"example_ja": "生徒たちは化学のテストのためにこの公式を覚えなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"形式",
+"様式",
+"規則"
+],
+"de": [
+"format",
+"former",
+"fortune"
+]
+},
+{
+"word": "equation",
+"pos": "名",
+"meaning": "方程式、等式",
+"ipa": "/ɪˈkweɪʒn/",
+"example": "He solved the equation in less than a minute.",
+"form": "equation",
+"example_ja": "彼は1分もかからずにその方程式を解いた。",
+"level": 2,
+"derived": [
+"equal 形 等しい"
+],
+"dj": [
+"教育",
+"均衡",
+"赤道"
+],
+"de": [
+"education",
+"equator",
+"occasion"
+]
+},
+{
+"word": "velocity",
+"pos": "名",
+"meaning": "速度",
+"ipa": "/vəˈlɑːsəti/",
+"example": "The velocity of the ball increased as it rolled down.",
+"form": "velocity",
+"example_ja": "ボールは転がり落ちるにつれて速度を増した。",
+"level": 3,
+"derived": [],
+"dj": [
+"暴力",
+"活力",
+"能力"
+],
+"de": [
+"violence",
+"vitality",
+"visibility"
+]
+},
+{
+"word": "friction",
+"pos": "名",
+"meaning": "摩擦、不和",
+"ipa": "/ˈfrɪkʃn/",
+"example": "Friction between the tires and the road slows the car.",
+"form": "Friction",
+"example_ja": "タイヤと路面の摩擦が車の速度を落とす。",
+"level": 3,
+"derived": [],
+"dj": [
+"小説",
+"断片",
+"機能"
+],
+"de": [
+"fiction",
+"fraction",
+"function"
+]
+},
+{
+"word": "magnet",
+"pos": "名",
+"meaning": "磁石",
+"ipa": "/ˈmæɡnət/",
+"example": "The boy picked up the nails with a magnet.",
+"form": "magnet",
+"example_ja": "少年は磁石で釘を拾い上げた。",
+"level": 2,
+"derived": [
+"magnetic 形 磁気の"
+],
+"dj": [
+"地図",
+"機械",
+"魔法使い"
+],
+"de": [
+"magnify",
+"magazine",
+"magnitude"
+]
+},
+{
+"word": "magnetic",
+"pos": "形",
+"meaning": "磁気の、人を引きつける",
+"ipa": "/mæɡˈnetɪk/",
+"example": "The Earth has a strong magnetic field.",
+"form": "magnetic",
+"example_ja": "地球は強い磁場を持っている。",
+"level": 2,
+"derived": [
+"magnet 名 磁石"
+],
+"dj": [
+"電気の",
+"機械の",
+"魔法の"
+],
+"de": [
+"electric",
+"mechanic",
+"automatic"
+]
+},
+{
+"word": "electric",
+"pos": "形",
+"meaning": "電気の、電動の",
+"ipa": "/ɪˈlektrɪk/",
+"example": "My brother bought an electric car last year.",
+"form": "electric",
+"example_ja": "兄は昨年電気自動車を買った。",
+"level": 1,
+"derived": [
+"electricity 名 電気"
+],
+"dj": [
+"磁気の",
+"核の",
+"化学の"
+],
+"de": [
+"elastic",
+"electronic",
+"eclectic"
+]
+},
+{
+"word": "voltage",
+"pos": "名",
+"meaning": "電圧",
+"ipa": "/ˈvoʊltɪdʒ/",
+"example": "The voltage was too high for the small device.",
+"form": "voltage",
+"example_ja": "電圧がその小さな装置には高すぎた。",
+"level": 3,
+"derived": [],
+"dj": [
+"電流",
+"抵抗",
+"電池"
+],
+"de": [
+"village",
+"vintage",
+"volume"
+]
+},
+{
+"word": "circuit",
+"pos": "名",
+"meaning": "回路、一周",
+"ipa": "/ˈsɝːkɪt/",
+"example": "A broken wire stopped the electric circuit from working.",
+"form": "circuit",
+"example_ja": "断線のせいで電気回路が作動しなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"回転",
+"円周",
+"循環"
+],
+"de": [
+"circus",
+"circle",
+"biscuit"
+]
+},
+{
+"word": "conductor",
+"pos": "名",
+"meaning": "導体、指揮者、車掌",
+"ipa": "/kənˈdʌktɚ/",
+"example": "Copper is a good conductor of electricity.",
+"form": "conductor",
+"example_ja": "銅は電気のよい導体である。",
+"level": 3,
+"derived": [
+"conduct 動 〜を行う、〜を伝える"
+],
+"dj": [
+"建設者",
+"消費者",
+"運転手"
+],
+"de": [
+"constructor",
+"inventor",
+"contractor"
+]
+},
+{
+"word": "insulate",
+"pos": "動",
+"meaning": "〜を断熱する、〜を絶縁する",
+"ipa": "/ˈɪnsəleɪt/",
+"example": "Thick walls insulate the house from the summer heat.",
+"form": "insulate",
+"example_ja": "厚い壁が家を夏の暑さから守る。",
+"level": 3,
+"derived": [
+"insulation 名 断熱"
+],
+"dj": [
+"〜を侮辱する",
+"〜を保険にかける",
+"〜を隔離して罰する"
+],
+"de": [
+"insult",
+"isolate",
+"simulate"
+]
+},
+{
+"word": "liquid",
+"pos": "名",
+"meaning": "液体",
+"ipa": "/ˈlɪkwɪd/",
+"example": "Water is a liquid at room temperature.",
+"form": "liquid",
+"example_ja": "水は室温では液体である。",
+"level": 1,
+"derived": [
+"liquid 形 液体の"
+],
+"dj": [
+"気体",
+"固体",
+"粉末"
+],
+"de": [
+"liquor",
+"limit",
+"likelihood"
+]
+},
+{
+"word": "solid",
+"pos": "名",
+"meaning": "固体",
+"ipa": "/ˈsɑːlɪd/",
+"example": "Ice is water in the form of a solid.",
+"form": "solid",
+"example_ja": "氷は固体の形をした水である。",
+"level": 2,
+"derived": [
+"solid 形 固い、しっかりした"
+],
+"dj": [
+"液体",
+"気体",
+"粒子"
+],
+"de": [
+"soil",
+"solar",
+"sold"
+]
+},
+{
+"word": "gas",
+"pos": "名",
+"meaning": "気体、ガス",
+"ipa": "/ɡæs/",
+"example": "Oxygen is a gas that we cannot see.",
+"form": "gas",
+"example_ja": "酸素は私たちの目に見えない気体である。",
+"level": 1,
+"derived": [],
+"dj": [
+"液体",
+"金属",
+"塩"
+],
+"de": [
+"gap",
+"gaze",
+"gain"
+]
+},
+{
+"word": "vapor",
+"pos": "名",
+"meaning": "蒸気",
+"ipa": "/ˈveɪpɚ/",
+"example": "Water vapor rose from the hot soup.",
+"form": "vapor",
+"example_ja": "熱いスープから水蒸気が立ちのぼった。",
+"level": 3,
+"derived": [
+"evaporate 動 蒸発する"
+],
+"dj": [
+"粉塵",
+"雲",
+"霜"
+],
+"de": [
+"vapid",
+"favor",
+"valor"
+]
+},
+{
+"word": "evaporate",
+"pos": "動",
+"meaning": "蒸発する、消えてなくなる",
+"ipa": "/ɪˈvæpəreɪt/",
+"example": "The water in the pot slowly evaporated.",
+"form": "evaporated",
+"example_ja": "鍋の水はゆっくりと蒸発した。",
+"level": 3,
+"derived": [
+"evaporation 名 蒸発"
+],
+"dj": [
+"凍る",
+"沸騰する",
+"溶ける"
+],
+"de": [
+"evaluate",
+"elaborate",
+"evacuate"
+]
+},
+{
+"word": "condense",
+"pos": "動",
+"meaning": "凝縮する、〜を要約する",
+"ipa": "/kənˈdens/",
+"example": "Steam condenses into water on a cold window.",
+"form": "condenses",
+"example_ja": "蒸気は冷たい窓の上で凝縮して水になる。",
+"level": 3,
+"derived": [
+"condensation 名 凝縮"
+],
+"dj": [
+"拡大する",
+"蒸発する",
+"分解する"
+],
+"de": [
+"condemn",
+"consent",
+"contend"
+]
+},
+{
+"word": "dissolve",
+"pos": "動",
+"meaning": "溶ける、〜を溶かす",
+"ipa": "/dɪˈzɑːlv/",
+"example": "Sugar dissolves quickly in hot tea.",
+"form": "dissolves",
+"example_ja": "砂糖は熱い紅茶にすぐ溶ける。",
+"level": 2,
+"derived": [],
+"dj": [
+"固まる",
+"混ざる",
+"沈む"
+],
+"de": [
+"resolve",
+"dispose",
+"absolve"
+]
+},
+{
+"word": "melt",
+"pos": "動",
+"meaning": "溶ける、〜を溶かす",
+"ipa": "/melt/",
+"example": "The snow began to melt as spring came.",
+"form": "melt",
+"example_ja": "春が来て雪が溶け始めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"凍る",
+"燃える",
+"蒸発する"
+],
+"de": [
+"mend",
+"meet",
+"smell"
+]
+},
+{
+"word": "freeze",
+"pos": "動",
+"meaning": "凍る、〜を凍らせる",
+"ipa": "/friːz/",
+"example": "The lake freezes every winter in this region.",
+"form": "freezes",
+"example_ja": "この地域では湖が毎冬凍る。",
+"level": 1,
+"derived": [
+"frozen 形 凍った"
+],
+"dj": [
+"溶ける",
+"沸く",
+"湿る"
+],
+"de": [
+"breeze",
+"frown",
+"squeeze"
+]
+},
+{
+"word": "boil",
+"pos": "動",
+"meaning": "沸騰する、〜をゆでる",
+"ipa": "/bɔɪl/",
+"example": "Water boils at one hundred degrees Celsius.",
+"form": "boils",
+"example_ja": "水は摂氏100度で沸騰する。",
+"level": 1,
+"derived": [],
+"dj": [
+"凍る",
+"蒸発する",
+"冷める"
+],
+"de": [
+"boll",
+"coil",
+"spoil"
+]
+},
+{
+"word": "expand",
+"pos": "動",
+"meaning": "膨張する、〜を拡大する",
+"ipa": "/ɪkˈspænd/",
+"example": "Metal expands when it is heated.",
+"form": "expands",
+"example_ja": "金属は熱せられると膨張する。",
+"level": 2,
+"derived": [
+"expansion 名 拡大"
+],
+"dj": [
+"縮む",
+"崩れる",
+"広まる前に消える"
+],
+"de": [
+"expend",
+"expense",
+"expert"
+]
+},
+{
+"word": "contract",
+"pos": "動",
+"meaning": "縮む、〜を契約する",
+"ipa": "/kənˈtrækt/",
+"example": "Metal contracts when it becomes cold.",
+"form": "contracts",
+"example_ja": "金属は冷えると縮む。",
+"level": 3,
+"derived": [
+"contraction 名 収縮"
+],
+"dj": [
+"膨張する",
+"溶ける",
+"反論する"
+],
+"de": [
+"contrast",
+"contradict",
+"construct"
+]
+},
+{
+"word": "compress",
+"pos": "動",
+"meaning": "〜を圧縮する、〜を要約する",
+"ipa": "/kəmˈpres/",
+"example": "The machine compresses the air into a small tank.",
+"form": "compresses",
+"example_ja": "その機械は空気を小さなタンクに圧縮する。",
+"level": 3,
+"derived": [
+"compression 名 圧縮"
+],
+"dj": [
+"〜を膨らませる",
+"〜を抑圧する",
+"〜を印象づける"
+],
+"de": [
+"compose",
+"express",
+"suppress"
+]
+},
+{
+"word": "absorb",
+"pos": "動",
+"meaning": "〜を吸収する、〜を夢中にさせる",
+"ipa": "/əbˈzɔːrb/",
+"example": "Dark colors absorb more heat from the sun.",
+"form": "absorb",
+"example_ja": "暗い色は太陽からより多くの熱を吸収する。",
+"level": 2,
+"derived": [
+"absorption 名 吸収"
+],
+"dj": [
+"〜を反射する",
+"〜を放出する",
+"〜を観察する"
+],
+"de": [
+"observe",
+"abstain",
+"absolve"
+]
+},
+{
+"word": "transmit",
+"pos": "動",
+"meaning": "〜を伝える、〜を送信する",
+"ipa": "/trænzˈmɪt/",
+"example": "Metal transmits heat faster than wood does.",
+"form": "transmits",
+"example_ja": "金属は木よりも速く熱を伝える。",
+"level": 3,
+"derived": [
+"transmission 名 伝達"
+],
+"dj": [
+"〜を翻訳する",
+"〜を遮る",
+"〜を提出する"
+],
+"de": [
+"translate",
+"transfer",
+"submit"
+]
+},
+{
+"word": "vibrate",
+"pos": "動",
+"meaning": "振動する、震える",
+"ipa": "/ˈvaɪbreɪt/",
+"example": "The glass began to vibrate when the truck passed.",
+"form": "vibrate",
+"example_ja": "トラックが通ると、ガラスが振動し始めた。",
+"level": 3,
+"derived": [
+"vibration 名 振動"
+],
+"dj": [
+"回転する",
+"反射する",
+"爆発する"
+],
+"de": [
+"migrate",
+"vibrant",
+"liberate"
+]
+},
+{
+"word": "wave",
+"pos": "名",
+"meaning": "波、波動",
+"ipa": "/weɪv/",
+"example": "Sound travels through the air as a wave.",
+"form": "wave",
+"example_ja": "音は波として空気中を伝わる。",
+"level": 1,
+"derived": [
+"wave 動 手を振る"
+],
+"dj": [
+"風",
+"粒",
+"雲"
+],
+"de": [
+"wage",
+"weave",
+"waste"
+]
+},
+{
+"word": "frequency",
+"pos": "名",
+"meaning": "頻度、周波数",
+"ipa": "/ˈfriːkwənsi/",
+"example": "The frequency of earthquakes has increased in this area.",
+"form": "frequency",
+"example_ja": "この地域では地震の頻度が増している。",
+"level": 2,
+"derived": [
+"frequent 形 頻繁な"
+],
+"dj": [
+"強度",
+"速度",
+"規模"
+],
+"de": [
+"sequence",
+"fluency",
+"frequent"
+]
+},
+{
+"word": "intensity",
+"pos": "名",
+"meaning": "強さ、激しさ",
+"ipa": "/ɪnˈtensəti/",
+"example": "The intensity of the light hurt my eyes.",
+"form": "intensity",
+"example_ja": "光の強さで目が痛くなった。",
+"level": 3,
+"derived": [
+"intense 形 強烈な"
+],
+"dj": [
+"意図",
+"興味",
+"密度"
+],
+"de": [
+"intention",
+"density",
+"integrity"
+]
+},
+{
+"word": "mass",
+"pos": "名",
+"meaning": "質量、塊、大衆",
+"ipa": "/mæs/",
+"example": "A large mass of ice slid into the sea.",
+"form": "mass",
+"example_ja": "巨大な氷の塊が海に滑り落ちた。",
+"level": 2,
+"derived": [
+"massive 形 巨大な"
+],
+"dj": [
+"速度",
+"体積",
+"面積"
+],
+"de": [
+"mess",
+"mask",
+"mast"
+]
+},
+{
+"word": "volume",
+"pos": "名",
+"meaning": "体積、量、音量、巻",
+"ipa": "/ˈvɑːljuːm/",
+"example": "We measured the volume of water in the glass.",
+"form": "volume",
+"example_ja": "私たちはグラスの中の水の体積を測った。",
+"level": 2,
+"derived": [],
+"dj": [
+"重さ",
+"面積",
+"深さ"
+],
+"de": [
+"volunteer",
+"voltage",
+"volcano"
+]
+},
+{
+"word": "density",
+"pos": "名",
+"meaning": "密度、濃さ",
+"ipa": "/ˈdensəti/",
+"example": "The population density of the city is very high.",
+"form": "density",
+"example_ja": "その都市の人口密度はとても高い。",
+"level": 3,
+"derived": [
+"dense 形 密集した"
+],
+"dj": [
+"強度",
+"温度",
+"高度"
+],
+"de": [
+"destiny",
+"intensity",
+"identity"
+]
+},
+{
+"word": "pressure",
+"pos": "名",
+"meaning": "圧力、重圧",
+"ipa": "/ˈpreʃɚ/",
+"example": "The pressure inside the tank kept rising.",
+"form": "pressure",
+"example_ja": "タンクの中の圧力は上がり続けた。",
+"level": 1,
+"derived": [
+"press 動 〜を押す"
+],
+"dj": [
+"温度",
+"湿度",
+"重量"
+],
+"de": [
+"pleasure",
+"treasure",
+"pressing"
+]
+},
+{
+"word": "acid",
+"pos": "名",
+"meaning": "酸",
+"ipa": "/ˈæsɪd/",
+"example": "Lemon juice contains a weak acid.",
+"form": "acid",
+"example_ja": "レモン汁には弱い酸が含まれている。",
+"level": 2,
+"derived": [
+"acid 形 酸性の"
+],
+"dj": [
+"塩",
+"油",
+"灰"
+],
+"de": [
+"acre",
+"avid",
+"aside"
+]
+},
+{
+"word": "compound",
+"pos": "名",
+"meaning": "化合物、合成物",
+"ipa": "/ˈkɑːmpaʊnd/",
+"example": "Water is a compound of hydrogen and oxygen.",
+"form": "compound",
+"example_ja": "水は水素と酸素の化合物である。",
+"level": 3,
+"derived": [],
+"dj": [
+"元素",
+"混合物",
+"溶液"
+],
+"de": [
+"component",
+"compose",
+"compass"
+]
+},
+{
+"word": "mixture",
+"pos": "名",
+"meaning": "混合物",
+"ipa": "/ˈmɪkstʃɚ/",
+"example": "Salt water is a mixture of salt and water.",
+"form": "mixture",
+"example_ja": "塩水は塩と水の混合物である。",
+"level": 2,
+"derived": [
+"mix 動 〜を混ぜる"
+],
+"dj": [
+"化合物",
+"溶液",
+"測定"
+],
+"de": [
+"measure",
+"moisture",
+"mixer"
+]
+},
+{
+"word": "reaction",
+"pos": "名",
+"meaning": "反応、反動",
+"ipa": "/riˈækʃn/",
+"example": "The chemical reaction produced a lot of heat.",
+"form": "reaction",
+"example_ja": "その化学反応は大量の熱を生み出した。",
+"level": 2,
+"derived": [
+"react 動 反応する"
+],
+"dj": [
+"作用",
+"行動",
+"創造"
+],
+"de": [
+"traction",
+"reduction",
+"attraction"
+]
+},
+{
+"word": "react",
+"pos": "動",
+"meaning": "反応する、反発する",
+"ipa": "/riˈækt/",
+"example": "Iron reacts with oxygen and turns into rust.",
+"form": "reacts",
+"example_ja": "鉄は酸素と反応してさびになる。",
+"level": 2,
+"derived": [
+"reaction 名 反応"
+],
+"dj": [
+"作用を避ける",
+"〜を再現する",
+"〜を訂正する"
+],
+"de": [
+"retract",
+"exact",
+"enact"
+]
+},
+{
+"word": "combustion",
+"pos": "名",
+"meaning": "燃焼",
+"ipa": "/kəmˈbʌstʃən/",
+"example": "Combustion needs oxygen, fuel, and heat.",
+"form": "Combustion",
+"example_ja": "燃焼には酸素、燃料、熱が必要である。",
+"level": 3,
+"derived": [
+"combustible 形 可燃性の"
+],
+"dj": [
+"爆発",
+"消火",
+"蒸発"
+],
+"de": [
+"consumption",
+"combination",
+"suggestion"
+]
+},
+{
+"word": "extract",
+"pos": "動",
+"meaning": "〜を抽出する、〜を引き出す",
+"ipa": "/ɪkˈstrækt/",
+"example": "Scientists extract medicine from certain plants.",
+"form": "extract",
+"example_ja": "科学者はある種の植物から薬を抽出する。",
+"level": 3,
+"derived": [
+"extraction 名 抽出"
+],
+"dj": [
+"〜を添加する",
+"〜を輸出する",
+"〜を拡大する"
+],
+"de": [
+"attract",
+"distract",
+"contract"
+]
+},
+{
+"word": "isolate",
+"pos": "動",
+"meaning": "〜を分離する、〜を孤立させる",
+"ipa": "/ˈaɪsəleɪt/",
+"example": "Researchers isolated the virus from the sample.",
+"form": "isolated",
+"example_ja": "研究者たちは試料からそのウイルスを分離した。",
+"level": 3,
+"derived": [
+"isolation 名 孤立"
+],
+"dj": [
+"〜を混合する",
+"〜を断熱する",
+"〜を発見する"
+],
+"de": [
+"insulate",
+"irritate",
+"escalate"
+]
+},
+{
+"word": "purify",
+"pos": "動",
+"meaning": "〜を浄化する、〜を精製する",
+"ipa": "/ˈpjʊrɪfaɪ/",
+"example": "This machine can purify dirty river water.",
+"form": "purify",
+"example_ja": "この機械は汚れた川の水を浄化できる。",
+"level": 3,
+"derived": [
+"pure 形 純粋な"
+],
+"dj": [
+"〜を汚染する",
+"〜を蒸発させる",
+"〜を証明する"
+],
+"de": [
+"pursue",
+"verify",
+"puzzle"
+]
+},
+{
+"word": "cell",
+"pos": "名",
+"meaning": "細胞、独房",
+"ipa": "/sel/",
+"example": "Every living thing is made of one or more cells.",
+"form": "cells",
+"example_ja": "すべての生き物は1つ以上の細胞でできている。",
+"level": 1,
+"derived": [],
+"dj": [
+"組織",
+"器官",
+"分子"
+],
+"de": [
+"sell",
+"seal",
+"shell"
+]
+},
+{
+"word": "tissue",
+"pos": "名",
+"meaning": "組織、ティッシュ",
+"ipa": "/ˈtɪʃuː/",
+"example": "Muscle tissue was found in the sample.",
+"form": "tissue",
+"example_ja": "試料から筋肉組織が見つかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"問題",
+"細胞",
+"血管"
+],
+"de": [
+"issue",
+"fissure",
+"tutor"
+]
+},
+{
+"word": "organ",
+"pos": "名",
+"meaning": "臓器、器官、機関",
+"ipa": "/ˈɔːrɡən/",
+"example": "The heart is an organ that pumps blood.",
+"form": "organ",
+"example_ja": "心臓は血液を送り出す臓器である。",
+"level": 2,
+"derived": [
+"organic 形 有機の"
+],
+"dj": [
+"骨格",
+"細胞",
+"血液"
+],
+"de": [
+"origin",
+"organize",
+"orphan"
+]
+},
+{
+"word": "nucleus",
+"pos": "名",
+"meaning": "核、中心",
+"ipa": "/ˈnuːkliəs/",
+"example": "The nucleus of a cell contains its genetic material.",
+"form": "nucleus",
+"example_ja": "細胞の核には遺伝物質が含まれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"膜",
+"外殻",
+"電子"
+],
+"de": [
+"nuclear",
+"nucleotide",
+"nurture"
+]
+},
+{
+"word": "enzyme",
+"pos": "名",
+"meaning": "酵素",
+"ipa": "/ˈenzaɪm/",
+"example": "An enzyme in the stomach helps break down food.",
+"form": "enzyme",
+"example_ja": "胃の中の酵素は食べ物を分解するのを助ける。",
+"level": 3,
+"derived": [],
+"dj": [
+"毒素",
+"栄養素",
+"染色体"
+],
+"de": [
+"energy",
+"engine",
+"entry"
+]
+},
+{
+"word": "protein",
+"pos": "名",
+"meaning": "たんぱく質",
+"ipa": "/ˈproʊtiːn/",
+"example": "Eggs and fish are rich in protein.",
+"form": "protein",
+"example_ja": "卵と魚はたんぱく質が豊富である。",
+"level": 2,
+"derived": [],
+"dj": [
+"脂肪",
+"炭水化物",
+"ビタミン"
+],
+"de": [
+"protest",
+"protect",
+"proton"
+]
+},
+{
+"word": "photosynthesis",
+"pos": "名",
+"meaning": "光合成",
+"ipa": "/ˌfoʊtoʊˈsɪnθəsɪs/",
+"example": "Plants use sunlight for photosynthesis.",
+"form": "photosynthesis",
+"example_ja": "植物は光合成に太陽光を利用する。",
+"level": 3,
+"derived": [],
+"dj": [
+"呼吸",
+"発酵",
+"蒸発"
+],
+"de": [
+"photograph",
+"synthesis",
+"hypothesis"
+]
+},
+{
+"word": "metabolism",
+"pos": "名",
+"meaning": "代謝、新陳代謝",
+"ipa": "/məˈtæbəlɪzəm/",
+"example": "Exercise can speed up your metabolism.",
+"form": "metabolism",
+"example_ja": "運動は代謝を速めることがある。",
+"level": 3,
+"derived": [
+"metabolic 形 代謝の"
+],
+"dj": [
+"消化",
+"循環",
+"免疫"
+],
+"de": [
+"mechanism",
+"magnetism",
+"metaphor"
+]
+},
+{
+"word": "reproduce",
+"pos": "動",
+"meaning": "繁殖する、〜を再現する",
+"ipa": "/ˌriːprəˈduːs/",
+"example": "Frogs reproduce by laying eggs in water.",
+"form": "reproduce",
+"example_ja": "カエルは水中に卵を産んで繁殖する。",
+"level": 3,
+"derived": [
+"reproduction 名 繁殖"
+],
+"dj": [
+"成長する",
+"死滅する",
+"〜を生産する前に壊す"
+],
+"de": [
+"produce",
+"reduce",
+"represent"
+]
+},
+{
+"word": "adapt",
+"pos": "動",
+"meaning": "適応する、〜を適応させる",
+"ipa": "/əˈdæpt/",
+"example": "Animals must adapt to a changing environment.",
+"form": "adapt",
+"example_ja": "動物は変化する環境に適応しなければならない。",
+"level": 2,
+"derived": [
+"adaptation 名 適応"
+],
+"dj": [
+"〜を採用する",
+"〜を許可する",
+"〜を追加する"
+],
+"de": [
+"adopt",
+"adept",
+"admit"
+]
+},
+{
+"word": "adaptation",
+"pos": "名",
+"meaning": "適応、翻案",
+"ipa": "/ˌædæpˈteɪʃn/",
+"example": "The thick fur is an adaptation to cold weather.",
+"form": "adaptation",
+"example_ja": "厚い毛皮は寒い気候への適応である。",
+"level": 3,
+"derived": [
+"adapt 動 適応する"
+],
+"dj": [
+"採用",
+"追加",
+"移動"
+],
+"de": [
+"adoption",
+"addition",
+"adaptive"
+]
+},
+{
+"word": "breed",
+"pos": "動",
+"meaning": "〜を繁殖させる、子を産む",
+"ipa": "/briːd/",
+"example": "Farmers breed cows to produce more milk.",
+"form": "breed",
+"example_ja": "農家はより多くの乳を出すように牛を繁殖させる。",
+"level": 2,
+"derived": [
+"breed 名 品種"
+],
+"dj": [
+"〜を食べさせる",
+"〜を殺す",
+"〜を放す"
+],
+"de": [
+"bread",
+"breathe",
+"bleed"
+]
+},
+{
+"word": "germ",
+"pos": "名",
+"meaning": "細菌、病原菌",
+"ipa": "/dʒɝːm/",
+"example": "Washing your hands removes germs from your skin.",
+"form": "germs",
+"example_ja": "手を洗うと皮膚から細菌が取り除かれる。",
+"level": 2,
+"derived": [],
+"dj": [
+"宝石",
+"寄生虫",
+"汚れ"
+],
+"de": [
+"gem",
+"term",
+"jam"
+]
+},
+{
+"word": "fungus",
+"pos": "名",
+"meaning": "菌類、カビ",
+"ipa": "/ˈfʌŋɡəs/",
+"example": "A fungus grew on the old bread.",
+"form": "fungus",
+"example_ja": "古いパンにカビが生えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"藻",
+"苔",
+"細菌"
+],
+"de": [
+"focus",
+"fuss",
+"fund"
+]
+},
+{
+"word": "parasite",
+"pos": "名",
+"meaning": "寄生生物、居候",
+"ipa": "/ˈpærəsaɪt/",
+"example": "A parasite lives inside the body of another animal.",
+"form": "parasite",
+"example_ja": "寄生生物は他の動物の体内で生きる。",
+"level": 3,
+"derived": [],
+"dj": [
+"捕食者",
+"宿主",
+"細菌"
+],
+"de": [
+"paradise",
+"parachute",
+"paradox"
+]
+},
+{
+"word": "organic",
+"pos": "形",
+"meaning": "有機の、有機栽培の",
+"ipa": "/ɔːrˈɡænɪk/",
+"example": "Organic farms do not use chemical fertilizers.",
+"form": "Organic",
+"example_ja": "有機農場は化学肥料を使わない。",
+"level": 2,
+"derived": [
+"organism 名 生物"
+],
+"dj": [
+"無機の",
+"人工の",
+"合成の"
+],
+"de": [
+"organize",
+"orchestra",
+"original"
+]
+},
+{
+"word": "biological",
+"pos": "形",
+"meaning": "生物学の、生物の",
+"ipa": "/ˌbaɪəˈlɑːdʒɪkl/",
+"example": "The biological clock controls when we feel sleepy.",
+"form": "biological",
+"example_ja": "体内時計は私たちがいつ眠くなるかを制御する。",
+"level": 3,
+"derived": [
+"biology 名 生物学"
+],
+"dj": [
+"地質学の",
+"化学の",
+"心理学の"
+],
+"de": [
+"ecological",
+"logical",
+"geological"
+]
+},
+{
+"word": "physical",
+"pos": "形",
+"meaning": "身体の、物理的な",
+"ipa": "/ˈfɪzɪkl/",
+"example": "Physical exercise is good for your health.",
+"form": "Physical",
+"example_ja": "身体的な運動は健康によい。",
+"level": 1,
+"derived": [
+"physics 名 物理学"
+],
+"dj": [
+"精神的な",
+"化学的な",
+"社会的な"
+],
+"de": [
+"physician",
+"fiscal",
+"typical"
+]
+},
+{
+"word": "chemistry",
+"pos": "名",
+"meaning": "化学、相性",
+"ipa": "/ˈkemɪstri/",
+"example": "She wants to study chemistry at university.",
+"form": "chemistry",
+"example_ja": "彼女は大学で化学を勉強したいと思っている。",
+"level": 1,
+"derived": [
+"chemical 形 化学の"
+],
+"dj": [
+"物理学",
+"生物学",
+"薬学"
+],
+"de": [
+"chemist",
+"history",
+"mystery"
+]
+},
+{
+"word": "physics",
+"pos": "名",
+"meaning": "物理学",
+"ipa": "/ˈfɪzɪks/",
+"example": "Physics explains why objects fall to the ground.",
+"form": "Physics",
+"example_ja": "物理学は物体がなぜ地面に落ちるのかを説明する。",
+"level": 1,
+"derived": [
+"physicist 名 物理学者"
+],
+"dj": [
+"体育",
+"医学",
+"哲学"
+],
+"de": [
+"physician",
+"physical",
+"topics"
+]
+},
+{
+"word": "biology",
+"pos": "名",
+"meaning": "生物学",
+"ipa": "/baɪˈɑːlədʒi/",
+"example": "We dissected a frog in biology class.",
+"form": "biology",
+"example_ja": "私たちは生物の授業でカエルを解剖した。",
+"level": 1,
+"derived": [
+"biological 形 生物学の"
+],
+"dj": [
+"地学",
+"心理学",
+"天文学"
+],
+"de": [
+"geology",
+"ecology",
+"zoology"
+]
+},
+{
+"word": "geology",
+"pos": "名",
+"meaning": "地質学",
+"ipa": "/dʒiˈɑːlədʒi/",
+"example": "Geology tells us how mountains were formed.",
+"form": "Geology",
+"example_ja": "地質学は山がどのようにできたかを教えてくれる。",
+"level": 3,
+"derived": [
+"geologist 名 地質学者"
+],
+"dj": [
+"地理学",
+"気象学",
+"生態学"
+],
+"de": [
+"geography",
+"biology",
+"theology"
+]
+},
+{
+"word": "astronomy",
+"pos": "名",
+"meaning": "天文学",
+"ipa": "/əˈstrɑːnəmi/",
+"example": "He became interested in astronomy after seeing the stars.",
+"form": "astronomy",
+"example_ja": "彼は星を見て天文学に興味を持つようになった。",
+"level": 2,
+"derived": [
+"astronomer 名 天文学者"
+],
+"dj": [
+"占星術",
+"地質学",
+"気象学"
+],
+"de": [
+"astrology",
+"economy",
+"anatomy"
+]
+},
+{
+"word": "galaxy",
+"pos": "名",
+"meaning": "銀河",
+"ipa": "/ˈɡæləksi/",
+"example": "Our solar system belongs to a galaxy called the Milky Way.",
+"form": "galaxy",
+"example_ja": "私たちの太陽系は天の川と呼ばれる銀河に属している。",
+"level": 2,
+"derived": [],
+"dj": [
+"惑星",
+"彗星",
+"星座"
+],
+"de": [
+"gallery",
+"gallon",
+"galaxies"
+]
+},
+{
+"word": "comet",
+"pos": "名",
+"meaning": "彗星",
+"ipa": "/ˈkɑːmɪt/",
+"example": "A bright comet will pass near the Earth next year.",
+"form": "comet",
+"example_ja": "明るい彗星が来年地球の近くを通過する。",
+"level": 3,
+"derived": [],
+"dj": [
+"流星",
+"衛星",
+"惑星"
+],
+"de": [
+"comment",
+"comfort",
+"commit"
+]
+},
+{
+"word": "asteroid",
+"pos": "名",
+"meaning": "小惑星",
+"ipa": "/ˈæstərɔɪd/",
+"example": "An asteroid may have caused the dinosaurs to die out.",
+"form": "asteroid",
+"example_ja": "小惑星が恐竜の絶滅を引き起こしたのかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"彗星",
+"恒星",
+"銀河"
+],
+"de": [
+"steroid",
+"android",
+"asterisk"
+]
+},
+{
+"word": "eclipse",
+"pos": "名",
+"meaning": "食（日食・月食）",
+"ipa": "/ɪˈklɪps/",
+"example": "We watched the solar eclipse through special glasses.",
+"form": "eclipse",
+"example_ja": "私たちは特別な眼鏡で日食を見た。",
+"level": 3,
+"derived": [],
+"dj": [
+"流星群",
+"満ち欠け",
+"軌道"
+],
+"de": [
+"ellipse",
+"eclectic",
+"collapse"
+]
+},
+{
+"word": "lunar",
+"pos": "形",
+"meaning": "月の",
+"ipa": "/ˈluːnɚ/",
+"example": "The lunar surface is covered with small craters.",
+"form": "lunar",
+"example_ja": "月の表面は小さなクレーターで覆われている。",
+"level": 3,
+"derived": [],
+"dj": [
+"太陽の",
+"惑星の",
+"地球の"
+],
+"de": [
+"solar",
+"lunch",
+"polar"
+]
+},
+{
+"word": "solar",
+"pos": "形",
+"meaning": "太陽の、太陽光を利用した",
+"ipa": "/ˈsoʊlɚ/",
+"example": "Many houses now use solar energy.",
+"form": "solar",
+"example_ja": "今では多くの家が太陽エネルギーを使っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"月の",
+"風力の",
+"地熱の"
+],
+"de": [
+"solid",
+"polar",
+"sole"
+]
+},
+{
+"word": "satellite",
+"pos": "名",
+"meaning": "人工衛星、衛星",
+"ipa": "/ˈsætəlaɪt/",
+"example": "The weather satellite sends pictures of clouds every hour.",
+"form": "satellite",
+"example_ja": "気象衛星は1時間ごとに雲の写真を送ってくる。",
+"level": 2,
+"derived": [],
+"dj": [
+"宇宙船",
+"望遠鏡",
+"ロケット"
+],
+"de": [
+"satisfy",
+"saturate",
+"sanitation"
+]
+},
+{
+"word": "rocket",
+"pos": "名",
+"meaning": "ロケット",
+"ipa": "/ˈrɑːkɪt/",
+"example": "The rocket carried a satellite into space.",
+"form": "rocket",
+"example_ja": "ロケットは人工衛星を宇宙へ運んだ。",
+"level": 1,
+"derived": [
+"rocket 動 急上昇する"
+],
+"dj": [
+"飛行機",
+"潜水艦",
+"気球"
+],
+"de": [
+"racket",
+"pocket",
+"socket"
+]
+},
+{
+"word": "astronaut",
+"pos": "名",
+"meaning": "宇宙飛行士",
+"ipa": "/ˈæstrənɔːt/",
+"example": "The astronaut spent six months on the space station.",
+"form": "astronaut",
+"example_ja": "その宇宙飛行士は宇宙ステーションで6か月を過ごした。",
+"level": 2,
+"derived": [],
+"dj": [
+"天文学者",
+"操縦士",
+"探検家"
+],
+"de": [
+"astronomer",
+"astrologer",
+"aeronaut"
+]
+},
+{
+"word": "probe",
+"pos": "名",
+"meaning": "探査機、徹底的な調査",
+"ipa": "/proʊb/",
+"example": "A space probe sent back pictures of Mars.",
+"form": "probe",
+"example_ja": "宇宙探査機が火星の写真を送り返してきた。",
+"level": 3,
+"derived": [
+"probe 動 〜を調べる"
+],
+"dj": [
+"問題",
+"証拠",
+"計画"
+],
+"de": [
+"prove",
+"prone",
+"proof"
+]
+},
+{
+"word": "apparatus",
+"pos": "名",
+"meaning": "器具、装置",
+"ipa": "/ˌæpəˈrætəs/",
+"example": "The students set up the apparatus for the experiment.",
+"form": "apparatus",
+"example_ja": "生徒たちは実験のための器具を設置した。",
+"level": 3,
+"derived": [],
+"dj": [
+"材料",
+"手順",
+"結果"
+],
+"de": [
+"appetite",
+"apparent",
+"apparel"
+]
+},
+{
+"word": "instrument",
+"pos": "名",
+"meaning": "器具、楽器、手段",
+"ipa": "/ˈɪnstrəmənt/",
+"example": "A microscope is an instrument for seeing small things.",
+"form": "instrument",
+"example_ja": "顕微鏡は小さなものを見るための器具である。",
+"level": 2,
+"derived": [],
+"dj": [
+"指示",
+"設備",
+"機関"
+],
+"de": [
+"instruction",
+"institute",
+"investment"
+]
+},
+{
+"word": "thermometer",
+"pos": "名",
+"meaning": "温度計、体温計",
+"ipa": "/θɚˈmɑːmɪtɚ/",
+"example": "The nurse checked my temperature with a thermometer.",
+"form": "thermometer",
+"example_ja": "看護師は体温計で私の体温を測った。",
+"level": 2,
+"derived": [],
+"dj": [
+"湿度計",
+"気圧計",
+"速度計"
+],
+"de": [
+"barometer",
+"diameter",
+"parameter"
+]
+},
+{
+"word": "dissect",
+"pos": "動",
+"meaning": "〜を解剖する、〜を詳しく分析する",
+"ipa": "/daɪˈsekt/",
+"example": "The class dissected a flower to study its parts.",
+"form": "dissected",
+"example_ja": "クラスは花の各部を調べるためにそれを解剖した。",
+"level": 3,
+"derived": [
+"dissection 名 解剖"
+],
+"dj": [
+"〜を接続する",
+"〜を観察する",
+"〜を保存する"
+],
+"de": [
+"disrupt",
+"detect",
+"dissolve"
+]
+},
+{
+"word": "inject",
+"pos": "動",
+"meaning": "〜を注射する、〜を注入する",
+"ipa": "/ɪnˈdʒekt/",
+"example": "The nurse injected the medicine into his arm.",
+"form": "injected",
+"example_ja": "看護師は彼の腕に薬を注射した。",
+"level": 3,
+"derived": [
+"injection 名 注射"
+],
+"dj": [
+"〜を飲み込む",
+"〜を塗る",
+"〜を取り除く"
+],
+"de": [
+"inspect",
+"reject",
+"object"
+]
+},
+{
+"word": "sensor",
+"pos": "名",
+"meaning": "センサー、感知器",
+"ipa": "/ˈsensɚ/",
+"example": "A sensor detects the heat from the human body.",
+"form": "sensor",
+"example_ja": "センサーは人体からの熱を感知する。",
+"level": 2,
+"derived": [
+"sense 名 感覚"
+],
+"dj": [
+"検閲官",
+"顧問",
+"制御装置"
+],
+"de": [
+"censor",
+"sensible",
+"senior"
+]
+},
+{
+"word": "analysis",
+"pos": "名",
+"meaning": "分析、解析",
+"ipa": "/əˈnæləsɪs/",
+"example": "Further analysis of the data will be needed.",
+"form": "analysis",
+"example_ja": "データのさらなる分析が必要になるだろう。",
+"level": 2,
+"derived": [
+"analyze 動 分析する"
+],
+"dj": [
+"統合",
+"仮説",
+"結論"
+],
+"de": [
+"analogy",
+"paralysis",
+"analyst"
+]
+},
+{
+"word": "conduct",
+"pos": "動",
+"meaning": "〜を行う、〜を伝導する",
+"ipa": "/kənˈdʌkt/",
+"example": "The team conducted an experiment on plant growth.",
+"form": "conducted",
+"example_ja": "そのチームは植物の成長に関する実験を行った。",
+"level": 2,
+"derived": [
+"conductor 名 導体、指揮者"
+],
+"dj": [
+"〜を中止する",
+"〜を想像する",
+"〜を禁止する"
+],
+"de": [
+"conduce",
+"construct",
+"contact"
+]
+},
+{
+"word": "replicate",
+"pos": "動",
+"meaning": "〜を再現する、〜を複製する",
+"ipa": "/ˈreplɪkeɪt/",
+"example": "Other scientists could not replicate the result.",
+"form": "replicate",
+"example_ja": "ほかの科学者たちはその結果を再現できなかった。",
+"level": 3,
+"derived": [
+"replication 名 再現"
+],
+"dj": [
+"〜を修理する",
+"〜を置き換える",
+"〜を否定する"
+],
+"de": [
+"replace",
+"duplicate",
+"implicate"
+]
+},
+{
+"word": "anomaly",
+"pos": "名",
+"meaning": "異常、例外",
+"ipa": "/əˈnɑːməli/",
+"example": "The scientists noticed an anomaly in the test results.",
+"form": "anomaly",
+"example_ja": "科学者たちは検査結果に異常があることに気づいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"誤差",
+"匿名",
+"類似"
+],
+"de": [
+"anatomy",
+"economy",
+"autonomy"
+]
+},
+{
+"word": "refute",
+"pos": "動",
+"meaning": "〜を論破する、〜に反証する",
+"ipa": "/rɪˈfjuːt/",
+"example": "New evidence refuted the old theory.",
+"form": "refuted",
+"example_ja": "新たな証拠が古い理論に反証した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を裏付ける",
+"〜を提案する",
+"〜を修正する"
+],
+"de": [
+"refuse",
+"repute",
+"reflect"
+]
+},
+{
+"word": "discovery",
+"pos": "名",
+"meaning": "発見",
+"ipa": "/dɪˈskʌvəri/",
+"example": "The discovery of penicillin saved millions of lives.",
+"form": "discovery",
+"example_ja": "ペニシリンの発見は何百万もの命を救った。",
+"level": 1,
+"derived": [
+"discover 動 〜を発見する"
+],
+"dj": [
+"発明",
+"回復",
+"開発"
+],
+"de": [
+"recovery",
+"delivery",
+"disclosure"
+]
+},
+{
+"word": "scientist",
+"pos": "名",
+"meaning": "科学者",
+"ipa": "/ˈsaɪəntɪst/",
+"example": "The scientist spent ten years studying a single insect.",
+"form": "scientist",
+"example_ja": "その科学者は1種類の昆虫の研究に10年を費やした。",
+"level": 1,
+"derived": [
+"science 名 科学"
+],
+"dj": [
+"技術者",
+"医者",
+"探検家"
+],
+"de": [
+"scientific",
+"specialist",
+"sentence"
+]
+},
+{
+"word": "researcher",
+"pos": "名",
+"meaning": "研究者",
+"ipa": "/rɪˈsɝːtʃɚ/",
+"example": "The researcher published her findings in a journal.",
+"form": "researcher",
+"example_ja": "その研究者は自分の研究結果を学術誌に発表した。",
+"level": 2,
+"derived": [
+"research 名 研究"
+],
+"dj": [
+"調査員",
+"編集者",
+"教授"
+],
+"de": [
+"searcher",
+"reporter",
+"reviewer"
+]
+},
+{
+"word": "trial",
+"pos": "名",
+"meaning": "試験、裁判",
+"ipa": "/ˈtraɪəl/",
+"example": "The new drug is still in the trial stage.",
+"form": "trial",
+"example_ja": "その新薬はまだ治験の段階にある。",
+"level": 2,
+"derived": [
+"try 動 試みる"
+],
+"dj": [
+"旅",
+"三角形",
+"悲劇"
+],
+"de": [
+"trail",
+"trivial",
+"triple"
+]
+},
+{
+"word": "fluid",
+"pos": "名",
+"meaning": "流体、液体",
+"ipa": "/ˈfluːɪd/",
+"example": "The patient was given plenty of fluid after the operation.",
+"form": "fluid",
+"example_ja": "患者は手術後にたっぷりと水分を与えられた。",
+"level": 3,
+"derived": [
+"fluid 形 流動的な"
+],
+"dj": [
+"固体",
+"粉末",
+"蒸気"
+],
+"de": [
+"fluent",
+"flood",
+"fruit"
+]
+},
+{
+"word": "acceleration",
+"pos": "名",
+"meaning": "加速",
+"ipa": "/əkˌseləˈreɪʃn/",
+"example": "The acceleration of the car pushed me back in my seat.",
+"form": "acceleration",
+"example_ja": "車の加速で私は座席に押し付けられた。",
+"level": 3,
+"derived": [
+"accelerate 動 加速する"
+],
+"dj": [
+"減速",
+"停止",
+"回転"
+],
+"de": [
+"acceptance",
+"celebration",
+"accumulation"
+]
+},
+{
+"word": "electron",
+"pos": "名",
+"meaning": "電子",
+"ipa": "/ɪˈlektrɑːn/",
+"example": "An electron carries a negative electric charge.",
+"form": "electron",
+"example_ja": "電子は負の電荷を帯びている。",
+"level": 3,
+"derived": [],
+"dj": [
+"陽子",
+"原子核",
+"分子"
+],
+"de": [
+"electric",
+"electronics",
+"election"
+]
+},
+{
+"word": "crystal",
+"pos": "名",
+"meaning": "結晶、水晶",
+"ipa": "/ˈkrɪstl/",
+"example": "Salt forms a crystal when the water dries.",
+"form": "crystal",
+"example_ja": "水が乾くと塩は結晶を作る。",
+"level": 2,
+"derived": [],
+"dj": [
+"粉末",
+"液滴",
+"宝石の原石の破片"
+],
+"de": [
+"crisis",
+"christen",
+"crest"
+]
+},
+{
+"word": "metal",
+"pos": "名",
+"meaning": "金属",
+"ipa": "/ˈmetl/",
+"example": "Iron is a hard metal used to build bridges.",
+"form": "metal",
+"example_ja": "鉄は橋を造るのに使われる硬い金属である。",
+"level": 1,
+"derived": [
+"metallic 形 金属の"
+],
+"dj": [
+"木材",
+"陶器",
+"合成樹脂"
+],
+"de": [
+"medal",
+"mental",
+"mortal"
+]
+},
+{
+"word": "alloy",
+"pos": "名",
+"meaning": "合金",
+"ipa": "/ˈælɔɪ/",
+"example": "Steel is an alloy of iron and carbon.",
+"form": "alloy",
+"example_ja": "鋼は鉄と炭素の合金である。",
+"level": 3,
+"derived": [],
+"dj": [
+"純金属",
+"化合物",
+"溶液"
+],
+"de": [
+"ally",
+"annoy",
+"array"
+]
+},
+{
+"word": "fusion",
+"pos": "名",
+"meaning": "融合、核融合",
+"ipa": "/ˈfjuːʒn/",
+"example": "The sun's energy comes from nuclear fusion.",
+"form": "fusion",
+"example_ja": "太陽のエネルギーは核融合から生まれる。",
+"level": 3,
+"derived": [
+"fuse 動 融合する"
+],
+"dj": [
+"分裂",
+"混乱",
+"拡散"
+],
+"de": [
+"fission",
+"confusion",
+"function"
+]
+},
+{
+"word": "radioactive",
+"pos": "形",
+"meaning": "放射性の、放射能のある",
+"ipa": "/ˌreɪdioʊˈæktɪv/",
+"example": "Radioactive waste must be stored safely for many years.",
+"form": "Radioactive",
+"example_ja": "放射性廃棄物は長年にわたり安全に保管されなければならない。",
+"level": 3,
+"derived": [
+"radioactivity 名 放射能"
+],
+"dj": [
+"伝染性の",
+"有毒な",
+"可燃性の"
+],
+"de": [
+"radical",
+"reactive",
+"radiant"
+]
+}
+]

@@ -1,0 +1,2494 @@
+[
+{
+"word": "attend",
+"pos": "動",
+"meaning": "〜に出席する、〜に通う",
+"ipa": "/əˈtend/",
+"example": "Most students attend cram school twice a week during the exam season.",
+"form": "attend",
+"example_ja": "ほとんどの生徒は試験の時期に週2回塾に通う。",
+"level": 1,
+"derived": [
+"attendance 名 出席",
+"attendant 名 係員"
+],
+"dj": [
+"〜を欠席する",
+"〜を欠かす",
+"〜を提出する"
+],
+"de": [
+"intend",
+"extend",
+"attack"
+]
+},
+{
+"word": "absent",
+"pos": "形",
+"meaning": "欠席の、不在の",
+"ipa": "/ˈæbsənt/",
+"example": "Tom was absent from school yesterday because he had a bad cold.",
+"form": "absent",
+"example_ja": "トムはひどい風邪で昨日学校を休んだ。",
+"level": 1,
+"derived": [
+"absence 名 欠席",
+"absently 副 ぼんやりと"
+],
+"dj": [
+"出席した",
+"熱心な",
+"退屈な"
+],
+"de": [
+"present",
+"absorb",
+"abstract"
+]
+},
+{
+"word": "attendance",
+"pos": "名",
+"meaning": "出席、出席者数",
+"ipa": "/əˈtendəns/",
+"example": "Regular attendance is required for students to receive credit for this course.",
+"form": "attendance",
+"example_ja": "この科目の単位を取るには定期的な出席が必要だ。",
+"level": 2,
+"derived": [
+"attend 動 出席する"
+],
+"dj": [
+"欠席",
+"注意",
+"助言"
+],
+"de": [
+"attention",
+"acceptance",
+"assistance"
+]
+},
+{
+"word": "quiz",
+"pos": "名",
+"meaning": "小テスト、クイズ",
+"ipa": "/kwɪz/",
+"example": "Our teacher gives us a short quiz at the start of every class.",
+"form": "quiz",
+"example_ja": "先生は毎回授業の初めに短い小テストを出す。",
+"level": 1,
+"derived": [],
+"dj": [
+"宿題",
+"卒業論文",
+"通知表"
+],
+"de": [
+"quit",
+"quiet",
+"queue"
+]
+},
+{
+"word": "homework",
+"pos": "名",
+"meaning": "宿題",
+"ipa": "/ˈhoʊmwɜːrk/",
+"example": "I always finish my homework before I watch television in the evening.",
+"form": "homework",
+"example_ja": "私は夜にテレビを見る前に必ず宿題を終わらせる。",
+"level": 1,
+"derived": [],
+"dj": [
+"家事",
+"仕事",
+"復習"
+],
+"de": [
+"housework",
+"framework",
+"network"
+]
+},
+{
+"word": "diploma",
+"pos": "名",
+"meaning": "卒業証書、免状",
+"ipa": "/dɪˈploʊmə/",
+"example": "She proudly received her high school diploma in front of her family.",
+"form": "diploma",
+"example_ja": "彼女は家族の前で誇らしげに高校の卒業証書を受け取った。",
+"level": 2,
+"derived": [
+"diplomat 名 外交官"
+],
+"dj": [
+"成績表",
+"入学願書",
+"奨学金"
+],
+"de": [
+"dilemma",
+"dioxide",
+"drama"
+]
+},
+{
+"word": "degree",
+"pos": "名",
+"meaning": "学位、程度、度",
+"ipa": "/dɪˈɡriː/",
+"example": "He earned a degree in chemistry from a university in Osaka.",
+"form": "degree",
+"example_ja": "彼は大阪の大学で化学の学位を取った。",
+"level": 1,
+"derived": [],
+"dj": [
+"免許",
+"順位",
+"距離"
+],
+"de": [
+"decree",
+"agree",
+"debris"
+]
+},
+{
+"word": "major",
+"pos": "名",
+"meaning": "専攻、専攻学生",
+"ipa": "/ˈmeɪdʒər/",
+"example": "Her major at college is economics, but she also loves music.",
+"form": "major",
+"example_ja": "彼女の大学での専攻は経済学だが、音楽も大好きだ。",
+"level": 2,
+"derived": [
+"majority 名 大多数"
+],
+"dj": [
+"副専攻",
+"学部長",
+"卒業生"
+],
+"de": [
+"minor",
+"mayor",
+"manner"
+]
+},
+{
+"word": "undergraduate",
+"pos": "名",
+"meaning": "大学の学部生",
+"ipa": "/ˌʌndərˈɡrædʒuət/",
+"example": "Undergraduates at this university must choose a field of study in their second year.",
+"form": "Undergraduates",
+"example_ja": "この大学の学部生は2年次に専攻分野を選ばなければならない。",
+"level": 3,
+"derived": [
+"graduate 名 卒業生"
+],
+"dj": [
+"大学院生",
+"卒業生",
+"留学生"
+],
+"de": [
+"postgraduate",
+"undergo",
+"underground"
+]
+},
+{
+"word": "tutor",
+"pos": "名",
+"meaning": "家庭教師、個別指導教員",
+"ipa": "/ˈtuːtər/",
+"example": "My parents hired a tutor to help me with English grammar.",
+"form": "tutor",
+"example_ja": "両親は私の英文法を助けてもらうために家庭教師を雇った。",
+"level": 2,
+"derived": [
+"tutorial 名 個別指導"
+],
+"dj": [
+"校長",
+"事務員",
+"同級生"
+],
+"de": [
+"tumor",
+"tutorial",
+"mentor"
+]
+},
+{
+"word": "scholar",
+"pos": "名",
+"meaning": "学者、奨学生",
+"ipa": "/ˈskɑːlər/",
+"example": "The scholar spent ten years studying ancient Japanese poetry.",
+"form": "scholar",
+"example_ja": "その学者は10年間日本の古代の詩を研究した。",
+"level": 2,
+"derived": [
+"scholarly 形 学問的な"
+],
+"dj": [
+"小学生",
+"教師",
+"作家"
+],
+"de": [
+"scholarship",
+"solar",
+"scholarly"
+]
+},
+{
+"word": "research",
+"pos": "名",
+"meaning": "研究、調査",
+"ipa": "/ˈriːsɜːrtʃ/",
+"example": "Recent research suggests that sleep plays an important role in memory.",
+"form": "research",
+"example_ja": "最近の研究は、睡眠が記憶に重要な役割を果たすことを示している。",
+"level": 1,
+"derived": [
+"researcher 名 研究者"
+],
+"dj": [
+"発表",
+"推測",
+"報告書"
+],
+"de": [
+"resource",
+"search",
+"reserve"
+]
+},
+{
+"word": "review",
+"pos": "動",
+"meaning": "〜を復習する、〜を見直す",
+"ipa": "/rɪˈvjuː/",
+"example": "You should review your notes every night before the big test.",
+"form": "review",
+"example_ja": "大きなテストの前には毎晩ノートを復習すべきだ。",
+"level": 1,
+"derived": [
+"reviewer 名 評者"
+],
+"dj": [
+"〜を予習する",
+"〜を暗唱する",
+"〜を採点する"
+],
+"de": [
+"revive",
+"preview",
+"revenue"
+]
+},
+{
+"word": "revise",
+"pos": "動",
+"meaning": "〜を改訂する、〜を修正する",
+"ipa": "/rɪˈvaɪz/",
+"example": "The teacher asked us to revise our essays after reading her comments.",
+"form": "revise",
+"example_ja": "先生はコメントを読んだ後で作文を書き直すよう私たちに言った。",
+"level": 2,
+"derived": [
+"revision 名 改訂"
+],
+"dj": [
+"〜を提出する",
+"〜を翻訳する",
+"〜を削除する"
+],
+"de": [
+"advise",
+"devise",
+"revive"
+]
+},
+{
+"word": "summarize",
+"pos": "動",
+"meaning": "〜を要約する",
+"ipa": "/ˈsʌməraɪz/",
+"example": "Can you summarize the main point of this long article in two sentences?",
+"form": "summarize",
+"example_ja": "この長い記事の要点を2文で要約してもらえますか。",
+"level": 2,
+"derived": [
+"summary 名 要約"
+],
+"dj": [
+"〜を引用する",
+"〜を拡張する",
+"〜を批評する"
+],
+"de": [
+"summon",
+"emphasize",
+"sum"
+]
+},
+{
+"word": "memorize",
+"pos": "動",
+"meaning": "〜を暗記する",
+"ipa": "/ˈmeməraɪz/",
+"example": "I have to memorize fifty new English words by tomorrow morning.",
+"form": "memorize",
+"example_ja": "私は明日の朝までに50個の新しい英単語を暗記しなければならない。",
+"level": 1,
+"derived": [
+"memory 名 記憶",
+"memorial 名 記念碑"
+],
+"dj": [
+"〜を理解する",
+"〜を書き写す",
+"〜を発音する"
+],
+"de": [
+"memorial",
+"summarize",
+"mesmerize"
+]
+},
+{
+"word": "concentrate",
+"pos": "動",
+"meaning": "集中する、〜を集中させる",
+"ipa": "/ˈkɑːnsəntreɪt/",
+"example": "It is hard to concentrate on studying when your neighbor is playing loud music.",
+"form": "concentrate",
+"example_ja": "隣人が大音量で音楽をかけていると勉強に集中するのは難しい。",
+"level": 2,
+"derived": [
+"concentration 名 集中"
+],
+"dj": [
+"気が散る",
+"〜を分散させる",
+"〜を中断する"
+],
+"de": [
+"contemplate",
+"concede",
+"contribute"
+]
+},
+{
+"word": "distract",
+"pos": "動",
+"meaning": "〜の気を散らす",
+"ipa": "/dɪˈstrækt/",
+"example": "Please turn off your phone so it does not distract you from your work.",
+"form": "distract",
+"example_ja": "仕事の邪魔にならないよう、携帯の電源を切ってください。",
+"level": 2,
+"derived": [
+"distraction 名 気晴らし、気が散ること"
+],
+"dj": [
+"〜を引きつける",
+"〜を落ち着かせる",
+"〜を励ます"
+],
+"de": [
+"extract",
+"attract",
+"abstract"
+]
+},
+{
+"word": "comprehension",
+"pos": "名",
+"meaning": "理解（力）",
+"ipa": "/ˌkɑːmprɪˈhenʃən/",
+"example": "The test measures reading comprehension as well as vocabulary knowledge.",
+"form": "comprehension",
+"example_ja": "そのテストは語彙の知識だけでなく読解力も測る。",
+"level": 3,
+"derived": [
+"comprehend 動 理解する"
+],
+"dj": [
+"暗記",
+"表現",
+"集中"
+],
+"de": [
+"compression",
+"apprehension",
+"comprehensive"
+]
+},
+{
+"word": "syllabus",
+"pos": "名",
+"meaning": "授業計画、シラバス",
+"ipa": "/ˈsɪləbəs/",
+"example": "The syllabus lists the reading assignments for every week of the course.",
+"form": "syllabus",
+"example_ja": "シラバスにはその講座の毎週の課題図書が載っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"時間割",
+"卒業証書",
+"教科書"
+],
+"de": [
+"syllable",
+"symbol",
+"curriculum"
+]
+},
+{
+"word": "elementary",
+"pos": "形",
+"meaning": "初歩の、基本的な",
+"ipa": "/ˌelɪˈmentri/",
+"example": "My little brother just started elementary school this April.",
+"form": "elementary",
+"example_ja": "弟はこの4月に小学校に入学したばかりだ。",
+"level": 1,
+"derived": [
+"element 名 要素"
+],
+"dj": [
+"上級の",
+"専門的な",
+"義務の"
+],
+"de": [
+"elaborate",
+"supplementary",
+"momentary"
+]
+},
+{
+"word": "secondary",
+"pos": "形",
+"meaning": "第二の、中等教育の",
+"ipa": "/ˈsekənderi/",
+"example": "Secondary education in Japan includes junior high school and high school.",
+"form": "Secondary",
+"example_ja": "日本の中等教育には中学校と高校が含まれる。",
+"level": 2,
+"derived": [],
+"dj": [
+"最初の",
+"高等の",
+"最終の"
+],
+"de": [
+"primary",
+"secure",
+"secret"
+]
+},
+{
+"word": "compulsory",
+"pos": "形",
+"meaning": "義務の、必修の",
+"ipa": "/kəmˈpʌlsəri/",
+"example": "Education is compulsory for children between the ages of six and fifteen.",
+"form": "compulsory",
+"example_ja": "6歳から15歳の子どもにとって教育は義務である。",
+"level": 3,
+"derived": [
+"compel 動 強いる"
+],
+"dj": [
+"任意の",
+"無料の",
+"特別な"
+],
+"de": [
+"compulsive",
+"complex",
+"comprehensive"
+]
+},
+{
+"word": "mandatory",
+"pos": "形",
+"meaning": "義務的な、強制の",
+"ipa": "/ˈmændətɔːri/",
+"example": "Wearing a helmet is mandatory for all students who ride bicycles to school.",
+"form": "mandatory",
+"example_ja": "自転車で通学する生徒全員にヘルメットの着用が義務づけられている。",
+"level": 3,
+"derived": [
+"mandate 名 命令"
+],
+"dj": [
+"推奨される",
+"禁止された",
+"自由な"
+],
+"de": [
+"voluntary",
+"mandarin",
+"necessary"
+]
+},
+{
+"word": "optional",
+"pos": "形",
+"meaning": "任意の、選択制の",
+"ipa": "/ˈɑːpʃənl/",
+"example": "The extra lesson on Saturday is optional, so you do not have to come.",
+"form": "optional",
+"example_ja": "土曜日の補習は任意なので、来なくてもよい。",
+"level": 2,
+"derived": [
+"option 名 選択肢"
+],
+"dj": [
+"必修の",
+"禁止の",
+"年1回の"
+],
+"de": [
+"optimal",
+"operational",
+"optical"
+]
+},
+{
+"word": "campus",
+"pos": "名",
+"meaning": "キャンパス、大学の構内",
+"ipa": "/ˈkæmpəs/",
+"example": "The campus is so large that many students use bicycles to move around.",
+"form": "campus",
+"example_ja": "キャンパスはとても広いので多くの学生が自転車で移動する。",
+"level": 1,
+"derived": [],
+"dj": [
+"寮",
+"図書館",
+"運動場"
+],
+"de": [
+"compass",
+"campaign",
+"canvas"
+]
+},
+{
+"word": "certificate",
+"pos": "名",
+"meaning": "証明書、修了証",
+"ipa": "/sərˈtɪfɪkət/",
+"example": "She received a certificate after completing the three-month computer course.",
+"form": "certificate",
+"example_ja": "彼女は3か月のコンピューター講座を終えて修了証を受け取った。",
+"level": 2,
+"derived": [
+"certify 動 証明する"
+],
+"dj": [
+"許可証",
+"領収書",
+"通知"
+],
+"de": [
+"certain",
+"cigarette",
+"candidate"
+]
+},
+{
+"word": "qualification",
+"pos": "名",
+"meaning": "資格、適性",
+"ipa": "/ˌkwɑːlɪfɪˈkeɪʃən/",
+"example": "A teaching qualification is necessary if you want to work at a public school.",
+"form": "qualification",
+"example_ja": "公立学校で働きたいなら教員資格が必要だ。",
+"level": 3,
+"derived": [
+"qualify 動 資格を得る"
+],
+"dj": [
+"欠点",
+"経験",
+"推薦"
+],
+"de": [
+"quantification",
+"classification",
+"justification"
+]
+},
+{
+"word": "qualify",
+"pos": "動",
+"meaning": "資格を得る、〜に資格を与える",
+"ipa": "/ˈkwɑːlɪfaɪ/",
+"example": "You must pass this exam to qualify for the national tournament.",
+"form": "qualify",
+"example_ja": "全国大会に出場資格を得るにはこの試験に合格しなければならない。",
+"level": 3,
+"derived": [
+"qualified 形 資格のある"
+],
+"dj": [
+"〜を失格にさせる",
+"〜を推薦する",
+"〜を試す"
+],
+"de": [
+"quantify",
+"justify",
+"qualm"
+]
+},
+{
+"word": "diligent",
+"pos": "形",
+"meaning": "勤勉な、熱心な",
+"ipa": "/ˈdɪlɪdʒənt/",
+"example": "He is a diligent student who studies at the library every day after school.",
+"form": "diligent",
+"example_ja": "彼は毎日放課後に図書館で勉強する勤勉な生徒だ。",
+"level": 3,
+"derived": [
+"diligence 名 勤勉"
+],
+"dj": [
+"怠惰な",
+"賢い",
+"従順な"
+],
+"de": [
+"intelligent",
+"negligent",
+"indulgent"
+]
+},
+{
+"word": "attentive",
+"pos": "形",
+"meaning": "注意深い、気配りのある",
+"ipa": "/əˈtentɪv/",
+"example": "The attentive students listened carefully to every word of the lecture.",
+"form": "attentive",
+"example_ja": "注意深い生徒たちは講義の一言一言を真剣に聞いた。",
+"level": 3,
+"derived": [
+"attention 名 注意"
+],
+"dj": [
+"退屈した",
+"うるさい",
+"無関心な"
+],
+"de": [
+"attractive",
+"inattentive",
+"active"
+]
+},
+{
+"word": "gifted",
+"pos": "形",
+"meaning": "才能のある",
+"ipa": "/ˈɡɪftɪd/",
+"example": "The gifted child could solve difficult math problems at the age of seven.",
+"form": "gifted",
+"example_ja": "その才能ある子どもは7歳で難しい数学の問題を解くことができた。",
+"level": 2,
+"derived": [
+"gift 名 贈り物、才能"
+],
+"dj": [
+"気前のよい",
+"幸運な",
+"年上の"
+],
+"de": [
+"lifted",
+"drifted",
+"grafted"
+]
+},
+{
+"word": "capable",
+"pos": "形",
+"meaning": "能力のある、〜できる",
+"ipa": "/ˈkeɪpəbl/",
+"example": "She is a capable leader who can handle difficult situations calmly.",
+"form": "capable",
+"example_ja": "彼女は難しい状況も冷静に処理できる有能なリーダーだ。",
+"level": 2,
+"derived": [
+"capability 名 能力"
+],
+"dj": [
+"無能な",
+"勇敢な",
+"忙しい"
+],
+"de": [
+"capital",
+"comfortable",
+"capacity"
+]
+},
+{
+"word": "competent",
+"pos": "形",
+"meaning": "有能な、能力十分な",
+"ipa": "/ˈkɑːmpɪtənt/",
+"example": "The company is looking for a competent engineer with five years of experience.",
+"form": "competent",
+"example_ja": "その会社は5年の経験を持つ有能な技術者を探している。",
+"level": 3,
+"derived": [
+"competence 名 能力"
+],
+"dj": [
+"競争心の強い",
+"勤勉な",
+"新入りの"
+],
+"de": [
+"competitive",
+"complacent",
+"component"
+]
+},
+{
+"word": "talent",
+"pos": "名",
+"meaning": "才能、人材",
+"ipa": "/ˈtælənt/",
+"example": "She has a great talent for drawing and wants to attend art school.",
+"form": "talent",
+"example_ja": "彼女は絵の才能があり、美術学校に通いたいと思っている。",
+"level": 1,
+"derived": [
+"talented 形 才能のある"
+],
+"dj": [
+"努力",
+"運",
+"趣味"
+],
+"de": [
+"talk",
+"tolerant",
+"talon"
+]
+},
+{
+"word": "ability",
+"pos": "名",
+"meaning": "能力、力量",
+"ipa": "/əˈbɪləti/",
+"example": "Her ability to learn languages quickly surprised all of her teachers.",
+"form": "ability",
+"example_ja": "彼女の言語を素早く習得する能力に先生全員が驚いた。",
+"level": 1,
+"derived": [
+"able 形 できる"
+],
+"dj": [
+"責任",
+"権利",
+"機会"
+],
+"de": [
+"liability",
+"availability",
+"agility"
+]
+},
+{
+"word": "knowledge",
+"pos": "名",
+"meaning": "知識",
+"ipa": "/ˈnɑːlɪdʒ/",
+"example": "Reading books is one of the best ways to gain knowledge about the world.",
+"form": "knowledge",
+"example_ja": "読書は世界についての知識を得る最良の方法の一つだ。",
+"level": 1,
+"derived": [
+"knowledgeable 形 博識な"
+],
+"dj": [
+"知恵",
+"情報源",
+"意見"
+],
+"de": [
+"college",
+"acknowledge",
+"knowing"
+]
+},
+{
+"word": "instruct",
+"pos": "動",
+"meaning": "〜に教える、〜に指示する",
+"ipa": "/ɪnˈstrʌkt/",
+"example": "The coach instructed the players to run five laps around the field.",
+"form": "instructed",
+"example_ja": "コーチは選手たちにグラウンドを5周走るよう指示した。",
+"level": 2,
+"derived": [
+"instruction 名 指示",
+"instructor 名 指導者"
+],
+"dj": [
+"〜を禁止する",
+"〜を許可する",
+"〜に質問する"
+],
+"de": [
+"construct",
+"obstruct",
+"destruct"
+]
+},
+{
+"word": "instructor",
+"pos": "名",
+"meaning": "指導者、講師",
+"ipa": "/ɪnˈstrʌktər/",
+"example": "The swimming instructor taught the children how to float on their backs.",
+"form": "instructor",
+"example_ja": "水泳の指導員は子どもたちに背浮きのやり方を教えた。",
+"level": 2,
+"derived": [
+"instruct 動 教える"
+],
+"dj": [
+"受講生",
+"管理人",
+"運転手"
+],
+"de": [
+"constructor",
+"inspector",
+"instrument"
+]
+},
+{
+"word": "pupil",
+"pos": "名",
+"meaning": "生徒、児童",
+"ipa": "/ˈpjuːpl/",
+"example": "Each pupil in the class was given a small notebook for the project.",
+"form": "pupil",
+"example_ja": "クラスの生徒一人ひとりにその課題用の小さなノートが配られた。",
+"level": 2,
+"derived": [],
+"dj": [
+"教師",
+"保護者",
+"卒業生"
+],
+"de": [
+"pupa",
+"public",
+"people"
+]
+},
+{
+"word": "lesson",
+"pos": "名",
+"meaning": "授業、教訓",
+"ipa": "/ˈlesn/",
+"example": "Failing the test taught him a valuable lesson about the importance of preparation.",
+"form": "lesson",
+"example_ja": "テストに落ちて、彼は準備の大切さという貴重な教訓を得た。",
+"level": 1,
+"derived": [],
+"dj": [
+"試験",
+"宿題",
+"制服"
+],
+"de": [
+"lessen",
+"lesion",
+"reason"
+]
+},
+{
+"word": "cheat",
+"pos": "動",
+"meaning": "カンニングをする、〜をだます",
+"ipa": "/tʃiːt/",
+"example": "The student was caught trying to cheat on the final exam.",
+"form": "cheat",
+"example_ja": "その生徒は期末試験でカンニングしようとして見つかった。",
+"level": 2,
+"derived": [
+"cheater 名 ずるをする人"
+],
+"dj": [
+"〜を暗記する",
+"〜を採点する",
+"〜を手伝う"
+],
+"de": [
+"cheer",
+"chase",
+"treat"
+]
+},
+{
+"word": "plagiarism",
+"pos": "名",
+"meaning": "盗作、剽窃",
+"ipa": "/ˈpleɪdʒərɪzəm/",
+"example": "Copying sentences from the internet without a source is a form of plagiarism.",
+"form": "plagiarism",
+"example_ja": "出典を示さずネットから文を写すのは盗作の一種だ。",
+"level": 3,
+"derived": [
+"plagiarize 動 盗用する"
+],
+"dj": [
+"要約",
+"引用",
+"著作権"
+],
+"de": [
+"pluralism",
+"pragmatism",
+"parasitism"
+]
+},
+{
+"word": "submit",
+"pos": "動",
+"meaning": "〜を提出する、服従する",
+"ipa": "/səbˈmɪt/",
+"example": "Students must submit their reports to the teacher by Friday afternoon.",
+"form": "submit",
+"example_ja": "生徒は金曜の午後までにレポートを先生に提出しなければならない。",
+"level": 2,
+"derived": [
+"submission 名 提出、服従"
+],
+"dj": [
+"〜を受け取る",
+"〜を返却する",
+"〜を修正する"
+],
+"de": [
+"admit",
+"permit",
+"commit"
+]
+},
+{
+"word": "professor",
+"pos": "名",
+"meaning": "教授",
+"ipa": "/prəˈfesər/",
+"example": "The professor gave a fascinating talk about the history of medicine.",
+"form": "professor",
+"example_ja": "その教授は医学の歴史について興味深い話をした。",
+"level": 1,
+"derived": [
+"profession 名 職業"
+],
+"dj": [
+"助手",
+"学長",
+"研究員"
+],
+"de": [
+"processor",
+"producer",
+"progressive"
+]
+},
+{
+"word": "seminar",
+"pos": "名",
+"meaning": "ゼミ、セミナー",
+"ipa": "/ˈsemɪnɑːr/",
+"example": "Twelve students joined the seminar on environmental issues this semester.",
+"form": "seminar",
+"example_ja": "今学期は12人の学生が環境問題のゼミに参加した。",
+"level": 2,
+"derived": [],
+"dj": [
+"試験",
+"卒業式",
+"入学説明会"
+],
+"de": [
+"summary",
+"seminary",
+"similar"
+]
+},
+{
+"word": "conference",
+"pos": "名",
+"meaning": "会議、協議会",
+"ipa": "/ˈkɑːnfərəns/",
+"example": "Scientists from many countries gathered at the conference in Kyoto.",
+"form": "conference",
+"example_ja": "多くの国の科学者が京都での会議に集まった。",
+"level": 2,
+"derived": [
+"confer 動 協議する"
+],
+"dj": [
+"講義",
+"展覧会",
+"祝賀会"
+],
+"de": [
+"confidence",
+"preference",
+"reference"
+]
+},
+{
+"word": "labor",
+"pos": "名",
+"meaning": "労働、労働者",
+"ipa": "/ˈleɪbər/",
+"example": "The cost of labor has risen sharply in many countries in recent years.",
+"form": "labor",
+"example_ja": "近年多くの国で人件費が急激に上昇している。",
+"level": 2,
+"derived": [
+"laborer 名 労働者"
+],
+"dj": [
+"資本",
+"余暇",
+"生産物"
+],
+"de": [
+"laborer",
+"laboratory",
+"liberal"
+]
+},
+{
+"word": "wage",
+"pos": "名",
+"meaning": "賃金、給料",
+"ipa": "/weɪdʒ/",
+"example": "Workers at the factory asked for a higher wage and shorter hours.",
+"form": "wage",
+"example_ja": "工場の労働者たちは賃上げと労働時間の短縮を求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"税金",
+"賞金",
+"年金"
+],
+"de": [
+"wave",
+"stage",
+"wedge"
+]
+},
+{
+"word": "income",
+"pos": "名",
+"meaning": "収入、所得",
+"ipa": "/ˈɪnkʌm/",
+"example": "Many young people have a low income and cannot afford to live alone.",
+"form": "income",
+"example_ja": "多くの若者は収入が低く、一人暮らしをする余裕がない。",
+"level": 1,
+"derived": [],
+"dj": [
+"支出",
+"貯金",
+"借金"
+],
+"de": [
+"outcome",
+"intake",
+"insight"
+]
+},
+{
+"word": "retire",
+"pos": "動",
+"meaning": "退職する、引退する",
+"ipa": "/rɪˈtaɪər/",
+"example": "My grandfather retired from his job at the age of sixty-five.",
+"form": "retired",
+"example_ja": "祖父は65歳で仕事を退職した。",
+"level": 2,
+"derived": [
+"retirement 名 退職"
+],
+"dj": [
+"転職する",
+"就職する",
+"昇進する"
+],
+"de": [
+"retain",
+"require",
+"return"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpenʃən/",
+"example": "Her grandmother lives on a small pension from the government.",
+"form": "pension",
+"example_ja": "彼女の祖母は政府からの少額の年金で暮らしている。",
+"level": 3,
+"derived": [
+"pensioner 名 年金受給者"
+],
+"dj": [
+"保険",
+"貯金",
+"退職金"
+],
+"de": [
+"tension",
+"pressure",
+"mansion"
+]
+},
+{
+"word": "unemployment",
+"pos": "名",
+"meaning": "失業、失業率",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"example": "Unemployment among young people rose sharply during the economic crisis.",
+"form": "Unemployment",
+"example_ja": "経済危機の間に若者の失業が急増した。",
+"level": 2,
+"derived": [
+"unemployed 形 失業した"
+],
+"dj": [
+"転職",
+"引退",
+"雇用契約"
+],
+"de": [
+"employment",
+"enjoyment",
+"engagement"
+]
+},
+{
+"word": "hire",
+"pos": "動",
+"meaning": "〜を雇う",
+"ipa": "/haɪər/",
+"example": "The restaurant plans to hire three new waiters before the summer begins.",
+"form": "hire",
+"example_ja": "そのレストランは夏が始まる前に新しいウェイターを3人雇う予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を解雇する",
+"〜を訓練する",
+"〜を推薦する"
+],
+"de": [
+"hide",
+"hike",
+"fire"
+]
+},
+{
+"word": "dismiss",
+"pos": "動",
+"meaning": "〜を解雇する、〜を退ける",
+"ipa": "/dɪsˈmɪs/",
+"example": "The company dismissed several workers because it was losing money.",
+"form": "dismissed",
+"example_ja": "その会社は赤字のため数人の従業員を解雇した。",
+"level": 3,
+"derived": [
+"dismissal 名 解雇"
+],
+"dj": [
+"〜を採用する",
+"〜を昇進させる",
+"〜を叱る"
+],
+"de": [
+"dismay",
+"distress",
+"disguise"
+]
+},
+{
+"word": "resign",
+"pos": "動",
+"meaning": "辞職する、〜を辞める",
+"ipa": "/rɪˈzaɪn/",
+"example": "The minister decided to resign after the scandal became public.",
+"form": "resign",
+"example_ja": "スキャンダルが公になった後、大臣は辞職を決めた。",
+"level": 3,
+"derived": [
+"resignation 名 辞職"
+],
+"dj": [
+"昇進する",
+"就任する",
+"再選される"
+],
+"de": [
+"design",
+"resist",
+"reside"
+]
+},
+{
+"word": "promotion",
+"pos": "名",
+"meaning": "昇進、促進",
+"ipa": "/prəˈmoʊʃən/",
+"example": "He worked hard for years and finally got a promotion to manager.",
+"form": "promotion",
+"example_ja": "彼は何年も懸命に働き、ついに部長に昇進した。",
+"level": 2,
+"derived": [
+"promote 動 昇進させる"
+],
+"dj": [
+"降格",
+"転勤",
+"退職"
+],
+"de": [
+"emotion",
+"motion",
+"commotion"
+]
+},
+{
+"word": "supervisor",
+"pos": "名",
+"meaning": "監督者、上司",
+"ipa": "/ˈsuːpərvaɪzər/",
+"example": "My supervisor praised me for finishing the project ahead of schedule.",
+"form": "supervisor",
+"example_ja": "上司はプロジェクトを予定より早く終えたことを褒めてくれた。",
+"level": 3,
+"derived": [
+"supervise 動 監督する"
+],
+"dj": [
+"部下",
+"同僚",
+"顧客"
+],
+"de": [
+"advisor",
+"investor",
+"survivor"
+]
+},
+{
+"word": "manager",
+"pos": "名",
+"meaning": "管理者、支配人",
+"ipa": "/ˈmænɪdʒər/",
+"example": "The hotel manager apologized to the guests for the long wait.",
+"form": "manager",
+"example_ja": "ホテルの支配人は長い待ち時間について宿泊客に謝罪した。",
+"level": 1,
+"derived": [
+"management 名 経営"
+],
+"dj": [
+"受付係",
+"所有者",
+"作業員"
+],
+"de": [
+"manner",
+"manual",
+"manufacturer"
+]
+},
+{
+"word": "department",
+"pos": "名",
+"meaning": "部門、学部",
+"ipa": "/dɪˈpɑːrtmənt/",
+"example": "She works in the sales department of a large electronics company.",
+"form": "department",
+"example_ja": "彼女は大手電機会社の営業部で働いている。",
+"level": 1,
+"derived": [],
+"dj": [
+"支店",
+"事務所",
+"工場"
+],
+"de": [
+"apartment",
+"departure",
+"development"
+]
+},
+{
+"word": "staff",
+"pos": "名",
+"meaning": "職員、従業員（全体）",
+"ipa": "/stæf/",
+"example": "The hospital staff worked through the night to help the injured.",
+"form": "staff",
+"example_ja": "病院の職員は負傷者を助けるために夜通し働いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"患者",
+"経営者",
+"来客"
+],
+"de": [
+"stuff",
+"staple",
+"stack"
+]
+},
+{
+"word": "duty",
+"pos": "名",
+"meaning": "義務、任務、関税",
+"ipa": "/ˈduːti/",
+"example": "It is the duty of every citizen to obey the law.",
+"form": "duty",
+"example_ja": "法律を守ることは全市民の義務である。",
+"level": 1,
+"derived": [
+"dutiful 形 忠実な"
+],
+"dj": [
+"権利",
+"自由",
+"特権"
+],
+"de": [
+"dusty",
+"dirty",
+"beauty"
+]
+},
+{
+"word": "task",
+"pos": "名",
+"meaning": "仕事、課題",
+"ipa": "/tæsk/",
+"example": "Cleaning the whole house in one afternoon was a difficult task.",
+"form": "task",
+"example_ja": "1日の午後で家全体を掃除するのは難しい仕事だった。",
+"level": 1,
+"derived": [],
+"dj": [
+"休憩",
+"結果",
+"報酬"
+],
+"de": [
+"tax",
+"mask",
+"test"
+]
+},
+{
+"word": "responsibility",
+"pos": "名",
+"meaning": "責任、責務",
+"ipa": "/rɪˌspɑːnsəˈbɪləti/",
+"example": "Taking care of the class pet is a big responsibility for the children.",
+"form": "responsibility",
+"example_ja": "クラスのペットの世話は子どもたちにとって大きな責任だ。",
+"level": 2,
+"derived": [
+"responsible 形 責任のある"
+],
+"dj": [
+"能力",
+"自由",
+"可能性"
+],
+"de": [
+"possibility",
+"responsiveness",
+"reliability"
+]
+},
+{
+"word": "apply",
+"pos": "動",
+"meaning": "申し込む、応用する、当てはまる",
+"ipa": "/əˈplaɪ/",
+"example": "I am going to apply for a part-time job at the bookstore.",
+"form": "apply",
+"example_ja": "私は書店のアルバイトに応募するつもりだ。",
+"level": 1,
+"derived": [
+"application 名 申込み、応用",
+"applicant 名 志願者"
+],
+"dj": [
+"辞退する",
+"〜を採用する",
+"〜を断る"
+],
+"de": [
+"supply",
+"imply",
+"reply"
+]
+},
+{
+"word": "applicant",
+"pos": "名",
+"meaning": "応募者、志願者",
+"ipa": "/ˈæplɪkənt/",
+"example": "More than two hundred applicants wanted the position at the museum.",
+"form": "applicants",
+"example_ja": "博物館のその職には200人以上の応募者がいた。",
+"level": 3,
+"derived": [
+"apply 動 応募する"
+],
+"dj": [
+"採用者",
+"面接官",
+"推薦者"
+],
+"de": [
+"applicable",
+"appliance",
+"participant"
+]
+},
+{
+"word": "profit",
+"pos": "名",
+"meaning": "利益、もうけ",
+"ipa": "/ˈprɑːfɪt/",
+"example": "The small shop made a profit for the first time this year.",
+"form": "profit",
+"example_ja": "その小さな店は今年初めて利益を出した。",
+"level": 2,
+"derived": [
+"profitable 形 もうかる"
+],
+"dj": [
+"損失",
+"価格",
+"資金"
+],
+"de": [
+"prophet",
+"prompt",
+"profile"
+]
+},
+{
+"word": "enterprise",
+"pos": "名",
+"meaning": "企業、事業",
+"ipa": "/ˈentərpraɪz/",
+"example": "Small enterprises play an important role in the local economy.",
+"form": "enterprises",
+"example_ja": "中小企業は地域経済で重要な役割を果たしている。",
+"level": 3,
+"derived": [
+"entrepreneur 名 起業家"
+],
+"dj": [
+"政府",
+"組合",
+"工場"
+],
+"de": [
+"entertain",
+"enterprising",
+"enlighten"
+]
+},
+{
+"word": "corporation",
+"pos": "名",
+"meaning": "（大）企業、法人",
+"ipa": "/ˌkɔːrpəˈreɪʃən/",
+"example": "The large corporation employs more than ten thousand people worldwide.",
+"form": "corporation",
+"example_ja": "その大企業は世界中で1万人以上を雇用している。",
+"level": 3,
+"derived": [
+"corporate 形 企業の"
+],
+"dj": [
+"協力",
+"自治体",
+"店舗"
+],
+"de": [
+"cooperation",
+"corruption",
+"operation"
+]
+},
+{
+"word": "commerce",
+"pos": "名",
+"meaning": "商業、貿易",
+"ipa": "/ˈkɑːmɜːrs/",
+"example": "The port city grew rich thanks to commerce with foreign countries.",
+"form": "commerce",
+"example_ja": "その港町は外国との貿易のおかげで豊かになった。",
+"level": 3,
+"derived": [
+"commercial 形 商業の"
+],
+"dj": [
+"農業",
+"工業",
+"漁業"
+],
+"de": [
+"commence",
+"comment",
+"commercial"
+]
+},
+{
+"word": "collaborate",
+"pos": "動",
+"meaning": "協力する、共同で働く",
+"ipa": "/kəˈlæbəreɪt/",
+"example": "Students from two schools collaborated on a project about local history.",
+"form": "collaborated",
+"example_ja": "2つの学校の生徒が地元の歴史に関するプロジェクトで協力した。",
+"level": 3,
+"derived": [
+"collaboration 名 協力"
+],
+"dj": [
+"競争する",
+"対立する",
+"独立する"
+],
+"de": [
+"elaborate",
+"corroborate",
+"calculate"
+]
+},
+{
+"word": "accomplish",
+"pos": "動",
+"meaning": "〜を成し遂げる",
+"ipa": "/əˈkɑːmplɪʃ/",
+"example": "With careful planning, we can accomplish this task in just two days.",
+"form": "accomplish",
+"example_ja": "綿密に計画すれば、この仕事をたった2日で成し遂げられる。",
+"level": 2,
+"derived": [
+"accomplishment 名 業績"
+],
+"dj": [
+"〜を諦める",
+"〜を始める",
+"〜を先延ばしにする"
+],
+"de": [
+"accompany",
+"accumulate",
+"establish"
+]
+},
+{
+"word": "achieve",
+"pos": "動",
+"meaning": "〜を達成する、〜を成し遂げる",
+"ipa": "/əˈtʃiːv/",
+"example": "If you work hard, you can achieve almost any goal you set.",
+"form": "achieve",
+"example_ja": "懸命に努力すれば、設定したほとんどどんな目標も達成できる。",
+"level": 1,
+"derived": [
+"achievement 名 達成"
+],
+"dj": [
+"〜を放棄する",
+"〜を提案する",
+"〜を期待する"
+],
+"de": [
+"receive",
+"believe",
+"approach"
+]
+},
+{
+"word": "achievement",
+"pos": "名",
+"meaning": "達成、業績",
+"ipa": "/əˈtʃiːvmənt/",
+"example": "Winning the national prize was the greatest achievement of her career.",
+"form": "achievement",
+"example_ja": "全国賞の受賞は彼女のキャリアで最大の功績だった。",
+"level": 2,
+"derived": [
+"achieve 動 達成する"
+],
+"dj": [
+"失敗",
+"努力",
+"目標"
+],
+"de": [
+"agreement",
+"amazement",
+"announcement"
+]
+},
+{
+"word": "effort",
+"pos": "名",
+"meaning": "努力、骨折り",
+"ipa": "/ˈefərt/",
+"example": "With a lot of effort, he finally passed the difficult entrance exam.",
+"form": "effort",
+"example_ja": "多くの努力の末、彼はついに難しい入試に合格した。",
+"level": 1,
+"derived": [
+"effortless 形 楽々とした"
+],
+"dj": [
+"才能",
+"幸運",
+"結果"
+],
+"de": [
+"effect",
+"afford",
+"comfort"
+]
+},
+{
+"word": "efficient",
+"pos": "形",
+"meaning": "効率的な、有能な",
+"ipa": "/ɪˈfɪʃənt/",
+"example": "An efficient worker can finish the same task in half the time.",
+"form": "efficient",
+"example_ja": "効率的な働き手は同じ仕事を半分の時間で終えられる。",
+"level": 2,
+"derived": [
+"efficiency 名 効率"
+],
+"dj": [
+"無駄の多い",
+"退屈な",
+"高価な"
+],
+"de": [
+"sufficient",
+"deficient",
+"proficient"
+]
+},
+{
+"word": "productive",
+"pos": "形",
+"meaning": "生産的な、多産の",
+"ipa": "/prəˈdʌktɪv/",
+"example": "I find that I am most productive in the early morning.",
+"form": "productive",
+"example_ja": "私は早朝に最も生産性が高いと感じる。",
+"level": 2,
+"derived": [
+"productivity 名 生産性"
+],
+"dj": [
+"破壊的な",
+"消極的な",
+"有害な"
+],
+"de": [
+"protective",
+"competitive",
+"predictive"
+]
+},
+{
+"word": "tackle",
+"pos": "動",
+"meaning": "〜に取り組む",
+"ipa": "/ˈtækl/",
+"example": "We need to tackle this problem before it gets any worse.",
+"form": "tackle",
+"example_ja": "事態がこれ以上悪化する前にこの問題に取り組む必要がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜を無視する",
+"〜を報告する"
+],
+"de": [
+"tickle",
+"tangle",
+"tactic"
+]
+},
+{
+"word": "handle",
+"pos": "動",
+"meaning": "〜を扱う、〜を処理する",
+"ipa": "/ˈhændl/",
+"example": "She can handle several difficult customers at the same time.",
+"form": "handle",
+"example_ja": "彼女は難しい客を同時に何人も対応できる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を壊す",
+"〜を放置する",
+"〜を購入する"
+],
+"de": [
+"hand",
+"handy",
+"candle"
+]
+},
+{
+"word": "manage",
+"pos": "動",
+"meaning": "〜を経営する、なんとか〜する",
+"ipa": "/ˈmænɪdʒ/",
+"example": "He managed to finish the report even though he was very tired.",
+"form": "managed",
+"example_ja": "彼はとても疲れていたが、なんとかレポートを仕上げた。",
+"level": 1,
+"derived": [
+"management 名 経営"
+],
+"dj": [
+"〜を失敗する",
+"〜を断念する",
+"〜を延期する"
+],
+"de": [
+"manufacture",
+"manipulate",
+"damage"
+]
+},
+{
+"word": "operate",
+"pos": "動",
+"meaning": "〜を操作する、手術する、作動する",
+"ipa": "/ˈɑːpəreɪt/",
+"example": "You need a special license to operate this kind of machine.",
+"form": "operate",
+"example_ja": "この種の機械を操作するには特別な免許が必要だ。",
+"level": 2,
+"derived": [
+"operation 名 操作、手術"
+],
+"dj": [
+"〜を修理する",
+"〜を輸入する",
+"〜を停止する"
+],
+"de": [
+"cooperate",
+"separate",
+"generate"
+]
+},
+{
+"word": "delegate",
+"pos": "動",
+"meaning": "〜を委任する、〜を代表として送る",
+"ipa": "/ˈdelɪɡeɪt/",
+"example": "A good leader knows when to delegate work to other members of the team.",
+"form": "delegate",
+"example_ja": "優れたリーダーは仕事をチームの他のメンバーに任せる時を知っている。",
+"level": 3,
+"derived": [
+"delegation 名 代表団"
+],
+"dj": [
+"〜を独占する",
+"〜を監視する",
+"〜を拒む"
+],
+"de": [
+"dedicate",
+"relegate",
+"legislate"
+]
+},
+{
+"word": "assign",
+"pos": "動",
+"meaning": "〜を割り当てる、〜を任命する",
+"ipa": "/əˈsaɪn/",
+"example": "The teacher assigned each group a different chapter to present.",
+"form": "assigned",
+"example_ja": "先生は各グループに発表する章をそれぞれ割り当てた。",
+"level": 2,
+"derived": [
+"assignment 名 課題"
+],
+"dj": [
+"〜を取り上げる",
+"〜を免除する",
+"〜を比較する"
+],
+"de": [
+"assess",
+"design",
+"resign"
+]
+},
+{
+"word": "unemployed",
+"pos": "形",
+"meaning": "失業中の",
+"ipa": "/ˌʌnɪmˈplɔɪd/",
+"example": "Many unemployed people attended the job fair held in the city hall.",
+"form": "unemployed",
+"example_ja": "多くの失業者が市役所で開かれた就職説明会に参加した。",
+"level": 2,
+"derived": [
+"unemployment 名 失業"
+],
+"dj": [
+"退職した",
+"多忙な",
+"臨時の"
+],
+"de": [
+"employed",
+"unemployment",
+"enjoyed"
+]
+},
+{
+"word": "demanding",
+"pos": "形",
+"meaning": "要求の厳しい、骨の折れる",
+"ipa": "/dɪˈmændɪŋ/",
+"example": "Being a nurse is a demanding job that requires both strength and patience.",
+"form": "demanding",
+"example_ja": "看護師は体力と忍耐の両方が求められる大変な仕事だ。",
+"level": 3,
+"derived": [
+"demand 動 要求する"
+],
+"dj": [
+"退屈な",
+"気楽な",
+"報われる"
+],
+"de": [
+"commanding",
+"demonstrating",
+"depending"
+]
+},
+{
+"word": "perseverance",
+"pos": "名",
+"meaning": "忍耐力、粘り強さ",
+"ipa": "/ˌpɜːrsəˈvɪrəns/",
+"example": "Her perseverance helped her finish the marathon despite the heavy rain.",
+"form": "perseverance",
+"example_ja": "粘り強さのおかげで、彼女は大雨にもかかわらずマラソンを完走した。",
+"level": 3,
+"derived": [
+"persevere 動 粘り強く続ける"
+],
+"dj": [
+"才能",
+"幸運",
+"好奇心"
+],
+"de": [
+"perspective",
+"preservation",
+"persistence"
+]
+},
+{
+"word": "persevere",
+"pos": "動",
+"meaning": "粘り強く続ける",
+"ipa": "/ˌpɜːrsəˈvɪr/",
+"example": "Even when the work was hard, he persevered until it was complete.",
+"form": "persevered",
+"example_ja": "仕事が大変なときでも、彼は完成するまで粘り強く続けた。",
+"level": 3,
+"derived": [
+"perseverance 名 忍耐"
+],
+"dj": [
+"諦める",
+"〜を妨げる",
+"怠ける"
+],
+"de": [
+"preserve",
+"persist",
+"severe"
+]
+},
+{
+"word": "ambition",
+"pos": "名",
+"meaning": "野心、大望",
+"ipa": "/æmˈbɪʃən/",
+"example": "His ambition is to become a famous doctor and help people around the world.",
+"form": "ambition",
+"example_ja": "彼の大望は有名な医者になって世界中の人々を助けることだ。",
+"level": 2,
+"derived": [
+"ambitious 形 野心的な"
+],
+"dj": [
+"後悔",
+"義務",
+"偏見"
+],
+"de": [
+"ammunition",
+"addition",
+"ambulance"
+]
+},
+{
+"word": "ambitious",
+"pos": "形",
+"meaning": "野心的な、意欲的な",
+"ipa": "/æmˈbɪʃəs/",
+"example": "The company set an ambitious goal of doubling its sales in three years.",
+"form": "ambitious",
+"example_ja": "その会社は3年で売上を倍にするという意欲的な目標を掲げた。",
+"level": 2,
+"derived": [
+"ambition 名 野心"
+],
+"dj": [
+"控えめな",
+"現実的な",
+"消極的な"
+],
+"de": [
+"ambiguous",
+"anxious",
+"ambulance"
+]
+},
+{
+"word": "aptitude",
+"pos": "名",
+"meaning": "適性、素質",
+"ipa": "/ˈæptɪtuːd/",
+"example": "She showed a strong aptitude for science from an early age.",
+"form": "aptitude",
+"example_ja": "彼女は幼いころから科学に強い適性を示した。",
+"level": 3,
+"derived": [],
+"dj": [
+"態度",
+"欠点",
+"興味"
+],
+"de": [
+"attitude",
+"altitude",
+"amplitude"
+]
+},
+{
+"word": "apprentice",
+"pos": "名",
+"meaning": "見習い、徒弟",
+"ipa": "/əˈprentɪs/",
+"example": "The young apprentice learned how to make furniture from an old master.",
+"form": "apprentice",
+"example_ja": "若い見習いは年老いた親方から家具の作り方を学んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"親方",
+"客",
+"同業者"
+],
+"de": [
+"appreciate",
+"approach",
+"applicant"
+]
+},
+{
+"word": "competitive",
+"pos": "形",
+"meaning": "競争の激しい、競争力のある",
+"ipa": "/kəmˈpetətɪv/",
+"example": "The job market is very competitive for new college graduates.",
+"form": "competitive",
+"example_ja": "新卒の大学生にとって就職市場は競争がとても激しい。",
+"level": 2,
+"derived": [
+"compete 動 競争する"
+],
+"dj": [
+"協力的な",
+"安定した",
+"穏やかな"
+],
+"de": [
+"competent",
+"comparative",
+"cooperative"
+]
+},
+{
+"word": "rival",
+"pos": "名",
+"meaning": "ライバル、競争相手",
+"ipa": "/ˈraɪvl/",
+"example": "The two companies have been rivals for more than thirty years.",
+"form": "rivals",
+"example_ja": "その2社は30年以上ライバル関係にある。",
+"level": 2,
+"derived": [
+"rivalry 名 競争"
+],
+"dj": [
+"仲間",
+"相談相手",
+"後継者"
+],
+"de": [
+"arrival",
+"revival",
+"survival"
+]
+},
+{
+"word": "master",
+"pos": "動",
+"meaning": "〜を習得する、〜を使いこなす",
+"ipa": "/ˈmæstər/",
+"example": "It takes many years to master a foreign language completely.",
+"form": "master",
+"example_ja": "外国語を完全に習得するには何年もかかる。",
+"level": 2,
+"derived": [
+"mastery 名 熟達"
+],
+"dj": [
+"〜を忘れる",
+"〜を教える",
+"〜を翻訳する"
+],
+"de": [
+"muster",
+"matter",
+"measure"
+]
+},
+{
+"word": "accumulate",
+"pos": "動",
+"meaning": "〜を蓄積する、たまる",
+"ipa": "/əˈkjuːmjəleɪt/",
+"example": "Over the years, she accumulated a great deal of experience in teaching.",
+"form": "accumulated",
+"example_ja": "長年にわたり、彼女は教えることについて多くの経験を積んだ。",
+"level": 3,
+"derived": [
+"accumulation 名 蓄積"
+],
+"dj": [
+"〜を消費する",
+"〜を分配する",
+"〜を失う"
+],
+"de": [
+"accomplish",
+"calculate",
+"articulate"
+]
+},
+{
+"word": "acquire",
+"pos": "動",
+"meaning": "〜を習得する、〜を手に入れる",
+"ipa": "/əˈkwaɪər/",
+"example": "Children acquire their first language naturally without formal lessons.",
+"form": "acquire",
+"example_ja": "子どもは正式な授業なしに自然に母語を身につける。",
+"level": 2,
+"derived": [
+"acquisition 名 習得"
+],
+"dj": [
+"〜を手放す",
+"〜を要求する",
+"〜を調査する"
+],
+"de": [
+"require",
+"inquire",
+"admire"
+]
+},
+{
+"word": "curious",
+"pos": "形",
+"meaning": "好奇心の強い、奇妙な",
+"ipa": "/ˈkjʊriəs/",
+"example": "Young children are curious about everything they see around them.",
+"form": "curious",
+"example_ja": "幼い子どもは身の回りで見るあらゆることに好奇心を持つ。",
+"level": 1,
+"derived": [
+"curiosity 名 好奇心"
+],
+"dj": [
+"無関心な",
+"恥ずかしがりの",
+"慎重な"
+],
+"de": [
+"furious",
+"serious",
+"various"
+]
+},
+{
+"word": "curiosity",
+"pos": "名",
+"meaning": "好奇心、珍しいもの",
+"ipa": "/ˌkjʊriˈɑːsəti/",
+"example": "Curiosity about nature led her to become a biologist.",
+"form": "Curiosity",
+"example_ja": "自然への好奇心が彼女を生物学者にした。",
+"level": 2,
+"derived": [
+"curious 形 好奇心の強い"
+],
+"dj": [
+"恐怖",
+"忍耐",
+"不安"
+],
+"de": [
+"curiously",
+"generosity",
+"courtesy"
+]
+},
+{
+"word": "skill",
+"pos": "名",
+"meaning": "技能、技術",
+"ipa": "/skɪl/",
+"example": "Good communication skills are important in almost every kind of job.",
+"form": "skills",
+"example_ja": "ほとんどあらゆる仕事で優れたコミュニケーション能力が重要だ。",
+"level": 1,
+"derived": [
+"skilled 形 熟練した"
+],
+"dj": [
+"知識",
+"資格",
+"経験"
+],
+"de": [
+"skull",
+"still",
+"spill"
+]
+},
+{
+"word": "stationery",
+"pos": "名",
+"meaning": "文房具",
+"ipa": "/ˈsteɪʃəneri/",
+"example": "I bought some pens and notebooks at the stationery shop near the school.",
+"form": "stationery",
+"example_ja": "私は学校の近くの文房具店でペンとノートを買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"家具",
+"食器",
+"雑貨"
+],
+"de": [
+"stationary",
+"station",
+"stationer"
+]
+},
+{
+"word": "bachelor",
+"pos": "名",
+"meaning": "学士、独身男性",
+"ipa": "/ˈbætʃələr/",
+"example": "After earning a bachelor's degree, she decided to work for two years.",
+"form": "bachelor's",
+"example_ja": "学士号を取った後、彼女は2年間働くことにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"修士",
+"博士",
+"卒業生"
+],
+"de": [
+"bacteria",
+"batch",
+"butcher"
+]
+},
+{
+"word": "lecturer",
+"pos": "名",
+"meaning": "講師、講演者",
+"ipa": "/ˈlektʃərər/",
+"example": "The guest lecturer talked about the future of artificial intelligence.",
+"form": "lecturer",
+"example_ja": "ゲスト講師は人工知能の未来について話した。",
+"level": 2,
+"derived": [],
+"dj": [
+"聴衆",
+"司会者",
+"研究生"
+],
+"de": [
+"lecture",
+"lecturing",
+"lectern"
+]
+},
+{
+"word": "refer",
+"pos": "動",
+"meaning": "言及する、参照する",
+"ipa": "/rɪˈfɜːr/",
+"example": "Students may refer to a dictionary while they are writing the essay.",
+"form": "refer",
+"example_ja": "生徒は作文を書く間、辞書を参照してもよい。",
+"level": 2,
+"derived": [
+"reference 名 参照"
+],
+"dj": [
+"〜を省略する",
+"〜を訂正する",
+"〜を引き継ぐ"
+],
+"de": [
+"prefer",
+"defer",
+"infer"
+]
+},
+{
+"word": "assist",
+"pos": "動",
+"meaning": "〜を手伝う、〜を援助する",
+"ipa": "/əˈsɪst/",
+"example": "Volunteers assisted the elderly residents with their daily shopping.",
+"form": "assisted",
+"example_ja": "ボランティアが高齢の住民の日々の買い物を手伝った。",
+"level": 2,
+"derived": [
+"assistance 名 援助",
+"assistant 名 助手"
+],
+"dj": [
+"〜を妨げる",
+"〜を邪魔する",
+"〜を断る"
+],
+"de": [
+"assess",
+"insist",
+"resist"
+]
+},
+{
+"word": "assistant",
+"pos": "名",
+"meaning": "助手、補佐",
+"ipa": "/əˈsɪstənt/",
+"example": "The assistant prepared all the materials for the professor's lecture.",
+"form": "assistant",
+"example_ja": "助手は教授の講義に使う資料をすべて準備した。",
+"level": 2,
+"derived": [
+"assist 動 手伝う"
+],
+"dj": [
+"上司",
+"取引先",
+"研究者"
+],
+"de": [
+"assistance",
+"resistant",
+"distant"
+]
+},
+{
+"word": "consult",
+"pos": "動",
+"meaning": "〜に相談する、〜を参照する",
+"ipa": "/kənˈsʌlt/",
+"example": "You should consult a teacher if you have trouble choosing a university.",
+"form": "consult",
+"example_ja": "大学選びで困ったら先生に相談するべきだ。",
+"level": 2,
+"derived": [
+"consultant 名 顧問"
+],
+"dj": [
+"〜を無視する",
+"〜を批判する",
+"〜に命令する"
+],
+"de": [
+"insult",
+"result",
+"consume"
+]
+},
+{
+"word": "employ",
+"pos": "動",
+"meaning": "〜を雇う、〜を用いる",
+"ipa": "/ɪmˈplɔɪ/",
+"example": "The factory employs about five hundred people from the local area.",
+"form": "employs",
+"example_ja": "その工場は地元から約500人を雇っている。",
+"level": 2,
+"derived": [
+"employment 名 雇用"
+],
+"dj": [
+"〜を解雇する",
+"〜を訓練する",
+"〜を派遣する"
+],
+"de": [
+"enjoy",
+"deploy",
+"imply"
+]
+},
+{
+"word": "employment",
+"pos": "名",
+"meaning": "雇用、就職",
+"ipa": "/ɪmˈplɔɪmənt/",
+"example": "The new factory will provide employment for many people in the town.",
+"form": "employment",
+"example_ja": "その新工場は町の多くの人々に雇用を生み出すだろう。",
+"level": 2,
+"derived": [
+"employ 動 雇う"
+],
+"dj": [
+"失業",
+"退職",
+"給料"
+],
+"de": [
+"enjoyment",
+"employee",
+"equipment"
+]
+},
+{
+"word": "punctual",
+"pos": "形",
+"meaning": "時間を守る",
+"ipa": "/ˈpʌŋktʃuəl/",
+"example": "Japanese trains are famous for being extremely punctual.",
+"form": "punctual",
+"example_ja": "日本の電車は非常に時間に正確なことで有名だ。",
+"level": 3,
+"derived": [
+"punctuality 名 時間厳守"
+],
+"dj": [
+"遅刻しがちな",
+"丁寧な",
+"忙しい"
+],
+"de": [
+"punctuate",
+"practical",
+"actual"
+]
+},
+{
+"word": "absence",
+"pos": "名",
+"meaning": "欠席、不在",
+"ipa": "/ˈæbsəns/",
+"example": "His long absence from school worried his classmates and teachers.",
+"form": "absence",
+"example_ja": "彼が長く学校を休んでいることを同級生と先生は心配した。",
+"level": 2,
+"derived": [
+"absent 形 欠席の"
+],
+"dj": [
+"出席",
+"到着",
+"参加"
+],
+"de": [
+"absorb",
+"essence",
+"presence"
+]
+}
+]

@@ -1,0 +1,2422 @@
+[
+{
+"word": "muscle",
+"pos": "名",
+"meaning": "筋肉、筋力",
+"ipa": "/ˈmʌsəl/",
+"example": "Regular exercise helps build muscle and keeps your body strong.",
+"form": "muscle",
+"example_ja": "定期的な運動は筋肉をつけ、体を丈夫に保つのに役立つ。",
+"level": 1,
+"derived": [
+"muscular 形 筋肉の"
+],
+"dj": [
+"骨格、骨組み",
+"皮膚、肌",
+"神経、緊張"
+],
+"de": [
+"mussel",
+"mustle",
+"tissue"
+]
+},
+{
+"word": "bone",
+"pos": "名",
+"meaning": "骨",
+"ipa": "/boʊn/",
+"example": "She fell off her bike and broke a bone in her arm.",
+"form": "bone",
+"example_ja": "彼女は自転車から落ちて腕の骨を折った。",
+"level": 1,
+"derived": [
+"bony 形 骨ばった"
+],
+"dj": [
+"筋肉、筋",
+"関節、継ぎ目",
+"血管、静脈"
+],
+"de": [
+"born",
+"bond",
+"boon"
+]
+},
+{
+"word": "skin",
+"pos": "名",
+"meaning": "皮膚、肌",
+"ipa": "/skɪn/",
+"example": "Wearing a hat protects your skin from the strong sun.",
+"form": "skin",
+"example_ja": "帽子をかぶると強い日差しから肌が守られる。",
+"level": 1,
+"derived": [
+"skinny 形 やせこけた"
+],
+"dj": [
+"髪の毛",
+"爪",
+"骨格"
+],
+"de": [
+"skim",
+"skip",
+"spin"
+]
+},
+{
+"word": "lung",
+"pos": "名",
+"meaning": "肺",
+"ipa": "/lʌŋ/",
+"example": "Smoking for many years can badly damage your lungs.",
+"form": "lungs",
+"example_ja": "長年の喫煙は肺をひどく傷める可能性がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"心臓",
+"胃",
+"肝臓"
+],
+"de": [
+"long",
+"lunge",
+"lump"
+]
+},
+{
+"word": "stomach",
+"pos": "名",
+"meaning": "胃、腹",
+"ipa": "/ˈstʌmək/",
+"example": "I had a pain in my stomach after eating too much cake.",
+"form": "stomach",
+"example_ja": "ケーキを食べすぎて、胃が痛くなった。",
+"level": 1,
+"derived": [
+"stomachache 名 腹痛"
+],
+"dj": [
+"背中",
+"喉",
+"腸"
+],
+"de": [
+"stomp",
+"stamp",
+"stitch"
+]
+},
+{
+"word": "shoulder",
+"pos": "名",
+"meaning": "肩",
+"ipa": "/ˈʃoʊldər/",
+"example": "He carried a heavy bag on his left shoulder.",
+"form": "shoulder",
+"example_ja": "彼は左肩に重いかばんをかついでいた。",
+"level": 1,
+"derived": [],
+"dj": [
+"肘",
+"膝",
+"腰"
+],
+"de": [
+"soldier",
+"boulder",
+"smolder"
+]
+},
+{
+"word": "elbow",
+"pos": "名",
+"meaning": "肘",
+"ipa": "/ˈɛlboʊ/",
+"example": "The tennis player hurt her elbow during the match.",
+"form": "elbow",
+"example_ja": "そのテニス選手は試合中に肘を痛めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"手首",
+"膝",
+"肩"
+],
+"de": [
+"below",
+"bellow",
+"ebony"
+]
+},
+{
+"word": "knee",
+"pos": "名",
+"meaning": "膝",
+"ipa": "/niː/",
+"example": "The boy fell down and scraped his knee on the road.",
+"form": "knee",
+"example_ja": "少年は転んで、道路で膝をすりむいた。",
+"level": 1,
+"derived": [
+"kneel 動 ひざまずく"
+],
+"dj": [
+"足首",
+"肘",
+"太もも"
+],
+"de": [
+"need",
+"kneel",
+"knew"
+]
+},
+{
+"word": "ankle",
+"pos": "名",
+"meaning": "足首",
+"ipa": "/ˈæŋkəl/",
+"example": "She twisted her ankle while running down the stairs.",
+"form": "ankle",
+"example_ja": "彼女は階段を駆け下りているときに足首をひねった。",
+"level": 2,
+"derived": [],
+"dj": [
+"手首",
+"かかと",
+"つま先"
+],
+"de": [
+"uncle",
+"angle",
+"anchor"
+]
+},
+{
+"word": "wrist",
+"pos": "名",
+"meaning": "手首",
+"ipa": "/rɪst/",
+"example": "He wears a watch on his left wrist every day.",
+"form": "wrist",
+"example_ja": "彼は毎日左手首に腕時計をつけている。",
+"level": 2,
+"derived": [],
+"dj": [
+"足首",
+"指",
+"手のひら"
+],
+"de": [
+"wrest",
+"write",
+"list"
+]
+},
+{
+"word": "thumb",
+"pos": "名",
+"meaning": "親指",
+"ipa": "/θʌm/",
+"example": "The baby sucked her thumb and fell asleep quickly.",
+"form": "thumb",
+"example_ja": "赤ちゃんは親指をしゃぶって、すぐに眠った。",
+"level": 2,
+"derived": [],
+"dj": [
+"人差し指",
+"小指",
+"爪"
+],
+"de": [
+"thump",
+"dumb",
+"thumbtack"
+]
+},
+{
+"word": "throat",
+"pos": "名",
+"meaning": "喉",
+"ipa": "/θroʊt/",
+"example": "I have a sore throat, so I cannot sing today.",
+"form": "throat",
+"example_ja": "喉が痛いので、今日は歌えない。",
+"level": 2,
+"derived": [],
+"dj": [
+"胸",
+"首筋",
+"鼻"
+],
+"de": [
+"throne",
+"through",
+"threat"
+]
+},
+{
+"word": "chest",
+"pos": "名",
+"meaning": "胸、胸部",
+"ipa": "/tʃɛst/",
+"example": "The doctor listened to his chest with a stethoscope.",
+"form": "chest",
+"example_ja": "医師は聴診器で彼の胸の音を聞いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"背中",
+"腹部",
+"肩"
+],
+"de": [
+"chess",
+"chase",
+"check"
+]
+},
+{
+"word": "spine",
+"pos": "名",
+"meaning": "背骨",
+"ipa": "/spaɪn/",
+"example": "Sitting with a bent back can hurt your spine over time.",
+"form": "spine",
+"example_ja": "背中を丸めて座ると、長い間に背骨を痛めることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"肋骨",
+"頭蓋骨",
+"骨盤"
+],
+"de": [
+"spin",
+"spice",
+"shine"
+]
+},
+{
+"word": "skull",
+"pos": "名",
+"meaning": "頭蓋骨",
+"ipa": "/skʌl/",
+"example": "A helmet protects your skull if you fall from a bike.",
+"form": "skull",
+"example_ja": "自転車から落ちたとき、ヘルメットが頭蓋骨を守ってくれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"背骨",
+"あご",
+"肋骨"
+],
+"de": [
+"skill",
+"scull",
+"scold"
+]
+},
+{
+"word": "joint",
+"pos": "名",
+"meaning": "関節、継ぎ目",
+"ipa": "/dʒɔɪnt/",
+"example": "Many older people feel pain in their joints in cold weather.",
+"form": "joints",
+"example_ja": "多くの高齢者は寒い日に関節の痛みを感じる。",
+"level": 3,
+"derived": [],
+"dj": [
+"筋肉",
+"腱",
+"皮膚"
+],
+"de": [
+"jaunt",
+"joist",
+"anoint"
+]
+},
+{
+"word": "nerve",
+"pos": "名",
+"meaning": "神経、度胸",
+"ipa": "/nɜːrv/",
+"example": "The nerve in his tooth hurt so much that he went to the dentist.",
+"form": "nerve",
+"example_ja": "歯の神経がひどく痛んだので、彼は歯医者に行った。",
+"level": 3,
+"derived": [
+"nervous 形 緊張した"
+],
+"dj": [
+"血管",
+"筋肉",
+"脳"
+],
+"de": [
+"nurse",
+"serve",
+"never"
+]
+},
+{
+"word": "vein",
+"pos": "名",
+"meaning": "静脈、血管",
+"ipa": "/veɪn/",
+"example": "The nurse found a vein in my arm and drew some blood.",
+"form": "vein",
+"example_ja": "看護師は私の腕の静脈を見つけ、血液を採った。",
+"level": 3,
+"derived": [],
+"dj": [
+"神経",
+"腱",
+"骨髄"
+],
+"de": [
+"vain",
+"vane",
+"rein"
+]
+},
+{
+"word": "organ",
+"pos": "名",
+"meaning": "臓器、器官",
+"ipa": "/ˈɔːrɡən/",
+"example": "The heart is one of the most important organs in the human body.",
+"form": "organs",
+"example_ja": "心臓は人体で最も重要な臓器の一つだ。",
+"level": 2,
+"derived": [
+"organic 形 有機の"
+],
+"dj": [
+"楽器、鍵盤",
+"機関、組織",
+"手足"
+],
+"de": [
+"origin",
+"orgasm",
+"argon"
+]
+},
+{
+"word": "tissue",
+"pos": "名",
+"meaning": "（細胞の）組織、ティッシュ",
+"ipa": "/ˈtɪʃuː/",
+"example": "Scientists are growing new tissue to repair damaged hearts.",
+"form": "tissue",
+"example_ja": "科学者たちは傷ついた心臓を修復するため、新しい組織を育てている。",
+"level": 3,
+"derived": [],
+"dj": [
+"血液、体液",
+"細胞核",
+"皮膚、表皮"
+],
+"de": [
+"issue",
+"vessel",
+"tuition"
+]
+},
+{
+"word": "pulse",
+"pos": "名",
+"meaning": "脈拍、鼓動",
+"ipa": "/pʌls/",
+"example": "The nurse checked the patient's pulse every hour.",
+"form": "pulse",
+"example_ja": "看護師は1時間ごとに患者の脈拍を確認した。",
+"level": 3,
+"derived": [],
+"dj": [
+"体温",
+"血圧",
+"呼吸"
+],
+"de": [
+"purse",
+"pause",
+"polls"
+]
+},
+{
+"word": "posture",
+"pos": "名",
+"meaning": "姿勢、態度",
+"ipa": "/ˈpɑːstʃər/",
+"example": "Good posture can prevent back pain when you study for hours.",
+"form": "posture",
+"example_ja": "良い姿勢は、何時間も勉強するときの背中の痛みを防いでくれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"体格、体型",
+"歩き方",
+"身長"
+],
+"de": [
+"pasture",
+"gesture",
+"posted"
+]
+},
+{
+"word": "limb",
+"pos": "名",
+"meaning": "手足、四肢",
+"ipa": "/lɪm/",
+"example": "After the accident, he could not move one of his limbs.",
+"form": "limbs",
+"example_ja": "事故の後、彼は手足の一つを動かせなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"胴体",
+"関節",
+"指"
+],
+"de": [
+"limp",
+"lamb",
+"climb"
+]
+},
+{
+"word": "palm",
+"pos": "名",
+"meaning": "手のひら",
+"ipa": "/pɑːm/",
+"example": "She held the small bird gently in the palm of her hand.",
+"form": "palm",
+"example_ja": "彼女は小さな鳥を手のひらにそっと乗せた。",
+"level": 2,
+"derived": [],
+"dj": [
+"手の甲",
+"指先",
+"手首"
+],
+"de": [
+"calm",
+"psalm",
+"pam"
+]
+},
+{
+"word": "wound",
+"pos": "名",
+"meaning": "傷、けが",
+"ipa": "/wuːnd/",
+"example": "The nurse cleaned the wound and covered it with a bandage.",
+"form": "wound",
+"example_ja": "看護師は傷を洗い、包帯で覆った。",
+"level": 2,
+"derived": [
+"wounded 形 負傷した"
+],
+"dj": [
+"腫れ",
+"痛み",
+"病気"
+],
+"de": [
+"wand",
+"round",
+"would"
+]
+},
+{
+"word": "bruise",
+"pos": "名",
+"meaning": "あざ、打撲傷",
+"ipa": "/bruːz/",
+"example": "I got a large bruise on my leg when I hit the desk.",
+"form": "bruise",
+"example_ja": "机にぶつけて、足に大きなあざができた。",
+"level": 3,
+"derived": [],
+"dj": [
+"切り傷",
+"やけど",
+"発疹"
+],
+"de": [
+"bruit",
+"cruise",
+"brewed"
+]
+},
+{
+"word": "fever",
+"pos": "名",
+"meaning": "熱、発熱",
+"ipa": "/ˈfiːvər/",
+"example": "He stayed home from school because he had a high fever.",
+"form": "fever",
+"example_ja": "彼は高熱があったので学校を休んだ。",
+"level": 1,
+"derived": [
+"feverish 形 熱っぽい"
+],
+"dj": [
+"寒気",
+"咳",
+"頭痛"
+],
+"de": [
+"fervor",
+"favor",
+"fiber"
+]
+},
+{
+"word": "cough",
+"pos": "動",
+"meaning": "咳をする",
+"ipa": "/kɔːf/",
+"example": "If you cough a lot, you should see a doctor.",
+"form": "cough",
+"example_ja": "咳がたくさん出るなら、医者に診てもらうべきだ。",
+"level": 1,
+"derived": [
+"cough 名 咳"
+],
+"dj": [
+"くしゃみをする",
+"あくびをする",
+"吐く"
+],
+"de": [
+"cuff",
+"tough",
+"couch"
+]
+},
+{
+"word": "sneeze",
+"pos": "動",
+"meaning": "くしゃみをする",
+"ipa": "/sniːz/",
+"example": "Pollen in spring makes many people sneeze all day.",
+"form": "sneeze",
+"example_ja": "春の花粉のせいで、多くの人が一日中くしゃみをする。",
+"level": 2,
+"derived": [],
+"dj": [
+"咳をする",
+"いびきをかく",
+"息を吸う"
+],
+"de": [
+"squeeze",
+"freeze",
+"sneak"
+]
+},
+{
+"word": "nausea",
+"pos": "名",
+"meaning": "吐き気",
+"ipa": "/ˈnɔːziə/",
+"example": "The rough sea made several passengers feel nausea.",
+"form": "nausea",
+"example_ja": "荒れた海のせいで、何人かの乗客が吐き気を感じた。",
+"level": 3,
+"derived": [
+"nauseous 形 吐き気がする"
+],
+"dj": [
+"めまい",
+"頭痛",
+"寒気"
+],
+"de": [
+"nuance",
+"nursery",
+"noise"
+]
+},
+{
+"word": "dizzy",
+"pos": "形",
+"meaning": "めまいがする",
+"ipa": "/ˈdɪzi/",
+"example": "I stood up too quickly and suddenly felt dizzy.",
+"form": "dizzy",
+"example_ja": "急に立ち上がったので、突然めまいがした。",
+"level": 2,
+"derived": [
+"dizziness 名 めまい"
+],
+"dj": [
+"眠い",
+"だるい",
+"吐き気がする"
+],
+"de": [
+"busy",
+"dusty",
+"lazy"
+]
+},
+{
+"word": "sore",
+"pos": "形",
+"meaning": "（炎症などで）痛い、ひりひりする",
+"ipa": "/sɔːr/",
+"example": "My legs were sore after the long hike yesterday.",
+"form": "sore",
+"example_ja": "昨日の長いハイキングのあと、足が痛かった。",
+"level": 2,
+"derived": [],
+"dj": [
+"かゆい",
+"冷たい",
+"弱い"
+],
+"de": [
+"sure",
+"soar",
+"sour"
+]
+},
+{
+"word": "swollen",
+"pos": "形",
+"meaning": "腫れた",
+"ipa": "/ˈswoʊlən/",
+"example": "His ankle was so swollen that he could not wear his shoe.",
+"form": "swollen",
+"example_ja": "彼の足首はひどく腫れていて、靴をはけなかった。",
+"level": 3,
+"derived": [
+"swell 動 腫れる"
+],
+"dj": [
+"折れた",
+"赤くなった",
+"乾いた"
+],
+"de": [
+"stolen",
+"sullen",
+"swallow"
+]
+},
+{
+"word": "bleed",
+"pos": "動",
+"meaning": "出血する",
+"ipa": "/bliːd/",
+"example": "His nose began to bleed after he was hit by the ball.",
+"form": "bleed",
+"example_ja": "ボールが当たって、彼は鼻血が出始めた。",
+"level": 2,
+"derived": [
+"blood 名 血"
+],
+"dj": [
+"（傷が）治る",
+"気を失う",
+"汗をかく"
+],
+"de": [
+"blend",
+"breed",
+"bless"
+]
+},
+{
+"word": "heal",
+"pos": "動",
+"meaning": "治る、〜を治す",
+"ipa": "/hiːl/",
+"example": "It took about three months for the broken leg to heal.",
+"form": "heal",
+"example_ja": "折れた足が治るまでに約3ヶ月かかった。",
+"level": 2,
+"derived": [
+"healing 名 治癒"
+],
+"dj": [
+"悪化する",
+"出血する",
+"腫れる"
+],
+"de": [
+"heel",
+"hell",
+"heat"
+]
+},
+{
+"word": "faint",
+"pos": "動",
+"meaning": "気を失う、失神する",
+"ipa": "/feɪnt/",
+"example": "Several students felt hot and fainted during the ceremony.",
+"form": "fainted",
+"example_ja": "式典の間、何人かの生徒が暑さで気を失った。",
+"level": 3,
+"derived": [
+"faint 形 かすかな"
+],
+"dj": [
+"吐く",
+"眠る",
+"震える"
+],
+"de": [
+"feint",
+"paint",
+"fiend"
+]
+},
+{
+"word": "scar",
+"pos": "名",
+"meaning": "傷跡",
+"ipa": "/skɑːr/",
+"example": "He still has a scar on his face from the accident.",
+"form": "scar",
+"example_ja": "彼は事故による傷跡がまだ顔に残っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"ほくろ",
+"しわ",
+"あざ"
+],
+"de": [
+"scare",
+"scan",
+"star"
+]
+},
+{
+"word": "rash",
+"pos": "名",
+"meaning": "発疹、かぶれ",
+"ipa": "/ræʃ/",
+"example": "A red rash appeared on her arms after she ate shrimp.",
+"form": "rash",
+"example_ja": "エビを食べたあと、彼女の腕に赤い発疹が出た。",
+"level": 3,
+"derived": [
+"rash 形 軽率な"
+],
+"dj": [
+"やけど",
+"腫瘍",
+"打撲"
+],
+"de": [
+"rush",
+"ash",
+"rack"
+]
+},
+{
+"word": "cancer",
+"pos": "名",
+"meaning": "癌",
+"ipa": "/ˈkænsər/",
+"example": "Early tests can help doctors find cancer before it spreads.",
+"form": "cancer",
+"example_ja": "早期の検査は、医師が癌が広がる前に見つける助けになる。",
+"level": 2,
+"derived": [],
+"dj": [
+"糖尿病",
+"肺炎",
+"風邪"
+],
+"de": [
+"cancel",
+"candor",
+"canker"
+]
+},
+{
+"word": "diabetes",
+"pos": "名",
+"meaning": "糖尿病",
+"ipa": "/ˌdaɪəˈbiːtiːz/",
+"example": "People with diabetes must watch how much sugar they eat.",
+"form": "diabetes",
+"example_ja": "糖尿病の人は摂取する糖分の量に気をつけなければならない。",
+"level": 3,
+"derived": [
+"diabetic 形 糖尿病の"
+],
+"dj": [
+"高血圧",
+"貧血",
+"喘息"
+],
+"de": [
+"diagnosis",
+"diameter",
+"dialect"
+]
+},
+{
+"word": "disease",
+"pos": "名",
+"meaning": "病気、疾患",
+"ipa": "/dɪˈziːz/",
+"example": "Washing your hands often can prevent many kinds of disease.",
+"form": "disease",
+"example_ja": "頻繁に手を洗うことで、多くの種類の病気を防ぐことができる。",
+"level": 1,
+"derived": [],
+"dj": [
+"けが",
+"治療",
+"症状"
+],
+"de": [
+"decrease",
+"disguise",
+"decease"
+]
+},
+{
+"word": "illness",
+"pos": "名",
+"meaning": "病気、病気の状態",
+"ipa": "/ˈɪlnəs/",
+"example": "He missed a month of school because of a serious illness.",
+"form": "illness",
+"example_ja": "彼は重い病気のために1ヶ月学校を休んだ。",
+"level": 2,
+"derived": [
+"ill 形 病気の"
+],
+"dj": [
+"健康",
+"事故",
+"老い"
+],
+"de": [
+"illusion",
+"witness",
+"fairness"
+]
+},
+{
+"word": "patient",
+"pos": "名",
+"meaning": "患者",
+"ipa": "/ˈpeɪʃənt/",
+"example": "The doctor spent an hour talking with each patient.",
+"form": "patient",
+"example_ja": "医師は一人ひとりの患者と1時間話をした。",
+"level": 1,
+"derived": [
+"patient 形 我慢強い"
+],
+"dj": [
+"看護師",
+"見舞客",
+"医学生"
+],
+"de": [
+"patent",
+"patriot",
+"partner"
+]
+},
+{
+"word": "nurse",
+"pos": "名",
+"meaning": "看護師",
+"ipa": "/nɜːrs/",
+"example": "The nurse checked the child's temperature and smiled.",
+"form": "nurse",
+"example_ja": "看護師は子どもの体温を測り、にっこり笑った。",
+"level": 1,
+"derived": [
+"nursing 名 看護"
+],
+"dj": [
+"薬剤師",
+"外科医",
+"歯科医"
+],
+"de": [
+"nerve",
+"purse",
+"curse"
+]
+},
+{
+"word": "physician",
+"pos": "名",
+"meaning": "（内科）医、医師",
+"ipa": "/fɪˈzɪʃən/",
+"example": "My family physician told me to rest for a few days.",
+"form": "physician",
+"example_ja": "かかりつけの医師は私に数日休むように言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"物理学者",
+"看護師",
+"薬剤師"
+],
+"de": [
+"physicist",
+"politician",
+"musician"
+]
+},
+{
+"word": "ambulance",
+"pos": "名",
+"meaning": "救急車",
+"ipa": "/ˈæmbjələns/",
+"example": "Someone called an ambulance as soon as the man collapsed.",
+"form": "ambulance",
+"example_ja": "男性が倒れるとすぐに、誰かが救急車を呼んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"消防車",
+"担架",
+"霊柩車"
+],
+"de": [
+"ambition",
+"ambassador",
+"abundance"
+]
+},
+{
+"word": "medicine",
+"pos": "名",
+"meaning": "薬、医学",
+"ipa": "/ˈmɛdɪsən/",
+"example": "Take this medicine three times a day after meals.",
+"form": "medicine",
+"example_ja": "この薬を1日3回、食後に飲んでください。",
+"level": 1,
+"derived": [
+"medical 形 医学の"
+],
+"dj": [
+"食事、食べ物",
+"注射",
+"栄養"
+],
+"de": [
+"medium",
+"meditate",
+"medal"
+]
+},
+{
+"word": "pill",
+"pos": "名",
+"meaning": "錠剤",
+"ipa": "/pɪl/",
+"example": "The doctor told her to take one pill every morning.",
+"form": "pill",
+"example_ja": "医師は彼女に毎朝1錠飲むように言った。",
+"level": 2,
+"derived": [],
+"dj": [
+"粉薬",
+"軟膏",
+"包帯"
+],
+"de": [
+"pile",
+"pail",
+"pull"
+]
+},
+{
+"word": "injection",
+"pos": "名",
+"meaning": "注射",
+"ipa": "/ɪnˈdʒɛkʃən/",
+"example": "Many children are afraid of getting an injection at the clinic.",
+"form": "injection",
+"example_ja": "多くの子どもは診療所で注射を受けるのを怖がる。",
+"level": 3,
+"derived": [
+"inject 動 〜を注射する"
+],
+"dj": [
+"手術",
+"検査",
+"点滴"
+],
+"de": [
+"inspection",
+"infection",
+"rejection"
+]
+},
+{
+"word": "cramp",
+"pos": "名",
+"meaning": "けいれん、こむら返り",
+"ipa": "/kræmp/",
+"example": "He got a cramp in his leg while swimming in the pool.",
+"form": "cramp",
+"example_ja": "彼はプールで泳いでいるときに足がつった。",
+"level": 3,
+"derived": [],
+"dj": [
+"骨折",
+"捻挫",
+"肉離れ"
+],
+"de": [
+"crimp",
+"clamp",
+"cram"
+]
+},
+{
+"word": "sprain",
+"pos": "動",
+"meaning": "〜を捻挫する",
+"ipa": "/spreɪn/",
+"example": "She sprained her wrist when she fell during the game.",
+"form": "sprained",
+"example_ja": "彼女は試合中に転んで手首を捻挫した。",
+"level": 3,
+"derived": [
+"sprain 名 捻挫"
+],
+"dj": [
+"〜を骨折する",
+"〜を切る",
+"〜を火傷する"
+],
+"de": [
+"strain",
+"spray",
+"drain"
+]
+},
+{
+"word": "fracture",
+"pos": "名",
+"meaning": "骨折、ひび",
+"ipa": "/ˈfræktʃər/",
+"example": "The X-ray showed a small fracture in his arm.",
+"form": "fracture",
+"example_ja": "X線検査で、彼の腕に小さな骨折が見つかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"脱臼",
+"捻挫",
+"打撲"
+],
+"de": [
+"fraction",
+"feature",
+"structure"
+]
+},
+{
+"word": "disability",
+"pos": "名",
+"meaning": "（身体・精神の）障害",
+"ipa": "/ˌdɪsəˈbɪləti/",
+"example": "The new station has elevators for people with a disability.",
+"form": "disability",
+"example_ja": "新しい駅には、障害のある人のためのエレベーターがある。",
+"level": 3,
+"derived": [
+"disabled 形 障害のある"
+],
+"dj": [
+"能力、才能",
+"不利益",
+"事故"
+],
+"de": [
+"inability",
+"stability",
+"visibility"
+]
+},
+{
+"word": "calorie",
+"pos": "名",
+"meaning": "カロリー、熱量",
+"ipa": "/ˈkæləri/",
+"example": "This cake has too many calories for a light snack.",
+"form": "calories",
+"example_ja": "このケーキは軽いおやつにはカロリーが高すぎる。",
+"level": 2,
+"derived": [],
+"dj": [
+"脂肪",
+"糖分",
+"塩分"
+],
+"de": [
+"gallery",
+"calendar",
+"caliber"
+]
+},
+{
+"word": "protein",
+"pos": "名",
+"meaning": "たんぱく質",
+"ipa": "/ˈproʊtiːn/",
+"example": "Eggs, fish and beans are all good sources of protein.",
+"form": "protein",
+"example_ja": "卵、魚、豆はどれも良いたんぱく質の供給源だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"炭水化物",
+"脂肪",
+"繊維"
+],
+"de": [
+"protest",
+"protect",
+"proton"
+]
+},
+{
+"word": "stress",
+"pos": "名",
+"meaning": "ストレス、重圧",
+"ipa": "/strɛs/",
+"example": "Too much stress can cause headaches and trouble sleeping.",
+"form": "stress",
+"example_ja": "ストレスが多すぎると、頭痛や睡眠障害を引き起こすことがある。",
+"level": 1,
+"derived": [
+"stressful 形 ストレスの多い"
+],
+"dj": [
+"退屈",
+"疲労",
+"不安"
+],
+"de": [
+"stretch",
+"street",
+"strict"
+]
+},
+{
+"word": "sweat",
+"pos": "動",
+"meaning": "汗をかく",
+"ipa": "/swɛt/",
+"example": "The players began to sweat heavily in the summer heat.",
+"form": "sweat",
+"example_ja": "選手たちは夏の暑さの中で大量に汗をかき始めた。",
+"level": 2,
+"derived": [
+"sweat 名 汗"
+],
+"dj": [
+"震える",
+"唾を吐く",
+"涙を流す"
+],
+"de": [
+"sweep",
+"sweet",
+"swear"
+]
+},
+{
+"word": "thirsty",
+"pos": "形",
+"meaning": "喉が渇いた",
+"ipa": "/ˈθɜːrsti/",
+"example": "I felt thirsty after running for an hour under the sun.",
+"form": "thirsty",
+"example_ja": "太陽の下で1時間走ったあと、喉が渇いた。",
+"level": 1,
+"derived": [
+"thirst 名 喉の渇き"
+],
+"dj": [
+"空腹の",
+"眠い",
+"疲れた"
+],
+"de": [
+"thirty",
+"dusty",
+"hungry"
+]
+},
+{
+"word": "starve",
+"pos": "動",
+"meaning": "飢える、餓死する",
+"ipa": "/stɑːrv/",
+"example": "Thousands of people could starve if the food does not arrive.",
+"form": "starve",
+"example_ja": "食料が届かなければ、何千人もの人が飢える可能性がある。",
+"level": 3,
+"derived": [
+"starvation 名 飢餓"
+],
+"dj": [
+"〜を絶食する",
+"〜を太らせる",
+"〜を貯える"
+],
+"de": [
+"starch",
+"stare",
+"carve"
+]
+},
+{
+"word": "vomit",
+"pos": "動",
+"meaning": "吐く、嘔吐する",
+"ipa": "/ˈvɑːmɪt/",
+"example": "The baby had a fever and began to vomit during the night.",
+"form": "vomit",
+"example_ja": "赤ちゃんは熱があり、夜中に吐き始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"咳き込む",
+"よだれを垂らす",
+"むせる"
+],
+"de": [
+"visit",
+"vowel",
+"volume"
+]
+},
+{
+"word": "bandage",
+"pos": "名",
+"meaning": "包帯",
+"ipa": "/ˈbændɪdʒ/",
+"example": "The nurse wrapped a bandage around his injured hand.",
+"form": "bandage",
+"example_ja": "看護師はけがをした彼の手に包帯を巻いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"絆創膏",
+"ギプス",
+"松葉杖"
+],
+"de": [
+"baggage",
+"bondage",
+"bandit"
+]
+},
+{
+"word": "paralyze",
+"pos": "動",
+"meaning": "〜を麻痺させる",
+"ipa": "/ˈpærəlaɪz/",
+"example": "The accident paralyzed him from the waist down.",
+"form": "paralyzed",
+"example_ja": "その事故で、彼は腰から下が麻痺した。",
+"level": 3,
+"derived": [
+"paralysis 名 麻痺"
+],
+"dj": [
+"〜を切断する",
+"〜を傷つける",
+"〜を回復させる"
+],
+"de": [
+"analyze",
+"penalize",
+"paraphrase"
+]
+},
+{
+"word": "athlete",
+"pos": "名",
+"meaning": "運動選手",
+"ipa": "/ˈæθliːt/",
+"example": "The young athlete trains for four hours every day.",
+"form": "athlete",
+"example_ja": "その若い運動選手は毎日4時間練習している。",
+"level": 1,
+"derived": [
+"athletic 形 運動の"
+],
+"dj": [
+"審判",
+"観客",
+"監督"
+],
+"de": [
+"athletics",
+"attitude",
+"artist"
+]
+},
+{
+"word": "stadium",
+"pos": "名",
+"meaning": "競技場、スタジアム",
+"ipa": "/ˈsteɪdiəm/",
+"example": "More than fifty thousand fans filled the stadium for the final.",
+"form": "stadium",
+"example_ja": "決勝戦には5万人以上のファンがスタジアムを埋めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"体育館",
+"公園",
+"劇場"
+],
+"de": [
+"studio",
+"stardom",
+"station"
+]
+},
+{
+"word": "referee",
+"pos": "名",
+"meaning": "審判員、レフェリー",
+"ipa": "/ˌrɛfəˈriː/",
+"example": "The referee blew his whistle and stopped the game.",
+"form": "referee",
+"example_ja": "審判は笛を吹いて試合を止めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"選手",
+"観客",
+"コーチ"
+],
+"de": [
+"refugee",
+"reference",
+"reflex"
+]
+},
+{
+"word": "coach",
+"pos": "名",
+"meaning": "コーチ、監督",
+"ipa": "/koʊtʃ/",
+"example": "Our coach told us to practice passing the ball more.",
+"form": "coach",
+"example_ja": "コーチは私たちにもっとパス練習をするように言った。",
+"level": 1,
+"derived": [
+"coach 動 〜を指導する"
+],
+"dj": [
+"選手",
+"審判",
+"応援団"
+],
+"de": [
+"couch",
+"coast",
+"coat"
+]
+},
+{
+"word": "tournament",
+"pos": "名",
+"meaning": "トーナメント、勝ち抜き戦",
+"ipa": "/ˈtʊrnəmənt/",
+"example": "Our school won the national tournament for the first time.",
+"form": "tournament",
+"example_ja": "私たちの学校は初めて全国大会で優勝した。",
+"level": 2,
+"derived": [],
+"dj": [
+"練習試合",
+"総当たり戦",
+"記念式典"
+],
+"de": [
+"testament",
+"torment",
+"ornament"
+]
+},
+{
+"word": "champion",
+"pos": "名",
+"meaning": "優勝者、チャンピオン",
+"ipa": "/ˈtʃæmpiən/",
+"example": "She became the world champion at the age of nineteen.",
+"form": "champion",
+"example_ja": "彼女は19歳で世界チャンピオンになった。",
+"level": 1,
+"derived": [
+"championship 名 選手権"
+],
+"dj": [
+"挑戦者",
+"審判",
+"観衆"
+],
+"de": [
+"companion",
+"campaign",
+"champagne"
+]
+},
+{
+"word": "opponent",
+"pos": "名",
+"meaning": "対戦相手、反対者",
+"ipa": "/əˈpoʊnənt/",
+"example": "He shook hands with his opponent after the match.",
+"form": "opponent",
+"example_ja": "彼は試合後、対戦相手と握手をした。",
+"level": 2,
+"derived": [],
+"dj": [
+"味方、同僚",
+"観客",
+"後援者"
+],
+"de": [
+"component",
+"proponent",
+"opportunity"
+]
+},
+{
+"word": "tackle",
+"pos": "動",
+"meaning": "〜にタックルする、〜に取り組む",
+"ipa": "/ˈtækəl/",
+"example": "The player tried to tackle the runner before he reached the goal.",
+"form": "tackle",
+"example_ja": "その選手は、走者がゴールに着く前にタックルしようとした。",
+"level": 2,
+"derived": [
+"tackle 名 タックル"
+],
+"dj": [
+"〜を投げる",
+"〜を避ける",
+"〜を支える"
+],
+"de": [
+"tickle",
+"tangle",
+"tact"
+]
+},
+{
+"word": "sprint",
+"pos": "動",
+"meaning": "全力で走る",
+"ipa": "/sprɪnt/",
+"example": "He had to sprint to catch the last train.",
+"form": "sprint",
+"example_ja": "彼は最終電車に間に合うよう全力で走らなければならなかった。",
+"level": 3,
+"derived": [
+"sprinter 名 短距離走者"
+],
+"dj": [
+"ゆっくり歩く",
+"跳びはねる",
+"長距離を走る"
+],
+"de": [
+"spring",
+"print",
+"splint"
+]
+},
+{
+"word": "marathon",
+"pos": "名",
+"meaning": "マラソン",
+"ipa": "/ˈmærəθɑːn/",
+"example": "My father runs a marathon every year in November.",
+"form": "marathon",
+"example_ja": "父は毎年11月にマラソンを走る。",
+"level": 1,
+"derived": [],
+"dj": [
+"短距離走",
+"駅伝",
+"競歩"
+],
+"de": [
+"marble",
+"maroon",
+"mayhem"
+]
+},
+{
+"word": "defeat",
+"pos": "動",
+"meaning": "〜を打ち負かす",
+"ipa": "/dɪˈfiːt/",
+"example": "Our team defeated the champions by two goals.",
+"form": "defeated",
+"example_ja": "私たちのチームは2点差でチャンピオンを破った。",
+"level": 2,
+"derived": [
+"defeat 名 敗北"
+],
+"dj": [
+"〜を引き分ける",
+"〜を招待する",
+"〜を応援する"
+],
+"de": [
+"deceit",
+"defend",
+"deface"
+]
+},
+{
+"word": "trophy",
+"pos": "名",
+"meaning": "優勝杯、トロフィー",
+"ipa": "/ˈtroʊfi/",
+"example": "The captain proudly held up the trophy in front of the crowd.",
+"form": "trophy",
+"example_ja": "主将は観衆の前で誇らしげに優勝カップを掲げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"賞金",
+"勲章",
+"賞状"
+],
+"de": [
+"tropic",
+"strophe",
+"torch"
+]
+},
+{
+"word": "medal",
+"pos": "名",
+"meaning": "メダル、勲章",
+"ipa": "/ˈmɛdl/",
+"example": "She won a gold medal in the swimming race.",
+"form": "medal",
+"example_ja": "彼女は水泳競技で金メダルを獲得した。",
+"level": 1,
+"derived": [
+"medalist 名 メダリスト"
+],
+"dj": [
+"賞状",
+"優勝旗",
+"記録"
+],
+"de": [
+"metal",
+"meddle",
+"model"
+]
+},
+{
+"word": "spectator",
+"pos": "名",
+"meaning": "観客、見物人",
+"ipa": "/ˈspɛkteɪtər/",
+"example": "Thousands of spectators cheered as the runners crossed the line.",
+"form": "spectators",
+"example_ja": "走者がゴールを切ると、何千人もの観客が歓声を上げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"参加者",
+"目撃者",
+"解説者"
+],
+"de": [
+"speculator",
+"inspector",
+"spectacle"
+]
+},
+{
+"word": "rival",
+"pos": "名",
+"meaning": "ライバル、競争相手",
+"ipa": "/ˈraɪvəl/",
+"example": "The two schools have been rivals in football for years.",
+"form": "rivals",
+"example_ja": "その2校は長年サッカーのライバルである。",
+"level": 2,
+"derived": [
+"rivalry 名 競争"
+],
+"dj": [
+"仲間、友人",
+"後輩",
+"指導者"
+],
+"de": [
+"arrival",
+"revival",
+"survival"
+]
+},
+{
+"word": "endurance",
+"pos": "名",
+"meaning": "持久力、忍耐",
+"ipa": "/ɪnˈdʊrəns/",
+"example": "Marathon runners need great endurance to finish the race.",
+"form": "endurance",
+"example_ja": "マラソン走者は、完走するために高い持久力が必要だ。",
+"level": 3,
+"derived": [
+"endure 動 〜に耐える"
+],
+"dj": [
+"瞬発力",
+"柔軟性",
+"保険"
+],
+"de": [
+"insurance",
+"assurance",
+"entrance"
+]
+},
+{
+"word": "stamina",
+"pos": "名",
+"meaning": "スタミナ、体力",
+"ipa": "/ˈstæmɪnə/",
+"example": "He built up his stamina by running every morning.",
+"form": "stamina",
+"example_ja": "彼は毎朝走ることでスタミナをつけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"速さ",
+"技術",
+"筋力"
+],
+"de": [
+"stamen",
+"stain",
+"stagnate"
+]
+},
+{
+"word": "exercise",
+"pos": "名",
+"meaning": "運動、練習問題",
+"ipa": "/ˈɛksərsaɪz/",
+"example": "Doctors say that daily exercise is good for your heart.",
+"form": "exercise",
+"example_ja": "医師たちは、毎日の運動が心臓に良いと言う。",
+"level": 1,
+"derived": [
+"exercise 動 運動する"
+],
+"dj": [
+"試験",
+"食事",
+"休息"
+],
+"de": [
+"exorcise",
+"expertise",
+"exorbitant"
+]
+},
+{
+"word": "compete",
+"pos": "動",
+"meaning": "競う、競争する",
+"ipa": "/kəmˈpiːt/",
+"example": "Players from many countries compete in the Olympic Games.",
+"form": "compete",
+"example_ja": "多くの国の選手がオリンピックで競い合う。",
+"level": 2,
+"derived": [
+"competitor 名 競争相手"
+],
+"dj": [
+"協力する",
+"〜を完成する",
+"参加を辞退する"
+],
+"de": [
+"complete",
+"compose",
+"compel"
+]
+},
+{
+"word": "competition",
+"pos": "名",
+"meaning": "競争、競技会",
+"ipa": "/ˌkɑːmpəˈtɪʃən/",
+"example": "There was strong competition for a place on the team.",
+"form": "competition",
+"example_ja": "チームの一員になるには激しい競争があった。",
+"level": 2,
+"derived": [
+"competitive 形 競争の激しい"
+],
+"dj": [
+"協力、協調",
+"練習",
+"条件"
+],
+"de": [
+"composition",
+"completion",
+"condition"
+]
+},
+{
+"word": "amateur",
+"pos": "名",
+"meaning": "アマチュア、素人",
+"ipa": "/ˈæmətʃʊr/",
+"example": "Even an amateur can enjoy this sport with a little practice.",
+"form": "amateur",
+"example_ja": "素人でも、少し練習すればこのスポーツを楽しめる。",
+"level": 3,
+"derived": [],
+"dj": [
+"専門家",
+"初心者の指導者",
+"熟練者"
+],
+"de": [
+"armature",
+"amount",
+"amulet"
+]
+},
+{
+"word": "racket",
+"pos": "名",
+"meaning": "ラケット",
+"ipa": "/ˈrækɪt/",
+"example": "He bought a new racket before the tennis tournament.",
+"form": "racket",
+"example_ja": "彼はテニスの大会の前に新しいラケットを買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"バット",
+"ゴールポスト",
+"グローブ"
+],
+"de": [
+"rocket",
+"ticket",
+"packet"
+]
+},
+{
+"word": "jog",
+"pos": "動",
+"meaning": "ジョギングする",
+"ipa": "/dʒɑːɡ/",
+"example": "My grandfather likes to jog along the river every morning.",
+"form": "jog",
+"example_ja": "祖父は毎朝川沿いをジョギングするのが好きだ。",
+"level": 2,
+"derived": [
+"jogging 名 ジョギング"
+],
+"dj": [
+"全力疾走する",
+"散歩する",
+"スキップする"
+],
+"de": [
+"jug",
+"job",
+"joke"
+]
+},
+{
+"word": "wrestle",
+"pos": "動",
+"meaning": "格闘する、レスリングをする",
+"ipa": "/ˈrɛsəl/",
+"example": "The two boys began to wrestle on the grass.",
+"form": "wrestle",
+"example_ja": "2人の少年は芝生の上で取っ組み合いを始めた。",
+"level": 3,
+"derived": [
+"wrestling 名 レスリング"
+],
+"dj": [
+"〜に抱きつく",
+"〜を投げる",
+"逃げる"
+],
+"de": [
+"rustle",
+"whistle",
+"wrangle"
+]
+},
+{
+"word": "stretch",
+"pos": "動",
+"meaning": "〜を伸ばす、伸びる",
+"ipa": "/strɛtʃ/",
+"example": "You should stretch your legs before you start running.",
+"form": "stretch",
+"example_ja": "走り始める前に、足を伸ばしておくべきだ。",
+"level": 2,
+"derived": [
+"stretch 名 ストレッチ"
+],
+"dj": [
+"〜を曲げる",
+"〜を縮める",
+"〜を折る"
+],
+"de": [
+"stress",
+"stitch",
+"scratch"
+]
+},
+{
+"word": "strength",
+"pos": "名",
+"meaning": "力、強さ",
+"ipa": "/strɛŋθ/",
+"example": "It takes great strength to lift such a heavy bar.",
+"form": "strength",
+"example_ja": "そんな重いバーを持ち上げるには、大きな力が必要だ。",
+"level": 1,
+"derived": [
+"strengthen 動 〜を強くする"
+],
+"dj": [
+"長さ",
+"速さ",
+"弱点"
+],
+"de": [
+"length",
+"string",
+"strain"
+]
+},
+{
+"word": "fit",
+"pos": "形",
+"meaning": "健康な、適した",
+"ipa": "/fɪt/",
+"example": "He swims every day to stay fit.",
+"form": "fit",
+"example_ja": "彼は健康を保つために毎日泳いでいる。",
+"level": 2,
+"derived": [
+"fitness 名 健康"
+],
+"dj": [
+"やせた",
+"病気の",
+"太った"
+],
+"de": [
+"fat",
+"fig",
+"fist"
+]
+},
+{
+"word": "healthy",
+"pos": "形",
+"meaning": "健康な、健全な",
+"ipa": "/ˈhɛlθi/",
+"example": "Eating vegetables and sleeping well keep you healthy.",
+"form": "healthy",
+"example_ja": "野菜を食べてよく眠ることが、あなたを健康に保つ。",
+"level": 1,
+"derived": [
+"health 名 健康"
+],
+"dj": [
+"裕福な",
+"賢い",
+"清潔な"
+],
+"de": [
+"wealthy",
+"healthful",
+"hearty"
+]
+},
+{
+"word": "breathe",
+"pos": "動",
+"meaning": "呼吸する、息をする",
+"ipa": "/briːð/",
+"example": "Breathe in slowly through your nose and out through your mouth.",
+"form": "Breathe",
+"example_ja": "鼻からゆっくり息を吸い、口から吐きなさい。",
+"level": 2,
+"derived": [
+"breath 名 息"
+],
+"dj": [
+"〜を吹く",
+"〜を嗅ぐ",
+"咳をする"
+],
+"de": [
+"breed",
+"bathe",
+"bleed"
+]
+},
+{
+"word": "digest",
+"pos": "動",
+"meaning": "〜を消化する",
+"ipa": "/daɪˈdʒɛst/",
+"example": "It takes several hours to digest a large meal.",
+"form": "digest",
+"example_ja": "たくさんの食事を消化するには数時間かかる。",
+"level": 3,
+"derived": [
+"digestion 名 消化"
+],
+"dj": [
+"〜を吸収する",
+"〜を吐き出す",
+"〜を飲み込む"
+],
+"de": [
+"divest",
+"digit",
+"disguise"
+]
+},
+{
+"word": "swallow",
+"pos": "動",
+"meaning": "〜を飲み込む",
+"ipa": "/ˈswɑːloʊ/",
+"example": "It hurts to swallow when you have a cold.",
+"form": "swallow",
+"example_ja": "風邪をひいているときは、飲み込むと痛い。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を噛む",
+"〜を吐き出す",
+"〜を吸う"
+],
+"de": [
+"swell",
+"follow",
+"sweat"
+]
+},
+{
+"word": "chew",
+"pos": "動",
+"meaning": "〜を噛む",
+"ipa": "/tʃuː/",
+"example": "You should chew your food well before swallowing it.",
+"form": "chew",
+"example_ja": "食べ物は飲み込む前によく噛むべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を飲み込む",
+"〜を味わう",
+"〜を砕く"
+],
+"de": [
+"chop",
+"choose",
+"chase"
+]
+},
+{
+"word": "yawn",
+"pos": "動",
+"meaning": "あくびをする",
+"ipa": "/jɔːn/",
+"example": "The students began to yawn during the long lecture.",
+"form": "yawn",
+"example_ja": "長い講義の間、生徒たちはあくびをし始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"いびきをかく",
+"のびをする",
+"うとうとする"
+],
+"de": [
+"yarn",
+"dawn",
+"yearn"
+]
+},
+{
+"word": "blink",
+"pos": "動",
+"meaning": "まばたきをする",
+"ipa": "/blɪŋk/",
+"example": "She did not blink when the bright light hit her eyes.",
+"form": "blink",
+"example_ja": "明るい光が目に当たっても、彼女はまばたきしなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"目を閉じる",
+"じっと見つめる",
+"涙を流す"
+],
+"de": [
+"blank",
+"blind",
+"blast"
+]
+},
+{
+"word": "shiver",
+"pos": "動",
+"meaning": "（寒さ・恐怖で）震える",
+"ipa": "/ˈʃɪvər/",
+"example": "He began to shiver in the cold wind without a coat.",
+"form": "shiver",
+"example_ja": "彼はコートなしで冷たい風の中、震え始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"汗をかく",
+"身震いして笑う",
+"立ちすくむ"
+],
+"de": [
+"shave",
+"sliver",
+"deliver"
+]
+},
+{
+"word": "tremble",
+"pos": "動",
+"meaning": "（恐怖・興奮で）震える",
+"ipa": "/ˈtrɛmbəl/",
+"example": "Her hands began to tremble before the speech contest.",
+"form": "tremble",
+"example_ja": "スピーチコンテストの前に、彼女の手は震え始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"汗ばむ",
+"固まる",
+"ほてる"
+],
+"de": [
+"trample",
+"tumble",
+"resemble"
+]
+},
+{
+"word": "limp",
+"pos": "動",
+"meaning": "足を引きずって歩く",
+"ipa": "/lɪmp/",
+"example": "The runner began to limp after he hurt his leg.",
+"form": "limp",
+"example_ja": "その走者は足を痛めたあと、足を引きずり始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"跳びはねる",
+"よろめいて倒れる",
+"ゆっくり走る"
+],
+"de": [
+"lamp",
+"limb",
+"lump"
+]
+},
+{
+"word": "drowsy",
+"pos": "形",
+"meaning": "眠い、うとうとした",
+"ipa": "/ˈdraʊzi/",
+"example": "This medicine may make you feel drowsy, so do not drive.",
+"form": "drowsy",
+"example_ja": "この薬は眠くなることがあるので、運転しないでください。",
+"level": 3,
+"derived": [
+"drowse 動 うとうとする"
+],
+"dj": [
+"めまいがする",
+"退屈した",
+"元気な"
+],
+"de": [
+"drowned",
+"dowdy",
+"dreary"
+]
+},
+{
+"word": "fitness",
+"pos": "名",
+"meaning": "健康、体力、適合",
+"ipa": "/ˈfɪtnəs/",
+"example": "Many people join a gym to improve their fitness.",
+"form": "fitness",
+"example_ja": "多くの人が体力を向上させるためにジムに入会する。",
+"level": 2,
+"derived": [],
+"dj": [
+"肥満",
+"病気",
+"才能"
+],
+"de": [
+"illness",
+"witness",
+"fairness"
+]
+},
+{
+"word": "stiff",
+"pos": "形",
+"meaning": "硬い、凝った",
+"ipa": "/stɪf/",
+"example": "My neck was stiff after sleeping on the sofa.",
+"form": "stiff",
+"example_ja": "ソファで寝たあと、首が凝っていた。",
+"level": 2,
+"derived": [
+"stiffen 動 硬くなる"
+],
+"dj": [
+"柔らかい",
+"痛くない",
+"冷たい"
+],
+"de": [
+"staff",
+"stuff",
+"stiffly"
+]
+},
+{
+"word": "frail",
+"pos": "形",
+"meaning": "弱々しい、虚弱な",
+"ipa": "/freɪl/",
+"example": "The old man was too frail to walk up the hill.",
+"form": "frail",
+"example_ja": "その老人は弱っていて、丘を歩いて登れなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"丈夫な",
+"やせた",
+"太った"
+],
+"de": [
+"fail",
+"frank",
+"trail"
+]
+},
+{
+"word": "slim",
+"pos": "形",
+"meaning": "ほっそりした",
+"ipa": "/slɪm/",
+"example": "She stays slim by walking to work every day.",
+"form": "slim",
+"example_ja": "彼女は毎日歩いて通勤することでスリムを保っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"筋肉質の",
+"背が高い",
+"弱い"
+],
+"de": [
+"slip",
+"slam",
+"slime"
+]
+},
+{
+"word": "muscular",
+"pos": "形",
+"meaning": "筋肉質の、筋肉の",
+"ipa": "/ˈmʌskjələr/",
+"example": "The swimmer had broad shoulders and a muscular body.",
+"form": "muscular",
+"example_ja": "その水泳選手は肩幅が広く、筋肉質の体をしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"やせ細った",
+"柔軟な",
+"背の高い"
+],
+"de": [
+"muscle",
+"molecular",
+"spectacular"
+]
+},
+{
+"word": "physical",
+"pos": "形",
+"meaning": "身体の、物理的な",
+"ipa": "/ˈfɪzɪkəl/",
+"example": "Physical exercise is important for both children and adults.",
+"form": "Physical",
+"example_ja": "身体運動は子どもにも大人にも重要だ。",
+"level": 1,
+"derived": [
+"physically 副 身体的に"
+],
+"dj": [
+"精神の",
+"化学的な",
+"医学の"
+],
+"de": [
+"physician",
+"typical",
+"fiscal"
+]
+},
+{
+"word": "relieve",
+"pos": "動",
+"meaning": "〜を和らげる、安心させる",
+"ipa": "/rɪˈliːv/",
+"example": "A warm bath can relieve the pain in your back.",
+"form": "relieve",
+"example_ja": "温かいお風呂は背中の痛みを和らげてくれる。",
+"level": 2,
+"derived": [
+"relief 名 安心、軽減"
+],
+"dj": [
+"〜を悪化させる",
+"〜を診断する",
+"〜を隠す"
+],
+"de": [
+"believe",
+"receive",
+"revive"
+]
+},
+{
+"word": "injure",
+"pos": "動",
+"meaning": "〜にけがをさせる",
+"ipa": "/ˈɪndʒər/",
+"example": "Two players were injured in the first half of the game.",
+"form": "injured",
+"example_ja": "試合の前半で2人の選手がけがをした。",
+"level": 2,
+"derived": [
+"injured 形 負傷した"
+],
+"dj": [
+"〜を治療する",
+"〜を訓練する",
+"〜を妨げる"
+],
+"de": [
+"insure",
+"ensure",
+"inquire"
+]
+},
+{
+"word": "rehabilitation",
+"pos": "名",
+"meaning": "リハビリ、社会復帰",
+"ipa": "/ˌriːəˌbɪləˈteɪʃən/",
+"example": "After surgery, he worked hard in rehabilitation to walk again.",
+"form": "rehabilitation",
+"example_ja": "手術後、彼は再び歩けるようにリハビリに懸命に取り組んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"予防接種",
+"診察",
+"入院"
+],
+"de": [
+"registration",
+"relaxation",
+"rejuvenation"
+]
+},
+{
+"word": "anesthetic",
+"pos": "名",
+"meaning": "麻酔薬",
+"ipa": "/ˌænəsˈθɛtɪk/",
+"example": "The dentist gave her an anesthetic before pulling the tooth.",
+"form": "anesthetic",
+"example_ja": "歯医者は抜歯の前に彼女に麻酔をかけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"消毒液",
+"鎮痛剤",
+"抗生物質"
+],
+"de": [
+"aesthetic",
+"antibiotic",
+"antiseptic"
+]
+}
+]

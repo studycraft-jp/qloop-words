@@ -1,0 +1,2532 @@
+[
+ {
+  "word": "wander",
+  "pos": "動",
+  "meaning": "さまよう、ぶらぶら歩く",
+  "ipa": "/ˈwɑːndər/",
+  "example": "We wandered through the old streets of the town for hours.",
+  "form": "wandered",
+  "example_ja": "私たちは何時間も町の古い通りをぶらぶら歩いた。",
+  "level": 1,
+  "derived": [
+   "wanderer 名 放浪者"
+  ],
+  "dj": [
+   "急いで走る",
+   "飛び込む",
+   "座り込む"
+  ],
+  "de": [
+   "wonder",
+   "wind",
+   "wade"
+  ]
+ },
+ {
+  "word": "stroll",
+  "pos": "動",
+  "meaning": "散歩する、ぶらぶら歩く",
+  "ipa": "/stroʊl/",
+  "example": "After dinner, my grandparents like to stroll along the river.",
+  "form": "stroll",
+  "example_ja": "夕食後、祖父母は川沿いを散歩するのが好きだ。",
+  "level": 1,
+  "derived": [
+   "stroller 名 ベビーカー"
+  ],
+  "dj": [
+   "疾走する",
+   "よろめく",
+   "這う"
+  ],
+  "de": [
+   "strike",
+   "scroll",
+   "stroke"
+  ]
+ },
+ {
+  "word": "hurry",
+  "pos": "動",
+  "meaning": "急ぐ",
+  "ipa": "/ˈhɝːi/",
+  "example": "You must hurry, or you will miss the last train.",
+  "form": "hurry",
+  "example_ja": "急がないと終電に乗り遅れるよ。",
+  "level": 1,
+  "derived": [
+   "hurried 形 急いだ"
+  ],
+  "dj": [
+   "ためらう",
+   "ぶらつく",
+   "休む"
+  ],
+  "de": [
+   "worry",
+   "hurt",
+   "carry"
+  ]
+ },
+ {
+  "word": "rush",
+  "pos": "動",
+  "meaning": "突進する、急いで行く",
+  "ipa": "/rʌʃ/",
+  "example": "The children rushed out of the classroom when the bell rang.",
+  "form": "rushed",
+  "example_ja": "ベルが鳴ると子どもたちは教室から飛び出した。",
+  "level": 2,
+  "derived": [
+   "rushed 形 慌ただしい"
+  ],
+  "dj": [
+   "ゆっくり進む",
+   "立ち止まる",
+   "引き返す"
+  ],
+  "de": [
+   "crush",
+   "brush",
+   "push"
+  ]
+ },
+ {
+  "word": "jump",
+  "pos": "動",
+  "meaning": "跳ぶ、跳び上がる",
+  "ipa": "/dʒʌmp/",
+  "example": "The cat jumped onto the table and knocked over a glass.",
+  "form": "jumped",
+  "example_ja": "猫がテーブルに飛び乗り、グラスを倒した。",
+  "level": 1,
+  "derived": [
+   "jumpy 形 びくびくした"
+  ],
+  "dj": [
+   "潜る",
+   "滑る",
+   "泳ぐ"
+  ],
+  "de": [
+   "bump",
+   "pump",
+   "dump"
+  ]
+ },
+ {
+  "word": "leap",
+  "pos": "動",
+  "meaning": "跳ぶ、飛び越える",
+  "ipa": "/liːp/",
+  "example": "The deer leaped over the fence and disappeared into the woods.",
+  "form": "leaped",
+  "example_ja": "鹿は柵を飛び越えて森の中へ消えた。",
+  "level": 2,
+  "derived": [
+   "leap 名 跳躍"
+  ],
+  "dj": [
+   "這う",
+   "沈む",
+   "転ぶ"
+  ],
+  "de": [
+   "leak",
+   "lead",
+   "leave"
+  ]
+ },
+ {
+  "word": "crawl",
+  "pos": "動",
+  "meaning": "這う、のろのろ進む",
+  "ipa": "/krɔːl/",
+  "example": "The baby crawled across the floor toward her mother.",
+  "form": "crawled",
+  "example_ja": "赤ちゃんは床を這って母親のほうへ向かった。",
+  "level": 2,
+  "derived": [
+   "crawl 名 這うこと"
+  ],
+  "dj": [
+   "跳ねる",
+   "歩き回る",
+   "転がる"
+  ],
+  "de": [
+   "craw",
+   "brawl",
+   "scrawl"
+  ]
+ },
+ {
+  "word": "creep",
+  "pos": "動",
+  "meaning": "忍び寄る、そっと進む",
+  "ipa": "/kriːp/",
+  "example": "The thief crept up the stairs without making a sound.",
+  "form": "crept",
+  "example_ja": "泥棒は音を立てずに階段を忍び足で上った。",
+  "level": 3,
+  "derived": [
+   "creepy 形 ぞっとする"
+  ],
+  "dj": [
+   "駆け上がる",
+   "飛び降りる",
+   "押し入る"
+  ],
+  "de": [
+   "creek",
+   "cheap",
+   "sleep"
+  ]
+ },
+ {
+  "word": "slip",
+  "pos": "動",
+  "meaning": "滑る、こっそり抜ける",
+  "ipa": "/slɪp/",
+  "example": "She slipped on the wet floor and hurt her back.",
+  "form": "slipped",
+  "example_ja": "彼女は濡れた床で滑って背中を痛めた。",
+  "level": 2,
+  "derived": [
+   "slippery 形 滑りやすい"
+  ],
+  "dj": [
+   "つまずく",
+   "登る",
+   "飛ぶ"
+  ],
+  "de": [
+   "slap",
+   "sleep",
+   "slim"
+  ]
+ },
+ {
+  "word": "slide",
+  "pos": "動",
+  "meaning": "滑る、滑らせる",
+  "ipa": "/slaɪd/",
+  "example": "The children slid down the snowy hill on a sled.",
+  "form": "slid",
+  "example_ja": "子どもたちはそりで雪の丘を滑り降りた。",
+  "level": 2,
+  "derived": [
+   "slide 名 滑り台"
+  ],
+  "dj": [
+   "転がる",
+   "登る",
+   "沈む"
+  ],
+  "de": [
+   "slight",
+   "glide",
+   "side"
+  ]
+ },
+ {
+  "word": "stumble",
+  "pos": "動",
+  "meaning": "つまずく、よろめく",
+  "ipa": "/ˈstʌmbəl/",
+  "example": "He stumbled on a stone and almost fell down the hill.",
+  "form": "stumbled",
+  "example_ja": "彼は石につまずいて、もう少しで丘を転げ落ちるところだった。",
+  "level": 3,
+  "derived": [
+   "stumble 名 つまずき"
+  ],
+  "dj": [
+   "滑る",
+   "跳ぶ",
+   "這う"
+  ],
+  "de": [
+   "tumble",
+   "mumble",
+   "humble"
+  ]
+ },
+ {
+  "word": "wake",
+  "pos": "動",
+  "meaning": "目を覚ます、〜を起こす",
+  "ipa": "/weɪk/",
+  "example": "I usually wake up at six and go for a short run.",
+  "form": "wake",
+  "example_ja": "私はたいてい6時に起きて短いランニングに行く。",
+  "level": 1,
+  "derived": [
+   "awake 形 目が覚めて"
+  ],
+  "dj": [
+   "眠る",
+   "横になる",
+   "夢見る"
+  ],
+  "de": [
+   "weak",
+   "wage",
+   "take"
+  ]
+ },
+ {
+  "word": "wash",
+  "pos": "動",
+  "meaning": "〜を洗う",
+  "ipa": "/wɑːʃ/",
+  "example": "Please wash your hands before you eat lunch.",
+  "form": "wash",
+  "example_ja": "昼食の前に手を洗ってください。",
+  "level": 1,
+  "derived": [
+   "washable 形 洗える"
+  ],
+  "dj": [
+   "〜を拭く",
+   "〜を乾かす",
+   "〜を磨く"
+  ],
+  "de": [
+   "wish",
+   "watch",
+   "wasp"
+  ]
+ },
+ {
+  "word": "brush",
+  "pos": "動",
+  "meaning": "〜をブラシで磨く、払う",
+  "ipa": "/brʌʃ/",
+  "example": "He brushed his teeth and went to bed early.",
+  "form": "brushed",
+  "example_ja": "彼は歯を磨いて早めに寝た。",
+  "level": 1,
+  "derived": [
+   "brush 名 ブラシ"
+  ],
+  "dj": [
+   "〜を削る",
+   "〜を洗い流す",
+   "〜を切る"
+  ],
+  "de": [
+   "crush",
+   "rush",
+   "blush"
+  ]
+ },
+ {
+  "word": "dress",
+  "pos": "動",
+  "meaning": "服を着る、〜に服を着せる",
+  "ipa": "/dres/",
+  "example": "She dressed quickly and ran out of the house.",
+  "form": "dressed",
+  "example_ja": "彼女は急いで服を着て家を飛び出した。",
+  "level": 1,
+  "derived": [
+   "undress 動 服を脱ぐ"
+  ],
+  "dj": [
+   "服を脱ぐ",
+   "〜を飾る",
+   "〜を畳む"
+  ],
+  "de": [
+   "press",
+   "drain",
+   "dream"
+  ]
+ },
+ {
+  "word": "wear",
+  "pos": "動",
+  "meaning": "〜を着ている、身につけている",
+  "ipa": "/wer/",
+  "example": "Students must wear a uniform at this school.",
+  "form": "wear",
+  "example_ja": "この学校では生徒は制服を着なければならない。",
+  "level": 1,
+  "derived": [
+   "wearable 形 着用できる"
+  ],
+  "dj": [
+   "〜を脱ぐ",
+   "〜を洗う",
+   "〜を縫う"
+  ],
+  "de": [
+   "war",
+   "weir",
+   "wire"
+  ]
+ },
+ {
+  "word": "cook",
+  "pos": "動",
+  "meaning": "〜を料理する、調理する",
+  "ipa": "/kʊk/",
+  "example": "My father cooks dinner on weekends.",
+  "form": "cooks",
+  "example_ja": "父は週末に夕食を作る。",
+  "level": 1,
+  "derived": [
+   "cooker 名 調理器具"
+  ],
+  "dj": [
+   "〜を冷やす",
+   "〜を洗う",
+   "〜を注文する"
+  ],
+  "de": [
+   "cock",
+   "hook",
+   "look"
+  ]
+ },
+ {
+  "word": "bake",
+  "pos": "動",
+  "meaning": "〜を焼く（オーブンで）",
+  "ipa": "/beɪk/",
+  "example": "We baked a cake for her birthday.",
+  "form": "baked",
+  "example_ja": "私たちは彼女の誕生日のためにケーキを焼いた。",
+  "level": 2,
+  "derived": [
+   "bakery 名 パン屋"
+  ],
+  "dj": [
+   "〜を揚げる",
+   "〜を茹でる",
+   "〜を凍らせる"
+  ],
+  "de": [
+   "bike",
+   "cake",
+   "lake"
+  ]
+ },
+ {
+  "word": "boil",
+  "pos": "動",
+  "meaning": "沸騰する、〜を茹でる",
+  "ipa": "/bɔɪl/",
+  "example": "Boil the eggs for ten minutes and let them cool.",
+  "form": "Boil",
+  "example_ja": "卵を10分茹でて冷ましてください。",
+  "level": 2,
+  "derived": [
+   "boiling 形 沸騰した"
+  ],
+  "dj": [
+   "凍る",
+   "溶ける",
+   "〜を焼く"
+  ],
+  "de": [
+   "soil",
+   "coil",
+   "spoil"
+  ]
+ },
+ {
+  "word": "chop",
+  "pos": "動",
+  "meaning": "〜を切り刻む、たたき切る",
+  "ipa": "/tʃɑːp/",
+  "example": "She chopped the onions and added them to the soup.",
+  "form": "chopped",
+  "example_ja": "彼女は玉ねぎを刻んでスープに加えた。",
+  "level": 2,
+  "derived": [
+   "chopper 名 包丁"
+  ],
+  "dj": [
+   "〜を混ぜる",
+   "〜を注ぐ",
+   "〜を皮むきする"
+  ],
+  "de": [
+   "shop",
+   "drop",
+   "crop"
+  ]
+ },
+ {
+  "word": "pour",
+  "pos": "動",
+  "meaning": "〜を注ぐ、激しく降る",
+  "ipa": "/pɔːr/",
+  "example": "He poured hot water into the cup.",
+  "form": "poured",
+  "example_ja": "彼はカップに熱湯を注いだ。",
+  "level": 2,
+  "derived": [
+   "pour 名 注ぐこと"
+  ],
+  "dj": [
+   "〜をかき混ぜる",
+   "〜を飲む",
+   "〜をこぼす"
+  ],
+  "de": [
+   "power",
+   "pure",
+   "poor"
+  ]
+ },
+ {
+  "word": "stir",
+  "pos": "動",
+  "meaning": "〜をかき混ぜる、動かす",
+  "ipa": "/stɝː/",
+  "example": "Stir the sauce slowly so that it does not burn.",
+  "form": "Stir",
+  "example_ja": "焦げないようにソースをゆっくりかき混ぜなさい。",
+  "level": 2,
+  "derived": [
+   "stir 名 かき混ぜ"
+  ],
+  "dj": [
+   "〜を注ぐ",
+   "〜を煮る",
+   "〜を叩く"
+  ],
+  "de": [
+   "star",
+   "steer",
+   "store"
+  ]
+ },
+ {
+  "word": "swallow",
+  "pos": "動",
+  "meaning": "〜を飲み込む",
+  "ipa": "/ˈswɑːloʊ/",
+  "example": "The child swallowed the medicine with a glass of water.",
+  "form": "swallowed",
+  "example_ja": "その子は水と一緒に薬を飲み込んだ。",
+  "level": 2,
+  "derived": [
+   "swallow 名 ツバメ"
+  ],
+  "dj": [
+   "〜を噛む",
+   "〜を吐き出す",
+   "〜をすする"
+  ],
+  "de": [
+   "follow",
+   "shallow",
+   "wallow"
+  ]
+ },
+ {
+  "word": "chew",
+  "pos": "動",
+  "meaning": "〜を噛む",
+  "ipa": "/tʃuː/",
+  "example": "Chew your food well before you swallow it.",
+  "form": "Chew",
+  "example_ja": "飲み込む前によく噛みなさい。",
+  "level": 2,
+  "derived": [
+   "chewy 形 噛みごたえのある"
+  ],
+  "dj": [
+   "〜を飲み込む",
+   "〜を味わう",
+   "〜を吐く"
+  ],
+  "de": [
+   "chow",
+   "choose",
+   "chop"
+  ]
+ },
+ {
+  "word": "sip",
+  "pos": "動",
+  "meaning": "〜をちびちび飲む",
+  "ipa": "/sɪp/",
+  "example": "She sipped her tea and looked out of the window.",
+  "form": "sipped",
+  "example_ja": "彼女はお茶をすすりながら窓の外を眺めた。",
+  "level": 3,
+  "derived": [
+   "sip 名 ひと口"
+  ],
+  "dj": [
+   "〜を一気に飲む",
+   "〜を注ぐ",
+   "〜をこぼす"
+  ],
+  "de": [
+   "ship",
+   "sap",
+   "sit"
+  ]
+ },
+ {
+  "word": "sweep",
+  "pos": "動",
+  "meaning": "〜を掃く、一掃する",
+  "ipa": "/swiːp/",
+  "example": "He swept the leaves from the front yard.",
+  "form": "swept",
+  "example_ja": "彼は前庭の落ち葉を掃いた。",
+  "level": 2,
+  "derived": [
+   "sweeping 形 広範囲な"
+  ],
+  "dj": [
+   "〜を拭く",
+   "〜を洗う",
+   "〜を拾う"
+  ],
+  "de": [
+   "sleep",
+   "weep",
+   "swipe"
+  ]
+ },
+ {
+  "word": "wipe",
+  "pos": "動",
+  "meaning": "〜を拭く、拭き取る",
+  "ipa": "/waɪp/",
+  "example": "Wipe the table with a clean cloth after the meal.",
+  "form": "Wipe",
+  "example_ja": "食後はきれいな布でテーブルを拭きなさい。",
+  "level": 2,
+  "derived": [
+   "wipe 名 拭くこと"
+  ],
+  "dj": [
+   "〜を掃く",
+   "〜を磨く",
+   "〜を濡らす"
+  ],
+  "de": [
+   "wife",
+   "wise",
+   "whip"
+  ]
+ },
+ {
+  "word": "fold",
+  "pos": "動",
+  "meaning": "〜を折りたたむ",
+  "ipa": "/foʊld/",
+  "example": "She folded the letter and put it in the envelope.",
+  "form": "folded",
+  "example_ja": "彼女は手紙を折りたたんで封筒に入れた。",
+  "level": 2,
+  "derived": [
+   "folder 名 フォルダー"
+  ],
+  "dj": [
+   "〜を広げる",
+   "〜を丸める",
+   "〜を破く"
+  ],
+  "de": [
+   "hold",
+   "gold",
+   "fond"
+  ]
+ },
+ {
+  "word": "pack",
+  "pos": "動",
+  "meaning": "〜を荷造りする、詰める",
+  "ipa": "/pæk/",
+  "example": "I have to pack my bag for the school trip tonight.",
+  "form": "pack",
+  "example_ja": "今夜、修学旅行のためにかばんを荷造りしなければならない。",
+  "level": 1,
+  "derived": [
+   "package 名 荷物"
+  ],
+  "dj": [
+   "〜を開ける",
+   "〜を運ぶ",
+   "〜を送る"
+  ],
+  "de": [
+   "pick",
+   "peck",
+   "park"
+  ]
+ },
+ {
+  "word": "lock",
+  "pos": "動",
+  "meaning": "〜に鍵をかける",
+  "ipa": "/lɑːk/",
+  "example": "Don't forget to lock the door when you leave.",
+  "form": "lock",
+  "example_ja": "出かけるときはドアに鍵をかけるのを忘れないで。",
+  "level": 1,
+  "derived": [
+   "unlock 動 鍵を開ける"
+  ],
+  "dj": [
+   "〜を開ける",
+   "〜を閉める",
+   "〜を叩く"
+  ],
+  "de": [
+   "luck",
+   "look",
+   "rock"
+  ]
+ },
+ {
+  "word": "tie",
+  "pos": "動",
+  "meaning": "〜を結ぶ、縛る",
+  "ipa": "/taɪ/",
+  "example": "He tied his shoes and ran onto the field.",
+  "form": "tied",
+  "example_ja": "彼は靴ひもを結んでグラウンドへ走り出た。",
+  "level": 1,
+  "derived": [
+   "untie 動 ほどく"
+  ],
+  "dj": [
+   "〜をほどく",
+   "〜を切る",
+   "〜を巻く"
+  ],
+  "de": [
+   "tire",
+   "die",
+   "tide"
+  ]
+ },
+ {
+  "word": "bend",
+  "pos": "動",
+  "meaning": "曲がる、〜を曲げる",
+  "ipa": "/bend/",
+  "example": "Bend your knees when you lift a heavy box.",
+  "form": "Bend",
+  "example_ja": "重い箱を持ち上げるときは膝を曲げなさい。",
+  "level": 2,
+  "derived": [
+   "bend 名 曲がり"
+  ],
+  "dj": [
+   "〜を伸ばす",
+   "〜を折る",
+   "〜を回す"
+  ],
+  "de": [
+   "band",
+   "bond",
+   "send"
+  ]
+ },
+ {
+  "word": "stretch",
+  "pos": "動",
+  "meaning": "〜を伸ばす、広がる",
+  "ipa": "/stretʃ/",
+  "example": "He stretched his arms and yawned loudly.",
+  "form": "stretched",
+  "example_ja": "彼は腕を伸ばして大きなあくびをした。",
+  "level": 2,
+  "derived": [
+   "stretch 名 伸び"
+  ],
+  "dj": [
+   "〜を曲げる",
+   "〜を縮める",
+   "〜を折る"
+  ],
+  "de": [
+   "scratch",
+   "sketch",
+   "strict"
+  ]
+ },
+ {
+  "word": "kneel",
+  "pos": "動",
+  "meaning": "ひざまずく",
+  "ipa": "/niːl/",
+  "example": "She knelt down and looked under the bed.",
+  "form": "knelt",
+  "example_ja": "彼女はひざまずいてベッドの下をのぞいた。",
+  "level": 3,
+  "derived": [
+   "knee 名 ひざ"
+  ],
+  "dj": [
+   "立ち上がる",
+   "しゃがむ",
+   "寝転ぶ"
+  ],
+  "de": [
+   "knock",
+   "knit",
+   "nail"
+  ]
+ },
+ {
+  "word": "lean",
+  "pos": "動",
+  "meaning": "寄りかかる、傾く",
+  "ipa": "/liːn/",
+  "example": "He leaned against the wall and closed his eyes.",
+  "form": "leaned",
+  "example_ja": "彼は壁に寄りかかって目を閉じた。",
+  "level": 2,
+  "derived": [
+   "lean 形 痩せた"
+  ],
+  "dj": [
+   "もたれる",
+   "座る",
+   "身をかがめる"
+  ],
+  "de": [
+   "learn",
+   "leap",
+   "lend"
+  ]
+ },
+ {
+  "word": "bow",
+  "pos": "動",
+  "meaning": "お辞儀をする",
+  "ipa": "/baʊ/",
+  "example": "The actors bowed to the audience after the play.",
+  "form": "bowed",
+  "example_ja": "俳優たちは芝居の後、観客にお辞儀をした。",
+  "level": 2,
+  "derived": [
+   "bow 名 お辞儀"
+  ],
+  "dj": [
+   "手を振る",
+   "うなずく",
+   "ひざまずく"
+  ],
+  "de": [
+   "bough",
+   "boy",
+   "blow"
+  ]
+ },
+ {
+  "word": "wave",
+  "pos": "動",
+  "meaning": "手を振る、揺れる",
+  "ipa": "/weɪv/",
+  "example": "The children waved goodbye from the window of the bus.",
+  "form": "waved",
+  "example_ja": "子どもたちはバスの窓からさよならと手を振った。",
+  "level": 1,
+  "derived": [
+   "wave 名 波"
+  ],
+  "dj": [
+   "うなずく",
+   "拍手する",
+   "指さす"
+  ],
+  "de": [
+   "save",
+   "wage",
+   "weave"
+  ]
+ },
+ {
+  "word": "nod",
+  "pos": "動",
+  "meaning": "うなずく",
+  "ipa": "/nɑːd/",
+  "example": "She nodded to show that she understood.",
+  "form": "nodded",
+  "example_ja": "彼女は理解したことを示すためにうなずいた。",
+  "level": 2,
+  "derived": [
+   "nod 名 うなずき"
+  ],
+  "dj": [
+   "首を振る",
+   "お辞儀する",
+   "ほほえむ"
+  ],
+  "de": [
+   "not",
+   "node",
+   "note"
+  ]
+ },
+ {
+  "word": "grab",
+  "pos": "動",
+  "meaning": "〜をひっつかむ",
+  "ipa": "/græb/",
+  "example": "He grabbed his coat and ran out into the rain.",
+  "form": "grabbed",
+  "example_ja": "彼はコートをひっつかんで雨の中へ走り出た。",
+  "level": 2,
+  "derived": [
+   "grab 名 ひったくり"
+  ],
+  "dj": [
+   "〜を放す",
+   "〜を投げる",
+   "〜を拾う"
+  ],
+  "de": [
+   "grad",
+   "crab",
+   "drab"
+  ]
+ },
+ {
+  "word": "seize",
+  "pos": "動",
+  "meaning": "〜をつかむ、奪い取る",
+  "ipa": "/siːz/",
+  "example": "The police seized a large amount of illegal drugs.",
+  "form": "seized",
+  "example_ja": "警察は大量の違法薬物を押収した。",
+  "level": 3,
+  "derived": [
+   "seizure 名 押収、発作"
+  ],
+  "dj": [
+   "〜を手放す",
+   "〜を隠す",
+   "〜を逃す"
+  ],
+  "de": [
+   "size",
+   "sees",
+   "cease"
+  ]
+ },
+ {
+  "word": "snatch",
+  "pos": "動",
+  "meaning": "〜をひったくる",
+  "ipa": "/snætʃ/",
+  "example": "A boy snatched the bag and ran away.",
+  "form": "snatched",
+  "example_ja": "少年がかばんをひったくって逃げた。",
+  "level": 3,
+  "derived": [
+   "snatch 名 ひったくり"
+  ],
+  "dj": [
+   "〜を落とす",
+   "〜を渡す",
+   "〜を引き裂く"
+  ],
+  "de": [
+   "scratch",
+   "match",
+   "catch"
+  ]
+ },
+ {
+  "word": "toss",
+  "pos": "動",
+  "meaning": "〜を軽く投げる",
+  "ipa": "/tɔːs/",
+  "example": "He tossed the ball to his brother across the garden.",
+  "form": "tossed",
+  "example_ja": "彼は庭の向こうの弟にボールを軽く投げた。",
+  "level": 2,
+  "derived": [
+   "toss 名 投げること"
+  ],
+  "dj": [
+   "〜を蹴る",
+   "〜を受け止める",
+   "〜を打つ"
+  ],
+  "de": [
+   "boss",
+   "loss",
+   "tour"
+  ]
+ },
+ {
+  "word": "throw",
+  "pos": "動",
+  "meaning": "〜を投げる",
+  "ipa": "/θroʊ/",
+  "example": "Can you throw the ball farther than your sister?",
+  "form": "throw",
+  "example_ja": "あなたは妹よりボールを遠くへ投げられますか。",
+  "level": 1,
+  "derived": [
+   "thrower 名 投げる人"
+  ],
+  "dj": [
+   "〜を捕まえる",
+   "〜を蹴る",
+   "〜を押す"
+  ],
+  "de": [
+   "throne",
+   "thrive",
+   "through"
+  ]
+ },
+ {
+  "word": "kick",
+  "pos": "動",
+  "meaning": "〜を蹴る",
+  "ipa": "/kɪk/",
+  "example": "He kicked the ball into the net.",
+  "form": "kicked",
+  "example_ja": "彼はボールをネットに蹴り込んだ。",
+  "level": 1,
+  "derived": [
+   "kick 名 キック"
+  ],
+  "dj": [
+   "〜を投げる",
+   "〜を打つ",
+   "〜を踏む"
+  ],
+  "de": [
+   "kink",
+   "pick",
+   "sick"
+  ]
+ },
+ {
+  "word": "stamp",
+  "pos": "動",
+  "meaning": "〜を踏みつける、押印する",
+  "ipa": "/stæmp/",
+  "example": "The child stamped her feet and refused to go to bed.",
+  "form": "stamped",
+  "example_ja": "その子は足を踏み鳴らし、寝るのを嫌がった。",
+  "level": 3,
+  "derived": [
+   "stamp 名 切手"
+  ],
+  "dj": [
+   "〜を撫でる",
+   "〜を蹴る",
+   "〜を引っ張る"
+  ],
+  "de": [
+   "stump",
+   "camp",
+   "stomp"
+  ]
+ },
+ {
+  "word": "tap",
+  "pos": "動",
+  "meaning": "〜を軽くたたく",
+  "ipa": "/tæp/",
+  "example": "Someone tapped me on the shoulder from behind.",
+  "form": "tapped",
+  "example_ja": "誰かが後ろから私の肩を軽くたたいた。",
+  "level": 2,
+  "derived": [
+   "tap 名 蛇口"
+  ],
+  "dj": [
+   "〜を強く殴る",
+   "〜をつかむ",
+   "〜を撫でる"
+  ],
+  "de": [
+   "top",
+   "tip",
+   "tape"
+  ]
+ },
+ {
+  "word": "pat",
+  "pos": "動",
+  "meaning": "〜を軽くたたく、撫でる",
+  "ipa": "/pæt/",
+  "example": "The teacher patted the boy on the head.",
+  "form": "patted",
+  "example_ja": "先生は少年の頭を軽くなでた。",
+  "level": 3,
+  "derived": [
+   "pat 名 軽くたたくこと"
+  ],
+  "dj": [
+   "〜を殴る",
+   "〜を押す",
+   "〜をつねる"
+  ],
+  "de": [
+   "pet",
+   "pad",
+   "path"
+  ]
+ },
+ {
+  "word": "squeeze",
+  "pos": "動",
+  "meaning": "〜を絞る、締めつける",
+  "ipa": "/skwiːz/",
+  "example": "Squeeze a lemon over the fish before you eat it.",
+  "form": "Squeeze",
+  "example_ja": "食べる前に魚にレモンを絞りなさい。",
+  "level": 3,
+  "derived": [
+   "squeeze 名 圧搾"
+  ],
+  "dj": [
+   "〜を伸ばす",
+   "〜を広げる",
+   "〜を叩く"
+  ],
+  "de": [
+   "sneeze",
+   "freeze",
+   "breeze"
+  ]
+ },
+ {
+  "word": "twist",
+  "pos": "動",
+  "meaning": "〜をひねる、ねじる",
+  "ipa": "/twɪst/",
+  "example": "He twisted his ankle while playing soccer.",
+  "form": "twisted",
+  "example_ja": "彼はサッカー中に足首をひねった。",
+  "level": 2,
+  "derived": [
+   "twisted 形 ねじれた"
+  ],
+  "dj": [
+   "〜を伸ばす",
+   "〜を折る",
+   "〜を引く"
+  ],
+  "de": [
+   "twice",
+   "wrist",
+   "twin"
+  ]
+ },
+ {
+  "word": "roll",
+  "pos": "動",
+  "meaning": "転がる、〜を転がす",
+  "ipa": "/roʊl/",
+  "example": "The ball rolled down the hill and into the river.",
+  "form": "rolled",
+  "example_ja": "ボールは丘を転がり落ちて川に入った。",
+  "level": 1,
+  "derived": [
+   "roller 名 ローラー"
+  ],
+  "dj": [
+   "滑る",
+   "跳ねる",
+   "止まる"
+  ],
+  "de": [
+   "role",
+   "toll",
+   "poll"
+  ]
+ },
+ {
+  "word": "spin",
+  "pos": "動",
+  "meaning": "回る、〜を回転させる",
+  "ipa": "/spɪn/",
+  "example": "The skater spun faster and faster on the ice.",
+  "form": "spun",
+  "example_ja": "スケーターは氷の上でどんどん速く回った。",
+  "level": 2,
+  "derived": [
+   "spin 名 回転"
+  ],
+  "dj": [
+   "転がる",
+   "揺れる",
+   "傾く"
+  ],
+  "de": [
+   "spine",
+   "spit",
+   "skin"
+  ]
+ },
+ {
+  "word": "swing",
+  "pos": "動",
+  "meaning": "揺れる、〜を振る",
+  "ipa": "/swɪŋ/",
+  "example": "The children swung their arms as they marched.",
+  "form": "swung",
+  "example_ja": "子どもたちは行進しながら腕を振った。",
+  "level": 2,
+  "derived": [
+   "swing 名 ブランコ"
+  ],
+  "dj": [
+   "〜を回す",
+   "〜を落とす",
+   "〜を押す"
+  ],
+  "de": [
+   "swim",
+   "sting",
+   "string"
+  ]
+ },
+ {
+  "word": "wrap",
+  "pos": "動",
+  "meaning": "〜を包む、巻きつける",
+  "ipa": "/ræp/",
+  "example": "She wrapped the gift in blue paper.",
+  "form": "wrapped",
+  "example_ja": "彼女は贈り物を青い紙で包んだ。",
+  "level": 2,
+  "derived": [
+   "wrapping 名 包装"
+  ],
+  "dj": [
+   "〜を開ける",
+   "〜を結ぶ",
+   "〜を置く"
+  ],
+  "de": [
+   "rap",
+   "warp",
+   "trap"
+  ]
+ },
+ {
+  "word": "stack",
+  "pos": "動",
+  "meaning": "〜を積み重ねる",
+  "ipa": "/stæk/",
+  "example": "He stacked the books on the shelf by the window.",
+  "form": "stacked",
+  "example_ja": "彼は窓際の棚に本を積み重ねた。",
+  "level": 3,
+  "derived": [
+   "stack 名 積み重ね"
+  ],
+  "dj": [
+   "〜を並べる",
+   "〜を崩す",
+   "〜を運ぶ"
+  ],
+  "de": [
+   "stick",
+   "snack",
+   "track"
+  ]
+ },
+ {
+  "word": "dig",
+  "pos": "動",
+  "meaning": "〜を掘る",
+  "ipa": "/dɪg/",
+  "example": "The dog dug a deep hole in the garden.",
+  "form": "dug",
+  "example_ja": "犬は庭に深い穴を掘った。",
+  "level": 1,
+  "derived": [
+   "digger 名 掘る人"
+  ],
+  "dj": [
+   "〜を埋める",
+   "〜を耕す",
+   "〜を叩く"
+  ],
+  "de": [
+   "dip",
+   "dim",
+   "big"
+  ]
+ },
+ {
+  "word": "bury",
+  "pos": "動",
+  "meaning": "〜を埋める、葬る",
+  "ipa": "/ˈberi/",
+  "example": "The squirrel buried nuts under the old tree.",
+  "form": "buried",
+  "example_ja": "リスは古い木の下にどんぐりを埋めた。",
+  "level": 2,
+  "derived": [
+   "burial 名 埋葬"
+  ],
+  "dj": [
+   "〜を掘る",
+   "〜を隠す",
+   "〜を捨てる"
+  ],
+  "de": [
+   "berry",
+   "busy",
+   "carry"
+  ]
+ },
+ {
+  "word": "plant",
+  "pos": "動",
+  "meaning": "〜を植える",
+  "ipa": "/plænt/",
+  "example": "We planted a cherry tree in the schoolyard.",
+  "form": "planted",
+  "example_ja": "私たちは校庭に桜の木を植えた。",
+  "level": 1,
+  "derived": [
+   "plantation 名 農園"
+  ],
+  "dj": [
+   "〜を切る",
+   "〜を育てる",
+   "〜を刈る"
+  ],
+  "de": [
+   "plan",
+   "plain",
+   "plane"
+  ]
+ },
+ {
+  "word": "float",
+  "pos": "動",
+  "meaning": "浮かぶ、漂う",
+  "ipa": "/floʊt/",
+  "example": "Leaves floated down the stream.",
+  "form": "floated",
+  "example_ja": "木の葉が小川を流れていった。",
+  "level": 2,
+  "derived": [
+   "float 名 浮き"
+  ],
+  "dj": [
+   "沈む",
+   "泳ぐ",
+   "流れ落ちる"
+  ],
+  "de": [
+   "flood",
+   "flow",
+   "boat"
+  ]
+ },
+ {
+  "word": "sink",
+  "pos": "動",
+  "meaning": "沈む、〜を沈める",
+  "ipa": "/sɪŋk/",
+  "example": "The ship sank in the middle of the night.",
+  "form": "sank",
+  "example_ja": "船は真夜中に沈んだ。",
+  "level": 2,
+  "derived": [
+   "sink 名 流し台"
+  ],
+  "dj": [
+   "浮かぶ",
+   "傾く",
+   "漂う"
+  ],
+  "de": [
+   "think",
+   "sing",
+   "link"
+  ]
+ },
+ {
+  "word": "swim",
+  "pos": "動",
+  "meaning": "泳ぐ",
+  "ipa": "/swɪm/",
+  "example": "My brother can swim a hundred meters without stopping.",
+  "form": "swim",
+  "example_ja": "兄は止まらずに100メートル泳げる。",
+  "level": 1,
+  "derived": [
+   "swimmer 名 泳ぐ人"
+  ],
+  "dj": [
+   "潜る",
+   "浮かぶ",
+   "走る"
+  ],
+  "de": [
+   "swing",
+   "swam",
+   "slim"
+  ]
+ },
+ {
+  "word": "dive",
+  "pos": "動",
+  "meaning": "飛び込む、潜る",
+  "ipa": "/daɪv/",
+  "example": "They dove into the lake to cool off.",
+  "form": "dove",
+  "example_ja": "彼らは涼むために湖に飛び込んだ。",
+  "level": 2,
+  "derived": [
+   "diver 名 潜水者"
+  ],
+  "dj": [
+   "跳ぶ",
+   "浮かぶ",
+   "沈む"
+  ],
+  "de": [
+   "drive",
+   "dime",
+   "dine"
+  ]
+ },
+ {
+  "word": "fly",
+  "pos": "動",
+  "meaning": "飛ぶ、〜を操縦する",
+  "ipa": "/flaɪ/",
+  "example": "Birds fly south when winter comes.",
+  "form": "fly",
+  "example_ja": "冬が来ると鳥は南へ飛んでいく。",
+  "level": 1,
+  "derived": [
+   "flight 名 飛行"
+  ],
+  "dj": [
+   "走る",
+   "泳ぐ",
+   "跳ねる"
+  ],
+  "de": [
+   "fry",
+   "flee",
+   "flow"
+  ]
+ },
+ {
+  "word": "depart",
+  "pos": "動",
+  "meaning": "出発する",
+  "ipa": "/dɪˈpɑːrt/",
+  "example": "The train departs from platform three at noon.",
+  "form": "departs",
+  "example_ja": "列車は正午に3番線から出発する。",
+  "level": 3,
+  "derived": [
+   "departure 名 出発"
+  ],
+  "dj": [
+   "到着する",
+   "戻る",
+   "乗り換える"
+  ],
+  "de": [
+   "deport",
+   "depend",
+   "deposit"
+  ]
+ },
+ {
+  "word": "arrive",
+  "pos": "動",
+  "meaning": "到着する",
+  "ipa": "/əˈraɪv/",
+  "example": "We arrived at the station ten minutes early.",
+  "form": "arrived",
+  "example_ja": "私たちは駅に10分早く到着した。",
+  "level": 1,
+  "derived": [
+   "arrival 名 到着"
+  ],
+  "dj": [
+   "出発する",
+   "通過する",
+   "乗る"
+  ],
+  "de": [
+   "derive",
+   "drive",
+   "revive"
+  ]
+ },
+ {
+  "word": "trudge",
+  "pos": "動",
+  "meaning": "とぼとぼ歩く",
+  "ipa": "/trʌdʒ/",
+  "example": "We trudged through the deep snow to the village.",
+  "form": "trudged",
+  "example_ja": "私たちは深い雪の中をとぼとぼ歩いて村へ向かった。",
+  "level": 3,
+  "derived": [
+   "trudge 名 重い足取り"
+  ],
+  "dj": [
+   "軽やかに跳ぶ",
+   "駆け抜ける",
+   "滑る"
+  ],
+  "de": [
+   "judge",
+   "drudge",
+   "grudge"
+  ]
+ },
+ {
+  "word": "retreat",
+  "pos": "動",
+  "meaning": "退く、後退する",
+  "ipa": "/rɪˈtriːt/",
+  "example": "The army retreated when the storm arrived.",
+  "form": "retreated",
+  "example_ja": "嵐が来ると軍は後退した。",
+  "level": 3,
+  "derived": [
+   "retreat 名 退却"
+  ],
+  "dj": [
+   "前進する",
+   "攻撃する",
+   "逃げ出す"
+  ],
+  "de": [
+   "treat",
+   "repeat",
+   "defeat"
+  ]
+ },
+ {
+  "word": "advance",
+  "pos": "動",
+  "meaning": "前進する、進歩する",
+  "ipa": "/ədˈvæns/",
+  "example": "The soldiers advanced slowly across the field.",
+  "form": "advanced",
+  "example_ja": "兵士たちは野原をゆっくり前進した。",
+  "level": 2,
+  "derived": [
+   "advanced 形 進んだ"
+  ],
+  "dj": [
+   "後退する",
+   "停止する",
+   "逃げる"
+  ],
+  "de": [
+   "advise",
+   "adventure",
+   "avenge"
+  ]
+ },
+ {
+  "word": "chase",
+  "pos": "動",
+  "meaning": "〜を追いかける",
+  "ipa": "/tʃeɪs/",
+  "example": "The police chased the thief through the market.",
+  "form": "chased",
+  "example_ja": "警察は市場を通って泥棒を追いかけた。",
+  "level": 2,
+  "derived": [
+   "chase 名 追跡"
+  ],
+  "dj": [
+   "〜を逃がす",
+   "〜を見つける",
+   "〜を呼ぶ"
+  ],
+  "de": [
+   "chaise",
+   "chose",
+   "case"
+  ]
+ },
+ {
+  "word": "pursue",
+  "pos": "動",
+  "meaning": "〜を追求する、追跡する",
+  "ipa": "/pɚˈsuː/",
+  "example": "She decided to pursue her dream of becoming a doctor.",
+  "form": "pursue",
+  "example_ja": "彼女は医者になるという夢を追うことに決めた。",
+  "level": 3,
+  "derived": [
+   "pursuit 名 追求"
+  ],
+  "dj": [
+   "〜を諦める",
+   "〜を無視する",
+   "〜を避ける"
+  ],
+  "de": [
+   "persuade",
+   "pursuit",
+   "peruse"
+  ]
+ },
+ {
+  "word": "escape",
+  "pos": "動",
+  "meaning": "逃げる、〜を免れる",
+  "ipa": "/ɪˈskeɪp/",
+  "example": "Two prisoners escaped from the jail last night.",
+  "form": "escaped",
+  "example_ja": "昨夜2人の囚人が刑務所から脱走した。",
+  "level": 2,
+  "derived": [
+   "escape 名 脱出"
+  ],
+  "dj": [
+   "捕まる",
+   "隠れる",
+   "迷う"
+  ],
+  "de": [
+   "scape",
+   "skate",
+   "escort"
+  ]
+ },
+ {
+  "word": "flee",
+  "pos": "動",
+  "meaning": "逃げる",
+  "ipa": "/fliː/",
+  "example": "Thousands of people fled the city before the flood.",
+  "form": "fled",
+  "example_ja": "洪水の前に何千人もの人々が街から避難した。",
+  "level": 3,
+  "derived": [
+   "flight 名 逃走"
+  ],
+  "dj": [
+   "隠れる",
+   "戻る",
+   "戦う"
+  ],
+  "de": [
+   "free",
+   "flea",
+   "flew"
+  ]
+ },
+ {
+  "word": "roam",
+  "pos": "動",
+  "meaning": "歩き回る、放浪する",
+  "ipa": "/roʊm/",
+  "example": "Wild horses roam freely across the plains.",
+  "form": "roam",
+  "example_ja": "野生の馬が平原を自由に歩き回っている。",
+  "level": 3,
+  "derived": [
+   "roaming 形 放浪の"
+  ],
+  "dj": [
+   "眠る",
+   "群がる",
+   "立ち止まる"
+  ],
+  "de": [
+   "room",
+   "foam",
+   "loam"
+  ]
+ },
+ {
+  "word": "cross",
+  "pos": "動",
+  "meaning": "〜を横切る、渡る",
+  "ipa": "/krɔːs/",
+  "example": "Look both ways before you cross the street.",
+  "form": "cross",
+  "example_ja": "道を渡る前に左右を確認しなさい。",
+  "level": 1,
+  "derived": [
+   "crossing 名 交差点"
+  ],
+  "dj": [
+   "〜を沿って歩く",
+   "〜を曲がる",
+   "〜を飛ぶ"
+  ],
+  "de": [
+   "cost",
+   "crush",
+   "gross"
+  ]
+ },
+ {
+  "word": "march",
+  "pos": "動",
+  "meaning": "行進する",
+  "ipa": "/mɑːrtʃ/",
+  "example": "The band marched down the main street.",
+  "form": "marched",
+  "example_ja": "楽団は大通りを行進した。",
+  "level": 2,
+  "derived": [
+   "march 名 行進"
+  ],
+  "dj": [
+   "駆け足で行く",
+   "ゆっくり歩く",
+   "整列する"
+  ],
+  "de": [
+   "match",
+   "marsh",
+   "marry"
+  ]
+ },
+ {
+  "word": "hike",
+  "pos": "動",
+  "meaning": "ハイキングをする",
+  "ipa": "/haɪk/",
+  "example": "We hiked up the mountain on Sunday.",
+  "form": "hiked",
+  "example_ja": "私たちは日曜日に山をハイキングで登った。",
+  "level": 2,
+  "derived": [
+   "hiker 名 ハイカー"
+  ],
+  "dj": [
+   "登山する",
+   "泳ぐ",
+   "自転車で走る"
+  ],
+  "de": [
+   "hide",
+   "bike",
+   "hire"
+  ]
+ },
+ {
+  "word": "stagger",
+  "pos": "動",
+  "meaning": "よろめく、よろよろ歩く",
+  "ipa": "/ˈstægər/",
+  "example": "He staggered home after the long race.",
+  "form": "staggered",
+  "example_ja": "彼は長いレースの後、よろよろと家に帰った。",
+  "level": 3,
+  "derived": [
+   "staggering 形 驚くべき"
+  ],
+  "dj": [
+   "滑る",
+   "跳ねる",
+   "のろのろ進む"
+  ],
+  "de": [
+   "swagger",
+   "dagger",
+   "beggar"
+  ]
+ },
+ {
+  "word": "dash",
+  "pos": "動",
+  "meaning": "突進する、疾走する",
+  "ipa": "/dæʃ/",
+  "example": "She dashed to the station to catch the first train.",
+  "form": "dashed",
+  "example_ja": "彼女は始発に乗ろうと駅へ駆け込んだ。",
+  "level": 3,
+  "derived": [
+   "dash 名 疾走"
+  ],
+  "dj": [
+   "ゆっくり歩く",
+   "忍び寄る",
+   "よろめく"
+  ],
+  "de": [
+   "dish",
+   "cash",
+   "crash"
+  ]
+ },
+ {
+  "word": "sprint",
+  "pos": "動",
+  "meaning": "全力疾走する",
+  "ipa": "/sprɪnt/",
+  "example": "The runners sprinted to the finish line.",
+  "form": "sprinted",
+  "example_ja": "走者たちはゴールまで全力疾走した。",
+  "level": 3,
+  "derived": [
+   "sprinter 名 短距離走者"
+  ],
+  "dj": [
+   "ゆっくり走る",
+   "跳ぶ",
+   "歩く"
+  ],
+  "de": [
+   "print",
+   "sprain",
+   "sprang"
+  ]
+ },
+ {
+  "word": "gather",
+  "pos": "動",
+  "meaning": "集まる、〜を集める",
+  "ipa": "/ˈɡæðər/",
+  "example": "Students gathered in the gym for the ceremony.",
+  "form": "gathered",
+  "example_ja": "生徒たちは式のために体育館に集まった。",
+  "level": 1,
+  "derived": [
+   "gathering 名 集まり"
+  ],
+  "dj": [
+   "散らばる",
+   "帰る",
+   "並ぶ"
+  ],
+  "de": [
+   "father",
+   "rather",
+   "bother"
+  ]
+ },
+ {
+  "word": "scatter",
+  "pos": "動",
+  "meaning": "〜をまき散らす、散らばる",
+  "ipa": "/ˈskætər/",
+  "example": "The wind scattered the papers across the room.",
+  "form": "scattered",
+  "example_ja": "風が書類を部屋中に散らかした。",
+  "level": 3,
+  "derived": [
+   "scattered 形 散在した"
+  ],
+  "dj": [
+   "〜を集める",
+   "〜を拾う",
+   "〜を積む"
+  ],
+  "de": [
+   "shatter",
+   "matter",
+   "flatter"
+  ]
+ },
+ {
+  "word": "stare",
+  "pos": "動",
+  "meaning": "じっと見つめる",
+  "ipa": "/ster/",
+  "example": "The boy stared at the huge dinosaur in the museum.",
+  "form": "stared",
+  "example_ja": "少年は博物館の巨大な恐竜をじっと見つめた。",
+  "level": 2,
+  "derived": [
+   "stare 名 凝視"
+  ],
+  "dj": [
+   "ちらっと見る",
+   "目をそらす",
+   "まばたきする"
+  ],
+  "de": [
+   "star",
+   "stair",
+   "share"
+  ]
+ },
+ {
+  "word": "glance",
+  "pos": "動",
+  "meaning": "ちらりと見る",
+  "ipa": "/ɡlæns/",
+  "example": "She glanced at her watch and stood up.",
+  "form": "glanced",
+  "example_ja": "彼女は腕時計をちらりと見て立ち上がった。",
+  "level": 2,
+  "derived": [
+   "glance 名 一瞥"
+  ],
+  "dj": [
+   "じっと見る",
+   "にらむ",
+   "見回す"
+  ],
+  "de": [
+   "glad",
+   "glare",
+   "chance"
+  ]
+ },
+ {
+  "word": "gaze",
+  "pos": "動",
+  "meaning": "じっと見つめる",
+  "ipa": "/ɡeɪz/",
+  "example": "We gazed at the stars until midnight.",
+  "form": "gazed",
+  "example_ja": "私たちは真夜中まで星を見つめていた。",
+  "level": 3,
+  "derived": [
+   "gaze 名 凝視"
+  ],
+  "dj": [
+   "ちらっと見る",
+   "目を閉じる",
+   "にらむ"
+  ],
+  "de": [
+   "graze",
+   "haze",
+   "maze"
+  ]
+ },
+ {
+  "word": "peek",
+  "pos": "動",
+  "meaning": "のぞき見る",
+  "ipa": "/piːk/",
+  "example": "The child peeked through the door to see the presents.",
+  "form": "peeked",
+  "example_ja": "子どもはプレゼントを見ようとドアからのぞいた。",
+  "level": 3,
+  "derived": [
+   "peek 名 のぞき見"
+  ],
+  "dj": [
+   "凝視する",
+   "見回す",
+   "目をそらす"
+  ],
+  "de": [
+   "peak",
+   "pick",
+   "speak"
+  ]
+ },
+ {
+  "word": "glare",
+  "pos": "動",
+  "meaning": "にらみつける、まぶしく光る",
+  "ipa": "/ɡler/",
+  "example": "He glared at me angrily but said nothing.",
+  "form": "glared",
+  "example_ja": "彼は怒って私をにらんだが何も言わなかった。",
+  "level": 3,
+  "derived": [
+   "glare 名 にらみ"
+  ],
+  "dj": [
+   "ちらっと見る",
+   "ほほえむ",
+   "見つめる"
+  ],
+  "de": [
+   "glass",
+   "flare",
+   "blare"
+  ]
+ },
+ {
+  "word": "whisper",
+  "pos": "動",
+  "meaning": "ささやく",
+  "ipa": "/ˈwɪspər/",
+  "example": "She whispered something to her friend during the class.",
+  "form": "whispered",
+  "example_ja": "彼女は授業中に友達に何かをささやいた。",
+  "level": 2,
+  "derived": [
+   "whisper 名 ささやき"
+  ],
+  "dj": [
+   "叫ぶ",
+   "つぶやく",
+   "ため息をつく"
+  ],
+  "de": [
+   "whistle",
+   "whiskey",
+   "whimper"
+  ]
+ },
+ {
+  "word": "shout",
+  "pos": "動",
+  "meaning": "叫ぶ、大声で言う",
+  "ipa": "/ʃaʊt/",
+  "example": "Don't shout at the dog; it will be scared.",
+  "form": "shout",
+  "example_ja": "犬に怒鳴らないで、怖がるから。",
+  "level": 1,
+  "derived": [
+   "shout 名 叫び声"
+  ],
+  "dj": [
+   "ささやく",
+   "歌う",
+   "泣く"
+  ],
+  "de": [
+   "shot",
+   "scout",
+   "south"
+  ]
+ },
+ {
+  "word": "sigh",
+  "pos": "動",
+  "meaning": "ため息をつく",
+  "ipa": "/saɪ/",
+  "example": "He sighed with relief when the exam was over.",
+  "form": "sighed",
+  "example_ja": "試験が終わって彼はほっとため息をついた。",
+  "level": 3,
+  "derived": [
+   "sigh 名 ため息"
+  ],
+  "dj": [
+   "あくびをする",
+   "笑う",
+   "うなる"
+  ],
+  "de": [
+   "sign",
+   "sight",
+   "side"
+  ]
+ },
+ {
+  "word": "yawn",
+  "pos": "動",
+  "meaning": "あくびをする",
+  "ipa": "/jɔːn/",
+  "example": "I tried not to yawn during the long meeting.",
+  "form": "yawn",
+  "example_ja": "長い会議の間、私はあくびをしないようにした。",
+  "level": 3,
+  "derived": [
+   "yawn 名 あくび"
+  ],
+  "dj": [
+   "ため息をつく",
+   "くしゃみをする",
+   "居眠りする"
+  ],
+  "de": [
+   "yarn",
+   "dawn",
+   "lawn"
+  ]
+ },
+ {
+  "word": "sneeze",
+  "pos": "動",
+  "meaning": "くしゃみをする",
+  "ipa": "/sniːz/",
+  "example": "The dust made me sneeze again and again.",
+  "form": "sneeze",
+  "example_ja": "ほこりのせいで私は何度もくしゃみをした。",
+  "level": 3,
+  "derived": [
+   "sneeze 名 くしゃみ"
+  ],
+  "dj": [
+   "咳をする",
+   "あくびをする",
+   "鼻をかむ"
+  ],
+  "de": [
+   "squeeze",
+   "freeze",
+   "breeze"
+  ]
+ },
+ {
+  "word": "breathe",
+  "pos": "動",
+  "meaning": "呼吸する",
+  "ipa": "/briːð/",
+  "example": "Breathe deeply and try to relax.",
+  "form": "Breathe",
+  "example_ja": "深く息をして、リラックスするようにしなさい。",
+  "level": 2,
+  "derived": [
+   "breath 名 息"
+  ],
+  "dj": [
+   "〜を吐く",
+   "〜を吸い込む",
+   "〜を吹く"
+  ],
+  "de": [
+   "bathe",
+   "breath",
+   "breed"
+  ]
+ },
+ {
+  "word": "blink",
+  "pos": "動",
+  "meaning": "まばたきする",
+  "ipa": "/blɪŋk/",
+  "example": "She blinked in the bright sunlight.",
+  "form": "blinked",
+  "example_ja": "彼女はまぶしい日差しの中でまばたきした。",
+  "level": 3,
+  "derived": [
+   "blink 名 まばたき"
+  ],
+  "dj": [
+   "目を閉じる",
+   "にらむ",
+   "見つめる"
+  ],
+  "de": [
+   "blank",
+   "block",
+   "brink"
+  ]
+ },
+ {
+  "word": "shiver",
+  "pos": "動",
+  "meaning": "震える（寒さ・恐怖で）",
+  "ipa": "/ˈʃɪvər/",
+  "example": "The boy shivered in his wet clothes.",
+  "form": "shivered",
+  "example_ja": "少年は濡れた服で震えていた。",
+  "level": 3,
+  "derived": [
+   "shiver 名 身震い"
+  ],
+  "dj": [
+   "汗をかく",
+   "揺れる",
+   "逃げる"
+  ],
+  "de": [
+   "sliver",
+   "shaver",
+   "deliver"
+  ]
+ },
+ {
+  "word": "tremble",
+  "pos": "動",
+  "meaning": "震える、揺れる",
+  "ipa": "/ˈtrembəl/",
+  "example": "Her hands trembled as she opened the letter.",
+  "form": "trembled",
+  "example_ja": "手紙を開けるとき、彼女の手は震えた。",
+  "level": 3,
+  "derived": [
+   "trembling 形 震える"
+  ],
+  "dj": [
+   "輝く",
+   "揺れる",
+   "握る"
+  ],
+  "de": [
+   "tumble",
+   "crumble",
+   "gamble"
+  ]
+ },
+ {
+  "word": "rub",
+  "pos": "動",
+  "meaning": "〜をこする、さする",
+  "ipa": "/rʌb/",
+  "example": "He rubbed his eyes and looked at the clock.",
+  "form": "rubbed",
+  "example_ja": "彼は目をこすって時計を見た。",
+  "level": 2,
+  "derived": [
+   "rub 名 こすること"
+  ],
+  "dj": [
+   "〜を叩く",
+   "〜を洗う",
+   "〜を引っかく"
+  ],
+  "de": [
+   "rob",
+   "tub",
+   "rib"
+  ]
+ },
+ {
+  "word": "scratch",
+  "pos": "動",
+  "meaning": "〜をひっかく、かく",
+  "ipa": "/skrætʃ/",
+  "example": "The cat scratched the sofa with its sharp claws.",
+  "form": "scratched",
+  "example_ja": "猫は鋭い爪でソファをひっかいた。",
+  "level": 2,
+  "derived": [
+   "scratch 名 ひっかき傷"
+  ],
+  "dj": [
+   "〜をこする",
+   "〜をつまむ",
+   "〜を叩く"
+  ],
+  "de": [
+   "stretch",
+   "sketch",
+   "snatch"
+  ]
+ },
+ {
+  "word": "pinch",
+  "pos": "動",
+  "meaning": "〜をつねる、つまむ",
+  "ipa": "/pɪntʃ/",
+  "example": "She pinched her arm to see if she was dreaming.",
+  "form": "pinched",
+  "example_ja": "彼女は夢かどうか確かめるために腕をつねった。",
+  "level": 3,
+  "derived": [
+   "pinch 名 ひとつまみ"
+  ],
+  "dj": [
+   "〜をたたく",
+   "〜をなでる",
+   "〜を押す"
+  ],
+  "de": [
+   "punch",
+   "pitch",
+   "inch"
+  ]
+ },
+ {
+  "word": "tug",
+  "pos": "動",
+  "meaning": "〜をぐいと引く",
+  "ipa": "/tʌɡ/",
+  "example": "The child tugged at her mother's sleeve.",
+  "form": "tugged",
+  "example_ja": "その子は母親の袖をぐいと引っ張った。",
+  "level": 3,
+  "derived": [
+   "tug 名 ぐいと引くこと"
+  ],
+  "dj": [
+   "〜を押す",
+   "〜をたたく",
+   "〜を放す"
+  ],
+  "de": [
+   "tag",
+   "hug",
+   "rug"
+  ]
+ },
+ {
+  "word": "hug",
+  "pos": "動",
+  "meaning": "〜を抱きしめる",
+  "ipa": "/hʌɡ/",
+  "example": "He hugged his mother at the airport.",
+  "form": "hugged",
+  "example_ja": "彼は空港で母親を抱きしめた。",
+  "level": 1,
+  "derived": [
+   "hug 名 抱擁"
+  ],
+  "dj": [
+   "〜を殴る",
+   "〜を握る",
+   "〜に挨拶する"
+  ],
+  "de": [
+   "hang",
+   "hog",
+   "huge"
+  ]
+ },
+ {
+  "word": "embrace",
+  "pos": "動",
+  "meaning": "〜を抱擁する、受け入れる",
+  "ipa": "/ɪmˈbreɪs/",
+  "example": "The two friends embraced after many years apart.",
+  "form": "embraced",
+  "example_ja": "二人の友人は長い年月を経て抱き合った。",
+  "level": 3,
+  "derived": [
+   "embrace 名 抱擁"
+  ],
+  "dj": [
+   "〜を拒む",
+   "〜を握る",
+   "〜をなだめる"
+  ],
+  "de": [
+   "embarrass",
+   "brace",
+   "erase"
+  ]
+ },
+ {
+  "word": "tilt",
+  "pos": "動",
+  "meaning": "傾く、〜を傾ける",
+  "ipa": "/tɪlt/",
+  "example": "She tilted her head and smiled at me.",
+  "form": "tilted",
+  "example_ja": "彼女は首をかしげて私にほほえんだ。",
+  "level": 3,
+  "derived": [
+   "tilt 名 傾き"
+  ],
+  "dj": [
+   "〜を回す",
+   "〜を伸ばす",
+   "〜を下げる"
+  ],
+  "de": [
+   "tile",
+   "till",
+   "tint"
+  ]
+ },
+ {
+  "word": "flip",
+  "pos": "動",
+  "meaning": "〜をひっくり返す",
+  "ipa": "/flɪp/",
+  "example": "Flip the pancake when the edge turns brown.",
+  "form": "Flip",
+  "example_ja": "縁が茶色くなったらパンケーキをひっくり返しなさい。",
+  "level": 3,
+  "derived": [
+   "flip 名 宙返り"
+  ],
+  "dj": [
+   "〜を焼く",
+   "〜を混ぜる",
+   "〜を折る"
+  ],
+  "de": [
+   "flap",
+   "slip",
+   "flop"
+  ]
+ },
+ {
+  "word": "hop",
+  "pos": "動",
+  "meaning": "ぴょんぴょん跳ぶ",
+  "ipa": "/hɑːp/",
+  "example": "The little rabbit hopped across the garden.",
+  "form": "hopped",
+  "example_ja": "小さなうさぎが庭を跳ねていった。",
+  "level": 2,
+  "derived": [
+   "hop 名 ひと跳び"
+  ],
+  "dj": [
+   "這う",
+   "走る",
+   "飛ぶ"
+  ],
+  "de": [
+   "hope",
+   "hip",
+   "shop"
+  ]
+ },
+ {
+  "word": "hurl",
+  "pos": "動",
+  "meaning": "〜を力いっぱい投げる",
+  "ipa": "/hɝːl/",
+  "example": "The protesters hurled stones at the police.",
+  "form": "hurled",
+  "example_ja": "抗議者たちは警官に石を投げつけた。",
+  "level": 3,
+  "derived": [
+   "hurl 名 強投"
+  ],
+  "dj": [
+   "〜を軽く投げる",
+   "〜を受ける",
+   "〜を拾う"
+  ],
+  "de": [
+   "hurt",
+   "curl",
+   "whirl"
+  ]
+ },
+ {
+  "word": "fling",
+  "pos": "動",
+  "meaning": "〜を投げつける",
+  "ipa": "/flɪŋ/",
+  "example": "She flung her bag onto the sofa and sat down.",
+  "form": "flung",
+  "example_ja": "彼女はかばんをソファに放り投げて座った。",
+  "level": 3,
+  "derived": [
+   "fling 名 投げること"
+  ],
+  "dj": [
+   "〜を置く",
+   "〜を運ぶ",
+   "〜を持つ"
+  ],
+  "de": [
+   "sling",
+   "flip",
+   "cling"
+  ]
+ },
+ {
+  "word": "sprinkle",
+  "pos": "動",
+  "meaning": "〜をまく、ふりかける",
+  "ipa": "/ˈsprɪŋkəl/",
+  "example": "Sprinkle some sugar on the toast.",
+  "form": "Sprinkle",
+  "example_ja": "トーストに砂糖を少しふりかけなさい。",
+  "level": 3,
+  "derived": [
+   "sprinkler 名 散水機"
+  ],
+  "dj": [
+   "〜を注ぐ",
+   "〜を混ぜる",
+   "〜を塗る"
+  ],
+  "de": [
+   "sparkle",
+   "wrinkle",
+   "crinkle"
+  ]
+ },
+ {
+  "word": "scoop",
+  "pos": "動",
+  "meaning": "〜をすくう",
+  "ipa": "/skuːp/",
+  "example": "He scooped the ice cream into a bowl.",
+  "form": "scooped",
+  "example_ja": "彼はアイスクリームをボウルにすくい入れた。",
+  "level": 3,
+  "derived": [
+   "scoop 名 スプーン"
+  ],
+  "dj": [
+   "〜を注ぐ",
+   "〜を切る",
+   "〜を混ぜる"
+  ],
+  "de": [
+   "scope",
+   "soup",
+   "stoop"
+  ]
+ },
+ {
+  "word": "peel",
+  "pos": "動",
+  "meaning": "〜の皮をむく",
+  "ipa": "/piːl/",
+  "example": "Peel the apples and cut them into thin slices.",
+  "form": "Peel",
+  "example_ja": "りんごの皮をむいて薄く切りなさい。",
+  "level": 2,
+  "derived": [
+   "peel 名 皮"
+  ],
+  "dj": [
+   "〜を刻む",
+   "〜を洗う",
+   "〜を焼く"
+  ],
+  "de": [
+   "peal",
+   "feel",
+   "pill"
+  ]
+ },
+ {
+  "word": "slice",
+  "pos": "動",
+  "meaning": "〜を薄く切る",
+  "ipa": "/slaɪs/",
+  "example": "She sliced the bread and made sandwiches.",
+  "form": "sliced",
+  "example_ja": "彼女はパンを薄く切ってサンドイッチを作った。",
+  "level": 2,
+  "derived": [
+   "slice 名 一切れ"
+  ],
+  "dj": [
+   "〜をつぶす",
+   "〜を混ぜる",
+   "〜をむく"
+  ],
+  "de": [
+   "slide",
+   "spice",
+   "slime"
+  ]
+ },
+ {
+  "word": "dip",
+  "pos": "動",
+  "meaning": "〜を浸す、ちょっと浸かる",
+  "ipa": "/dɪp/",
+  "example": "Dip the bread in the soup before you eat it.",
+  "form": "Dip",
+  "example_ja": "食べる前にパンをスープに浸しなさい。",
+  "level": 3,
+  "derived": [
+   "dip 名 浸すこと"
+  ],
+  "dj": [
+   "〜を絞る",
+   "〜を注ぐ",
+   "〜を振る"
+  ],
+  "de": [
+   "dig",
+   "drip",
+   "tip"
+  ]
+ }
+]

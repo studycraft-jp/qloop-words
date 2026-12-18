@@ -1,0 +1,1699 @@
+[
+ {
+  "word": "gap",
+  "pos": "名",
+  "meaning": "隙間、格差",
+  "ipa": "/ɡæp/",
+  "example": "There is still a large gap between the rich and the poor in many countries.",
+  "form": "gap",
+  "example_ja": "多くの国で、富裕層と貧困層の間には今も大きな格差がある。",
+  "level": 2,
+  "derived": [
+   "gappy 形 隙間のある"
+  ],
+  "dj": [
+   "利益",
+   "境界",
+   "証拠"
+  ],
+  "de": [
+   "gape",
+   "cap",
+   "gasp"
+  ]
+ },
+ {
+  "word": "garlic",
+  "pos": "名",
+  "meaning": "ニンニク",
+  "ipa": "/ˈɡɑːrlɪk/",
+  "example": "My grandmother adds plenty of garlic to the soup to give it more flavor.",
+  "form": "garlic",
+  "example_ja": "祖母はスープにたっぷりニンニクを入れて風味を増す。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "ショウガ",
+   "タマネギ",
+   "唐辛子"
+  ],
+  "de": [
+   "garment",
+   "garnish",
+   "gallic"
+  ]
+ },
+ {
+  "word": "gasp",
+  "pos": "動",
+  "meaning": "はっと息をのむ、あえぐ",
+  "ipa": "/ɡæsp/",
+  "example": "The audience gasped when the magician suddenly disappeared from the stage.",
+  "form": "gasped",
+  "example_ja": "マジシャンが突然舞台から消えると、観客ははっと息をのんだ。",
+  "level": 2,
+  "derived": [
+   "gasp 名 息をのむこと"
+  ],
+  "dj": [
+   "大声で笑う",
+   "ため息をつく",
+   "拍手する"
+  ],
+  "de": [
+   "grasp",
+   "gaze",
+   "gulp"
+  ]
+ },
+ {
+  "word": "gear",
+  "pos": "名",
+  "meaning": "装置、道具一式、ギア",
+  "ipa": "/ɡɪr/",
+  "example": "The climbers checked all their gear carefully before starting the long hike.",
+  "form": "gear",
+  "example_ja": "登山者たちは長いハイキングを始める前に装備をすべて入念に確認した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "天候",
+   "食料",
+   "地図"
+  ],
+  "de": [
+   "year",
+   "gender",
+   "beer"
+  ]
+ },
+ {
+  "word": "gem",
+  "pos": "名",
+  "meaning": "宝石、貴重なもの",
+  "ipa": "/dʒem/",
+  "example": "The museum has a rare gem that was found in a cave over a century ago.",
+  "form": "gem",
+  "example_ja": "その博物館には百年以上前に洞窟で見つかった珍しい宝石がある。",
+  "level": 2,
+  "derived": [
+   "gemstone 名 宝石の原石"
+  ],
+  "dj": [
+   "金貨",
+   "化石",
+   "彫刻"
+  ],
+  "de": [
+   "germ",
+   "gym",
+   "gene"
+  ]
+ },
+ {
+  "word": "geographical",
+  "pos": "形",
+  "meaning": "地理的な、地理学の",
+  "ipa": "/ˌdʒiːəˈɡræfɪkl/",
+  "example": "The country's geographical position makes it an important trade center.",
+  "form": "geographical",
+  "example_ja": "その国は地理的な位置のおかげで重要な貿易の中心地となっている。",
+  "level": 3,
+  "derived": [
+   "geography 名 地理学",
+   "geographically 副 地理的に"
+  ],
+  "dj": [
+   "歴史的な",
+   "地質学的な",
+   "政治的な"
+  ],
+  "de": [
+   "geological",
+   "biographical",
+   "graphical"
+  ]
+ },
+ {
+  "word": "giant",
+  "pos": "名",
+  "meaning": "巨人、大企業",
+  "ipa": "/ˈdʒaɪənt/",
+  "example": "The small company was finally bought by a giant in the electronics industry.",
+  "form": "giant",
+  "example_ja": "その小さな会社はついに電子産業の大企業に買収された。",
+  "level": 2,
+  "derived": [
+   "gigantic 形 巨大な"
+  ],
+  "dj": [
+   "小人",
+   "創業者",
+   "競争相手"
+  ],
+  "de": [
+   "gain",
+   "client",
+   "gender"
+  ]
+ },
+ {
+  "word": "gigantic",
+  "pos": "形",
+  "meaning": "巨大な",
+  "ipa": "/dʒaɪˈɡæntɪk/",
+  "example": "A gigantic wave suddenly rose from the sea and hit the small fishing boat.",
+  "form": "gigantic",
+  "example_ja": "巨大な波が突然海から立ち上がり、小さな漁船を襲った。",
+  "level": 3,
+  "derived": [
+   "giant 名 巨人"
+  ],
+  "dj": [
+   "古代の",
+   "危険な",
+   "透明な"
+  ],
+  "de": [
+   "fantastic",
+   "gigabyte",
+   "majestic"
+  ]
+ },
+ {
+  "word": "glad",
+  "pos": "形",
+  "meaning": "うれしい",
+  "ipa": "/ɡlæd/",
+  "example": "I am glad that you could come to our school festival this year.",
+  "form": "glad",
+  "example_ja": "今年は私たちの学園祭に来てくれてうれしいです。",
+  "level": 1,
+  "derived": [
+   "gladly 副 喜んで",
+   "gladness 名 喜び"
+  ],
+  "dj": [
+   "悲しい",
+   "怒った",
+   "驚いた"
+  ],
+  "de": [
+   "sad",
+   "gold",
+   "clad"
+  ]
+ },
+ {
+  "word": "glow",
+  "pos": "動",
+  "meaning": "輝く、白熱する",
+  "ipa": "/ɡloʊ/",
+  "example": "The windows of the cottage glowed warmly in the dark forest.",
+  "form": "glowed",
+  "example_ja": "その小屋の窓は暗い森の中で暖かく輝いていた。",
+  "level": 2,
+  "derived": [
+   "glow 名 輝き"
+  ],
+  "dj": [
+   "きしむ",
+   "曇る",
+   "割れる"
+  ],
+  "de": [
+   "flow",
+   "grow",
+   "blow"
+  ]
+ },
+ {
+  "word": "glue",
+  "pos": "名",
+  "meaning": "接着剤、のり",
+  "ipa": "/ɡluː/",
+  "example": "You need strong glue to fix the broken leg of this wooden chair.",
+  "form": "glue",
+  "example_ja": "この木製椅子の壊れた脚を直すには強力な接着剤が必要だ。",
+  "level": 2,
+  "derived": [
+   "glue 動 〜を接着する"
+  ],
+  "dj": [
+   "ねじ",
+   "ペンキ",
+   "テープ"
+  ],
+  "de": [
+   "blue",
+   "clue",
+   "gum"
+  ]
+ },
+ {
+  "word": "goal",
+  "pos": "名",
+  "meaning": "目標、ゴール",
+  "ipa": "/ɡoʊl/",
+  "example": "Her main goal this year is to pass the national entrance examination.",
+  "form": "goal",
+  "example_ja": "彼女の今年の最大の目標は全国入試に合格することだ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "理由",
+   "約束",
+   "結果"
+  ],
+  "de": [
+   "goat",
+   "coal",
+   "gulf"
+  ]
+ },
+ {
+  "word": "grace",
+  "pos": "名",
+  "meaning": "優雅さ、恩恵",
+  "ipa": "/ɡreɪs/",
+  "example": "The dancer moved across the stage with grace and perfect balance.",
+  "form": "grace",
+  "example_ja": "そのダンサーは優雅に、そして完璧なバランスで舞台を横切った。",
+  "level": 2,
+  "derived": [
+   "graceful 形 優雅な",
+   "gracious 形 親切な"
+  ],
+  "dj": [
+   "力強さ",
+   "素早さ",
+   "正確さ"
+  ],
+  "de": [
+   "grade",
+   "trace",
+   "grain"
+  ]
+ },
+ {
+  "word": "grand",
+  "pos": "形",
+  "meaning": "壮大な、雄大な",
+  "ipa": "/ɡrænd/",
+  "example": "They held a grand party at the hotel to celebrate the company's fiftieth birthday.",
+  "form": "grand",
+  "example_ja": "彼らは会社の50周年を祝ってホテルで盛大なパーティーを開いた。",
+  "level": 2,
+  "derived": [
+   "grandeur 名 壮大さ"
+  ],
+  "dj": [
+   "質素な",
+   "内輪の",
+   "突然の"
+  ],
+  "de": [
+   "grant",
+   "brand",
+   "gland"
+  ]
+ },
+ {
+  "word": "grind",
+  "pos": "動",
+  "meaning": "〜を挽く、すりつぶす",
+  "ipa": "/ɡraɪnd/",
+  "example": "He grinds fresh coffee beans every morning before he goes to work.",
+  "form": "grinds",
+  "example_ja": "彼は毎朝仕事に行く前に新鮮なコーヒー豆を挽く。",
+  "level": 2,
+  "derived": [
+   "grinder 名 挽く器具"
+  ],
+  "dj": [
+   "〜を焼く",
+   "〜を洗う",
+   "〜を混ぜる"
+  ],
+  "de": [
+   "grid",
+   "grin",
+   "grand"
+  ]
+ },
+ {
+  "word": "grip",
+  "pos": "動",
+  "meaning": "〜をしっかり握る",
+  "ipa": "/ɡrɪp/",
+  "example": "The little boy gripped his mother's hand tightly in the crowded station.",
+  "form": "gripped",
+  "example_ja": "幼い男の子は混雑した駅で母親の手をしっかりと握った。",
+  "level": 2,
+  "derived": [
+   "grip 名 握ること、把握"
+  ],
+  "dj": [
+   "〜を放す",
+   "〜を振る",
+   "〜を叩く"
+  ],
+  "de": [
+   "grin",
+   "trip",
+   "drip"
+  ]
+ },
+ {
+  "word": "groan",
+  "pos": "動",
+  "meaning": "うめく、不満の声を上げる",
+  "ipa": "/ɡroʊn/",
+  "example": "The students groaned when the teacher announced an extra test for Friday.",
+  "form": "groaned",
+  "example_ja": "先生が金曜日に追加のテストを告げると、生徒たちは不満の声を上げた。",
+  "level": 3,
+  "derived": [
+   "groan 名 うめき声"
+  ],
+  "dj": [
+   "笑う",
+   "拍手する",
+   "叫ぶ"
+  ],
+  "de": [
+   "grown",
+   "groin",
+   "moan"
+  ]
+ },
+ {
+  "word": "gross",
+  "pos": "形",
+  "meaning": "総計の、ひどい",
+  "ipa": "/ɡroʊs/",
+  "example": "The company's gross income rose sharply, but its profit remained small.",
+  "form": "gross",
+  "example_ja": "その会社の総収入は急増したが、利益は少ないままだった。",
+  "level": 3,
+  "derived": [
+   "grossly 副 ひどく"
+  ],
+  "dj": [
+   "純粋な",
+   "平均の",
+   "年間の"
+  ],
+  "de": [
+   "gloss",
+   "cross",
+   "grass"
+  ]
+ },
+ {
+  "word": "grumble",
+  "pos": "動",
+  "meaning": "不平を言う、ぶつぶつ言う",
+  "ipa": "/ˈɡrʌmbl/",
+  "example": "He grumbled about the long meeting but stayed until the end.",
+  "form": "grumbled",
+  "example_ja": "彼は長い会議に不平を言ったが、最後までいた。",
+  "level": 3,
+  "derived": [
+   "grumble 名 不平"
+  ],
+  "dj": [
+   "感謝する",
+   "自慢する",
+   "賛成する"
+  ],
+  "de": [
+   "tumble",
+   "rumble",
+   "mumble"
+  ]
+ },
+ {
+  "word": "guideline",
+  "pos": "名",
+  "meaning": "指針、ガイドライン",
+  "ipa": "/ˈɡaɪdlaɪn/",
+  "example": "The school issued new guidelines to help students use the internet safely.",
+  "form": "guidelines",
+  "example_ja": "学校は生徒が安全にインターネットを使うための新しい指針を出した。",
+  "level": 2,
+  "derived": [
+   "guide 動 〜を導く"
+  ],
+  "dj": [
+   "罰則",
+   "契約",
+   "予算"
+  ],
+  "de": [
+   "deadline",
+   "guidance",
+   "outline"
+  ]
+ },
+ {
+  "word": "glorious",
+  "pos": "形",
+  "meaning": "輝かしい、素晴らしい",
+  "ipa": "/ˈɡlɔːriəs/",
+  "example": "The team celebrated a glorious victory after years of hard training.",
+  "form": "glorious",
+  "example_ja": "チームは何年もの厳しい練習の末、輝かしい勝利を祝った。",
+  "level": 3,
+  "derived": [
+   "glory 名 栄光"
+  ],
+  "dj": [
+   "不名誉な",
+   "偶然の",
+   "小さな"
+  ],
+  "de": [
+   "gorgeous",
+   "victorious",
+   "furious"
+  ]
+ },
+ {
+  "word": "glide",
+  "pos": "動",
+  "meaning": "滑るように進む、滑空する",
+  "ipa": "/ɡlaɪd/",
+  "example": "The eagle glided silently over the valley without moving its wings.",
+  "form": "glided",
+  "example_ja": "ワシは翼を動かさずに谷の上を静かに滑空した。",
+  "level": 3,
+  "derived": [
+   "glider 名 グライダー"
+  ],
+  "dj": [
+   "急降下する",
+   "羽ばたく",
+   "着陸する"
+  ],
+  "de": [
+   "slide",
+   "guide",
+   "glad"
+  ]
+ },
+ {
+  "word": "glitter",
+  "pos": "動",
+  "meaning": "きらきら光る",
+  "ipa": "/ˈɡlɪtər/",
+  "example": "The snow glittered in the morning sun like thousands of tiny diamonds.",
+  "form": "glittered",
+  "example_ja": "雪は朝日を受けて何千もの小さなダイヤのようにきらきら光った。",
+  "level": 3,
+  "derived": [
+   "glitter 名 輝き"
+  ],
+  "dj": [
+   "溶ける",
+   "積もる",
+   "舞う"
+  ],
+  "de": [
+   "litter",
+   "flutter",
+   "glimmer"
+  ]
+ },
+ {
+  "word": "globe",
+  "pos": "名",
+  "meaning": "地球、球体",
+  "ipa": "/ɡloʊb/",
+  "example": "Millions of people around the globe watched the opening ceremony on television.",
+  "form": "globe",
+  "example_ja": "世界中の何百万人もがテレビで開会式を見た。",
+  "level": 2,
+  "derived": [
+   "global 形 世界的な"
+  ],
+  "dj": [
+   "大陸",
+   "惑星",
+   "都市"
+  ],
+  "de": [
+   "robe",
+   "glove",
+   "lobe"
+  ]
+ },
+ {
+  "word": "global",
+  "pos": "形",
+  "meaning": "世界的な、全体的な",
+  "ipa": "/ˈɡloʊbl/",
+  "example": "Global warming is one of the most serious problems facing our generation.",
+  "form": "Global",
+  "example_ja": "地球温暖化は私たちの世代が直面する最も深刻な問題の一つだ。",
+  "level": 2,
+  "derived": [
+   "globe 名 地球",
+   "globally 副 世界的に"
+  ],
+  "dj": [
+   "地域的な",
+   "国内の",
+   "一時的な"
+  ],
+  "de": [
+   "local",
+   "glacial",
+   "vocal"
+  ]
+ },
+ {
+  "word": "grapple",
+  "pos": "動",
+  "meaning": "取り組む、格闘する",
+  "ipa": "/ˈɡræpl/",
+  "example": "Many cities are still grappling with the problem of heavy traffic.",
+  "form": "grappling",
+  "example_ja": "多くの都市が今も交通渋滞の問題に取り組んでいる。",
+  "level": 3,
+  "derived": [
+   "grapple 名 格闘"
+  ],
+  "dj": [
+   "〜を避ける",
+   "〜を無視する",
+   "〜を解決する"
+  ],
+  "de": [
+   "grasp",
+   "apple",
+   "trample"
+  ]
+ },
+ {
+  "word": "gregarious",
+  "pos": "形",
+  "meaning": "社交的な、群れをなす",
+  "ipa": "/ɡrɪˈɡeriəs/",
+  "example": "She is a gregarious person who makes friends wherever she goes.",
+  "form": "gregarious",
+  "example_ja": "彼女はどこへ行っても友達を作る社交的な人だ。",
+  "level": 3,
+  "derived": [
+   "gregariousness 名 社交性"
+  ],
+  "dj": [
+   "内気な",
+   "正直な",
+   "頑固な"
+  ],
+  "de": [
+   "gracious",
+   "vicarious",
+   "egregious"
+  ]
+ },
+ {
+  "word": "groom",
+  "pos": "動",
+  "meaning": "〜を手入れする、育成する",
+  "ipa": "/ɡruːm/",
+  "example": "The company is grooming her to become the next head of the department.",
+  "form": "grooming",
+  "example_ja": "会社は彼女を次の部長にするべく育成している。",
+  "level": 3,
+  "derived": [
+   "groom 名 花婿",
+   "grooming 名 手入れ"
+  ],
+  "dj": [
+   "〜を解雇する",
+   "〜を批判する",
+   "〜を雇う"
+  ],
+  "de": [
+   "gloom",
+   "broom",
+   "room"
+  ]
+ },
+ {
+  "word": "guidance",
+  "pos": "名",
+  "meaning": "指導、助言",
+  "ipa": "/ˈɡaɪdns/",
+  "example": "Students receive helpful guidance from teachers when choosing a university.",
+  "form": "guidance",
+  "example_ja": "生徒は大学を選ぶ際に先生から有益な指導を受ける。",
+  "level": 2,
+  "derived": [
+   "guide 動 〜を導く"
+  ],
+  "dj": [
+   "批判",
+   "許可",
+   "援助金"
+  ],
+  "de": [
+   "guideline",
+   "guidebook",
+   "guardian"
+  ]
+ },
+ {
+  "word": "gut",
+  "pos": "名",
+  "meaning": "腸、直感",
+  "ipa": "/ɡʌt/",
+  "example": "I had a gut feeling that something was wrong with the plan.",
+  "form": "gut",
+  "example_ja": "私はその計画に何か問題があるという直感がした。",
+  "level": 3,
+  "derived": [
+   "gutsy 形 度胸のある"
+  ],
+  "dj": [
+   "背中",
+   "額",
+   "肩"
+  ],
+  "de": [
+   "cut",
+   "gum",
+   "hut"
+  ]
+ },
+ {
+  "word": "gang",
+  "pos": "名",
+  "meaning": "暴力団、悪い仲間",
+  "ipa": "/ɡæŋ/",
+  "example": "The police arrested members of a gang who had been robbing small shops.",
+  "form": "gang",
+  "example_ja": "警察は小さな店を襲っていた一団の一味を逮捕した。",
+  "level": 2,
+  "derived": [
+   "gangster 名 ギャング"
+  ],
+  "dj": [
+   "委員会",
+   "観光団",
+   "家族"
+  ],
+  "de": [
+   "gain",
+   "hang",
+   "bang"
+  ]
+ },
+ {
+  "word": "generic",
+  "pos": "形",
+  "meaning": "一般的な、商標のない",
+  "ipa": "/dʒəˈnerɪk/",
+  "example": "Generic medicines are usually cheaper than those sold under a brand name.",
+  "form": "Generic",
+  "example_ja": "ジェネリック医薬品は通常、商標名で売られるものより安い。",
+  "level": 3,
+  "derived": [
+   "general 形 一般の"
+  ],
+  "dj": [
+   "高価な",
+   "特殊な",
+   "危険な"
+  ],
+  "de": [
+   "genetic",
+   "genuine",
+   "generous"
+  ]
+ },
+ {
+  "word": "gist",
+  "pos": "名",
+  "meaning": "要点、要旨",
+  "ipa": "/dʒɪst/",
+  "example": "I only read the first page, but I understood the gist of the story.",
+  "form": "gist",
+  "example_ja": "最初のページしか読んでいないが、話の要点は理解した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "結末",
+   "題名",
+   "背景"
+  ],
+  "de": [
+   "list",
+   "gust",
+   "gift"
+  ]
+ },
+ {
+  "word": "glean",
+  "pos": "動",
+  "meaning": "〜を少しずつ集める、拾い集める",
+  "ipa": "/ɡliːn/",
+  "example": "Researchers gleaned useful information from old letters found in the attic.",
+  "form": "gleaned",
+  "example_ja": "研究者たちは屋根裏で見つかった古い手紙から有益な情報を少しずつ集めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を捨てる",
+   "〜を隠す",
+   "〜を捏造する"
+  ],
+  "de": [
+   "clean",
+   "glance",
+   "gleam"
+  ]
+ },
+ {
+  "word": "glib",
+  "pos": "形",
+  "meaning": "口達者な、口先だけの",
+  "ipa": "/ɡlɪb/",
+  "example": "Be careful of glib salesmen who promise quick profits with no risk.",
+  "form": "glib",
+  "example_ja": "リスクなしで早く儲かると約束する口先だけの販売員には気をつけなさい。",
+  "level": 3,
+  "derived": [
+   "glibly 副 口先だけで"
+  ],
+  "dj": [
+   "無口な",
+   "誠実な",
+   "控えめな"
+  ],
+  "de": [
+   "glob",
+   "slip",
+   "grim"
+  ]
+ },
+ {
+  "word": "gracious",
+  "pos": "形",
+  "meaning": "親切な、優雅な",
+  "ipa": "/ˈɡreɪʃəs/",
+  "example": "The gracious host welcomed every guest with a warm smile.",
+  "form": "gracious",
+  "example_ja": "親切な主人はすべての客を温かい笑顔で迎えた。",
+  "level": 3,
+  "derived": [
+   "grace 名 優雅さ",
+   "graciously 副 親切に"
+  ],
+  "dj": [
+   "無礼な",
+   "慌ただしい",
+   "退屈な"
+  ],
+  "de": [
+   "gorgeous",
+   "spacious",
+   "precious"
+  ]
+ },
+ {
+  "word": "grandiose",
+  "pos": "形",
+  "meaning": "壮大な、誇大な",
+  "ipa": "/ˈɡrændioʊs/",
+  "example": "The mayor announced a grandiose plan that the city could never afford.",
+  "form": "grandiose",
+  "example_ja": "市長は、市にはとても払えない壮大な計画を発表した。",
+  "level": 3,
+  "derived": [
+   "grandiosity 名 誇大"
+  ],
+  "dj": [
+   "現実的な",
+   "簡単な",
+   "慎重な"
+  ],
+  "de": [
+   "glorious",
+   "grand",
+   "verbose"
+  ]
+ },
+ {
+  "word": "grid",
+  "pos": "名",
+  "meaning": "格子、送電網",
+  "ipa": "/ɡrɪd/",
+  "example": "The streets of the old town are arranged in a regular grid.",
+  "form": "grid",
+  "example_ja": "旧市街の道は規則的な碁盤の目状に並んでいる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "円",
+   "曲線",
+   "迷路"
+  ],
+  "de": [
+   "grind",
+   "rid",
+   "grill"
+  ]
+ },
+ {
+  "word": "grit",
+  "pos": "名",
+  "meaning": "根性、粘り強さ",
+  "ipa": "/ɡrɪt/",
+  "example": "It took real grit to finish the marathon in such terrible weather.",
+  "form": "grit",
+  "example_ja": "そんなひどい天候でマラソンを完走するには本当の根性が必要だった。",
+  "level": 3,
+  "derived": [
+   "gritty 形 根性のある"
+  ],
+  "dj": [
+   "幸運",
+   "才能",
+   "資金"
+  ],
+  "de": [
+   "grid",
+   "great",
+   "gift"
+  ]
+ },
+ {
+  "word": "grotesque",
+  "pos": "形",
+  "meaning": "奇怪な、グロテスクな",
+  "ipa": "/ɡroʊˈtesk/",
+  "example": "The old building had grotesque stone faces carved above its doors.",
+  "form": "grotesque",
+  "example_ja": "その古い建物の扉の上には奇怪な石の顔が彫られていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "優美な",
+   "普通の",
+   "古風な"
+  ],
+  "de": [
+   "picturesque",
+   "gorgeous",
+   "burlesque"
+  ]
+ },
+ {
+  "word": "gruesome",
+  "pos": "形",
+  "meaning": "ぞっとする、恐ろしい",
+  "ipa": "/ˈɡruːsəm/",
+  "example": "The newspaper printed a gruesome photograph of the accident scene.",
+  "form": "gruesome",
+  "example_ja": "新聞は事故現場のぞっとするような写真を掲載した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "感動的な",
+   "滑稽な",
+   "印象的な"
+  ],
+  "de": [
+   "awesome",
+   "handsome",
+   "grim"
+  ]
+ },
+ {
+  "word": "gasoline",
+  "pos": "名",
+  "meaning": "ガソリン",
+  "ipa": "/ˈɡæsəliːn/",
+  "example": "The price of gasoline has risen sharply since the beginning of the year.",
+  "form": "gasoline",
+  "example_ja": "ガソリンの価格は年初から急激に上がっている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "石炭",
+   "電力",
+   "天然ガス"
+  ],
+  "de": [
+   "garage",
+   "gallon",
+   "gasp"
+  ]
+ },
+ {
+  "word": "generalize",
+  "pos": "動",
+  "meaning": "一般化する、〜を一般論として述べる",
+  "ipa": "/ˈdʒenrəlaɪz/",
+  "example": "It is dangerous to generalize from a single experience.",
+  "form": "generalize",
+  "example_ja": "一度の経験から一般化するのは危険だ。",
+  "level": 3,
+  "derived": [
+   "generalization 名 一般化",
+   "general 形 一般の"
+  ],
+  "dj": [
+   "〜を専門化する",
+   "〜を否定する",
+   "〜を記録する"
+  ],
+  "de": [
+   "realize",
+   "generate",
+   "memorize"
+  ]
+ },
+ {
+  "word": "gentleman",
+  "pos": "名",
+  "meaning": "紳士",
+  "ipa": "/ˈdʒentlmən/",
+  "example": "He behaved like a true gentleman and offered his seat to the old woman.",
+  "form": "gentleman",
+  "example_ja": "彼は真の紳士のように振る舞い、老婦人に席を譲った。",
+  "level": 1,
+  "derived": [
+   "gentlemanly 形 紳士的な"
+  ],
+  "dj": [
+   "召使い",
+   "専門家",
+   "旅行者"
+  ],
+  "de": [
+   "gentle",
+   "gentry",
+   "salesman"
+  ]
+ },
+ {
+  "word": "genuinely",
+  "pos": "副",
+  "meaning": "本当に、心から",
+  "ipa": "/ˈdʒenjuɪnli/",
+  "example": "She was genuinely surprised to hear the news of her friend's marriage.",
+  "form": "genuinely",
+  "example_ja": "彼女は友人の結婚の知らせを聞いて心から驚いた。",
+  "level": 2,
+  "derived": [
+   "genuine 形 本物の"
+  ],
+  "dj": [
+   "わずかに",
+   "偶然に",
+   "ほとんど"
+  ],
+  "de": [
+   "generally",
+   "gently",
+   "generously"
+  ]
+ },
+ {
+  "word": "grin",
+  "pos": "動",
+  "meaning": "にやりと笑う",
+  "ipa": "/ɡrɪn/",
+  "example": "The boy grinned happily when he saw the huge chocolate cake.",
+  "form": "grinned",
+  "example_ja": "少年は大きなチョコレートケーキを見てうれしそうにニヤリと笑った。",
+  "level": 2,
+  "derived": [
+   "grin 名 にやにや笑い"
+  ],
+  "dj": [
+   "顔をしかめる",
+   "泣き出す",
+   "ため息をつく"
+  ],
+  "de": [
+   "grind",
+   "grip",
+   "green"
+  ]
+ },
+ {
+  "word": "guitar",
+  "pos": "名",
+  "meaning": "ギター",
+  "ipa": "/ɡɪˈtɑːr/",
+  "example": "He taught himself to play the guitar by watching videos online.",
+  "form": "guitar",
+  "example_ja": "彼はネットの動画を見てギターを独学で弾けるようになった。",
+  "level": 1,
+  "derived": [
+   "guitarist 名 ギタリスト"
+  ],
+  "dj": [
+   "太鼓",
+   "笛",
+   "鍵盤楽器"
+  ],
+  "de": [
+   "guard",
+   "guilt",
+   "guest"
+  ]
+ },
+ {
+  "word": "gymnastics",
+  "pos": "名",
+  "meaning": "体操",
+  "ipa": "/dʒɪmˈnæstɪks/",
+  "example": "She has practiced gymnastics every day since she was six years old.",
+  "form": "gymnastics",
+  "example_ja": "彼女は6歳のときから毎日体操を練習している。",
+  "level": 2,
+  "derived": [
+   "gymnast 名 体操選手"
+  ],
+  "dj": [
+   "水泳",
+   "陸上競技",
+   "柔道"
+  ],
+  "de": [
+   "gymnasium",
+   "plastics",
+   "mathematics"
+  ]
+ },
+ {
+  "word": "gallon",
+  "pos": "名",
+  "meaning": "ガロン（液量の単位）",
+  "ipa": "/ˈɡælən/",
+  "example": "This car can travel about thirty miles on one gallon of gasoline.",
+  "form": "gallon",
+  "example_ja": "この車はガソリン1ガロンで約30マイル走れる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "オンス",
+   "インチ",
+   "ポンド"
+  ],
+  "de": [
+   "galleon",
+   "gallery",
+   "galaxy"
+  ]
+ },
+ {
+  "word": "genealogy",
+  "pos": "名",
+  "meaning": "家系、系図学",
+  "ipa": "/ˌdʒiːniˈɑːlədʒi/",
+  "example": "He became interested in genealogy and began tracing his family back to the 1700s.",
+  "form": "genealogy",
+  "example_ja": "彼は系図学に興味を持ち、家系を1700年代までさかのぼり始めた。",
+  "level": 3,
+  "derived": [
+   "genealogical 形 系図の"
+  ],
+  "dj": [
+   "地理学",
+   "遺伝子工学",
+   "天文学"
+  ],
+  "de": [
+   "geology",
+   "genetics",
+   "gynecology"
+  ]
+ },
+ {
+  "word": "genial",
+  "pos": "形",
+  "meaning": "愛想のよい、温和な",
+  "ipa": "/ˈdʒiːniəl/",
+  "example": "Our genial neighbor always greets us with a smile and a few kind words.",
+  "form": "genial",
+  "example_ja": "愛想のよい隣人はいつも笑顔と優しい言葉で私たちに挨拶する。",
+  "level": 3,
+  "derived": [
+   "geniality 名 温和"
+  ],
+  "dj": [
+   "気難しい",
+   "無作法な",
+   "怠惰な"
+  ],
+  "de": [
+   "genius",
+   "general",
+   "genuine"
+  ]
+ },
+ {
+  "word": "germane",
+  "pos": "形",
+  "meaning": "関連のある、適切な",
+  "ipa": "/dʒərˈmeɪn/",
+  "example": "Please keep your comments germane to the topic we are discussing today.",
+  "form": "germane",
+  "example_ja": "意見は今日話し合っている議題に関連のあるものにしてください。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "無関係な",
+   "批判的な",
+   "感情的な"
+  ],
+  "de": [
+   "german",
+   "humane",
+   "gentle"
+  ]
+ },
+ {
+  "word": "gloat",
+  "pos": "動",
+  "meaning": "ほくそ笑む、悦に入る",
+  "ipa": "/ɡloʊt/",
+  "example": "He gloated over his rival's defeat instead of showing any sympathy.",
+  "form": "gloated",
+  "example_ja": "彼は同情を示すどころか、ライバルの敗北にほくそ笑んだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "落胆する",
+   "同情する",
+   "後悔する"
+  ],
+  "de": [
+   "float",
+   "bloat",
+   "gloom"
+  ]
+ },
+ {
+  "word": "gratify",
+  "pos": "動",
+  "meaning": "〜を満足させる、喜ばせる",
+  "ipa": "/ˈɡrætɪfaɪ/",
+  "example": "It gratified the teacher to see her students succeed in the contest.",
+  "form": "gratified",
+  "example_ja": "生徒たちがコンテストで成功するのを見て、先生は満足した。",
+  "level": 3,
+  "derived": [
+   "gratification 名 満足"
+  ],
+  "dj": [
+   "〜を失望させる",
+   "〜を訓練する",
+   "〜を妨げる"
+  ],
+  "de": [
+   "grateful",
+   "ratify",
+   "glorify"
+  ]
+ },
+ {
+  "word": "gratuitous",
+  "pos": "形",
+  "meaning": "不必要な、いわれのない",
+  "ipa": "/ɡrəˈtuːɪtəs/",
+  "example": "The film was criticized for its gratuitous violence that added nothing to the story.",
+  "form": "gratuitous",
+  "example_ja": "その映画は物語に何も加えない不必要な暴力描写のために批判された。",
+  "level": 3,
+  "derived": [
+   "gratuity 名 心付け"
+  ],
+  "dj": [
+   "必須の",
+   "芸術的な",
+   "現実的な"
+  ],
+  "de": [
+   "fortuitous",
+   "gratitude",
+   "ubiquitous"
+  ]
+ },
+ {
+  "word": "gravitate",
+  "pos": "動",
+  "meaning": "引き寄せられる、自然に向かう",
+  "ipa": "/ˈɡrævɪteɪt/",
+  "example": "Young people often gravitate toward big cities in search of work.",
+  "form": "gravitate",
+  "example_ja": "若者は仕事を求めて大都市に引き寄せられることが多い。",
+  "level": 3,
+  "derived": [
+   "gravitation 名 引力"
+  ],
+  "dj": [
+   "〜を避ける",
+   "〜に反対する",
+   "〜を見下す"
+  ],
+  "de": [
+   "gravity",
+   "graduate",
+   "activate"
+  ]
+ },
+ {
+  "word": "guile",
+  "pos": "名",
+  "meaning": "狡猾さ、ずる賢さ",
+  "ipa": "/ɡaɪl/",
+  "example": "The fox in the old tale won the contest through guile rather than strength.",
+  "form": "guile",
+  "example_ja": "昔話のキツネは力ではなくずる賢さで勝負に勝った。",
+  "level": 3,
+  "derived": [
+   "guileless 形 純真な"
+  ],
+  "dj": [
+   "勇気",
+   "誠実",
+   "忍耐"
+  ],
+  "de": [
+   "guide",
+   "guilt",
+   "gull"
+  ]
+ },
+ {
+  "word": "gusto",
+  "pos": "名",
+  "meaning": "熱意、大いなる喜び",
+  "ipa": "/ˈɡʌstoʊ/",
+  "example": "The children sang the school song with great gusto at the ceremony.",
+  "form": "gusto",
+  "example_ja": "子どもたちは式典で校歌を大いに熱をこめて歌った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "恐怖",
+   "無関心",
+   "悲しみ"
+  ],
+  "de": [
+   "gust",
+   "disgust",
+   "august"
+  ]
+ },
+ {
+  "word": "gaudy",
+  "pos": "形",
+  "meaning": "けばけばしい、派手で下品な",
+  "ipa": "/ˈɡɔːdi/",
+  "example": "She wore a gaudy dress covered with bright red and yellow flowers.",
+  "form": "gaudy",
+  "example_ja": "彼女は真っ赤と黄色の花で覆われたけばけばしいドレスを着ていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "地味な",
+   "上品な",
+   "古びた"
+  ],
+  "de": [
+   "gaunt",
+   "bawdy",
+   "tardy"
+  ]
+ },
+ {
+  "word": "gaunt",
+  "pos": "形",
+  "meaning": "やつれた、痩せこけた",
+  "ipa": "/ɡɔːnt/",
+  "example": "After weeks in the mountains, the explorers looked pale and gaunt.",
+  "form": "gaunt",
+  "example_ja": "何週間も山にいて、探検家たちは青白くやつれて見えた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "たくましい",
+   "陽気な",
+   "丸々とした"
+  ],
+  "de": [
+   "haunt",
+   "gaudy",
+   "daunt"
+  ]
+ },
+ {
+  "word": "geriatric",
+  "pos": "形",
+  "meaning": "老年の、高齢者の",
+  "ipa": "/ˌdʒeriˈætrɪk/",
+  "example": "The hospital opened a new geriatric ward for patients over seventy.",
+  "form": "geriatric",
+  "example_ja": "その病院は70歳以上の患者のための新しい老人病棟を開設した。",
+  "level": 3,
+  "derived": [
+   "geriatrics 名 老年医学"
+  ],
+  "dj": [
+   "小児の",
+   "外科の",
+   "精神の"
+  ],
+  "de": [
+   "pediatric",
+   "bariatric",
+   "generic"
+  ]
+ },
+ {
+  "word": "gestation",
+  "pos": "名",
+  "meaning": "妊娠期間、構想期間",
+  "ipa": "/dʒeˈsteɪʃn/",
+  "example": "The gestation period of an elephant is almost two years.",
+  "form": "gestation",
+  "example_ja": "ゾウの妊娠期間は2年近くに及ぶ。",
+  "level": 3,
+  "derived": [
+   "gestate 動 妊娠している"
+  ],
+  "dj": [
+   "寿命",
+   "成長速度",
+   "移動距離"
+  ],
+  "de": [
+   "suggestion",
+   "digestion",
+   "gesture"
+  ]
+ },
+ {
+  "word": "glacial",
+  "pos": "形",
+  "meaning": "氷河の、極めて遅い",
+  "ipa": "/ˈɡleɪʃl/",
+  "example": "The negotiations moved at a glacial pace, and no agreement was reached.",
+  "form": "glacial",
+  "example_ja": "交渉は極めて遅い速度で進み、合意には至らなかった。",
+  "level": 3,
+  "derived": [
+   "glacier 名 氷河"
+  ],
+  "dj": [
+   "猛烈な",
+   "順調な",
+   "不規則な"
+  ],
+  "de": [
+   "facial",
+   "racial",
+   "glass"
+  ]
+ },
+ {
+  "word": "gland",
+  "pos": "名",
+  "meaning": "腺",
+  "ipa": "/ɡlænd/",
+  "example": "The thyroid gland controls how quickly the body uses energy.",
+  "form": "gland",
+  "example_ja": "甲状腺は体がどれだけ速くエネルギーを使うかを調節する。",
+  "level": 3,
+  "derived": [
+   "glandular 形 腺の"
+  ],
+  "dj": [
+   "骨",
+   "血管",
+   "筋肉"
+  ],
+  "de": [
+   "grand",
+   "land",
+   "glad"
+  ]
+ },
+ {
+  "word": "gleam",
+  "pos": "動",
+  "meaning": "きらりと光る",
+  "ipa": "/ɡliːm/",
+  "example": "His eyes gleamed with excitement as he opened the birthday present.",
+  "form": "gleamed",
+  "example_ja": "誕生日プレゼントを開けたとき、彼の目は興奮で輝いた。",
+  "level": 3,
+  "derived": [
+   "gleam 名 微光"
+  ],
+  "dj": [
+   "曇る",
+   "涙ぐむ",
+   "閉じる"
+  ],
+  "de": [
+   "dream",
+   "glean",
+   "cream"
+  ]
+ },
+ {
+  "word": "glee",
+  "pos": "名",
+  "meaning": "大喜び、歓喜",
+  "ipa": "/ɡliː/",
+  "example": "The children shouted with glee as they ran into the snow.",
+  "form": "glee",
+  "example_ja": "子どもたちは雪の中へ駆け出して歓声を上げた。",
+  "level": 3,
+  "derived": [
+   "gleeful 形 大喜びの"
+  ],
+  "dj": [
+   "怒り",
+   "不安",
+   "退屈"
+  ],
+  "de": [
+   "free",
+   "gleam",
+   "glue"
+  ]
+ },
+ {
+  "word": "gnaw",
+  "pos": "動",
+  "meaning": "〜をかじる、苦しめる",
+  "ipa": "/nɔː/",
+  "example": "The dog gnawed on a bone under the table all afternoon.",
+  "form": "gnawed",
+  "example_ja": "犬は午後ずっとテーブルの下で骨をかじっていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を埋める",
+   "〜を舐める",
+   "〜を投げる"
+  ],
+  "de": [
+   "gnat",
+   "knock",
+   "gown"
+  ]
+ },
+ {
+  "word": "goad",
+  "pos": "動",
+  "meaning": "〜を駆り立てる、扇動する",
+  "ipa": "/ɡoʊd/",
+  "example": "His friends goaded him into entering the speech contest.",
+  "form": "goaded",
+  "example_ja": "友人たちにたきつけられて、彼は弁論大会に出場することになった。",
+  "level": 3,
+  "derived": [
+   "goad 名 刺激"
+  ],
+  "dj": [
+   "〜を思いとどまらせる",
+   "〜を慰める",
+   "〜を叱る"
+  ],
+  "de": [
+   "load",
+   "goal",
+   "road"
+  ]
+ },
+ {
+  "word": "gospel",
+  "pos": "名",
+  "meaning": "福音、絶対的な真理",
+  "ipa": "/ˈɡɑːspl/",
+  "example": "Some people take everything they read online as gospel.",
+  "form": "gospel",
+  "example_ja": "ネットで読んだことをすべて絶対的な真実とみなす人もいる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "噂",
+   "詩",
+   "法律"
+  ],
+  "de": [
+   "gossip",
+   "hospital",
+   "gasp"
+  ]
+ },
+ {
+  "word": "gourmet",
+  "pos": "名",
+  "meaning": "美食家、グルメ",
+  "ipa": "/ˈɡʊrmeɪ/",
+  "example": "The small restaurant is famous among gourmets for its fresh seafood.",
+  "form": "gourmets",
+  "example_ja": "その小さなレストランは新鮮な海鮮料理で美食家の間で有名だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "栄養士",
+   "農家",
+   "料理人見習い"
+  ],
+  "de": [
+   "glutton",
+   "gourd",
+   "garment"
+  ]
+ },
+ {
+  "word": "graft",
+  "pos": "名",
+  "meaning": "移植片、不正利得",
+  "ipa": "/ɡræft/",
+  "example": "The burn patient needed a skin graft on his left arm.",
+  "form": "graft",
+  "example_ja": "そのやけど患者は左腕に皮膚移植を必要とした。",
+  "level": 3,
+  "derived": [
+   "graft 動 〜を移植する"
+  ],
+  "dj": [
+   "縫合",
+   "注射",
+   "包帯"
+  ],
+  "de": [
+   "craft",
+   "draft",
+   "grant"
+  ]
+ },
+ {
+  "word": "grueling",
+  "pos": "形",
+  "meaning": "過酷な、ひどく疲れる",
+  "ipa": "/ˈɡruːəlɪŋ/",
+  "example": "The soldiers finished a grueling march across the desert in two days.",
+  "form": "grueling",
+  "example_ja": "兵士たちは砂漠を横断する過酷な行軍を2日で終えた。",
+  "level": 3,
+  "derived": [
+   "gruel 名 薄いかゆ"
+  ],
+  "dj": [
+   "退屈な",
+   "楽しい",
+   "短い"
+  ],
+  "de": [
+   "gruesome",
+   "dueling",
+   "fueling"
+  ]
+ },
+ {
+  "word": "gallop",
+  "pos": "動",
+  "meaning": "疾走する、駆け足で進む",
+  "ipa": "/ˈɡæləp/",
+  "example": "The horse galloped across the field as the rider held on tightly.",
+  "form": "galloped",
+  "example_ja": "騎手がしっかりつかまる中、馬は野原を疾走した。",
+  "level": 3,
+  "derived": [
+   "gallop 名 疾走"
+  ],
+  "dj": [
+   "よろめく",
+   "眠る",
+   "跳ねる"
+  ],
+  "de": [
+   "gallon",
+   "scallop",
+   "wallop"
+  ]
+ },
+ {
+  "word": "glimmer",
+  "pos": "名",
+  "meaning": "かすかな光、わずかな兆し",
+  "ipa": "/ˈɡlɪmər/",
+  "example": "There is still a glimmer of hope that the missing hikers will be found.",
+  "form": "glimmer",
+  "example_ja": "行方不明のハイカーが見つかるというかすかな望みがまだある。",
+  "level": 3,
+  "derived": [
+   "glimmer 動 かすかに光る"
+  ],
+  "dj": [
+   "暗闇",
+   "絶望",
+   "確信"
+  ],
+  "de": [
+   "glitter",
+   "glimpse",
+   "simmer"
+  ]
+ },
+ {
+  "word": "grudging",
+  "pos": "形",
+  "meaning": "しぶしぶの、不承不承の",
+  "ipa": "/ˈɡrʌdʒɪŋ/",
+  "example": "He gave his grudging approval to the plan after a long argument.",
+  "form": "grudging",
+  "example_ja": "長い議論の末、彼はその計画にしぶしぶ賛成した。",
+  "level": 3,
+  "derived": [
+   "grudgingly 副 しぶしぶ",
+   "grudge 名 恨み"
+  ],
+  "dj": [
+   "熱烈な",
+   "即座の",
+   "無条件の"
+  ],
+  "de": [
+   "begrudging",
+   "trudging",
+   "judging"
+  ]
+ }
+]

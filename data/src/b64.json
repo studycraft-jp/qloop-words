@@ -1,0 +1,1664 @@
+[
+{
+"word": "arrange",
+"pos": "動",
+"meaning": "〜を手配する、〜を整える、〜を配置する",
+"ipa": "/əˈreɪndʒ/",
+"example": "She arranged a meeting with the principal for next Monday morning.",
+"form": "arranged",
+"example_ja": "彼女は来週月曜の朝に校長との面会を手配した。",
+"level": 2,
+"derived": [
+"arrangement 名 手配、配置"
+],
+"dj": [
+"〜を調査する",
+"〜を許可する",
+"〜を延期する"
+],
+"de": [
+"arrest",
+"arouse",
+"range"
+]
+},
+{
+"word": "array",
+"pos": "名",
+"meaning": "ずらりと並んだもの、配列、多数",
+"ipa": "/əˈreɪ/",
+"example": "The shop offers a wide array of fresh vegetables every day.",
+"form": "array",
+"example_ja": "その店では毎日多種多様な新鮮野菜を扱っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"割引",
+"行列の先頭",
+"欠陥"
+],
+"de": [
+"arrow",
+"airway",
+"affray"
+]
+},
+{
+"word": "arena",
+"pos": "名",
+"meaning": "競技場、活動の場",
+"ipa": "/əˈriːnə/",
+"example": "Thousands of fans filled the arena to watch the final match.",
+"form": "arena",
+"example_ja": "何千人ものファンが決勝戦を見ようと競技場を埋めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"駐車場",
+"図書館",
+"博物館"
+],
+"de": [
+"arrow",
+"agenda",
+"area"
+]
+},
+{
+"word": "arch",
+"pos": "名",
+"meaning": "アーチ、弓形のもの",
+"ipa": "/ɑːrtʃ/",
+"example": "The old stone bridge has a beautiful arch over the river.",
+"form": "arch",
+"example_ja": "その古い石橋には川の上に美しいアーチがある。",
+"level": 2,
+"derived": [
+"archway 名 アーチ道"
+],
+"dj": [
+"柱",
+"塔",
+"階段"
+],
+"de": [
+"arc",
+"march",
+"archer"
+]
+},
+{
+"word": "ascertain",
+"pos": "動",
+"meaning": "〜を確かめる、〜を突き止める",
+"ipa": "/ˌæsərˈteɪn/",
+"example": "Police are trying to ascertain the cause of the fire.",
+"form": "ascertain",
+"example_ja": "警察は火災の原因を突き止めようとしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を隠す",
+"〜を引き起こす",
+"〜を予想する"
+],
+"de": [
+"ascend",
+"certain",
+"assert"
+]
+},
+{
+"word": "ashore",
+"pos": "副",
+"meaning": "岸に、陸に",
+"ipa": "/əˈʃɔːr/",
+"example": "After the storm, the small boat was washed ashore.",
+"form": "ashore",
+"example_ja": "嵐のあと、その小舟は岸に打ち上げられた。",
+"level": 3,
+"derived": [],
+"dj": [
+"沖に",
+"川上に",
+"水中に"
+],
+"de": [
+"abroad",
+"aboard",
+"offshore"
+]
+},
+{
+"word": "assail",
+"pos": "動",
+"meaning": "〜を猛烈に攻撃する、〜を非難する",
+"ipa": "/əˈseɪl/",
+"example": "The newspaper assailed the mayor for ignoring the problem.",
+"form": "assailed",
+"example_ja": "その新聞は問題を無視したとして市長を激しく非難した。",
+"level": 3,
+"derived": [
+"assailant 名 攻撃者"
+],
+"dj": [
+"〜を称賛する",
+"〜を保護する",
+"〜を無視する"
+],
+"de": [
+"assault",
+"avail",
+"assign"
+]
+},
+{
+"word": "assertive",
+"pos": "形",
+"meaning": "自己主張の強い、断定的な",
+"ipa": "/əˈsɜːrtɪv/",
+"example": "You need to be more assertive if you want others to listen.",
+"form": "assertive",
+"example_ja": "人に聞いてもらいたいなら、もっと自己主張する必要がある。",
+"level": 3,
+"derived": [
+"assertion 名 主張"
+],
+"dj": [
+"内気な",
+"従順な",
+"無関心な"
+],
+"de": [
+"assertion",
+"passive",
+"aggressive"
+]
+},
+{
+"word": "assurance",
+"pos": "名",
+"meaning": "保証、確信、自信",
+"ipa": "/əˈʃʊrəns/",
+"example": "The company gave us an assurance that the product was safe.",
+"form": "assurance",
+"example_ja": "会社は私たちにその製品は安全だと保証した。",
+"level": 3,
+"derived": [
+"assure 動 〜を保証する"
+],
+"dj": [
+"警告",
+"不安",
+"拒絶"
+],
+"de": [
+"insurance",
+"endurance",
+"assistance"
+]
+},
+{
+"word": "assure",
+"pos": "動",
+"meaning": "〜に保証する、〜を確実にする",
+"ipa": "/əˈʃʊr/",
+"example": "I can assure you that everything will be ready by noon.",
+"form": "assure",
+"example_ja": "正午までにはすべて準備できることをお約束します。",
+"level": 2,
+"derived": [
+"assurance 名 保証"
+],
+"dj": [
+"〜を脅す",
+"〜を疑う",
+"〜を延期する"
+],
+"de": [
+"ensure",
+"insure",
+"assume"
+]
+},
+{
+"word": "astound",
+"pos": "動",
+"meaning": "〜をひどく驚かせる",
+"ipa": "/əˈstaʊnd/",
+"example": "The speed of the runner astounded everyone in the stadium.",
+"form": "astounded",
+"example_ja": "そのランナーの速さにスタジアム中の誰もが仰天した。",
+"level": 3,
+"derived": [
+"astounding 形 驚くべき"
+],
+"dj": [
+"〜を退屈させる",
+"〜を怒らせる",
+"〜を落胆させる"
+],
+"de": [
+"astonish",
+"around",
+"surround"
+]
+},
+{
+"word": "astute",
+"pos": "形",
+"meaning": "鋭い、抜け目のない",
+"ipa": "/əˈstuːt/",
+"example": "She is an astute businesswoman who rarely makes mistakes.",
+"form": "astute",
+"example_ja": "彼女は抜け目のない実業家で、めったに失敗しない。",
+"level": 3,
+"derived": [],
+"dj": [
+"愚かな",
+"寛大な",
+"臆病な"
+],
+"de": [
+"acute",
+"absolute",
+"astray"
+]
+},
+{
+"word": "attach",
+"pos": "動",
+"meaning": "〜を取りつける、〜を添付する",
+"ipa": "/əˈtætʃ/",
+"example": "Please attach your photo to the application form.",
+"form": "attach",
+"example_ja": "申込書にあなたの写真を貼付してください。",
+"level": 2,
+"derived": [
+"attachment 名 愛着、添付"
+],
+"dj": [
+"〜を取り外す",
+"〜を破る",
+"〜を隠す"
+],
+"de": [
+"attack",
+"detach",
+"attain"
+]
+},
+{
+"word": "attempt",
+"pos": "動",
+"meaning": "〜を試みる",
+"ipa": "/əˈtempt/",
+"example": "He attempted to climb the mountain in winter.",
+"form": "attempted",
+"example_ja": "彼は冬にその山に登ろうと試みた。",
+"level": 2,
+"derived": [
+"attempt 名 試み"
+],
+"dj": [
+"〜を断念する",
+"〜を計画する",
+"〜を禁止する"
+],
+"de": [
+"tempt",
+"attend",
+"contempt"
+]
+},
+{
+"word": "attire",
+"pos": "名",
+"meaning": "服装、装い",
+"ipa": "/əˈtaɪər/",
+"example": "Formal attire is required for the school ceremony.",
+"form": "attire",
+"example_ja": "学校の式典では正装が求められる。",
+"level": 3,
+"derived": [],
+"dj": [
+"持ち物",
+"身分",
+"態度"
+],
+"de": [
+"entire",
+"tire",
+"retire"
+]
+},
+{
+"word": "attract",
+"pos": "動",
+"meaning": "〜を引きつける、〜の注意を引く",
+"ipa": "/əˈtrækt/",
+"example": "The festival attracts thousands of tourists every summer.",
+"form": "attracts",
+"example_ja": "その祭りは毎年夏に何千人もの観光客を引きつける。",
+"level": 2,
+"derived": [
+"attraction 名 魅力",
+"attractive 形 魅力的な"
+],
+"dj": [
+"〜を追い払う",
+"〜を退屈させる",
+"〜を邪魔する"
+],
+"de": [
+"extract",
+"distract",
+"contract"
+]
+},
+{
+"word": "auditorium",
+"pos": "名",
+"meaning": "講堂、観客席",
+"ipa": "/ˌɔːdɪˈtɔːriəm/",
+"example": "All the students gathered in the auditorium for the speech.",
+"form": "auditorium",
+"example_ja": "全生徒が講演のため講堂に集まった。",
+"level": 2,
+"derived": [],
+"dj": [
+"体育館",
+"食堂",
+"図書室"
+],
+"de": [
+"aquarium",
+"stadium",
+"audition"
+]
+},
+{
+"word": "autograph",
+"pos": "名",
+"meaning": "(有名人の)サイン",
+"ipa": "/ˈɔːtəɡræf/",
+"example": "The boy asked the baseball player for his autograph.",
+"form": "autograph",
+"example_ja": "少年は野球選手にサインを頼んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"自叙伝",
+"写真",
+"署名欄"
+],
+"de": [
+"biography",
+"paragraph",
+"photograph"
+]
+},
+{
+"word": "autumn",
+"pos": "名",
+"meaning": "秋",
+"ipa": "/ˈɔːtəm/",
+"example": "The leaves turn red and yellow in autumn.",
+"form": "autumn",
+"example_ja": "秋には木の葉が赤や黄色に変わる。",
+"level": 1,
+"derived": [
+"autumnal 形 秋の"
+],
+"dj": [
+"春",
+"夏",
+"冬"
+],
+"de": [
+"column",
+"automatic",
+"atmosphere"
+]
+},
+{
+"word": "auxiliary",
+"pos": "形",
+"meaning": "補助の、予備の",
+"ipa": "/ɔːɡˈzɪljəri/",
+"example": "The hospital has an auxiliary power system for emergencies.",
+"form": "auxiliary",
+"example_ja": "その病院には緊急時用の補助電源装置がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"主要な",
+"旧式の",
+"高価な"
+],
+"de": [
+"ordinary",
+"auditory",
+"necessary"
+]
+},
+{
+"word": "avail",
+"pos": "動",
+"meaning": "役に立つ、〜を利用する(avail oneself of)",
+"ipa": "/əˈveɪl/",
+"example": "Students should avail themselves of the school library.",
+"form": "avail",
+"example_ja": "生徒は学校の図書館を利用すべきだ。",
+"level": 3,
+"derived": [
+"available 形 利用できる"
+],
+"dj": [
+"〜を妨げる",
+"〜を浪費する",
+"〜を避ける"
+],
+"de": [
+"avoid",
+"assail",
+"prevail"
+]
+},
+{
+"word": "avenge",
+"pos": "動",
+"meaning": "〜の復讐をする",
+"ipa": "/əˈvendʒ/",
+"example": "He swore to avenge his brother's death.",
+"form": "avenge",
+"example_ja": "彼は兄の死の復讐を誓った。",
+"level": 3,
+"derived": [
+"revenge 名 復讐"
+],
+"dj": [
+"〜を許す",
+"〜を悼む",
+"〜を忘れる"
+],
+"de": [
+"revenge",
+"avenue",
+"arrange"
+]
+},
+{
+"word": "aversion",
+"pos": "名",
+"meaning": "嫌悪、毛嫌い",
+"ipa": "/əˈvɜːrʒn/",
+"example": "She has a strong aversion to spicy food.",
+"form": "aversion",
+"example_ja": "彼女は辛い食べ物が大の苦手だ。",
+"level": 3,
+"derived": [
+"averse 形 嫌って"
+],
+"dj": [
+"好み",
+"関心",
+"親しみ"
+],
+"de": [
+"version",
+"diversion",
+"conversion"
+]
+},
+{
+"word": "avert",
+"pos": "動",
+"meaning": "〜を避ける、〜をそらす",
+"ipa": "/əˈvɜːrt/",
+"example": "Quick action helped avert a serious accident.",
+"form": "avert",
+"example_ja": "迅速な行動のおかげで大事故を防げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を引き起こす",
+"〜を報告する",
+"〜を予測する"
+],
+"de": [
+"avoid",
+"advert",
+"convert"
+]
+},
+{
+"word": "aviation",
+"pos": "名",
+"meaning": "航空、航空産業",
+"ipa": "/ˌeɪviˈeɪʃn/",
+"example": "Aviation has changed the way people travel around the world.",
+"form": "Aviation",
+"example_ja": "航空は人々が世界を旅行する方法を変えた。",
+"level": 3,
+"derived": [
+"aviator 名 飛行士"
+],
+"dj": [
+"造船",
+"鉄道",
+"自動車産業"
+],
+"de": [
+"aviary",
+"navigation",
+"vacation"
+]
+},
+{
+"word": "avid",
+"pos": "形",
+"meaning": "熱心な、熱烈な",
+"ipa": "/ˈævɪd/",
+"example": "My grandfather is an avid reader of history books.",
+"form": "avid",
+"example_ja": "祖父は歴史書の熱心な読者だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"無関心な",
+"いやいやながらの",
+"初心者の"
+],
+"de": [
+"vivid",
+"rapid",
+"avoid"
+]
+},
+{
+"word": "await",
+"pos": "動",
+"meaning": "〜を待つ",
+"ipa": "/əˈweɪt/",
+"example": "Many fans eagerly await the release of the new game.",
+"form": "await",
+"example_ja": "多くのファンが新作ゲームの発売を心待ちにしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜を迎えに行く",
+"〜を見送る"
+],
+"de": [
+"awake",
+"wait",
+"avail"
+]
+},
+{
+"word": "awake",
+"pos": "形",
+"meaning": "目が覚めて",
+"ipa": "/əˈweɪk/",
+"example": "I was still awake at three in the morning.",
+"form": "awake",
+"example_ja": "私は午前3時になってもまだ起きていた。",
+"level": 1,
+"derived": [
+"awaken 動 〜を目覚めさせる"
+],
+"dj": [
+"疲れて",
+"眠って",
+"忙しくて"
+],
+"de": [
+"await",
+"aware",
+"wake"
+]
+},
+{
+"word": "award",
+"pos": "名",
+"meaning": "賞、賞品",
+"ipa": "/əˈwɔːrd/",
+"example": "The film won an award for the best director.",
+"form": "award",
+"example_ja": "その映画は最優秀監督賞を受賞した。",
+"level": 1,
+"derived": [
+"award 動 〜を授与する"
+],
+"dj": [
+"罰",
+"競争",
+"試験"
+],
+"de": [
+"reward",
+"aware",
+"toward"
+]
+},
+{
+"word": "awe",
+"pos": "名",
+"meaning": "畏敬の念、畏怖",
+"ipa": "/ɔː/",
+"example": "The children looked at the huge dinosaur skeleton in awe.",
+"form": "awe",
+"example_ja": "子どもたちは巨大な恐竜の骨格を畏敬の念で見つめた。",
+"level": 3,
+"derived": [
+"awesome 形 畏敬の念を起こさせる"
+],
+"dj": [
+"退屈",
+"軽蔑",
+"恐怖心のなさ"
+],
+"de": [
+"owe",
+"awful",
+"aware"
+]
+},
+{
+"word": "axe",
+"pos": "名",
+"meaning": "斧",
+"ipa": "/æks/",
+"example": "He cut the fallen tree into pieces with an axe.",
+"form": "axe",
+"example_ja": "彼は倒れた木を斧で切り分けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"鋸",
+"ハンマー",
+"くわ"
+],
+"de": [
+"ace",
+"ax",
+"acre"
+]
+},
+{
+"word": "anew",
+"pos": "副",
+"meaning": "新たに、改めて",
+"ipa": "/əˈnuː/",
+"example": "After the failure, he decided to start anew.",
+"form": "anew",
+"example_ja": "失敗のあと、彼は一から出直すことにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"最後に",
+"ゆっくりと",
+"偶然に"
+],
+"de": [
+"anyway",
+"renew",
+"annual"
+]
+},
+{
+"word": "animate",
+"pos": "動",
+"meaning": "〜を活気づける、〜に生命を与える",
+"ipa": "/ˈænɪmeɪt/",
+"example": "Her cheerful voice animated the whole classroom.",
+"form": "animated",
+"example_ja": "彼女の明るい声が教室全体を活気づけた。",
+"level": 3,
+"derived": [
+"animation 名 活気、アニメ"
+],
+"dj": [
+"〜を落胆させる",
+"〜を静める",
+"〜を退屈させる"
+],
+"de": [
+"animal",
+"estimate",
+"terminate"
+]
+},
+{
+"word": "annoy",
+"pos": "動",
+"meaning": "〜をいらいらさせる",
+"ipa": "/əˈnɔɪ/",
+"example": "The noise from the street began to annoy him.",
+"form": "annoy",
+"example_ja": "通りの騒音が彼をいらいらさせ始めた。",
+"level": 2,
+"derived": [
+"annoyance 名 いらだち"
+],
+"dj": [
+"〜を安心させる",
+"〜を励ます",
+"〜を驚かせる"
+],
+"de": [
+"enjoy",
+"employ",
+"announce"
+]
+},
+{
+"word": "anthem",
+"pos": "名",
+"meaning": "賛歌、国歌",
+"ipa": "/ˈænθəm/",
+"example": "Everyone stood up when the national anthem was played.",
+"form": "anthem",
+"example_ja": "国歌が演奏されると全員が起立した。",
+"level": 3,
+"derived": [],
+"dj": [
+"童謡",
+"行進曲",
+"子守歌"
+],
+"de": [
+"anthology",
+"antenna",
+"athlete"
+]
+},
+{
+"word": "antidote",
+"pos": "名",
+"meaning": "解毒剤、対抗手段",
+"ipa": "/ˈæntɪdoʊt/",
+"example": "Doctors quickly gave the patient an antidote to the poison.",
+"form": "antidote",
+"example_ja": "医師たちはすぐに患者に毒の解毒剤を与えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"予防接種",
+"鎮痛剤",
+"栄養剤"
+],
+"de": [
+"anecdote",
+"antibody",
+"anthem"
+]
+},
+{
+"word": "apex",
+"pos": "名",
+"meaning": "頂点、絶頂",
+"ipa": "/ˈeɪpeks/",
+"example": "The apex of the triangle points toward the north.",
+"form": "apex",
+"example_ja": "その三角形の頂点は北を向いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"底辺",
+"中心",
+"境界"
+],
+"de": [
+"index",
+"vertex",
+"ape"
+]
+},
+{
+"word": "appall",
+"pos": "動",
+"meaning": "〜をぞっとさせる",
+"ipa": "/əˈpɔːl/",
+"example": "The cruelty of the crime appalled the whole town.",
+"form": "appalled",
+"example_ja": "その犯罪の残虐さに町中がぞっとした。",
+"level": 3,
+"derived": [
+"appalling 形 恐ろしい"
+],
+"dj": [
+"〜を楽しませる",
+"〜を感動させる",
+"〜を安心させる"
+],
+"de": [
+"appeal",
+"apply",
+"install"
+]
+},
+{
+"word": "apparel",
+"pos": "名",
+"meaning": "衣服、衣料品",
+"ipa": "/əˈpærəl/",
+"example": "The store sells sports apparel for men and women.",
+"form": "apparel",
+"example_ja": "その店は男女向けのスポーツウェアを売っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"家具",
+"食料品",
+"文房具"
+],
+"de": [
+"apparent",
+"appeal",
+"barrel"
+]
+},
+{
+"word": "appendix",
+"pos": "名",
+"meaning": "付録、虫垂",
+"ipa": "/əˈpendɪks/",
+"example": "The data are shown in the appendix at the end of the book.",
+"form": "appendix",
+"example_ja": "データは本の巻末の付録に示されている。",
+"level": 3,
+"derived": [
+"appendicitis 名 虫垂炎"
+],
+"dj": [
+"序文",
+"目次",
+"索引"
+],
+"de": [
+"index",
+"prefix",
+"suffix"
+]
+},
+{
+"word": "apprehend",
+"pos": "動",
+"meaning": "〜を逮捕する、〜を理解する",
+"ipa": "/ˌæprɪˈhend/",
+"example": "The police apprehended the suspect near the station.",
+"form": "apprehended",
+"example_ja": "警察は駅の近くで容疑者を逮捕した。",
+"level": 3,
+"derived": [
+"apprehension 名 不安、逮捕"
+],
+"dj": [
+"〜を釈放する",
+"〜を尋問する",
+"〜を追放する"
+],
+"de": [
+"comprehend",
+"reprehend",
+"approach"
+]
+},
+{
+"word": "apprehensive",
+"pos": "形",
+"meaning": "心配して、不安に思って",
+"ipa": "/ˌæprɪˈhensɪv/",
+"example": "She felt apprehensive about her first day at the new school.",
+"form": "apprehensive",
+"example_ja": "彼女は新しい学校の初日が不安だった。",
+"level": 3,
+"derived": [
+"apprehension 名 不安"
+],
+"dj": [
+"自信のある",
+"退屈した",
+"ほっとした"
+],
+"de": [
+"comprehensive",
+"expensive",
+"impressive"
+]
+},
+{
+"word": "apt",
+"pos": "形",
+"meaning": "〜しがちな、適切な",
+"ipa": "/æpt/",
+"example": "Young children are apt to catch colds in winter.",
+"form": "apt",
+"example_ja": "幼い子どもは冬に風邪をひきやすい。",
+"level": 3,
+"derived": [
+"aptitude 名 適性"
+],
+"dj": [
+"〜しそうにない",
+"〜を恐れる",
+"〜を望んでいる"
+],
+"de": [
+"opt",
+"adapt",
+"adept"
+]
+},
+{
+"word": "ardor",
+"pos": "名",
+"meaning": "熱情、情熱",
+"ipa": "/ˈɑːrdər/",
+"example": "He worked on the project with great ardor.",
+"form": "ardor",
+"example_ja": "彼は大きな情熱をもってその計画に取り組んだ。",
+"level": 3,
+"derived": [
+"ardent 形 熱心な"
+],
+"dj": [
+"冷静",
+"疲労",
+"嫌悪"
+],
+"de": [
+"armor",
+"odor",
+"order"
+]
+},
+{
+"word": "artisan",
+"pos": "名",
+"meaning": "職人",
+"ipa": "/ˈɑːrtəzn/",
+"example": "The artisan carved a beautiful bowl from a block of wood.",
+"form": "artisan",
+"example_ja": "その職人は木の塊から美しい鉢を彫り上げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"芸術家",
+"商人",
+"農夫"
+],
+"de": [
+"artist",
+"partisan",
+"artifact"
+]
+},
+{
+"word": "aspirin",
+"pos": "名",
+"meaning": "アスピリン(鎮痛剤)",
+"ipa": "/ˈæsprɪn/",
+"example": "She took an aspirin to relieve her headache.",
+"form": "aspirin",
+"example_ja": "彼女は頭痛を和らげるためにアスピリンを飲んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"抗生物質",
+"麻酔薬",
+"ビタミン剤"
+],
+"de": [
+"aspiration",
+"antibiotic",
+"insulin"
+]
+},
+{
+"word": "antenna",
+"pos": "名",
+"meaning": "アンテナ、(昆虫の)触角",
+"ipa": "/ænˈtenə/",
+"example": "The ant moved its antenna to sense the food nearby.",
+"form": "antenna",
+"example_ja": "アリは触角を動かして近くの食べ物を感じ取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"羽",
+"脚",
+"目"
+],
+"de": [
+"tenant",
+"anthem",
+"arena"
+]
+},
+{
+"word": "antagonist",
+"pos": "名",
+"meaning": "敵対者、対抗者",
+"ipa": "/ænˈtæɡənɪst/",
+"example": "The hero fights his old antagonist in the final scene.",
+"form": "antagonist",
+"example_ja": "主人公は最終場面でかつての敵と戦う。",
+"level": 3,
+"derived": [
+"antagonize 動 〜を敵に回す"
+],
+"dj": [
+"味方",
+"観客",
+"仲裁者"
+],
+"de": [
+"protagonist",
+"anatomist",
+"optimist"
+]
+},
+{
+"word": "antagonize",
+"pos": "動",
+"meaning": "〜を敵に回す、〜の反感を買う",
+"ipa": "/ænˈtæɡənaɪz/",
+"example": "He did not want to antagonize his new neighbors.",
+"form": "antagonize",
+"example_ja": "彼は新しい隣人の反感を買いたくなかった。",
+"level": 3,
+"derived": [
+"antagonist 名 敵対者"
+],
+"dj": [
+"〜をなだめる",
+"〜を助ける",
+"〜に挨拶する"
+],
+"de": [
+"analyze",
+"apologize",
+"authorize"
+]
+},
+{
+"word": "animosity",
+"pos": "名",
+"meaning": "敵意、憎悪",
+"ipa": "/ˌænɪˈmɑːsəti/",
+"example": "There was deep animosity between the two rival families.",
+"form": "animosity",
+"example_ja": "その対立する二つの家の間には深い敵意があった。",
+"level": 3,
+"derived": [],
+"dj": [
+"友情",
+"尊敬",
+"同情"
+],
+"de": [
+"anonymity",
+"unanimity",
+"opportunity"
+]
+},
+{
+"word": "annihilate",
+"pos": "動",
+"meaning": "〜を全滅させる",
+"ipa": "/əˈnaɪəleɪt/",
+"example": "The disease nearly annihilated the whole population of birds.",
+"form": "annihilated",
+"example_ja": "その病気は鳥の全個体群をほぼ全滅させた。",
+"level": 3,
+"derived": [
+"annihilation 名 全滅"
+],
+"dj": [
+"〜を増やす",
+"〜を保護する",
+"〜を発見する"
+],
+"de": [
+"anticipate",
+"assimilate",
+"eliminate"
+]
+},
+{
+"word": "annotation",
+"pos": "名",
+"meaning": "注釈、注をつけること",
+"ipa": "/ˌænəˈteɪʃn/",
+"example": "The textbook includes helpful annotations on difficult passages.",
+"form": "annotations",
+"example_ja": "その教科書には難しい箇所に役立つ注釈がついている。",
+"level": 3,
+"derived": [
+"annotate 動 〜に注釈をつける"
+],
+"dj": [
+"挿絵",
+"要約",
+"訂正"
+],
+"de": [
+"notation",
+"animation",
+"quotation"
+]
+},
+{
+"word": "annul",
+"pos": "動",
+"meaning": "〜を無効にする、〜を取り消す",
+"ipa": "/əˈnʌl/",
+"example": "The court decided to annul the contract.",
+"form": "annul",
+"example_ja": "裁判所はその契約を無効とすることを決めた。",
+"level": 3,
+"derived": [
+"annulment 名 無効"
+],
+"dj": [
+"〜を更新する",
+"〜を署名する",
+"〜を延長する"
+],
+"de": [
+"annex",
+"annual",
+"null"
+]
+},
+{
+"word": "apiece",
+"pos": "副",
+"meaning": "1つにつき、おのおの",
+"ipa": "/əˈpiːs/",
+"example": "The tickets cost ten dollars apiece.",
+"form": "apiece",
+"example_ja": "そのチケットは1枚10ドルだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"全部で",
+"合計して",
+"半額で"
+],
+"de": [
+"apart",
+"aside",
+"piece"
+]
+},
+{
+"word": "apologetic",
+"pos": "形",
+"meaning": "謝罪の、申し訳なさそうな",
+"ipa": "/əˌpɑːləˈdʒetɪk/",
+"example": "He was very apologetic about arriving late to the meeting.",
+"form": "apologetic",
+"example_ja": "彼は会議に遅刻したことをとても申し訳なさそうにしていた。",
+"level": 3,
+"derived": [
+"apologize 動 謝る"
+],
+"dj": [
+"反抗的な",
+"誇らしげな",
+"無関心な"
+],
+"de": [
+"apologize",
+"energetic",
+"synthetic"
+]
+},
+{
+"word": "apportion",
+"pos": "動",
+"meaning": "〜を割り当てる、〜を分配する",
+"ipa": "/əˈpɔːrʃn/",
+"example": "The teacher apportioned the work equally among the students.",
+"form": "apportioned",
+"example_ja": "先生は仕事を生徒たちに均等に割り当てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を集める",
+"〜を独占する",
+"〜を没収する"
+],
+"de": [
+"proportion",
+"portion",
+"approve"
+]
+},
+{
+"word": "archaic",
+"pos": "形",
+"meaning": "古風な、時代遅れの",
+"ipa": "/ɑːrˈkeɪɪk/",
+"example": "The word is archaic and rarely used in modern English.",
+"form": "archaic",
+"example_ja": "その語は古風で、現代英語ではほとんど使われない。",
+"level": 3,
+"derived": [],
+"dj": [
+"斬新な",
+"一般的な",
+"専門的な"
+],
+"de": [
+"ancient",
+"architect",
+"arctic"
+]
+},
+{
+"word": "archipelago",
+"pos": "名",
+"meaning": "列島、諸島",
+"ipa": "/ˌɑːrkɪˈpeləɡoʊ/",
+"example": "Japan is an archipelago made up of thousands of islands.",
+"form": "archipelago",
+"example_ja": "日本は何千もの島からなる列島である。",
+"level": 3,
+"derived": [],
+"dj": [
+"半島",
+"砂漠",
+"高原"
+],
+"de": [
+"peninsula",
+"architecture",
+"ancestor"
+]
+},
+{
+"word": "aroma",
+"pos": "名",
+"meaning": "芳香、香り",
+"ipa": "/əˈroʊmə/",
+"example": "The aroma of fresh coffee filled the small kitchen.",
+"form": "aroma",
+"example_ja": "挽きたてのコーヒーの香りが小さな台所に満ちた。",
+"level": 2,
+"derived": [
+"aromatic 形 香りのよい"
+],
+"dj": [
+"悪臭",
+"味",
+"色合い"
+],
+"de": [
+"arrow",
+"drama",
+"aura"
+]
+},
+{
+"word": "ascent",
+"pos": "名",
+"meaning": "上昇、登ること",
+"ipa": "/əˈsent/",
+"example": "The ascent of the mountain took us about five hours.",
+"form": "ascent",
+"example_ja": "その山の登頂には約5時間かかった。",
+"level": 3,
+"derived": [
+"ascend 動 登る"
+],
+"dj": [
+"下降",
+"出発",
+"遭難"
+],
+"de": [
+"assent",
+"descent",
+"accent"
+]
+},
+{
+"word": "assassin",
+"pos": "名",
+"meaning": "暗殺者",
+"ipa": "/əˈsæsɪn/",
+"example": "The king was killed by a hired assassin.",
+"form": "assassin",
+"example_ja": "王は雇われた暗殺者に殺された。",
+"level": 3,
+"derived": [
+"assassinate 動 〜を暗殺する"
+],
+"dj": [
+"護衛",
+"探偵",
+"裁判官"
+],
+"de": [
+"assistant",
+"assassinate",
+"assault"
+]
+},
+{
+"word": "assent",
+"pos": "名",
+"meaning": "同意、賛成",
+"ipa": "/əˈsent/",
+"example": "The committee gave its assent to the new plan.",
+"form": "assent",
+"example_ja": "委員会は新しい計画に同意した。",
+"level": 3,
+"derived": [
+"assent 動 同意する"
+],
+"dj": [
+"反対",
+"辞退",
+"提案"
+],
+"de": [
+"ascent",
+"consent",
+"accent"
+]
+},
+{
+"word": "assiduous",
+"pos": "形",
+"meaning": "勤勉な、こつこつ努力する",
+"ipa": "/əˈsɪdʒuəs/",
+"example": "Through assiduous study, she passed the difficult exam.",
+"form": "assiduous",
+"example_ja": "勤勉な勉強によって、彼女は難しい試験に合格した。",
+"level": 3,
+"derived": [],
+"dj": [
+"怠惰な",
+"気まぐれな",
+"臆病な"
+],
+"de": [
+"ambiguous",
+"conspicuous",
+"arduous"
+]
+},
+{
+"word": "astray",
+"pos": "副",
+"meaning": "道に迷って、正道を外れて",
+"ipa": "/əˈstreɪ/",
+"example": "The young man was led astray by bad friends.",
+"form": "astray",
+"example_ja": "その青年は悪い友人たちに道を踏み外させられた。",
+"level": 3,
+"derived": [],
+"dj": [
+"まっすぐに",
+"先頭に",
+"後ろに"
+],
+"de": [
+"away",
+"stray",
+"astute"
+]
+},
+{
+"word": "atheism",
+"pos": "名",
+"meaning": "無神論",
+"ipa": "/ˈeɪθiɪzəm/",
+"example": "Atheism is the belief that no gods exist.",
+"form": "Atheism",
+"example_ja": "無神論とは神は存在しないという信念である。",
+"level": 3,
+"derived": [
+"atheist 名 無神論者"
+],
+"dj": [
+"多神教",
+"一神教",
+"懐疑主義"
+],
+"de": [
+"theism",
+"atheist",
+"optimism"
+]
+},
+{
+"word": "attendant",
+"pos": "名",
+"meaning": "案内係、付き添い人",
+"ipa": "/əˈtendənt/",
+"example": "A flight attendant showed us to our seats.",
+"form": "attendant",
+"example_ja": "客室乗務員が私たちを席に案内してくれた。",
+"level": 2,
+"derived": [
+"attend 動 出席する"
+],
+"dj": [
+"操縦士",
+"乗客",
+"整備士"
+],
+"de": [
+"attendance",
+"attention",
+"defendant"
+]
+},
+{
+"word": "attrition",
+"pos": "名",
+"meaning": "消耗、摩耗",
+"ipa": "/əˈtrɪʃn/",
+"example": "The army was weakened by a long war of attrition.",
+"form": "attrition",
+"example_ja": "その軍隊は長い消耗戦で弱体化した。",
+"level": 3,
+"derived": [],
+"dj": [
+"拡大",
+"勝利",
+"休戦"
+],
+"de": [
+"nutrition",
+"attention",
+"attribute"
+]
+},
+{
+"word": "armor",
+"pos": "名",
+"meaning": "よろい、装甲",
+"ipa": "/ˈɑːrmər/",
+"example": "The knight wore heavy armor during the battle.",
+"form": "armor",
+"example_ja": "その騎士は戦いで重いよろいを身につけた。",
+"level": 2,
+"derived": [
+"armored 形 装甲した"
+],
+"dj": [
+"剣",
+"盾の紋章",
+"馬具"
+],
+"de": [
+"ardor",
+"armory",
+"amour"
+]
+},
+{
+"word": "arrow",
+"pos": "名",
+"meaning": "矢、矢印",
+"ipa": "/ˈeroʊ/",
+"example": "He followed the arrow on the sign to the exit.",
+"form": "arrow",
+"example_ja": "彼は標識の矢印に従って出口へ向かった。",
+"level": 1,
+"derived": [],
+"dj": [
+"弓",
+"旗",
+"地図"
+],
+"de": [
+"narrow",
+"arrive",
+"array"
+]
+},
+{
+"word": "arable",
+"pos": "形",
+"meaning": "耕作に適した",
+"ipa": "/ˈærəbl/",
+"example": "Only a small part of the country has arable land.",
+"form": "arable",
+"example_ja": "その国で耕作に適した土地はごく一部だけだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"砂漠の",
+"森林の",
+"工業用の"
+],
+"de": [
+"arid",
+"able",
+"amiable"
+]
+},
+{
+"word": "auditory",
+"pos": "形",
+"meaning": "聴覚の",
+"ipa": "/ˈɔːdətɔːri/",
+"example": "Loud noise can damage the auditory nerve.",
+"form": "auditory",
+"example_ja": "大きな騒音は聴神経を傷つけることがある。",
+"level": 3,
+"derived": [
+"audit 名 監査"
+],
+"dj": [
+"視覚の",
+"嗅覚の",
+"味覚の"
+],
+"de": [
+"auditorium",
+"audible",
+"advisory"
+]
+},
+{
+"word": "avarice",
+"pos": "名",
+"meaning": "強欲、貪欲",
+"ipa": "/ˈævərɪs/",
+"example": "His avarice led him to cheat his own friends.",
+"form": "avarice",
+"example_ja": "彼は強欲のあまり自分の友人まで騙した。",
+"level": 3,
+"derived": [
+"avaricious 形 強欲な"
+],
+"dj": [
+"寛大さ",
+"勤勉",
+"謙虚"
+],
+"de": [
+"malice",
+"justice",
+"anxiety"
+]
+},
+{
+"word": "avow",
+"pos": "動",
+"meaning": "〜を公言する、〜を認める",
+"ipa": "/əˈvaʊ/",
+"example": "She avowed her love for the quiet life in the country.",
+"form": "avowed",
+"example_ja": "彼女は田舎の静かな暮らしへの愛を公言した。",
+"level": 3,
+"derived": [
+"avowal 名 公言"
+],
+"dj": [
+"〜を否定する",
+"〜を隠す",
+"〜を後悔する"
+],
+"de": [
+"allow",
+"vow",
+"avert"
+]
+},
+{
+"word": "awry",
+"pos": "副",
+"meaning": "うまくいかずに、曲がって",
+"ipa": "/əˈraɪ/",
+"example": "Our plans went awry because of the heavy rain.",
+"form": "awry",
+"example_ja": "大雨のせいで私たちの計画はうまくいかなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"順調に",
+"予定通りに",
+"早めに"
+],
+"de": [
+"wary",
+"awe",
+"array"
+]
+},
+{
+"word": "audacious",
+"pos": "形",
+"meaning": "大胆な、図々しい",
+"ipa": "/ɔːˈdeɪʃəs/",
+"example": "The team presented an audacious plan to cross the desert.",
+"form": "audacious",
+"example_ja": "そのチームは砂漠を横断する大胆な計画を発表した。",
+"level": 3,
+"derived": [
+"audacity 名 大胆さ"
+],
+"dj": [
+"慎重な",
+"平凡な",
+"退屈な"
+],
+"de": [
+"auspicious",
+"ambitious",
+"anxious"
+]
+}
+]

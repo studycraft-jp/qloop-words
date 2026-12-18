@@ -1,0 +1,1678 @@
+[
+ {
+  "word": "radiate",
+  "pos": "動",
+  "meaning": "(熱・光)を放つ、にじみ出る",
+  "ipa": "/ˈreɪdieɪt/",
+  "example": "The old stove radiates heat across the whole room even on freezing nights.",
+  "form": "radiates",
+  "example_ja": "その古いストーブは、凍える夜でも部屋中に熱を放つ。",
+  "level": 3,
+  "derived": [
+   "radiation 名 放射",
+   "radiant 形 輝く"
+  ],
+  "dj": [
+   "〜を吸収する",
+   "〜を遮る",
+   "〜を分類する"
+  ],
+  "de": [
+   "radical",
+   "mediate",
+   "irritate"
+  ]
+ },
+ {
+  "word": "rampant",
+  "pos": "形",
+  "meaning": "はびこる、蔓延した",
+  "ipa": "/ˈræmpənt/",
+  "example": "Crime was rampant in the city before the new police chief took office.",
+  "form": "rampant",
+  "example_ja": "新しい警察署長が就任する前、その市では犯罪がはびこっていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "珍しい",
+   "落ち着いた",
+   "衰えつつある"
+  ],
+  "de": [
+   "rapid",
+   "tolerant",
+   "relevant"
+  ]
+ },
+ {
+  "word": "recipient",
+  "pos": "名",
+  "meaning": "受取人、受賞者",
+  "ipa": "/rɪˈsɪpiənt/",
+  "example": "The recipient of this year's science prize will be announced tomorrow.",
+  "form": "recipient",
+  "example_ja": "今年の科学賞の受賞者は明日発表される。",
+  "level": 3,
+  "derived": [
+   "receive 動 〜を受け取る"
+  ],
+  "dj": [
+   "送り主",
+   "出席者",
+   "申込者"
+  ],
+  "de": [
+   "recital",
+   "participant",
+   "recipe"
+  ]
+ },
+ {
+  "word": "reckon",
+  "pos": "動",
+  "meaning": "〜だと思う、〜を数える",
+  "ipa": "/ˈrekən/",
+  "example": "I reckon we will arrive at the station before the last train leaves.",
+  "form": "reckon",
+  "example_ja": "最終電車が出る前に駅に着くと思う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を疑う",
+   "〜を否定する",
+   "〜を命じる"
+  ],
+  "de": [
+   "beckon",
+   "reckless",
+   "wreck"
+  ]
+ },
+ {
+  "word": "rectify",
+  "pos": "動",
+  "meaning": "〜を訂正する、正す",
+  "ipa": "/ˈrektɪfaɪ/",
+  "example": "The company promised to rectify the error as soon as possible.",
+  "form": "rectify",
+  "example_ja": "会社はできるだけ早くその誤りを正すと約束した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を繰り返す",
+   "〜を隠す",
+   "〜を拡大する"
+  ],
+  "de": [
+   "rectangle",
+   "certify",
+   "amplify"
+  ]
+ },
+ {
+  "word": "regain",
+  "pos": "動",
+  "meaning": "〜を取り戻す",
+  "ipa": "/rɪˈɡeɪn/",
+  "example": "After a long illness, she slowly regained her strength.",
+  "form": "regained",
+  "example_ja": "長い病気の後、彼女はゆっくりと体力を取り戻した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を失う",
+   "〜を節約する",
+   "〜を手放す"
+  ],
+  "de": [
+   "retain",
+   "reign",
+   "remain"
+  ]
+ },
+ {
+  "word": "regard",
+  "pos": "動",
+  "meaning": "〜を(…と)みなす、〜を尊重する",
+  "ipa": "/rɪˈɡɑːrd/",
+  "example": "Many people regard honesty as the most important quality in a friend.",
+  "form": "regard",
+  "example_ja": "多くの人が、誠実さを友人にとって最も大切な資質とみなしている。",
+  "level": 2,
+  "derived": [
+   "regarding 前 〜に関して"
+  ],
+  "dj": [
+   "〜を無視する",
+   "〜を守る",
+   "〜を訪ねる"
+  ],
+  "de": [
+   "regret",
+   "guard",
+   "reward"
+  ]
+ },
+ {
+  "word": "register",
+  "pos": "動",
+  "meaning": "登録する、〜を登録する",
+  "ipa": "/ˈredʒɪstər/",
+  "example": "You must register for the course before the end of this week.",
+  "form": "register",
+  "example_ja": "今週末までにその講座に登録しなければならない。",
+  "level": 2,
+  "derived": [
+   "registration 名 登録"
+  ],
+  "dj": [
+   "退会する",
+   "検査する",
+   "延期する"
+  ],
+  "de": [
+   "resister",
+   "regulate",
+   "consist"
+  ]
+ },
+ {
+  "word": "regret",
+  "pos": "動",
+  "meaning": "〜を後悔する、残念に思う",
+  "ipa": "/rɪˈɡret/",
+  "example": "He still regrets not studying harder when he was in high school.",
+  "form": "regrets",
+  "example_ja": "彼は高校時代にもっと勉強しなかったことを今も後悔している。",
+  "level": 2,
+  "derived": [
+   "regretful 形 後悔した"
+  ],
+  "dj": [
+   "〜を喜ぶ",
+   "〜を期待する",
+   "〜を許す"
+  ],
+  "de": [
+   "regard",
+   "forget",
+   "resent"
+  ]
+ },
+ {
+  "word": "rejoice",
+  "pos": "動",
+  "meaning": "大いに喜ぶ",
+  "ipa": "/rɪˈdʒɔɪs/",
+  "example": "The whole town rejoiced when the local team won the national title.",
+  "form": "rejoiced",
+  "example_ja": "地元チームが全国優勝すると、町中が大いに喜んだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "ひどく悲しむ",
+   "激しく怒る",
+   "強く反対する"
+  ],
+  "de": [
+   "rejoin",
+   "reject",
+   "rinse"
+  ]
+ },
+ {
+  "word": "relay",
+  "pos": "名",
+  "meaning": "リレー、中継",
+  "ipa": "/ˈriːleɪ/",
+  "example": "Our school won the relay race at the sports festival last autumn.",
+  "form": "relay",
+  "example_ja": "私たちの学校は昨年の秋の体育祭でリレー競走に勝った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "準備運動",
+   "予選",
+   "観客"
+  ],
+  "de": [
+   "delay",
+   "relax",
+   "array"
+  ]
+ },
+ {
+  "word": "reliance",
+  "pos": "名",
+  "meaning": "依存、信頼",
+  "ipa": "/rɪˈlaɪəns/",
+  "example": "Our reliance on foreign oil has created serious economic problems.",
+  "form": "reliance",
+  "example_ja": "外国産の石油への依存が深刻な経済問題を生んでいる。",
+  "level": 3,
+  "derived": [
+   "rely 動 頼る",
+   "reliant 形 頼っている"
+  ],
+  "dj": [
+   "独立",
+   "抵抗",
+   "分離"
+  ],
+  "de": [
+   "alliance",
+   "reluctance",
+   "compliance"
+  ]
+ },
+ {
+  "word": "reluctance",
+  "pos": "名",
+  "meaning": "気が進まないこと、ためらい",
+  "ipa": "/rɪˈlʌktəns/",
+  "example": "She showed great reluctance to speak in front of the whole class.",
+  "form": "reluctance",
+  "example_ja": "彼女はクラス全員の前で話すことに強い抵抗を示した。",
+  "level": 3,
+  "derived": [
+   "reluctant 形 気が進まない"
+  ],
+  "dj": [
+   "熱意",
+   "自信",
+   "忍耐"
+  ],
+  "de": [
+   "reliance",
+   "reflection",
+   "resistance"
+  ]
+ },
+ {
+  "word": "remnant",
+  "pos": "名",
+  "meaning": "残り、名残",
+  "ipa": "/ˈremnənt/",
+  "example": "Only a remnant of the ancient wall can be seen today.",
+  "form": "remnant",
+  "example_ja": "今日では古代の城壁の一部しか見ることができない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "全体",
+   "基礎",
+   "複製"
+  ],
+  "de": [
+   "remainder",
+   "tenant",
+   "regiment"
+  ]
+ },
+ {
+  "word": "remote",
+  "pos": "形",
+  "meaning": "遠く離れた、へんぴな",
+  "ipa": "/rɪˈmoʊt/",
+  "example": "They live in a remote village in the mountains of northern Japan.",
+  "form": "remote",
+  "example_ja": "彼らは日本北部の山あいのへんぴな村に住んでいる。",
+  "level": 2,
+  "derived": [
+   "remotely 副 遠くから"
+  ],
+  "dj": [
+   "人口の多い",
+   "身近な",
+   "豊かな"
+  ],
+  "de": [
+   "promote",
+   "remove",
+   "reckon"
+  ]
+ },
+ {
+  "word": "removal",
+  "pos": "名",
+  "meaning": "除去、撤去",
+  "ipa": "/rɪˈmuːvəl/",
+  "example": "The removal of the old bridge took almost three months.",
+  "form": "removal",
+  "example_ja": "古い橋の撤去にはほぼ3か月かかった。",
+  "level": 2,
+  "derived": [
+   "remove 動 〜を取り除く"
+  ],
+  "dj": [
+   "建設",
+   "修理",
+   "移転先"
+  ],
+  "de": [
+   "renewal",
+   "revival",
+   "approval"
+  ]
+ },
+ {
+  "word": "remove",
+  "pos": "動",
+  "meaning": "〜を取り除く、〜を脱ぐ",
+  "ipa": "/rɪˈmuːv/",
+  "example": "Please remove your shoes before you enter the traditional tea room.",
+  "form": "remove",
+  "example_ja": "伝統的な茶室に入る前に靴を脱いでください。",
+  "level": 1,
+  "derived": [
+   "removal 名 除去"
+  ],
+  "dj": [
+   "〜を加える",
+   "〜を包む",
+   "〜を並べる"
+  ],
+  "de": [
+   "remote",
+   "improve",
+   "reserve"
+  ]
+ },
+ {
+  "word": "renowned",
+  "pos": "形",
+  "meaning": "有名な、名高い",
+  "ipa": "/rɪˈnaʊnd/",
+  "example": "The city is renowned for its beautiful temples and traditional gardens.",
+  "form": "renowned",
+  "example_ja": "その都市は美しい寺院と伝統的な庭園で有名だ。",
+  "level": 3,
+  "derived": [
+   "renown 名 名声"
+  ],
+  "dj": [
+   "悪名高い",
+   "無名の",
+   "人気のない"
+  ],
+  "de": [
+   "resigned",
+   "reasoned",
+   "crowned"
+  ]
+ },
+ {
+  "word": "repay",
+  "pos": "動",
+  "meaning": "〜を返済する、〜に報いる",
+  "ipa": "/riːˈpeɪ/",
+  "example": "He worked two jobs to repay the money he had borrowed from his uncle.",
+  "form": "repay",
+  "example_ja": "彼はおじから借りた金を返すために二つの仕事をした。",
+  "level": 2,
+  "derived": [
+   "repayment 名 返済"
+  ],
+  "dj": [
+   "〜を貸し付ける",
+   "〜を請求する",
+   "〜を預ける"
+  ],
+  "de": [
+   "repair",
+   "display",
+   "delay"
+  ]
+ },
+ {
+  "word": "replacement",
+  "pos": "名",
+  "meaning": "交換、代わりの人[物]",
+  "ipa": "/rɪˈpleɪsmənt/",
+  "example": "The team needed a replacement for the injured goalkeeper.",
+  "form": "replacement",
+  "example_ja": "チームはけがをしたゴールキーパーの代わりの選手を必要としていた。",
+  "level": 2,
+  "derived": [
+   "replace 動 〜に取って代わる"
+  ],
+  "dj": [
+   "補欠の欠点",
+   "改善案",
+   "返品"
+  ],
+  "de": [
+   "placement",
+   "refinement",
+   "requirement"
+  ]
+ },
+ {
+  "word": "representative",
+  "pos": "名",
+  "meaning": "代表者、代理人",
+  "ipa": "/ˌreprɪˈzentətɪv/",
+  "example": "Each class elected a representative to join the student council.",
+  "form": "representative",
+  "example_ja": "各クラスは生徒会に参加する代表者を選んだ。",
+  "level": 2,
+  "derived": [
+   "represent 動 〜を代表する"
+  ],
+  "dj": [
+   "傍観者",
+   "創設者",
+   "批評家"
+  ],
+  "de": [
+   "presentative",
+   "relative",
+   "narrative"
+  ]
+ },
+ {
+  "word": "reproach",
+  "pos": "名",
+  "meaning": "非難、叱責",
+  "ipa": "/rɪˈproʊtʃ/",
+  "example": "His quiet look was full of reproach, and I felt ashamed of myself.",
+  "form": "reproach",
+  "example_ja": "彼の静かな眼差しは非難に満ちていて、私は恥ずかしくなった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "称賛",
+   "同情",
+   "弁解"
+  ],
+  "de": [
+   "approach",
+   "reproduce",
+   "encroach"
+  ]
+ },
+ {
+  "word": "repulsive",
+  "pos": "形",
+  "meaning": "ひどく不快な、嫌悪感を催す",
+  "ipa": "/rɪˈpʌlsɪv/",
+  "example": "The smell from the old fish market was so repulsive that we left quickly.",
+  "form": "repulsive",
+  "example_ja": "古い魚市場のにおいはひどく不快で、私たちはすぐに立ち去った。",
+  "level": 3,
+  "derived": [
+   "repulse 動 〜を撃退する"
+  ],
+  "dj": [
+   "魅力的な",
+   "退屈な",
+   "無害な"
+  ],
+  "de": [
+   "impulsive",
+   "expulsive",
+   "responsive"
+  ]
+ },
+ {
+  "word": "resemblance",
+  "pos": "名",
+  "meaning": "類似、似ていること",
+  "ipa": "/rɪˈzembləns/",
+  "example": "There is a strong resemblance between the two brothers.",
+  "form": "resemblance",
+  "example_ja": "その兄弟二人はとてもよく似ている。",
+  "level": 3,
+  "derived": [
+   "resemble 動 〜に似ている"
+  ],
+  "dj": [
+   "相違",
+   "競争",
+   "関係の断絶"
+  ],
+  "de": [
+   "assembly",
+   "remembrance",
+   "reassurance"
+  ]
+ },
+ {
+  "word": "residual",
+  "pos": "形",
+  "meaning": "残りの、残留した",
+  "ipa": "/rɪˈzɪdʒuəl/",
+  "example": "Residual heat from the engine kept the car warm for several hours.",
+  "form": "Residual",
+  "example_ja": "エンジンの余熱で、車は数時間暖かいままだった。",
+  "level": 3,
+  "derived": [
+   "residue 名 残留物"
+  ],
+  "dj": [
+   "最初の",
+   "完全な",
+   "一時的な"
+  ],
+  "de": [
+   "resident",
+   "individual",
+   "gradual"
+  ]
+ },
+ {
+  "word": "resignation",
+  "pos": "名",
+  "meaning": "辞職、あきらめ",
+  "ipa": "/ˌrezɪɡˈneɪʃən/",
+  "example": "The minister announced his resignation after the scandal became public.",
+  "form": "resignation",
+  "example_ja": "スキャンダルが公になった後、大臣は辞職を発表した。",
+  "level": 3,
+  "derived": [
+   "resign 動 辞職する"
+  ],
+  "dj": [
+   "就任",
+   "昇進",
+   "提案"
+  ],
+  "de": [
+   "designation",
+   "resolution",
+   "registration"
+  ]
+ },
+ {
+  "word": "retention",
+  "pos": "名",
+  "meaning": "保持、記憶力",
+  "ipa": "/rɪˈtenʃən/",
+  "example": "Good sleep improves the retention of new words you study at night.",
+  "form": "retention",
+  "example_ja": "十分な睡眠は、夜に勉強した新しい単語の記憶の定着を高める。",
+  "level": 3,
+  "derived": [
+   "retain 動 〜を保持する"
+  ],
+  "dj": [
+   "放棄",
+   "発表",
+   "返却"
+  ],
+  "de": [
+   "detention",
+   "attention",
+   "retreat"
+  ]
+ },
+ {
+  "word": "respect",
+  "pos": "名",
+  "meaning": "尊敬、点、側面",
+  "ipa": "/rɪˈspekt/",
+  "example": "Students should show respect to their teachers and to one another.",
+  "form": "respect",
+  "example_ja": "生徒は先生にも互いにも敬意を示すべきだ。",
+  "level": 1,
+  "derived": [
+   "respectful 形 礼儀正しい",
+   "respective 形 それぞれの"
+  ],
+  "dj": [
+   "軽蔑",
+   "恐怖",
+   "無関心"
+  ],
+  "de": [
+   "suspect",
+   "inspect",
+   "prospect"
+  ]
+ },
+ {
+  "word": "revenge",
+  "pos": "名",
+  "meaning": "復讐、仕返し",
+  "ipa": "/rɪˈvendʒ/",
+  "example": "He did not want revenge; he only wanted the truth to be known.",
+  "form": "revenge",
+  "example_ja": "彼は復讐を望んでいたのではなく、ただ真実が知られることを望んでいた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "許し",
+   "感謝",
+   "和解"
+  ],
+  "de": [
+   "revenue",
+   "avenge",
+   "revise"
+  ]
+ },
+ {
+  "word": "revival",
+  "pos": "名",
+  "meaning": "復活、再生",
+  "ipa": "/rɪˈvaɪvəl/",
+  "example": "The town hopes tourism will lead to a revival of its local economy.",
+  "form": "revival",
+  "example_ja": "その町は観光が地域経済の復活につながることを期待している。",
+  "level": 3,
+  "derived": [
+   "revive 動 〜を復活させる"
+  ],
+  "dj": [
+   "衰退",
+   "創設",
+   "廃止"
+  ],
+  "de": [
+   "survival",
+   "arrival",
+   "retrieval"
+  ]
+ },
+ {
+  "word": "ridge",
+  "pos": "名",
+  "meaning": "尾根、山の背",
+  "ipa": "/rɪdʒ/",
+  "example": "We walked along the ridge and enjoyed the view of the valley below.",
+  "form": "ridge",
+  "example_ja": "私たちは尾根沿いを歩き、眼下の谷の景色を楽しんだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "谷底",
+   "洞窟",
+   "滝"
+  ],
+  "de": [
+   "bridge",
+   "fridge",
+   "edge"
+  ]
+ },
+ {
+  "word": "rip",
+  "pos": "動",
+  "meaning": "〜を引き裂く、破る",
+  "ipa": "/rɪp/",
+  "example": "The child accidentally ripped the page out of the library book.",
+  "form": "ripped",
+  "example_ja": "その子は誤って図書館の本のページを破り取ってしまった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を縫う",
+   "〜を折りたたむ",
+   "〜を貼る"
+  ],
+  "de": [
+   "rib",
+   "drip",
+   "rap"
+  ]
+ },
+ {
+  "word": "roar",
+  "pos": "動",
+  "meaning": "ほえる、とどろく",
+  "ipa": "/rɔːr/",
+  "example": "The crowd roared with excitement when the player scored the final goal.",
+  "form": "roared",
+  "example_ja": "その選手が決勝ゴールを決めると、観衆は興奮して歓声をあげた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "ささやく",
+   "つぶやく",
+   "ため息をつく"
+  ],
+  "de": [
+   "soar",
+   "raid",
+   "rear"
+  ]
+ },
+ {
+  "word": "rough",
+  "pos": "形",
+  "meaning": "ざらざらした、荒い、大まかな",
+  "ipa": "/rʌf/",
+  "example": "The sea was too rough for the small boat to leave the harbor.",
+  "form": "rough",
+  "example_ja": "海が荒れすぎていて、小さな船は港を出られなかった。",
+  "level": 2,
+  "derived": [
+   "roughly 副 おおよそ"
+  ],
+  "dj": [
+   "穏やかな",
+   "透明な",
+   "深い"
+  ],
+  "de": [
+   "tough",
+   "rouse",
+   "round"
+  ]
+ },
+ {
+  "word": "routine",
+  "pos": "名",
+  "meaning": "日課、決まった手順",
+  "ipa": "/ruːˈtiːn/",
+  "example": "Running before breakfast has become part of my daily routine.",
+  "form": "routine",
+  "example_ja": "朝食前に走ることは私の毎日の日課になった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "例外",
+   "娯楽",
+   "計画の変更"
+  ],
+  "de": [
+   "routing",
+   "machine",
+   "cuisine"
+  ]
+ },
+ {
+  "word": "royal",
+  "pos": "形",
+  "meaning": "王室の、国王の",
+  "ipa": "/ˈrɔɪəl/",
+  "example": "Thousands of people gathered to watch the royal wedding on television.",
+  "form": "royal",
+  "example_ja": "何千人もの人々がテレビで王室の結婚式を見ようと集まった。",
+  "level": 2,
+  "derived": [
+   "royalty 名 王族"
+  ],
+  "dj": [
+   "民間の",
+   "軍の",
+   "宗教上の"
+  ],
+  "de": [
+   "loyal",
+   "real",
+   "rival"
+  ]
+ },
+ {
+  "word": "rubbish",
+  "pos": "名",
+  "meaning": "ごみ、くだらないこと",
+  "ipa": "/ˈrʌbɪʃ/",
+  "example": "Please put your rubbish in the bin before you leave the classroom.",
+  "form": "rubbish",
+  "example_ja": "教室を出る前に、ごみをごみ箱に入れてください。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "宝物",
+   "食べ物",
+   "書類"
+  ],
+  "de": [
+   "rubber",
+   "publish",
+   "relish"
+  ]
+ },
+ {
+  "word": "rugged",
+  "pos": "形",
+  "meaning": "ごつごつした、頑丈な",
+  "ipa": "/ˈrʌɡɪd/",
+  "example": "The rugged coastline attracts many hikers every summer.",
+  "form": "rugged",
+  "example_ja": "そのごつごつした海岸線には毎夏多くのハイカーが訪れる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "平らな",
+   "なだらかな",
+   "砂地の"
+  ],
+  "de": [
+   "ragged",
+   "rigid",
+   "rugby"
+  ]
+ },
+ {
+  "word": "rating",
+  "pos": "名",
+  "meaning": "評価、視聴率",
+  "ipa": "/ˈreɪtɪŋ/",
+  "example": "The restaurant has a high rating on most travel websites.",
+  "form": "rating",
+  "example_ja": "そのレストランはほとんどの旅行サイトで評価が高い。",
+  "level": 2,
+  "derived": [
+   "rate 動 〜を評価する"
+  ],
+  "dj": [
+   "価格",
+   "広告",
+   "予約"
+  ],
+  "de": [
+   "rotting",
+   "ranking",
+   "rafting"
+  ]
+ },
+ {
+  "word": "readily",
+  "pos": "副",
+  "meaning": "快く、容易に",
+  "ipa": "/ˈredɪli/",
+  "example": "She readily agreed to help us with the school festival.",
+  "form": "readily",
+  "example_ja": "彼女は学園祭の手伝いを快く引き受けてくれた。",
+  "level": 3,
+  "derived": [
+   "ready 形 準備ができた"
+  ],
+  "dj": [
+   "しぶしぶ",
+   "まれに",
+   "突然"
+  ],
+  "de": [
+   "steadily",
+   "heavily",
+   "rapidly"
+  ]
+ },
+ {
+  "word": "readiness",
+  "pos": "名",
+  "meaning": "準備ができていること、進んで〜すること",
+  "ipa": "/ˈredinəs/",
+  "example": "The firefighters were in readiness for any emergency during the festival.",
+  "form": "readiness",
+  "example_ja": "消防士たちは祭りの間、あらゆる緊急事態に備えていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "疲労",
+   "混乱",
+   "遅延"
+  ],
+  "de": [
+   "greediness",
+   "steadiness",
+   "willingness"
+  ]
+ },
+ {
+  "word": "rear",
+  "pos": "名",
+  "meaning": "後部、後ろ",
+  "ipa": "/rɪr/",
+  "example": "The emergency exit is at the rear of the train.",
+  "form": "rear",
+  "example_ja": "非常口は列車の後部にある。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "先頭",
+   "中央",
+   "側面"
+  ],
+  "de": [
+   "gear",
+   "tear",
+   "roar"
+  ]
+ },
+ {
+  "word": "reconsider",
+  "pos": "動",
+  "meaning": "〜を考え直す、再考する",
+  "ipa": "/ˌriːkənˈsɪdər/",
+  "example": "The committee agreed to reconsider the plan after hearing the complaints.",
+  "form": "reconsider",
+  "example_ja": "委員会は苦情を聞いた後、その計画を再考することに同意した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を承認する",
+   "〜を実行する",
+   "〜を保存する"
+  ],
+  "de": [
+   "reconcile",
+   "consider",
+   "reorder"
+  ]
+ },
+ {
+  "word": "recruitment",
+  "pos": "名",
+  "meaning": "採用、新入会員の募集",
+  "ipa": "/rɪˈkruːtmənt/",
+  "example": "Recruitment of new teachers begins in April every year.",
+  "form": "Recruitment",
+  "example_ja": "新しい教員の採用は毎年4月に始まる。",
+  "level": 3,
+  "derived": [
+   "recruit 動 〜を採用する"
+  ],
+  "dj": [
+   "退職",
+   "解雇",
+   "昇給"
+  ],
+  "de": [
+   "commitment",
+   "recognition",
+   "retirement"
+  ]
+ },
+ {
+  "word": "repress",
+  "pos": "動",
+  "meaning": "〜を抑える、抑圧する",
+  "ipa": "/rɪˈpres/",
+  "example": "She tried to repress her anger and spoke calmly to the customer.",
+  "form": "repress",
+  "example_ja": "彼女は怒りを抑え、客に冷静に話しかけた。",
+  "level": 3,
+  "derived": [
+   "repression 名 抑圧"
+  ],
+  "dj": [
+   "〜を表に出す",
+   "〜を増大させる",
+   "〜を記録する"
+  ],
+  "de": [
+   "express",
+   "impress",
+   "suppress"
+  ]
+ },
+ {
+  "word": "reprimand",
+  "pos": "動",
+  "meaning": "〜を厳しく叱る、懲戒する",
+  "ipa": "/ˈreprɪmænd/",
+  "example": "The manager reprimanded the worker for arriving late three times.",
+  "form": "reprimanded",
+  "example_ja": "部長は3回遅刻した従業員を厳しく叱った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を表彰する",
+   "〜を雇う",
+   "〜を励ます"
+  ],
+  "de": [
+   "command",
+   "demand",
+   "remand"
+  ]
+ },
+ {
+  "word": "residue",
+  "pos": "名",
+  "meaning": "残留物、残りかす",
+  "ipa": "/ˈrezɪduː/",
+  "example": "A thin residue of salt was left on the bottom of the pan.",
+  "form": "residue",
+  "example_ja": "なべの底に薄く塩の残りかすが残っていた。",
+  "level": 3,
+  "derived": [
+   "residual 形 残りの"
+  ],
+  "dj": [
+   "原料",
+   "燃料",
+   "容器"
+  ],
+  "de": [
+   "resident",
+   "rescue",
+   "reserve"
+  ]
+ },
+ {
+  "word": "resonate",
+  "pos": "動",
+  "meaning": "共鳴する、共感を呼ぶ",
+  "ipa": "/ˈrezəneɪt/",
+  "example": "Her speech about hope resonated with many young listeners.",
+  "form": "resonated",
+  "example_ja": "希望についての彼女のスピーチは多くの若い聴衆の共感を呼んだ。",
+  "level": 3,
+  "derived": [
+   "resonance 名 共鳴"
+  ],
+  "dj": [
+   "反発する",
+   "沈黙する",
+   "混乱する"
+  ],
+  "de": [
+   "resign",
+   "resolute",
+   "dominate"
+  ]
+ },
+ {
+  "word": "respectable",
+  "pos": "形",
+  "meaning": "立派な、まともな",
+  "ipa": "/rɪˈspektəbəl/",
+  "example": "He wanted to find a respectable job and support his family.",
+  "form": "respectable",
+  "example_ja": "彼はまともな仕事を見つけて家族を養いたかった。",
+  "level": 3,
+  "derived": [
+   "respect 名 尊敬"
+  ],
+  "dj": [
+   "恥ずべき",
+   "一時的な",
+   "危険な"
+  ],
+  "de": [
+   "respectful",
+   "respective",
+   "suspicious"
+  ]
+ },
+ {
+  "word": "restoration",
+  "pos": "名",
+  "meaning": "修復、復元、回復",
+  "ipa": "/ˌrestəˈreɪʃən/",
+  "example": "The restoration of the old castle took nearly ten years to finish.",
+  "form": "restoration",
+  "example_ja": "その古城の修復は完成までにほぼ10年かかった。",
+  "level": 3,
+  "derived": [
+   "restore 動 〜を修復する"
+  ],
+  "dj": [
+   "破壊",
+   "売却",
+   "測量"
+  ],
+  "de": [
+   "registration",
+   "restriction",
+   "reservation"
+  ]
+ },
+ {
+  "word": "revolt",
+  "pos": "名",
+  "meaning": "反乱、反抗",
+  "ipa": "/rɪˈvoʊlt/",
+  "example": "The soldiers joined the revolt against the unpopular king.",
+  "form": "revolt",
+  "example_ja": "兵士たちは不人気な王に対する反乱に加わった。",
+  "level": 3,
+  "derived": [
+   "revolting 形 ひどく不快な"
+  ],
+  "dj": [
+   "同盟",
+   "選挙",
+   "行進"
+  ],
+  "de": [
+   "revolve",
+   "result",
+   "resolve"
+  ]
+ },
+ {
+  "word": "revolutionary",
+  "pos": "形",
+  "meaning": "革命的な、画期的な",
+  "ipa": "/ˌrevəˈluːʃəneri/",
+  "example": "The invention of the printing press was a revolutionary event in history.",
+  "form": "revolutionary",
+  "example_ja": "印刷機の発明は歴史上画期的な出来事だった。",
+  "level": 3,
+  "derived": [
+   "revolution 名 革命"
+  ],
+  "dj": [
+   "伝統的な",
+   "保守的な",
+   "平凡な"
+  ],
+  "de": [
+   "evolutionary",
+   "reactionary",
+   "missionary"
+  ]
+ },
+ {
+  "word": "rewarding",
+  "pos": "形",
+  "meaning": "やりがいのある、報われる",
+  "ipa": "/rɪˈwɔːrdɪŋ/",
+  "example": "Teaching young children can be a very rewarding experience.",
+  "form": "rewarding",
+  "example_ja": "幼い子どもを教えることは非常にやりがいのある経験になりうる。",
+  "level": 2,
+  "derived": [
+   "reward 名 報酬"
+  ],
+  "dj": [
+   "退屈な",
+   "報われない",
+   "危険な"
+  ],
+  "de": [
+   "regarding",
+   "rewinding",
+   "recording"
+  ]
+ },
+ {
+  "word": "ripple",
+  "pos": "名",
+  "meaning": "さざ波、波及効果",
+  "ipa": "/ˈrɪpəl/",
+  "example": "A small stone made ripples spread across the quiet pond.",
+  "form": "ripples",
+  "example_ja": "小石が静かな池一面にさざ波を広げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "大波",
+   "渦",
+   "しぶき"
+  ],
+  "de": [
+   "ripe",
+   "apple",
+   "ruffle"
+  ]
+ },
+ {
+  "word": "rouse",
+  "pos": "動",
+  "meaning": "〜を目覚めさせる、奮い立たせる",
+  "ipa": "/raʊz/",
+  "example": "The coach's speech roused the tired players to fight until the end.",
+  "form": "roused",
+  "example_ja": "コーチの演説は疲れた選手たちを最後まで戦うよう奮い立たせた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を眠らせる",
+   "〜を落胆させる",
+   "〜を解散させる"
+  ],
+  "de": [
+   "arouse",
+   "rough",
+   "rinse"
+  ]
+ },
+ {
+  "word": "rowdy",
+  "pos": "形",
+  "meaning": "騒々しい、乱暴な",
+  "ipa": "/ˈraʊdi/",
+  "example": "The police asked the rowdy group of fans to leave the station.",
+  "form": "rowdy",
+  "example_ja": "警察は騒々しいファンの集団に駅から出るよう求めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "礼儀正しい",
+   "内気な",
+   "疲れ果てた"
+  ],
+  "de": [
+   "rough",
+   "ready",
+   "rowing"
+  ]
+ },
+ {
+  "word": "rudimentary",
+  "pos": "形",
+  "meaning": "初歩的な、未発達の",
+  "ipa": "/ˌruːdɪˈmentəri/",
+  "example": "He has only a rudimentary knowledge of computer programming.",
+  "form": "rudimentary",
+  "example_ja": "彼はコンピューターのプログラミングについて初歩的な知識しかない。",
+  "level": 3,
+  "derived": [
+   "rudiment 名 基礎"
+  ],
+  "dj": [
+   "高度な",
+   "専門的な",
+   "実用的な"
+  ],
+  "de": [
+   "elementary",
+   "complimentary",
+   "documentary"
+  ]
+ },
+ {
+  "word": "rupture",
+  "pos": "名",
+  "meaning": "破裂、決裂",
+  "ipa": "/ˈrʌptʃər/",
+  "example": "A rupture in the water pipe flooded the entire basement.",
+  "form": "rupture",
+  "example_ja": "水道管の破裂で地下室全体が水浸しになった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "修理",
+   "接続",
+   "漏電"
+  ],
+  "de": [
+   "capture",
+   "rapture",
+   "structure"
+  ]
+ },
+ {
+  "word": "rebound",
+  "pos": "動",
+  "meaning": "跳ね返る、持ち直す",
+  "ipa": "/rɪˈbaʊnd/",
+  "example": "The ball hit the wall and rebounded to the other side of the court.",
+  "form": "rebounded",
+  "example_ja": "ボールは壁に当たり、コートの反対側へ跳ね返った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "沈む",
+   "転がり落ちる",
+   "破裂する"
+  ],
+  "de": [
+   "surround",
+   "abound",
+   "resound"
+  ]
+ },
+ {
+  "word": "refrigerator",
+  "pos": "名",
+  "meaning": "冷蔵庫",
+  "ipa": "/rɪˈfrɪdʒəreɪtər/",
+  "example": "Keep the milk in the refrigerator so that it does not go bad.",
+  "form": "refrigerator",
+  "example_ja": "牛乳が傷まないよう冷蔵庫に入れておきなさい。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "電子レンジ",
+   "洗濯機",
+   "掃除機"
+  ],
+  "de": [
+   "generator",
+   "moderator",
+   "calculator"
+  ]
+ },
+ {
+  "word": "receptive",
+  "pos": "形",
+  "meaning": "受け入れやすい、理解力のある",
+  "ipa": "/rɪˈseptɪv/",
+  "example": "The new manager is receptive to ideas from younger staff members.",
+  "form": "receptive",
+  "example_ja": "新しい部長は若い職員の意見に耳を傾ける姿勢がある。",
+  "level": 3,
+  "derived": [
+   "reception 名 歓迎"
+  ],
+  "dj": [
+   "敵対的な",
+   "無関心な",
+   "批判的な"
+  ],
+  "de": [
+   "perceptive",
+   "deceptive",
+   "exceptive"
+  ]
+ },
+ {
+  "word": "reciprocal",
+  "pos": "形",
+  "meaning": "相互の、お返しの",
+  "ipa": "/rɪˈsɪprəkəl/",
+  "example": "Good friendship is based on reciprocal trust and respect.",
+  "form": "reciprocal",
+  "example_ja": "良い友情は相互の信頼と尊敬に基づいている。",
+  "level": 3,
+  "derived": [
+   "reciprocate 動 〜に報いる"
+  ],
+  "dj": [
+   "一方的な",
+   "偶発的な",
+   "形式的な"
+  ],
+  "de": [
+   "proportional",
+   "residual",
+   "rational"
+  ]
+ },
+ {
+  "word": "recollect",
+  "pos": "動",
+  "meaning": "〜を思い出す",
+  "ipa": "/ˌrekəˈlekt/",
+  "example": "I cannot recollect where I put my glasses last night.",
+  "form": "recollect",
+  "example_ja": "昨夜眼鏡をどこに置いたのか思い出せない。",
+  "level": 3,
+  "derived": [
+   "recollection 名 記憶"
+  ],
+  "dj": [
+   "〜を忘れる",
+   "〜を集める",
+   "〜を予想する"
+  ],
+  "de": [
+   "collect",
+   "reflect",
+   "recite"
+  ]
+ },
+ {
+  "word": "reconstruct",
+  "pos": "動",
+  "meaning": "〜を再建する、再現する",
+  "ipa": "/ˌriːkənˈstrʌkt/",
+  "example": "Scientists tried to reconstruct the face of the ancient king from his skull.",
+  "form": "reconstruct",
+  "example_ja": "科学者たちは頭蓋骨から古代の王の顔を再現しようとした。",
+  "level": 3,
+  "derived": [
+   "reconstruction 名 再建"
+  ],
+  "dj": [
+   "〜を取り壊す",
+   "〜を隠す",
+   "〜を輸出する"
+  ],
+  "de": [
+   "construct",
+   "instruct",
+   "obstruct"
+  ]
+ },
+ {
+  "word": "recurrent",
+  "pos": "形",
+  "meaning": "繰り返し起こる、再発する",
+  "ipa": "/rɪˈkɜːrənt/",
+  "example": "Recurrent headaches forced her to see a doctor.",
+  "form": "Recurrent",
+  "example_ja": "繰り返す頭痛のせいで、彼女は医者に診てもらうことになった。",
+  "level": 3,
+  "derived": [
+   "recur 動 再発する"
+  ],
+  "dj": [
+   "一度きりの",
+   "偶然の",
+   "急性の"
+  ],
+  "de": [
+   "current",
+   "concurrent",
+   "reluctant"
+  ]
+ },
+ {
+  "word": "refusal",
+  "pos": "名",
+  "meaning": "拒絶、拒否",
+  "ipa": "/rɪˈfjuːzəl/",
+  "example": "His refusal to apologize made the situation even worse.",
+  "form": "refusal",
+  "example_ja": "彼が謝ることを拒んだせいで、状況はいっそう悪化した。",
+  "level": 2,
+  "derived": [
+   "refuse 動 〜を断る"
+  ],
+  "dj": [
+   "承諾",
+   "提案",
+   "要求"
+  ],
+  "de": [
+   "rehearsal",
+   "refuel",
+   "removal"
+  ]
+ },
+ {
+  "word": "rejection",
+  "pos": "名",
+  "meaning": "拒絶、不合格",
+  "ipa": "/rɪˈdʒekʃən/",
+  "example": "She was disappointed by the rejection of her application.",
+  "form": "rejection",
+  "example_ja": "彼女は願書が却下されて落胆した。",
+  "level": 2,
+  "derived": [
+   "reject 動 〜を拒む"
+  ],
+  "dj": [
+   "受理",
+   "推薦",
+   "登録"
+  ],
+  "de": [
+   "reflection",
+   "rejoicing",
+   "selection"
+  ]
+ },
+ {
+  "word": "relevance",
+  "pos": "名",
+  "meaning": "関連性、適切さ",
+  "ipa": "/ˈreləvəns/",
+  "example": "I do not see the relevance of this question to our discussion.",
+  "form": "relevance",
+  "example_ja": "この質問が私たちの議論とどう関連するのか分からない。",
+  "level": 3,
+  "derived": [
+   "relevant 形 関連する"
+  ],
+  "dj": [
+   "矛盾",
+   "重要性の低さ",
+   "緊急性"
+  ],
+  "de": [
+   "reverence",
+   "elegance",
+   "reliance"
+  ]
+ },
+ {
+  "word": "renovation",
+  "pos": "名",
+  "meaning": "改装、修復",
+  "ipa": "/ˌrenəˈveɪʃən/",
+  "example": "The library will close next month for a complete renovation.",
+  "form": "renovation",
+  "example_ja": "図書館は全面改装のため来月閉館する。",
+  "level": 3,
+  "derived": [
+   "renovate 動 〜を改装する"
+  ],
+  "dj": [
+   "取り壊し",
+   "開館",
+   "引っ越し"
+  ],
+  "de": [
+   "innovation",
+   "renewal",
+   "reservation"
+  ]
+ },
+ {
+  "word": "resilience",
+  "pos": "名",
+  "meaning": "回復力、立ち直る力",
+  "ipa": "/rɪˈzɪliəns/",
+  "example": "The villagers showed great resilience after the earthquake destroyed their homes.",
+  "form": "resilience",
+  "example_ja": "地震で家を失った後、村人たちは大きな回復力を見せた。",
+  "level": 3,
+  "derived": [
+   "resilient 形 回復力のある"
+  ],
+  "dj": [
+   "脆弱さ",
+   "抵抗の放棄",
+   "忍耐の限界"
+  ],
+  "de": [
+   "resistance",
+   "brilliance",
+   "residence"
+  ]
+ },
+ {
+  "word": "resistant",
+  "pos": "形",
+  "meaning": "抵抗力のある、耐性のある",
+  "ipa": "/rɪˈzɪstənt/",
+  "example": "This fabric is resistant to water and does not stain easily.",
+  "form": "resistant",
+  "example_ja": "この生地は水に強く、汚れがつきにくい。",
+  "level": 3,
+  "derived": [
+   "resist 動 〜に抵抗する"
+  ],
+  "dj": [
+   "影響を受けやすい",
+   "吸収しやすい",
+   "燃えやすい"
+  ],
+  "de": [
+   "resident",
+   "assistant",
+   "persistent"
+  ]
+ },
+ {
+  "word": "restrictive",
+  "pos": "形",
+  "meaning": "制限する、拘束的な",
+  "ipa": "/rɪˈstrɪktɪv/",
+  "example": "Many students find the school's rules too restrictive.",
+  "form": "restrictive",
+  "example_ja": "多くの生徒が、校則は制限が厳しすぎると感じている。",
+  "level": 3,
+  "derived": [
+   "restrict 動 〜を制限する"
+  ],
+  "dj": [
+   "自由な",
+   "寛大な",
+   "奨励する"
+  ],
+  "de": [
+   "destructive",
+   "distinctive",
+   "constructive"
+  ]
+ },
+ {
+  "word": "reunite",
+  "pos": "動",
+  "meaning": "〜を再会させる、再び結びつける",
+  "ipa": "/ˌriːjuːˈnaɪt/",
+  "example": "The program helped to reunite lost children with their families.",
+  "form": "reunite",
+  "example_ja": "そのプログラムは迷子の子どもたちを家族と再会させる助けとなった。",
+  "level": 3,
+  "derived": [
+   "reunion 名 同窓会"
+  ],
+  "dj": [
+   "〜を引き離す",
+   "〜を保護する",
+   "〜を紹介する"
+  ],
+  "de": [
+   "unite",
+   "reignite",
+   "reunion"
+  ]
+ },
+ {
+  "word": "revere",
+  "pos": "動",
+  "meaning": "〜を敬う、崇拝する",
+  "ipa": "/rɪˈvɪr/",
+  "example": "The villagers revere the old tree as a symbol of their ancestors.",
+  "form": "revere",
+  "example_ja": "村人たちはその古木を祖先の象徴として敬っている。",
+  "level": 3,
+  "derived": [
+   "reverence 名 崇敬"
+  ],
+  "dj": [
+   "〜を軽蔑する",
+   "〜を恐れる",
+   "〜を調査する"
+  ],
+  "de": [
+   "reverse",
+   "severe",
+   "revenge"
+  ]
+ },
+ {
+  "word": "rinse",
+  "pos": "動",
+  "meaning": "〜をすすぐ、ゆすぐ",
+  "ipa": "/rɪns/",
+  "example": "Rinse the vegetables well with cold water before cooking them.",
+  "form": "Rinse",
+  "example_ja": "調理する前に、野菜を冷たい水でよくすすぎなさい。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜をこする",
+   "〜を乾かす",
+   "〜を煮る"
+  ],
+  "de": [
+   "rise",
+   "wrench",
+   "rinks"
+  ]
+ }
+]

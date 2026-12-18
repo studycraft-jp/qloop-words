@@ -1,0 +1,1665 @@
+[
+{
+"word": "coax",
+"pos": "動",
+"meaning": "〜をなだめすかして説得する",
+"ipa": "/koʊks/",
+"example": "She coaxed her little brother into eating his vegetables.",
+"form": "coaxed",
+"example_ja": "彼女は幼い弟をなだめすかして野菜を食べさせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を厳しく罰する",
+"〜を急いで片付ける",
+"〜を無理に押しのける"
+],
+"de": [
+"coach",
+"coast",
+"coat"
+]
+},
+{
+"word": "coerce",
+"pos": "動",
+"meaning": "〜に強制する、〜を威圧する",
+"ipa": "/koʊˈɝːs/",
+"example": "The workers were coerced into signing the new contract.",
+"form": "coerced",
+"example_ja": "労働者たちは新しい契約書に署名するよう強制された。",
+"level": 3,
+"derived": [
+"coercion 名 強制"
+],
+"dj": [
+"〜を丁重に招待する",
+"〜を巧みに誘惑する",
+"〜を丁寧に補佐する"
+],
+"de": [
+"coarse",
+"coexist",
+"coincide"
+]
+},
+{
+"word": "cogent",
+"pos": "形",
+"meaning": "説得力のある",
+"ipa": "/ˈkoʊdʒənt/",
+"example": "The lawyer made a cogent argument for reducing the sentence.",
+"form": "cogent",
+"example_ja": "弁護士は刑の軽減を求める説得力ある主張をした。",
+"level": 3,
+"derived": [
+"cogency 名 説得力"
+],
+"dj": [
+"曖昧で不明確な",
+"非常に危険な",
+"長ったらしい"
+],
+"de": [
+"cognate",
+"cognitive",
+"coherent"
+]
+},
+{
+"word": "cohesion",
+"pos": "名",
+"meaning": "結束、団結",
+"ipa": "/koʊˈhiʒən/",
+"example": "Strong cohesion within the team helped them win the final.",
+"form": "cohesion",
+"example_ja": "チーム内の強い結束が決勝での勝利を助けた。",
+"level": 3,
+"derived": [
+"cohesive 形 結束した"
+],
+"dj": [
+"分裂",
+"競争",
+"冷静"
+],
+"de": [
+"collision",
+"conclusion",
+"corrosion"
+]
+},
+{
+"word": "collide",
+"pos": "動",
+"meaning": "衝突する、対立する",
+"ipa": "/kəˈlaɪd/",
+"example": "Two cars collided at the intersection during the morning rush.",
+"form": "collided",
+"example_ja": "朝のラッシュ時、交差点で2台の車が衝突した。",
+"level": 2,
+"derived": [
+"collision 名 衝突"
+],
+"dj": [
+"通り過ぎる",
+"合流する",
+"故障する"
+],
+"de": [
+"collapse",
+"collect",
+"coincide"
+]
+},
+{
+"word": "commend",
+"pos": "動",
+"meaning": "〜を称賛する、〜を推薦する",
+"ipa": "/kəˈmɛnd/",
+"example": "The mayor commended the volunteers for their hard work.",
+"form": "commended",
+"example_ja": "市長はボランティアの懸命な働きを称賛した。",
+"level": 3,
+"derived": [
+"commendable 形 称賛に値する"
+],
+"dj": [
+"〜を非難する",
+"〜を命令する",
+"〜を要求する"
+],
+"de": [
+"command",
+"comment",
+"commence"
+]
+},
+{
+"word": "compatible",
+"pos": "形",
+"meaning": "両立する、互換性のある",
+"ipa": "/kəmˈpætəbəl/",
+"example": "This software is not compatible with older computers.",
+"form": "compatible",
+"example_ja": "このソフトは古いコンピューターとは互換性がない。",
+"level": 2,
+"derived": [
+"compatibility 名 互換性"
+],
+"dj": [
+"比較できる",
+"快適な",
+"有能な"
+],
+"de": [
+"comparable",
+"competent",
+"compulsory"
+]
+},
+{
+"word": "component",
+"pos": "名",
+"meaning": "構成要素、部品",
+"ipa": "/kəmˈpoʊnənt/",
+"example": "Trust is an essential component of any good friendship.",
+"form": "component",
+"example_ja": "信頼はどんな良い友情にも欠かせない要素だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"完成品",
+"見本",
+"結論"
+],
+"de": [
+"compound",
+"compost",
+"opponent"
+]
+},
+{
+"word": "compose",
+"pos": "動",
+"meaning": "〜を構成する、〜を作曲する",
+"ipa": "/kəmˈpoʊz/",
+"example": "Water is composed of hydrogen and oxygen atoms.",
+"form": "composed",
+"example_ja": "水は水素と酸素から成り立っている。",
+"level": 2,
+"derived": [
+"composition 名 構成、作文"
+],
+"dj": [
+"〜を分解する",
+"〜を提案する",
+"〜を圧縮する"
+],
+"de": [
+"compress",
+"compare",
+"compile"
+]
+},
+{
+"word": "concern",
+"pos": "動",
+"meaning": "〜に関係する、〜を心配させる",
+"ipa": "/kənˈsɝːn/",
+"example": "The rising price of food concerns many families.",
+"form": "concerns",
+"example_ja": "食料価格の上昇は多くの家庭を不安にさせている。",
+"level": 1,
+"derived": [
+"concerned 形 心配して"
+],
+"dj": [
+"〜を無視する",
+"〜を祝う",
+"〜を保存する"
+],
+"de": [
+"concert",
+"conserve",
+"consult"
+]
+},
+{
+"word": "concur",
+"pos": "動",
+"meaning": "同意する、同時に起こる",
+"ipa": "/kənˈkɝː/",
+"example": "Most experts concur that the climate is changing rapidly.",
+"form": "concur",
+"example_ja": "ほとんどの専門家は気候が急速に変化していることに同意している。",
+"level": 3,
+"derived": [
+"concurrent 形 同時に起こる"
+],
+"dj": [
+"反対する",
+"走り回る",
+"競い合う"
+],
+"de": [
+"occur",
+"curb",
+"incur"
+]
+},
+{
+"word": "conducive",
+"pos": "形",
+"meaning": "助けとなる、貢献する",
+"ipa": "/kənˈdusɪv/",
+"example": "A quiet room is conducive to concentrated study.",
+"form": "conducive",
+"example_ja": "静かな部屋は集中した勉強に役立つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"妨げとなる",
+"結論の出ない",
+"指揮する"
+],
+"de": [
+"conclusive",
+"conductive",
+"conducting"
+]
+},
+{
+"word": "confidential",
+"pos": "形",
+"meaning": "機密の、内密の",
+"ipa": "/ˌkɑnfɪˈdɛnʃəl/",
+"example": "The doctor must keep all patient records confidential.",
+"form": "confidential",
+"example_ja": "医師は患者の記録をすべて秘密にしておかねばならない。",
+"level": 2,
+"derived": [
+"confidentiality 名 機密性"
+],
+"dj": [
+"自信に満ちた",
+"公開された",
+"大切な"
+],
+"de": [
+"confident",
+"confidence",
+"conventional"
+]
+},
+{
+"word": "confirm",
+"pos": "動",
+"meaning": "〜を確認する、〜を裏付ける",
+"ipa": "/kənˈfɝːm/",
+"example": "Please confirm your reservation by calling the hotel.",
+"form": "confirm",
+"example_ja": "ホテルに電話して予約を確認してください。",
+"level": 1,
+"derived": [
+"confirmation 名 確認"
+],
+"dj": [
+"〜を取り消す",
+"〜を形作る",
+"〜を否定する"
+],
+"de": [
+"conform",
+"conserve",
+"confine"
+]
+},
+{
+"word": "congratulate",
+"pos": "動",
+"meaning": "〜を祝う",
+"ipa": "/kənˈgrætʃəˌleɪt/",
+"example": "Everyone congratulated her on winning the speech contest.",
+"form": "congratulated",
+"example_ja": "スピーチコンテストでの優勝を皆が彼女に祝福した。",
+"level": 1,
+"derived": [
+"congratulation 名 祝い"
+],
+"dj": [
+"〜を慰める",
+"〜を励ます",
+"〜を招待する"
+],
+"de": [
+"congregate",
+"contemplate",
+"contaminate"
+]
+},
+{
+"word": "conscientious",
+"pos": "形",
+"meaning": "良心的な、誠実な",
+"ipa": "/ˌkɑnʃiˈɛnʃəs/",
+"example": "He is a conscientious student who never misses homework.",
+"form": "conscientious",
+"example_ja": "彼は宿題を決して欠かさない誠実な生徒だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"意識を失った",
+"自意識の強い",
+"無頓着な"
+],
+"de": [
+"conscious",
+"cautious",
+"contagious"
+]
+},
+{
+"word": "consent",
+"pos": "名",
+"meaning": "同意、承諾",
+"ipa": "/kənˈsɛnt/",
+"example": "You need your parents' consent to join the school trip.",
+"form": "consent",
+"example_ja": "修学旅行に参加するには親の同意が必要だ。",
+"level": 2,
+"derived": [
+"consensus 名 合意"
+],
+"dj": [
+"拒否",
+"意見",
+"要求"
+],
+"de": [
+"content",
+"consequent",
+"constant"
+]
+},
+{
+"word": "consist",
+"pos": "動",
+"meaning": "成り立つ、〜にある",
+"ipa": "/kənˈsɪst/",
+"example": "The committee consists of ten members from different schools.",
+"form": "consists",
+"example_ja": "その委員会は異なる学校出身の10名で構成されている。",
+"level": 2,
+"derived": [
+"consistent 形 一貫した"
+],
+"dj": [
+"〜を主張する",
+"抵抗する",
+"持続する"
+],
+"de": [
+"consult",
+"insist",
+"resist"
+]
+},
+{
+"word": "conspire",
+"pos": "動",
+"meaning": "共謀する、重なり合って作用する",
+"ipa": "/kənˈspaɪɚ/",
+"example": "Several officials conspired to hide the truth from the public.",
+"form": "conspired",
+"example_ja": "数人の役人が国民に真実を隠そうと共謀した。",
+"level": 3,
+"derived": [
+"conspiracy 名 陰謀"
+],
+"dj": [
+"告白する",
+"公然と抗議する",
+"息を吹き込む"
+],
+"de": [
+"inspire",
+"expire",
+"perspire"
+]
+},
+{
+"word": "contend",
+"pos": "動",
+"meaning": "競う、〜と主張する",
+"ipa": "/kənˈtɛnd/",
+"example": "Several teams are contending for the national title.",
+"form": "contending",
+"example_ja": "いくつかのチームが全国優勝を争っている。",
+"level": 3,
+"derived": [
+"contention 名 論争、主張"
+],
+"dj": [
+"我慢する",
+"〜を含む",
+"同意する"
+],
+"de": [
+"contain",
+"content",
+"intend"
+]
+},
+{
+"word": "contingent",
+"pos": "形",
+"meaning": "〜次第の、偶発的な",
+"ipa": "/kənˈtɪndʒənt/",
+"example": "Our plans for the picnic are contingent on the weather.",
+"form": "contingent",
+"example_ja": "ピクニックの計画は天気次第だ。",
+"level": 3,
+"derived": [
+"contingency 名 不測の事態"
+],
+"dj": [
+"絶対的な",
+"連続した",
+"悲観的な"
+],
+"de": [
+"consistent",
+"continual",
+"convenient"
+]
+},
+{
+"word": "contrary",
+"pos": "形",
+"meaning": "反対の、逆の",
+"ipa": "/ˈkɑntrɛri/",
+"example": "Contrary to popular belief, bats are not blind.",
+"form": "Contrary",
+"example_ja": "一般の通念に反して、コウモリは目が見えないわけではない。",
+"level": 2,
+"derived": [
+"contrarily 副 反対に"
+],
+"dj": [
+"類似の",
+"必要な",
+"日常の"
+],
+"de": [
+"contract",
+"contrast",
+"customary"
+]
+},
+{
+"word": "contrive",
+"pos": "動",
+"meaning": "〜を考案する、何とか〜する",
+"ipa": "/kənˈtraɪv/",
+"example": "The prisoners contrived a clever plan to escape at night.",
+"form": "contrived",
+"example_ja": "囚人たちは夜に脱走する巧妙な計画を考案した。",
+"level": 3,
+"derived": [
+"contrived 形 不自然な"
+],
+"dj": [
+"〜を妨害する",
+"〜を暴露する",
+"〜を撤回する"
+],
+"de": [
+"contribute",
+"derive",
+"survive"
+]
+},
+{
+"word": "copious",
+"pos": "形",
+"meaning": "豊富な、たくさんの",
+"ipa": "/ˈkoʊpiəs/",
+"example": "She took copious notes during the professor's lecture.",
+"form": "copious",
+"example_ja": "彼女は教授の講義中にたくさんのメモを取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"わずかな",
+"丁寧な",
+"簡潔な"
+],
+"de": [
+"curious",
+"cautious",
+"conscious"
+]
+},
+{
+"word": "core",
+"pos": "名",
+"meaning": "核心、中心部",
+"ipa": "/kɔːr/",
+"example": "Honesty is at the core of every strong relationship.",
+"form": "core",
+"example_ja": "誠実さはあらゆる強い関係の核心にある。",
+"level": 2,
+"derived": [],
+"dj": [
+"周辺",
+"表面",
+"結果"
+],
+"de": [
+"code",
+"cure",
+"coarse"
+]
+},
+{
+"word": "corporate",
+"pos": "形",
+"meaning": "企業の、法人の",
+"ipa": "/ˈkɔːrpərət/",
+"example": "Many corporate leaders now strongly support environmental protection.",
+"form": "corporate",
+"example_ja": "今や多くの企業の指導者が環境保護を支持している。",
+"level": 2,
+"derived": [
+"corporation 名 企業"
+],
+"dj": [
+"個人の",
+"公共の",
+"国家の"
+],
+"de": [
+"corporal",
+"cooperate",
+"incorporate"
+]
+},
+{
+"word": "correct",
+"pos": "動",
+"meaning": "〜を訂正する、〜を直す",
+"ipa": "/kəˈrɛkt/",
+"example": "The teacher corrected the errors in my English essay.",
+"form": "corrected",
+"example_ja": "先生は私の英作文の誤りを訂正してくれた。",
+"level": 1,
+"derived": [
+"correction 名 訂正"
+],
+"dj": [
+"〜を採点する",
+"〜を隠す",
+"〜を繰り返す"
+],
+"de": [
+"connect",
+"collect",
+"direct"
+]
+},
+{
+"word": "cower",
+"pos": "動",
+"meaning": "縮こまる、おびえる",
+"ipa": "/ˈkaʊɚ/",
+"example": "The puppy cowered under the table during the thunderstorm.",
+"form": "cowered",
+"example_ja": "子犬は雷雨の間、テーブルの下で縮こまっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"飛び跳ねる",
+"吠える",
+"うろつく"
+],
+"de": [
+"coward",
+"cover",
+"power"
+]
+},
+{
+"word": "crack",
+"pos": "名",
+"meaning": "ひび、割れ目",
+"ipa": "/kræk/",
+"example": "There is a long crack in the old stone wall.",
+"form": "crack",
+"example_ja": "古い石の壁に長いひびが入っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"汚れ",
+"穴埋め",
+"継ぎ目なし"
+],
+"de": [
+"crash",
+"craft",
+"crush"
+]
+},
+{
+"word": "cradle",
+"pos": "名",
+"meaning": "揺りかご、発祥地",
+"ipa": "/ˈkreɪdəl/",
+"example": "The mother gently rocked the cradle until the baby slept.",
+"form": "cradle",
+"example_ja": "母親は赤ちゃんが眠るまで優しく揺りかごを揺らした。",
+"level": 3,
+"derived": [],
+"dj": [
+"墓場",
+"食卓",
+"衣装"
+],
+"de": [
+"candle",
+"handle",
+"ladle"
+]
+},
+{
+"word": "cripple",
+"pos": "動",
+"meaning": "〜に重大な損害を与える、〜を不自由にする",
+"ipa": "/ˈkrɪpəl/",
+"example": "The strike crippled the country's transport system for a week.",
+"form": "crippled",
+"example_ja": "そのストライキは1週間、国の交通網を麻痺させた。",
+"level": 3,
+"derived": [
+"crippling 形 深刻な打撃を与える"
+],
+"dj": [
+"〜を活性化する",
+"〜を拡張する",
+"〜を保護する"
+],
+"de": [
+"triple",
+"ripple",
+"crumble"
+]
+},
+{
+"word": "critique",
+"pos": "名",
+"meaning": "批評、評論",
+"ipa": "/krɪˈtik/",
+"example": "Her critique of the film was published in a national newspaper.",
+"form": "critique",
+"example_ja": "彼女の映画評は全国紙に掲載された。",
+"level": 3,
+"derived": [
+"critic 名 批評家"
+],
+"dj": [
+"宣伝",
+"要約",
+"脚本"
+],
+"de": [
+"critical",
+"criticism",
+"technique"
+]
+},
+{
+"word": "crooked",
+"pos": "形",
+"meaning": "曲がった、不正直な",
+"ipa": "/ˈkrʊkɪd/",
+"example": "A crooked path led through the forest to the old house.",
+"form": "crooked",
+"example_ja": "曲がりくねった小道が森を抜けて古い家へ続いていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"まっすぐな",
+"狭い",
+"急な"
+],
+"de": [
+"cooked",
+"crowded",
+"cramped"
+]
+},
+{
+"word": "crumble",
+"pos": "動",
+"meaning": "崩れる、砕ける",
+"ipa": "/ˈkrʌmbəl/",
+"example": "The old bridge began to crumble after years of neglect.",
+"form": "crumble",
+"example_ja": "その古い橋は何年も放置された後に崩れ始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"輝く",
+"揺れる",
+"膨らむ"
+],
+"de": [
+"tumble",
+"rumble",
+"grumble"
+]
+},
+{
+"word": "crush",
+"pos": "動",
+"meaning": "〜を押しつぶす、〜を鎮圧する",
+"ipa": "/krʌʃ/",
+"example": "The army crushed the rebellion within a few days.",
+"form": "crushed",
+"example_ja": "軍は数日のうちに反乱を鎮圧した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を支援する",
+"〜を誘導する",
+"〜を調査する"
+],
+"de": [
+"crash",
+"brush",
+"rush"
+]
+},
+{
+"word": "cue",
+"pos": "名",
+"meaning": "合図、きっかけ",
+"ipa": "/kju/",
+"example": "The actor waited for his cue before walking onto the stage.",
+"form": "cue",
+"example_ja": "その俳優は合図を待ってから舞台に出て行った。",
+"level": 3,
+"derived": [],
+"dj": [
+"台詞",
+"衣装",
+"拍手"
+],
+"de": [
+"clue",
+"queue",
+"curse"
+]
+},
+{
+"word": "culminate",
+"pos": "動",
+"meaning": "頂点に達する、ついに〜となる",
+"ipa": "/ˈkʌlməˌneɪt/",
+"example": "Years of hard training culminated in a gold medal.",
+"form": "culminated",
+"example_ja": "何年にも及ぶ厳しい訓練がついに金メダルに結実した。",
+"level": 3,
+"derived": [
+"culmination 名 頂点"
+],
+"dj": [
+"衰える",
+"始まる",
+"中断する"
+],
+"de": [
+"cultivate",
+"eliminate",
+"calculate"
+]
+},
+{
+"word": "cumbersome",
+"pos": "形",
+"meaning": "扱いにくい、かさばる",
+"ipa": "/ˈkʌmbɚsəm/",
+"example": "The old machine was too cumbersome to carry upstairs.",
+"form": "cumbersome",
+"example_ja": "その古い機械は扱いにくく、階上へ運べなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"壊れやすい",
+"高価な",
+"精巧な"
+],
+"de": [
+"troublesome",
+"handsome",
+"burdensome"
+]
+},
+{
+"word": "curl",
+"pos": "動",
+"meaning": "〜を丸める、カールする",
+"ipa": "/kɝːl/",
+"example": "The cat curled up on the sofa and fell asleep.",
+"form": "curled",
+"example_ja": "猫はソファの上で丸くなって眠ってしまった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をまっすぐにする",
+"〜を引っかく",
+"〜を広げる"
+],
+"de": [
+"curb",
+"hurl",
+"cure"
+]
+},
+{
+"word": "curt",
+"pos": "形",
+"meaning": "ぶっきらぼうな、素っ気ない",
+"ipa": "/kɝːt/",
+"example": "His curt reply made everyone in the room uncomfortable.",
+"form": "curt",
+"example_ja": "彼の素っ気ない返事に部屋の誰もが気まずくなった。",
+"level": 3,
+"derived": [
+"curtly 副 そっけなく"
+],
+"dj": [
+"丁寧な",
+"陽気な",
+"長々しい"
+],
+"de": [
+"curb",
+"court",
+"cute"
+]
+},
+{
+"word": "cushion",
+"pos": "名",
+"meaning": "クッション、緩衝物",
+"ipa": "/ˈkʊʃən/",
+"example": "Savings can act as a cushion against sudden financial trouble.",
+"form": "cushion",
+"example_ja": "貯金は突然の経済的困難に対する緩衝材となりうる。",
+"level": 2,
+"derived": [],
+"dj": [
+"引き金",
+"障害",
+"負債"
+],
+"de": [
+"fashion",
+"cautious",
+"cuisine"
+]
+},
+{
+"word": "cynical",
+"pos": "形",
+"meaning": "冷笑的な、皮肉な",
+"ipa": "/ˈsɪnɪkəl/",
+"example": "Many voters have become cynical about politicians' promises.",
+"form": "cynical",
+"example_ja": "多くの有権者が政治家の約束に冷笑的になっている。",
+"level": 3,
+"derived": [
+"cynic 名 皮肉屋"
+],
+"dj": [
+"楽観的な",
+"熱心な",
+"従順な"
+],
+"de": [
+"critical",
+"cyclical",
+"comical"
+]
+},
+{
+"word": "cycle",
+"pos": "名",
+"meaning": "周期、循環",
+"ipa": "/ˈsaɪkəl/",
+"example": "The water cycle explains how rain forms and then returns to the sea.",
+"form": "cycle",
+"example_ja": "水の循環は雨がどのようにできて海に戻るかを説明する。",
+"level": 2,
+"derived": [
+"cyclic 形 周期的な"
+],
+"dj": [
+"直線",
+"終点",
+"偶然"
+],
+"de": [
+"circle",
+"cyclone",
+"recycle"
+]
+},
+{
+"word": "cylinder",
+"pos": "名",
+"meaning": "円柱、シリンダー",
+"ipa": "/ˈsɪləndɚ/",
+"example": "A can of soup is shaped like a cylinder.",
+"form": "cylinder",
+"example_ja": "スープの缶は円柱の形をしている。",
+"level": 2,
+"derived": [
+"cylindrical 形 円筒形の"
+],
+"dj": [
+"球",
+"立方体",
+"円錐"
+],
+"de": [
+"calendar",
+"cinder",
+"pylon"
+]
+},
+{
+"word": "cosmetic",
+"pos": "形",
+"meaning": "美容の、見かけだけの",
+"ipa": "/kɑzˈmɛtɪk/",
+"example": "The company stopped testing its cosmetic products on animals.",
+"form": "cosmetic",
+"example_ja": "その会社は化粧品の動物実験をやめた。",
+"level": 2,
+"derived": [
+"cosmetics 名 化粧品"
+],
+"dj": [
+"医療の",
+"本質的な",
+"根本的な"
+],
+"de": [
+"cosmic",
+"cosmos",
+"diplomatic"
+]
+},
+{
+"word": "counterpart",
+"pos": "名",
+"meaning": "対応する人[物]、片方",
+"ipa": "/ˈkaʊntɚˌpɑrt/",
+"example": "The prime minister met his French counterpart in Paris.",
+"form": "counterpart",
+"example_ja": "首相はパリでフランスの首相と会談した。",
+"level": 3,
+"derived": [],
+"dj": [
+"対立候補",
+"後継者",
+"代理人"
+],
+"de": [
+"counterfeit",
+"counteract",
+"counterexample"
+]
+},
+{
+"word": "countless",
+"pos": "形",
+"meaning": "数えきれない",
+"ipa": "/ˈkaʊntləs/",
+"example": "Countless stars can be seen on a clear night in the mountains.",
+"form": "Countless",
+"example_ja": "山では晴れた夜に数えきれないほどの星が見える。",
+"level": 2,
+"derived": [],
+"dj": [
+"ごくわずかの",
+"貴重な",
+"特定の"
+],
+"de": [
+"careless",
+"countable",
+"courteous"
+]
+},
+{
+"word": "crater",
+"pos": "名",
+"meaning": "クレーター、噴火口",
+"ipa": "/ˈkreɪtɚ/",
+"example": "Scientists studied the huge crater left by the meteorite.",
+"form": "crater",
+"example_ja": "科学者たちは隕石が残した巨大なクレーターを調べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"洞窟",
+"砂丘",
+"渓谷"
+],
+"de": [
+"creator",
+"creature",
+"crayon"
+]
+},
+{
+"word": "crust",
+"pos": "名",
+"meaning": "地殻、(パンなどの)皮",
+"ipa": "/krʌst/",
+"example": "The earth's crust is made up of several large plates.",
+"form": "crust",
+"example_ja": "地球の地殻はいくつかの大きなプレートでできている。",
+"level": 2,
+"derived": [],
+"dj": [
+"核",
+"大気",
+"海面"
+],
+"de": [
+"crush",
+"trust",
+"cost"
+]
+},
+{
+"word": "cynic",
+"pos": "名",
+"meaning": "皮肉屋、冷笑家",
+"ipa": "/ˈsɪnɪk/",
+"example": "A cynic believes that people only act out of self-interest.",
+"form": "cynic",
+"example_ja": "皮肉屋は、人は利己心からしか行動しないと信じている。",
+"level": 3,
+"derived": [
+"cynicism 名 冷笑的態度"
+],
+"dj": [
+"楽天家",
+"夢想家",
+"博愛主義者"
+],
+"de": [
+"critic",
+"clinic",
+"cyclist"
+]
+},
+{
+"word": "coexist",
+"pos": "動",
+"meaning": "共存する",
+"ipa": "/ˌkoʊɪgˈzɪst/",
+"example": "Different cultures can coexist peacefully in a single city.",
+"form": "coexist",
+"example_ja": "異なる文化は一つの都市で平和に共存できる。",
+"level": 3,
+"derived": [
+"coexistence 名 共存"
+],
+"dj": [
+"対立する",
+"消滅する",
+"融合する"
+],
+"de": [
+"exist",
+"consist",
+"coincide"
+]
+},
+{
+"word": "cohort",
+"pos": "名",
+"meaning": "同じ集団、仲間",
+"ipa": "/ˈkoʊhɔrt/",
+"example": "Researchers followed the same cohort of children for twenty years.",
+"form": "cohort",
+"example_ja": "研究者たちは同じ集団の子どもたちを20年間追跡した。",
+"level": 3,
+"derived": [],
+"dj": [
+"指導者",
+"敵対者",
+"相続人"
+],
+"de": [
+"court",
+"cohesion",
+"consort"
+]
+},
+{
+"word": "colossal",
+"pos": "形",
+"meaning": "巨大な",
+"ipa": "/kəˈlɑsəl/",
+"example": "The company suffered a colossal loss last year.",
+"form": "colossal",
+"example_ja": "その会社は昨年、莫大な損失を被った。",
+"level": 3,
+"derived": [],
+"dj": [
+"ごくわずかな",
+"一時的な",
+"予想外の"
+],
+"de": [
+"colonial",
+"collateral",
+"commercial"
+]
+},
+{
+"word": "combine",
+"pos": "動",
+"meaning": "〜を結合する、結合する",
+"ipa": "/kəmˈbaɪn/",
+"example": "Combine the flour and eggs, then add a little milk.",
+"form": "Combine",
+"example_ja": "小麦粉と卵を混ぜ合わせ、それから牛乳を少し加えなさい。",
+"level": 1,
+"derived": [
+"combination 名 組み合わせ"
+],
+"dj": [
+"〜を分離する",
+"〜を比較する",
+"〜を除去する"
+],
+"de": [
+"combat",
+"compile",
+"comprise"
+]
+},
+{
+"word": "commentary",
+"pos": "名",
+"meaning": "解説、論評",
+"ipa": "/ˈkɑmənˌtɛri/",
+"example": "The radio commentary made the soccer match more exciting.",
+"form": "commentary",
+"example_ja": "ラジオの解説がサッカーの試合をより面白くした。",
+"level": 2,
+"derived": [
+"commentator 名 解説者"
+],
+"dj": [
+"辞書",
+"広告",
+"要約"
+],
+"de": [
+"comment",
+"commodity",
+"complimentary"
+]
+},
+{
+"word": "commission",
+"pos": "名",
+"meaning": "委員会、手数料",
+"ipa": "/kəˈmɪʃən/",
+"example": "The commission will report its findings to the government next month.",
+"form": "commission",
+"example_ja": "委員会は来月、調査結果を政府に報告する。",
+"level": 2,
+"derived": [
+"commissioner 名 委員"
+],
+"dj": [
+"休暇",
+"罰金",
+"特許"
+],
+"de": [
+"commitment",
+"permission",
+"omission"
+]
+},
+{
+"word": "compact",
+"pos": "形",
+"meaning": "小型の、ぎっしり詰まった",
+"ipa": "/kəmˈpækt/",
+"example": "This compact camera easily fits into a small bag.",
+"form": "compact",
+"example_ja": "この小型カメラは小さなかばんに楽に収まる。",
+"level": 2,
+"derived": [],
+"dj": [
+"高性能の",
+"旧式の",
+"防水の"
+],
+"de": [
+"impact",
+"contact",
+"compress"
+]
+},
+{
+"word": "comparative",
+"pos": "形",
+"meaning": "比較の、相対的な",
+"ipa": "/kəmˈpɛrətɪv/",
+"example": "She is studying comparative literature at a university in Tokyo.",
+"form": "comparative",
+"example_ja": "彼女は大学で比較文学を学んでいる。",
+"level": 2,
+"derived": [
+"comparatively 副 比較的"
+],
+"dj": [
+"古典の",
+"実用的な",
+"絶対的な"
+],
+"de": [
+"comparable",
+"competitive",
+"cooperative"
+]
+},
+{
+"word": "compartment",
+"pos": "名",
+"meaning": "仕切り、区画",
+"ipa": "/kəmˈpɑrtmənt/",
+"example": "Please put your luggage in the compartment above your seat.",
+"form": "compartment",
+"example_ja": "お荷物は座席上の収納スペースに入れてください。",
+"level": 3,
+"derived": [],
+"dj": [
+"出入口",
+"運賃",
+"路線"
+],
+"de": [
+"department",
+"apartment",
+"commitment"
+]
+},
+{
+"word": "complicated",
+"pos": "形",
+"meaning": "複雑な、込み入った",
+"ipa": "/ˈkɑmplɪˌkeɪtɪd/",
+"example": "The rules of the game are too complicated for young children.",
+"form": "complicated",
+"example_ja": "そのゲームのルールは幼い子には複雑すぎる。",
+"level": 1,
+"derived": [
+"complicate 動 複雑にする"
+],
+"dj": [
+"単純な",
+"十分な",
+"公平な"
+],
+"de": [
+"complimentary",
+"competent",
+"complete"
+]
+},
+{
+"word": "compulsion",
+"pos": "名",
+"meaning": "強制、衝動",
+"ipa": "/kəmˈpʌlʃən/",
+"example": "He felt a strong compulsion to check his phone every minute.",
+"form": "compulsion",
+"example_ja": "彼は1分ごとに携帯を確認せずにはいられない強い衝動を感じた。",
+"level": 3,
+"derived": [
+"compulsory 形 義務の"
+],
+"dj": [
+"同情",
+"自制",
+"許可"
+],
+"de": [
+"compassion",
+"expulsion",
+"convulsion"
+]
+},
+{
+"word": "conjecture",
+"pos": "名",
+"meaning": "推測、憶測",
+"ipa": "/kənˈdʒɛktʃɚ/",
+"example": "Their theory is pure conjecture and has no evidence behind it.",
+"form": "conjecture",
+"example_ja": "彼らの理論は単なる憶測で、裏付けとなる証拠がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"証明",
+"事実",
+"結論"
+],
+"de": [
+"lecture",
+"conjunction",
+"structure"
+]
+},
+{
+"word": "conjunction",
+"pos": "名",
+"meaning": "接続詞、結合",
+"ipa": "/kənˈdʒʌŋkʃən/",
+"example": "The word \"because\" is a conjunction that links two clauses.",
+"form": "conjunction",
+"example_ja": "\"because\" は2つの節をつなぐ接続詞だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"前置詞",
+"分離",
+"省略"
+],
+"de": [
+"conjecture",
+"injunction",
+"function"
+]
+},
+{
+"word": "conspiracy",
+"pos": "名",
+"meaning": "陰謀、共謀",
+"ipa": "/kənˈspɪrəsi/",
+"example": "The police uncovered a conspiracy to steal the famous painting.",
+"form": "conspiracy",
+"example_ja": "警察は有名な絵画を盗む陰謀を暴いた。",
+"level": 3,
+"derived": [
+"conspire 動 共謀する"
+],
+"dj": [
+"事故",
+"競争",
+"儀式"
+],
+"de": [
+"consistency",
+"conscience",
+"constituency"
+]
+},
+{
+"word": "contour",
+"pos": "名",
+"meaning": "輪郭、等高線",
+"ipa": "/ˈkɑnˌtʊr/",
+"example": "The map showed the contours of the hills around the lake.",
+"form": "contours",
+"example_ja": "その地図には湖の周りの丘の等高線が示されていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"縮尺",
+"方位",
+"境界線"
+],
+"de": [
+"contrast",
+"contract",
+"detour"
+]
+},
+{
+"word": "converge",
+"pos": "動",
+"meaning": "一点に集まる、収束する",
+"ipa": "/kənˈvɝːdʒ/",
+"example": "Thousands of people converged on the square to watch the parade.",
+"form": "converged",
+"example_ja": "何千人もの人々がパレードを見ようと広場に集まった。",
+"level": 3,
+"derived": [
+"convergence 名 収束"
+],
+"dj": [
+"四方に散る",
+"通り抜ける",
+"分岐する"
+],
+"de": [
+"diverge",
+"emerge",
+"conserve"
+]
+},
+{
+"word": "conversion",
+"pos": "名",
+"meaning": "転換、改宗",
+"ipa": "/kənˈvɝːʒən/",
+"example": "The conversion of the factory into apartments took two years.",
+"form": "conversion",
+"example_ja": "工場をアパートに転換するのに2年かかった。",
+"level": 2,
+"derived": [
+"convert 動 転換する"
+],
+"dj": [
+"保存",
+"解体",
+"移動"
+],
+"de": [
+"conversation",
+"conservation",
+"convention"
+]
+},
+{
+"word": "covert",
+"pos": "形",
+"meaning": "秘密の、ひそかな",
+"ipa": "/koʊˈvɝːt/",
+"example": "The agency carried out a covert operation in the border region.",
+"form": "covert",
+"example_ja": "その機関は国境地域でひそかな作戦を実行した。",
+"level": 3,
+"derived": [
+"covertly 副 ひそかに"
+],
+"dj": [
+"公然の",
+"合法の",
+"大規模な"
+],
+"de": [
+"overt",
+"cover",
+"convert"
+]
+},
+{
+"word": "coward",
+"pos": "名",
+"meaning": "臆病者",
+"ipa": "/ˈkaʊɚd/",
+"example": "He was called a coward for running away from the fight.",
+"form": "coward",
+"example_ja": "彼は喧嘩から逃げたので臆病者と呼ばれた。",
+"level": 2,
+"derived": [
+"cowardly 形 臆病な"
+],
+"dj": [
+"英雄",
+"詐欺師",
+"怠け者"
+],
+"de": [
+"cower",
+"coarse",
+"toward"
+]
+},
+{
+"word": "courier",
+"pos": "名",
+"meaning": "宅配業者、運び屋",
+"ipa": "/ˈkɝːiɚ/",
+"example": "A courier delivered the important documents to our office.",
+"form": "courier",
+"example_ja": "宅配業者が重要書類を私たちの事務所に届けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"秘書",
+"弁護士",
+"警備員"
+],
+"de": [
+"carrier",
+"courtier",
+"career"
+]
+},
+{
+"word": "cousin",
+"pos": "名",
+"meaning": "いとこ",
+"ipa": "/ˈkʌzən/",
+"example": "My cousin lives in Canada and visits us every summer.",
+"form": "cousin",
+"example_ja": "私のいとこはカナダに住んでいて、毎年夏に訪ねてくる。",
+"level": 1,
+"derived": [],
+"dj": [
+"おじ",
+"姪",
+"祖父"
+],
+"de": [
+"cushion",
+"cuisine",
+"counsel"
+]
+},
+{
+"word": "corrosion",
+"pos": "名",
+"meaning": "腐食、侵食",
+"ipa": "/kəˈroʊʒən/",
+"example": "Salt water speeds up the corrosion of metal.",
+"form": "corrosion",
+"example_ja": "塩水は金属の腐食を早める。",
+"level": 3,
+"derived": [
+"corrode 動 腐食する"
+],
+"dj": [
+"膨張",
+"凝固",
+"蒸発"
+],
+"de": [
+"erosion",
+"conversion",
+"collision"
+]
+},
+{
+"word": "contention",
+"pos": "名",
+"meaning": "主張、論争",
+"ipa": "/kənˈtɛnʃən/",
+"example": "It is my contention that school uniforms should be optional.",
+"form": "contention",
+"example_ja": "制服は任意にすべきだというのが私の主張だ。",
+"level": 3,
+"derived": [
+"contend 動 主張する"
+],
+"dj": [
+"沈黙",
+"合意",
+"注意"
+],
+"de": [
+"convention",
+"attention",
+"retention"
+]
+},
+{
+"word": "condolence",
+"pos": "名",
+"meaning": "お悔やみ、弔意",
+"ipa": "/kənˈdoʊləns/",
+"example": "We sent a letter of condolence to the family of the victim.",
+"form": "condolence",
+"example_ja": "私たちは被害者の遺族にお悔やみの手紙を送った。",
+"level": 3,
+"derived": [],
+"dj": [
+"祝辞",
+"感謝",
+"抗議"
+],
+"de": [
+"condolences",
+"consolation",
+"condition"
+]
+},
+{
+"word": "copper",
+"pos": "名",
+"meaning": "銅",
+"ipa": "/ˈkɑpɚ/",
+"example": "Copper is widely used in electrical wires because it conducts well.",
+"form": "Copper",
+"example_ja": "銅はよく電気を通すので電線に広く使われている。",
+"level": 2,
+"derived": [],
+"dj": [
+"鉄",
+"金",
+"鉛"
+],
+"de": [
+"copy",
+"cooper",
+"proper"
+]
+}
+]

@@ -1,0 +1,2433 @@
+[
+{
+"word": "eloquent",
+"pos": "形",
+"meaning": "雄弁な、説得力のある",
+"ipa": "/ˈeləkwənt/",
+"example": "The senator gave an eloquent speech that moved the entire audience.",
+"form": "eloquent",
+"example_ja": "その上院議員は聴衆全員の心を動かす雄弁な演説をした。",
+"level": 3,
+"derived": [
+"eloquence 名 雄弁"
+],
+"dj": [
+"控えめな",
+"冗長な",
+"攻撃的な"
+],
+"de": [
+"elegant",
+"elaborate",
+"eloping"
+]
+},
+{
+"word": "solemn",
+"pos": "形",
+"meaning": "厳粛な、真剣な",
+"ipa": "/ˈsɑːləm/",
+"example": "The room fell silent during the solemn ceremony for the fallen soldiers.",
+"form": "solemn",
+"example_ja": "戦没兵士のための厳粛な式典の間、部屋は静まり返った。",
+"level": 3,
+"derived": [
+"solemnity 名 厳粛さ"
+],
+"dj": [
+"陽気な",
+"退屈な",
+"華やかな"
+],
+"de": [
+"sullen",
+"somber",
+"sullied"
+]
+},
+{
+"word": "serene",
+"pos": "形",
+"meaning": "穏やかな、静かな",
+"ipa": "/səˈriːn/",
+"example": "The lake was serene in the early morning, without a single ripple.",
+"form": "serene",
+"example_ja": "早朝の湖は穏やかで、さざ波ひとつなかった。",
+"level": 3,
+"derived": [
+"serenity 名 平穏"
+],
+"dj": [
+"荒れ狂う",
+"冷たい",
+"深い"
+],
+"de": [
+"severe",
+"sincere",
+"scene"
+]
+},
+{
+"word": "melancholy",
+"pos": "名",
+"meaning": "憂うつ、物悲しさ",
+"ipa": "/ˈmelənkɑːli/",
+"example": "A deep melancholy settled over him as autumn came to an end.",
+"form": "melancholy",
+"example_ja": "秋が終わるにつれ、深い憂うつが彼を覆った。",
+"level": 3,
+"derived": [
+"melancholic 形 憂うつな"
+],
+"dj": [
+"興奮",
+"自信",
+"怒り"
+],
+"de": [
+"malady",
+"melody",
+"malice"
+]
+},
+{
+"word": "lament",
+"pos": "動",
+"meaning": "〜を嘆く、悲しむ",
+"ipa": "/ləˈment/",
+"example": "Many people lament the loss of traditional crafts in the modern world.",
+"form": "lament",
+"example_ja": "多くの人が現代社会における伝統工芸の衰退を嘆いている。",
+"level": 3,
+"derived": [
+"lamentable 形 嘆かわしい"
+],
+"dj": [
+"〜を祝う",
+"〜を非難する",
+"〜を懐かしむ"
+],
+"de": [
+"lavish",
+"laminate",
+"latent"
+]
+},
+{
+"word": "bestow",
+"pos": "動",
+"meaning": "〜を授ける、与える",
+"ipa": "/bɪˈstoʊ/",
+"example": "The university decided to bestow an honorary degree on the famous scientist.",
+"form": "bestow",
+"example_ja": "大学はその著名な科学者に名誉学位を授与することを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を奪う",
+"〜を借りる",
+"〜を隠す"
+],
+"de": [
+"bestir",
+"betray",
+"bemoan"
+]
+},
+{
+"word": "vanquish",
+"pos": "動",
+"meaning": "〜を打ち負かす、征服する",
+"ipa": "/ˈvæŋkwɪʃ/",
+"example": "The hero managed to vanquish the dragon and save the village.",
+"form": "vanquish",
+"example_ja": "英雄はなんとかその竜を倒し、村を救った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を逃がす",
+"〜を消す",
+"〜を許す"
+],
+"de": [
+"vanish",
+"banish",
+"distinguish"
+]
+},
+{
+"word": "venerate",
+"pos": "動",
+"meaning": "〜を崇拝する、敬う",
+"ipa": "/ˈvenəreɪt/",
+"example": "In many cultures, people venerate their ancestors with special rituals.",
+"form": "venerate",
+"example_ja": "多くの文化で、人々は特別な儀式で祖先を敬う。",
+"level": 3,
+"derived": [
+"veneration 名 尊敬",
+"venerable 形 尊い"
+],
+"dj": [
+"〜を軽蔑する",
+"〜を模倣する",
+"〜を記録する"
+],
+"de": [
+"venture",
+"generate",
+"vegetate"
+]
+},
+{
+"word": "ardent",
+"pos": "形",
+"meaning": "熱烈な、熱心な",
+"ipa": "/ˈɑːrdnt/",
+"example": "She was an ardent supporter of the movement for women's rights.",
+"form": "ardent",
+"example_ja": "彼女は女性の権利を求める運動の熱烈な支持者だった。",
+"level": 3,
+"derived": [
+"ardently 副 熱烈に"
+],
+"dj": [
+"無関心な",
+"慎重な",
+"消極的な"
+],
+"de": [
+"arduous",
+"ardor",
+"argent"
+]
+},
+{
+"word": "fervent",
+"pos": "形",
+"meaning": "熱烈な、熱心な",
+"ipa": "/ˈfɜːrvənt/",
+"example": "He was a fervent believer in the power of education.",
+"form": "fervent",
+"example_ja": "彼は教育の力を熱烈に信じていた。",
+"level": 3,
+"derived": [
+"fervor 名 熱情"
+],
+"dj": [
+"疑い深い",
+"穏やかな",
+"受け身の"
+],
+"de": [
+"fervid",
+"fluent",
+"frequent"
+]
+},
+{
+"word": "wane",
+"pos": "動",
+"meaning": "衰える、欠ける",
+"ipa": "/weɪn/",
+"example": "Public interest in the issue began to wane after a few months.",
+"form": "wane",
+"example_ja": "その問題への世間の関心は数か月後に薄れ始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"高まる",
+"広がる",
+"安定する"
+],
+"de": [
+"wave",
+"wain",
+"wade"
+]
+},
+{
+"word": "mourn",
+"pos": "動",
+"meaning": "〜を悼む、嘆き悲しむ",
+"ipa": "/mɔːrn/",
+"example": "The whole town came together to mourn the loss of its beloved teacher.",
+"form": "mourn",
+"example_ja": "町全体が愛された教師の死を悼むために集まった。",
+"level": 3,
+"derived": [
+"mourning 名 喪、悲嘆"
+],
+"dj": [
+"〜を称える",
+"〜を忘れる",
+"〜を祝う"
+],
+"de": [
+"morn",
+"mourner",
+"moan"
+]
+},
+{
+"word": "anguish",
+"pos": "名",
+"meaning": "苦悩、激しい苦痛",
+"ipa": "/ˈæŋɡwɪʃ/",
+"example": "The mother cried out in anguish when she heard the terrible news.",
+"form": "anguish",
+"example_ja": "母親はその恐ろしい知らせを聞いて苦悩の叫びをあげた。",
+"level": 3,
+"derived": [],
+"dj": [
+"歓喜",
+"退屈",
+"満足"
+],
+"de": [
+"language",
+"anxiety",
+"angle"
+]
+},
+{
+"word": "bliss",
+"pos": "名",
+"meaning": "至福、無上の喜び",
+"ipa": "/blɪs/",
+"example": "After a long week of work, lying on the beach was pure bliss.",
+"form": "bliss",
+"example_ja": "忙しい1週間の後、浜辺で寝転ぶのは至福だった。",
+"level": 3,
+"derived": [
+"blissful 形 幸福に満ちた"
+],
+"dj": [
+"苦痛",
+"孤独",
+"混乱"
+],
+"de": [
+"bless",
+"blister",
+"bleak"
+]
+},
+{
+"word": "yearn",
+"pos": "動",
+"meaning": "切望する、あこがれる",
+"ipa": "/jɜːrn/",
+"example": "Many immigrants yearn for the homes they left behind.",
+"form": "yearn",
+"example_ja": "多くの移民が、後にしてきた故郷を恋しく思っている。",
+"level": 3,
+"derived": [
+"yearning 名 切望"
+],
+"dj": [
+"苦しむ",
+"疑う",
+"嫌がる"
+],
+"de": [
+"earn",
+"learn",
+"churn"
+]
+},
+{
+"word": "languish",
+"pos": "動",
+"meaning": "衰弱する、見捨てられる",
+"ipa": "/ˈlæŋɡwɪʃ/",
+"example": "The prisoner continued to languish in jail for many years.",
+"form": "languish",
+"example_ja": "その囚人は何年も獄中で衰弱し続けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"栄える",
+"逃げ出す",
+"抵抗する"
+],
+"de": [
+"anguish",
+"language",
+"vanquish"
+]
+},
+{
+"word": "linger",
+"pos": "動",
+"meaning": "長引く、居残る",
+"ipa": "/ˈlɪŋɡər/",
+"example": "The smell of fresh bread lingered in the kitchen all afternoon.",
+"form": "lingered",
+"example_ja": "焼きたてのパンの香りが午後ずっと台所に残っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"急ぐ",
+"広がる",
+"消える"
+],
+"de": [
+"finger",
+"limber",
+"lounge"
+]
+},
+{
+"word": "loom",
+"pos": "動",
+"meaning": "ぼんやり現れる、迫る",
+"ipa": "/luːm/",
+"example": "A huge mountain loomed in the distance through the thick fog.",
+"form": "loomed",
+"example_ja": "濃い霧の中、遠くに巨大な山がぼんやりと姿を現した。",
+"level": 3,
+"derived": [],
+"dj": [
+"遠ざかる",
+"沈む",
+"輝く"
+],
+"de": [
+"loop",
+"boom",
+"gloom"
+]
+},
+{
+"word": "dwindle",
+"pos": "動",
+"meaning": "次第に減る、縮小する",
+"ipa": "/ˈdwɪndl/",
+"example": "Our food supplies began to dwindle as the storm continued.",
+"form": "dwindle",
+"example_ja": "嵐が続くにつれて食料の蓄えが次第に減り始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"急増する",
+"安定する",
+"変化する"
+],
+"de": [
+"swindle",
+"kindle",
+"dawdle"
+]
+},
+{
+"word": "peril",
+"pos": "名",
+"meaning": "危険、危機",
+"ipa": "/ˈperəl/",
+"example": "The explorers faced many perils on their journey across the frozen sea.",
+"form": "perils",
+"example_ja": "探検家たちは凍った海を渡る旅で多くの危険に直面した。",
+"level": 3,
+"derived": [
+"perilous 形 危険な"
+],
+"dj": [
+"利益",
+"準備",
+"距離"
+],
+"de": [
+"parcel",
+"pearl",
+"pedal"
+]
+},
+{
+"word": "realm",
+"pos": "名",
+"meaning": "王国、領域",
+"ipa": "/relm/",
+"example": "The king ruled his realm wisely for more than forty years.",
+"form": "realm",
+"example_ja": "王は40年以上にわたり賢明に王国を治めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"城",
+"議会",
+"軍隊"
+],
+"de": [
+"ream",
+"realty",
+"helm"
+]
+},
+{
+"word": "vow",
+"pos": "動",
+"meaning": "〜を誓う",
+"ipa": "/vaʊ/",
+"example": "He vowed never to return to the town where he was born.",
+"form": "vowed",
+"example_ja": "彼は生まれた町には二度と戻らないと誓った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を疑う",
+"〜を宣伝する",
+"〜を要求する"
+],
+"de": [
+"bow",
+"avow",
+"owe"
+]
+},
+{
+"word": "grief",
+"pos": "名",
+"meaning": "深い悲しみ",
+"ipa": "/ɡriːf/",
+"example": "She was overcome with grief when her old dog died.",
+"form": "grief",
+"example_ja": "老犬が死んだとき、彼女は深い悲しみに打ちひしがれた。",
+"level": 3,
+"derived": [
+"grieve 動 悲しむ"
+],
+"dj": [
+"怒り",
+"安心",
+"不満"
+],
+"de": [
+"brief",
+"grieve",
+"groove"
+]
+},
+{
+"word": "sorrow",
+"pos": "名",
+"meaning": "悲しみ、悲嘆",
+"ipa": "/ˈsɑːroʊ/",
+"example": "The poem expresses the sorrow of a soldier far from home.",
+"form": "sorrow",
+"example_ja": "その詩は故郷を遠く離れた兵士の悲しみを表現している。",
+"level": 3,
+"derived": [
+"sorrowful 形 悲しげな"
+],
+"dj": [
+"喜び",
+"恐怖",
+"驚き"
+],
+"de": [
+"sorrel",
+"morrow",
+"borrow"
+]
+},
+{
+"word": "wrath",
+"pos": "名",
+"meaning": "激しい怒り",
+"ipa": "/ræθ/",
+"example": "The villagers feared the wrath of the angry king.",
+"form": "wrath",
+"example_ja": "村人たちは怒れる王の激しい怒りを恐れた。",
+"level": 3,
+"derived": [
+"wrathful 形 激怒した"
+],
+"dj": [
+"慈悲",
+"沈黙",
+"勇気"
+],
+"de": [
+"wreath",
+"wraith",
+"path"
+]
+},
+{
+"word": "fate",
+"pos": "名",
+"meaning": "運命、宿命",
+"ipa": "/feɪt/",
+"example": "He believed that fate had brought the two of them together.",
+"form": "fate",
+"example_ja": "彼は運命が二人を結びつけたのだと信じていた。",
+"level": 2,
+"derived": [
+"fatal 形 致命的な"
+],
+"dj": [
+"偶然",
+"計画",
+"選択"
+],
+"de": [
+"fete",
+"fare",
+"faith"
+]
+},
+{
+"word": "destiny",
+"pos": "名",
+"meaning": "運命、宿命",
+"ipa": "/ˈdestəni/",
+"example": "She felt that it was her destiny to become a great musician.",
+"form": "destiny",
+"example_ja": "彼女は偉大な音楽家になることが自分の運命だと感じていた。",
+"level": 3,
+"derived": [
+"destined 形 運命づけられた"
+],
+"dj": [
+"目的地",
+"約束",
+"才能"
+],
+"de": [
+"destination",
+"density",
+"dentistry"
+]
+},
+{
+"word": "oath",
+"pos": "名",
+"meaning": "誓い、宣誓",
+"ipa": "/oʊθ/",
+"example": "The new president took an oath to protect the constitution.",
+"form": "oath",
+"example_ja": "新大統領は憲法を守ると宣誓した。",
+"level": 3,
+"derived": [],
+"dj": [
+"契約",
+"命令",
+"祈り"
+],
+"de": [
+"oat",
+"both",
+"path"
+]
+},
+{
+"word": "mortal",
+"pos": "形",
+"meaning": "死ぬ運命の、致命的な",
+"ipa": "/ˈmɔːrtl/",
+"example": "All human beings are mortal, no matter how powerful they may be.",
+"form": "mortal",
+"example_ja": "人間はどれほど権力があろうとも、みな死すべき存在である。",
+"level": 3,
+"derived": [
+"mortality 名 死亡率"
+],
+"dj": [
+"不死の",
+"病弱な",
+"老いた"
+],
+"de": [
+"moral",
+"mortgage",
+"metal"
+]
+},
+{
+"word": "eternal",
+"pos": "形",
+"meaning": "永遠の、不変の",
+"ipa": "/ɪˈtɜːrnl/",
+"example": "They promised each other eternal love under the old oak tree.",
+"form": "eternal",
+"example_ja": "二人は古い樫の木の下で永遠の愛を誓い合った。",
+"level": 3,
+"derived": [
+"eternity 名 永遠"
+],
+"dj": [
+"一時的な",
+"外部の",
+"毎日の"
+],
+"de": [
+"external",
+"internal",
+"maternal"
+]
+},
+{
+"word": "noble",
+"pos": "形",
+"meaning": "高貴な、気高い",
+"ipa": "/ˈnoʊbl/",
+"example": "It was a noble act to give up his seat for the old man.",
+"form": "noble",
+"example_ja": "老人に席を譲ったのは気高い行為だった。",
+"level": 2,
+"derived": [
+"nobility 名 貴族、気高さ"
+],
+"dj": [
+"卑しい",
+"奇妙な",
+"貧しい"
+],
+"de": [
+"nimble",
+"noisy",
+"notable"
+]
+},
+{
+"word": "grim",
+"pos": "形",
+"meaning": "厳しい、険しい",
+"ipa": "/ɡrɪm/",
+"example": "The doctor had a grim look on his face as he read the report.",
+"form": "grim",
+"example_ja": "報告書を読む医師の顔は険しかった。",
+"level": 3,
+"derived": [
+"grimly 副 厳しく"
+],
+"dj": [
+"穏やかな",
+"滑らかな",
+"魅力的な"
+],
+"de": [
+"grin",
+"grime",
+"prim"
+]
+},
+{
+"word": "gloomy",
+"pos": "形",
+"meaning": "暗い、憂うつな",
+"ipa": "/ˈɡluːmi/",
+"example": "The gloomy weather made everyone feel tired and sad.",
+"form": "gloomy",
+"example_ja": "どんよりした天気のせいで、みんなが疲れて悲しい気分になった。",
+"level": 2,
+"derived": [
+"gloom 名 暗がり、憂うつ"
+],
+"dj": [
+"明るい",
+"蒸し暑い",
+"風の強い"
+],
+"de": [
+"glossy",
+"grumpy",
+"roomy"
+]
+},
+{
+"word": "radiant",
+"pos": "形",
+"meaning": "輝く、晴れやかな",
+"ipa": "/ˈreɪdiənt/",
+"example": "The bride looked radiant in her white dress.",
+"form": "radiant",
+"example_ja": "花嫁は白いドレス姿で輝いて見えた。",
+"level": 3,
+"derived": [
+"radiance 名 輝き"
+],
+"dj": [
+"青ざめた",
+"緊張した",
+"地味な"
+],
+"de": [
+"radical",
+"reliant",
+"radial"
+]
+},
+{
+"word": "gaze",
+"pos": "動",
+"meaning": "じっと見つめる",
+"ipa": "/ɡeɪz/",
+"example": "The children gazed at the stars in silent wonder.",
+"form": "gazed",
+"example_ja": "子どもたちは驚きのあまり黙って星を見つめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を数える",
+"〜を探す",
+"〜を無視する"
+],
+"de": [
+"graze",
+"glaze",
+"gauze"
+]
+},
+{
+"word": "glimpse",
+"pos": "名",
+"meaning": "ちらりと見ること",
+"ipa": "/ɡlɪmps/",
+"example": "Fans waited for hours to catch a glimpse of the famous singer.",
+"form": "glimpse",
+"example_ja": "ファンは有名な歌手を一目見ようと何時間も待った。",
+"level": 3,
+"derived": [],
+"dj": [
+"長い凝視",
+"詳細な調査",
+"鋭い批評"
+],
+"de": [
+"glimmer",
+"glance",
+"limp"
+]
+},
+{
+"word": "glance",
+"pos": "名",
+"meaning": "ちらっと見ること",
+"ipa": "/ɡlæns/",
+"example": "She gave him a quick glance before leaving the room.",
+"form": "glance",
+"example_ja": "彼女は部屋を出る前に彼をさっと一瞥した。",
+"level": 2,
+"derived": [],
+"dj": [
+"睨みつけること",
+"手招き",
+"ため息"
+],
+"de": [
+"glimpse",
+"glad",
+"lance"
+]
+},
+{
+"word": "shed",
+"pos": "動",
+"meaning": "〜を流す、落とす",
+"ipa": "/ʃed/",
+"example": "Many people shed tears when the old theater was torn down.",
+"form": "shed",
+"example_ja": "古い劇場が取り壊されたとき、多くの人が涙を流した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を集める",
+"〜を拭く",
+"〜を隠す"
+],
+"de": [
+"shred",
+"sled",
+"shade"
+]
+},
+{
+"word": "utter",
+"pos": "動",
+"meaning": "〜を口にする、発する",
+"ipa": "/ˈʌtər/",
+"example": "He was so shocked that he could not utter a single word.",
+"form": "utter",
+"example_ja": "彼はあまりに驚いて一言も口にできなかった。",
+"level": 3,
+"derived": [
+"utterance 名 発言"
+],
+"dj": [
+"〜を書き留める",
+"〜を叫び返す",
+"〜を撤回する"
+],
+"de": [
+"butter",
+"outer",
+"otter"
+]
+},
+{
+"word": "murmur",
+"pos": "動",
+"meaning": "ささやく、つぶやく",
+"ipa": "/ˈmɜːrmər/",
+"example": "She murmured a few kind words to the sleeping child.",
+"form": "murmured",
+"example_ja": "彼女は眠っている子にやさしい言葉を小声でかけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"怒鳴る",
+"歌う",
+"訴える"
+],
+"de": [
+"mutter",
+"murder",
+"mumble"
+]
+},
+{
+"word": "behold",
+"pos": "動",
+"meaning": "〜を見る、目にする",
+"ipa": "/bɪˈhoʊld/",
+"example": "Travelers beheld a magnificent castle rising above the clouds.",
+"form": "beheld",
+"example_ja": "旅人たちは雲の上にそびえ立つ壮大な城を目にした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を築く",
+"〜を探す",
+"〜を恐れる"
+],
+"de": [
+"behave",
+"uphold",
+"beguile"
+]
+},
+{
+"word": "forsake",
+"pos": "動",
+"meaning": "〜を見捨てる、捨てる",
+"ipa": "/fərˈseɪk/",
+"example": "He refused to forsake his friends even in times of danger.",
+"form": "forsake",
+"example_ja": "彼は危険なときでも友人を見捨てることを拒んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を許す",
+"〜を支える",
+"〜を訪ねる"
+],
+"de": [
+"forbid",
+"foresee",
+"forgo"
+]
+},
+{
+"word": "reap",
+"pos": "動",
+"meaning": "〜を刈り取る、収穫する",
+"ipa": "/riːp/",
+"example": "Farmers reap the benefits of their labor in the autumn.",
+"form": "reap",
+"example_ja": "農家は秋に労働の成果を収穫する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を植える",
+"〜を蓄える",
+"〜を売る"
+],
+"de": [
+"rear",
+"leap",
+"rape"
+]
+},
+{
+"word": "sow",
+"pos": "動",
+"meaning": "〜の種をまく",
+"ipa": "/soʊ/",
+"example": "Farmers sow the seeds in spring and wait for the rain.",
+"form": "sow",
+"example_ja": "農家は春に種をまいて雨を待つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を刈る",
+"〜を耕す",
+"〜を洗う"
+],
+"de": [
+"sew",
+"saw",
+"sob"
+]
+},
+{
+"word": "bequeath",
+"pos": "動",
+"meaning": "〜を遺贈する、残す",
+"ipa": "/bɪˈkwiːð/",
+"example": "The old man decided to bequeath his entire fortune to the local hospital.",
+"form": "bequeath",
+"example_ja": "老人は全財産を地元の病院に遺贈することにした。",
+"level": 3,
+"derived": [
+"bequest 名 遺贈"
+],
+"dj": [
+"〜を投資する",
+"〜を浪費する",
+"〜を貸す"
+],
+"de": [
+"bequest",
+"beneath",
+"breathe"
+]
+},
+{
+"word": "relinquish",
+"pos": "動",
+"meaning": "〜を手放す、放棄する",
+"ipa": "/rɪˈlɪŋkwɪʃ/",
+"example": "The king was forced to relinquish his throne after the revolt.",
+"form": "relinquish",
+"example_ja": "王は反乱の後、王位を手放さざるを得なかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を主張する",
+"〜を奪い返す",
+"〜を強化する"
+],
+"de": [
+"relish",
+"distinguish",
+"replenish"
+]
+},
+{
+"word": "renounce",
+"pos": "動",
+"meaning": "〜を放棄する、断つ",
+"ipa": "/rɪˈnaʊns/",
+"example": "He decided to renounce his claim to the family property.",
+"form": "renounce",
+"example_ja": "彼は家の財産に対する権利を放棄することにした。",
+"level": 3,
+"derived": [
+"renunciation 名 放棄"
+],
+"dj": [
+"〜を宣言する",
+"〜を発表する",
+"〜を更新する"
+],
+"de": [
+"pronounce",
+"denounce",
+"renovate"
+]
+},
+{
+"word": "abide",
+"pos": "動",
+"meaning": "〜に耐える、従う",
+"ipa": "/əˈbaɪd/",
+"example": "All members must abide by the rules of the club.",
+"form": "abide",
+"example_ja": "全会員はクラスの規則に従わなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜を避ける",
+"〜を提案する"
+],
+"de": [
+"abode",
+"abate",
+"aside"
+]
+},
+{
+"word": "endure",
+"pos": "動",
+"meaning": "〜に耐える、持ちこたえる",
+"ipa": "/ɪnˈdʊr/",
+"example": "The villagers had to endure a long and bitter winter.",
+"form": "endure",
+"example_ja": "村人たちは長く厳しい冬に耐えなければならなかった。",
+"level": 2,
+"derived": [
+"endurance 名 忍耐"
+],
+"dj": [
+"〜を楽しむ",
+"〜を予測する",
+"〜を免れる"
+],
+"de": [
+"ensure",
+"insure",
+"enter"
+]
+},
+{
+"word": "perish",
+"pos": "動",
+"meaning": "滅びる、死ぬ",
+"ipa": "/ˈperɪʃ/",
+"example": "Thousands of people perished in the great famine.",
+"form": "perished",
+"example_ja": "大飢饉で何千もの人々が命を落とした。",
+"level": 3,
+"derived": [
+"perishable 形 腐りやすい"
+],
+"dj": [
+"栄える",
+"移住する",
+"生まれ変わる"
+],
+"de": [
+"parish",
+"cherish",
+"punish"
+]
+},
+{
+"word": "vanish",
+"pos": "動",
+"meaning": "消える、姿を消す",
+"ipa": "/ˈvænɪʃ/",
+"example": "The magician made the rabbit vanish in front of our eyes.",
+"form": "vanish",
+"example_ja": "手品師は私たちの目の前でウサギを消してみせた。",
+"level": 2,
+"derived": [],
+"dj": [
+"現れる",
+"増える",
+"逃げ込む"
+],
+"de": [
+"banish",
+"vanquish",
+"varnish"
+]
+},
+{
+"word": "fade",
+"pos": "動",
+"meaning": "色あせる、次第に消える",
+"ipa": "/feɪd/",
+"example": "The colors of the old painting have begun to fade.",
+"form": "fade",
+"example_ja": "その古い絵の色は次第にあせ始めている。",
+"level": 2,
+"derived": [],
+"dj": [
+"輝く",
+"固まる",
+"混ざる"
+],
+"de": [
+"fate",
+"fake",
+"fed"
+]
+},
+{
+"word": "ripe",
+"pos": "形",
+"meaning": "熟した、機が熟した",
+"ipa": "/raɪp/",
+"example": "The time is ripe for a change in the way we teach history.",
+"form": "ripe",
+"example_ja": "歴史の教え方を変える機は熟している。",
+"level": 2,
+"derived": [
+"ripen 動 熟す"
+],
+"dj": [
+"未熟な",
+"新鮮な",
+"腐った"
+],
+"de": [
+"rip",
+"wipe",
+"ripple"
+]
+},
+{
+"word": "barren",
+"pos": "形",
+"meaning": "不毛の、実りのない",
+"ipa": "/ˈbærən/",
+"example": "Nothing could grow in the barren land after the long drought.",
+"form": "barren",
+"example_ja": "長い干ばつの後、不毛の地では何も育たなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"肥沃な",
+"広大な",
+"険しい"
+],
+"de": [
+"baron",
+"barrel",
+"barely"
+]
+},
+{
+"word": "desolate",
+"pos": "形",
+"meaning": "荒涼とした、寂しい",
+"ipa": "/ˈdesələt/",
+"example": "The desolate village had been empty since the flood.",
+"form": "desolate",
+"example_ja": "その荒れ果てた村は洪水以来ずっと無人だった。",
+"level": 3,
+"derived": [
+"desolation 名 荒廃"
+],
+"dj": [
+"にぎやかな",
+"美しい",
+"古風な"
+],
+"de": [
+"isolate",
+"desperate",
+"dissolute"
+]
+},
+{
+"word": "tranquil",
+"pos": "形",
+"meaning": "穏やかな、静かな",
+"ipa": "/ˈtræŋkwəl/",
+"example": "They enjoyed a tranquil evening by the quiet river.",
+"form": "tranquil",
+"example_ja": "彼らは静かな川辺で穏やかな夕べを楽しんだ。",
+"level": 3,
+"derived": [
+"tranquility 名 静けさ"
+],
+"dj": [
+"騒がしい",
+"退屈な",
+"冷え切った"
+],
+"de": [
+"trivial",
+"tropical",
+"transit"
+]
+},
+{
+"word": "lofty",
+"pos": "形",
+"meaning": "崇高な、非常に高い",
+"ipa": "/ˈlɔːfti/",
+"example": "He had lofty goals and dreamed of changing the world.",
+"form": "lofty",
+"example_ja": "彼は高い志を持ち、世界を変えることを夢見ていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"些細な",
+"現実的な",
+"一時的な"
+],
+"de": [
+"softly",
+"lofted",
+"lowly"
+]
+},
+{
+"word": "valiant",
+"pos": "形",
+"meaning": "勇敢な、果敢な",
+"ipa": "/ˈvæljənt/",
+"example": "The team made a valiant effort but lost the game in the end.",
+"form": "valiant",
+"example_ja": "チームは果敢に戦ったが、結局試合に負けた。",
+"level": 3,
+"derived": [
+"valiantly 副 勇敢に"
+],
+"dj": [
+"臆病な",
+"無謀な",
+"冷静な"
+],
+"de": [
+"valid",
+"variant",
+"vigilant"
+]
+},
+{
+"word": "gallant",
+"pos": "形",
+"meaning": "勇ましい、礼儀正しい",
+"ipa": "/ˈɡælənt/",
+"example": "The gallant knight rescued the princess from the tower.",
+"form": "gallant",
+"example_ja": "勇敢な騎士は塔から王女を救い出した。",
+"level": 3,
+"derived": [
+"gallantry 名 勇敢さ"
+],
+"dj": [
+"卑劣な",
+"無口な",
+"不器用な"
+],
+"de": [
+"gallon",
+"talent",
+"galaxy"
+]
+},
+{
+"word": "virtuous",
+"pos": "形",
+"meaning": "高潔な、徳の高い",
+"ipa": "/ˈvɜːrtʃuəs/",
+"example": "The villagers respected him as a wise and virtuous leader.",
+"form": "virtuous",
+"example_ja": "村人たちは彼を賢く高潔な指導者として敬った。",
+"level": 3,
+"derived": [],
+"dj": [
+"裕福な",
+"強力な",
+"有名な"
+],
+"de": [
+"virtual",
+"vicious",
+"victorious"
+]
+},
+{
+"word": "wicked",
+"pos": "形",
+"meaning": "邪悪な、意地悪な",
+"ipa": "/ˈwɪkɪd/",
+"example": "In the story, a wicked witch put a curse on the prince.",
+"form": "wicked",
+"example_ja": "物語では、邪悪な魔女が王子に呪いをかけた。",
+"level": 2,
+"derived": [
+"wickedness 名 邪悪"
+],
+"dj": [
+"賢い",
+"年老いた",
+"孤独な"
+],
+"de": [
+"wicker",
+"wounded",
+"wretched"
+]
+},
+{
+"word": "vile",
+"pos": "形",
+"meaning": "卑劣な、ひどく不快な",
+"ipa": "/vaɪl/",
+"example": "The vile smell from the old pond made us feel sick.",
+"form": "vile",
+"example_ja": "古い池からのひどい悪臭で私たちは気分が悪くなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"かすかな",
+"芳しい",
+"新鮮な"
+],
+"de": [
+"vial",
+"vain",
+"file"
+]
+},
+{
+"word": "benevolent",
+"pos": "形",
+"meaning": "慈悲深い、親切な",
+"ipa": "/bəˈnevələnt/",
+"example": "The benevolent owner donated money to the children's hospital every year.",
+"form": "benevolent",
+"example_ja": "その慈悲深い経営者は毎年子ども病院に寄付をした。",
+"level": 3,
+"derived": [
+"benevolence 名 慈悲心"
+],
+"dj": [
+"悪意ある",
+"倹約的な",
+"傲慢な"
+],
+"de": [
+"malevolent",
+"beneficial",
+"benign"
+]
+},
+{
+"word": "malicious",
+"pos": "形",
+"meaning": "悪意のある",
+"ipa": "/məˈlɪʃəs/",
+"example": "The company was damaged by malicious rumors spread online.",
+"form": "malicious",
+"example_ja": "その会社はネットで広まった悪意あるうわさで損害を受けた。",
+"level": 3,
+"derived": [
+"malice 名 悪意"
+],
+"dj": [
+"根拠のない",
+"好意的な",
+"匿名の"
+],
+"de": [
+"delicious",
+"suspicious",
+"meticulous"
+]
+},
+{
+"word": "sinister",
+"pos": "形",
+"meaning": "不吉な、邪悪な",
+"ipa": "/ˈsɪnɪstər/",
+"example": "A sinister shadow moved slowly across the wall of the old house.",
+"form": "sinister",
+"example_ja": "不気味な影が古い家の壁をゆっくりと横切った。",
+"level": 3,
+"derived": [],
+"dj": [
+"愉快な",
+"巨大な",
+"透明な"
+],
+"de": [
+"sincere",
+"minister",
+"sinuous"
+]
+},
+{
+"word": "haunt",
+"pos": "動",
+"meaning": "〜に出没する、つきまとう",
+"ipa": "/hɔːnt/",
+"example": "The memory of the accident continued to haunt him for years.",
+"form": "haunt",
+"example_ja": "事故の記憶は何年も彼につきまとい続けた。",
+"level": 3,
+"derived": [
+"haunted 形 幽霊の出る"
+],
+"dj": [
+"〜を励ます",
+"〜を導く",
+"〜を忘れさせる"
+],
+"de": [
+"hunt",
+"taunt",
+"vaunt"
+]
+},
+{
+"word": "tremble",
+"pos": "動",
+"meaning": "震える、おののく",
+"ipa": "/ˈtrembl/",
+"example": "Her hands began to tremble as she opened the letter.",
+"form": "tremble",
+"example_ja": "手紙を開けるとき、彼女の手は震え始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"汗ばむ",
+"凍る",
+"揺らす"
+],
+"de": [
+"tumble",
+"crumble",
+"trample"
+]
+},
+{
+"word": "shudder",
+"pos": "動",
+"meaning": "身震いする",
+"ipa": "/ˈʃʌdər/",
+"example": "I shudder to think what would have happened without the seat belt.",
+"form": "shudder",
+"example_ja": "シートベルトがなかったらと思うと身震いする。",
+"level": 3,
+"derived": [],
+"dj": [
+"ため息をつく",
+"笑う",
+"うなずく"
+],
+"de": [
+"shutter",
+"shoulder",
+"sputter"
+]
+},
+{
+"word": "sigh",
+"pos": "動",
+"meaning": "ため息をつく",
+"ipa": "/saɪ/",
+"example": "She gave a long sigh and closed her book.",
+"form": "sigh",
+"example_ja": "彼女は長いため息をつき、本を閉じた。",
+"level": 2,
+"derived": [],
+"dj": [
+"あくびをする",
+"咳をする",
+"うめく"
+],
+"de": [
+"sight",
+"sign",
+"sip"
+]
+},
+{
+"word": "sob",
+"pos": "動",
+"meaning": "すすり泣く",
+"ipa": "/sɑːb/",
+"example": "The little girl began to sob when she lost her toy.",
+"form": "sob",
+"example_ja": "その少女はおもちゃをなくしてすすり泣き始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"叫ぶ",
+"笑う",
+"つぶやく"
+],
+"de": [
+"sow",
+"sap",
+"sub"
+]
+},
+{
+"word": "weep",
+"pos": "動",
+"meaning": "泣く、涙を流す",
+"ipa": "/wiːp/",
+"example": "Many in the audience began to weep during the final scene.",
+"form": "weep",
+"example_ja": "最後の場面で観客の多くが泣き始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"怒鳴る",
+"眠る",
+"微笑む"
+],
+"de": [
+"weed",
+"sweep",
+"wipe"
+]
+},
+{
+"word": "wander",
+"pos": "動",
+"meaning": "さまよう、歩き回る",
+"ipa": "/ˈwɑːndər/",
+"example": "We wandered through the narrow streets of the old town.",
+"form": "wandered",
+"example_ja": "私たちは古い町の狭い通りをぶらぶら歩いた。",
+"level": 2,
+"derived": [
+"wanderer 名 放浪者"
+],
+"dj": [
+"急いで走る",
+"〜を探検する",
+"隠れる"
+],
+"de": [
+"wonder",
+"winder",
+"wanton"
+]
+},
+{
+"word": "roam",
+"pos": "動",
+"meaning": "歩き回る、放浪する",
+"ipa": "/roʊm/",
+"example": "Wild horses roam freely across the open plains.",
+"form": "roam",
+"example_ja": "野生の馬が広い平原を自由に歩き回っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"眠る",
+"群れる",
+"走り去る"
+],
+"de": [
+"room",
+"foam",
+"roar"
+]
+},
+{
+"word": "dwell",
+"pos": "動",
+"meaning": "住む、居住する",
+"ipa": "/dwel/",
+"example": "Few people dwell in the remote mountains of the north.",
+"form": "dwell",
+"example_ja": "北部の人里離れた山々には、ほとんど人が住んでいない。",
+"level": 3,
+"derived": [
+"dweller 名 居住者"
+],
+"dj": [
+"働く",
+"旅する",
+"集まる"
+],
+"de": [
+"swell",
+"dwarf",
+"tell"
+]
+},
+{
+"word": "abode",
+"pos": "名",
+"meaning": "住まい、住居",
+"ipa": "/əˈboʊd/",
+"example": "The hermit's humble abode stood alone at the edge of the forest.",
+"form": "abode",
+"example_ja": "隠者の質素な住まいは森のはずれにぽつんと立っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"道路",
+"倉庫",
+"庭"
+],
+"de": [
+"abide",
+"adobe",
+"aboard"
+]
+},
+{
+"word": "thrive",
+"pos": "動",
+"meaning": "繁栄する、よく育つ",
+"ipa": "/θraɪv/",
+"example": "Small businesses can thrive in towns with a strong community.",
+"form": "thrive",
+"example_ja": "小さな商店は地域の結びつきが強い町で繁盛できる。",
+"level": 2,
+"derived": [
+"thriving 形 繁栄している"
+],
+"dj": [
+"衰える",
+"移転する",
+"競争する"
+],
+"de": [
+"thrill",
+"drive",
+"strive"
+]
+},
+{
+"word": "bountiful",
+"pos": "形",
+"meaning": "豊富な、気前のよい",
+"ipa": "/ˈbaʊntɪfl/",
+"example": "The farmers celebrated a bountiful harvest after a good year.",
+"form": "bountiful",
+"example_ja": "農家は豊作の年を迎え、大収穫を祝った。",
+"level": 3,
+"derived": [
+"bounty 名 恵み"
+],
+"dj": [
+"わずかな",
+"危険な",
+"有害な"
+],
+"de": [
+"beautiful",
+"mountainous",
+"plentiful"
+]
+},
+{
+"word": "abundant",
+"pos": "形",
+"meaning": "豊富な、たっぷりの",
+"ipa": "/əˈbʌndənt/",
+"example": "The region has abundant water and fertile land.",
+"form": "abundant",
+"example_ja": "その地域には豊富な水と肥沃な土地がある。",
+"level": 2,
+"derived": [
+"abundance 名 豊富さ"
+],
+"dj": [
+"不足した",
+"汚れた",
+"高価な"
+],
+"de": [
+"redundant",
+"abandoned",
+"ambient"
+]
+},
+{
+"word": "meager",
+"pos": "形",
+"meaning": "乏しい、わずかな",
+"ipa": "/ˈmiːɡər/",
+"example": "The family lived on a meager income from farming.",
+"form": "meager",
+"example_ja": "その家族は農業によるわずかな収入で暮らしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"安定した",
+"臨時の",
+"莫大な"
+],
+"de": [
+"eager",
+"meadow",
+"mighty"
+]
+},
+{
+"word": "destitute",
+"pos": "形",
+"meaning": "極貧の、困窮した",
+"ipa": "/ˈdestətuːt/",
+"example": "The war left thousands of families homeless and destitute.",
+"form": "destitute",
+"example_ja": "戦争で何千もの家族が家を失い、困窮した。",
+"level": 3,
+"derived": [
+"destitution 名 極貧"
+],
+"dj": [
+"裕福な",
+"孤立した",
+"病弱な"
+],
+"de": [
+"constitute",
+"institute",
+"desolate"
+]
+},
+{
+"word": "solitude",
+"pos": "名",
+"meaning": "孤独、ひとりきりの状態",
+"ipa": "/ˈsɑːlətuːd/",
+"example": "He enjoyed the solitude of his small cabin in the woods.",
+"form": "solitude",
+"example_ja": "彼は森の小さな小屋での孤独を楽しんだ。",
+"level": 3,
+"derived": [
+"solitary 形 孤独な"
+],
+"dj": [
+"連帯",
+"沈黙",
+"自由"
+],
+"de": [
+"solidarity",
+"solution",
+"attitude"
+]
+},
+{
+"word": "reverence",
+"pos": "名",
+"meaning": "畏敬、深い尊敬",
+"ipa": "/ˈrevərəns/",
+"example": "The students spoke of their old teacher with great reverence.",
+"form": "reverence",
+"example_ja": "生徒たちは恩師について深い敬意をもって語った。",
+"level": 3,
+"derived": [
+"revere 動 〜を敬う"
+],
+"dj": [
+"軽蔑",
+"嫉妬",
+"同情"
+],
+"de": [
+"reference",
+"reverse",
+"residence"
+]
+},
+{
+"word": "sanctuary",
+"pos": "名",
+"meaning": "聖域、避難所",
+"ipa": "/ˈsæŋktʃueri/",
+"example": "The old church offered sanctuary to people fleeing the war.",
+"form": "sanctuary",
+"example_ja": "その古い教会は戦火を逃れる人々に避難所を提供した。",
+"level": 3,
+"derived": [],
+"dj": [
+"刑務所",
+"市場",
+"訓練所"
+],
+"de": [
+"sanction",
+"century",
+"secretary"
+]
+},
+{
+"word": "pilgrim",
+"pos": "名",
+"meaning": "巡礼者",
+"ipa": "/ˈpɪlɡrɪm/",
+"example": "Thousands of pilgrims visit the holy mountain every year.",
+"form": "pilgrims",
+"example_ja": "毎年何千人もの巡礼者がその聖なる山を訪れる。",
+"level": 3,
+"derived": [
+"pilgrimage 名 巡礼"
+],
+"dj": [
+"観光客",
+"商人",
+"移民"
+],
+"de": [
+"prism",
+"program",
+"plague"
+]
+},
+{
+"word": "prophet",
+"pos": "名",
+"meaning": "預言者、予言者",
+"ipa": "/ˈprɑːfɪt/",
+"example": "The prophet warned the people that disaster would soon come.",
+"form": "prophet",
+"example_ja": "預言者は人々にまもなく災いが訪れると警告した。",
+"level": 3,
+"derived": [
+"prophecy 名 予言"
+],
+"dj": [
+"利益",
+"教授",
+"司祭"
+],
+"de": [
+"profit",
+"prophecy",
+"profile"
+]
+},
+{
+"word": "sermon",
+"pos": "名",
+"meaning": "説教",
+"ipa": "/ˈsɜːrmən/",
+"example": "The priest gave a short sermon about kindness to others.",
+"form": "sermon",
+"example_ja": "司祭は他者への親切についての短い説教をした。",
+"level": 3,
+"derived": [],
+"dj": [
+"賛美歌",
+"祈り",
+"懺悔"
+],
+"de": [
+"semester",
+"summon",
+"salmon"
+]
+},
+{
+"word": "sacred",
+"pos": "形",
+"meaning": "神聖な、尊い",
+"ipa": "/ˈseɪkrɪd/",
+"example": "The river is sacred to millions of people in India.",
+"form": "sacred",
+"example_ja": "その川はインドの何百万もの人々にとって神聖である。",
+"level": 3,
+"derived": [],
+"dj": [
+"危険な",
+"世俗の",
+"公共の"
+],
+"de": [
+"scared",
+"secret",
+"scarred"
+]
+},
+{
+"word": "divine",
+"pos": "形",
+"meaning": "神の、神聖な",
+"ipa": "/dɪˈvaɪn/",
+"example": "The king claimed that he ruled by divine right.",
+"form": "divine",
+"example_ja": "王は神から授かった権利で統治していると主張した。",
+"level": 3,
+"derived": [
+"divinity 名 神性"
+],
+"dj": [
+"人間の",
+"自然の",
+"合法の"
+],
+"de": [
+"divide",
+"define",
+"devine"
+]
+},
+{
+"word": "sin",
+"pos": "名",
+"meaning": "罪、罪悪",
+"ipa": "/sɪn/",
+"example": "In many religions, telling a lie is considered a sin.",
+"form": "sin",
+"example_ja": "多くの宗教で、うそをつくことは罪とされている。",
+"level": 2,
+"derived": [
+"sinful 形 罪深い"
+],
+"dj": [
+"美徳",
+"法律",
+"罰"
+],
+"de": [
+"sing",
+"sign",
+"since"
+]
+},
+{
+"word": "repent",
+"pos": "動",
+"meaning": "悔い改める、後悔する",
+"ipa": "/rɪˈpent/",
+"example": "The thief repented of his crimes and decided to start a new life.",
+"form": "repented",
+"example_ja": "その泥棒は罪を悔い改め、新しい人生を始めることにした。",
+"level": 3,
+"derived": [
+"repentance 名 悔悟"
+],
+"dj": [
+"開き直る",
+"弁解する",
+"自慢する"
+],
+"de": [
+"resent",
+"repeat",
+"relent"
+]
+},
+{
+"word": "atone",
+"pos": "動",
+"meaning": "償う、罪滅ぼしをする",
+"ipa": "/əˈtoʊn/",
+"example": "He worked hard for years to atone for his mistakes.",
+"form": "atone",
+"example_ja": "彼は過ちを償うために何年も懸命に働いた。",
+"level": 3,
+"derived": [
+"atonement 名 償い"
+],
+"dj": [
+"責任を逃れる",
+"言い訳する",
+"恨む"
+],
+"de": [
+"attune",
+"adore",
+"anoint"
+]
+},
+{
+"word": "redeem",
+"pos": "動",
+"meaning": "〜を取り戻す、救済する",
+"ipa": "/rɪˈdiːm/",
+"example": "The striker scored twice to redeem himself after missing a penalty.",
+"form": "redeem",
+"example_ja": "そのFWはPKを外した後、2点を決めて名誉を挽回した。",
+"level": 3,
+"derived": [
+"redemption 名 救済"
+],
+"dj": [
+"〜を非難する",
+"〜を放棄する",
+"〜を隠す"
+],
+"de": [
+"deem",
+"esteem",
+"redeploy"
+]
+},
+{
+"word": "sublime",
+"pos": "形",
+"meaning": "崇高な、荘厳な",
+"ipa": "/səˈblaɪm/",
+"example": "The view from the top of the mountain was truly sublime.",
+"form": "sublime",
+"example_ja": "山頂からの眺めはまさに荘厳だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"平凡な",
+"危険な",
+"単調な"
+],
+"de": [
+"subtle",
+"sublet",
+"submit"
+]
+},
+{
+"word": "poignant",
+"pos": "形",
+"meaning": "痛切な、心に迫る",
+"ipa": "/ˈpɔɪnjənt/",
+"example": "The film tells a poignant story of a family separated by war.",
+"form": "poignant",
+"example_ja": "その映画は戦争で引き裂かれた家族の痛切な物語を描いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"滑稽な",
+"退屈な",
+"複雑な"
+],
+"de": [
+"pungent",
+"pregnant",
+"prominent"
+]
+},
+{
+"word": "pensive",
+"pos": "形",
+"meaning": "物思いに沈んだ",
+"ipa": "/ˈpensɪv/",
+"example": "He sat by the window with a pensive look on his face.",
+"form": "pensive",
+"example_ja": "彼は物思いにふけった表情で窓辺に座っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"落ち着きのない",
+"怒った",
+"眠そうな"
+],
+"de": [
+"passive",
+"expensive",
+"pervasive"
+]
+},
+{
+"word": "wistful",
+"pos": "形",
+"meaning": "物欲しげな、哀愁を帯びた",
+"ipa": "/ˈwɪstfl/",
+"example": "She gave a wistful smile as she looked at the old photographs.",
+"form": "wistful",
+"example_ja": "彼女は古い写真を見ながら、哀愁のある笑みを浮かべた。",
+"level": 3,
+"derived": [],
+"dj": [
+"意地悪な",
+"明るい",
+"作り物の"
+],
+"de": [
+"wishful",
+"wasteful",
+"wonderful"
+]
+},
+{
+"word": "nostalgia",
+"pos": "名",
+"meaning": "郷愁、懐かしさ",
+"ipa": "/nɑːˈstældʒə/",
+"example": "The old song filled him with nostalgia for his school days.",
+"form": "nostalgia",
+"example_ja": "その古い歌は彼に学生時代への郷愁を抱かせた。",
+"level": 3,
+"derived": [
+"nostalgic 形 懐かしい"
+],
+"dj": [
+"後悔",
+"期待",
+"孤独"
+],
+"de": [
+"neuralgia",
+"nausea",
+"neurosis"
+]
+},
+{
+"word": "allure",
+"pos": "名",
+"meaning": "魅力、誘惑",
+"ipa": "/əˈlʊr/",
+"example": "Many young people were drawn by the allure of life in the big city.",
+"form": "allure",
+"example_ja": "多くの若者が大都会での暮らしの魅力に引き寄せられた。",
+"level": 3,
+"derived": [
+"alluring 形 魅力的な"
+],
+"dj": [
+"危険",
+"義務",
+"習慣"
+],
+"de": [
+"allude",
+"alert",
+"lure"
+]
+},
+{
+"word": "enchant",
+"pos": "動",
+"meaning": "〜を魅了する",
+"ipa": "/ɪnˈtʃænt/",
+"example": "The beautiful music seemed to enchant everyone in the hall.",
+"form": "enchant",
+"example_ja": "美しい音楽がホールの全員を魅了したかのようだった。",
+"level": 3,
+"derived": [
+"enchanting 形 魅惑的な"
+],
+"dj": [
+"〜を退屈させる",
+"〜を驚かせる",
+"〜を怖がらせる"
+],
+"de": [
+"enhance",
+"entrench",
+"enchain"
+]
+},
+{
+"word": "captivate",
+"pos": "動",
+"meaning": "〜の心を奪う、魅了する",
+"ipa": "/ˈkæptɪveɪt/",
+"example": "The young pianist captivated the audience with her performance.",
+"form": "captivated",
+"example_ja": "若いピアニストは演奏で聴衆の心を奪った。",
+"level": 3,
+"derived": [
+"captivating 形 魅惑的な"
+],
+"dj": [
+"〜を捕まえる",
+"〜を批判する",
+"〜を指導する"
+],
+"de": [
+"cultivate",
+"captive",
+"activate"
+]
+},
+{
+"word": "splendor",
+"pos": "名",
+"meaning": "壮麗さ、輝き",
+"ipa": "/ˈsplendər/",
+"example": "Visitors were amazed by the splendor of the royal palace.",
+"form": "splendor",
+"example_ja": "訪問者たちは王宮の壮麗さに驚いた。",
+"level": 3,
+"derived": [
+"splendid 形 壮麗な"
+],
+"dj": [
+"悲惨さ",
+"古さ",
+"小ささ"
+],
+"de": [
+"splendid",
+"sender",
+"blender"
+]
+},
+{
+"word": "grandeur",
+"pos": "名",
+"meaning": "壮大さ、威厳",
+"ipa": "/ˈɡrændʒər/",
+"example": "The grandeur of the mountains left the travelers speechless.",
+"form": "grandeur",
+"example_ja": "山々の壮大さに旅人たちは言葉を失った。",
+"level": 3,
+"derived": [],
+"dj": [
+"貧弱さ",
+"険しさ",
+"高さ"
+],
+"de": [
+"grander",
+"grudge",
+"granular"
+]
+},
+{
+"word": "triumph",
+"pos": "名",
+"meaning": "勝利、大成功",
+"ipa": "/ˈtraɪʌmf/",
+"example": "The victory was a great triumph for the small school team.",
+"form": "triumph",
+"example_ja": "その勝利は小さな学校のチームにとって大きな快挙だった。",
+"level": 2,
+"derived": [
+"triumphant 形 勝ち誇った"
+],
+"dj": [
+"敗北",
+"試練",
+"偶然"
+],
+"de": [
+"trophy",
+"tribute",
+"trump"
+]
+},
+{
+"word": "humility",
+"pos": "名",
+"meaning": "謙虚さ、謙遜",
+"ipa": "/hjuːˈmɪləti/",
+"example": "Despite his fame, he always spoke with humility.",
+"form": "humility",
+"example_ja": "名声にもかかわらず、彼はいつも謙虚に話した。",
+"level": 3,
+"derived": [
+"humiliate 動 〜に恥をかかせる"
+],
+"dj": [
+"傲慢",
+"屈辱",
+"忍耐"
+],
+"de": [
+"humidity",
+"hostility",
+"humanity"
+]
+},
+{
+"word": "fortitude",
+"pos": "名",
+"meaning": "不屈の精神、忍耐力",
+"ipa": "/ˈfɔːrtɪtuːd/",
+"example": "She faced her illness with great courage and fortitude.",
+"form": "fortitude",
+"example_ja": "彼女は大きな勇気と不屈の精神で病気に立ち向かった。",
+"level": 3,
+"derived": [],
+"dj": [
+"幸運",
+"柔軟性",
+"好奇心"
+],
+"de": [
+"fortune",
+"attitude",
+"gratitude"
+]
+},
+{
+"word": "valor",
+"pos": "名",
+"meaning": "勇気、武勇",
+"ipa": "/ˈvælər/",
+"example": "The soldier received a medal for his valor in battle.",
+"form": "valor",
+"example_ja": "その兵士は戦場での武勇を称えられ勲章を授与された。",
+"level": 3,
+"derived": [],
+"dj": [
+"価値",
+"忠誠",
+"訓練"
+],
+"de": [
+"value",
+"valve",
+"vapor"
+]
+},
+{
+"word": "deem",
+"pos": "動",
+"meaning": "〜と見なす、考える",
+"ipa": "/diːm/",
+"example": "The committee deemed the proposal too risky to accept.",
+"form": "deemed",
+"example_ja": "委員会はその提案を受け入れるには危険すぎると見なした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を証明する",
+"〜を弱める",
+"〜を議論する"
+],
+"de": [
+"deep",
+"seem",
+"deal"
+]
+},
+{
+"word": "wield",
+"pos": "動",
+"meaning": "〜を振るう、行使する",
+"ipa": "/wiːld/",
+"example": "The media can wield great influence over public opinion.",
+"form": "wield",
+"example_ja": "メディアは世論に大きな影響力を行使しうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を失う",
+"〜を共有する",
+"〜を受け取る"
+],
+"de": [
+"yield",
+"weld",
+"field"
+]
+},
+{
+"word": "beseech",
+"pos": "動",
+"meaning": "〜に懇願する",
+"ipa": "/bɪˈsiːtʃ/",
+"example": "The villagers beseeched the king to spare their lives.",
+"form": "beseeched",
+"example_ja": "村人たちは王に命を助けてくれるよう懇願した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を脅迫する",
+"〜を命じる",
+"〜を説得する"
+],
+"de": [
+"bewitch",
+"besiege",
+"preach"
+]
+},
+{
+"word": "ominous",
+"pos": "形",
+"meaning": "不吉な、不気味な",
+"ipa": "/ˈɑːmɪnəs/",
+"example": "Ominous dark clouds gathered over the sea before the storm.",
+"form": "Ominous",
+"example_ja": "嵐の前、海の上に不吉な黒雲が立ち込めた。",
+"level": 3,
+"derived": [
+"omen 名 前兆"
+],
+"dj": [
+"心地よい",
+"陽気な",
+"印象的な"
+],
+"de": [
+"anonymous",
+"ambitious",
+"enormous"
+]
+}
+]

@@ -1,0 +1,2430 @@
+[
+{
+"word": "galaxy",
+"pos": "名",
+"meaning": "銀河、星雲",
+"ipa": "/ˈɡæləksi/",
+"example": "Our solar system is located in a spiral galaxy called the Milky Way.",
+"form": "galaxy",
+"example_ja": "私たちの太陽系は天の川と呼ばれる渦巻銀河の中にある。",
+"level": 3,
+"derived": [
+"galactic 形 銀河の"
+],
+"dj": [
+"惑星、遊星",
+"彗星、ほうき星",
+"大気圏"
+],
+"de": [
+"gallery",
+"galaxies",
+"planet"
+]
+},
+{
+"word": "comet",
+"pos": "名",
+"meaning": "彗星、ほうき星",
+"ipa": "/ˈkɑːmɪt/",
+"example": "A bright comet appeared in the night sky and amazed everyone.",
+"form": "comet",
+"example_ja": "明るい彗星が夜空に現れ、皆を驚かせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"流れ星、隕石",
+"人工衛星",
+"星座"
+],
+"de": [
+"comic",
+"meteor",
+"commit"
+]
+},
+{
+"word": "asteroid",
+"pos": "名",
+"meaning": "小惑星",
+"ipa": "/ˈæstərɔɪd/",
+"example": "Scientists believe a huge asteroid struck the Earth millions of years ago.",
+"form": "asteroid",
+"example_ja": "科学者たちは、何百万年も前に巨大な小惑星が地球に衝突したと考えている。",
+"level": 3,
+"derived": [],
+"dj": [
+"恒星",
+"衛星",
+"宇宙飛行士"
+],
+"de": [
+"asterisk",
+"android",
+"steroid"
+]
+},
+{
+"word": "meteor",
+"pos": "名",
+"meaning": "流星、隕石",
+"ipa": "/ˈmiːtiər/",
+"example": "We watched a meteor streak across the dark sky last night.",
+"form": "meteor",
+"example_ja": "昨夜、私たちは流れ星が暗い空を横切るのを見た。",
+"level": 3,
+"derived": [
+"meteorite 名 隕石"
+],
+"dj": [
+"彗星の尾",
+"銀河系",
+"日食"
+],
+"de": [
+"meter",
+"comet",
+"motor"
+]
+},
+{
+"word": "eclipse",
+"pos": "名",
+"meaning": "（日・月）食",
+"ipa": "/ɪˈklɪps/",
+"example": "During a total solar eclipse, the moon completely covers the sun.",
+"form": "eclipse",
+"example_ja": "皆既日食のあいだ、月は太陽を完全に覆い隠す。",
+"level": 3,
+"derived": [],
+"dj": [
+"満ち欠け",
+"日の出",
+"潮の満ち引き"
+],
+"de": [
+"ellipse",
+"eclipsed",
+"collapse"
+]
+},
+{
+"word": "satellite",
+"pos": "名",
+"meaning": "人工衛星、衛星",
+"ipa": "/ˈsætəlaɪt/",
+"example": "The weather satellite sends photos of clouds to the ground every hour.",
+"form": "satellite",
+"example_ja": "その気象衛星は1時間ごとに雲の写真を地上へ送る。",
+"level": 2,
+"derived": [],
+"dj": [
+"宇宙船",
+"望遠鏡",
+"宇宙基地"
+],
+"de": [
+"saturate",
+"satisfy",
+"sapphire"
+]
+},
+{
+"word": "astronaut",
+"pos": "名",
+"meaning": "宇宙飛行士",
+"ipa": "/ˈæstrənɔːt/",
+"example": "The astronaut spent six months working on the space station.",
+"form": "astronaut",
+"example_ja": "その宇宙飛行士は宇宙ステーションで6か月間働いた。",
+"level": 2,
+"derived": [
+"astronomy 名 天文学"
+],
+"dj": [
+"天文学者",
+"飛行機の操縦士",
+"潜水士"
+],
+"de": [
+"astronomer",
+"aeronaut",
+"astrologer"
+]
+},
+{
+"word": "cosmos",
+"pos": "名",
+"meaning": "宇宙、秩序ある体系",
+"ipa": "/ˈkɑːzmoʊs/",
+"example": "Ancient philosophers tried to understand the order of the cosmos.",
+"form": "cosmos",
+"example_ja": "古代の哲学者たちは宇宙の秩序を理解しようとした。",
+"level": 3,
+"derived": [
+"cosmic 形 宇宙の"
+],
+"dj": [
+"混沌、無秩序",
+"地球の中心",
+"大気"
+],
+"de": [
+"chaos",
+"cosmetic",
+"costume"
+]
+},
+{
+"word": "constellation",
+"pos": "名",
+"meaning": "星座",
+"ipa": "/ˌkɑːnstəˈleɪʃən/",
+"example": "Orion is one of the most easily recognized constellations in winter.",
+"form": "constellations",
+"example_ja": "オリオン座は冬に最も見つけやすい星座の一つだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"銀河",
+"惑星の軌道",
+"天体観測所"
+],
+"de": [
+"consolation",
+"contemplation",
+"conversation"
+]
+},
+{
+"word": "lunar",
+"pos": "形",
+"meaning": "月の",
+"ipa": "/ˈluːnər/",
+"example": "The lunar surface is covered with craters and fine dust.",
+"form": "lunar",
+"example_ja": "月の表面はクレーターと細かな塵に覆われている。",
+"level": 3,
+"derived": [],
+"dj": [
+"太陽の",
+"星の",
+"地球の"
+],
+"de": [
+"solar",
+"linear",
+"lunatic"
+]
+},
+{
+"word": "solar",
+"pos": "形",
+"meaning": "太陽の",
+"ipa": "/ˈsoʊlər/",
+"example": "Many homes now use solar panels to produce electricity.",
+"form": "solar",
+"example_ja": "今では多くの家庭が電気をつくるために太陽光パネルを使っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"月の",
+"風力の",
+"地熱の"
+],
+"de": [
+"lunar",
+"solo",
+"polar"
+]
+},
+{
+"word": "stellar",
+"pos": "形",
+"meaning": "星の、素晴らしい",
+"ipa": "/ˈstelər/",
+"example": "The team gave a stellar performance and won the national title.",
+"form": "stellar",
+"example_ja": "そのチームは素晴らしい演技をして全国優勝を果たした。",
+"level": 3,
+"derived": [],
+"dj": [
+"惑星の",
+"平凡な",
+"月の"
+],
+"de": [
+"stealer",
+"cellar",
+"stellate"
+]
+},
+{
+"word": "celestial",
+"pos": "形",
+"meaning": "天空の、天体の",
+"ipa": "/səˈlestʃəl/",
+"example": "Sailors once used celestial bodies such as stars to find their way.",
+"form": "celestial",
+"example_ja": "船乗りはかつて星などの天体を使って進路を見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地上の",
+"海洋の",
+"大気の"
+],
+"de": [
+"terrestrial",
+"celebrate",
+"essential"
+]
+},
+{
+"word": "horizon",
+"pos": "名",
+"meaning": "地平線、水平線、視野",
+"ipa": "/həˈraɪzən/",
+"example": "The sun slowly sank below the horizon, painting the sky red.",
+"form": "horizon",
+"example_ja": "太陽はゆっくりと地平線の下に沈み、空を赤く染めた。",
+"level": 2,
+"derived": [
+"horizontal 形 水平な"
+],
+"dj": [
+"山頂",
+"天頂",
+"海岸線"
+],
+"de": [
+"horizontal",
+"harmonize",
+"hurricane"
+]
+},
+{
+"word": "axis",
+"pos": "名",
+"meaning": "軸、地軸",
+"ipa": "/ˈæksɪs/",
+"example": "The Earth rotates on its axis once every twenty-four hours.",
+"form": "axis",
+"example_ja": "地球は24時間に1回、地軸を中心に自転する。",
+"level": 3,
+"derived": [],
+"dj": [
+"中心核",
+"外周",
+"赤道"
+],
+"de": [
+"axes",
+"oasis",
+"exit"
+]
+},
+{
+"word": "rotate",
+"pos": "動",
+"meaning": "回転する、〜を回転させる",
+"ipa": "/ˈroʊteɪt/",
+"example": "The wheel began to rotate faster as the water pushed against it.",
+"form": "rotate",
+"example_ja": "水が押し当たるにつれて、車輪はより速く回り始めた。",
+"level": 3,
+"derived": [
+"rotation 名 回転、自転"
+],
+"dj": [
+"〜を固定する",
+"〜を落とす",
+"まっすぐ進む"
+],
+"de": [
+"rotten",
+"relate",
+"rotor"
+]
+},
+{
+"word": "revolve",
+"pos": "動",
+"meaning": "回る、公転する",
+"ipa": "/rɪˈvɑːlv/",
+"example": "The Earth takes one year to revolve around the sun.",
+"form": "revolve",
+"example_ja": "地球が太陽の周りを公転するのには1年かかる。",
+"level": 3,
+"derived": [
+"revolution 名 公転、革命"
+],
+"dj": [
+"解決する",
+"逆戻りする",
+"進化する"
+],
+"de": [
+"resolve",
+"involve",
+"evolve"
+]
+},
+{
+"word": "launch",
+"pos": "動",
+"meaning": "〜を打ち上げる、〜を開始する",
+"ipa": "/lɔːntʃ/",
+"example": "The agency plans to launch a new rocket next spring.",
+"form": "launch",
+"example_ja": "その機関は来春、新しいロケットを打ち上げる予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を回収する",
+"〜を設計する",
+"〜を中止する"
+],
+"de": [
+"lunch",
+"laugh",
+"lurch"
+]
+},
+{
+"word": "probe",
+"pos": "名",
+"meaning": "探査機、徹底的な調査",
+"ipa": "/proʊb/",
+"example": "A space probe sent back detailed images of the distant planet.",
+"form": "probe",
+"example_ja": "宇宙探査機は遠い惑星の詳細な画像を送り返してきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"有人宇宙船",
+"発射台",
+"通信衛星"
+],
+"de": [
+"prove",
+"probable",
+"prone"
+]
+},
+{
+"word": "velocity",
+"pos": "名",
+"meaning": "速度",
+"ipa": "/vəˈlɑːsəti/",
+"example": "The velocity of the falling object increases as it approaches the ground.",
+"form": "velocity",
+"example_ja": "落下する物体の速度は地面に近づくにつれて増す。",
+"level": 3,
+"derived": [],
+"dj": [
+"重さ",
+"温度",
+"距離"
+],
+"de": [
+"vehicle",
+"veracity",
+"validity"
+]
+},
+{
+"word": "acceleration",
+"pos": "名",
+"meaning": "加速、加速度",
+"ipa": "/ækˌseləˈreɪʃən/",
+"example": "The car's rapid acceleration pushed the passengers back into their seats.",
+"form": "acceleration",
+"example_ja": "車の急加速で乗客は座席に押し付けられた。",
+"level": 3,
+"derived": [
+"accelerate 動 加速する"
+],
+"dj": [
+"減速",
+"停止",
+"方向転換"
+],
+"de": [
+"accelerator",
+"acclamation",
+"accumulation"
+]
+},
+{
+"word": "friction",
+"pos": "名",
+"meaning": "摩擦、不和",
+"ipa": "/ˈfrɪkʃən/",
+"example": "Friction between the tires and the road helps a car stop safely.",
+"form": "Friction",
+"example_ja": "タイヤと路面の間の摩擦のおかげで、車は安全に止まれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"振動",
+"重力",
+"衝突、衝撃"
+],
+"de": [
+"fiction",
+"fraction",
+"traction"
+]
+},
+{
+"word": "inertia",
+"pos": "名",
+"meaning": "慣性、惰性",
+"ipa": "/ɪˈnɜːrʃə/",
+"example": "Inertia keeps a moving object in motion unless a force stops it.",
+"form": "Inertia",
+"example_ja": "力が加わって止められない限り、慣性が動く物体を動かし続ける。",
+"level": 3,
+"derived": [],
+"dj": [
+"摩擦力",
+"遠心力",
+"加速度"
+],
+"de": [
+"inertial",
+"insertion",
+"inferior"
+]
+},
+{
+"word": "force",
+"pos": "名",
+"meaning": "力、武力",
+"ipa": "/fɔːrs/",
+"example": "A strong force is needed to move such a heavy rock.",
+"form": "force",
+"example_ja": "そんな重い岩を動かすには強い力が必要だ。",
+"level": 2,
+"derived": [
+"forceful 形 力強い"
+],
+"dj": [
+"速さ",
+"重さ",
+"大きさ"
+],
+"de": [
+"fort",
+"farce",
+"source"
+]
+},
+{
+"word": "pressure",
+"pos": "名",
+"meaning": "圧力、重圧",
+"ipa": "/ˈpreʃər/",
+"example": "Air pressure drops as you climb to a higher altitude.",
+"form": "pressure",
+"example_ja": "高い場所へ登るにつれて気圧は下がる。",
+"level": 2,
+"derived": [
+"pressurize 動 与圧する"
+],
+"dj": [
+"気温",
+"湿度",
+"風速"
+],
+"de": [
+"pleasure",
+"pressing",
+"treasure"
+]
+},
+{
+"word": "vacuum",
+"pos": "名",
+"meaning": "真空、空白",
+"ipa": "/ˈvækjuːm/",
+"example": "Sound cannot travel through a vacuum because there is no air.",
+"form": "vacuum",
+"example_ja": "空気がないので、音は真空中を伝わらない。",
+"level": 3,
+"derived": [],
+"dj": [
+"液体",
+"高温",
+"暗闇"
+],
+"de": [
+"vaccine",
+"volume",
+"vacancy"
+]
+},
+{
+"word": "magnet",
+"pos": "名",
+"meaning": "磁石、人を引きつけるもの",
+"ipa": "/ˈmæɡnɪt/",
+"example": "A small magnet held the note firmly to the metal door.",
+"form": "magnet",
+"example_ja": "小さな磁石がメモを金属のドアにしっかり留めていた。",
+"level": 2,
+"derived": [
+"magnetic 形 磁気の"
+],
+"dj": [
+"電池",
+"電線",
+"金属板"
+],
+"de": [
+"magnify",
+"magnate",
+"magnitude"
+]
+},
+{
+"word": "magnetic",
+"pos": "形",
+"meaning": "磁気の、人を引きつける",
+"ipa": "/mæɡˈnetɪk/",
+"example": "A compass needle points north because of the Earth's magnetic field.",
+"form": "magnetic",
+"example_ja": "コンパスの針は地球の磁場のために北を指す。",
+"level": 3,
+"derived": [
+"magnet 名 磁石"
+],
+"dj": [
+"電気の",
+"熱の",
+"光の"
+],
+"de": [
+"magnetism",
+"magnificent",
+"automatic"
+]
+},
+{
+"word": "electron",
+"pos": "名",
+"meaning": "電子",
+"ipa": "/ɪˈlektrɑːn/",
+"example": "An electron carries a negative electric charge.",
+"form": "electron",
+"example_ja": "電子は負の電荷を帯びている。",
+"level": 3,
+"derived": [
+"electronic 形 電子の"
+],
+"dj": [
+"陽子",
+"原子核",
+"分子"
+],
+"de": [
+"election",
+"electric",
+"neutron"
+]
+},
+{
+"word": "proton",
+"pos": "名",
+"meaning": "陽子",
+"ipa": "/ˈproʊtɑːn/",
+"example": "Every hydrogen atom contains one proton in its nucleus.",
+"form": "proton",
+"example_ja": "どの水素原子も、原子核に陽子を1個含んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"電子",
+"中性子",
+"光子"
+],
+"de": [
+"photon",
+"protein",
+"protest"
+]
+},
+{
+"word": "neutron",
+"pos": "名",
+"meaning": "中性子",
+"ipa": "/ˈnuːtrɑːn/",
+"example": "A neutron has no electric charge, unlike a proton.",
+"form": "neutron",
+"example_ja": "中性子は陽子と違って電荷を持たない。",
+"level": 3,
+"derived": [],
+"dj": [
+"電子",
+"陽イオン",
+"分子"
+],
+"de": [
+"neutral",
+"electron",
+"neuron"
+]
+},
+{
+"word": "nucleus",
+"pos": "名",
+"meaning": "原子核、核心",
+"ipa": "/ˈnuːkliəs/",
+"example": "The nucleus of an atom is made up of protons and neutrons.",
+"form": "nucleus",
+"example_ja": "原子の原子核は陽子と中性子でできている。",
+"level": 3,
+"derived": [
+"nuclear 形 核の"
+],
+"dj": [
+"細胞膜",
+"電子殻",
+"外殻"
+],
+"de": [
+"nuclear",
+"nucleotide",
+"necklace"
+]
+},
+{
+"word": "isotope",
+"pos": "名",
+"meaning": "同位体、アイソトープ",
+"ipa": "/ˈaɪsətoʊp/",
+"example": "Carbon has several isotopes, one of which is used to date ancient objects.",
+"form": "isotopes",
+"example_ja": "炭素にはいくつかの同位体があり、その一つは古代の物の年代測定に使われる。",
+"level": 3,
+"derived": [],
+"dj": [
+"化合物",
+"合金",
+"触媒"
+],
+"de": [
+"isolate",
+"isotherm",
+"episode"
+]
+},
+{
+"word": "fusion",
+"pos": "名",
+"meaning": "融合、核融合",
+"ipa": "/ˈfjuːʒən/",
+"example": "The sun produces its energy through the fusion of hydrogen atoms.",
+"form": "fusion",
+"example_ja": "太陽は水素原子の核融合によってエネルギーを生み出している。",
+"level": 3,
+"derived": [
+"fuse 動 融合する"
+],
+"dj": [
+"分裂",
+"蒸発",
+"爆発"
+],
+"de": [
+"fission",
+"confusion",
+"fashion"
+]
+},
+{
+"word": "fission",
+"pos": "名",
+"meaning": "分裂、核分裂",
+"ipa": "/ˈfɪʃən/",
+"example": "Nuclear power plants produce heat through the fission of uranium.",
+"form": "fission",
+"example_ja": "原子力発電所はウランの核分裂によって熱をつくり出す。",
+"level": 3,
+"derived": [],
+"dj": [
+"融合",
+"結合",
+"凝縮"
+],
+"de": [
+"fusion",
+"fishing",
+"mission"
+]
+},
+{
+"word": "wave",
+"pos": "名",
+"meaning": "波、波動",
+"ipa": "/weɪv/",
+"example": "Light travels as a wave, but it also behaves like a particle.",
+"form": "wave",
+"example_ja": "光は波として進むが、粒子のようにも振る舞う。",
+"level": 2,
+"derived": [],
+"dj": [
+"粒",
+"線",
+"点"
+],
+"de": [
+"wage",
+"weave",
+"waive"
+]
+},
+{
+"word": "frequency",
+"pos": "名",
+"meaning": "頻度、振動数",
+"ipa": "/ˈfriːkwənsi/",
+"example": "High-pitched sounds have a higher frequency than low-pitched ones.",
+"form": "frequency",
+"example_ja": "高い音は低い音より振動数が高い。",
+"level": 3,
+"derived": [
+"frequent 形 頻繁な"
+],
+"dj": [
+"音量",
+"速度",
+"波長"
+],
+"de": [
+"fluency",
+"frequent",
+"sequence"
+]
+},
+{
+"word": "amplitude",
+"pos": "名",
+"meaning": "振幅、広がり",
+"ipa": "/ˈæmplɪtuːd/",
+"example": "The amplitude of the wave shows how strong the signal is.",
+"form": "amplitude",
+"example_ja": "波の振幅は信号の強さを示している。",
+"level": 3,
+"derived": [
+"amplify 動 増幅する"
+],
+"dj": [
+"周期",
+"位相",
+"周波数"
+],
+"de": [
+"attitude",
+"altitude",
+"aptitude"
+]
+},
+{
+"word": "vibrate",
+"pos": "動",
+"meaning": "振動する、〜を振動させる",
+"ipa": "/ˈvaɪbreɪt/",
+"example": "The glass began to vibrate when the loud music started.",
+"form": "vibrate",
+"example_ja": "大音量の音楽が始まると、ガラスが振動し始めた。",
+"level": 3,
+"derived": [
+"vibration 名 振動"
+],
+"dj": [
+"割れる",
+"溶ける",
+"静止する"
+],
+"de": [
+"vibrant",
+"violate",
+"migrate"
+]
+},
+{
+"word": "oscillate",
+"pos": "動",
+"meaning": "揺れ動く、振動する",
+"ipa": "/ˈɑːsɪleɪt/",
+"example": "The pendulum continued to oscillate slowly from side to side.",
+"form": "oscillate",
+"example_ja": "振り子はゆっくりと左右に揺れ続けた。",
+"level": 3,
+"derived": [
+"oscillation 名 振動"
+],
+"dj": [
+"落下する",
+"一回転する",
+"燃焼する"
+],
+"de": [
+"osculate",
+"escalate",
+"accelerate"
+]
+},
+{
+"word": "refraction",
+"pos": "名",
+"meaning": "屈折",
+"ipa": "/rɪˈfrækʃən/",
+"example": "Refraction makes a straw look bent when it is placed in water.",
+"form": "Refraction",
+"example_ja": "屈折のせいで、水に入れたストローは曲がって見える。",
+"level": 3,
+"derived": [
+"refract 動 屈折させる"
+],
+"dj": [
+"反射",
+"吸収",
+"散乱"
+],
+"de": [
+"reflection",
+"fraction",
+"reaction"
+]
+},
+{
+"word": "lens",
+"pos": "名",
+"meaning": "レンズ",
+"ipa": "/lenz/",
+"example": "The camera has a powerful lens that can capture distant birds.",
+"form": "lens",
+"example_ja": "そのカメラには遠くの鳥も撮影できる強力なレンズがついている。",
+"level": 2,
+"derived": [],
+"dj": [
+"鏡",
+"画面",
+"三脚"
+],
+"de": [
+"lend",
+"less",
+"lease"
+]
+},
+{
+"word": "optical",
+"pos": "形",
+"meaning": "光学の、視覚の",
+"ipa": "/ˈɑːptɪkəl/",
+"example": "An optical illusion can make two equal lines appear different in length.",
+"form": "optical",
+"example_ja": "目の錯覚により、同じ長さの2本の線が違う長さに見えることがある。",
+"level": 3,
+"derived": [
+"optics 名 光学"
+],
+"dj": [
+"聴覚の",
+"電気の",
+"熱の"
+],
+"de": [
+"optimal",
+"optional",
+"topical"
+]
+},
+{
+"word": "beam",
+"pos": "名",
+"meaning": "光線、梁",
+"ipa": "/biːm/",
+"example": "A narrow beam of light passed through a small hole in the wall.",
+"form": "beam",
+"example_ja": "細い光線が壁の小さな穴を通り抜けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"影",
+"炎",
+"煙"
+],
+"de": [
+"bean",
+"team",
+"bream"
+]
+},
+{
+"word": "laser",
+"pos": "名",
+"meaning": "レーザー",
+"ipa": "/ˈleɪzər/",
+"example": "Doctors use a laser to perform delicate eye surgery.",
+"form": "laser",
+"example_ja": "医師は繊細な眼の手術にレーザーを使う。",
+"level": 2,
+"derived": [],
+"dj": [
+"電池",
+"放射線",
+"磁石"
+],
+"de": [
+"lazier",
+"razor",
+"loser"
+]
+},
+{
+"word": "conductor",
+"pos": "名",
+"meaning": "導体、指揮者",
+"ipa": "/kənˈdʌktər/",
+"example": "Copper is a good conductor of both heat and electricity.",
+"form": "conductor",
+"example_ja": "銅は熱も電気もよく伝える良い導体だ。",
+"level": 3,
+"derived": [
+"conduct 動 伝導する、行う"
+],
+"dj": [
+"絶縁体",
+"抵抗",
+"発電機"
+],
+"de": [
+"conductive",
+"contractor",
+"constructor"
+]
+},
+{
+"word": "insulate",
+"pos": "動",
+"meaning": "〜を絶縁する、〜を断熱する",
+"ipa": "/ˈɪnsəleɪt/",
+"example": "Thick walls insulate the house and keep the heat inside.",
+"form": "insulate",
+"example_ja": "厚い壁が家を断熱し、熱を中に閉じ込める。",
+"level": 3,
+"derived": [
+"insulation 名 断熱、絶縁"
+],
+"dj": [
+"〜を接続する",
+"〜を加熱する",
+"〜を侵食する"
+],
+"de": [
+"insult",
+"isolate",
+"insulin"
+]
+},
+{
+"word": "voltage",
+"pos": "名",
+"meaning": "電圧",
+"ipa": "/ˈvoʊltɪdʒ/",
+"example": "High voltage can be dangerous, so workers must be careful.",
+"form": "voltage",
+"example_ja": "高電圧は危険なので、作業員は注意しなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"電流",
+"電気抵抗",
+"電力会社"
+],
+"de": [
+"village",
+"vantage",
+"volume"
+]
+},
+{
+"word": "circuit",
+"pos": "名",
+"meaning": "回路、一周",
+"ipa": "/ˈsɜːrkɪt/",
+"example": "The light will not turn on if the circuit is broken.",
+"form": "circuit",
+"example_ja": "回路が切れていると、明かりはつかない。",
+"level": 3,
+"derived": [],
+"dj": [
+"電線",
+"スイッチ",
+"発電所"
+],
+"de": [
+"circus",
+"circle",
+"biscuit"
+]
+},
+{
+"word": "resistance",
+"pos": "名",
+"meaning": "抵抗、反対",
+"ipa": "/rɪˈzɪstəns/",
+"example": "Metal wires with low resistance allow electricity to flow easily.",
+"form": "resistance",
+"example_ja": "抵抗の低い金属線は電気を流しやすい。",
+"level": 2,
+"derived": [
+"resist 動 抵抗する"
+],
+"dj": [
+"伝導",
+"加速",
+"供給"
+],
+"de": [
+"existence",
+"persistence",
+"assistance"
+]
+},
+{
+"word": "battery",
+"pos": "名",
+"meaning": "電池、バッテリー",
+"ipa": "/ˈbætəri/",
+"example": "My phone battery runs out quickly when I watch videos.",
+"form": "battery",
+"example_ja": "動画を見ると、私のスマホの電池はすぐになくなる。",
+"level": 1,
+"derived": [],
+"dj": [
+"充電器",
+"電球",
+"電線"
+],
+"de": [
+"bakery",
+"butterfly",
+"battle"
+]
+},
+{
+"word": "static",
+"pos": "形",
+"meaning": "静止した、静電気の",
+"ipa": "/ˈstætɪk/",
+"example": "Static electricity made her hair stand up when she took off her hat.",
+"form": "Static",
+"example_ja": "帽子を脱ぐと、静電気で彼女の髪の毛が逆立った。",
+"level": 3,
+"derived": [],
+"dj": [
+"動的な",
+"磁気の",
+"熱の"
+],
+"de": [
+"statistic",
+"ecstatic",
+"stable"
+]
+},
+{
+"word": "kinetic",
+"pos": "形",
+"meaning": "運動の",
+"ipa": "/kɪˈnetɪk/",
+"example": "A moving ball has kinetic energy because of its motion.",
+"form": "kinetic",
+"example_ja": "動いているボールはその運動のために運動エネルギーを持つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"位置の",
+"熱の",
+"化学の"
+],
+"de": [
+"genetic",
+"kinematic",
+"cynic"
+]
+},
+{
+"word": "thermal",
+"pos": "形",
+"meaning": "熱の、温かい",
+"ipa": "/ˈθɜːrməl/",
+"example": "Thermal energy from underground can be used to heat buildings.",
+"form": "Thermal",
+"example_ja": "地下の熱エネルギーは建物の暖房に使える。",
+"level": 3,
+"derived": [],
+"dj": [
+"電気の",
+"光の",
+"冷たい"
+],
+"de": [
+"normal",
+"thermos",
+"therapy"
+]
+},
+{
+"word": "combustion",
+"pos": "名",
+"meaning": "燃焼",
+"ipa": "/kəmˈbʌstʃən/",
+"example": "The combustion of gasoline in an engine produces carbon dioxide.",
+"form": "combustion",
+"example_ja": "エンジン内でガソリンが燃焼すると二酸化炭素が発生する。",
+"level": 3,
+"derived": [
+"combustible 形 燃えやすい"
+],
+"dj": [
+"凝固",
+"腐食",
+"蒸発"
+],
+"de": [
+"combination",
+"consumption",
+"construction"
+]
+},
+{
+"word": "ignite",
+"pos": "動",
+"meaning": "〜に火をつける、燃え出す",
+"ipa": "/ɪɡˈnaɪt/",
+"example": "A single spark was enough to ignite the dry grass.",
+"form": "ignite",
+"example_ja": "たった一つの火花で乾いた草に火がつくのに十分だった。",
+"level": 3,
+"derived": [
+"ignition 名 点火"
+],
+"dj": [
+"〜を消す",
+"〜を冷やす",
+"〜を湿らせる"
+],
+"de": [
+"unite",
+"ignore",
+"invite"
+]
+},
+{
+"word": "explode",
+"pos": "動",
+"meaning": "爆発する、急増する",
+"ipa": "/ɪkˈsploʊd/",
+"example": "The gas tank could explode if it gets too hot.",
+"form": "explode",
+"example_ja": "ガスタンクは熱くなりすぎると爆発するかもしれない。",
+"level": 2,
+"derived": [],
+"dj": [
+"しぼむ",
+"凍る",
+"沈む"
+],
+"de": [
+"explore",
+"exploit",
+"implode"
+]
+},
+{
+"word": "explosion",
+"pos": "名",
+"meaning": "爆発、急増",
+"ipa": "/ɪkˈsploʊʒən/",
+"example": "A loud explosion shook the building and broke the windows.",
+"form": "explosion",
+"example_ja": "大きな爆発が建物を揺らし、窓ガラスを割った。",
+"level": 2,
+"derived": [
+"explosive 形 爆発性の"
+],
+"dj": [
+"収縮",
+"落下",
+"衝突"
+],
+"de": [
+"exploration",
+"expression",
+"extension"
+]
+},
+{
+"word": "evaporate",
+"pos": "動",
+"meaning": "蒸発する、消える",
+"ipa": "/ɪˈvæpəreɪt/",
+"example": "Water began to evaporate from the pan as it heated up.",
+"form": "evaporate",
+"example_ja": "熱せられるにつれて、鍋から水が蒸発し始めた。",
+"level": 3,
+"derived": [
+"evaporation 名 蒸発"
+],
+"dj": [
+"凍る",
+"沈殿する",
+"こぼれる"
+],
+"de": [
+"evacuate",
+"evaluate",
+"operate"
+]
+},
+{
+"word": "condense",
+"pos": "動",
+"meaning": "凝縮する、要約する",
+"ipa": "/kənˈdens/",
+"example": "Water vapor will condense into drops when it touches a cold window.",
+"form": "condense",
+"example_ja": "水蒸気は冷たい窓に触れると水滴に凝縮する。",
+"level": 3,
+"derived": [
+"condensation 名 凝縮"
+],
+"dj": [
+"拡散する",
+"蒸発する",
+"燃焼する"
+],
+"de": [
+"condemn",
+"consent",
+"dense"
+]
+},
+{
+"word": "melt",
+"pos": "動",
+"meaning": "溶ける、〜を溶かす",
+"ipa": "/melt/",
+"example": "The snow began to melt as the spring sun grew warmer.",
+"form": "melt",
+"example_ja": "春の日差しが暖かくなるにつれて、雪が溶け始めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"固まる",
+"燃える",
+"沈む"
+],
+"de": [
+"meet",
+"malt",
+"mild"
+]
+},
+{
+"word": "freeze",
+"pos": "動",
+"meaning": "凍る、〜を凍らせる",
+"ipa": "/friːz/",
+"example": "The lake will freeze solid if the cold weather continues.",
+"form": "freeze",
+"example_ja": "寒い天気が続けば、湖はかちかちに凍るだろう。",
+"level": 1,
+"derived": [],
+"dj": [
+"沸騰する",
+"蒸発する",
+"溶ける"
+],
+"de": [
+"frees",
+"breeze",
+"frown"
+]
+},
+{
+"word": "boil",
+"pos": "動",
+"meaning": "沸騰する、〜を沸かす",
+"ipa": "/bɔɪl/",
+"example": "Water will boil at a lower temperature on a high mountain.",
+"form": "boil",
+"example_ja": "高い山の上では、水はより低い温度で沸騰する。",
+"level": 1,
+"derived": [],
+"dj": [
+"凍る",
+"蒸発する",
+"冷める"
+],
+"de": [
+"boll",
+"spoil",
+"coil"
+]
+},
+{
+"word": "dissolve",
+"pos": "動",
+"meaning": "溶ける、〜を溶かす",
+"ipa": "/dɪˈzɑːlv/",
+"example": "Sugar will dissolve quickly if you stir it in hot water.",
+"form": "dissolve",
+"example_ja": "砂糖は熱い水でかき混ぜるとすぐに溶ける。",
+"level": 3,
+"derived": [
+"dissolution 名 溶解、解散"
+],
+"dj": [
+"結晶化する",
+"浮かぶ",
+"燃える"
+],
+"de": [
+"resolve",
+"absolve",
+"involve"
+]
+},
+{
+"word": "solvent",
+"pos": "名",
+"meaning": "溶媒、溶剤",
+"ipa": "/ˈsɑːlvənt/",
+"example": "Water is often called the universal solvent because it dissolves many substances.",
+"form": "solvent",
+"example_ja": "水は多くの物質を溶かすので、しばしば万能の溶媒と呼ばれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"溶質",
+"触媒",
+"燃料"
+],
+"de": [
+"solvency",
+"solid",
+"sovereign"
+]
+},
+{
+"word": "solid",
+"pos": "名",
+"meaning": "固体",
+"ipa": "/ˈsɑːləd/",
+"example": "Ice is a solid, but it turns into a liquid when it melts.",
+"form": "solid",
+"example_ja": "氷は固体だが、溶けると液体になる。",
+"level": 2,
+"derived": [
+"solidify 動 固まる"
+],
+"dj": [
+"気体",
+"液体",
+"粉末"
+],
+"de": [
+"solder",
+"salad",
+"solemn"
+]
+},
+{
+"word": "liquid",
+"pos": "名",
+"meaning": "液体",
+"ipa": "/ˈlɪkwɪd/",
+"example": "Oil is a thick liquid that does not mix with water.",
+"form": "liquid",
+"example_ja": "油は水と混ざらない粘り気のある液体だ。",
+"level": 2,
+"derived": [
+"liquidity 名 流動性"
+],
+"dj": [
+"固体",
+"気体",
+"粉末"
+],
+"de": [
+"liquor",
+"likely",
+"lucid"
+]
+},
+{
+"word": "gas",
+"pos": "名",
+"meaning": "気体、ガス",
+"ipa": "/ɡæs/",
+"example": "Oxygen is a colorless gas that we need to breathe.",
+"form": "gas",
+"example_ja": "酸素は私たちが呼吸に必要とする無色の気体だ。",
+"level": 1,
+"derived": [
+"gaseous 形 気体の"
+],
+"dj": [
+"液体",
+"固体",
+"煙"
+],
+"de": [
+"gap",
+"gasp",
+"gaze"
+]
+},
+{
+"word": "vapor",
+"pos": "名",
+"meaning": "蒸気、湯気",
+"ipa": "/ˈveɪpər/",
+"example": "Warm vapor rose from the surface of the hot spring.",
+"form": "vapor",
+"example_ja": "温かい湯気が温泉の表面から立ちのぼっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"灰",
+"粉塵",
+"霜"
+],
+"de": [
+"vapid",
+"favor",
+"paper"
+]
+},
+{
+"word": "acid",
+"pos": "名",
+"meaning": "酸",
+"ipa": "/ˈæsəd/",
+"example": "Lemon juice contains acid, which gives it a sour taste.",
+"form": "acid",
+"example_ja": "レモン汁には酸が含まれていて、すっぱい味がする。",
+"level": 2,
+"derived": [
+"acidic 形 酸性の"
+],
+"dj": [
+"塩",
+"アルカリ",
+"油脂"
+],
+"de": [
+"acre",
+"acidity",
+"aside"
+]
+},
+{
+"word": "alkaline",
+"pos": "形",
+"meaning": "アルカリ性の",
+"ipa": "/ˈælkəlaɪn/",
+"example": "Soap is slightly alkaline, so it feels slippery on the skin.",
+"form": "alkaline",
+"example_ja": "石けんは弱いアルカリ性なので、肌につるつると感じる。",
+"level": 3,
+"derived": [],
+"dj": [
+"酸性の",
+"中性の",
+"有毒の"
+],
+"de": [
+"acidic",
+"alkali",
+"saline"
+]
+},
+{
+"word": "compound",
+"pos": "名",
+"meaning": "化合物、混合物",
+"ipa": "/ˈkɑːmpaʊnd/",
+"example": "Water is a compound made of hydrogen and oxygen.",
+"form": "compound",
+"example_ja": "水は水素と酸素からできている化合物だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"元素",
+"混合気",
+"溶液"
+],
+"de": [
+"compose",
+"component",
+"compact"
+]
+},
+{
+"word": "mineral",
+"pos": "名",
+"meaning": "鉱物、ミネラル",
+"ipa": "/ˈmɪnərəl/",
+"example": "The rocks in this region are rich in valuable minerals.",
+"form": "minerals",
+"example_ja": "この地域の岩石は貴重な鉱物を豊富に含んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"化石",
+"金属",
+"燃料"
+],
+"de": [
+"miner",
+"miniature",
+"mineralogy"
+]
+},
+{
+"word": "metal",
+"pos": "名",
+"meaning": "金属",
+"ipa": "/ˈmetl/",
+"example": "Most metals expand when they are heated.",
+"form": "metals",
+"example_ja": "ほとんどの金属は熱せられると膨張する。",
+"level": 1,
+"derived": [
+"metallic 形 金属の"
+],
+"dj": [
+"木材",
+"鉱石",
+"陶器"
+],
+"de": [
+"medal",
+"mental",
+"meddle"
+]
+},
+{
+"word": "alloy",
+"pos": "名",
+"meaning": "合金",
+"ipa": "/ˈælɔɪ/",
+"example": "Steel is an alloy of iron and a small amount of carbon.",
+"form": "alloy",
+"example_ja": "鋼は鉄とわずかな炭素の合金だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"鉱石",
+"化合物",
+"溶液"
+],
+"de": [
+"ally",
+"allow",
+"alley"
+]
+},
+{
+"word": "rust",
+"pos": "名",
+"meaning": "錆（さび）",
+"ipa": "/rʌst/",
+"example": "Rust had spread over the old iron gate after years of rain.",
+"form": "Rust",
+"example_ja": "何年も雨にさらされて、古い鉄の門にさびが広がっていた。",
+"level": 2,
+"derived": [
+"rusty 形 さびた"
+],
+"dj": [
+"汚れ",
+"灰",
+"苔"
+],
+"de": [
+"rush",
+"trust",
+"roast"
+]
+},
+{
+"word": "corrode",
+"pos": "動",
+"meaning": "腐食する、〜を腐食させる",
+"ipa": "/kəˈroʊd/",
+"example": "Salt water can corrode metal pipes in a short time.",
+"form": "corrode",
+"example_ja": "塩水は短期間で金属の管を腐食させることがある。",
+"level": 3,
+"derived": [
+"corrosion 名 腐食"
+],
+"dj": [
+"〜を強化する",
+"〜を磨く",
+"〜を溶接する"
+],
+"de": [
+"erode",
+"corrupt",
+"correct"
+]
+},
+{
+"word": "oxidize",
+"pos": "動",
+"meaning": "酸化する、〜を酸化させる",
+"ipa": "/ˈɑːksɪdaɪz/",
+"example": "Iron will oxidize when it is exposed to air and water.",
+"form": "oxidize",
+"example_ja": "鉄は空気と水にさらされると酸化する。",
+"level": 3,
+"derived": [
+"oxidation 名 酸化"
+],
+"dj": [
+"還元する",
+"蒸発する",
+"固まる"
+],
+"de": [
+"organize",
+"oxygenate",
+"optimize"
+]
+},
+{
+"word": "hydrogen",
+"pos": "名",
+"meaning": "水素",
+"ipa": "/ˈhaɪdrədʒən/",
+"example": "Hydrogen is the lightest element and the most common one in the universe.",
+"form": "Hydrogen",
+"example_ja": "水素は最も軽い元素であり、宇宙で最も多く存在する。",
+"level": 3,
+"derived": [],
+"dj": [
+"酸素",
+"窒素",
+"炭素"
+],
+"de": [
+"nitrogen",
+"oxygen",
+"halogen"
+]
+},
+{
+"word": "nitrogen",
+"pos": "名",
+"meaning": "窒素",
+"ipa": "/ˈnaɪtrədʒən/",
+"example": "About seventy-eight percent of the air we breathe is nitrogen.",
+"form": "nitrogen",
+"example_ja": "私たちが吸う空気の約78パーセントは窒素だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"酸素",
+"水素",
+"塩素"
+],
+"de": [
+"hydrogen",
+"nitrate",
+"nutrition"
+]
+},
+{
+"word": "helium",
+"pos": "名",
+"meaning": "ヘリウム",
+"ipa": "/ˈhiːliəm/",
+"example": "Balloons filled with helium float because the gas is lighter than air.",
+"form": "helium",
+"example_ja": "ヘリウムを入れた風船は、その気体が空気より軽いので浮かぶ。",
+"level": 3,
+"derived": [],
+"dj": [
+"水素",
+"ネオン",
+"酸素"
+],
+"de": [
+"helicopter",
+"helmet",
+"hello"
+]
+},
+{
+"word": "mixture",
+"pos": "名",
+"meaning": "混合物、混ざったもの",
+"ipa": "/ˈmɪkstʃər/",
+"example": "Air is a mixture of several gases, not a single pure substance.",
+"form": "mixture",
+"example_ja": "空気は単一の純物質ではなく、いくつかの気体の混合物だ。",
+"level": 2,
+"derived": [
+"mix 動 混ぜる"
+],
+"dj": [
+"化合物",
+"溶媒",
+"結晶"
+],
+"de": [
+"moisture",
+"mixer",
+"texture"
+]
+},
+{
+"word": "reaction",
+"pos": "名",
+"meaning": "反応、反発",
+"ipa": "/riˈækʃən/",
+"example": "A chemical reaction occurs when vinegar is poured onto baking soda.",
+"form": "reaction",
+"example_ja": "酢を重曹にかけると化学反応が起こる。",
+"level": 2,
+"derived": [
+"react 動 反応する"
+],
+"dj": [
+"観察",
+"結論",
+"実験器具"
+],
+"de": [
+"reflection",
+"refraction",
+"action"
+]
+},
+{
+"word": "react",
+"pos": "動",
+"meaning": "反応する、反発する",
+"ipa": "/riˈækt/",
+"example": "Sodium will react violently when it touches water.",
+"form": "react",
+"example_ja": "ナトリウムは水に触れると激しく反応する。",
+"level": 2,
+"derived": [
+"reaction 名 反応"
+],
+"dj": [
+"沈殿する",
+"分離する",
+"蒸発する"
+],
+"de": [
+"reach",
+"retract",
+"refract"
+]
+},
+{
+"word": "absorb",
+"pos": "動",
+"meaning": "〜を吸収する、〜を夢中にさせる",
+"ipa": "/əbˈzɔːrb/",
+"example": "Dark clothes absorb more heat from the sun than light ones.",
+"form": "absorb",
+"example_ja": "暗い色の服は明るい色の服より多くの太陽熱を吸収する。",
+"level": 2,
+"derived": [
+"absorption 名 吸収"
+],
+"dj": [
+"〜を反射する",
+"〜を放出する",
+"〜を遮る"
+],
+"de": [
+"abstain",
+"adsorb",
+"absurd"
+]
+},
+{
+"word": "emit",
+"pos": "動",
+"meaning": "〜を放出する、〜を発する",
+"ipa": "/ɪˈmɪt/",
+"example": "Factories that emit smoke must follow strict environmental rules.",
+"form": "emit",
+"example_ja": "煙を排出する工場は厳しい環境規則に従わなければならない。",
+"level": 3,
+"derived": [
+"emission 名 放出"
+],
+"dj": [
+"〜を吸収する",
+"〜を取り除く",
+"〜を隠す"
+],
+"de": [
+"omit",
+"admit",
+"permit"
+]
+},
+{
+"word": "neutral",
+"pos": "形",
+"meaning": "中性の、中立の",
+"ipa": "/ˈnuːtrəl/",
+"example": "Pure water is neutral, being neither acidic nor alkaline.",
+"form": "neutral",
+"example_ja": "純水は酸性でもアルカリ性でもなく、中性である。",
+"level": 3,
+"derived": [
+"neutralize 動 中和する"
+],
+"dj": [
+"有害な",
+"強力な",
+"透明な"
+],
+"de": [
+"natural",
+"neutron",
+"central"
+]
+},
+{
+"word": "purify",
+"pos": "動",
+"meaning": "〜を浄化する、〜を精製する",
+"ipa": "/ˈpjʊrɪfaɪ/",
+"example": "The plant uses special filters to purify the river water.",
+"form": "purify",
+"example_ja": "その施設は特別なフィルターで川の水を浄化している。",
+"level": 3,
+"derived": [
+"pure 形 純粋な"
+],
+"dj": [
+"〜を汚す",
+"〜を混ぜる",
+"〜を沸騰させる"
+],
+"de": [
+"purge",
+"pursue",
+"purchase"
+]
+},
+{
+"word": "filter",
+"pos": "名",
+"meaning": "フィルター、ろ過器",
+"ipa": "/ˈfɪltər/",
+"example": "A coffee filter holds back the grounds and lets the liquid pass through.",
+"form": "filter",
+"example_ja": "コーヒーフィルターは粉を留め、液体だけを通す。",
+"level": 2,
+"derived": [],
+"dj": [
+"蓋",
+"容器",
+"漏斗の管"
+],
+"de": [
+"fitter",
+"falter",
+"filler"
+]
+},
+{
+"word": "crystal",
+"pos": "名",
+"meaning": "結晶、水晶",
+"ipa": "/ˈkrɪstl/",
+"example": "Salt forms a cube-shaped crystal when its water slowly dries up.",
+"form": "crystal",
+"example_ja": "水がゆっくり乾くと、塩は立方体の結晶をつくる。",
+"level": 3,
+"derived": [
+"crystallize 動 結晶化する"
+],
+"dj": [
+"粉末",
+"合金",
+"溶液"
+],
+"de": [
+"christen",
+"crisis",
+"critical"
+]
+},
+{
+"word": "fuel",
+"pos": "名",
+"meaning": "燃料",
+"ipa": "/ˈfjuːəl/",
+"example": "The rocket burned a huge amount of fuel during takeoff.",
+"form": "fuel",
+"example_ja": "ロケットは離陸時に大量の燃料を燃やした。",
+"level": 2,
+"derived": [],
+"dj": [
+"肥料",
+"火花",
+"排気"
+],
+"de": [
+"fuse",
+"fool",
+"duel"
+]
+},
+{
+"word": "plasma",
+"pos": "名",
+"meaning": "プラズマ、血漿",
+"ipa": "/ˈplæzmə/",
+"example": "Plasma is a hot gas that makes up the sun and other stars.",
+"form": "Plasma",
+"example_ja": "プラズマは太陽やほかの星を形づくる高温の気体だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"赤血球",
+"液晶",
+"溶岩"
+],
+"de": [
+"plaster",
+"plastic",
+"plateau"
+]
+},
+{
+"word": "density",
+"pos": "名",
+"meaning": "密度、濃さ",
+"ipa": "/ˈdensəti/",
+"example": "The density of lead is much higher than that of wood.",
+"form": "density",
+"example_ja": "鉛の密度は木の密度よりはるかに高い。",
+"level": 3,
+"derived": [
+"dense 形 密度の高い"
+],
+"dj": [
+"体積",
+"重量",
+"硬度"
+],
+"de": [
+"destiny",
+"dignity",
+"dentistry"
+]
+},
+{
+"word": "mass",
+"pos": "名",
+"meaning": "質量、大量、塊",
+"ipa": "/mæs/",
+"example": "The mass of an object stays the same wherever it is in the universe.",
+"form": "mass",
+"example_ja": "物体の質量は宇宙のどこにあっても変わらない。",
+"level": 2,
+"derived": [
+"massive 形 巨大な"
+],
+"dj": [
+"体積",
+"速度",
+"温度"
+],
+"de": [
+"mess",
+"mask",
+"mast"
+]
+},
+{
+"word": "volume",
+"pos": "名",
+"meaning": "体積、量、音量",
+"ipa": "/ˈvɑːljuːm/",
+"example": "Water expands in volume when it freezes into ice.",
+"form": "volume",
+"example_ja": "水は凍って氷になると体積が増える。",
+"level": 2,
+"derived": [],
+"dj": [
+"質量",
+"面積",
+"密度"
+],
+"de": [
+"volunteer",
+"valuable",
+"vacuum"
+]
+},
+{
+"word": "gravitational",
+"pos": "形",
+"meaning": "重力の、引力の",
+"ipa": "/ˌɡrævɪˈteɪʃənl/",
+"example": "The moon's gravitational pull causes the tides in the ocean.",
+"form": "gravitational",
+"example_ja": "月の引力が海の潮の満ち引きを引き起こす。",
+"level": 3,
+"derived": [
+"gravity 名 重力"
+],
+"dj": [
+"磁気の",
+"電気の",
+"遠心の"
+],
+"de": [
+"gravity",
+"grateful",
+"generational"
+]
+},
+{
+"word": "cosmic",
+"pos": "形",
+"meaning": "宇宙の",
+"ipa": "/ˈkɑːzmɪk/",
+"example": "Cosmic rays from space constantly strike the Earth's atmosphere.",
+"form": "Cosmic",
+"example_ja": "宇宙からの宇宙線は絶えず地球の大気に降り注いでいる。",
+"level": 3,
+"derived": [
+"cosmos 名 宇宙"
+],
+"dj": [
+"地球の",
+"海洋の",
+"滑稽な"
+],
+"de": [
+"comic",
+"cosmetic",
+"chaotic"
+]
+},
+{
+"word": "terrestrial",
+"pos": "形",
+"meaning": "地球の、陸上の",
+"ipa": "/təˈrestriəl/",
+"example": "Scientists are searching for life beyond terrestrial environments.",
+"form": "terrestrial",
+"example_ja": "科学者たちは地球の環境を越えた生命を探している。",
+"level": 3,
+"derived": [],
+"dj": [
+"天空の",
+"水中の",
+"地下の"
+],
+"de": [
+"territorial",
+"celestial",
+"industrial"
+]
+},
+{
+"word": "astronomy",
+"pos": "名",
+"meaning": "天文学",
+"ipa": "/əˈstrɑːnəmi/",
+"example": "He became interested in astronomy after seeing Saturn through a telescope.",
+"form": "astronomy",
+"example_ja": "彼は望遠鏡で土星を見て以来、天文学に興味を持つようになった。",
+"level": 2,
+"derived": [
+"astronomer 名 天文学者"
+],
+"dj": [
+"占星術",
+"気象学",
+"地質学"
+],
+"de": [
+"astrology",
+"economy",
+"anatomy"
+]
+},
+{
+"word": "physics",
+"pos": "名",
+"meaning": "物理学",
+"ipa": "/ˈfɪzɪks/",
+"example": "She studied physics at university to learn how the universe works.",
+"form": "physics",
+"example_ja": "彼女は宇宙のしくみを学ぶために大学で物理学を学んだ。",
+"level": 2,
+"derived": [
+"physicist 名 物理学者"
+],
+"dj": [
+"化学",
+"生物学",
+"数学"
+],
+"de": [
+"physician",
+"physical",
+"psychics"
+]
+},
+{
+"word": "chemistry",
+"pos": "名",
+"meaning": "化学、相性",
+"ipa": "/ˈkeməstri/",
+"example": "In chemistry class, we mixed two liquids and watched the color change.",
+"form": "chemistry",
+"example_ja": "化学の授業で、私たちは2種類の液体を混ぜて色が変わるのを観察した。",
+"level": 2,
+"derived": [
+"chemist 名 化学者"
+],
+"dj": [
+"物理学",
+"地学",
+"薬学"
+],
+"de": [
+"chemical",
+"history",
+"geometry"
+]
+},
+{
+"word": "quantum",
+"pos": "名",
+"meaning": "量子、量",
+"ipa": "/ˈkwɑːntəm/",
+"example": "Quantum theory describes the strange behavior of very small particles.",
+"form": "Quantum",
+"example_ja": "量子論は非常に小さな粒子の奇妙な振る舞いを説明する。",
+"level": 3,
+"derived": [],
+"dj": [
+"光子",
+"電磁波",
+"原子"
+],
+"de": [
+"quantity",
+"quarter",
+"quantify"
+]
+},
+{
+"word": "relativity",
+"pos": "名",
+"meaning": "相対性、相対性理論",
+"ipa": "/ˌrelətɪvəti/",
+"example": "Einstein's theory of relativity changed how people think about time and space.",
+"form": "relativity",
+"example_ja": "アインシュタインの相対性理論は、人々の時間と空間についての考え方を変えた。",
+"level": 3,
+"derived": [
+"relative 形 相対的な"
+],
+"dj": [
+"絶対性",
+"連続性",
+"関連性の欠如"
+],
+"de": [
+"relation",
+"reality",
+"relativism"
+]
+},
+{
+"word": "observatory",
+"pos": "名",
+"meaning": "天文台、観測所",
+"ipa": "/əbˈzɜːrvətɔːri/",
+"example": "Visitors can look at the stars through a large telescope at the observatory.",
+"form": "observatory",
+"example_ja": "来訪者は天文台の大きな望遠鏡で星を見ることができる。",
+"level": 3,
+"derived": [
+"observe 動 観察する"
+],
+"dj": [
+"研究室",
+"博物館",
+"発電所"
+],
+"de": [
+"observation",
+"laboratory",
+"conservatory"
+]
+},
+{
+"word": "luminous",
+"pos": "形",
+"meaning": "光を放つ、明るい",
+"ipa": "/ˈluːmənəs/",
+"example": "The luminous dial on the watch can be read in the dark.",
+"form": "luminous",
+"example_ja": "その腕時計の夜光の文字盤は暗闇でも読める。",
+"level": 3,
+"derived": [
+"luminosity 名 明るさ"
+],
+"dj": [
+"薄暗い",
+"透明な",
+"不透明な"
+],
+"de": [
+"numerous",
+"luxurious",
+"ruminous"
+]
+},
+{
+"word": "transparent",
+"pos": "形",
+"meaning": "透明な、透明性のある",
+"ipa": "/trænsˈpærənt/",
+"example": "The glass is so transparent that birds sometimes fly into it.",
+"form": "transparent",
+"example_ja": "そのガラスはとても透明なので、鳥がぶつかることがある。",
+"level": 2,
+"derived": [
+"transparency 名 透明性"
+],
+"dj": [
+"不透明な",
+"半透明の",
+"有色の"
+],
+"de": [
+"transient",
+"apparent",
+"translucent"
+]
+},
+{
+"word": "opaque",
+"pos": "形",
+"meaning": "不透明な、不明瞭な",
+"ipa": "/oʊˈpeɪk/",
+"example": "The opaque window blocked the light and kept the room dark.",
+"form": "opaque",
+"example_ja": "不透明な窓は光をさえぎり、部屋を暗いままにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"透明な",
+"まぶしい",
+"ひび割れた"
+],
+"de": [
+"oblique",
+"operate",
+"opaline"
+]
+},
+{
+"word": "fluid",
+"pos": "名",
+"meaning": "流体、液体",
+"ipa": "/ˈfluːɪd/",
+"example": "Both liquids and gases are called fluids because they can flow.",
+"form": "fluids",
+"example_ja": "液体も気体も流れることができるので流体と呼ばれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"固体",
+"粉末",
+"金属"
+],
+"de": [
+"fluent",
+"flood",
+"fruit"
+]
+},
+{
+"word": "elastic",
+"pos": "形",
+"meaning": "弾力のある、柔軟な",
+"ipa": "/ɪˈlæstɪk/",
+"example": "Rubber is elastic, so it returns to its shape after being stretched.",
+"form": "elastic",
+"example_ja": "ゴムは弾力があるので、引き伸ばされても元の形に戻る。",
+"level": 3,
+"derived": [
+"elasticity 名 弾力"
+],
+"dj": [
+"硬い",
+"もろい",
+"重い"
+],
+"de": [
+"plastic",
+"electric",
+"enthusiastic"
+]
+},
+{
+"word": "radioactive",
+"pos": "形",
+"meaning": "放射性の、放射能のある",
+"ipa": "/ˌreɪdioʊˈæktɪv/",
+"example": "Radioactive waste must be stored safely for thousands of years.",
+"form": "Radioactive",
+"example_ja": "放射性廃棄物は何千年も安全に保管されなければならない。",
+"level": 3,
+"derived": [
+"radioactivity 名 放射能"
+],
+"dj": [
+"無害の",
+"可燃性の",
+"磁気を帯びた"
+],
+"de": [
+"radiation",
+"reactive",
+"radical"
+]
+}
+]

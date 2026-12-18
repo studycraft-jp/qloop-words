@@ -1,0 +1,2367 @@
+[
+{
+"word": "pedestrian",
+"pos": "名",
+"meaning": "歩行者",
+"ipa": "/pəˈdestriən/",
+"example": "A pedestrian must wait for the green light before crossing the street.",
+"form": "pedestrian",
+"example_ja": "歩行者は青信号になるまで待ってから道を渡らなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"配達員",
+"観光客",
+"運転手"
+],
+"de": [
+"passenger",
+"pediatrician",
+"peasant"
+]
+},
+{
+"word": "commute",
+"pos": "動",
+"meaning": "通勤［通学］する",
+"ipa": "/kəˈmjuːt/",
+"example": "My father commutes to Osaka by train every weekday morning.",
+"form": "commutes",
+"example_ja": "父は平日の朝、電車で大阪へ通勤している。",
+"level": 2,
+"derived": [
+"commuter 名 通勤者"
+],
+"dj": [
+"引っ越す",
+"旅行する",
+"移住する"
+],
+"de": [
+"compute",
+"commit",
+"combine"
+]
+},
+{
+"word": "commuter",
+"pos": "名",
+"meaning": "通勤者、通学者",
+"ipa": "/kəˈmjuːtər/",
+"example": "Thousands of commuters were stuck at the station because of the snow.",
+"form": "commuters",
+"example_ja": "雪のため、何千人もの通勤客が駅で足止めされた。",
+"level": 2,
+"derived": [
+"commute 動 通勤する"
+],
+"dj": [
+"旅行者",
+"配達員",
+"運転免許保持者"
+],
+"de": [
+"computer",
+"commodity",
+"communist"
+]
+},
+{
+"word": "congestion",
+"pos": "名",
+"meaning": "混雑、渋滞",
+"ipa": "/kənˈdʒestʃən/",
+"example": "Traffic congestion in the city center gets worse during the holidays.",
+"form": "congestion",
+"example_ja": "市の中心部の交通渋滞は連休中にひどくなる。",
+"level": 3,
+"derived": [
+"congested 形 混雑した"
+],
+"dj": [
+"事故",
+"工事",
+"通行止め"
+],
+"de": [
+"suggestion",
+"connection",
+"contention"
+]
+},
+{
+"word": "intersection",
+"pos": "名",
+"meaning": "交差点、交差",
+"ipa": "/ˌɪntərˈsekʃən/",
+"example": "Turn left at the next intersection and you will see the library.",
+"form": "intersection",
+"example_ja": "次の交差点を左に曲がれば図書館が見えます。",
+"level": 2,
+"derived": [],
+"dj": [
+"踏切",
+"横断歩道",
+"行き止まり"
+],
+"de": [
+"introduction",
+"interruption",
+"intention"
+]
+},
+{
+"word": "highway",
+"pos": "名",
+"meaning": "幹線道路、高速道路",
+"ipa": "/ˈhaɪweɪ/",
+"example": "The new highway cut the travel time between the two cities in half.",
+"form": "highway",
+"example_ja": "新しい幹線道路のおかげで二つの都市間の所要時間は半分になった。",
+"level": 2,
+"derived": [],
+"dj": [
+"歩道",
+"路地",
+"鉄道"
+],
+"de": [
+"hallway",
+"freeway",
+"headway"
+]
+},
+{
+"word": "subway",
+"pos": "名",
+"meaning": "地下鉄",
+"ipa": "/ˈsʌbweɪ/",
+"example": "It is faster to take the subway than to drive downtown.",
+"form": "subway",
+"example_ja": "繁華街へは車で行くより地下鉄のほうが速い。",
+"level": 1,
+"derived": [],
+"dj": [
+"路面電車",
+"高架橋",
+"地下道"
+],
+"de": [
+"subtle",
+"suburb",
+"highway"
+]
+},
+{
+"word": "platform",
+"pos": "名",
+"meaning": "プラットホーム、壇、基盤",
+"ipa": "/ˈplætfɔːrm/",
+"example": "Please stand behind the yellow line on the platform.",
+"form": "platform",
+"example_ja": "ホームでは黄色い線の内側にお下がりください。",
+"level": 2,
+"derived": [],
+"dj": [
+"改札口",
+"線路",
+"切符売り場"
+],
+"de": [
+"pattern",
+"planet",
+"plateau"
+]
+},
+{
+"word": "tunnel",
+"pos": "名",
+"meaning": "トンネル、地下道",
+"ipa": "/ˈtʌnl/",
+"example": "The train passed through a long tunnel under the mountain.",
+"form": "tunnel",
+"example_ja": "列車は山の下の長いトンネルを通り抜けた。",
+"level": 1,
+"derived": [],
+"dj": [
+"橋",
+"堤防",
+"坂道"
+],
+"de": [
+"tunic",
+"funnel",
+"tuna"
+]
+},
+{
+"word": "skyscraper",
+"pos": "名",
+"meaning": "超高層ビル、摩天楼",
+"ipa": "/ˈskaɪskreɪpər/",
+"example": "From the top of the skyscraper, we could see the whole bay.",
+"form": "skyscraper",
+"example_ja": "超高層ビルの最上階から湾全体が見渡せた。",
+"level": 2,
+"derived": [],
+"dj": [
+"展望台",
+"高層住宅",
+"電波塔"
+],
+"de": [
+"scrapbook",
+"skyline",
+"scraper"
+]
+},
+{
+"word": "architect",
+"pos": "名",
+"meaning": "建築家、設計者",
+"ipa": "/ˈɑːrkɪtekt/",
+"example": "The architect designed the museum to let in as much sunlight as possible.",
+"form": "architect",
+"example_ja": "建築家はできるだけ多くの日光が入るようその美術館を設計した。",
+"level": 2,
+"derived": [
+"architecture 名 建築"
+],
+"dj": [
+"大工",
+"彫刻家",
+"測量士"
+],
+"de": [
+"archive",
+"archaeologist",
+"artist"
+]
+},
+{
+"word": "architecture",
+"pos": "名",
+"meaning": "建築、建築様式",
+"ipa": "/ˈɑːrkɪtektʃər/",
+"example": "She is studying the architecture of ancient Greek temples.",
+"form": "architecture",
+"example_ja": "彼女は古代ギリシャの神殿の建築を研究している。",
+"level": 2,
+"derived": [
+"architect 名 建築家"
+],
+"dj": [
+"彫刻",
+"土木",
+"装飾"
+],
+"de": [
+"agriculture",
+"adventure",
+"archive"
+]
+},
+{
+"word": "apartment",
+"pos": "名",
+"meaning": "アパート、集合住宅の1戸",
+"ipa": "/əˈpɑːrtmənt/",
+"example": "They rented a small apartment near the university.",
+"form": "apartment",
+"example_ja": "彼らは大学の近くに小さなアパートを借りた。",
+"level": 1,
+"derived": [],
+"dj": [
+"一戸建て",
+"寮",
+"別荘"
+],
+"de": [
+"department",
+"appointment",
+"apparatus"
+]
+},
+{
+"word": "residence",
+"pos": "名",
+"meaning": "住居、居住",
+"ipa": "/ˈrezɪdəns/",
+"example": "The prime minister's official residence is guarded day and night.",
+"form": "residence",
+"example_ja": "首相官邸は昼も夜も警備されている。",
+"level": 3,
+"derived": [
+"resident 名 居住者",
+"reside 動 居住する"
+],
+"dj": [
+"事務所",
+"別荘",
+"宿泊"
+],
+"de": [
+"resistance",
+"evidence",
+"reference"
+]
+},
+{
+"word": "resident",
+"pos": "名",
+"meaning": "居住者、住民",
+"ipa": "/ˈrezɪdənt/",
+"example": "Local residents asked the city to build a new park.",
+"form": "residents",
+"example_ja": "地元住民は市に新しい公園の建設を求めた。",
+"level": 2,
+"derived": [
+"residence 名 住居"
+],
+"dj": [
+"観光客",
+"市長",
+"来客"
+],
+"de": [
+"president",
+"regiment",
+"resistant"
+]
+},
+{
+"word": "residential",
+"pos": "形",
+"meaning": "住宅の、居住の",
+"ipa": "/ˌrezɪˈdenʃəl/",
+"example": "This quiet residential area has many families with small children.",
+"form": "residential",
+"example_ja": "この静かな住宅地には幼い子どものいる家族が多い。",
+"level": 3,
+"derived": [],
+"dj": [
+"商業の",
+"工業の",
+"公共の"
+],
+"de": [
+"presidential",
+"essential",
+"confidential"
+]
+},
+{
+"word": "dwelling",
+"pos": "名",
+"meaning": "住まい、住居",
+"ipa": "/ˈdwelɪŋ/",
+"example": "Many people in the village still live in traditional dwellings made of mud.",
+"form": "dwellings",
+"example_ja": "その村では今も多くの人が泥で作られた伝統的な住居に暮らしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"倉庫",
+"店舗",
+"小屋の屋根"
+],
+"de": [
+"drawing",
+"swelling",
+"dwarf"
+]
+},
+{
+"word": "shelter",
+"pos": "名",
+"meaning": "避難所、保護、雨宿りの場所",
+"ipa": "/ˈʃeltər/",
+"example": "We took shelter under a tree until the rain stopped.",
+"form": "shelter",
+"example_ja": "私たちは雨がやむまで木の下で雨宿りした。",
+"level": 2,
+"derived": [],
+"dj": [
+"日よけ",
+"食料",
+"毛布"
+],
+"de": [
+"shelf",
+"shatter",
+"shelve"
+]
+},
+{
+"word": "neighborhood",
+"pos": "名",
+"meaning": "近所、地域",
+"ipa": "/ˈneɪbərhʊd/",
+"example": "The children play together in the neighborhood after school.",
+"form": "neighborhood",
+"example_ja": "子どもたちは放課後、近所で一緒に遊ぶ。",
+"level": 1,
+"derived": [],
+"dj": [
+"地球",
+"首都",
+"国境"
+],
+"de": [
+"neighbor",
+"brotherhood",
+"likelihood"
+]
+},
+{
+"word": "metropolis",
+"pos": "名",
+"meaning": "大都市、首都",
+"ipa": "/məˈtrɑːpəlɪs/",
+"example": "Tokyo is a huge metropolis with more than thirty million people in its area.",
+"form": "metropolis",
+"example_ja": "東京は周辺を含め三千万人以上が暮らす巨大都市だ。",
+"level": 3,
+"derived": [
+"metropolitan 形 大都市の"
+],
+"dj": [
+"小さな町",
+"農村",
+"港町"
+],
+"de": [
+"metaphor",
+"monopoly",
+"metabolism"
+]
+},
+{
+"word": "metropolitan",
+"pos": "形",
+"meaning": "大都市の、首都圏の",
+"ipa": "/ˌmetrəˈpɑːlɪtən/",
+"example": "The metropolitan area has a very well developed railway network.",
+"form": "metropolitan",
+"example_ja": "首都圏には非常によく発達した鉄道網がある。",
+"level": 3,
+"derived": [
+"metropolis 名 大都市"
+],
+"dj": [
+"地方の",
+"国際的な",
+"歴史的な"
+],
+"de": [
+"municipal",
+"political",
+"cosmopolitan"
+]
+},
+{
+"word": "slum",
+"pos": "名",
+"meaning": "スラム、貧民街",
+"ipa": "/slʌm/",
+"example": "Many families in the slum have no access to clean water.",
+"form": "slum",
+"example_ja": "そのスラムの多くの家庭はきれいな水を使えない。",
+"level": 3,
+"derived": [],
+"dj": [
+"高級住宅街",
+"工業地帯",
+"商店街"
+],
+"de": [
+"slump",
+"slam",
+"sum"
+]
+},
+{
+"word": "sidewalk",
+"pos": "名",
+"meaning": "歩道",
+"ipa": "/ˈsaɪdwɔːk/",
+"example": "Cyclists are not allowed to ride on the sidewalk here.",
+"form": "sidewalk",
+"example_ja": "ここでは自転車が歩道を走ることは許されていない。",
+"level": 1,
+"derived": [],
+"dj": [
+"車道",
+"路肩",
+"広場"
+],
+"de": [
+"sideline",
+"crosswalk",
+"pavement"
+]
+},
+{
+"word": "crosswalk",
+"pos": "名",
+"meaning": "横断歩道",
+"ipa": "/ˈkrɔːswɔːk/",
+"example": "Drivers must stop when someone is using the crosswalk.",
+"form": "crosswalk",
+"example_ja": "運転手は人が横断歩道を渡っているときは止まらなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"歩道橋",
+"信号機",
+"踏切"
+],
+"de": [
+"sidewalk",
+"crossroad",
+"crossword"
+]
+},
+{
+"word": "alley",
+"pos": "名",
+"meaning": "路地、裏通り",
+"ipa": "/ˈæli/",
+"example": "A cat was sleeping in the narrow alley behind the restaurant.",
+"form": "alley",
+"example_ja": "レストランの裏の狭い路地でネコが眠っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"大通り",
+"広場",
+"行き止まりの坂"
+],
+"de": [
+"valley",
+"ally",
+"alloy"
+]
+},
+{
+"word": "avenue",
+"pos": "名",
+"meaning": "大通り、手段",
+"ipa": "/ˈævənuː/",
+"example": "Tall trees line both sides of the avenue.",
+"form": "avenue",
+"example_ja": "大通りの両側には高い木々が並んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"路地",
+"私道",
+"高架道路"
+],
+"de": [
+"revenue",
+"venue",
+"adventure"
+]
+},
+{
+"word": "plaza",
+"pos": "名",
+"meaning": "広場、ショッピング街",
+"ipa": "/ˈplɑːzə/",
+"example": "Street performers entertain tourists in the central plaza every evening.",
+"form": "plaza",
+"example_ja": "毎晩、中央広場で大道芸人が観光客を楽しませている。",
+"level": 3,
+"derived": [],
+"dj": [
+"駐車場",
+"空港",
+"市場の屋根"
+],
+"de": [
+"plague",
+"plateau",
+"plaque"
+]
+},
+{
+"word": "monument",
+"pos": "名",
+"meaning": "記念碑、遺跡",
+"ipa": "/ˈmɑːnjumənt/",
+"example": "A stone monument stands in the park to honor the soldiers.",
+"form": "monument",
+"example_ja": "公園には兵士たちをたたえる石の記念碑が立っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"案内板",
+"噴水",
+"墓石の模型"
+],
+"de": [
+"movement",
+"document",
+"moment"
+]
+},
+{
+"word": "landmark",
+"pos": "名",
+"meaning": "目印、名所、画期的な出来事",
+"ipa": "/ˈlændmɑːrk/",
+"example": "The old clock tower is a famous landmark of the town.",
+"form": "landmark",
+"example_ja": "古い時計塔はその町の有名な名所だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"境界線",
+"地図",
+"国境"
+],
+"de": [
+"landscape",
+"trademark",
+"bookmark"
+]
+},
+{
+"word": "cathedral",
+"pos": "名",
+"meaning": "大聖堂",
+"ipa": "/kəˈθiːdrəl/",
+"example": "The cathedral took over two hundred years to complete.",
+"form": "cathedral",
+"example_ja": "その大聖堂は完成までに200年以上かかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"修道院",
+"図書館",
+"墓地"
+],
+"de": [
+"category",
+"catalog",
+"cathode"
+]
+},
+{
+"word": "palace",
+"pos": "名",
+"meaning": "宮殿、大邸宅",
+"ipa": "/ˈpæləs/",
+"example": "The king lived in a grand palace overlooking the river.",
+"form": "palace",
+"example_ja": "王は川を見下ろす壮麗な宮殿に住んでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"要塞",
+"牢獄",
+"神殿"
+],
+"de": [
+"palate",
+"police",
+"place"
+]
+},
+{
+"word": "castle",
+"pos": "名",
+"meaning": "城",
+"ipa": "/ˈkæsl/",
+"example": "We climbed the hill to visit the ruins of the old castle.",
+"form": "castle",
+"example_ja": "私たちは丘を登って古い城の跡を訪れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"砦の門",
+"神殿",
+"塔"
+],
+"de": [
+"cattle",
+"casual",
+"cassette"
+]
+},
+{
+"word": "tower",
+"pos": "名",
+"meaning": "塔",
+"ipa": "/ˈtaʊər/",
+"example": "You can see the whole city from the top of the tower.",
+"form": "tower",
+"example_ja": "塔の上から街全体が見渡せる。",
+"level": 1,
+"derived": [],
+"dj": [
+"門",
+"柱",
+"橋脚"
+],
+"de": [
+"tour",
+"power",
+"towel"
+]
+},
+{
+"word": "demolish",
+"pos": "動",
+"meaning": "〜を取り壊す、〜を破壊する",
+"ipa": "/dɪˈmɑːlɪʃ/",
+"example": "The city decided to demolish the old stadium and build a park.",
+"form": "demolish",
+"example_ja": "市は古いスタジアムを取り壊して公園を造ることを決めた。",
+"level": 3,
+"derived": [
+"demolition 名 取り壊し"
+],
+"dj": [
+"〜を修復する",
+"〜を増築する",
+"〜を保存する"
+],
+"de": [
+"diminish",
+"abolish",
+"polish"
+]
+},
+{
+"word": "construct",
+"pos": "動",
+"meaning": "〜を建設する、〜を組み立てる",
+"ipa": "/kənˈstrʌkt/",
+"example": "They plan to construct a new bridge across the bay.",
+"form": "construct",
+"example_ja": "彼らは湾に新しい橋を建設する計画だ。",
+"level": 2,
+"derived": [
+"construction 名 建設"
+],
+"dj": [
+"〜を設計する",
+"〜を調査する",
+"〜を取り壊す"
+],
+"de": [
+"conduct",
+"instruct",
+"contract"
+]
+},
+{
+"word": "construction",
+"pos": "名",
+"meaning": "建設、工事、構造",
+"ipa": "/kənˈstrʌkʃən/",
+"example": "Construction of the new station will be finished next spring.",
+"form": "Construction",
+"example_ja": "新駅の建設は来春に完成する予定だ。",
+"level": 2,
+"derived": [
+"construct 動 建設する"
+],
+"dj": [
+"計画",
+"解体",
+"修理"
+],
+"de": [
+"instruction",
+"destruction",
+"contraction"
+]
+},
+{
+"word": "renovate",
+"pos": "動",
+"meaning": "〜を改装する、〜を修復する",
+"ipa": "/ˈrenəveɪt/",
+"example": "The family decided to renovate the kitchen of their old house.",
+"form": "renovate",
+"example_ja": "その家族は古い家の台所を改装することにした。",
+"level": 3,
+"derived": [
+"renovation 名 改装"
+],
+"dj": [
+"〜を売却する",
+"〜を取り壊す",
+"〜を新築する"
+],
+"de": [
+"innovate",
+"renew",
+"remove"
+]
+},
+{
+"word": "restore",
+"pos": "動",
+"meaning": "〜を修復する、〜を回復させる",
+"ipa": "/rɪˈstɔːr/",
+"example": "Workers spent ten years trying to restore the temple to its original form.",
+"form": "restore",
+"example_ja": "作業員たちは10年かけてその寺院を元の姿に修復しようとした。",
+"level": 2,
+"derived": [
+"restoration 名 修復"
+],
+"dj": [
+"〜を禁止する",
+"〜を貯蔵する",
+"〜を制限する"
+],
+"de": [
+"restrict",
+"retire",
+"resort"
+]
+},
+{
+"word": "foundation",
+"pos": "名",
+"meaning": "土台、基礎、設立、財団",
+"ipa": "/faʊnˈdeɪʃən/",
+"example": "The house has a strong foundation made of concrete.",
+"form": "foundation",
+"example_ja": "その家にはコンクリートでできた頑丈な土台がある。",
+"level": 2,
+"derived": [
+"found 動 〜を設立する"
+],
+"dj": [
+"屋根",
+"外壁",
+"装飾"
+],
+"de": [
+"formation",
+"fountain",
+"information"
+]
+},
+{
+"word": "pillar",
+"pos": "名",
+"meaning": "柱、支柱",
+"ipa": "/ˈpɪlər/",
+"example": "Stone pillars hold up the roof of the ancient hall.",
+"form": "pillars",
+"example_ja": "石の柱が古代の広間の屋根を支えている。",
+"level": 3,
+"derived": [],
+"dj": [
+"梁",
+"壁",
+"階段"
+],
+"de": [
+"pillow",
+"pilot",
+"caterpillar"
+]
+},
+{
+"word": "beam",
+"pos": "名",
+"meaning": "梁、光線、満面の笑み",
+"ipa": "/biːm/",
+"example": "A heavy wooden beam supports the ceiling of the old farmhouse.",
+"form": "beam",
+"example_ja": "重い木の梁が古い農家の天井を支えている。",
+"level": 3,
+"derived": [],
+"dj": [
+"床板",
+"窓枠",
+"柱の土台"
+],
+"de": [
+"bean",
+"team",
+"beach"
+]
+},
+{
+"word": "brick",
+"pos": "名",
+"meaning": "れんが",
+"ipa": "/brɪk/",
+"example": "Most of the houses in this street are built of red brick.",
+"form": "brick",
+"example_ja": "この通りの家のほとんどは赤れんがで造られている。",
+"level": 2,
+"derived": [],
+"dj": [
+"丸太",
+"瓦",
+"ガラス"
+],
+"de": [
+"brink",
+"brisk",
+"bridge"
+]
+},
+{
+"word": "concrete",
+"pos": "名",
+"meaning": "コンクリート",
+"ipa": "/ˈkɑːŋkriːt/",
+"example": "The bridge is made of steel and concrete.",
+"form": "concrete",
+"example_ja": "その橋は鉄とコンクリートでできている。",
+"level": 2,
+"derived": [],
+"dj": [
+"砂利",
+"木材",
+"粘土"
+],
+"de": [
+"conclude",
+"discrete",
+"concert"
+]
+},
+{
+"word": "steel",
+"pos": "名",
+"meaning": "鋼鉄、鋼",
+"ipa": "/stiːl/",
+"example": "The factory produces steel for buildings and bridges.",
+"form": "steel",
+"example_ja": "その工場はビルや橋に使う鋼鉄を生産している。",
+"level": 2,
+"derived": [],
+"dj": [
+"銅",
+"ガラス",
+"石材"
+],
+"de": [
+"steal",
+"steep",
+"stereo"
+]
+},
+{
+"word": "roof",
+"pos": "名",
+"meaning": "屋根",
+"ipa": "/ruːf/",
+"example": "Snow piled up on the roof during the night.",
+"form": "roof",
+"example_ja": "夜の間に屋根に雪が積もった。",
+"level": 1,
+"derived": [],
+"dj": [
+"床",
+"壁",
+"窓"
+],
+"de": [
+"proof",
+"rope",
+"room"
+]
+},
+{
+"word": "chimney",
+"pos": "名",
+"meaning": "煙突",
+"ipa": "/ˈtʃɪmni/",
+"example": "Smoke rose from the chimney of the small cottage.",
+"form": "chimney",
+"example_ja": "小さな小屋の煙突から煙が立ちのぼっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"暖炉の火",
+"換気扇",
+"配管"
+],
+"de": [
+"chimpanzee",
+"kidney",
+"machinery"
+]
+},
+{
+"word": "attic",
+"pos": "名",
+"meaning": "屋根裏部屋",
+"ipa": "/ˈætɪk/",
+"example": "I found my grandfather's old letters in the attic.",
+"form": "attic",
+"example_ja": "屋根裏部屋で祖父の古い手紙を見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地下室",
+"物置の棚",
+"玄関"
+],
+"de": [
+"attack",
+"active",
+"antic"
+]
+},
+{
+"word": "porch",
+"pos": "名",
+"meaning": "ポーチ、玄関先",
+"ipa": "/pɔːrtʃ/",
+"example": "We sat on the porch and watched the sun go down.",
+"form": "porch",
+"example_ja": "私たちはポーチに座って日が沈むのを眺めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"裏庭",
+"車庫",
+"屋上"
+],
+"de": [
+"perch",
+"torch",
+"poach"
+]
+},
+{
+"word": "corridor",
+"pos": "名",
+"meaning": "廊下、回廊",
+"ipa": "/ˈkɔːrɪdɔːr/",
+"example": "Students are not allowed to run in the school corridor.",
+"form": "corridor",
+"example_ja": "生徒は学校の廊下を走ってはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"階段",
+"教室",
+"出入口"
+],
+"de": [
+"corporate",
+"coordinate",
+"correspond"
+]
+},
+{
+"word": "elevator",
+"pos": "名",
+"meaning": "エレベーター",
+"ipa": "/ˈelɪveɪtər/",
+"example": "The elevator was out of order, so we took the stairs.",
+"form": "elevator",
+"example_ja": "エレベーターが故障していたので、私たちは階段を使った。",
+"level": 1,
+"derived": [],
+"dj": [
+"回転ドア",
+"非常口",
+"ベルトコンベア"
+],
+"de": [
+"evaluator",
+"escalator",
+"operator"
+]
+},
+{
+"word": "lobby",
+"pos": "名",
+"meaning": "ロビー、玄関ホール",
+"ipa": "/ˈlɑːbi/",
+"example": "I'll wait for you in the hotel lobby at six.",
+"form": "lobby",
+"example_ja": "6時にホテルのロビーで待っています。",
+"level": 2,
+"derived": [],
+"dj": [
+"屋上",
+"食堂",
+"客室"
+],
+"de": [
+"hobby",
+"lobster",
+"lobe"
+]
+},
+{
+"word": "tenant",
+"pos": "名",
+"meaning": "賃借人、借家人",
+"ipa": "/ˈtenənt/",
+"example": "The tenant must pay the rent by the end of each month.",
+"form": "tenant",
+"example_ja": "借り主は毎月末までに家賃を払わなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"家主",
+"不動産業者",
+"管理人の妻"
+],
+"de": [
+"tendency",
+"tenet",
+"tent"
+]
+},
+{
+"word": "landlord",
+"pos": "名",
+"meaning": "家主、地主",
+"ipa": "/ˈlændlɔːrd/",
+"example": "Our landlord promised to repair the broken heater.",
+"form": "landlord",
+"example_ja": "家主は壊れた暖房を修理すると約束した。",
+"level": 3,
+"derived": [],
+"dj": [
+"借り主",
+"隣人",
+"大工"
+],
+"de": [
+"landmark",
+"warlord",
+"landscape"
+]
+},
+{
+"word": "rent",
+"pos": "動",
+"meaning": "〜を賃借する、〜を賃貸する",
+"ipa": "/rent/",
+"example": "We decided to rent a house near the sea for the summer.",
+"form": "rent",
+"example_ja": "私たちは夏の間、海の近くの家を借りることにした。",
+"level": 1,
+"derived": [
+"rental 名 賃貸"
+],
+"dj": [
+"〜を購入する",
+"〜を建てる",
+"〜を相続する"
+],
+"de": [
+"rest",
+"rank",
+"rental"
+]
+},
+{
+"word": "lease",
+"pos": "名",
+"meaning": "賃貸借契約、リース",
+"ipa": "/liːs/",
+"example": "The shop signed a five-year lease for the building.",
+"form": "lease",
+"example_ja": "その店はビルについて5年間の賃貸借契約を結んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"保険証書",
+"売買契約",
+"領収書"
+],
+"de": [
+"least",
+"lens",
+"league"
+]
+},
+{
+"word": "mortgage",
+"pos": "名",
+"meaning": "住宅ローン、抵当",
+"ipa": "/ˈmɔːrɡɪdʒ/",
+"example": "They took out a mortgage to buy their first home.",
+"form": "mortgage",
+"example_ja": "彼らは初めての家を買うために住宅ローンを組んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"家賃",
+"固定資産税",
+"貯金"
+],
+"de": [
+"marriage",
+"message",
+"mileage"
+]
+},
+{
+"word": "housing",
+"pos": "名",
+"meaning": "住宅、住宅供給",
+"ipa": "/ˈhaʊzɪŋ/",
+"example": "The shortage of affordable housing is a serious problem in big cities.",
+"form": "housing",
+"example_ja": "手ごろな価格の住宅の不足は大都市で深刻な問題だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"家具",
+"食料",
+"交通"
+],
+"de": [
+"housekeeping",
+"hosting",
+"hustling"
+]
+},
+{
+"word": "estate",
+"pos": "名",
+"meaning": "地所、財産、大邸宅",
+"ipa": "/ɪˈsteɪt/",
+"example": "He inherited a large estate in the countryside from his uncle.",
+"form": "estate",
+"example_ja": "彼は叔父から田舎の広大な地所を相続した。",
+"level": 3,
+"derived": [],
+"dj": [
+"年金",
+"借金",
+"学位"
+],
+"de": [
+"state",
+"estimate",
+"establish"
+]
+},
+{
+"word": "vehicle",
+"pos": "名",
+"meaning": "乗り物、車両",
+"ipa": "/ˈviːəkl/",
+"example": "Only emergency vehicles are allowed to enter this narrow road.",
+"form": "vehicles",
+"example_ja": "この道路には緊急車両だけが入れる。",
+"level": 2,
+"derived": [],
+"dj": [
+"道路標識",
+"運転免許",
+"燃料"
+],
+"de": [
+"vehement",
+"vegetable",
+"venue"
+]
+},
+{
+"word": "motorist",
+"pos": "名",
+"meaning": "自動車の運転者",
+"ipa": "/ˈmoʊtərɪst/",
+"example": "Motorists were warned to drive carefully because of the fog.",
+"form": "Motorists",
+"example_ja": "霧のため、ドライバーは慎重に運転するよう警告された。",
+"level": 3,
+"derived": [],
+"dj": [
+"歩行者",
+"整備士",
+"警察官"
+],
+"de": [
+"motorcycle",
+"motivist",
+"moralist"
+]
+},
+{
+"word": "automobile",
+"pos": "名",
+"meaning": "自動車",
+"ipa": "/ˈɔːtəmoʊbiːl/",
+"example": "The automobile industry is important to the economy of this region.",
+"form": "automobile",
+"example_ja": "自動車産業はこの地域の経済にとって重要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"自転車",
+"航空機",
+"蒸気船"
+],
+"de": [
+"automatic",
+"autobiography",
+"automation"
+]
+},
+{
+"word": "cyclist",
+"pos": "名",
+"meaning": "自転車に乗る人",
+"ipa": "/ˈsaɪklɪst/",
+"example": "A cyclist was hit by a car at the corner.",
+"form": "cyclist",
+"example_ja": "自転車に乗っていた人が角で車にはねられた。",
+"level": 2,
+"derived": [],
+"dj": [
+"歩行者",
+"運転手",
+"バイク整備士"
+],
+"de": [
+"cynic",
+"scientist",
+"classicist"
+]
+},
+{
+"word": "fare",
+"pos": "名",
+"meaning": "運賃、料金",
+"ipa": "/fer/",
+"example": "The bus fare goes up by twenty yen next month.",
+"form": "fare",
+"example_ja": "バス運賃は来月20円上がる。",
+"level": 2,
+"derived": [],
+"dj": [
+"税金",
+"授業料",
+"手数料の割引"
+],
+"de": [
+"fair",
+"fear",
+"far"
+]
+},
+{
+"word": "route",
+"pos": "名",
+"meaning": "道筋、路線、経路",
+"ipa": "/ruːt/",
+"example": "We took a different route to avoid the heavy traffic.",
+"form": "route",
+"example_ja": "私たちはひどい渋滞を避けるため別の道を通った。",
+"level": 2,
+"derived": [],
+"dj": [
+"目的地",
+"出発時刻",
+"地図"
+],
+"de": [
+"root",
+"rout",
+"routine"
+]
+},
+{
+"word": "detour",
+"pos": "名",
+"meaning": "回り道、迂回路",
+"ipa": "/ˈdiːtʊr/",
+"example": "The road was closed, so we had to make a long detour.",
+"form": "detour",
+"example_ja": "道路が閉鎖されていたので、私たちは長い回り道をしなければならなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"近道",
+"行き止まり",
+"往復"
+],
+"de": [
+"detail",
+"detect",
+"devour"
+]
+},
+{
+"word": "destination",
+"pos": "名",
+"meaning": "目的地、行き先",
+"ipa": "/ˌdestɪˈneɪʃən/",
+"example": "We finally reached our destination after ten hours on the road.",
+"form": "destination",
+"example_ja": "私たちは道中10時間かけてようやく目的地に着いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"出発点",
+"経由地",
+"宿泊費"
+],
+"de": [
+"destruction",
+"determination",
+"distinction"
+]
+},
+{
+"word": "transit",
+"pos": "名",
+"meaning": "輸送、通過、公共交通",
+"ipa": "/ˈtrænzɪt/",
+"example": "Public transit is very convenient in this city.",
+"form": "transit",
+"example_ja": "この都市では公共交通がとても便利だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"停車",
+"遅延",
+"案内"
+],
+"de": [
+"transition",
+"transact",
+"transmit"
+]
+},
+{
+"word": "transport",
+"pos": "動",
+"meaning": "〜を輸送する、〜を運ぶ",
+"ipa": "/trænˈspɔːrt/",
+"example": "Trucks transport fresh vegetables from the farms to the city.",
+"form": "transport",
+"example_ja": "トラックは新鮮な野菜を農場から都市へ運ぶ。",
+"level": 2,
+"derived": [
+"transportation 名 輸送"
+],
+"dj": [
+"〜を輸入する",
+"〜を保管する",
+"〜を包装する"
+],
+"de": [
+"transplant",
+"transform",
+"transfer"
+]
+},
+{
+"word": "transportation",
+"pos": "名",
+"meaning": "交通機関、輸送",
+"ipa": "/ˌtrænspərˈteɪʃən/",
+"example": "Many students use public transportation to get to school.",
+"form": "transportation",
+"example_ja": "多くの生徒が通学に公共交通機関を使っている。",
+"level": 2,
+"derived": [
+"transport 動 輸送する"
+],
+"dj": [
+"通信",
+"運動",
+"翻訳"
+],
+"de": [
+"translation",
+"transformation",
+"transaction"
+]
+},
+{
+"word": "runway",
+"pos": "名",
+"meaning": "滑走路",
+"ipa": "/ˈrʌnweɪ/",
+"example": "The plane landed safely on the wet runway.",
+"form": "runway",
+"example_ja": "飛行機はぬれた滑走路に無事着陸した。",
+"level": 3,
+"derived": [],
+"dj": [
+"搭乗口",
+"格納庫",
+"管制塔"
+],
+"de": [
+"railway",
+"roadway",
+"doorway"
+]
+},
+{
+"word": "terminal",
+"pos": "名",
+"meaning": "終点、ターミナル、端末",
+"ipa": "/ˈtɜːrmɪnl/",
+"example": "The bus will take you to the airport terminal in twenty minutes.",
+"form": "terminal",
+"example_ja": "バスで20分で空港のターミナルに着きます。",
+"level": 2,
+"derived": [],
+"dj": [
+"途中駅",
+"改札",
+"整備場"
+],
+"de": [
+"terrible",
+"terrain",
+"thermal"
+]
+},
+{
+"word": "departure",
+"pos": "名",
+"meaning": "出発、離脱",
+"ipa": "/dɪˈpɑːrtʃər/",
+"example": "The departure of the train was delayed by thirty minutes.",
+"form": "departure",
+"example_ja": "列車の出発は30分遅れた。",
+"level": 2,
+"derived": [
+"depart 動 出発する"
+],
+"dj": [
+"到着",
+"乗り換え",
+"通過"
+],
+"de": [
+"deposit",
+"denture",
+"dispatch"
+]
+},
+{
+"word": "arrival",
+"pos": "名",
+"meaning": "到着、到来",
+"ipa": "/əˈraɪvl/",
+"example": "Please check the arrival time of your flight on the screen.",
+"form": "arrival",
+"example_ja": "画面でご自身の便の到着時刻をご確認ください。",
+"level": 2,
+"derived": [
+"arrive 動 到着する"
+],
+"dj": [
+"出発",
+"欠航",
+"搭乗"
+],
+"de": [
+"approval",
+"rival",
+"revival"
+]
+},
+{
+"word": "voyage",
+"pos": "名",
+"meaning": "航海、船旅",
+"ipa": "/ˈvɔɪɪdʒ/",
+"example": "The long voyage across the ocean took more than a month.",
+"form": "voyage",
+"example_ja": "大洋を渡る長い航海には1か月以上かかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"遠足",
+"探検隊",
+"漂流"
+],
+"de": [
+"village",
+"voltage",
+"vintage"
+]
+},
+{
+"word": "vessel",
+"pos": "名",
+"meaning": "船、容器、血管",
+"ipa": "/ˈvesl/",
+"example": "The vessel left the port early in the morning.",
+"form": "vessel",
+"example_ja": "その船は朝早く港を出た。",
+"level": 3,
+"derived": [],
+"dj": [
+"灯台",
+"桟橋",
+"航路"
+],
+"de": [
+"vestibule",
+"vertical",
+"vestige"
+]
+},
+{
+"word": "ferry",
+"pos": "名",
+"meaning": "フェリー、渡し船",
+"ipa": "/ˈferi/",
+"example": "We took the ferry to the island because there is no bridge.",
+"form": "ferry",
+"example_ja": "橋がないので私たちはフェリーで島へ渡った。",
+"level": 2,
+"derived": [],
+"dj": [
+"潜水艦",
+"ヨット",
+"貨物列車"
+],
+"de": [
+"fairy",
+"ferret",
+"fury"
+]
+},
+{
+"word": "cargo",
+"pos": "名",
+"meaning": "貨物、積み荷",
+"ipa": "/ˈkɑːrɡoʊ/",
+"example": "The ship was carrying a cargo of oil from the Middle East.",
+"form": "cargo",
+"example_ja": "その船は中東から石油を積んで運んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"乗客",
+"船員",
+"燃料"
+],
+"de": [
+"career",
+"carbon",
+"carpet"
+]
+},
+{
+"word": "freight",
+"pos": "名",
+"meaning": "貨物、貨物運送",
+"ipa": "/freɪt/",
+"example": "Most of the freight in this country is carried by trucks.",
+"form": "freight",
+"example_ja": "この国の貨物のほとんどはトラックで運ばれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"旅客",
+"郵便",
+"手荷物"
+],
+"de": [
+"fright",
+"height",
+"weight"
+]
+},
+{
+"word": "pier",
+"pos": "名",
+"meaning": "桟橋、橋脚",
+"ipa": "/pɪr/",
+"example": "Some boys were fishing from the end of the pier.",
+"form": "pier",
+"example_ja": "数人の少年が桟橋の先端から釣りをしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"灯台",
+"堤防の内側",
+"浜辺"
+],
+"de": [
+"pear",
+"peer",
+"pair"
+]
+},
+{
+"word": "dock",
+"pos": "名",
+"meaning": "埠頭、ドック",
+"ipa": "/dɑːk/",
+"example": "Workers were unloading heavy boxes from the ship at the dock.",
+"form": "dock",
+"example_ja": "作業員たちは埠頭で箱を降ろしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"倉庫の屋根",
+"防波堤",
+"漁網"
+],
+"de": [
+"deck",
+"duck",
+"dike"
+]
+},
+{
+"word": "lane",
+"pos": "名",
+"meaning": "車線、小道",
+"ipa": "/leɪn/",
+"example": "The truck moved into the left lane to pass the bus.",
+"form": "lane",
+"example_ja": "トラックはバスを追い越すため左の車線に移った。",
+"level": 2,
+"derived": [],
+"dj": [
+"中央分離帯",
+"路肩の標識",
+"交差点"
+],
+"de": [
+"land",
+"line",
+"plane"
+]
+},
+{
+"word": "pothole",
+"pos": "名",
+"meaning": "道路の穴、くぼみ",
+"ipa": "/ˈpɑːthoʊl/",
+"example": "The bus shook as it drove over a deep pothole.",
+"form": "pothole",
+"example_ja": "バスは深い穴の上を通ってがたんと揺れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"側溝",
+"段差の標識",
+"落石"
+],
+"de": [
+"keyhole",
+"loophole",
+"porthole"
+]
+},
+{
+"word": "asphalt",
+"pos": "名",
+"meaning": "アスファルト",
+"ipa": "/ˈæsfɔːlt/",
+"example": "The asphalt was so hot that it felt soft under our shoes.",
+"form": "asphalt",
+"example_ja": "アスファルトはとても熱く、靴の下で柔らかく感じられた。",
+"level": 3,
+"derived": [],
+"dj": [
+"砂利",
+"石畳",
+"芝生"
+],
+"de": [
+"asthma",
+"assault",
+"salt"
+]
+},
+{
+"word": "gutter",
+"pos": "名",
+"meaning": "側溝、雨どい",
+"ipa": "/ˈɡʌtər/",
+"example": "Leaves blocked the gutter, and rainwater overflowed onto the street.",
+"form": "gutter",
+"example_ja": "落ち葉が側溝をふさぎ、雨水が通りにあふれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"電柱",
+"縁石の角",
+"排気口"
+],
+"de": [
+"butter",
+"clutter",
+"guitar"
+]
+},
+{
+"word": "sewage",
+"pos": "名",
+"meaning": "下水、汚水",
+"ipa": "/ˈsuːɪdʒ/",
+"example": "The city built a new plant to treat sewage before it reaches the river.",
+"form": "sewage",
+"example_ja": "市は下水が川に届く前に処理するための新しい施設を建てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"飲料水",
+"雨水",
+"温水"
+],
+"de": [
+"message",
+"usage",
+"sausage"
+]
+},
+{
+"word": "drainage",
+"pos": "名",
+"meaning": "排水、排水設備",
+"ipa": "/ˈdreɪnɪdʒ/",
+"example": "Poor drainage caused the road to flood after the heavy rain.",
+"form": "drainage",
+"example_ja": "排水が悪かったため、大雨のあと道路が冠水した。",
+"level": 3,
+"derived": [],
+"dj": [
+"給水",
+"送電",
+"換気"
+],
+"de": [
+"damage",
+"drainer",
+"drawing"
+]
+},
+{
+"word": "plumbing",
+"pos": "名",
+"meaning": "配管、水道設備",
+"ipa": "/ˈplʌmɪŋ/",
+"example": "The old plumbing in the building needs to be replaced.",
+"form": "plumbing",
+"example_ja": "そのビルの古い配管は取り替える必要がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"配線",
+"塗装",
+"断熱"
+],
+"de": [
+"plumber",
+"plunging",
+"blooming"
+]
+},
+{
+"word": "ventilation",
+"pos": "名",
+"meaning": "換気、通風",
+"ipa": "/ˌventɪˈleɪʃən/",
+"example": "Good ventilation is important in a small kitchen.",
+"form": "ventilation",
+"example_ja": "狭い台所では十分な換気が大切だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"照明",
+"暖房",
+"防音"
+],
+"de": [
+"invention",
+"convention",
+"violation"
+]
+},
+{
+"word": "insulation",
+"pos": "名",
+"meaning": "断熱、絶縁",
+"ipa": "/ˌɪnsəˈleɪʃən/",
+"example": "Better insulation can reduce heating costs in winter.",
+"form": "insulation",
+"example_ja": "断熱を良くすれば冬の暖房費を減らせる。",
+"level": 3,
+"derived": [],
+"dj": [
+"換気",
+"防水",
+"装飾"
+],
+"de": [
+"isolation",
+"installation",
+"simulation"
+]
+},
+{
+"word": "spacious",
+"pos": "形",
+"meaning": "広々とした",
+"ipa": "/ˈspeɪʃəs/",
+"example": "The new apartment has a spacious living room with large windows.",
+"form": "spacious",
+"example_ja": "新しいアパートには大きな窓のある広々とした居間がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"薄暗い",
+"豪華な",
+"古びた"
+],
+"de": [
+"special",
+"spicy",
+"gracious"
+]
+},
+{
+"word": "cramped",
+"pos": "形",
+"meaning": "窮屈な、狭苦しい",
+"ipa": "/kræmpt/",
+"example": "Five people lived in a cramped room with only one window.",
+"form": "cramped",
+"example_ja": "5人が窓一つしかない窮屈な部屋に住んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"蒸し暑い",
+"散らかった",
+"暗い"
+],
+"de": [
+"crammed",
+"camped",
+"crumpled"
+]
+},
+{
+"word": "crowded",
+"pos": "形",
+"meaning": "混雑した、込み合った",
+"ipa": "/ˈkraʊdɪd/",
+"example": "The train was so crowded that I could not find a seat.",
+"form": "crowded",
+"example_ja": "電車がとても混んでいて、座る席が見つからなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"遅れた",
+"清潔な",
+"静かな"
+],
+"de": [
+"crooked",
+"crowned",
+"cloudy"
+]
+},
+{
+"word": "dense",
+"pos": "形",
+"meaning": "密集した、濃い",
+"ipa": "/dens/",
+"example": "Tokyo has one of the most dense populations in the world.",
+"form": "dense",
+"example_ja": "東京は世界でも有数の人口密度の高い都市だ。",
+"level": 3,
+"derived": [
+"density 名 密度"
+],
+"dj": [
+"まばらな",
+"豊かな",
+"若い"
+],
+"de": [
+"dance",
+"dent",
+"tense"
+]
+},
+{
+"word": "congested",
+"pos": "形",
+"meaning": "混雑した、渋滞した",
+"ipa": "/kənˈdʒestɪd/",
+"example": "The congested roads made me late for the meeting.",
+"form": "congested",
+"example_ja": "道路が渋滞していたので、私は会議に遅れた。",
+"level": 3,
+"derived": [
+"congestion 名 混雑"
+],
+"dj": [
+"閉鎖された",
+"舗装された",
+"広い"
+],
+"de": [
+"suggested",
+"contested",
+"connected"
+]
+},
+{
+"word": "convenient",
+"pos": "形",
+"meaning": "便利な、都合のよい",
+"ipa": "/kənˈviːniənt/",
+"example": "This apartment is convenient because it is close to the station.",
+"form": "convenient",
+"example_ja": "このアパートは駅に近いので便利だ。",
+"level": 1,
+"derived": [
+"convenience 名 便利さ"
+],
+"dj": [
+"有名な",
+"安全な",
+"必要な"
+],
+"de": [
+"convention",
+"convinced",
+"conscious"
+]
+},
+{
+"word": "scenic",
+"pos": "形",
+"meaning": "景色のよい、風光明媚な",
+"ipa": "/ˈsiːnɪk/",
+"example": "We took the scenic route along the coast instead of the highway.",
+"form": "scenic",
+"example_ja": "私たちは幹線道路ではなく海岸沿いの景色のよい道を通った。",
+"level": 3,
+"derived": [
+"scenery 名 風景"
+],
+"dj": [
+"近道の",
+"舗装された",
+"危険な"
+],
+"de": [
+"scientific",
+"sensible",
+"seasonal"
+]
+},
+{
+"word": "historic",
+"pos": "形",
+"meaning": "歴史的に重要な",
+"ipa": "/hɪˈstɔːrɪk/",
+"example": "The historic district attracts millions of tourists every year.",
+"form": "historic",
+"example_ja": "その歴史的地区には毎年何百万人もの観光客が訪れる。",
+"level": 2,
+"derived": [
+"historical 形 歴史の"
+],
+"dj": [
+"古くさい",
+"先史時代の",
+"架空の"
+],
+"de": [
+"hysteric",
+"historian",
+"hectic"
+]
+},
+{
+"word": "vacant",
+"pos": "形",
+"meaning": "空いている、空き家の",
+"ipa": "/ˈveɪkənt/",
+"example": "There are no vacant rooms in the hotel tonight.",
+"form": "vacant",
+"example_ja": "今夜そのホテルに空き部屋はない。",
+"level": 3,
+"derived": [
+"vacancy 名 空き"
+],
+"dj": [
+"予約済みの",
+"清潔な",
+"古い"
+],
+"de": [
+"valiant",
+"vagrant",
+"variant"
+]
+},
+{
+"word": "bustling",
+"pos": "形",
+"meaning": "にぎわっている、活気のある",
+"ipa": "/ˈbʌslɪŋ/",
+"example": "The bustling market was full of shoppers on Saturday.",
+"form": "bustling",
+"example_ja": "にぎやかな市場は土曜日、買い物客でいっぱいだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"寂れた",
+"清潔な",
+"薄暗い"
+],
+"de": [
+"buckling",
+"bundling",
+"hustling"
+]
+},
+{
+"word": "tidy",
+"pos": "形",
+"meaning": "きちんとした、整頓された",
+"ipa": "/ˈtaɪdi/",
+"example": "She keeps her small apartment neat and tidy.",
+"form": "tidy",
+"example_ja": "彼女は小さなアパートをきれいに整頓している。",
+"level": 2,
+"derived": [],
+"dj": [
+"にぎやかな",
+"広々とした",
+"古びた"
+],
+"de": [
+"tiny",
+"tidal",
+"timid"
+]
+},
+{
+"word": "commercial",
+"pos": "形",
+"meaning": "商業の、営利的な",
+"ipa": "/kəˈmɜːrʃl/",
+"example": "The city's commercial district is crowded with shops and offices.",
+"form": "commercial",
+"example_ja": "市の商業地区には店やオフィスが立て込んでいる。",
+"level": 2,
+"derived": [
+"commerce 名 商業"
+],
+"dj": [
+"住宅の",
+"農業の",
+"工業の"
+],
+"de": [
+"communal",
+"comfortable",
+"commission"
+]
+},
+{
+"word": "temple",
+"pos": "名",
+"meaning": "寺院、神殿",
+"ipa": "/ˈtempl/",
+"example": "Visitors must take off their shoes before entering the temple.",
+"form": "temple",
+"example_ja": "訪問者は寺院に入る前に靴を脱がなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"教会",
+"墓",
+"宿舎"
+],
+"de": [
+"tempo",
+"temper",
+"simple"
+]
+},
+{
+"word": "boulevard",
+"pos": "名",
+"meaning": "並木のある大通り",
+"ipa": "/ˈbʊləvɑːrd/",
+"example": "We walked along the wide boulevard lined with cafes.",
+"form": "boulevard",
+"example_ja": "私たちはカフェの並ぶ広い大通りを歩いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"路地",
+"地下道",
+"広場"
+],
+"de": [
+"bulletin",
+"bulwark",
+"backyard"
+]
+},
+{
+"word": "railway",
+"pos": "名",
+"meaning": "鉄道、線路",
+"ipa": "/ˈreɪlweɪ/",
+"example": "The railway connects the mountain village with the capital.",
+"form": "railway",
+"example_ja": "その鉄道は山村と首都を結んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"高速道路",
+"航路",
+"水路"
+],
+"de": [
+"runway",
+"roadway",
+"railing"
+]
+},
+{
+"word": "escalator",
+"pos": "名",
+"meaning": "エスカレーター",
+"ipa": "/ˈeskəleɪtər/",
+"example": "Please stand on the right side of the escalator.",
+"form": "escalator",
+"example_ja": "エスカレーターでは右側に立ってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"エレベーター",
+"動く歩道",
+"階段"
+],
+"de": [
+"elevator",
+"escalate",
+"calculator"
+]
+},
+{
+"word": "skyline",
+"pos": "名",
+"meaning": "高層ビルの輪郭、地平線",
+"ipa": "/ˈskaɪlaɪn/",
+"example": "The city's skyline looks especially beautiful at night from the bridge.",
+"form": "skyline",
+"example_ja": "その都市のスカイラインは夜に美しく見える。",
+"level": 3,
+"derived": [],
+"dj": [
+"海岸線",
+"国境線",
+"電線"
+],
+"de": [
+"skyscraper",
+"coastline",
+"sunrise"
+]
+},
+{
+"word": "blueprint",
+"pos": "名",
+"meaning": "設計図、青写真",
+"ipa": "/ˈbluːprɪnt/",
+"example": "The engineer studied the blueprint of the new tunnel carefully.",
+"form": "blueprint",
+"example_ja": "技師は新しいトンネルの設計図を注意深く調べた。",
+"level": 3,
+"derived": [],
+"dj": [
+"見積書",
+"契約書",
+"完成写真"
+],
+"de": [
+"footprint",
+"fingerprint",
+"bluebird"
+]
+},
+{
+"word": "pavilion",
+"pos": "名",
+"meaning": "展示館、あずまや",
+"ipa": "/pəˈvɪljən/",
+"example": "Each country built its own pavilion for the international exhibition.",
+"form": "pavilion",
+"example_ja": "各国は国際博覧会のため独自の展示館を建てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"噴水",
+"宿舎",
+"展望台"
+],
+"de": [
+"pavement",
+"million",
+"pillion"
+]
+},
+{
+"word": "overpass",
+"pos": "名",
+"meaning": "陸橋、高架道路",
+"ipa": "/ˈoʊvərpæs/",
+"example": "Pedestrians use the overpass to cross the busy highway.",
+"form": "overpass",
+"example_ja": "歩行者は交通量の多い幹線道路を渡るのに陸橋を使う。",
+"level": 3,
+"derived": [],
+"dj": [
+"地下道",
+"踏切",
+"横断歩道"
+],
+"de": [
+"overlook",
+"underpass",
+"overcome"
+]
+},
+{
+"word": "stadium",
+"pos": "名",
+"meaning": "競技場、スタジアム",
+"ipa": "/ˈsteɪdiəm/",
+"example": "Over fifty thousand fans filled the stadium for the final match.",
+"form": "stadium",
+"example_ja": "5万人以上のファンが決勝戦のためにスタジアムを埋めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"体育館",
+"劇場",
+"博物館"
+],
+"de": [
+"studio",
+"statue",
+"standard"
+]
+}
+]

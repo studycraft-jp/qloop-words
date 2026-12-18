@@ -1,0 +1,2402 @@
+[
+{
+"word": "patient",
+"pos": "名",
+"meaning": "患者",
+"ipa": "/ˈpeɪʃənt/",
+"example": "The patient was moved to a quiet room after the operation.",
+"form": "patient",
+"example_ja": "その患者は手術の後、静かな部屋に移された。",
+"level": 2,
+"derived": [
+"patience 名 忍耐"
+],
+"dj": [
+"顧客",
+"医者",
+"訪問者"
+],
+"de": [
+"patron",
+"passenger",
+"parent"
+]
+},
+{
+"word": "physician",
+"pos": "名",
+"meaning": "内科医、医師",
+"ipa": "/fɪˈzɪʃən/",
+"example": "A physician examined the child and ordered several blood tests.",
+"form": "physician",
+"example_ja": "医師はその子を診察し、いくつかの血液検査を指示した。",
+"level": 3,
+"derived": [
+"physical 形 身体の"
+],
+"dj": [
+"物理学者",
+"数学者",
+"薬剤師"
+],
+"de": [
+"physicist",
+"musician",
+"politician"
+]
+},
+{
+"word": "surgeon",
+"pos": "名",
+"meaning": "外科医",
+"ipa": "/ˈsɜːrdʒən/",
+"example": "The surgeon worked for six hours to save the man's life.",
+"form": "surgeon",
+"example_ja": "外科医は男性の命を救うため6時間手術を続けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"歯科医",
+"獣医",
+"看護師"
+],
+"de": [
+"surgery",
+"sturgeon",
+"sergeant"
+]
+},
+{
+"word": "nurse",
+"pos": "動",
+"meaning": "〜を看護する、〜を大切に抱く",
+"ipa": "/nɜːrs/",
+"example": "She nursed her sick father at home for several months.",
+"form": "nursed",
+"example_ja": "彼女は数か月間、病気の父を自宅で看護した。",
+"level": 2,
+"derived": [
+"nursery 名 託児所"
+],
+"dj": [
+"〜を診断する",
+"〜を手術する",
+"〜を叱る"
+],
+"de": [
+"purse",
+"curse",
+"nourish"
+]
+},
+{
+"word": "disease",
+"pos": "名",
+"meaning": "病気、疾患",
+"ipa": "/dɪˈziːz/",
+"example": "Heart disease is one of the leading causes of death in many countries.",
+"form": "disease",
+"example_ja": "心臓病は多くの国で主な死因の一つである。",
+"level": 2,
+"derived": [],
+"dj": [
+"不安",
+"怪我",
+"安楽"
+],
+"de": [
+"decease",
+"disaster",
+"disguise"
+]
+},
+{
+"word": "illness",
+"pos": "名",
+"meaning": "病気、病",
+"ipa": "/ˈɪlnəs/",
+"example": "He missed school for a week because of a sudden illness.",
+"form": "illness",
+"example_ja": "彼は突然の病気で1週間学校を休んだ。",
+"level": 2,
+"derived": [
+"ill 形 病気の"
+],
+"dj": [
+"違法",
+"想像",
+"無知"
+],
+"de": [
+"illusion",
+"fitness",
+"illegal"
+]
+},
+{
+"word": "cancer",
+"pos": "名",
+"meaning": "癌",
+"ipa": "/ˈkænsər/",
+"example": "Doctors can often cure cancer if it is found early.",
+"form": "cancer",
+"example_ja": "癌は早期に見つかればしばしば治せる。",
+"level": 2,
+"derived": [],
+"dj": [
+"糖尿病",
+"肺炎",
+"貧血"
+],
+"de": [
+"cancel",
+"canker",
+"candor"
+]
+},
+{
+"word": "tumor",
+"pos": "名",
+"meaning": "腫瘍、できもの",
+"ipa": "/ˈtuːmər/",
+"example": "The scan showed a small tumor in his brain.",
+"form": "tumor",
+"example_ja": "検査で彼の脳に小さな腫瘍が見つかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"傷跡",
+"骨折",
+"発疹"
+],
+"de": [
+"tumble",
+"rumor",
+"humor"
+]
+},
+{
+"word": "fever",
+"pos": "名",
+"meaning": "熱、発熱、熱狂",
+"ipa": "/ˈfiːvər/",
+"example": "The boy had a high fever and could not get out of bed.",
+"form": "fever",
+"example_ja": "その少年は高熱で、ベッドから起き上がれなかった。",
+"level": 2,
+"derived": [
+"feverish 形 熱のある"
+],
+"dj": [
+"寒気",
+"咳",
+"頭痛"
+],
+"de": [
+"fervor",
+"favor",
+"feeder"
+]
+},
+{
+"word": "cough",
+"pos": "動",
+"meaning": "咳をする",
+"ipa": "/kɔːf/",
+"example": "He coughed several times and asked for a glass of water.",
+"form": "coughed",
+"example_ja": "彼は何度か咳をして、水を一杯頼んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"くしゃみをする",
+"あくびをする",
+"嘔吐する"
+],
+"de": [
+"cuff",
+"laugh",
+"couch"
+]
+},
+{
+"word": "pain",
+"pos": "名",
+"meaning": "痛み、苦痛",
+"ipa": "/peɪn/",
+"example": "She felt a sharp pain in her right knee when she stood up.",
+"form": "pain",
+"example_ja": "立ち上がると、彼女は右膝に鋭い痛みを感じた。",
+"level": 1,
+"derived": [
+"painful 形 痛い"
+],
+"dj": [
+"喜び",
+"重荷",
+"傷"
+],
+"de": [
+"pane",
+"pawn",
+"plain"
+]
+},
+{
+"word": "wound",
+"pos": "名",
+"meaning": "傷、負傷",
+"ipa": "/wuːnd/",
+"example": "The nurse cleaned the wound and covered it with a bandage.",
+"form": "wound",
+"example_ja": "看護師は傷口を洗い、包帯で覆った。",
+"level": 2,
+"derived": [
+"wounded 形 傷ついた"
+],
+"dj": [
+"怪物",
+"痕跡",
+"腫れ"
+],
+"de": [
+"wand",
+"would",
+"bound"
+]
+},
+{
+"word": "bleed",
+"pos": "動",
+"meaning": "出血する",
+"ipa": "/bliːd/",
+"example": "His nose began to bleed after he was hit by the ball.",
+"form": "bleed",
+"example_ja": "ボールが当たって、彼は鼻血が出始めた。",
+"level": 2,
+"derived": [
+"blood 名 血"
+],
+"dj": [
+"腫れる",
+"治る",
+"震える"
+],
+"de": [
+"breed",
+"bless",
+"blend"
+]
+},
+{
+"word": "fracture",
+"pos": "名",
+"meaning": "骨折、ひび",
+"ipa": "/ˈfræktʃər/",
+"example": "An X-ray showed a fracture in his left arm.",
+"form": "fracture",
+"example_ja": "レントゲンで彼の左腕に骨折が見つかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"捻挫",
+"脱臼",
+"打撲"
+],
+"de": [
+"fraction",
+"structure",
+"feature"
+]
+},
+{
+"word": "bruise",
+"pos": "名",
+"meaning": "あざ、打撲傷",
+"ipa": "/bruːz/",
+"example": "She had a large bruise on her arm after falling off the bike.",
+"form": "bruise",
+"example_ja": "自転車から落ちて、彼女の腕には大きなあざができた。",
+"level": 3,
+"derived": [],
+"dj": [
+"やけど",
+"虫刺され",
+"切り傷"
+],
+"de": [
+"cruise",
+"bruin",
+"brush"
+]
+},
+{
+"word": "sprain",
+"pos": "動",
+"meaning": "〜を捻挫する",
+"ipa": "/spreɪn/",
+"example": "He sprained his ankle while playing soccer on Sunday.",
+"form": "sprained",
+"example_ja": "彼は日曜日にサッカーをしていて足首を捻挫した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を骨折する",
+"〜を切る",
+"〜を焼く"
+],
+"de": [
+"strain",
+"spray",
+"stain"
+]
+},
+{
+"word": "swell",
+"pos": "動",
+"meaning": "腫れる、膨らむ",
+"ipa": "/swel/",
+"example": "Her foot began to swell soon after she hurt it.",
+"form": "swell",
+"example_ja": "痛めてまもなく、彼女の足は腫れ始めた。",
+"level": 3,
+"derived": [
+"swelling 名 腫れ"
+],
+"dj": [
+"縮む",
+"乾く",
+"痛む"
+],
+"de": [
+"spell",
+"smell",
+"sweat"
+]
+},
+{
+"word": "inflammation",
+"pos": "名",
+"meaning": "炎症",
+"ipa": "/ˌɪnfləˈmeɪʃən/",
+"example": "The medicine reduces inflammation and relieves the pain.",
+"form": "inflammation",
+"example_ja": "その薬は炎症を抑えて痛みをやわらげる。",
+"level": 3,
+"derived": [
+"inflame 動 〜を炎症させる"
+],
+"dj": [
+"感染",
+"出血",
+"麻痺"
+],
+"de": [
+"information",
+"inflation",
+"flammable"
+]
+},
+{
+"word": "pill",
+"pos": "名",
+"meaning": "錠剤、丸薬",
+"ipa": "/pɪl/",
+"example": "Take one pill after each meal with plenty of water.",
+"form": "pill",
+"example_ja": "毎食後に水をたっぷりと一緒に錠剤を1つ飲みなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"注射",
+"軟膏",
+"粉末"
+],
+"de": [
+"pile",
+"pillar",
+"pilot"
+]
+},
+{
+"word": "tablet",
+"pos": "名",
+"meaning": "錠剤、板状のもの",
+"ipa": "/ˈtæblət/",
+"example": "The doctor told him to take two tablets every morning.",
+"form": "tablets",
+"example_ja": "医師は彼に毎朝2錠飲むよう言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"包帯",
+"処方箋",
+"体温計"
+],
+"de": [
+"tablecloth",
+"tackle",
+"talent"
+]
+},
+{
+"word": "capsule",
+"pos": "名",
+"meaning": "カプセル",
+"ipa": "/ˈkæpsəl/",
+"example": "The vitamin comes in a small capsule that is easy to swallow.",
+"form": "capsule",
+"example_ja": "そのビタミン剤は飲み込みやすい小さなカプセルに入っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"瓶",
+"封筒",
+"缶"
+],
+"de": [
+"captive",
+"capital",
+"castle"
+]
+},
+{
+"word": "injection",
+"pos": "名",
+"meaning": "注射",
+"ipa": "/ɪnˈdʒekʃən/",
+"example": "The child cried when the nurse gave him an injection.",
+"form": "injection",
+"example_ja": "看護師が注射をすると、その子は泣いた。",
+"level": 3,
+"derived": [
+"inject 動 〜を注射する"
+],
+"dj": [
+"手術",
+"検査",
+"投薬"
+],
+"de": [
+"inspection",
+"injustice",
+"infection"
+]
+},
+{
+"word": "inject",
+"pos": "動",
+"meaning": "〜を注射する、〜を注入する",
+"ipa": "/ɪnˈdʒekt/",
+"example": "The doctor injected the medicine into the patient's arm.",
+"form": "injected",
+"example_ja": "医師は患者の腕に薬を注射した。",
+"level": 3,
+"derived": [
+"injection 名 注射"
+],
+"dj": [
+"〜を吸い込む",
+"〜を摘出する",
+"〜を塗る"
+],
+"de": [
+"inspect",
+"reject",
+"object"
+]
+},
+{
+"word": "anesthesia",
+"pos": "名",
+"meaning": "麻酔",
+"ipa": "/ˌænəsˈθiːʒə/",
+"example": "The patient was under general anesthesia during the operation.",
+"form": "anesthesia",
+"example_ja": "手術中、患者は全身麻酔をかけられていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"催眠",
+"蘇生",
+"消毒"
+],
+"de": [
+"aesthetic",
+"amnesia",
+"anemia"
+]
+},
+{
+"word": "transplant",
+"pos": "名",
+"meaning": "移植",
+"ipa": "/ˈtrænsplænt/",
+"example": "He needs a kidney transplant to live a normal life.",
+"form": "transplant",
+"example_ja": "彼が普通に暮らすには腎臓移植が必要だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"切除",
+"輸血",
+"移住"
+],
+"de": [
+"transport",
+"transform",
+"plantation"
+]
+},
+{
+"word": "donor",
+"pos": "名",
+"meaning": "提供者、寄付者",
+"ipa": "/ˈdoʊnər/",
+"example": "A suitable donor was found for the girl who needed a new liver.",
+"form": "donor",
+"example_ja": "新しい肝臓を必要とする少女に、適合する提供者が見つかった。",
+"level": 3,
+"derived": [
+"donate 動 〜を寄付する"
+],
+"dj": [
+"受取人",
+"相続人",
+"保証人"
+],
+"de": [
+"donkey",
+"doctor",
+"honor"
+]
+},
+{
+"word": "organ",
+"pos": "名",
+"meaning": "臓器、器官、オルガン",
+"ipa": "/ˈɔːrɡən/",
+"example": "The liver is the largest internal organ in the human body.",
+"form": "organ",
+"example_ja": "肝臓は人体で最大の内臓器官である。",
+"level": 2,
+"derived": [
+"organic 形 有機の"
+],
+"dj": [
+"骨格",
+"血管",
+"神経"
+],
+"de": [
+"origin",
+"organize",
+"argue"
+]
+},
+{
+"word": "tissue",
+"pos": "名",
+"meaning": "(生物の)組織、ティッシュ",
+"ipa": "/ˈtɪʃuː/",
+"example": "Muscle tissue needs protein in order to grow and repair itself.",
+"form": "tissue",
+"example_ja": "筋肉組織が成長し修復されるにはタンパク質が必要だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"細菌",
+"分泌物",
+"骨髄"
+],
+"de": [
+"issue",
+"tickle",
+"texture"
+]
+},
+{
+"word": "cell",
+"pos": "名",
+"meaning": "細胞、独房",
+"ipa": "/sel/",
+"example": "Every living thing is made up of one or more cells.",
+"form": "cells",
+"example_ja": "あらゆる生物は1つ以上の細胞でできている。",
+"level": 2,
+"derived": [
+"cellular 形 細胞の"
+],
+"dj": [
+"原子",
+"分子",
+"遺伝子"
+],
+"de": [
+"sell",
+"seal",
+"shell"
+]
+},
+{
+"word": "artery",
+"pos": "名",
+"meaning": "動脈",
+"ipa": "/ˈɑːrtəri/",
+"example": "Fat can build up inside an artery and block the flow of blood.",
+"form": "artery",
+"example_ja": "脂肪が動脈の内側にたまり、血流をふさぐことがある。",
+"level": 3,
+"derived": [
+"arterial 形 動脈の"
+],
+"dj": [
+"静脈",
+"気管",
+"食道"
+],
+"de": [
+"article",
+"artisan",
+"army"
+]
+},
+{
+"word": "vein",
+"pos": "名",
+"meaning": "静脈、血管",
+"ipa": "/veɪn/",
+"example": "The nurse found a vein in his arm and took some blood.",
+"form": "vein",
+"example_ja": "看護師は彼の腕の静脈を見つけ、血液を採取した。",
+"level": 3,
+"derived": [],
+"dj": [
+"動脈",
+"関節",
+"筋肉"
+],
+"de": [
+"vain",
+"rein",
+"vane"
+]
+},
+{
+"word": "lung",
+"pos": "名",
+"meaning": "肺",
+"ipa": "/lʌŋ/",
+"example": "Smoking can seriously damage your lungs over many years.",
+"form": "lungs",
+"example_ja": "喫煙は長年かけて肺に深刻な害を与えることがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"胃",
+"腎臓",
+"心臓"
+],
+"de": [
+"lunch",
+"long",
+"lang"
+]
+},
+{
+"word": "kidney",
+"pos": "名",
+"meaning": "腎臓",
+"ipa": "/ˈkɪdni/",
+"example": "The kidneys remove waste from the blood and produce urine.",
+"form": "kidneys",
+"example_ja": "腎臓は血液から老廃物を取り除き、尿を作る。",
+"level": 3,
+"derived": [],
+"dj": [
+"肝臓",
+"膀胱",
+"腸"
+],
+"de": [
+"kidnap",
+"kindly",
+"kitchen"
+]
+},
+{
+"word": "liver",
+"pos": "名",
+"meaning": "肝臓",
+"ipa": "/ˈlɪvər/",
+"example": "Drinking too much alcohol can damage the liver.",
+"form": "liver",
+"example_ja": "飲酒しすぎると肝臓を傷めることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"脾臓",
+"膵臓",
+"胆汁"
+],
+"de": [
+"lover",
+"river",
+"deliver"
+]
+},
+{
+"word": "stomach",
+"pos": "名",
+"meaning": "胃、腹",
+"ipa": "/ˈstʌmək/",
+"example": "He had a pain in his stomach after eating too much.",
+"form": "stomach",
+"example_ja": "食べすぎて、彼は胃に痛みを感じた。",
+"level": 2,
+"derived": [],
+"dj": [
+"背中",
+"喉",
+"胸"
+],
+"de": [
+"stomp",
+"stamina",
+"starch"
+]
+},
+{
+"word": "muscle",
+"pos": "名",
+"meaning": "筋肉",
+"ipa": "/ˈmʌsəl/",
+"example": "Regular exercise helps build strong muscles.",
+"form": "muscles",
+"example_ja": "定期的な運動は強い筋肉をつくるのに役立つ。",
+"level": 2,
+"derived": [
+"muscular 形 筋肉の"
+],
+"dj": [
+"関節",
+"腱",
+"皮膚"
+],
+"de": [
+"mussel",
+"tussle",
+"mustard"
+]
+},
+{
+"word": "bone",
+"pos": "名",
+"meaning": "骨",
+"ipa": "/boʊn/",
+"example": "Calcium is important for keeping your bones strong.",
+"form": "bones",
+"example_ja": "カルシウムは骨を丈夫に保つために重要である。",
+"level": 1,
+"derived": [],
+"dj": [
+"歯",
+"血",
+"皮"
+],
+"de": [
+"born",
+"bound",
+"bond"
+]
+},
+{
+"word": "joint",
+"pos": "名",
+"meaning": "関節、継ぎ目",
+"ipa": "/dʒɔɪnt/",
+"example": "Many elderly people suffer from pain in their joints.",
+"form": "joints",
+"example_ja": "多くの高齢者が関節の痛みに苦しんでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"筋肉",
+"背骨",
+"腱"
+],
+"de": [
+"point",
+"joist",
+"jolt"
+]
+},
+{
+"word": "spine",
+"pos": "名",
+"meaning": "背骨、脊柱",
+"ipa": "/spaɪn/",
+"example": "The accident injured his spine, and he cannot walk now.",
+"form": "spine",
+"example_ja": "事故で彼は背骨を損傷し、今は歩けない。",
+"level": 3,
+"derived": [
+"spinal 形 脊椎の"
+],
+"dj": [
+"肋骨",
+"頭蓋骨",
+"骨盤"
+],
+"de": [
+"spin",
+"spice",
+"shine"
+]
+},
+{
+"word": "skull",
+"pos": "名",
+"meaning": "頭蓋骨",
+"ipa": "/skʌl/",
+"example": "The helmet protects your skull if you fall from your bike.",
+"form": "skull",
+"example_ja": "自転車から落ちたとき、ヘルメットが頭蓋骨を守ってくれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"背骨",
+"あご",
+"顔面"
+],
+"de": [
+"scull",
+"skill",
+"scold"
+]
+},
+{
+"word": "nerve",
+"pos": "名",
+"meaning": "神経、度胸",
+"ipa": "/nɜːrv/",
+"example": "The nerve in his tooth was badly damaged.",
+"form": "nerve",
+"example_ja": "彼の歯の神経はひどく傷ついていた。",
+"level": 2,
+"derived": [
+"nervous 形 神経質な"
+],
+"dj": [
+"血管",
+"筋",
+"細胞"
+],
+"de": [
+"serve",
+"nurse",
+"swerve"
+]
+},
+{
+"word": "pulse",
+"pos": "名",
+"meaning": "脈拍、鼓動",
+"ipa": "/pʌls/",
+"example": "The doctor checked the old man's pulse and listened to his chest.",
+"form": "pulse",
+"example_ja": "医師は老人の脈をとり、胸の音を聞いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"体温",
+"血圧",
+"呼吸"
+],
+"de": [
+"pulp",
+"purse",
+"impulse"
+]
+},
+{
+"word": "stroke",
+"pos": "名",
+"meaning": "脳卒中、一撃",
+"ipa": "/stroʊk/",
+"example": "Her grandfather had a stroke and lost the use of his right hand.",
+"form": "stroke",
+"example_ja": "彼女の祖父は脳卒中になり、右手が使えなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"心筋梗塞",
+"てんかん",
+"打撲"
+],
+"de": [
+"stroll",
+"strike",
+"stoke"
+]
+},
+{
+"word": "diabetes",
+"pos": "名",
+"meaning": "糖尿病",
+"ipa": "/ˌdaɪəˈbiːtiːz/",
+"example": "People with diabetes must watch how much sugar they eat.",
+"form": "diabetes",
+"example_ja": "糖尿病の人は糖分の摂取量に気をつけなければならない。",
+"level": 3,
+"derived": [
+"diabetic 形 糖尿病の"
+],
+"dj": [
+"高血圧",
+"貧血",
+"喘息"
+],
+"de": [
+"diagnosis",
+"dialect",
+"debate"
+]
+},
+{
+"word": "asthma",
+"pos": "名",
+"meaning": "喘息",
+"ipa": "/ˈæzmə/",
+"example": "Cold air can cause an asthma attack in some children.",
+"form": "asthma",
+"example_ja": "冷たい空気が、子どもによっては喘息の発作を引き起こすことがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"肺炎",
+"花粉症",
+"気管支炎"
+],
+"de": [
+"aroma",
+"stigma",
+"anemia"
+]
+},
+{
+"word": "arthritis",
+"pos": "名",
+"meaning": "関節炎",
+"ipa": "/ɑːrˈθraɪtɪs/",
+"example": "My grandmother has arthritis, so she finds it hard to open jars.",
+"form": "arthritis",
+"example_ja": "祖母は関節炎なので、瓶を開けるのが難しい。",
+"level": 3,
+"derived": [],
+"dj": [
+"骨粗しょう症",
+"腰痛",
+"筋肉痛"
+],
+"de": [
+"artistic",
+"arthropod",
+"appendicitis"
+]
+},
+{
+"word": "pneumonia",
+"pos": "名",
+"meaning": "肺炎",
+"ipa": "/nuːˈmoʊniə/",
+"example": "The old man caught pneumonia and was taken to the hospital.",
+"form": "pneumonia",
+"example_ja": "その老人は肺炎にかかり、病院に運ばれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"気管支炎",
+"結核",
+"胃炎"
+],
+"de": [
+"pneumatic",
+"harmonica",
+"ammonia"
+]
+},
+{
+"word": "influenza",
+"pos": "名",
+"meaning": "インフルエンザ",
+"ipa": "/ˌɪnfluˈenzə/",
+"example": "Influenza spreads quickly in schools during the winter.",
+"form": "Influenza",
+"example_ja": "インフルエンザは冬の間、学校で急速に広がる。",
+"level": 3,
+"derived": [],
+"dj": [
+"風邪",
+"麻疹",
+"水痘"
+],
+"de": [
+"influence",
+"affluence",
+"confluence"
+]
+},
+{
+"word": "measles",
+"pos": "名",
+"meaning": "はしか",
+"ipa": "/ˈmiːzəlz/",
+"example": "Measles can be prevented by a simple vaccine.",
+"form": "Measles",
+"example_ja": "はしかは簡単なワクチンで予防できる。",
+"level": 3,
+"derived": [],
+"dj": [
+"風疹",
+"水ぼうそう",
+"おたふく風邪"
+],
+"de": [
+"measure",
+"muscles",
+"meals"
+]
+},
+{
+"word": "malaria",
+"pos": "名",
+"meaning": "マラリア",
+"ipa": "/məˈleriə/",
+"example": "Malaria is spread by mosquitoes in warm tropical regions.",
+"form": "Malaria",
+"example_ja": "マラリアは暖かい熱帯地域で蚊によって広まる。",
+"level": 3,
+"derived": [],
+"dj": [
+"コレラ",
+"赤痢",
+"黄熱病"
+],
+"de": [
+"malice",
+"Maria",
+"material"
+]
+},
+{
+"word": "tuberculosis",
+"pos": "名",
+"meaning": "結核",
+"ipa": "/tuːˌbɜːrkjəˈloʊsɪs/",
+"example": "Tuberculosis was once a major killer in Japan.",
+"form": "Tuberculosis",
+"example_ja": "結核はかつて日本で主要な死因であった。",
+"level": 3,
+"derived": [],
+"dj": [
+"肺癌",
+"喘息",
+"ペスト"
+],
+"de": [
+"tuberous",
+"turbulence",
+"tuition"
+]
+},
+{
+"word": "plague",
+"pos": "名",
+"meaning": "疫病、ペスト、(害虫などの)大発生",
+"ipa": "/pleɪɡ/",
+"example": "The plague killed millions of people in Europe in the Middle Ages.",
+"form": "plague",
+"example_ja": "中世ヨーロッパでは、疫病が何百万もの人々の命を奪った。",
+"level": 3,
+"derived": [],
+"dj": [
+"洪水",
+"飢饉",
+"戦争"
+],
+"de": [
+"plaque",
+"plain",
+"league"
+]
+},
+{
+"word": "pandemic",
+"pos": "名",
+"meaning": "世界的流行病、パンデミック",
+"ipa": "/pænˈdemɪk/",
+"example": "The pandemic changed the way many people work and study.",
+"form": "pandemic",
+"example_ja": "パンデミックは多くの人の働き方や学び方を変えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地域的な風土病",
+"個人の持病",
+"食中毒"
+],
+"de": [
+"panic",
+"endemic",
+"academic"
+]
+},
+{
+"word": "outbreak",
+"pos": "名",
+"meaning": "(病気・戦争などの)発生、勃発",
+"ipa": "/ˈaʊtbreɪk/",
+"example": "An outbreak of food poisoning occurred at the school.",
+"form": "outbreak",
+"example_ja": "その学校で食中毒が発生した。",
+"level": 3,
+"derived": [],
+"dj": [
+"終息",
+"予防",
+"治療"
+],
+"de": [
+"breakout",
+"outlook",
+"outcome"
+]
+},
+{
+"word": "quarantine",
+"pos": "名",
+"meaning": "検疫、隔離",
+"ipa": "/ˈkwɔːrəntiːn/",
+"example": "Travelers from the area were kept in quarantine for two weeks.",
+"form": "quarantine",
+"example_ja": "その地域からの旅行者は2週間隔離された。",
+"level": 3,
+"derived": [],
+"dj": [
+"免疫",
+"消毒",
+"入院"
+],
+"de": [
+"quarter",
+"quantity",
+"guarantee"
+]
+},
+{
+"word": "pathogen",
+"pos": "名",
+"meaning": "病原体",
+"ipa": "/ˈpæθədʒən/",
+"example": "A pathogen is a tiny organism that causes disease.",
+"form": "pathogen",
+"example_ja": "病原体とは病気を引き起こす微小な生物である。",
+"level": 3,
+"derived": [
+"pathogenic 形 病原性の"
+],
+"dj": [
+"抗体",
+"酵素",
+"毒素"
+],
+"de": [
+"patriot",
+"oxygen",
+"pathway"
+]
+},
+{
+"word": "parasite",
+"pos": "名",
+"meaning": "寄生生物、寄生虫",
+"ipa": "/ˈpærəsaɪt/",
+"example": "A parasite lives on or inside another animal and takes its food.",
+"form": "parasite",
+"example_ja": "寄生生物は他の動物の体表や体内に住み、栄養を奪う。",
+"level": 3,
+"derived": [],
+"dj": [
+"捕食者",
+"宿主",
+"共生者"
+],
+"de": [
+"parachute",
+"paradise",
+"pesticide"
+]
+},
+{
+"word": "germ",
+"pos": "名",
+"meaning": "細菌、病原菌、芽",
+"ipa": "/dʒɜːrm/",
+"example": "Washing your hands removes germs and helps you stay healthy.",
+"form": "germs",
+"example_ja": "手を洗うと細菌が取り除かれ、健康を保つのに役立つ。",
+"level": 2,
+"derived": [
+"germinate 動 発芽する"
+],
+"dj": [
+"汚れ",
+"毒",
+"ほこり"
+],
+"de": [
+"gem",
+"term",
+"jam"
+]
+},
+{
+"word": "antibody",
+"pos": "名",
+"meaning": "抗体",
+"ipa": "/ˈæntɪbɑːdi/",
+"example": "The body makes antibodies to fight a virus it has met before.",
+"form": "antibodies",
+"example_ja": "体は、以前に出会ったウイルスと戦うために抗体をつくる。",
+"level": 3,
+"derived": [],
+"dj": [
+"抗生物質",
+"白血球",
+"血清"
+],
+"de": [
+"antique",
+"anybody",
+"antibiotic"
+]
+},
+{
+"word": "hormone",
+"pos": "名",
+"meaning": "ホルモン",
+"ipa": "/ˈhɔːrmoʊn/",
+"example": "Hormones control many body functions, including growth.",
+"form": "Hormones",
+"example_ja": "ホルモンは成長を含む多くの体の機能を調節する。",
+"level": 3,
+"derived": [],
+"dj": [
+"酵素",
+"染色体",
+"栄養素"
+],
+"de": [
+"harmony",
+"hormonal",
+"humane"
+]
+},
+{
+"word": "insulin",
+"pos": "名",
+"meaning": "インスリン",
+"ipa": "/ˈɪnsəlɪn/",
+"example": "People with diabetes may need to take insulin every day.",
+"form": "insulin",
+"example_ja": "糖尿病の人は毎日インスリンを打つ必要があるかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"ビタミン",
+"コレステロール",
+"ホルモン剤"
+],
+"de": [
+"insult",
+"insulate",
+"inspire"
+]
+},
+{
+"word": "cholesterol",
+"pos": "名",
+"meaning": "コレステロール",
+"ipa": "/kəˈlestəroʊl/",
+"example": "Eating too much fried food can raise your cholesterol level.",
+"form": "cholesterol",
+"example_ja": "揚げ物を食べすぎるとコレステロール値が上がることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"血糖",
+"塩分",
+"繊維質"
+],
+"de": [
+"chlorine",
+"chocolate",
+"cholera"
+]
+},
+{
+"word": "diagnosis",
+"pos": "名",
+"meaning": "診断",
+"ipa": "/ˌdaɪəɡˈnoʊsɪs/",
+"example": "An early diagnosis gave him a better chance of recovery.",
+"form": "diagnosis",
+"example_ja": "早期の診断により、彼の回復の見込みは高まった。",
+"level": 3,
+"derived": [
+"diagnostic 形 診断の"
+],
+"dj": [
+"処方",
+"手術",
+"予防"
+],
+"de": [
+"diagram",
+"prognosis",
+"dialogue"
+]
+},
+{
+"word": "prognosis",
+"pos": "名",
+"meaning": "予後、病状の見通し",
+"ipa": "/prɑːɡˈnoʊsɪs/",
+"example": "The doctor said the prognosis for the patient was good.",
+"form": "prognosis",
+"example_ja": "医師は、患者の予後は良好だと述べた。",
+"level": 3,
+"derived": [],
+"dj": [
+"診断",
+"原因",
+"病歴"
+],
+"de": [
+"progress",
+"diagnosis",
+"prognostic"
+]
+},
+{
+"word": "remission",
+"pos": "名",
+"meaning": "(病気の)寛解、軽減",
+"ipa": "/rɪˈmɪʃən/",
+"example": "After two years of treatment, her cancer went into remission.",
+"form": "remission",
+"example_ja": "2年間の治療の後、彼女の癌は寛解した。",
+"level": 3,
+"derived": [],
+"dj": [
+"再発",
+"転移",
+"悪化"
+],
+"de": [
+"permission",
+"admission",
+"mission"
+]
+},
+{
+"word": "relapse",
+"pos": "名",
+"meaning": "(病気の)再発、ぶり返し",
+"ipa": "/ˈriːlæps/",
+"example": "He suffered a relapse and had to go back to the hospital.",
+"form": "relapse",
+"example_ja": "彼は病気がぶり返し、病院に戻らなければならなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"回復",
+"発症",
+"合併症"
+],
+"de": [
+"collapse",
+"elapse",
+"release"
+]
+},
+{
+"word": "syndrome",
+"pos": "名",
+"meaning": "症候群",
+"ipa": "/ˈsɪndroʊm/",
+"example": "Down syndrome is caused by an extra copy of a chromosome.",
+"form": "syndrome",
+"example_ja": "ダウン症候群は染色体が1本余分にあることで起こる。",
+"level": 3,
+"derived": [],
+"dj": [
+"伝染病",
+"後遺症",
+"発作"
+],
+"de": [
+"syndicate",
+"symptom",
+"symbol"
+]
+},
+{
+"word": "dementia",
+"pos": "名",
+"meaning": "認知症",
+"ipa": "/dɪˈmenʃə/",
+"example": "The number of people with dementia is growing in aging societies.",
+"form": "dementia",
+"example_ja": "高齢化社会では認知症の人の数が増えている。",
+"level": 3,
+"derived": [],
+"dj": [
+"統合失調症",
+"うつ病",
+"不眠症"
+],
+"de": [
+"dimension",
+"mention",
+"demand"
+]
+},
+{
+"word": "depression",
+"pos": "名",
+"meaning": "うつ病、不況、くぼみ",
+"ipa": "/dɪˈpreʃən/",
+"example": "He suffered from depression after losing his job.",
+"form": "depression",
+"example_ja": "彼は失業後にうつ病に苦しんだ。",
+"level": 3,
+"derived": [
+"depress 動 〜を落ち込ませる"
+],
+"dj": [
+"興奮",
+"好況",
+"幻覚"
+],
+"de": [
+"expression",
+"impression",
+"suppression"
+]
+},
+{
+"word": "paralyze",
+"pos": "動",
+"meaning": "〜を麻痺させる",
+"ipa": "/ˈpærəlaɪz/",
+"example": "The disease paralyzed his legs when he was a small child.",
+"form": "paralyzed",
+"example_ja": "その病気で、彼は幼いころ両脚が麻痺した。",
+"level": 3,
+"derived": [
+"paralysis 名 麻痺"
+],
+"dj": [
+"〜を切断する",
+"〜を治療する",
+"〜を縛る"
+],
+"de": [
+"analyze",
+"penalize",
+"parallel"
+]
+},
+{
+"word": "handicap",
+"pos": "名",
+"meaning": "(身体的・精神的な)障害、不利な条件",
+"ipa": "/ˈhændikæp/",
+"example": "Poor eyesight was not a handicap for her as a musician.",
+"form": "handicap",
+"example_ja": "視力の弱さは、音楽家としての彼女には不利にならなかった。",
+"level": 3,
+"derived": [
+"handicapped 形 障害のある"
+],
+"dj": [
+"特権",
+"才能",
+"目標"
+],
+"de": [
+"handicraft",
+"candidate",
+"handsome"
+]
+},
+{
+"word": "disability",
+"pos": "名",
+"meaning": "障害、無力",
+"ipa": "/ˌdɪsəˈbɪləti/",
+"example": "The new building has ramps for people with a disability.",
+"form": "disability",
+"example_ja": "その新しい建物には障害のある人のためのスロープがある。",
+"level": 3,
+"derived": [
+"disabled 形 障害のある"
+],
+"dj": [
+"能力",
+"責任",
+"権利"
+],
+"de": [
+"inability",
+"stability",
+"liability"
+]
+},
+{
+"word": "rehabilitation",
+"pos": "名",
+"meaning": "リハビリ、社会復帰",
+"ipa": "/ˌriːəˌbɪlɪˈteɪʃən/",
+"example": "Rehabilitation helped him walk again after the accident.",
+"form": "Rehabilitation",
+"example_ja": "リハビリのおかげで、彼は事故の後再び歩けるようになった。",
+"level": 3,
+"derived": [
+"rehabilitate 動 〜を社会復帰させる"
+],
+"dj": [
+"入院",
+"手術",
+"予防接種"
+],
+"de": [
+"habitation",
+"relaxation",
+"renovation"
+]
+},
+{
+"word": "ambulance",
+"pos": "名",
+"meaning": "救急車",
+"ipa": "/ˈæmbjələns/",
+"example": "Someone called an ambulance as soon as the man fell down.",
+"form": "ambulance",
+"example_ja": "男性が倒れるとすぐ、誰かが救急車を呼んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"消防車",
+"霊柩車",
+"パトカー"
+],
+"de": [
+"ambition",
+"ambiance",
+"abundance"
+]
+},
+{
+"word": "stretcher",
+"pos": "名",
+"meaning": "担架",
+"ipa": "/ˈstretʃər/",
+"example": "The injured player was carried off the field on a stretcher.",
+"form": "stretcher",
+"example_ja": "けがをした選手は担架でフィールドから運び出された。",
+"level": 3,
+"derived": [],
+"dj": [
+"車椅子",
+"松葉杖",
+"寝袋"
+],
+"de": [
+"stretch",
+"teacher",
+"stature"
+]
+},
+{
+"word": "bandage",
+"pos": "名",
+"meaning": "包帯",
+"ipa": "/ˈbændɪdʒ/",
+"example": "She wrapped a bandage around his injured finger.",
+"form": "bandage",
+"example_ja": "彼女は彼のけがをした指に包帯を巻いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"絆創膏",
+"眼帯",
+"ギプス"
+],
+"de": [
+"baggage",
+"bondage",
+"bandit"
+]
+},
+{
+"word": "crutch",
+"pos": "名",
+"meaning": "松葉杖",
+"ipa": "/krʌtʃ/",
+"example": "He walked with crutches for a month after breaking his leg.",
+"form": "crutches",
+"example_ja": "彼は脚を折ってから1か月間、松葉杖で歩いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"車椅子",
+"補聴器",
+"義足"
+],
+"de": [
+"crush",
+"clutch",
+"couch"
+]
+},
+{
+"word": "syringe",
+"pos": "名",
+"meaning": "注射器",
+"ipa": "/səˈrɪndʒ/",
+"example": "The nurse filled the syringe with the vaccine.",
+"form": "syringe",
+"example_ja": "看護師は注射器にワクチンを満たした。",
+"level": 3,
+"derived": [],
+"dj": [
+"体温計",
+"ピンセット",
+"メス"
+],
+"de": [
+"syrup",
+"sirens",
+"surge"
+]
+},
+{
+"word": "thermometer",
+"pos": "名",
+"meaning": "体温計、温度計",
+"ipa": "/θərˈmɑːmɪtər/",
+"example": "The mother put a thermometer under the child's arm.",
+"form": "thermometer",
+"example_ja": "母親は子どもの脇の下に体温計を入れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"湿度計",
+"気圧計",
+"顕微鏡"
+],
+"de": [
+"thermos",
+"barometer",
+"diameter"
+]
+},
+{
+"word": "stethoscope",
+"pos": "名",
+"meaning": "聴診器",
+"ipa": "/ˈsteθəskoʊp/",
+"example": "The doctor listened to her heart with a stethoscope.",
+"form": "stethoscope",
+"example_ja": "医師は聴診器で彼女の心臓の音を聞いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"顕微鏡",
+"望遠鏡",
+"体温計"
+],
+"de": [
+"telescope",
+"microscope",
+"horoscope"
+]
+},
+{
+"word": "prescription",
+"pos": "名",
+"meaning": "処方箋、処方",
+"ipa": "/prɪˈskrɪpʃən/",
+"example": "You need a prescription to buy this kind of medicine.",
+"form": "prescription",
+"example_ja": "この種の薬を買うには処方箋が必要だ。",
+"level": 3,
+"derived": [
+"prescribe 動 〜を処方する"
+],
+"dj": [
+"説明書",
+"診断書",
+"領収書"
+],
+"de": [
+"subscription",
+"description",
+"perception"
+]
+},
+{
+"word": "medication",
+"pos": "名",
+"meaning": "薬、薬物治療",
+"ipa": "/ˌmedɪˈkeɪʃən/",
+"example": "She has been on medication for high blood pressure for years.",
+"form": "medication",
+"example_ja": "彼女は何年も高血圧の薬を飲んでいる。",
+"level": 3,
+"derived": [
+"medicate 動 〜に投薬する"
+],
+"dj": [
+"瞑想",
+"手術",
+"栄養補給"
+],
+"de": [
+"meditation",
+"education",
+"medicine"
+]
+},
+{
+"word": "medicine",
+"pos": "名",
+"meaning": "薬、医学",
+"ipa": "/ˈmedsən/",
+"example": "He decided to study medicine because he wanted to help sick people.",
+"form": "medicine",
+"example_ja": "彼は病気の人を助けたくて医学を学ぶことにした。",
+"level": 1,
+"derived": [
+"medical 形 医学の"
+],
+"dj": [
+"薬局",
+"看護",
+"化学"
+],
+"de": [
+"medium",
+"magazine",
+"machine"
+]
+},
+{
+"word": "drug",
+"pos": "名",
+"meaning": "薬、麻薬",
+"ipa": "/drʌɡ/",
+"example": "The new drug has shown promising results in clinical trials.",
+"form": "drug",
+"example_ja": "その新薬は臨床試験で有望な結果を示している。",
+"level": 2,
+"derived": [],
+"dj": [
+"毒",
+"食品",
+"化粧品"
+],
+"de": [
+"drag",
+"dream",
+"drum"
+]
+},
+{
+"word": "sedative",
+"pos": "名",
+"meaning": "鎮静剤",
+"ipa": "/ˈsedətɪv/",
+"example": "The doctor gave him a sedative to help him sleep.",
+"form": "sedative",
+"example_ja": "医師は彼が眠れるよう鎮静剤を与えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"興奮剤",
+"解熱剤",
+"下剤"
+],
+"de": [
+"sedan",
+"negative",
+"sensitive"
+]
+},
+{
+"word": "narcotic",
+"pos": "名",
+"meaning": "麻薬、麻酔薬",
+"ipa": "/nɑːrˈkɑːtɪk/",
+"example": "Narcotics are strictly controlled by law in most countries.",
+"form": "Narcotics",
+"example_ja": "麻薬はほとんどの国で法律により厳しく規制されている。",
+"level": 3,
+"derived": [],
+"dj": [
+"抗生物質",
+"ビタミン剤",
+"漢方薬"
+],
+"de": [
+"narrative",
+"neurotic",
+"nostalgic"
+]
+},
+{
+"word": "overdose",
+"pos": "名",
+"meaning": "(薬の)過剰摂取",
+"ipa": "/ˈoʊvərdoʊs/",
+"example": "An overdose of sleeping pills nearly killed her.",
+"form": "overdose",
+"example_ja": "睡眠薬の過剰摂取で、彼女は危うく死ぬところだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"副作用",
+"処方",
+"禁断症状"
+],
+"de": [
+"overall",
+"overflow",
+"oversee"
+]
+},
+{
+"word": "withdrawal",
+"pos": "名",
+"meaning": "禁断症状、撤退、引き出し",
+"ipa": "/wɪðˈdrɔːəl/",
+"example": "The patient suffered painful withdrawal after he stopped taking the drug.",
+"form": "withdrawal",
+"example_ja": "その薬をやめた後、患者はつらい禁断症状に苦しんだ。",
+"level": 3,
+"derived": [
+"withdraw 動 〜を引っ込める"
+],
+"dj": [
+"依存",
+"中毒",
+"免疫"
+],
+"de": [
+"withdraw",
+"draw",
+"withhold"
+]
+},
+{
+"word": "sneeze",
+"pos": "動",
+"meaning": "くしゃみをする",
+"ipa": "/sniːz/",
+"example": "I always sneeze when there is a lot of pollen in the air.",
+"form": "sneeze",
+"example_ja": "空気中に花粉が多いと、私はいつもくしゃみが出る。",
+"level": 2,
+"derived": [],
+"dj": [
+"咳をする",
+"あくびをする",
+"しゃっくりをする"
+],
+"de": [
+"freeze",
+"squeeze",
+"sneak"
+]
+},
+{
+"word": "faint",
+"pos": "動",
+"meaning": "気絶する、失神する",
+"ipa": "/feɪnt/",
+"example": "Several students fainted in the heat during the ceremony.",
+"form": "fainted",
+"example_ja": "式典の間、暑さで数人の生徒が気を失った。",
+"level": 3,
+"derived": [],
+"dj": [
+"目覚める",
+"眠り込む",
+"震える"
+],
+"de": [
+"feint",
+"paint",
+"faith"
+]
+},
+{
+"word": "dizzy",
+"pos": "形",
+"meaning": "めまいがする",
+"ipa": "/ˈdɪzi/",
+"example": "She felt dizzy when she stood up too quickly.",
+"form": "dizzy",
+"example_ja": "急に立ち上がったので、彼女はめまいがした。",
+"level": 3,
+"derived": [
+"dizziness 名 めまい"
+],
+"dj": [
+"吐き気がする",
+"眠い",
+"ぼんやりした"
+],
+"de": [
+"busy",
+"dusty",
+"fizzy"
+]
+},
+{
+"word": "nausea",
+"pos": "名",
+"meaning": "吐き気",
+"ipa": "/ˈnɔːziə/",
+"example": "The medicine can cause nausea in some people.",
+"form": "nausea",
+"example_ja": "その薬は人によっては吐き気を引き起こすことがある。",
+"level": 3,
+"derived": [
+"nauseous 形 吐き気がする"
+],
+"dj": [
+"腹痛",
+"頭痛",
+"悪寒"
+],
+"de": [
+"noise",
+"nuisance",
+"nursery"
+]
+},
+{
+"word": "vomit",
+"pos": "動",
+"meaning": "〜を吐く、嘔吐する",
+"ipa": "/ˈvɑːmɪt/",
+"example": "The child felt sick and vomited on the floor.",
+"form": "vomited",
+"example_ja": "その子は気分が悪くなり、床に吐いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を飲み込む",
+"〜を噛む",
+"〜を排出する"
+],
+"de": [
+"summit",
+"vomiting",
+"comet"
+]
+},
+{
+"word": "swallow",
+"pos": "動",
+"meaning": "〜を飲み込む",
+"ipa": "/ˈswɑːloʊ/",
+"example": "It hurts to swallow when you have a sore throat.",
+"form": "swallow",
+"example_ja": "喉が痛いと、飲み込むときに痛む。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を吐く",
+"〜を噛む",
+"〜を味わう"
+],
+"de": [
+"follow",
+"swell",
+"shallow"
+]
+},
+{
+"word": "breathe",
+"pos": "動",
+"meaning": "呼吸する",
+"ipa": "/briːð/",
+"example": "The patient could hardly breathe without the oxygen mask.",
+"form": "breathe",
+"example_ja": "患者は酸素マスクなしではほとんど呼吸できなかった。",
+"level": 2,
+"derived": [
+"breath 名 息"
+],
+"dj": [
+"咳き込む",
+"汗をかく",
+"脈打つ"
+],
+"de": [
+"breed",
+"bathe",
+"brief"
+]
+},
+{
+"word": "inhale",
+"pos": "動",
+"meaning": "〜を吸い込む",
+"ipa": "/ɪnˈheɪl/",
+"example": "Firefighters must not inhale the smoke from the burning building.",
+"form": "inhale",
+"example_ja": "消防士は燃えている建物の煙を吸い込んではならない。",
+"level": 3,
+"derived": [
+"exhale 動 〜を吐き出す"
+],
+"dj": [
+"〜を吐き出す",
+"〜を飲み込む",
+"〜を吹く"
+],
+"de": [
+"inherit",
+"enhance",
+"inhabit"
+]
+},
+{
+"word": "exhale",
+"pos": "動",
+"meaning": "息を吐く、〜を吐き出す",
+"ipa": "/eksˈheɪl/",
+"example": "Breathe in slowly through your nose and exhale through your mouth.",
+"form": "exhale",
+"example_ja": "鼻からゆっくり息を吸い、口から吐きなさい。",
+"level": 3,
+"derived": [
+"inhale 動 〜を吸い込む"
+],
+"dj": [
+"息を吸う",
+"あくびをする",
+"咳をする"
+],
+"de": [
+"exhaust",
+"exhibit",
+"explode"
+]
+},
+{
+"word": "heal",
+"pos": "動",
+"meaning": "治る、〜を治す",
+"ipa": "/hiːl/",
+"example": "It took almost two months for the broken bone to heal.",
+"form": "heal",
+"example_ja": "折れた骨が治るのにほぼ2か月かかった。",
+"level": 2,
+"derived": [
+"health 名 健康"
+],
+"dj": [
+"悪化する",
+"広がる",
+"腫れる"
+],
+"de": [
+"hail",
+"heel",
+"hear"
+]
+},
+{
+"word": "relieve",
+"pos": "動",
+"meaning": "〜を和らげる、〜を安心させる",
+"ipa": "/rɪˈliːv/",
+"example": "This cream will relieve the itching in a few minutes.",
+"form": "relieve",
+"example_ja": "このクリームは数分でかゆみを和らげてくれる。",
+"level": 3,
+"derived": [
+"relief 名 安心、軽減"
+],
+"dj": [
+"〜を悪化させる",
+"〜を引き起こす",
+"〜を隠す"
+],
+"de": [
+"believe",
+"receive",
+"relive"
+]
+},
+{
+"word": "suffer",
+"pos": "動",
+"meaning": "苦しむ、(病気などに)かかる",
+"ipa": "/ˈsʌfər/",
+"example": "Millions of people suffer from heart disease every year.",
+"form": "suffer",
+"example_ja": "毎年何百万人もの人が心臓病に苦しんでいる。",
+"level": 2,
+"derived": [
+"suffering 名 苦痛"
+],
+"dj": [
+"回復する",
+"楽しむ",
+"我慢する"
+],
+"de": [
+"differ",
+"buffer",
+"offer"
+]
+},
+{
+"word": "afflict",
+"pos": "動",
+"meaning": "〜を苦しめる",
+"ipa": "/əˈflɪkt/",
+"example": "The disease afflicts about one in a thousand children.",
+"form": "afflicts",
+"example_ja": "その病気は子ども1000人に約1人を苦しめている。",
+"level": 3,
+"derived": [
+"affliction 名 苦悩"
+],
+"dj": [
+"〜を救う",
+"〜を慰める",
+"〜を励ます"
+],
+"de": [
+"inflict",
+"conflict",
+"affect"
+]
+},
+{
+"word": "benign",
+"pos": "形",
+"meaning": "(腫瘍が)良性の、優しい",
+"ipa": "/bɪˈnaɪn/",
+"example": "Luckily, the tumor turned out to be benign.",
+"form": "benign",
+"example_ja": "幸い、その腫瘍は良性であることがわかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"悪性の",
+"重症の",
+"慢性の"
+],
+"de": [
+"begin",
+"bandage",
+"design"
+]
+},
+{
+"word": "malignant",
+"pos": "形",
+"meaning": "悪性の、悪意のある",
+"ipa": "/məˈlɪɡnənt/",
+"example": "Tests showed that the tumor was malignant and needed treatment.",
+"form": "malignant",
+"example_ja": "検査で腫瘍は悪性で治療が必要だとわかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"良性の",
+"軽症の",
+"潜伏性の"
+],
+"de": [
+"magnificent",
+"malicious",
+"maintenance"
+]
+},
+{
+"word": "acute",
+"pos": "形",
+"meaning": "急性の、鋭い、深刻な",
+"ipa": "/əˈkjuːt/",
+"example": "He was taken to the hospital with acute pain in his stomach.",
+"form": "acute",
+"example_ja": "彼は腹部の激しい痛みで病院に運ばれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"慢性の",
+"軽い",
+"穏やかな"
+],
+"de": [
+"actual",
+"cute",
+"accurate"
+]
+},
+{
+"word": "terminal",
+"pos": "形",
+"meaning": "末期の、終点の",
+"ipa": "/ˈtɜːrmɪnl/",
+"example": "The doctors told her family that she had terminal cancer.",
+"form": "terminal",
+"example_ja": "医師たちは彼女の家族に、彼女が末期の癌だと告げた。",
+"level": 3,
+"derived": [
+"terminate 動 〜を終える"
+],
+"dj": [
+"初期の",
+"急性の",
+"治療可能な"
+],
+"de": [
+"thermal",
+"internal",
+"eternal"
+]
+},
+{
+"word": "fatal",
+"pos": "形",
+"meaning": "致命的な、命取りの",
+"ipa": "/ˈfeɪtl/",
+"example": "The disease is fatal if it is not treated quickly.",
+"form": "fatal",
+"example_ja": "その病気は速やかに治療しなければ命取りになる。",
+"level": 3,
+"derived": [
+"fatality 名 死者"
+],
+"dj": [
+"軽度の",
+"無害な",
+"一時的な"
+],
+"de": [
+"total",
+"fetal",
+"futile"
+]
+},
+{
+"word": "lethal",
+"pos": "形",
+"meaning": "致死の、命にかかわる",
+"ipa": "/ˈliːθəl/",
+"example": "Even a small amount of this poison can be lethal.",
+"form": "lethal",
+"example_ja": "この毒はごく少量でも命にかかわることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"有益な",
+"刺激性の",
+"中毒性の"
+],
+"de": [
+"legal",
+"lethargic",
+"lenient"
+]
+},
+{
+"word": "incurable",
+"pos": "形",
+"meaning": "不治の、治療できない",
+"ipa": "/ɪnˈkjʊrəbl/",
+"example": "Doctors once believed the disease was incurable.",
+"form": "incurable",
+"example_ja": "医師たちはかつて、その病気は不治だと考えていた。",
+"level": 3,
+"derived": [
+"cure 動 〜を治す"
+],
+"dj": [
+"伝染性の",
+"軽症の",
+"予防可能な"
+],
+"de": [
+"incredible",
+"insecure",
+"inevitable"
+]
+},
+{
+"word": "sanitation",
+"pos": "名",
+"meaning": "公衆衛生、衛生設備",
+"ipa": "/ˌsænɪˈteɪʃən/",
+"example": "Poor sanitation allows diseases to spread quickly in crowded cities.",
+"form": "sanitation",
+"example_ja": "衛生設備が悪いと、人口の密集した都市で病気が急速に広まる。",
+"level": 3,
+"derived": [
+"sanitary 形 衛生的な"
+],
+"dj": [
+"栄養",
+"換気",
+"消毒液"
+],
+"de": [
+"sensation",
+"station",
+"sanction"
+]
+},
+{
+"word": "ointment",
+"pos": "名",
+"meaning": "軟膏",
+"ipa": "/ˈɔɪntmənt/",
+"example": "She put some ointment on the burn to stop the pain.",
+"form": "ointment",
+"example_ja": "彼女は痛みを抑えるため、やけどに軟膏を塗った。",
+"level": 3,
+"derived": [],
+"dj": [
+"錠剤",
+"包帯",
+"注射液"
+],
+"de": [
+"appointment",
+"oilcloth",
+"ornament"
+]
+}
+]

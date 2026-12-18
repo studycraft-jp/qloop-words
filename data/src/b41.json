@@ -1,0 +1,2502 @@
+[
+{
+"word": "excellent",
+"pos": "形",
+"meaning": "優れた、卓越した",
+"ipa": "/ˈeksələnt/",
+"example": "She gave an excellent presentation about renewable energy to the whole class.",
+"form": "excellent",
+"example_ja": "彼女はクラス全員に再生可能エネルギーについての素晴らしい発表をした。",
+"level": 1,
+"derived": [
+"excellence 名 優秀さ"
+],
+"dj": [
+"平凡な",
+"危険な",
+"不必要な"
+],
+"de": [
+"excessive",
+"expensive",
+"elegant"
+]
+},
+{
+"word": "terrible",
+"pos": "形",
+"meaning": "ひどい、恐ろしい",
+"ipa": "/ˈterəbəl/",
+"example": "We had a terrible storm last night, and the power went out.",
+"form": "terrible",
+"example_ja": "昨夜はひどい嵐で、停電した。",
+"level": 1,
+"derived": [
+"terribly 副 ひどく"
+],
+"dj": [
+"退屈な",
+"見事な",
+"穏やかな"
+],
+"de": [
+"terrific",
+"horrible",
+"tolerable"
+]
+},
+{
+"word": "awful",
+"pos": "形",
+"meaning": "ひどい、恐ろしい",
+"ipa": "/ˈɔːfəl/",
+"example": "The soup tasted awful, so I could not finish it.",
+"form": "awful",
+"example_ja": "そのスープはひどい味で、私は食べきれなかった。",
+"level": 1,
+"derived": [
+"awfully 副 ひどく"
+],
+"dj": [
+"美味しい",
+"立派な",
+"素朴な"
+],
+"de": [
+"awkward",
+"lawful",
+"joyful"
+]
+},
+{
+"word": "splendid",
+"pos": "形",
+"meaning": "素晴らしい、華麗な",
+"ipa": "/ˈsplendɪd/",
+"example": "The view from the top of the hill was truly splendid.",
+"form": "splendid",
+"example_ja": "丘の頂上からの眺めは本当に素晴らしかった。",
+"level": 2,
+"derived": [
+"splendor 名 壮麗さ"
+],
+"dj": [
+"みすぼらしい",
+"不安定な",
+"退屈な"
+],
+"de": [
+"splendor",
+"spinach",
+"sloppy"
+]
+},
+{
+"word": "superb",
+"pos": "形",
+"meaning": "極めて優れた、見事な",
+"ipa": "/suːˈpɜːrb/",
+"example": "The chef prepared a superb meal for the guests.",
+"form": "superb",
+"example_ja": "シェフは客のために極上の料理を用意した。",
+"level": 2,
+"derived": [
+"superbly 副 見事に"
+],
+"dj": [
+"質素な",
+"粗悪な",
+"一般的な"
+],
+"de": [
+"superior",
+"suburb",
+"supreme"
+]
+},
+{
+"word": "mediocre",
+"pos": "形",
+"meaning": "平凡な、並以下の",
+"ipa": "/ˌmiːdiˈoʊkər/",
+"example": "The film received only mediocre reviews from critics.",
+"form": "mediocre",
+"example_ja": "その映画は批評家から平凡な評価しか得られなかった。",
+"level": 3,
+"derived": [
+"mediocrity 名 平凡"
+],
+"dj": [
+"傑出した",
+"風変わりな",
+"中央の"
+],
+"de": [
+"medieval",
+"immediate",
+"moderate"
+]
+},
+{
+"word": "inferior",
+"pos": "形",
+"meaning": "劣った、下位の",
+"ipa": "/ɪnˈfɪriər/",
+"example": "Many people believed that the cheaper product was inferior in quality.",
+"form": "inferior",
+"example_ja": "多くの人は、安い製品は品質が劣っていると信じていた。",
+"level": 2,
+"derived": [
+"inferiority 名 劣等"
+],
+"dj": [
+"内部の",
+"優れた",
+"無限の"
+],
+"de": [
+"interior",
+"superior",
+"exterior"
+]
+},
+{
+"word": "superior",
+"pos": "形",
+"meaning": "優れた、上位の",
+"ipa": "/suːˈpɪriər/",
+"example": "This camera is far superior to the old one.",
+"form": "superior",
+"example_ja": "このカメラは古いものよりはるかに優れている。",
+"level": 2,
+"derived": [
+"superiority 名 優越"
+],
+"dj": [
+"劣った",
+"最終の",
+"余分な"
+],
+"de": [
+"inferior",
+"interior",
+"superficial"
+]
+},
+{
+"word": "outstanding",
+"pos": "形",
+"meaning": "傑出した、未払いの",
+"ipa": "/ˌaʊtˈstændɪŋ/",
+"example": "He received an award for his outstanding achievements in science.",
+"form": "outstanding",
+"example_ja": "彼は科学における傑出した業績で賞を受けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"外向的な",
+"立っている",
+"平均的な"
+],
+"de": [
+"understanding",
+"outgoing",
+"upstanding"
+]
+},
+{
+"word": "remarkable",
+"pos": "形",
+"meaning": "注目すべき、驚くべき",
+"ipa": "/rɪˈmɑːrkəbəl/",
+"example": "The young pianist made remarkable progress in just one year.",
+"form": "remarkable",
+"example_ja": "その若いピアニストはわずか1年で目覚ましい進歩を遂げた。",
+"level": 2,
+"derived": [
+"remarkably 副 著しく"
+],
+"dj": [
+"ありふれた",
+"記憶に残らない",
+"再現可能な"
+],
+"de": [
+"reasonable",
+"remarkably",
+"respectable"
+]
+},
+{
+"word": "marvelous",
+"pos": "形",
+"meaning": "驚くほど素晴らしい",
+"ipa": "/ˈmɑːrvələs/",
+"example": "We had a marvelous time at the festival last weekend.",
+"form": "marvelous",
+"example_ja": "先週末、私たちは祭りで素晴らしい時間を過ごした。",
+"level": 2,
+"derived": [
+"marvel 動 驚嘆する"
+],
+"dj": [
+"不快な",
+"退屈な",
+"迷惑な"
+],
+"de": [
+"marginal",
+"mysterious",
+"murderous"
+]
+},
+{
+"word": "dreadful",
+"pos": "形",
+"meaning": "恐ろしい、ひどい",
+"ipa": "/ˈdredfəl/",
+"example": "The accident was a dreadful experience for everyone involved.",
+"form": "dreadful",
+"example_ja": "その事故は関係者全員にとって恐ろしい経験だった。",
+"level": 3,
+"derived": [
+"dread 動 ひどく恐れる"
+],
+"dj": [
+"楽しい",
+"感謝すべき",
+"ありふれた"
+],
+"de": [
+"dreamy",
+"thoughtful",
+"dismal"
+]
+},
+{
+"word": "horrible",
+"pos": "形",
+"meaning": "ひどい、恐ろしい",
+"ipa": "/ˈhɔːrəbəl/",
+"example": "I had a horrible headache all day yesterday.",
+"form": "horrible",
+"example_ja": "私は昨日一日中ひどい頭痛がした。",
+"level": 1,
+"derived": [
+"horror 名 恐怖"
+],
+"dj": [
+"軽い",
+"心地よい",
+"珍しい"
+],
+"de": [
+"horizontal",
+"terrible",
+"hospitable"
+]
+},
+{
+"word": "miserable",
+"pos": "形",
+"meaning": "惨めな、みじめな",
+"ipa": "/ˈmɪzərəbəl/",
+"example": "He felt miserable after he lost his job.",
+"form": "miserable",
+"example_ja": "彼は仕事を失ってみじめな気持ちになった。",
+"level": 2,
+"derived": [
+"misery 名 惨めさ"
+],
+"dj": [
+"けちな",
+"幸運な",
+"気まぐれな"
+],
+"de": [
+"miserly",
+"reasonable",
+"memorable"
+]
+},
+{
+"word": "pathetic",
+"pos": "形",
+"meaning": "哀れな、情けない",
+"ipa": "/pəˈθetɪk/",
+"example": "The puppy looked pathetic standing alone in the cold rain.",
+"form": "pathetic",
+"example_ja": "子犬は冷たい雨の中で一匹で立っていて哀れに見えた。",
+"level": 3,
+"derived": [
+"pathos 名 哀感"
+],
+"dj": [
+"勇敢な",
+"活発な",
+"病的な"
+],
+"de": [
+"sympathetic",
+"energetic",
+"prophetic"
+]
+},
+{
+"word": "decent",
+"pos": "形",
+"meaning": "まともな、適正な",
+"ipa": "/ˈdiːsənt/",
+"example": "Everyone should have a decent place to live.",
+"form": "decent",
+"example_ja": "誰もがまともな住まいを持つべきだ。",
+"level": 2,
+"derived": [
+"decency 名 礼儀正しさ"
+],
+"dj": [
+"最近の",
+"豪華な",
+"下品な"
+],
+"de": [
+"recent",
+"descent",
+"docile"
+]
+},
+{
+"word": "satisfactory",
+"pos": "形",
+"meaning": "満足のいく、十分な",
+"ipa": "/ˌsætɪsˈfæktəri/",
+"example": "The results of the test were not entirely satisfactory.",
+"form": "satisfactory",
+"example_ja": "テストの結果は完全に満足のいくものではなかった。",
+"level": 2,
+"derived": [
+"satisfy 動 満足させる"
+],
+"dj": [
+"残念な",
+"素晴らしい",
+"不可欠な"
+],
+"de": [
+"satisfied",
+"satirical",
+"factory"
+]
+},
+{
+"word": "faulty",
+"pos": "形",
+"meaning": "欠陥のある、誤った",
+"ipa": "/ˈfɔːlti/",
+"example": "The accident was caused by a faulty brake.",
+"form": "faulty",
+"example_ja": "その事故は欠陥のあるブレーキが原因だった。",
+"level": 2,
+"derived": [
+"fault 名 欠点、責任"
+],
+"dj": [
+"頑丈な",
+"新型の",
+"高価な"
+],
+"de": [
+"fatal",
+"faithful",
+"fruitful"
+]
+},
+{
+"word": "defective",
+"pos": "形",
+"meaning": "欠陥のある",
+"ipa": "/dɪˈfektɪv/",
+"example": "The company recalled thousands of defective cars last year.",
+"form": "defective",
+"example_ja": "その会社は昨年、数千台の欠陥車をリコールした。",
+"level": 3,
+"derived": [
+"defect 名 欠陥"
+],
+"dj": [
+"防御的な",
+"効果的な",
+"探偵の"
+],
+"de": [
+"effective",
+"detective",
+"defensive"
+]
+},
+{
+"word": "flawless",
+"pos": "形",
+"meaning": "完璧な、傷のない",
+"ipa": "/ˈflɔːləs/",
+"example": "The skater gave a flawless performance and won the gold medal.",
+"form": "flawless",
+"example_ja": "そのスケーターは完璧な演技をして金メダルを獲得した。",
+"level": 3,
+"derived": [
+"flaw 名 欠陥"
+],
+"dj": [
+"不器用な",
+"型破りな",
+"つまらない"
+],
+"de": [
+"lawless",
+"fearless",
+"flexible"
+]
+},
+{
+"word": "perfect",
+"pos": "形",
+"meaning": "完全な、完璧な",
+"ipa": "/ˈpɜːrfɪkt/",
+"example": "This is the perfect place for a quiet picnic.",
+"form": "perfect",
+"example_ja": "ここは静かなピクニックにうってつけの場所だ。",
+"level": 1,
+"derived": [
+"perfection 名 完璧"
+],
+"dj": [
+"未完成の",
+"不運な",
+"一般の"
+],
+"de": [
+"prefect",
+"perfume",
+"perpetual"
+]
+},
+{
+"word": "ideal",
+"pos": "形",
+"meaning": "理想的な",
+"ipa": "/aɪˈdiːəl/",
+"example": "The warm weather is ideal for a day at the beach.",
+"form": "ideal",
+"example_ja": "暖かい天気は海辺で一日過ごすのに理想的だ。",
+"level": 2,
+"derived": [
+"idealistic 形 理想主義の"
+],
+"dj": [
+"怠惰な",
+"偶然の",
+"非現実的な"
+],
+"de": [
+"ideally",
+"identical",
+"idle"
+]
+},
+{
+"word": "superficial",
+"pos": "形",
+"meaning": "表面的な、浅薄な",
+"ipa": "/ˌsuːpərˈfɪʃəl/",
+"example": "His knowledge of the subject was only superficial.",
+"form": "superficial",
+"example_ja": "その科目に関する彼の知識は表面的なものにすぎなかった。",
+"level": 3,
+"derived": [
+"superficially 副 表面的に"
+],
+"dj": [
+"専門的な",
+"公式の",
+"非常に優れた"
+],
+"de": [
+"artificial",
+"superior",
+"beneficial"
+]
+},
+{
+"word": "desirable",
+"pos": "形",
+"meaning": "望ましい",
+"ipa": "/dɪˈzaɪərəbəl/",
+"example": "Experience in teaching is desirable but not required for this job.",
+"form": "desirable",
+"example_ja": "この仕事では教育経験があることが望ましいが、必須ではない。",
+"level": 2,
+"derived": [
+"desire 名 欲望"
+],
+"dj": [
+"避けられない",
+"不快な",
+"耐えがたい"
+],
+"de": [
+"desperate",
+"admirable",
+"considerable"
+]
+},
+{
+"word": "beneficial",
+"pos": "形",
+"meaning": "有益な、ためになる",
+"ipa": "/ˌbenɪˈfɪʃəl/",
+"example": "Regular exercise is beneficial to both body and mind.",
+"form": "beneficial",
+"example_ja": "定期的な運動は心身の両方に有益だ。",
+"level": 2,
+"derived": [
+"benefit 名 利益"
+],
+"dj": [
+"有害な",
+"公式な",
+"人工的な"
+],
+"de": [
+"beneath",
+"superficial",
+"beautiful"
+]
+},
+{
+"word": "harmful",
+"pos": "形",
+"meaning": "有害な",
+"ipa": "/ˈhɑːrmfəl/",
+"example": "Too much sugar can be harmful to your health.",
+"form": "harmful",
+"example_ja": "砂糖の取りすぎは健康に有害になりうる。",
+"level": 1,
+"derived": [
+"harm 名 害"
+],
+"dj": [
+"無害な",
+"役立つ",
+"楽しい"
+],
+"de": [
+"harmless",
+"helpful",
+"hateful"
+]
+},
+{
+"word": "useless",
+"pos": "形",
+"meaning": "役に立たない",
+"ipa": "/ˈjuːsləs/",
+"example": "Without an internet connection, the new tablet is useless.",
+"form": "useless",
+"example_ja": "インターネット接続がなければ、その新しいタブレットは役に立たない。",
+"level": 1,
+"derived": [
+"use 名 使用"
+],
+"dj": [
+"便利な",
+"使い古した",
+"高性能な"
+],
+"de": [
+"useful",
+"careless",
+"restless"
+]
+},
+{
+"word": "worthless",
+"pos": "形",
+"meaning": "価値のない",
+"ipa": "/ˈwɜːrθləs/",
+"example": "After the company collapsed, its shares became worthless.",
+"form": "worthless",
+"example_ja": "会社が倒産して、その株は価値がなくなった。",
+"level": 2,
+"derived": [
+"worth 名 価値"
+],
+"dj": [
+"価値の高い",
+"重い",
+"貴重な"
+],
+"de": [
+"worthwhile",
+"wireless",
+"worthy"
+]
+},
+{
+"word": "valuable",
+"pos": "形",
+"meaning": "貴重な、価値の高い",
+"ipa": "/ˈvæljuəbəl/",
+"example": "Please do not leave any valuable items in the car.",
+"form": "valuable",
+"example_ja": "車内に貴重品を置いたままにしないでください。",
+"level": 1,
+"derived": [
+"value 名 価値"
+],
+"dj": [
+"不用な",
+"変わりやすい",
+"可変の"
+],
+"de": [
+"variable",
+"valiant",
+"vulnerable"
+]
+},
+{
+"word": "precious",
+"pos": "形",
+"meaning": "貴重な、大切な",
+"ipa": "/ˈpreʃəs/",
+"example": "Time is precious, so we should not waste it.",
+"form": "precious",
+"example_ja": "時間は貴重だから、無駄にすべきではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"正確な",
+"高慢な",
+"早熟な"
+],
+"de": [
+"previous",
+"precise",
+"gracious"
+]
+},
+{
+"word": "priceless",
+"pos": "形",
+"meaning": "非常に貴重な",
+"ipa": "/ˈpraɪsləs/",
+"example": "The museum keeps many priceless paintings in its collection.",
+"form": "priceless",
+"example_ja": "その美術館は多くの非常に貴重な絵画を所蔵している。",
+"level": 3,
+"derived": [],
+"dj": [
+"安価な",
+"値段の付いた",
+"無料の"
+],
+"de": [
+"pricey",
+"careless",
+"fearless"
+]
+},
+{
+"word": "significant",
+"pos": "形",
+"meaning": "重要な、かなりの",
+"ipa": "/sɪɡˈnɪfɪkənt/",
+"example": "There was a significant change in the weather by evening.",
+"form": "significant",
+"example_ja": "夕方までに天気に大きな変化があった。",
+"level": 2,
+"derived": [
+"significance 名 重要性"
+],
+"dj": [
+"わずかな",
+"署名された",
+"予測可能な"
+],
+"de": [
+"sufficient",
+"magnificent",
+"insignificant"
+]
+},
+{
+"word": "negligible",
+"pos": "形",
+"meaning": "取るに足りない、無視できる",
+"ipa": "/ˈneɡlɪdʒəbəl/",
+"example": "The damage to the old building was almost negligible this time.",
+"form": "negligible",
+"example_ja": "今回、その古い建物への被害はほとんど無視できる程度だった。",
+"level": 3,
+"derived": [
+"neglect 動 無視する"
+],
+"dj": [
+"重大な",
+"読みやすい",
+"不注意な"
+],
+"de": [
+"negotiable",
+"eligible",
+"negative"
+]
+},
+{
+"word": "considerable",
+"pos": "形",
+"meaning": "かなりの、相当な",
+"ipa": "/kənˈsɪdərəbəl/",
+"example": "The project required a considerable amount of time and money.",
+"form": "considerable",
+"example_ja": "そのプロジェクトにはかなりの時間と費用が必要だった。",
+"level": 2,
+"derived": [
+"considerably 副 かなり"
+],
+"dj": [
+"思いやりのある",
+"わずかな",
+"考慮されない"
+],
+"de": [
+"considerate",
+"comfortable",
+"desirable"
+]
+},
+{
+"word": "tremendous",
+"pos": "形",
+"meaning": "巨大な、途方もない",
+"ipa": "/trɪˈmendəs/",
+"example": "The new bridge was built at a tremendous cost.",
+"form": "tremendous",
+"example_ja": "その新しい橋は莫大な費用をかけて建設された。",
+"level": 2,
+"derived": [
+"tremendously 副 途方もなく"
+],
+"dj": [
+"小さな",
+"震える",
+"恐ろしくない"
+],
+"de": [
+"tremble",
+"treacherous",
+"tedious"
+]
+},
+{
+"word": "enormous",
+"pos": "形",
+"meaning": "巨大な、莫大な",
+"ipa": "/ɪˈnɔːrməs/",
+"example": "An enormous crowd gathered in the square to watch the parade.",
+"form": "enormous",
+"example_ja": "パレードを見るため、広場に巨大な群衆が集まった。",
+"level": 2,
+"derived": [
+"enormously 副 非常に"
+],
+"dj": [
+"標準の",
+"正式な",
+"優雅な"
+],
+"de": [
+"ordinary",
+"informal",
+"normal"
+]
+},
+{
+"word": "immense",
+"pos": "形",
+"meaning": "広大な、計り知れない",
+"ipa": "/ɪˈmens/",
+"example": "The company has made an immense profit this year.",
+"form": "immense",
+"example_ja": "その会社は今年、莫大な利益を上げた。",
+"level": 3,
+"derived": [
+"immensely 副 非常に"
+],
+"dj": [
+"即座の",
+"些細な",
+"強烈な"
+],
+"de": [
+"intense",
+"immediate",
+"immune"
+]
+},
+{
+"word": "vast",
+"pos": "形",
+"meaning": "広大な、膨大な",
+"ipa": "/væst/",
+"example": "A vast desert stretches across the northern part of the country.",
+"form": "vast",
+"example_ja": "広大な砂漠がその国の北部に広がっている。",
+"level": 2,
+"derived": [
+"vastly 副 非常に"
+],
+"dj": [
+"急速な",
+"空っぽの",
+"狭い"
+],
+"de": [
+"vague",
+"fast",
+"vest"
+]
+},
+{
+"word": "massive",
+"pos": "形",
+"meaning": "巨大な、大規模な",
+"ipa": "/ˈmæsɪv/",
+"example": "A massive wave hit the small fishing boat.",
+"form": "massive",
+"example_ja": "巨大な波が小さな漁船を襲った。",
+"level": 2,
+"derived": [
+"mass 名 塊、大衆"
+],
+"dj": [
+"受動的な",
+"魅力的な",
+"軽量の"
+],
+"de": [
+"passive",
+"missile",
+"massage"
+]
+},
+{
+"word": "minor",
+"pos": "形",
+"meaning": "小さい方の、重要でない",
+"ipa": "/ˈmaɪnər/",
+"example": "The driver suffered only minor injuries in the crash.",
+"form": "minor",
+"example_ja": "運転手は衝突で軽傷を負っただけだった。",
+"level": 1,
+"derived": [
+"minority 名 少数派"
+],
+"dj": [
+"主要な",
+"鉱山の",
+"永続的な"
+],
+"de": [
+"major",
+"miner",
+"mirror"
+]
+},
+{
+"word": "minimal",
+"pos": "形",
+"meaning": "最小限の",
+"ipa": "/ˈmɪnəməl/",
+"example": "The new system requires minimal effort to operate.",
+"form": "minimal",
+"example_ja": "その新しいシステムは最小限の労力で操作できる。",
+"level": 3,
+"derived": [
+"minimum 名 最小限"
+],
+"dj": [
+"最大限の",
+"動物的な",
+"重要な"
+],
+"de": [
+"minimum",
+"maximal",
+"minute"
+]
+},
+{
+"word": "moderate",
+"pos": "形",
+"meaning": "適度な、穏健な",
+"ipa": "/ˈmɑːdərət/",
+"example": "The doctor recommended moderate exercise every day to my grandfather.",
+"form": "moderate",
+"example_ja": "医者は祖父に毎日適度な運動をするよう勧めた。",
+"level": 2,
+"derived": [
+"moderately 副 適度に"
+],
+"dj": [
+"激しい",
+"現代的な",
+"過度の"
+],
+"de": [
+"modest",
+"mediocre",
+"modern"
+]
+},
+{
+"word": "extreme",
+"pos": "形",
+"meaning": "極度の、過激な",
+"ipa": "/ɪkˈstriːm/",
+"example": "The climbers faced extreme cold near the top of the mountain.",
+"form": "extreme",
+"example_ja": "登山者たちは山頂付近で極度の寒さに直面した。",
+"level": 2,
+"derived": [
+"extremely 副 極めて"
+],
+"dj": [
+"適度な",
+"外部の",
+"特別な"
+],
+"de": [
+"extra",
+"external",
+"exact"
+]
+},
+{
+"word": "excessive",
+"pos": "形",
+"meaning": "過度の、極端な",
+"ipa": "/ɪkˈsesɪv/",
+"example": "Excessive use of smartphones can harm your eyesight.",
+"form": "Excessive",
+"example_ja": "スマートフォンの使いすぎは視力に悪影響を与えうる。",
+"level": 2,
+"derived": [
+"excess 名 超過"
+],
+"dj": [
+"不十分な",
+"排他的な",
+"高価な"
+],
+"de": [
+"exclusive",
+"expensive",
+"successive"
+]
+},
+{
+"word": "abundant",
+"pos": "形",
+"meaning": "豊富な、たくさんの",
+"ipa": "/əˈbʌndənt/",
+"example": "The region has abundant water and fertile land.",
+"form": "abundant",
+"example_ja": "その地域は豊富な水と肥沃な土地に恵まれている。",
+"level": 3,
+"derived": [
+"abundance 名 豊富"
+],
+"dj": [
+"乏しい",
+"余分な",
+"古代の"
+],
+"de": [
+"redundant",
+"abandoned",
+"ambient"
+]
+},
+{
+"word": "plentiful",
+"pos": "形",
+"meaning": "豊富な、たっぷりの",
+"ipa": "/ˈplentɪfəl/",
+"example": "Fresh fish is plentiful in this small coastal town.",
+"form": "plentiful",
+"example_ja": "この小さな海辺の町では新鮮な魚が豊富だ。",
+"level": 3,
+"derived": [
+"plenty 名 たくさん"
+],
+"dj": [
+"珍しい",
+"平らな",
+"不足した"
+],
+"de": [
+"plausible",
+"painful",
+"bountiful"
+]
+},
+{
+"word": "scarce",
+"pos": "形",
+"meaning": "乏しい、不足した",
+"ipa": "/skers/",
+"example": "Food and clean water were scarce after the earthquake.",
+"form": "scarce",
+"example_ja": "地震の後、食料ときれいな水が不足していた。",
+"level": 3,
+"derived": [
+"scarcely 副 ほとんど〜ない"
+],
+"dj": [
+"豊富な",
+"恐ろしい",
+"安全な"
+],
+"de": [
+"scary",
+"scare",
+"sparse"
+]
+},
+{
+"word": "meager",
+"pos": "形",
+"meaning": "乏しい、わずかな",
+"ipa": "/ˈmiːɡər/",
+"example": "The workers lived on a meager income in the small town.",
+"form": "meager",
+"example_ja": "労働者たちは小さな町でわずかな収入で暮らしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"高額な",
+"安定した",
+"月々の"
+],
+"de": [
+"eager",
+"meadow",
+"mature"
+]
+},
+{
+"word": "ample",
+"pos": "形",
+"meaning": "十分な、広い",
+"ipa": "/ˈæmpəl/",
+"example": "There is ample space in the room for all of us.",
+"form": "ample",
+"example_ja": "その部屋には私たち全員が入る十分な広さがある。",
+"level": 3,
+"derived": [
+"amply 副 十分に"
+],
+"dj": [
+"狭い",
+"簡単な",
+"例となる"
+],
+"de": [
+"apple",
+"amble",
+"angle"
+]
+},
+{
+"word": "insufficient",
+"pos": "形",
+"meaning": "不十分な",
+"ipa": "/ˌɪnsəˈfɪʃənt/",
+"example": "The team failed in the end because of insufficient funds.",
+"form": "insufficient",
+"example_ja": "そのチームは資金不足のため結局失敗した。",
+"level": 3,
+"derived": [
+"insufficiently 副 不十分に"
+],
+"dj": [
+"過剰な",
+"効率的な",
+"無関心な"
+],
+"de": [
+"inefficient",
+"indifferent",
+"inconsistent"
+]
+},
+{
+"word": "inadequate",
+"pos": "形",
+"meaning": "不十分な、不適切な",
+"ipa": "/ɪnˈædɪkwət/",
+"example": "The hospital had inadequate equipment to treat the patients.",
+"form": "inadequate",
+"example_ja": "その病院には患者を治療するための設備が不十分だった。",
+"level": 3,
+"derived": [
+"inadequacy 名 不十分"
+],
+"dj": [
+"正確な",
+"不可欠な",
+"過剰な"
+],
+"de": [
+"inaccurate",
+"indecent",
+"inevitable"
+]
+},
+{
+"word": "competent",
+"pos": "形",
+"meaning": "有能な、能力のある",
+"ipa": "/ˈkɑːmpɪtənt/",
+"example": "We need a competent person to manage the new office.",
+"form": "competent",
+"example_ja": "私たちは新しい事務所を運営する有能な人物を必要としている。",
+"level": 3,
+"derived": [
+"competence 名 能力"
+],
+"dj": [
+"競争的な",
+"無能な",
+"親切な"
+],
+"de": [
+"competitive",
+"complacent",
+"component"
+]
+},
+{
+"word": "incompetent",
+"pos": "形",
+"meaning": "無能な、能力のない",
+"ipa": "/ɪnˈkɑːmpɪtənt/",
+"example": "The manager was fired because he was completely incompetent.",
+"form": "incompetent",
+"example_ja": "その部長は完全に無能だったため解雇された。",
+"level": 3,
+"derived": [
+"incompetence 名 無能"
+],
+"dj": [
+"不完全な",
+"非常に有能な",
+"無関心な"
+],
+"de": [
+"incomplete",
+"inconvenient",
+"incoherent"
+]
+},
+{
+"word": "efficient",
+"pos": "形",
+"meaning": "効率的な、有能な",
+"ipa": "/ɪˈfɪʃənt/",
+"example": "Trains are an efficient way to travel in big cities.",
+"form": "efficient",
+"example_ja": "大都市では電車が効率的な移動手段だ。",
+"level": 2,
+"derived": [
+"efficiency 名 効率"
+],
+"dj": [
+"不十分な",
+"効果のない",
+"快適な"
+],
+"de": [
+"effective",
+"sufficient",
+"deficient"
+]
+},
+{
+"word": "effective",
+"pos": "形",
+"meaning": "効果的な、有効な",
+"ipa": "/ɪˈfektɪv/",
+"example": "This medicine is very effective against headaches and sore throats.",
+"form": "effective",
+"example_ja": "この薬は頭痛や喉の痛みにとてもよく効く。",
+"level": 1,
+"derived": [
+"effect 名 効果"
+],
+"dj": [
+"感情的な",
+"影響のない",
+"魅力的な"
+],
+"de": [
+"efficient",
+"defective",
+"affective"
+]
+},
+{
+"word": "ineffective",
+"pos": "形",
+"meaning": "効果のない、無能な",
+"ipa": "/ˌɪnɪˈfektɪv/",
+"example": "The new rules proved ineffective in reducing crime.",
+"form": "ineffective",
+"example_ja": "新しい規則は犯罪を減らすのに効果がないことがわかった。",
+"level": 3,
+"derived": [
+"ineffectively 副 効果なく"
+],
+"dj": [
+"非効率的な",
+"印象的な",
+"影響力のある"
+],
+"de": [
+"inefficient",
+"ineffable",
+"inaccurate"
+]
+},
+{
+"word": "practical",
+"pos": "形",
+"meaning": "実用的な、現実的な",
+"ipa": "/ˈpræktɪkəl/",
+"example": "She gave me some practical advice about studying abroad.",
+"form": "practical",
+"example_ja": "彼女は留学について実用的な助言をくれた。",
+"level": 2,
+"derived": [
+"practice 名 実践"
+],
+"dj": [
+"理論的な",
+"実験的な",
+"典型的な"
+],
+"de": [
+"practicable",
+"political",
+"critical"
+]
+},
+{
+"word": "reliable",
+"pos": "形",
+"meaning": "信頼できる、頼りになる",
+"ipa": "/rɪˈlaɪəbəl/",
+"example": "He is a reliable friend who always keeps his promises.",
+"form": "reliable",
+"example_ja": "彼はいつも約束を守る頼りになる友人だ。",
+"level": 2,
+"derived": [
+"rely 動 頼る"
+],
+"dj": [
+"気まぐれな",
+"親しい",
+"熱心な"
+],
+"de": [
+"reluctant",
+"relevant",
+"reliant"
+]
+},
+{
+"word": "dependable",
+"pos": "形",
+"meaning": "頼りになる",
+"ipa": "/dɪˈpendəbəl/",
+"example": "We are looking for a dependable assistant for the shop.",
+"form": "dependable",
+"example_ja": "私たちは店の頼りになる助手を探している。",
+"level": 3,
+"derived": [
+"depend 動 頼る"
+],
+"dj": [
+"独立した",
+"可能な",
+"魅力のある"
+],
+"de": [
+"dependent",
+"detestable",
+"desirable"
+]
+},
+{
+"word": "sound",
+"pos": "形",
+"meaning": "健全な、確かな",
+"ipa": "/saʊnd/",
+"example": "The company is financially sound and plans to hire more staff.",
+"form": "sound",
+"example_ja": "その会社は財政的に健全で、さらに人を雇う予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"騒がしい",
+"不安定な",
+"高額な"
+],
+"de": [
+"solid",
+"sand",
+"stunned"
+]
+},
+{
+"word": "solid",
+"pos": "形",
+"meaning": "固体の、堅固な",
+"ipa": "/ˈsɑːləd/",
+"example": "The ice was solid enough for us to walk across the lake.",
+"form": "solid",
+"example_ja": "氷は湖を歩いて渡れるほど固かった。",
+"level": 2,
+"derived": [
+"solidify 動 固まる"
+],
+"dj": [
+"液体の",
+"透明な",
+"冷たい"
+],
+"de": [
+"solitary",
+"stolid",
+"sullen"
+]
+},
+{
+"word": "fragile",
+"pos": "形",
+"meaning": "壊れやすい、もろい",
+"ipa": "/ˈfrædʒəl/",
+"example": "Please handle the glass carefully because it is fragile.",
+"form": "fragile",
+"example_ja": "ガラスは壊れやすいので、丁寧に扱ってください。",
+"level": 2,
+"derived": [
+"fragility 名 もろさ"
+],
+"dj": [
+"頑丈な",
+"新鮮な",
+"香りのよい"
+],
+"de": [
+"agile",
+"fertile",
+"frugal"
+]
+},
+{
+"word": "durable",
+"pos": "形",
+"meaning": "耐久性のある",
+"ipa": "/ˈdʊrəbəl/",
+"example": "These hiking boots are light but also extremely durable.",
+"form": "durable",
+"example_ja": "このハイキングブーツは軽いが非常に丈夫でもある。",
+"level": 3,
+"derived": [
+"durability 名 耐久性"
+],
+"dj": [
+"使い捨ての",
+"防水の",
+"高価な"
+],
+"de": [
+"reliable",
+"desirable",
+"drinkable"
+]
+},
+{
+"word": "sturdy",
+"pos": "形",
+"meaning": "頑丈な、丈夫な",
+"ipa": "/ˈstɜːrdi/",
+"example": "He built a sturdy table out of oak wood.",
+"form": "sturdy",
+"example_ja": "彼はオークの木で頑丈なテーブルを作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"勉強熱心な",
+"もろい",
+"立派な"
+],
+"de": [
+"study",
+"steady",
+"stormy"
+]
+},
+{
+"word": "flimsy",
+"pos": "形",
+"meaning": "薄っぺらい、もろい",
+"ipa": "/ˈflɪmzi/",
+"example": "The tent was too flimsy to survive the strong wind.",
+"form": "flimsy",
+"example_ja": "そのテントは強風に耐えるには薄っぺらすぎた。",
+"level": 3,
+"derived": [],
+"dj": [
+"頑丈な",
+"軽快な",
+"窮屈な"
+],
+"de": [
+"clumsy",
+"flexible",
+"fancy"
+]
+},
+{
+"word": "crude",
+"pos": "形",
+"meaning": "粗雑な、未加工の",
+"ipa": "/kruːd/",
+"example": "The villagers made a crude boat from old wooden boards.",
+"form": "crude",
+"example_ja": "村人たちは古い木の板で粗末な舟を作った。",
+"level": 3,
+"derived": [
+"crudely 副 粗雑に"
+],
+"dj": [
+"精巧な",
+"残酷な",
+"新鮮な"
+],
+"de": [
+"cruel",
+"rude",
+"crucial"
+]
+},
+{
+"word": "delicate",
+"pos": "形",
+"meaning": "繊細な、微妙な",
+"ipa": "/ˈdelɪkət/",
+"example": "The delicate flowers are easily damaged by frost.",
+"form": "delicate",
+"example_ja": "その繊細な花は霜で簡単に傷む。",
+"level": 2,
+"derived": [
+"delicacy 名 繊細さ"
+],
+"dj": [
+"丈夫な",
+"おいしい",
+"故意の"
+],
+"de": [
+"deliberate",
+"delicious",
+"dedicated"
+]
+},
+{
+"word": "elegant",
+"pos": "形",
+"meaning": "優雅な、上品な",
+"ipa": "/ˈelɪɡənt/",
+"example": "She wore an elegant dress to the wedding.",
+"form": "elegant",
+"example_ja": "彼女は結婚式に上品なドレスを着ていった。",
+"level": 2,
+"derived": [
+"elegance 名 優雅さ"
+],
+"dj": [
+"地味な",
+"関連のある",
+"重要な"
+],
+"de": [
+"eloquent",
+"relevant",
+"excellent"
+]
+},
+{
+"word": "graceful",
+"pos": "形",
+"meaning": "優美な、しなやかな",
+"ipa": "/ˈɡreɪsfəl/",
+"example": "The dancer moved in a graceful way across the stage.",
+"form": "graceful",
+"example_ja": "そのダンサーは舞台を優雅に動いた。",
+"level": 3,
+"derived": [
+"grace 名 優雅さ"
+],
+"dj": [
+"不格好な",
+"感謝している",
+"荘厳な"
+],
+"de": [
+"grateful",
+"gracious",
+"graceless"
+]
+},
+{
+"word": "gorgeous",
+"pos": "形",
+"meaning": "豪華な、とても美しい",
+"ipa": "/ˈɡɔːrdʒəs/",
+"example": "We watched a gorgeous sunset from the hotel balcony.",
+"form": "gorgeous",
+"example_ja": "私たちはホテルのバルコニーから見事な夕焼けを眺めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"質素な",
+"不気味な",
+"わずかな"
+],
+"de": [
+"generous",
+"courageous",
+"gorilla"
+]
+},
+{
+"word": "ugly",
+"pos": "形",
+"meaning": "醜い、不快な",
+"ipa": "/ˈʌɡli/",
+"example": "The old factory was an ugly building at the edge of town.",
+"form": "ugly",
+"example_ja": "その古い工場は町外れにある醜い建物だった。",
+"level": 1,
+"derived": [],
+"dj": [
+"魅力的な",
+"孤独な",
+"不運な"
+],
+"de": [
+"lovely",
+"lonely",
+"costly"
+]
+},
+{
+"word": "shabby",
+"pos": "形",
+"meaning": "みすぼらしい、粗末な",
+"ipa": "/ˈʃæbi/",
+"example": "He wore a shabby coat that was full of holes.",
+"form": "shabby",
+"example_ja": "彼は穴だらけのみすぼらしいコートを着ていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"高級な",
+"流行の",
+"清潔な"
+],
+"de": [
+"shady",
+"sloppy",
+"shaggy"
+]
+},
+{
+"word": "magnificent",
+"pos": "形",
+"meaning": "壮大な、見事な",
+"ipa": "/mæɡˈnɪfɪsənt/",
+"example": "The king lived in a magnificent palace on the hill.",
+"form": "magnificent",
+"example_ja": "王は丘の上の壮大な宮殿に住んでいた。",
+"level": 2,
+"derived": [
+"magnificence 名 壮大さ"
+],
+"dj": [
+"拡大された",
+"わずかな",
+"磁気の"
+],
+"de": [
+"significant",
+"magnetic",
+"munificent"
+]
+},
+{
+"word": "dull",
+"pos": "形",
+"meaning": "退屈な、鈍い",
+"ipa": "/dʌl/",
+"example": "I found the lecture so dull that I almost fell asleep.",
+"form": "dull",
+"example_ja": "講義がとても退屈で、私はほとんど眠りそうになった。",
+"level": 2,
+"derived": [
+"dullness 名 退屈さ"
+],
+"dj": [
+"刺激的な",
+"鋭い",
+"重要な"
+],
+"de": [
+"doll",
+"dual",
+"dusk"
+]
+},
+{
+"word": "mundane",
+"pos": "形",
+"meaning": "平凡な、日常的な",
+"ipa": "/mʌnˈdeɪn/",
+"example": "She wanted to escape from her mundane daily routine.",
+"form": "mundane",
+"example_ja": "彼女は平凡な日々の暮らしから逃れたかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"世界的な",
+"異常な",
+"人道的な"
+],
+"de": [
+"humane",
+"immune",
+"mature"
+]
+},
+{
+"word": "bland",
+"pos": "形",
+"meaning": "味気ない、淡白な",
+"ipa": "/blænd/",
+"example": "The hospital food was bland and made me lose my appetite.",
+"form": "bland",
+"example_ja": "病院の食事は味気なく、食欲がなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"刺激の強い",
+"金色の",
+"大胆な"
+],
+"de": [
+"blond",
+"bold",
+"blunt"
+]
+},
+{
+"word": "vivid",
+"pos": "形",
+"meaning": "鮮やかな、生き生きした",
+"ipa": "/ˈvɪvɪd/",
+"example": "I still have a vivid memory of my first day at school.",
+"form": "vivid",
+"example_ja": "私は学校での初日の鮮明な記憶が今もある。",
+"level": 2,
+"derived": [
+"vividly 副 鮮やかに"
+],
+"dj": [
+"かすかな",
+"目に見えない",
+"暴力的な"
+],
+"de": [
+"vital",
+"livid",
+"rigid"
+]
+},
+{
+"word": "striking",
+"pos": "形",
+"meaning": "目立つ、印象的な",
+"ipa": "/ˈstraɪkɪŋ/",
+"example": "There is a striking difference between the two designs.",
+"form": "striking",
+"example_ja": "その二つのデザインには著しい違いがある。",
+"level": 2,
+"derived": [
+"strikingly 副 著しく"
+],
+"dj": [
+"攻撃的な",
+"ありふれた",
+"ストライキ中の"
+],
+"de": [
+"trending",
+"stricken",
+"strict"
+]
+},
+{
+"word": "impressive",
+"pos": "形",
+"meaning": "印象的な、見事な",
+"ipa": "/ɪmˈpresɪv/",
+"example": "Her speech was quite short but extremely impressive to everyone.",
+"form": "impressive",
+"example_ja": "彼女のスピーチはかなり短かったが、皆にとって非常に印象的だった。",
+"level": 2,
+"derived": [
+"impress 動 感銘を与える"
+],
+"dj": [
+"退屈な",
+"圧力的な",
+"表現的な"
+],
+"de": [
+"expressive",
+"impulsive",
+"impressionable"
+]
+},
+{
+"word": "admirable",
+"pos": "形",
+"meaning": "称賛に値する、見事な",
+"ipa": "/ˈædmərəbəl/",
+"example": "It is admirable that he works so hard to support his family.",
+"form": "admirable",
+"example_ja": "彼が家族を養うために懸命に働くのは称賛に値する。",
+"level": 3,
+"derived": [
+"admire 動 称賛する"
+],
+"dj": [
+"受け入れがたい",
+"管理しやすい",
+"海軍の"
+],
+"de": [
+"adorable",
+"acceptable",
+"admissible"
+]
+},
+{
+"word": "favorable",
+"pos": "形",
+"meaning": "好意的な、有利な",
+"ipa": "/ˈfeɪvərəbəl/",
+"example": "The new plan received a favorable response from the public.",
+"form": "favorable",
+"example_ja": "その新しい計画は市民から好意的な反応を得た。",
+"level": 2,
+"derived": [
+"favor 名 好意"
+],
+"dj": [
+"敵対的な",
+"気に入りの",
+"不利な"
+],
+"de": [
+"favorite",
+"flavored",
+"valuable"
+]
+},
+{
+"word": "adverse",
+"pos": "形",
+"meaning": "不利な、有害な",
+"ipa": "/ædˈvɜːrs/",
+"example": "The match was held despite adverse weather conditions.",
+"form": "adverse",
+"example_ja": "その試合は悪天候にもかかわらず行われた。",
+"level": 3,
+"derived": [
+"adversity 名 逆境"
+],
+"dj": [
+"有利な",
+"反対側の",
+"広告の"
+],
+"de": [
+"averse",
+"diverse",
+"reverse"
+]
+},
+{
+"word": "detrimental",
+"pos": "形",
+"meaning": "有害な、不利益な",
+"ipa": "/ˌdetrɪˈmentəl/",
+"example": "Lack of sleep is detrimental to your health.",
+"form": "detrimental",
+"example_ja": "睡眠不足は健康に有害だ。",
+"level": 3,
+"derived": [
+"detriment 名 損害"
+],
+"dj": [
+"決定的な",
+"有益な",
+"発展的な"
+],
+"de": [
+"determined",
+"sentimental",
+"fundamental"
+]
+},
+{
+"word": "hazardous",
+"pos": "形",
+"meaning": "危険な、有害な",
+"ipa": "/ˈhæzərdəs/",
+"example": "Workers must wear masks when handling hazardous chemicals.",
+"form": "hazardous",
+"example_ja": "作業員は有害な化学物質を扱うときマスクを着けなければならない。",
+"level": 3,
+"derived": [
+"hazard 名 危険"
+],
+"dj": [
+"安全な",
+"無謀な",
+"退屈な"
+],
+"de": [
+"hazy",
+"dangerous",
+"cautious"
+]
+},
+{
+"word": "grave",
+"pos": "形",
+"meaning": "重大な、重々しい",
+"ipa": "/ɡreɪv/",
+"example": "The doctor looked grave as he read the test results.",
+"form": "grave",
+"example_ja": "医者は検査結果を読みながら深刻な表情をした。",
+"level": 3,
+"derived": [
+"gravity 名 重大さ"
+],
+"dj": [
+"優雅な",
+"軽い",
+"墓石の"
+],
+"de": [
+"brave",
+"grace",
+"grove"
+]
+},
+{
+"word": "critical",
+"pos": "形",
+"meaning": "批判的な、重大な",
+"ipa": "/ˈkrɪtɪkəl/",
+"example": "It is critical that we finish the report by Friday.",
+"form": "critical",
+"example_ja": "私たちが金曜日までに報告書を仕上げることが極めて重要だ。",
+"level": 2,
+"derived": [
+"critic 名 批評家"
+],
+"dj": [
+"肯定的な",
+"些細な",
+"気が短い"
+],
+"de": [
+"practical",
+"political",
+"crucial"
+]
+},
+{
+"word": "desperate",
+"pos": "形",
+"meaning": "絶望的な、必死の",
+"ipa": "/ˈdespərət/",
+"example": "The villagers were desperate for clean water and food.",
+"form": "desperate",
+"example_ja": "村人たちはきれいな水と食料を切実に求めていた。",
+"level": 2,
+"derived": [
+"desperately 副 必死に"
+],
+"dj": [
+"落ち着いた",
+"楽観的な",
+"別々の"
+],
+"de": [
+"separate",
+"desirable",
+"deserted"
+]
+},
+{
+"word": "appalling",
+"pos": "形",
+"meaning": "ぞっとするような、ひどい",
+"ipa": "/əˈpɔːlɪŋ/",
+"example": "The prisoners lived in appalling conditions for many years.",
+"form": "appalling",
+"example_ja": "囚人たちは何年もひどい環境で暮らしていた。",
+"level": 3,
+"derived": [
+"appall 動 ぞっとさせる"
+],
+"dj": [
+"魅力的な",
+"訴えかける",
+"外見の"
+],
+"de": [
+"appealing",
+"applauding",
+"apparent"
+]
+},
+{
+"word": "disastrous",
+"pos": "形",
+"meaning": "悲惨な、破滅的な",
+"ipa": "/dɪˈzæstrəs/",
+"example": "The decision had disastrous results for the local economy.",
+"form": "disastrous",
+"example_ja": "その決定は地元経済に悲惨な結果をもたらした。",
+"level": 3,
+"derived": [
+"disaster 名 災害"
+],
+"dj": [
+"有益な",
+"注目すべき",
+"不注意な"
+],
+"de": [
+"dangerous",
+"disgusting",
+"dismal"
+]
+},
+{
+"word": "acceptable",
+"pos": "形",
+"meaning": "受け入れられる、許容できる",
+"ipa": "/əkˈseptəbəl/",
+"example": "Is this price acceptable to both of you?",
+"form": "acceptable",
+"example_ja": "この価格はお二人とも受け入れられますか。",
+"level": 2,
+"derived": [
+"accept 動 受け入れる"
+],
+"dj": [
+"利用可能な",
+"接近できる",
+"期待される"
+],
+"de": [
+"accessible",
+"available",
+"adaptable"
+]
+},
+{
+"word": "tolerable",
+"pos": "形",
+"meaning": "我慢できる、まずまずの",
+"ipa": "/ˈtɑːlərəbəl/",
+"example": "The heat was barely tolerable in the crowded train.",
+"form": "tolerable",
+"example_ja": "混雑した電車の中で、暑さはかろうじて我慢できる程度だった。",
+"level": 3,
+"derived": [
+"tolerate 動 我慢する"
+],
+"dj": [
+"耐えがたい",
+"寛容な",
+"有毒な"
+],
+"de": [
+"terrible",
+"tolerant",
+"portable"
+]
+},
+{
+"word": "bearable",
+"pos": "形",
+"meaning": "耐えられる",
+"ipa": "/ˈberəbəl/",
+"example": "Her kind words made the long wait more bearable.",
+"form": "bearable",
+"example_ja": "彼女の優しい言葉で、長い待ち時間がより耐えやすくなった。",
+"level": 3,
+"derived": [
+"bear 動 耐える"
+],
+"dj": [
+"耐えがたい",
+"危険な",
+"運べる"
+],
+"de": [
+"beatable",
+"bearish",
+"believable"
+]
+},
+{
+"word": "unbearable",
+"pos": "形",
+"meaning": "耐えられない",
+"ipa": "/ʌnˈberəbəl/",
+"example": "The pain in my tooth became unbearable at night.",
+"form": "unbearable",
+"example_ja": "歯の痛みは夜になると耐えられなくなった。",
+"level": 2,
+"derived": [
+"unbearably 副 耐えがたいほど"
+],
+"dj": [
+"軽い",
+"信じられない",
+"取るに足りない"
+],
+"de": [
+"unbeatable",
+"unbelievable",
+"unavoidable"
+]
+},
+{
+"word": "intolerable",
+"pos": "形",
+"meaning": "耐えがたい、許せない",
+"ipa": "/ɪnˈtɑːlərəbəl/",
+"example": "The noise from the construction site was intolerable.",
+"form": "intolerable",
+"example_ja": "工事現場からの騒音は耐えがたかった。",
+"level": 3,
+"derived": [
+"intolerance 名 不寛容"
+],
+"dj": [
+"寛容な",
+"許容できる",
+"不可欠な"
+],
+"de": [
+"intolerant",
+"unbearable",
+"interminable"
+]
+},
+{
+"word": "optimal",
+"pos": "形",
+"meaning": "最適な、最良の",
+"ipa": "/ˈɑːptəməl/",
+"example": "Plants need optimal conditions of light and water to grow well.",
+"form": "optimal",
+"example_ja": "植物がよく育つには、光と水の最適な条件が必要だ。",
+"level": 3,
+"derived": [
+"optimum 名 最適条件"
+],
+"dj": [
+"楽観的な",
+"任意の",
+"光学の"
+],
+"de": [
+"optional",
+"optical",
+"optimistic"
+]
+},
+{
+"word": "sheer",
+"pos": "形",
+"meaning": "全くの、切り立った",
+"ipa": "/ʃɪr/",
+"example": "They won the final game by sheer luck, not skill.",
+"form": "sheer",
+"example_ja": "彼らは実力ではなく全くの幸運で決勝戦に勝った。",
+"level": 3,
+"derived": [],
+"dj": [
+"半透明の",
+"共有の",
+"鋭い"
+],
+"de": [
+"shy",
+"sharp",
+"steep"
+]
+},
+{
+"word": "utter",
+"pos": "形",
+"meaning": "全くの、完全な",
+"ipa": "/ˈʌtər/",
+"example": "The plan was an utter failure from the start.",
+"form": "utter",
+"example_ja": "その計画は最初から完全な失敗だった。",
+"level": 3,
+"derived": [
+"utterly 副 全く"
+],
+"dj": [
+"外側の",
+"些細な",
+"口頭の"
+],
+"de": [
+"outer",
+"utmost",
+"other"
+]
+},
+{
+"word": "absolute",
+"pos": "形",
+"meaning": "絶対的な、完全な",
+"ipa": "/ˈæbsəluːt/",
+"example": "I have absolute confidence in your ability to succeed.",
+"form": "absolute",
+"example_ja": "私はあなたが成功する力があると絶対的な自信を持っている。",
+"level": 2,
+"derived": [
+"absolutely 副 全く"
+],
+"dj": [
+"相対的な",
+"吸収性の",
+"部分的な"
+],
+"de": [
+"absorbent",
+"abstract",
+"resolute"
+]
+},
+{
+"word": "handy",
+"pos": "形",
+"meaning": "便利な、手近な",
+"ipa": "/ˈhændi/",
+"example": "A small flashlight is handy when the power goes out.",
+"form": "handy",
+"example_ja": "停電したとき、小さな懐中電灯は便利だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"扱いにくい",
+"手作りの",
+"困難な"
+],
+"de": [
+"handsome",
+"hardy",
+"handle"
+]
+},
+{
+"word": "convenient",
+"pos": "形",
+"meaning": "便利な、都合のよい",
+"ipa": "/kənˈviːniənt/",
+"example": "The hotel is in a convenient location near the station.",
+"form": "convenient",
+"example_ja": "そのホテルは駅の近くの便利な場所にある。",
+"level": 1,
+"derived": [
+"convenience 名 便利さ"
+],
+"dj": [
+"不便な",
+"会議の",
+"慣習的な"
+],
+"de": [
+"conventional",
+"convincing",
+"consistent"
+]
+},
+{
+"word": "inconvenient",
+"pos": "形",
+"meaning": "不便な、都合の悪い",
+"ipa": "/ˌɪnkənˈviːniənt/",
+"example": "It is inconvenient to live so far from the nearest shop.",
+"form": "inconvenient",
+"example_ja": "最寄りの店からこんなに遠く住むのは不便だ。",
+"level": 2,
+"derived": [
+"inconvenience 名 不便"
+],
+"dj": [
+"便利な",
+"不確かな",
+"不運な"
+],
+"de": [
+"incompetent",
+"inconsistent",
+"inevitable"
+]
+},
+{
+"word": "awkward",
+"pos": "形",
+"meaning": "気まずい、扱いにくい",
+"ipa": "/ˈɔːkwərd/",
+"example": "There was an awkward silence after his strange question.",
+"form": "awkward",
+"example_ja": "彼の奇妙な質問の後、気まずい沈黙が流れた。",
+"level": 2,
+"derived": [
+"awkwardly 副 ぎこちなく"
+],
+"dj": [
+"優雅な",
+"前向きな",
+"正直な"
+],
+"de": [
+"backward",
+"awful",
+"forward"
+]
+},
+{
+"word": "clumsy",
+"pos": "形",
+"meaning": "不器用な、ぎこちない",
+"ipa": "/ˈklʌmzi/",
+"example": "I am so clumsy that I often drop things.",
+"form": "clumsy",
+"example_ja": "私はとても不器用で、よく物を落とす。",
+"level": 2,
+"derived": [
+"clumsily 副 不器用に"
+],
+"dj": [
+"器用な",
+"騒がしい",
+"素早い"
+],
+"de": [
+"flimsy",
+"crumbly",
+"clammy"
+]
+},
+{
+"word": "shallow",
+"pos": "形",
+"meaning": "浅い、浅薄な",
+"ipa": "/ˈʃæloʊ/",
+"example": "Children can safely play in the shallow water near the shore.",
+"form": "shallow",
+"example_ja": "子どもたちは岸近くの浅い水で安全に遊べる。",
+"level": 2,
+"derived": [],
+"dj": [
+"深い",
+"狭い",
+"澄んだ"
+],
+"de": [
+"swallow",
+"shadow",
+"hollow"
+]
+},
+{
+"word": "thorough",
+"pos": "形",
+"meaning": "徹底的な、完全な",
+"ipa": "/ˈθɜːroʊ/",
+"example": "The police made a thorough search of the area.",
+"form": "thorough",
+"example_ja": "警察はその地域を徹底的に捜索した。",
+"level": 2,
+"derived": [
+"thoroughly 副 徹底的に"
+],
+"dj": [
+"大雑把な",
+"一時的な",
+"思慮深い"
+],
+"de": [
+"through",
+"tough",
+"thoughtful"
+]
+},
+{
+"word": "harsh",
+"pos": "形",
+"meaning": "厳しい、過酷な",
+"ipa": "/hɑːrʃ/",
+"example": "The animals struggled to survive the harsh winter.",
+"form": "harsh",
+"example_ja": "動物たちは厳しい冬を生き延びようと苦闘した。",
+"level": 2,
+"derived": [
+"harshly 副 厳しく"
+],
+"dj": [
+"穏やかな",
+"急いだ",
+"丈夫な"
+],
+"de": [
+"harm",
+"marsh",
+"hash"
+]
+},
+{
+"word": "mild",
+"pos": "形",
+"meaning": "穏やかな、軽い",
+"ipa": "/maɪld/",
+"example": "The weather in spring is usually mild in this region.",
+"form": "mild",
+"example_ja": "この地域では、春の天候は通常穏やかだ。",
+"level": 2,
+"derived": [
+"mildly 副 穏やかに"
+],
+"dj": [
+"厳しい",
+"湿った",
+"野生の"
+],
+"de": [
+"wild",
+"mind",
+"mile"
+]
+},
+{
+"word": "bitter",
+"pos": "形",
+"meaning": "苦い、厳しい",
+"ipa": "/ˈbɪtər/",
+"example": "The coffee was so bitter that I added some sugar.",
+"form": "bitter",
+"example_ja": "コーヒーがとても苦かったので、砂糖を少し加えた。",
+"level": 2,
+"derived": [
+"bitterly 副 苦々しく"
+],
+"dj": [
+"甘い",
+"酸っぱい",
+"塩辛い"
+],
+"de": [
+"better",
+"batter",
+"butter"
+]
+},
+{
+"word": "fierce",
+"pos": "形",
+"meaning": "激しい、獰猛な",
+"ipa": "/fɪrs/",
+"example": "The two teams were locked in fierce competition for the title.",
+"form": "fierce",
+"example_ja": "両チームはタイトルをめぐって激しい競争を繰り広げた。",
+"level": 3,
+"derived": [
+"fiercely 副 激しく"
+],
+"dj": [
+"穏やかな",
+"公平な",
+"陽気な"
+],
+"de": [
+"fence",
+"pierce",
+"force"
+]
+},
+{
+"word": "vigorous",
+"pos": "形",
+"meaning": "精力的な、活発な",
+"ipa": "/ˈvɪɡərəs/",
+"example": "Vigorous exercise is not recommended right after a meal.",
+"form": "Vigorous",
+"example_ja": "食事の直後に激しい運動をすることは勧められない。",
+"level": 3,
+"derived": [
+"vigor 名 活力"
+],
+"dj": [
+"穏やかな",
+"厳格な",
+"退屈な"
+],
+"de": [
+"rigorous",
+"virtuous",
+"valorous"
+]
+}
+]

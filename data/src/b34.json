@@ -1,0 +1,2499 @@
+[
+{
+"word": "mayor",
+"pos": "名",
+"meaning": "市長、町長",
+"ipa": "/ˈmeɪər/",
+"example": "The mayor promised to build a new library in the city center.",
+"form": "mayor",
+"example_ja": "市長は市の中心部に新しい図書館を建てると約束した。",
+"level": 2,
+"derived": [],
+"dj": [
+"議員",
+"警察署長",
+"校長"
+],
+"de": [
+"major",
+"manager",
+"minister"
+]
+},
+{
+"word": "governor",
+"pos": "名",
+"meaning": "知事、総督",
+"ipa": "/ˈɡʌvərnər/",
+"example": "The governor visited the flooded area to meet local residents.",
+"form": "governor",
+"example_ja": "知事は洪水の被災地を訪れ、地元住民と会った。",
+"level": 2,
+"derived": [
+"govern 動 〜を統治する"
+],
+"dj": [
+"大統領",
+"裁判官",
+"市長"
+],
+"de": [
+"governess",
+"gardener",
+"senator"
+]
+},
+{
+"word": "senator",
+"pos": "名",
+"meaning": "上院議員",
+"ipa": "/ˈsenətər/",
+"example": "The senator argued against the new tax plan in front of reporters.",
+"form": "senator",
+"example_ja": "その上院議員は記者の前で新しい税制案に反対した。",
+"level": 3,
+"derived": [
+"senate 名 上院"
+],
+"dj": [
+"大使",
+"知事",
+"弁護士"
+],
+"de": [
+"senior",
+"sensor",
+"separator"
+]
+},
+{
+"word": "minister",
+"pos": "名",
+"meaning": "大臣、閣僚",
+"ipa": "/ˈmɪnɪstər/",
+"example": "The foreign minister will attend the meeting in Paris next week.",
+"form": "minister",
+"example_ja": "外務大臣は来週パリでの会議に出席する予定だ。",
+"level": 2,
+"derived": [
+"ministry 名 省"
+],
+"dj": [
+"市長",
+"秘書",
+"議長"
+],
+"de": [
+"minimum",
+"monster",
+"mister"
+]
+},
+{
+"word": "cabinet",
+"pos": "名",
+"meaning": "内閣、閣僚",
+"ipa": "/ˈkæbɪnət/",
+"example": "The prime minister reshuffled his cabinet after the scandal.",
+"form": "cabinet",
+"example_ja": "首相はその不祥事の後、内閣を改造した。",
+"level": 2,
+"derived": [],
+"dj": [
+"国会",
+"委員会",
+"官庁"
+],
+"de": [
+"cabin",
+"candidate",
+"capital"
+]
+},
+{
+"word": "congress",
+"pos": "名",
+"meaning": "議会、国会",
+"ipa": "/ˈkɑːŋɡrəs/",
+"example": "Congress is expected to vote on the bill by the end of the month.",
+"form": "Congress",
+"example_ja": "議会はその法案を月末までに採決する見込みだ。",
+"level": 2,
+"derived": [
+"congressional 形 議会の"
+],
+"dj": [
+"内閣",
+"裁判所",
+"会議室"
+],
+"de": [
+"progress",
+"conscious",
+"contest"
+]
+},
+{
+"word": "council",
+"pos": "名",
+"meaning": "評議会、地方議会",
+"ipa": "/ˈkaʊnsl/",
+"example": "The city council decided to ban cars from the old town.",
+"form": "council",
+"example_ja": "市議会は旧市街への車の乗り入れを禁止することを決めた。",
+"level": 2,
+"derived": [
+"councillor 名 評議員"
+],
+"dj": [
+"助言",
+"裁判",
+"委任"
+],
+"de": [
+"counsel",
+"counter",
+"consul"
+]
+},
+{
+"word": "committee",
+"pos": "名",
+"meaning": "委員会",
+"ipa": "/kəˈmɪti/",
+"example": "A special committee was set up to investigate the accident.",
+"form": "committee",
+"example_ja": "その事故を調査するために特別委員会が設置された。",
+"level": 2,
+"derived": [
+"commit 動 〜を委ねる"
+],
+"dj": [
+"議会",
+"政党",
+"企業"
+],
+"de": [
+"community",
+"commodity",
+"commission"
+]
+},
+{
+"word": "referendum",
+"pos": "名",
+"meaning": "国民投票、住民投票",
+"ipa": "/ˌrefəˈrendəm/",
+"example": "The country held a referendum on whether to join the union.",
+"form": "referendum",
+"example_ja": "その国は連合に加盟するか否かを問う国民投票を行った。",
+"level": 3,
+"derived": [],
+"dj": [
+"世論調査",
+"選挙運動",
+"国会議事録"
+],
+"de": [
+"reference",
+"referee",
+"reform"
+]
+},
+{
+"word": "politician",
+"pos": "名",
+"meaning": "政治家",
+"ipa": "/ˌpɑːləˈtɪʃn/",
+"example": "Many young people do not trust politicians these days.",
+"form": "politicians",
+"example_ja": "最近は多くの若者が政治家を信用していない。",
+"level": 2,
+"derived": [
+"politics 名 政治",
+"political 形 政治の"
+],
+"dj": [
+"政治学者",
+"外交官",
+"公務員"
+],
+"de": [
+"physician",
+"politics",
+"poet"
+]
+},
+{
+"word": "political",
+"pos": "形",
+"meaning": "政治の、政治的な",
+"ipa": "/pəˈlɪtɪkl/",
+"example": "The students joined a political debate held at the university.",
+"form": "political",
+"example_ja": "学生たちは大学で開かれた政治討論会に参加した。",
+"level": 2,
+"derived": [
+"politics 名 政治",
+"politically 副 政治的に"
+],
+"dj": [
+"礼儀正しい",
+"公共の",
+"経済の"
+],
+"de": [
+"polite",
+"poetical",
+"practical"
+]
+},
+{
+"word": "government",
+"pos": "名",
+"meaning": "政府、政治",
+"ipa": "/ˈɡʌvərnmənt/",
+"example": "The government announced a plan to reduce traffic accidents.",
+"form": "government",
+"example_ja": "政府は交通事故を減らす計画を発表した。",
+"level": 1,
+"derived": [
+"govern 動 〜を統治する",
+"governor 名 知事"
+],
+"dj": [
+"議会",
+"自治体",
+"企業"
+],
+"de": [
+"movement",
+"garment",
+"guidance"
+]
+},
+{
+"word": "administration",
+"pos": "名",
+"meaning": "行政、政権、管理",
+"ipa": "/ədˌmɪnɪˈstreɪʃn/",
+"example": "The new administration plans to change the education system.",
+"form": "administration",
+"example_ja": "新政権は教育制度を変える計画だ。",
+"level": 3,
+"derived": [
+"administer 動 〜を管理する",
+"administrative 形 行政の"
+],
+"dj": [
+"広告",
+"承認",
+"観察"
+],
+"de": [
+"admiration",
+"adaptation",
+"addition"
+]
+},
+{
+"word": "administer",
+"pos": "動",
+"meaning": "〜を管理する、〜を運営する",
+"ipa": "/ədˈmɪnɪstər/",
+"example": "The agency administers the funds for local schools.",
+"form": "administers",
+"example_ja": "その機関は地元の学校のための資金を管理している。",
+"level": 3,
+"derived": [
+"administration 名 行政"
+],
+"dj": [
+"〜を禁止する",
+"〜を輸入する",
+"〜を賞賛する"
+],
+"de": [
+"administrate",
+"admire",
+"minister"
+]
+},
+{
+"word": "authorize",
+"pos": "動",
+"meaning": "〜を認可する、〜に権限を与える",
+"ipa": "/ˈɔːθəraɪz/",
+"example": "Only the manager can authorize this kind of payment.",
+"form": "authorize",
+"example_ja": "この種の支払いを認められるのは部長だけだ。",
+"level": 3,
+"derived": [
+"authorization 名 認可"
+],
+"dj": [
+"〜を作曲する",
+"〜を権威づける",
+"〜を断る"
+],
+"de": [
+"author",
+"organize",
+"authentic"
+]
+},
+{
+"word": "tax",
+"pos": "名",
+"meaning": "税、税金",
+"ipa": "/tæks/",
+"example": "The government raised the tax on cigarettes last year.",
+"form": "tax",
+"example_ja": "政府は昨年たばこにかかる税を引き上げた。",
+"level": 1,
+"derived": [
+"taxation 名 課税",
+"taxpayer 名 納税者"
+],
+"dj": [
+"関税",
+"罰金",
+"給料"
+],
+"de": [
+"task",
+"tux",
+"tack"
+]
+},
+{
+"word": "budget",
+"pos": "名",
+"meaning": "予算",
+"ipa": "/ˈbʌdʒɪt/",
+"example": "The city has a limited budget for repairing old roads.",
+"form": "budget",
+"example_ja": "市には古い道路を修繕するための限られた予算しかない。",
+"level": 2,
+"derived": [
+"budgetary 形 予算の"
+],
+"dj": [
+"借金",
+"貯金",
+"収入"
+],
+"de": [
+"bullet",
+"budge",
+"badge"
+]
+},
+{
+"word": "expenditure",
+"pos": "名",
+"meaning": "支出、歳出",
+"ipa": "/ɪkˈspendɪtʃər/",
+"example": "Government expenditure on health care has risen sharply.",
+"form": "expenditure",
+"example_ja": "医療に対する政府支出は急激に増えた。",
+"level": 3,
+"derived": [
+"expend 動 〜を費やす"
+],
+"dj": [
+"税収",
+"経験",
+"輸出"
+],
+"de": [
+"expedition",
+"experience",
+"exposure"
+]
+},
+{
+"word": "regulate",
+"pos": "動",
+"meaning": "〜を規制する、〜を調整する",
+"ipa": "/ˈreɡjuleɪt/",
+"example": "Laws regulate the amount of waste that factories can release.",
+"form": "regulate",
+"example_ja": "法律は工場が排出できる廃棄物の量を規制している。",
+"level": 3,
+"derived": [
+"regulation 名 規制",
+"regulator 名 規制当局"
+],
+"dj": [
+"〜を繰り返す",
+"〜を登録する",
+"〜を拒否する"
+],
+"de": [
+"regular",
+"relate",
+"regenerate"
+]
+},
+{
+"word": "regulation",
+"pos": "名",
+"meaning": "規制、規則",
+"ipa": "/ˌreɡjuˈleɪʃn/",
+"example": "New safety regulations require all cars to have airbags.",
+"form": "regulations",
+"example_ja": "新しい安全規則ですべての車にエアバッグの装備が義務づけられている。",
+"level": 3,
+"derived": [
+"regulate 動 〜を規制する"
+],
+"dj": [
+"関係",
+"規則的な練習",
+"地域"
+],
+"de": [
+"relation",
+"reputation",
+"registration"
+]
+},
+{
+"word": "mandate",
+"pos": "名",
+"meaning": "権限、(選挙で得た)信任、命令",
+"ipa": "/ˈmændeɪt/",
+"example": "The president claimed that voters had given him a mandate for reform.",
+"form": "mandate",
+"example_ja": "大統領は有権者が改革の信任を自分に与えたと主張した。",
+"level": 3,
+"derived": [
+"mandatory 形 義務的な"
+],
+"dj": [
+"約束",
+"期限",
+"協定"
+],
+"de": [
+"mandarin",
+"manage",
+"maintain"
+]
+},
+{
+"word": "decree",
+"pos": "名",
+"meaning": "法令、命令",
+"ipa": "/dɪˈkriː/",
+"example": "The king issued a decree banning the sale of weapons.",
+"form": "decree",
+"example_ja": "王は武器の販売を禁じる命令を出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"学位",
+"減少",
+"合意"
+],
+"de": [
+"degree",
+"decrease",
+"decay"
+]
+},
+{
+"word": "veto",
+"pos": "名",
+"meaning": "拒否権、拒否",
+"ipa": "/ˈviːtoʊ/",
+"example": "The president used his veto to stop the bill from becoming law.",
+"form": "veto",
+"example_ja": "大統領は拒否権を使ってその法案が成立するのを阻止した。",
+"level": 3,
+"derived": [],
+"dj": [
+"投票",
+"承認",
+"提案"
+],
+"de": [
+"vote",
+"vet",
+"vital"
+]
+},
+{
+"word": "impeach",
+"pos": "動",
+"meaning": "〜を弾劾する",
+"ipa": "/ɪmˈpiːtʃ/",
+"example": "Congress voted to impeach the president for abusing his power.",
+"form": "impeach",
+"example_ja": "議会は権力乱用を理由に大統領を弾劾することを議決した。",
+"level": 3,
+"derived": [
+"impeachment 名 弾劾"
+],
+"dj": [
+"〜を逮捕する",
+"〜を任命する",
+"〜を妨害する"
+],
+"de": [
+"impact",
+"impeccable",
+"beach"
+]
+},
+{
+"word": "resign",
+"pos": "動",
+"meaning": "辞職する、〜を辞任する",
+"ipa": "/rɪˈzaɪn/",
+"example": "The minister was forced to resign after the scandal.",
+"form": "resign",
+"example_ja": "その大臣は不祥事の後、辞任に追い込まれた。",
+"level": 2,
+"derived": [
+"resignation 名 辞職"
+],
+"dj": [
+"再び署名する",
+"〜を設計する",
+"退職金を受け取る"
+],
+"de": [
+"design",
+"reside",
+"assign"
+]
+},
+{
+"word": "appoint",
+"pos": "動",
+"meaning": "〜を任命する、〜を指名する",
+"ipa": "/əˈpɔɪnt/",
+"example": "The president appointed a new head of the national bank.",
+"form": "appointed",
+"example_ja": "大統領は国立銀行の新総裁を任命した。",
+"level": 2,
+"derived": [
+"appointment 名 任命、約束"
+],
+"dj": [
+"〜を解任する",
+"〜を失望させる",
+"〜を指摘する"
+],
+"de": [
+"disappoint",
+"appeal",
+"anoint"
+]
+},
+{
+"word": "nominate",
+"pos": "動",
+"meaning": "〜を候補に推薦する、〜を指名する",
+"ipa": "/ˈnɑːmɪneɪt/",
+"example": "The party will nominate its candidate for president in July.",
+"form": "nominate",
+"example_ja": "その政党は7月に大統領候補を指名する予定だ。",
+"level": 3,
+"derived": [
+"nomination 名 指名"
+],
+"dj": [
+"〜を命名し直す",
+"〜を支配する",
+"〜を投票する"
+],
+"de": [
+"dominate",
+"terminate",
+"nominal"
+]
+},
+{
+"word": "inaugurate",
+"pos": "動",
+"meaning": "〜を就任させる、〜を開始する",
+"ipa": "/ɪˈnɔːɡjəreɪt/",
+"example": "The new president will be inaugurated in January.",
+"form": "inaugurated",
+"example_ja": "新大統領は1月に就任する予定だ。",
+"level": 3,
+"derived": [
+"inauguration 名 就任式"
+],
+"dj": [
+"〜を廃止する",
+"〜を調査する",
+"〜を説得する"
+],
+"de": [
+"integrate",
+"investigate",
+"inhabit"
+]
+},
+{
+"word": "dissolve",
+"pos": "動",
+"meaning": "〜を解散する、〜を溶かす",
+"ipa": "/dɪˈzɑːlv/",
+"example": "The prime minister decided to dissolve parliament and call an election.",
+"form": "dissolve",
+"example_ja": "首相は議会を解散して選挙を行うことを決めた。",
+"level": 3,
+"derived": [
+"dissolution 名 解散"
+],
+"dj": [
+"〜を解決する",
+"〜を回転させる",
+"〜を議論する"
+],
+"de": [
+"resolve",
+"involve",
+"solve"
+]
+},
+{
+"word": "legislative",
+"pos": "形",
+"meaning": "立法の、立法府の",
+"ipa": "/ˈledʒɪsleɪtɪv/",
+"example": "The legislative branch is responsible for making laws.",
+"form": "legislative",
+"example_ja": "立法部は法律を作る責任を負っている。",
+"level": 3,
+"derived": [
+"legislate 動 法律を制定する"
+],
+"dj": [
+"行政の",
+"司法の",
+"合法的な"
+],
+"de": [
+"legitimate",
+"legislature",
+"relative"
+]
+},
+{
+"word": "executive",
+"pos": "形",
+"meaning": "行政の、経営上の",
+"ipa": "/ɪɡˈzekjətɪv/",
+"example": "The executive branch carries out the laws passed by the legislature.",
+"form": "executive",
+"example_ja": "行政部は議会が可決した法律を執行する。",
+"level": 3,
+"derived": [
+"execute 動 〜を実行する"
+],
+"dj": [
+"立法の",
+"排他的な",
+"専門的な"
+],
+"de": [
+"exclusive",
+"extensive",
+"expensive"
+]
+},
+{
+"word": "judicial",
+"pos": "形",
+"meaning": "司法の、裁判の",
+"ipa": "/dʒuˈdɪʃl/",
+"example": "The judicial system must remain independent of politics.",
+"form": "judicial",
+"example_ja": "司法制度は政治から独立していなければならない。",
+"level": 3,
+"derived": [
+"judiciary 名 司法部"
+],
+"dj": [
+"慎重な",
+"公式の",
+"財政的な"
+],
+"de": [
+"judicious",
+"official",
+"initial"
+]
+},
+{
+"word": "judiciary",
+"pos": "名",
+"meaning": "司法部、裁判所",
+"ipa": "/dʒuˈdɪʃieri/",
+"example": "An independent judiciary is essential for a fair society.",
+"form": "judiciary",
+"example_ja": "独立した司法は公正な社会に不可欠だ。",
+"level": 3,
+"derived": [
+"judicial 形 司法の"
+],
+"dj": [
+"立法府",
+"行政府",
+"警察"
+],
+"de": [
+"judicial",
+"judgment",
+"jury"
+]
+},
+{
+"word": "court",
+"pos": "名",
+"meaning": "裁判所、法廷、宮廷",
+"ipa": "/kɔːrt/",
+"example": "The case was taken to the supreme court last year.",
+"form": "court",
+"example_ja": "その事件は昨年最高裁判所に持ち込まれた。",
+"level": 1,
+"derived": [
+"courtroom 名 法廷"
+],
+"dj": [
+"刑務所",
+"議事堂",
+"役所"
+],
+"de": [
+"coast",
+"cord",
+"count"
+]
+},
+{
+"word": "trial",
+"pos": "名",
+"meaning": "裁判、試み",
+"ipa": "/ˈtraɪəl/",
+"example": "The trial lasted for three weeks and drew public attention.",
+"form": "trial",
+"example_ja": "裁判は3週間続き、世間の注目を集めた。",
+"level": 2,
+"derived": [
+"try 動 〜を試みる"
+],
+"dj": [
+"判決",
+"証言",
+"旅行"
+],
+"de": [
+"trail",
+"trivial",
+"travel"
+]
+},
+{
+"word": "ruling",
+"pos": "名",
+"meaning": "判決、裁定",
+"ipa": "/ˈruːlɪŋ/",
+"example": "The court's ruling on the new law surprised many legal experts.",
+"form": "ruling",
+"example_ja": "裁判所の判決は多くの法律専門家を驚かせた。",
+"level": 3,
+"derived": [
+"rule 動 〜を裁定する"
+],
+"dj": [
+"起訴",
+"規則集",
+"罰金"
+],
+"de": [
+"rolling",
+"ruing",
+"reeling"
+]
+},
+{
+"word": "reign",
+"pos": "名",
+"meaning": "統治(期間)、君臨",
+"ipa": "/reɪn/",
+"example": "The queen's reign lasted for more than sixty years.",
+"form": "reign",
+"example_ja": "その女王の治世は60年以上続いた。",
+"level": 3,
+"derived": [
+"reign 動 君臨する"
+],
+"dj": [
+"雨期",
+"地域",
+"反乱"
+],
+"de": [
+"rain",
+"rein",
+"region"
+]
+},
+{
+"word": "govern",
+"pos": "動",
+"meaning": "〜を統治する、〜を支配する",
+"ipa": "/ˈɡʌvərn/",
+"example": "The party has governed the country for over thirty years.",
+"form": "governed",
+"example_ja": "その政党は30年以上にわたって国を統治してきた。",
+"level": 2,
+"derived": [
+"government 名 政府",
+"governor 名 知事"
+],
+"dj": [
+"〜を守る",
+"〜を与える",
+"〜を集める"
+],
+"de": [
+"gather",
+"governor",
+"discern"
+]
+},
+{
+"word": "nation",
+"pos": "名",
+"meaning": "国家、国民",
+"ipa": "/ˈneɪʃn/",
+"example": "The whole nation waited for the result of the election.",
+"form": "nation",
+"example_ja": "国民全体が選挙の結果を待った。",
+"level": 1,
+"derived": [
+"national 形 国家の",
+"nationality 名 国籍"
+],
+"dj": [
+"州",
+"首都",
+"国境"
+],
+"de": [
+"notion",
+"nature",
+"motion"
+]
+},
+{
+"word": "national",
+"pos": "形",
+"meaning": "国家の、国民の、全国的な",
+"ipa": "/ˈnæʃnəl/",
+"example": "The national anthem was played before the game started.",
+"form": "national",
+"example_ja": "試合が始まる前に国歌が演奏された。",
+"level": 1,
+"derived": [
+"nation 名 国家",
+"nationality 名 国籍"
+],
+"dj": [
+"国際的な",
+"自然の",
+"地方の"
+],
+"de": [
+"natural",
+"rational",
+"notional"
+]
+},
+{
+"word": "ministry",
+"pos": "名",
+"meaning": "(日本などの)省",
+"ipa": "/ˈmɪnɪstri/",
+"example": "The Ministry of Education announced a new school plan.",
+"form": "Ministry",
+"example_ja": "文部省は新しい学校計画を発表した。",
+"level": 3,
+"derived": [
+"minister 名 大臣"
+],
+"dj": [
+"図書館",
+"宿泊所",
+"研究所"
+],
+"de": [
+"mystery",
+"industry",
+"ministerial"
+]
+},
+{
+"word": "embassy",
+"pos": "名",
+"meaning": "大使館",
+"ipa": "/ˈembəsi/",
+"example": "Many people gathered in front of the embassy to protest.",
+"form": "embassy",
+"example_ja": "抗議するために多くの人が大使館の前に集まった。",
+"level": 2,
+"derived": [
+"ambassador 名 大使"
+],
+"dj": [
+"領事",
+"病院",
+"博物館"
+],
+"de": [
+"embrace",
+"empire",
+"emergency"
+]
+},
+{
+"word": "delegate",
+"pos": "名",
+"meaning": "代表者、使節",
+"ipa": "/ˈdelɪɡət/",
+"example": "Each country sent a delegate to the conference in Geneva.",
+"form": "delegate",
+"example_ja": "各国がジュネーブでの会議に代表者を送った。",
+"level": 3,
+"derived": [
+"delegation 名 代表団"
+],
+"dj": [
+"候補者",
+"弁護士",
+"議長"
+],
+"de": [
+"delicate",
+"relegate",
+"deliberate"
+]
+},
+{
+"word": "summit",
+"pos": "名",
+"meaning": "首脳会談、頂上",
+"ipa": "/ˈsʌmɪt/",
+"example": "Leaders from twenty countries will attend the summit next month.",
+"form": "summit",
+"example_ja": "20か国の首脳が来月の首脳会談に出席する予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"予備交渉",
+"記念式典",
+"国際試合"
+],
+"de": [
+"summary",
+"submit",
+"sample"
+]
+},
+{
+"word": "envoy",
+"pos": "名",
+"meaning": "特使、使節",
+"ipa": "/ˈenvɔɪ/",
+"example": "The president sent a special envoy to the peace talks.",
+"form": "envoy",
+"example_ja": "大統領は和平交渉に特使を派遣した。",
+"level": 3,
+"derived": [],
+"dj": [
+"通訳",
+"随行員",
+"報道官"
+],
+"de": [
+"enjoy",
+"convoy",
+"envy"
+]
+},
+{
+"word": "neutral",
+"pos": "形",
+"meaning": "中立の、どちらにも偏らない",
+"ipa": "/ˈnuːtrəl/",
+"example": "Switzerland has remained neutral in most international conflicts.",
+"form": "neutral",
+"example_ja": "スイスはほとんどの国際紛争で中立を保ってきた。",
+"level": 2,
+"derived": [
+"neutrality 名 中立"
+],
+"dj": [
+"敵対的な",
+"自然な",
+"正式な"
+],
+"de": [
+"natural",
+"neutron",
+"central"
+]
+},
+{
+"word": "pact",
+"pos": "名",
+"meaning": "協定、条約",
+"ipa": "/pækt/",
+"example": "The two nations signed a pact to protect the sea.",
+"form": "pact",
+"example_ja": "両国は海を守るための協定に署名した。",
+"level": 3,
+"derived": [],
+"dj": [
+"戦争",
+"計画",
+"事実"
+],
+"de": [
+"pack",
+"fact",
+"pace"
+]
+},
+{
+"word": "ally",
+"pos": "名",
+"meaning": "同盟国、味方",
+"ipa": "/ˈælaɪ/",
+"example": "Japan is a close ally of the United States.",
+"form": "ally",
+"example_ja": "日本はアメリカの親密な同盟国だ。",
+"level": 2,
+"derived": [
+"alliance 名 同盟"
+],
+"dj": [
+"敵国",
+"植民地",
+"隣国"
+],
+"de": [
+"alloy",
+"rally",
+"alley"
+]
+},
+{
+"word": "immigration",
+"pos": "名",
+"meaning": "(外国からの)移住、入国管理",
+"ipa": "/ˌɪmɪˈɡreɪʃn/",
+"example": "Immigration has changed the culture of many big cities.",
+"form": "Immigration",
+"example_ja": "移民は多くの大都市の文化を変えてきた。",
+"level": 2,
+"derived": [
+"immigrate 動 移住する"
+],
+"dj": [
+"他国への移住",
+"国内の旅行",
+"輸入"
+],
+"de": [
+"migration",
+"imagination",
+"imitation"
+]
+},
+{
+"word": "emigrate",
+"pos": "動",
+"meaning": "(他国へ)移住する",
+"ipa": "/ˈemɪɡreɪt/",
+"example": "Many people emigrated from Europe to America in the 1800s.",
+"form": "emigrated",
+"example_ja": "1800年代に多くの人がヨーロッパからアメリカへ移住した。",
+"level": 3,
+"derived": [
+"emigration 名 出国"
+],
+"dj": [
+"帰国する",
+"〜を放出する",
+"〜を歓迎する"
+],
+"de": [
+"immigrate",
+"emerge",
+"migrate"
+]
+},
+{
+"word": "naturalize",
+"pos": "動",
+"meaning": "〜を帰化させる、〜を順応させる",
+"ipa": "/ˈnætʃrəlaɪz/",
+"example": "She was naturalized as a citizen after living there for ten years.",
+"form": "naturalized",
+"example_ja": "彼女はそこに10年住んだ後、市民として帰化した。",
+"level": 3,
+"derived": [
+"naturalization 名 帰化"
+],
+"dj": [
+"〜を自然保護する",
+"〜を国有化する",
+"〜を正常化する"
+],
+"de": [
+"neutralize",
+"naturalist",
+"normalize"
+]
+},
+{
+"word": "citizenship",
+"pos": "名",
+"meaning": "市民権、国籍",
+"ipa": "/ˈsɪtɪznʃɪp/",
+"example": "He applied for citizenship after living in Canada for five years.",
+"form": "citizenship",
+"example_ja": "彼はカナダに5年住んだ後、市民権を申請した。",
+"level": 2,
+"derived": [],
+"dj": [
+"住所",
+"滞在許可",
+"身分証明書"
+],
+"de": [
+"friendship",
+"scholarship",
+"leadership"
+]
+},
+{
+"word": "passport",
+"pos": "名",
+"meaning": "パスポート、旅券",
+"ipa": "/ˈpæspɔːrt/",
+"example": "You must show your passport at the airport.",
+"form": "passport",
+"example_ja": "空港ではパスポートを提示しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"切符",
+"搭乗券",
+"運転免許証"
+],
+"de": [
+"password",
+"passage",
+"pastport"
+]
+},
+{
+"word": "deport",
+"pos": "動",
+"meaning": "〜を国外追放する",
+"ipa": "/dɪˈpɔːrt/",
+"example": "The man was deported because his visa had expired.",
+"form": "deported",
+"example_ja": "その男性はビザが切れていたため国外追放された。",
+"level": 3,
+"derived": [
+"deportation 名 国外追放"
+],
+"dj": [
+"〜を輸出する",
+"〜を運ぶ",
+"〜を報告する"
+],
+"de": [
+"export",
+"report",
+"depart"
+]
+},
+{
+"word": "asylum",
+"pos": "名",
+"meaning": "亡命、保護、収容施設",
+"ipa": "/əˈsaɪləm/",
+"example": "The writer asked for political asylum in a neighboring country.",
+"form": "asylum",
+"example_ja": "その作家は隣国に政治亡命を求めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"移民",
+"観光",
+"難民キャンプ"
+],
+"de": [
+"assume",
+"asthma",
+"aquarium"
+]
+},
+{
+"word": "veteran",
+"pos": "名",
+"meaning": "退役軍人、ベテラン",
+"ipa": "/ˈvetərən/",
+"example": "The veteran told the students about his experience in the war.",
+"form": "veteran",
+"example_ja": "その退役軍人は生徒たちに戦争での体験を語った。",
+"level": 3,
+"derived": [],
+"dj": [
+"新兵",
+"将軍",
+"捕虜"
+],
+"de": [
+"vegetarian",
+"veterinary",
+"volunteer"
+]
+},
+{
+"word": "patriot",
+"pos": "名",
+"meaning": "愛国者",
+"ipa": "/ˈpeɪtriət/",
+"example": "He considered himself a patriot who loved his country deeply.",
+"form": "patriot",
+"example_ja": "彼は自分を、祖国を深く愛する愛国者だと考えていた。",
+"level": 3,
+"derived": [
+"patriotic 形 愛国的な",
+"patriotism 名 愛国心"
+],
+"dj": [
+"反逆者",
+"傍観者",
+"亡命者"
+],
+"de": [
+"pilot",
+"parrot",
+"patron"
+]
+},
+{
+"word": "conservative",
+"pos": "形",
+"meaning": "保守的な、控えめな",
+"ipa": "/kənˈsɜːrvətɪv/",
+"example": "Older voters tend to be more conservative than young people.",
+"form": "conservative",
+"example_ja": "年配の有権者は若者より保守的な傾向がある。",
+"level": 2,
+"derived": [
+"conserve 動 〜を保存する"
+],
+"dj": [
+"革新的な",
+"積極的な",
+"慎重でない"
+],
+"de": [
+"conservation",
+"conversation",
+"preservative"
+]
+},
+{
+"word": "progressive",
+"pos": "形",
+"meaning": "進歩的な、漸進的な",
+"ipa": "/prəˈɡresɪv/",
+"example": "The mayor is known for her progressive ideas about education.",
+"form": "progressive",
+"example_ja": "その市長は教育についての進歩的な考えで知られている。",
+"level": 3,
+"derived": [
+"progress 名 進歩"
+],
+"dj": [
+"保守的な",
+"攻撃的な",
+"受動的な"
+],
+"de": [
+"progress",
+"aggressive",
+"impressive"
+]
+},
+{
+"word": "moderate",
+"pos": "形",
+"meaning": "穏健な、適度な",
+"ipa": "/ˈmɑːdərət/",
+"example": "The party chose a moderate leader to attract more voters.",
+"form": "moderate",
+"example_ja": "その政党はより多くの有権者を引きつけるため穏健な指導者を選んだ。",
+"level": 2,
+"derived": [
+"moderation 名 適度"
+],
+"dj": [
+"過激な",
+"現代的な",
+"控えめすぎる"
+],
+"de": [
+"modern",
+"modest",
+"moderator"
+]
+},
+{
+"word": "extremist",
+"pos": "名",
+"meaning": "過激派、極端論者",
+"ipa": "/ɪkˈstriːmɪst/",
+"example": "The police arrested several extremists planning an attack.",
+"form": "extremists",
+"example_ja": "警察は襲撃を計画していた数人の過激派を逮捕した。",
+"level": 3,
+"derived": [
+"extreme 形 極端な"
+],
+"dj": [
+"専門家",
+"楽観主義者",
+"改革者"
+],
+"de": [
+"extreme",
+"optimist",
+"exterminator"
+]
+},
+{
+"word": "partisan",
+"pos": "形",
+"meaning": "党派的な、偏った",
+"ipa": "/ˈpɑːrtəzn/",
+"example": "The debate quickly became partisan and no one listened.",
+"form": "partisan",
+"example_ja": "討論はすぐに党派的になり、誰も耳を貸さなかった。",
+"level": 3,
+"derived": [
+"bipartisan 形 超党派の"
+],
+"dj": [
+"中立的な",
+"部分的な",
+"個人的な"
+],
+"de": [
+"partial",
+"participant",
+"partner"
+]
+},
+{
+"word": "lobby",
+"pos": "動",
+"meaning": "陳情する、働きかける",
+"ipa": "/ˈlɑːbi/",
+"example": "Farmers lobbied the government to keep the subsidies.",
+"form": "lobbied",
+"example_ja": "農家は補助金の維持を政府に働きかけた。",
+"level": 3,
+"derived": [
+"lobbyist 名 ロビイスト"
+],
+"dj": [
+"〜を投票する",
+"〜を非難する",
+"〜を宣伝する"
+],
+"de": [
+"hobby",
+"lobster",
+"lobe"
+]
+},
+{
+"word": "activist",
+"pos": "名",
+"meaning": "活動家",
+"ipa": "/ˈæktɪvɪst/",
+"example": "The environmental activist gave a speech at the school.",
+"form": "activist",
+"example_ja": "その環境活動家は学校で講演を行った。",
+"level": 2,
+"derived": [
+"activism 名 活動主義"
+],
+"dj": [
+"俳優",
+"運動選手",
+"評論家"
+],
+"de": [
+"active",
+"activity",
+"artist"
+]
+},
+{
+"word": "petition",
+"pos": "名",
+"meaning": "請願(書)、嘆願",
+"ipa": "/pəˈtɪʃn/",
+"example": "Students started a petition to save the old school building.",
+"form": "petition",
+"example_ja": "生徒たちは古い校舎を守るための請願運動を始めた。",
+"level": 3,
+"derived": [
+"petition 動 請願する"
+],
+"dj": [
+"競争",
+"位置",
+"分割"
+],
+"de": [
+"partition",
+"position",
+"competition"
+]
+},
+{
+"word": "rally",
+"pos": "名",
+"meaning": "(政治的な)集会、決起集会",
+"ipa": "/ˈræli/",
+"example": "Thousands of people joined the rally in front of city hall.",
+"form": "rally",
+"example_ja": "何千人もが市役所前の集会に参加した。",
+"level": 2,
+"derived": [],
+"dj": [
+"競技会",
+"祝祭",
+"試験"
+],
+"de": [
+"alley",
+"really",
+"valley"
+]
+},
+{
+"word": "demonstration",
+"pos": "名",
+"meaning": "デモ、実演、証明",
+"ipa": "/ˌdemənˈstreɪʃn/",
+"example": "A large demonstration against the war took place in Tokyo.",
+"form": "demonstration",
+"example_ja": "東京で戦争に反対する大規模なデモが行われた。",
+"level": 2,
+"derived": [
+"demonstrate 動 〜を示す",
+"demonstrator 名 デモ参加者"
+],
+"dj": [
+"選挙",
+"討論",
+"批判"
+],
+"de": [
+"administration",
+"illustration",
+"domination"
+]
+},
+{
+"word": "boycott",
+"pos": "名",
+"meaning": "ボイコット、不買運動",
+"ipa": "/ˈbɔɪkɑːt/",
+"example": "Consumers organized a boycott of the company's products.",
+"form": "boycott",
+"example_ja": "消費者はその会社の製品の不買運動を組織した。",
+"level": 3,
+"derived": [
+"boycott 動 〜をボイコットする"
+],
+"dj": [
+"ストライキ",
+"割引",
+"輸出"
+],
+"de": [
+"bookcase",
+"buyout",
+"bypass"
+]
+},
+{
+"word": "riot",
+"pos": "名",
+"meaning": "暴動",
+"ipa": "/ˈraɪət/",
+"example": "The riot began after the police arrested a popular leader.",
+"form": "riot",
+"example_ja": "警察が人気のある指導者を逮捕した後で暴動が始まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"行進",
+"革命",
+"会議"
+],
+"de": [
+"rite",
+"rot",
+"right"
+]
+},
+{
+"word": "unrest",
+"pos": "名",
+"meaning": "社会不安、騒乱",
+"ipa": "/ʌnˈrest/",
+"example": "Rising prices caused social unrest across the country.",
+"form": "unrest",
+"example_ja": "物価の上昇が国中に社会不安を引き起こした。",
+"level": 3,
+"derived": [],
+"dj": [
+"平和",
+"休息",
+"不眠"
+],
+"de": [
+"interest",
+"restraint",
+"unreal"
+]
+},
+{
+"word": "turmoil",
+"pos": "名",
+"meaning": "混乱、騒ぎ",
+"ipa": "/ˈtɜːrmɔɪl/",
+"example": "The country was in turmoil after the leader suddenly died.",
+"form": "turmoil",
+"example_ja": "指導者が突然亡くなった後、国は混乱に陥った。",
+"level": 3,
+"derived": [],
+"dj": [
+"安定",
+"繁栄",
+"沈黙"
+],
+"de": [
+"toil",
+"tumor",
+"turnover"
+]
+},
+{
+"word": "crackdown",
+"pos": "名",
+"meaning": "取り締まり、弾圧",
+"ipa": "/ˈkrækdaʊn/",
+"example": "The government announced a crackdown on illegal parking.",
+"form": "crackdown",
+"example_ja": "政府は違法駐車の取り締まり強化を発表した。",
+"level": 3,
+"derived": [],
+"dj": [
+"規制緩和",
+"減税",
+"割引"
+],
+"de": [
+"breakdown",
+"shutdown",
+"countdown"
+]
+},
+{
+"word": "curfew",
+"pos": "名",
+"meaning": "夜間外出禁止令、門限",
+"ipa": "/ˈkɜːrfjuː/",
+"example": "A curfew was imposed after the violence in the city.",
+"form": "curfew",
+"example_ja": "市内での暴力事件の後、夜間外出禁止令が出された。",
+"level": 3,
+"derived": [],
+"dj": [
+"休日",
+"非常事態宣言",
+"免許"
+],
+"de": [
+"cure",
+"curve",
+"curb"
+]
+},
+{
+"word": "civilian",
+"pos": "名",
+"meaning": "民間人、一般市民",
+"ipa": "/səˈvɪljən/",
+"example": "Many civilians were forced to leave their homes during the war.",
+"form": "civilians",
+"example_ja": "戦争中、多くの民間人が家を離れざるを得なかった。",
+"level": 3,
+"derived": [
+"civil 形 市民の"
+],
+"dj": [
+"兵士",
+"政治家",
+"外国人"
+],
+"de": [
+"civilization",
+"musician",
+"physician"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpenʃn/",
+"example": "My grandfather lives on his pension and a small garden.",
+"form": "pension",
+"example_ja": "祖父は年金とささやかな庭の収穫で暮らしている。",
+"level": 2,
+"derived": [
+"pensioner 名 年金受給者"
+],
+"dj": [
+"保険",
+"貯蓄",
+"ボーナス"
+],
+"de": [
+"tension",
+"mansion",
+"pressure"
+]
+},
+{
+"word": "allowance",
+"pos": "名",
+"meaning": "手当、小遣い、許容",
+"ipa": "/əˈlaʊəns/",
+"example": "Parents receive a monthly allowance for each child.",
+"form": "allowance",
+"example_ja": "親は子ども一人につき毎月手当を受け取る。",
+"level": 2,
+"derived": [
+"allow 動 〜を許す"
+],
+"dj": [
+"賃金",
+"税金",
+"借金"
+],
+"de": [
+"alliance",
+"appearance",
+"allergy"
+]
+},
+{
+"word": "agency",
+"pos": "名",
+"meaning": "機関、庁、代理店",
+"ipa": "/ˈeɪdʒənsi/",
+"example": "A government agency checks the safety of imported food.",
+"form": "agency",
+"example_ja": "政府の機関が輸入食品の安全性を検査している。",
+"level": 2,
+"derived": [
+"agent 名 代理人"
+],
+"dj": [
+"議題",
+"学会",
+"企業"
+],
+"de": [
+"agenda",
+"urgency",
+"regency"
+]
+},
+{
+"word": "official",
+"pos": "名",
+"meaning": "役人、公務員、職員",
+"ipa": "/əˈfɪʃl/",
+"example": "A senior official explained the new rules to the press.",
+"form": "official",
+"example_ja": "高官が報道陣に新しい規則を説明した。",
+"level": 2,
+"derived": [
+"office 名 事務所",
+"officially 副 公式に"
+],
+"dj": [
+"警察官",
+"議員",
+"従業員"
+],
+"de": [
+"officer",
+"artificial",
+"initial"
+]
+},
+{
+"word": "bureau",
+"pos": "名",
+"meaning": "(官庁の)局、事務局",
+"ipa": "/ˈbjʊroʊ/",
+"example": "The weather bureau warned people about the coming storm.",
+"form": "bureau",
+"example_ja": "気象局は人々に接近する嵐について警告した。",
+"level": 3,
+"derived": [
+"bureaucrat 名 官僚"
+],
+"dj": [
+"図書館",
+"学部",
+"銀行"
+],
+"de": [
+"burrow",
+"bureaucracy",
+"barrow"
+]
+},
+{
+"word": "audit",
+"pos": "名",
+"meaning": "会計監査、検査",
+"ipa": "/ˈɔːdɪt/",
+"example": "An audit revealed that the city had wasted large sums of money.",
+"form": "audit",
+"example_ja": "会計監査により市が多額の金を無駄にしていたことが分かった。",
+"level": 3,
+"derived": [
+"auditor 名 監査役"
+],
+"dj": [
+"予算案",
+"聴取",
+"報告会"
+],
+"de": [
+"audience",
+"adult",
+"edit"
+]
+},
+{
+"word": "transparency",
+"pos": "名",
+"meaning": "透明性、公開性",
+"ipa": "/trænsˈperənsi/",
+"example": "Citizens demanded more transparency in how taxes are spent.",
+"form": "transparency",
+"example_ja": "市民は税金の使い道についてもっと透明性を求めた。",
+"level": 3,
+"derived": [
+"transparent 形 透明な"
+],
+"dj": [
+"効率",
+"正確さ",
+"秘密"
+],
+"de": [
+"transportation",
+"transition",
+"tendency"
+]
+},
+{
+"word": "accountability",
+"pos": "名",
+"meaning": "説明責任",
+"ipa": "/əˌkaʊntəˈbɪləti/",
+"example": "The public wants more accountability from government leaders.",
+"form": "accountability",
+"example_ja": "国民は政府の指導者にもっと説明責任を求めている。",
+"level": 3,
+"derived": [
+"accountable 形 説明責任のある"
+],
+"dj": [
+"会計",
+"信頼性",
+"柔軟性"
+],
+"de": [
+"availability",
+"probability",
+"responsibility"
+]
+},
+{
+"word": "mandatory",
+"pos": "形",
+"meaning": "義務的な、強制の",
+"ipa": "/ˈmændətɔːri/",
+"example": "Wearing a helmet is mandatory for all bicycle riders here.",
+"form": "mandatory",
+"example_ja": "ここでは自転車に乗るすべての人にヘルメットの着用が義務づけられている。",
+"level": 3,
+"derived": [
+"mandate 名 権限"
+],
+"dj": [
+"任意の",
+"一時的な",
+"想像上の"
+],
+"de": [
+"voluntary",
+"mandarin",
+"necessary"
+]
+},
+{
+"word": "compulsory",
+"pos": "形",
+"meaning": "義務の、強制的な",
+"ipa": "/kəmˈpʌlsəri/",
+"example": "Education is compulsory for children between six and fifteen.",
+"form": "compulsory",
+"example_ja": "6歳から15歳の子どもには教育が義務づけられている。",
+"level": 2,
+"derived": [
+"compel 動 〜に強いる"
+],
+"dj": [
+"自由選択の",
+"総合的な",
+"無料の"
+],
+"de": [
+"complex",
+"compulsive",
+"complicated"
+]
+},
+{
+"word": "eligible",
+"pos": "形",
+"meaning": "資格のある、適格な",
+"ipa": "/ˈelɪdʒəbl/",
+"example": "You are eligible to vote once you turn eighteen.",
+"form": "eligible",
+"example_ja": "18歳になれば投票する資格が得られる。",
+"level": 3,
+"derived": [
+"eligibility 名 適格性"
+],
+"dj": [
+"読みやすい",
+"不可能な",
+"合法の"
+],
+"de": [
+"legible",
+"illegal",
+"elegant"
+]
+},
+{
+"word": "entitle",
+"pos": "動",
+"meaning": "〜に権利を与える、〜に題をつける",
+"ipa": "/ɪnˈtaɪtl/",
+"example": "This card entitles you to a free ride on city buses.",
+"form": "entitles",
+"example_ja": "このカードがあれば市バスに無料で乗る権利が得られる。",
+"level": 3,
+"derived": [
+"entitlement 名 権利"
+],
+"dj": [
+"〜を義務づける",
+"〜を罰する",
+"〜を無効にする"
+],
+"de": [
+"title",
+"entertain",
+"enlighten"
+]
+},
+{
+"word": "levy",
+"pos": "動",
+"meaning": "〜を課税する、〜を徴収する",
+"ipa": "/ˈlevi/",
+"example": "The state decided to levy a new tax on sugary drinks.",
+"form": "levy",
+"example_ja": "州は砂糖入り飲料に新たな税を課すことを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を免除する",
+"〜を返却する",
+"〜を貸す"
+],
+"de": [
+"level",
+"lever",
+"leave"
+]
+},
+{
+"word": "grant",
+"pos": "名",
+"meaning": "補助金、助成金",
+"ipa": "/ɡrænt/",
+"example": "The university received a grant from the government for its research.",
+"form": "grant",
+"example_ja": "その大学は研究のために政府から助成金を受け取った。",
+"level": 2,
+"derived": [
+"grant 動 〜を与える"
+],
+"dj": [
+"借金",
+"賃金",
+"寄付金"
+],
+"de": [
+"grand",
+"grunt",
+"grain"
+]
+},
+{
+"word": "ordinance",
+"pos": "名",
+"meaning": "条例、法令",
+"ipa": "/ˈɔːrdənəns/",
+"example": "A local ordinance forbids smoking on the street.",
+"form": "ordinance",
+"example_ja": "地方条例は路上での喫煙を禁じている。",
+"level": 3,
+"derived": [],
+"dj": [
+"秩序",
+"常識",
+"日課"
+],
+"de": [
+"ordinary",
+"ordeal",
+"insurance"
+]
+},
+{
+"word": "jury",
+"pos": "名",
+"meaning": "陪審員団、審査員団",
+"ipa": "/ˈdʒʊri/",
+"example": "The jury found the man not guilty after two days.",
+"form": "jury",
+"example_ja": "陪審員団は2日後にその男性を無罪と評決した。",
+"level": 2,
+"derived": [
+"juror 名 陪審員"
+],
+"dj": [
+"裁判官",
+"弁護団",
+"証人"
+],
+"de": [
+"injury",
+"jewelry",
+"fury"
+]
+},
+{
+"word": "sentence",
+"pos": "名",
+"meaning": "(刑の)判決、刑、文",
+"ipa": "/ˈsentəns/",
+"example": "The judge gave him a sentence of five years in prison.",
+"form": "sentence",
+"example_ja": "裁判官は彼に懲役5年の刑を言い渡した。",
+"level": 2,
+"derived": [
+"sentence 動 〜に刑を宣告する"
+],
+"dj": [
+"証拠",
+"容疑",
+"起訴"
+],
+"de": [
+"sentiment",
+"sequence",
+"sense"
+]
+},
+{
+"word": "prisoner",
+"pos": "名",
+"meaning": "囚人、捕虜",
+"ipa": "/ˈprɪznər/",
+"example": "The prisoner was released after serving ten years.",
+"form": "prisoner",
+"example_ja": "その囚人は10年服役した後に釈放された。",
+"level": 2,
+"derived": [
+"prison 名 刑務所"
+],
+"dj": [
+"看守",
+"被害者",
+"傍聴人"
+],
+"de": [
+"prison",
+"passenger",
+"printer"
+]
+},
+{
+"word": "arrest",
+"pos": "動",
+"meaning": "〜を逮捕する、〜を止める",
+"ipa": "/əˈrest/",
+"example": "The police arrested two men at the station last night.",
+"form": "arrested",
+"example_ja": "警察は昨夜、駅で2人の男を逮捕した。",
+"level": 2,
+"derived": [
+"arrest 名 逮捕"
+],
+"dj": [
+"〜を釈放する",
+"〜を休ませる",
+"〜を調査する"
+],
+"de": [
+"attest",
+"arrive",
+"rest"
+]
+},
+{
+"word": "constituency",
+"pos": "名",
+"meaning": "選挙区、支持基盤",
+"ipa": "/kənˈstɪtʃuənsi/",
+"example": "The member visited her constituency every weekend to hear opinions.",
+"form": "constituency",
+"example_ja": "その議員は意見を聞くため毎週末に選挙区を訪れた。",
+"level": 3,
+"derived": [
+"constituent 名 有権者"
+],
+"dj": [
+"憲法",
+"政党",
+"議席"
+],
+"de": [
+"consistency",
+"constitution",
+"consequence"
+]
+},
+{
+"word": "incumbent",
+"pos": "名",
+"meaning": "現職者、現職の議員",
+"ipa": "/ɪnˈkʌmbənt/",
+"example": "The incumbent lost the election to a young newcomer.",
+"form": "incumbent",
+"example_ja": "現職は若い新人に選挙で敗れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"候補者",
+"後継者",
+"元首"
+],
+"de": [
+"incident",
+"recumbent",
+"component"
+]
+},
+{
+"word": "landslide",
+"pos": "名",
+"meaning": "圧勝、地滑り",
+"ipa": "/ˈlændslaɪd/",
+"example": "The party won the election by a landslide.",
+"form": "landslide",
+"example_ja": "その政党は選挙で圧勝した。",
+"level": 3,
+"derived": [],
+"dj": [
+"接戦",
+"不戦勝",
+"再選挙"
+],
+"de": [
+"landscape",
+"landmark",
+"slide"
+]
+},
+{
+"word": "slogan",
+"pos": "名",
+"meaning": "スローガン、標語",
+"ipa": "/ˈsloʊɡən/",
+"example": "The candidate's campaign slogan was short and easy to remember.",
+"form": "slogan",
+"example_ja": "その候補者のスローガンは覚えやすかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"公約",
+"演説",
+"政策"
+],
+"de": [
+"slope",
+"slow",
+"logan"
+]
+},
+{
+"word": "manifesto",
+"pos": "名",
+"meaning": "(政党の)政権公約、宣言",
+"ipa": "/ˌmænɪˈfestoʊ/",
+"example": "The party published its manifesto before the election.",
+"form": "manifesto",
+"example_ja": "その政党は選挙前に政権公約を発表した。",
+"level": 3,
+"derived": [
+"manifest 形 明白な"
+],
+"dj": [
+"議事録",
+"憲法",
+"予算案"
+],
+"de": [
+"manifest",
+"festival",
+"manufacture"
+]
+},
+{
+"word": "electorate",
+"pos": "名",
+"meaning": "有権者(全体)、選挙民",
+"ipa": "/ɪˈlektərət/",
+"example": "The electorate wanted change after years of weak leadership.",
+"form": "electorate",
+"example_ja": "有権者は長年の弱い指導力の後、変化を望んだ。",
+"level": 3,
+"derived": [
+"elect 動 〜を選ぶ"
+],
+"dj": [
+"議員団",
+"立候補者",
+"選挙管理委員"
+],
+"de": [
+"electric",
+"elector",
+"alternate"
+]
+},
+{
+"word": "vote",
+"pos": "動",
+"meaning": "投票する、〜を投票で決める",
+"ipa": "/voʊt/",
+"example": "Citizens over eighteen can vote in the national election.",
+"form": "vote",
+"example_ja": "18歳を超える市民は国政選挙で投票できる。",
+"level": 1,
+"derived": [
+"voter 名 有権者"
+],
+"dj": [
+"立候補する",
+"演説する",
+"議論する"
+],
+"de": [
+"note",
+"vow",
+"vomit"
+]
+},
+{
+"word": "poll",
+"pos": "名",
+"meaning": "世論調査、投票",
+"ipa": "/poʊl/",
+"example": "A recent poll shows that most people support the plan.",
+"form": "poll",
+"example_ja": "最近の世論調査では、ほとんどの人がその計画を支持している。",
+"level": 2,
+"derived": [],
+"dj": [
+"討論",
+"国民投票",
+"署名"
+],
+"de": [
+"pole",
+"pool",
+"pull"
+]
+},
+{
+"word": "voter",
+"pos": "名",
+"meaning": "有権者、投票者",
+"ipa": "/ˈvoʊtər/",
+"example": "Young voters are often less likely to go to the polls.",
+"form": "voters",
+"example_ja": "若い有権者は投票所に行かない傾向があることが多い。",
+"level": 1,
+"derived": [
+"vote 動 投票する"
+],
+"dj": [
+"候補者",
+"政治家",
+"市民団体"
+],
+"de": [
+"motor",
+"water",
+"vendor"
+]
+},
+{
+"word": "public",
+"pos": "形",
+"meaning": "公共の、公の、一般の",
+"ipa": "/ˈpʌblɪk/",
+"example": "The mayor promised to improve public transportation in the city.",
+"form": "public",
+"example_ja": "市長は公共交通機関を改善すると約束した。",
+"level": 1,
+"derived": [
+"publicly 副 公に",
+"publicity 名 宣伝"
+],
+"dj": [
+"私的な",
+"秘密の",
+"国際的な"
+],
+"de": [
+"publish",
+"pubic",
+"pulpit"
+]
+},
+{
+"word": "police",
+"pos": "名",
+"meaning": "警察",
+"ipa": "/pəˈliːs/",
+"example": "The police asked people to stay away from the area.",
+"form": "police",
+"example_ja": "警察は人々にその地域に近づかないよう求めた。",
+"level": 1,
+"derived": [
+"policeman 名 警察官"
+],
+"dj": [
+"消防",
+"軍隊",
+"探偵"
+],
+"de": [
+"policy",
+"polite",
+"poles"
+]
+},
+{
+"word": "politics",
+"pos": "名",
+"meaning": "政治、政治学",
+"ipa": "/ˈpɑːlətɪks/",
+"example": "My uncle talks about politics at every family dinner.",
+"form": "politics",
+"example_ja": "叔父は家族の夕食のたびに政治の話をする。",
+"level": 1,
+"derived": [
+"political 形 政治の",
+"politician 名 政治家"
+],
+"dj": [
+"政策",
+"外交",
+"経済"
+],
+"de": [
+"policy",
+"politeness",
+"poetics"
+]
+},
+{
+"word": "diplomacy",
+"pos": "名",
+"meaning": "外交、駆け引き",
+"ipa": "/dɪˈploʊməsi/",
+"example": "Through quiet diplomacy, the two countries avoided a war.",
+"form": "diplomacy",
+"example_ja": "静かな外交によって、両国は戦争を避けた。",
+"level": 3,
+"derived": [
+"diplomat 名 外交官",
+"diplomatic 形 外交の"
+],
+"dj": [
+"民主主義",
+"軍事力",
+"貿易"
+],
+"de": [
+"democracy",
+"diploma",
+"policy"
+]
+},
+{
+"word": "diplomatic",
+"pos": "形",
+"meaning": "外交の、如才ない",
+"ipa": "/ˌdɪpləˈmætɪk/",
+"example": "The two countries broke off diplomatic relations last year.",
+"form": "diplomatic",
+"example_ja": "両国は昨年、外交関係を断絶した。",
+"level": 3,
+"derived": [
+"diplomacy 名 外交"
+],
+"dj": [
+"軍事の",
+"経済の",
+"文化の"
+],
+"de": [
+"democratic",
+"automatic",
+"dramatic"
+]
+},
+{
+"word": "bipartisan",
+"pos": "形",
+"meaning": "超党派の、二大政党の",
+"ipa": "/baɪˈpɑːrtɪzn/",
+"example": "The bill received bipartisan support in both houses.",
+"form": "bipartisan",
+"example_ja": "その法案は両院で超党派の支持を得た。",
+"level": 3,
+"derived": [
+"partisan 形 党派的な"
+],
+"dj": [
+"一党独裁の",
+"無党派の",
+"全国的な"
+],
+"de": [
+"bilateral",
+"bilingual",
+"partisan"
+]
+},
+{
+"word": "oversight",
+"pos": "名",
+"meaning": "監督、見落とし",
+"ipa": "/ˈoʊvərsaɪt/",
+"example": "The program needs stronger oversight to prevent waste.",
+"form": "oversight",
+"example_ja": "そのプログラムには無駄を防ぐためにもっと強い監督が必要だ。",
+"level": 3,
+"derived": [
+"oversee 動 〜を監督する"
+],
+"dj": [
+"予測",
+"宣伝",
+"援助"
+],
+"de": [
+"overseas",
+"insight",
+"overview"
+]
+},
+{
+"word": "fund",
+"pos": "名",
+"meaning": "資金、基金",
+"ipa": "/fʌnd/",
+"example": "The government set up a fund to help families affected by the flood.",
+"form": "fund",
+"example_ja": "政府は洪水の被害を受けた家庭を助けるための基金を設立した。",
+"level": 2,
+"derived": [
+"fund 動 〜に資金を出す"
+],
+"dj": [
+"利息",
+"価格",
+"財産"
+],
+"de": [
+"fond",
+"found",
+"fun"
+]
+}
+]

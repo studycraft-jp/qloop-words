@@ -1,0 +1,2438 @@
+[
+{
+"word": "furthermore",
+"pos": "副",
+"meaning": "さらに、その上",
+"ipa": "/ˈfɝːðɚmɔːr/",
+"example": "The plan is cheap; furthermore, it is easy to carry out.",
+"form": "furthermore",
+"example_ja": "その計画は安いし、さらに実行も簡単だ。",
+"level": 2,
+"derived": [
+"further 形 さらなる"
+],
+"dj": [
+"それゆえに",
+"にもかかわらず",
+"その間に"
+],
+"de": [
+"therefore",
+"moreover",
+"hereby"
+]
+},
+{
+"word": "nonetheless",
+"pos": "副",
+"meaning": "それにもかかわらず",
+"ipa": "/ˌnʌnðəˈles/",
+"example": "The test was hard; nonetheless, most students passed it.",
+"form": "nonetheless",
+"example_ja": "テストは難しかったが、それでもほとんどの生徒が合格した。",
+"level": 3,
+"derived": [],
+"dj": [
+"その結果として",
+"たとえば",
+"さらに加えて"
+],
+"de": [
+"nevertheless",
+"nowhere",
+"notwithstanding"
+]
+},
+{
+"word": "hence",
+"pos": "副",
+"meaning": "それゆえ、今から〜後に",
+"ipa": "/hens/",
+"example": "He was ill; hence he could not attend the meeting.",
+"form": "hence",
+"example_ja": "彼は病気で、それゆえ会議に出席できなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"ここから遠くに",
+"しかしながら",
+"以前は"
+],
+"de": [
+"thence",
+"hint",
+"hens"
+]
+},
+{
+"word": "accordingly",
+"pos": "副",
+"meaning": "それに応じて、したがって",
+"ipa": "/əˈkɔːrdɪŋli/",
+"example": "Prices rose, and wages were adjusted accordingly.",
+"form": "accordingly",
+"example_ja": "物価が上がり、賃金もそれに応じて調整された。",
+"level": 3,
+"derived": [
+"accord 動 一致する"
+],
+"dj": [
+"偶然に",
+"不本意ながら",
+"その代わりに"
+],
+"de": [
+"according",
+"exceedingly",
+"correspondingly"
+]
+},
+{
+"word": "consequently",
+"pos": "副",
+"meaning": "その結果、したがって",
+"ipa": "/ˈkɑːnsəkwentli/",
+"example": "She missed the bus and, consequently, arrived late.",
+"form": "consequently",
+"example_ja": "彼女はバスに乗り遅れ、その結果遅刻した。",
+"level": 2,
+"derived": [
+"consequence 名 結果"
+],
+"dj": [
+"絶えず",
+"ついでに",
+"続けて"
+],
+"de": [
+"subsequently",
+"frequently",
+"consistently"
+]
+},
+{
+"word": "likewise",
+"pos": "副",
+"meaning": "同様に、また",
+"ipa": "/ˈlaɪkwaɪz/",
+"example": "He bowed politely, and his guests did likewise.",
+"form": "likewise",
+"example_ja": "彼が丁寧にお辞儀をし、客たちも同様にした。",
+"level": 3,
+"derived": [],
+"dj": [
+"反対に",
+"まっすぐに",
+"おそらく"
+],
+"de": [
+"otherwise",
+"clockwise",
+"likelihood"
+]
+},
+{
+"word": "namely",
+"pos": "副",
+"meaning": "すなわち、つまり",
+"ipa": "/ˈneɪmli/",
+"example": "Two students were absent, namely Ken and Yuki.",
+"form": "namely",
+"example_ja": "2人の生徒、すなわちケンとユキが欠席した。",
+"level": 2,
+"derived": [],
+"dj": [
+"有名に",
+"ほとんど",
+"やや"
+],
+"de": [
+"mainly",
+"nearly",
+"namesake"
+]
+},
+{
+"word": "notably",
+"pos": "副",
+"meaning": "特に、著しく",
+"ipa": "/ˈnoʊtəbli/",
+"example": "Several countries, notably Japan, have aging populations.",
+"form": "notably",
+"example_ja": "いくつかの国、特に日本は高齢化が進んでいる。",
+"level": 3,
+"derived": [
+"notable 形 注目すべき"
+],
+"dj": [
+"気づかずに",
+"手軽に",
+"まれに"
+],
+"de": [
+"notice",
+"probably",
+"notoriously"
+]
+},
+{
+"word": "similarly",
+"pos": "副",
+"meaning": "同様に、似たように",
+"ipa": "/ˈsɪmələrli/",
+"example": "Cats sleep a lot, and similarly, lions rest most of the day.",
+"form": "similarly",
+"example_ja": "猫はよく眠り、同様にライオンも一日の大半を休んで過ごす。",
+"level": 2,
+"derived": [
+"similar 形 似ている"
+],
+"dj": [
+"正反対に",
+"単純に",
+"着実に"
+],
+"de": [
+"simply",
+"familiarly",
+"separately"
+]
+},
+{
+"word": "conversely",
+"pos": "副",
+"meaning": "逆に、反対に",
+"ipa": "/kənˈvɝːsli/",
+"example": "Some people love crowds; conversely, others avoid them.",
+"form": "conversely",
+"example_ja": "人混みが好きな人もいれば、逆にそれを避ける人もいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"会話的に",
+"同じく",
+"徐々に"
+],
+"de": [
+"conversation",
+"reversely",
+"adversely"
+]
+},
+{
+"word": "subsequently",
+"pos": "副",
+"meaning": "その後、のちに",
+"ipa": "/ˈsʌbsɪkwentli/",
+"example": "He studied law and subsequently became a judge.",
+"form": "subsequently",
+"example_ja": "彼は法律を学び、のちに裁判官になった。",
+"level": 3,
+"derived": [
+"subsequent 形 その後の"
+],
+"dj": [
+"すぐに",
+"事前に",
+"間接的に"
+],
+"de": [
+"consequently",
+"sequentially",
+"substantially"
+]
+},
+{
+"word": "previously",
+"pos": "副",
+"meaning": "以前に、前もって",
+"ipa": "/ˈpriːviəsli/",
+"example": "The building was previously used as a school.",
+"form": "previously",
+"example_ja": "その建物は以前は学校として使われていた。",
+"level": 2,
+"derived": [
+"previous 形 以前の"
+],
+"dj": [
+"ただちに",
+"最近では",
+"ときどき"
+],
+"de": [
+"precisely",
+"previewing",
+"presently"
+]
+},
+{
+"word": "formerly",
+"pos": "副",
+"meaning": "以前は、かつては",
+"ipa": "/ˈfɔːrmɚli/",
+"example": "Sri Lanka was formerly known as Ceylon.",
+"form": "formerly",
+"example_ja": "スリランカは以前セイロンとして知られていた。",
+"level": 2,
+"derived": [
+"former 形 以前の"
+],
+"dj": [
+"正式に",
+"まもなく",
+"確かに"
+],
+"de": [
+"formally",
+"firmly",
+"formidably"
+]
+},
+{
+"word": "thereby",
+"pos": "副",
+"meaning": "それによって",
+"ipa": "/ðerˈbaɪ/",
+"example": "He saved money and thereby bought a small house.",
+"form": "thereby",
+"example_ja": "彼はお金を貯め、それによって小さな家を買った。",
+"level": 3,
+"derived": [],
+"dj": [
+"その近くに",
+"そこから先に",
+"その後ずっと"
+],
+"de": [
+"thereafter",
+"hereby",
+"whereby"
+]
+},
+{
+"word": "thereafter",
+"pos": "副",
+"meaning": "その後は、それ以来",
+"ipa": "/ðerˈæftɚ/",
+"example": "She moved to Paris and lived there thereafter.",
+"form": "thereafter",
+"example_ja": "彼女はパリに移り、その後はずっとそこで暮らした。",
+"level": 3,
+"derived": [],
+"dj": [
+"それより前に",
+"同時に",
+"結果的に"
+],
+"de": [
+"afterward",
+"thereby",
+"hereafter"
+]
+},
+{
+"word": "beforehand",
+"pos": "副",
+"meaning": "前もって、事前に",
+"ipa": "/bɪˈfɔːrhænd/",
+"example": "Please call me beforehand if you plan to visit.",
+"form": "beforehand",
+"example_ja": "訪問するつもりなら、前もって電話してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"後になって",
+"その場で",
+"手元に"
+],
+"de": [
+"afterward",
+"forehand",
+"beforehead"
+]
+},
+{
+"word": "albeit",
+"pos": "接",
+"meaning": "〜ではあるが",
+"ipa": "/ɔːlˈbiːɪt/",
+"example": "The film was enjoyable, albeit a little too long.",
+"form": "albeit",
+"example_ja": "その映画は少し長すぎたが、楽しめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜しない限り",
+"〜するために",
+"〜である以上"
+],
+"de": [
+"although",
+"albumin",
+"unless"
+]
+},
+{
+"word": "lest",
+"pos": "接",
+"meaning": "〜しないように",
+"ipa": "/lest/",
+"example": "Write it down lest you forget the password.",
+"form": "lest",
+"example_ja": "パスワードを忘れないように書き留めておきなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜するとすぐに",
+"〜だけれども",
+"〜の間に"
+],
+"de": [
+"unless",
+"least",
+"less"
+]
+},
+{
+"word": "provided",
+"pos": "接",
+"meaning": "もし〜ならば",
+"ipa": "/prəˈvaɪdɪd/",
+"example": "You may go out provided that you come back by nine.",
+"form": "provided",
+"example_ja": "9時までに戻ってくるなら外出してもよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜にもかかわらず",
+"〜以来",
+"〜するまで"
+],
+"de": [
+"although",
+"providing",
+"whereas"
+]
+},
+{
+"word": "though",
+"pos": "接",
+"meaning": "〜だけれども",
+"ipa": "/ðoʊ/",
+"example": "Though he was tired, he kept working until midnight.",
+"form": "Though",
+"example_ja": "彼は疲れていたが、真夜中まで働き続けた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜なので",
+"〜しない限り",
+"〜するとき"
+],
+"de": [
+"through",
+"thought",
+"tough"
+]
+},
+{
+"word": "until",
+"pos": "接",
+"meaning": "〜するまで",
+"ipa": "/ənˈtɪl/",
+"example": "Wait here until the teacher calls your name.",
+"form": "until",
+"example_ja": "先生があなたの名前を呼ぶまでここで待ちなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜してから",
+"〜する前に",
+"〜なので"
+],
+"de": [
+"unless",
+"untie",
+"unite"
+]
+},
+{
+"word": "since",
+"pos": "接",
+"meaning": "〜して以来、〜なので",
+"ipa": "/sɪns/",
+"example": "It has rained every day since we arrived here.",
+"form": "since",
+"example_ja": "私たちがここに着いて以来、毎日雨が降っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜するまで",
+"〜だけれども",
+"〜しないように"
+],
+"de": [
+"sense",
+"once",
+"science"
+]
+},
+{
+"word": "while",
+"pos": "接",
+"meaning": "〜する間に、〜だが一方",
+"ipa": "/waɪl/",
+"example": "Some people like summer, while others prefer winter.",
+"form": "while",
+"example_ja": "夏を好む人もいれば、冬を好む人もいる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜でない限り",
+"〜するやいなや",
+"〜の後で"
+],
+"de": [
+"whale",
+"whole",
+"white"
+]
+},
+{
+"word": "once",
+"pos": "接",
+"meaning": "いったん〜すると",
+"ipa": "/wʌns/",
+"example": "Once you learn to swim, you never forget how.",
+"form": "Once",
+"example_ja": "いったん泳ぎを覚えれば、決して泳ぎ方を忘れない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜である限り",
+"〜にもかかわらず",
+"〜の代わりに"
+],
+"de": [
+"since",
+"ones",
+"twice"
+]
+},
+{
+"word": "concerning",
+"pos": "前",
+"meaning": "〜に関して",
+"ipa": "/kənˈsɝːnɪŋ/",
+"example": "I have a question concerning tomorrow's homework.",
+"form": "concerning",
+"example_ja": "明日の宿題に関して質問があります。",
+"level": 2,
+"derived": [
+"concern 動 〜に関係する"
+],
+"dj": [
+"〜に反対して",
+"〜を除いて",
+"〜を通って"
+],
+"de": [
+"considering",
+"conserving",
+"conceding"
+]
+},
+{
+"word": "considering",
+"pos": "前",
+"meaning": "〜を考えると",
+"ipa": "/kənˈsɪdɚɪŋ/",
+"example": "Considering his age, he runs remarkably fast.",
+"form": "Considering",
+"example_ja": "年齢を考えると、彼は驚くほど速く走る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に関して",
+"〜のそばに",
+"〜に対抗して"
+],
+"de": [
+"concerning",
+"considerable",
+"consisting"
+]
+},
+{
+"word": "beneath",
+"pos": "前",
+"meaning": "〜の下に",
+"ipa": "/bɪˈniːθ/",
+"example": "The treasure was buried beneath an old oak tree.",
+"form": "beneath",
+"example_ja": "宝は古いカシの木の下に埋められていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の上方に",
+"〜の隣に",
+"〜の向こうに"
+],
+"de": [
+"beneficial",
+"beyond",
+"beside"
+]
+},
+{
+"word": "beside",
+"pos": "前",
+"meaning": "〜のそばに",
+"ipa": "/bɪˈsaɪd/",
+"example": "She sat beside her grandmother on the sofa.",
+"form": "beside",
+"example_ja": "彼女はソファで祖母の隣に座った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の後ろに",
+"〜に加えて",
+"〜の下に"
+],
+"de": [
+"besides",
+"beneath",
+"decide"
+]
+},
+{
+"word": "amid",
+"pos": "前",
+"meaning": "〜の真っ只中で",
+"ipa": "/əˈmɪd/",
+"example": "The village stayed calm amid the chaos of war.",
+"form": "amid",
+"example_ja": "その村は戦争の混乱のただ中でも穏やかだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の真下に",
+"〜を除いて",
+"〜に向かって"
+],
+"de": [
+"amidst",
+"admit",
+"among"
+]
+},
+{
+"word": "underneath",
+"pos": "前",
+"meaning": "〜の真下に",
+"ipa": "/ˌʌndɚˈniːθ/",
+"example": "The cat was sleeping underneath the kitchen table.",
+"form": "underneath",
+"example_ja": "猫は台所のテーブルの下で眠っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の真上に",
+"〜を横切って",
+"〜の背後に"
+],
+"de": [
+"undergo",
+"beneath",
+"underline"
+]
+},
+{
+"word": "across",
+"pos": "前",
+"meaning": "〜を横切って、〜の向こうに",
+"ipa": "/əˈkrɔːs/",
+"example": "The post office is just across the street.",
+"form": "across",
+"example_ja": "郵便局は通りのすぐ向かいにある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に沿って",
+"〜の下を",
+"〜の周りを"
+],
+"de": [
+"cross",
+"acquire",
+"along"
+]
+},
+{
+"word": "along",
+"pos": "前",
+"meaning": "〜に沿って",
+"ipa": "/əˈlɔːŋ/",
+"example": "We walked along the beach after dinner.",
+"form": "along",
+"example_ja": "夕食後、私たちは浜辺に沿って歩いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を横切って",
+"〜を貫いて",
+"〜を越えて"
+],
+"de": [
+"alone",
+"among",
+"belong"
+]
+},
+{
+"word": "behind",
+"pos": "前",
+"meaning": "〜の後ろに、〜に遅れて",
+"ipa": "/bɪˈhaɪnd/",
+"example": "The sun slowly disappeared behind the mountains.",
+"form": "behind",
+"example_ja": "太陽はゆっくりと山の向こうに消えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の前に",
+"〜の中に",
+"〜の上を越えて"
+],
+"de": [
+"beyond",
+"beside",
+"blind"
+]
+},
+{
+"word": "below",
+"pos": "前",
+"meaning": "〜より下に",
+"ipa": "/bɪˈloʊ/",
+"example": "The temperature fell below zero last night.",
+"form": "below",
+"example_ja": "昨夜、気温が氷点下になった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜より上に",
+"〜の間に",
+"〜に反して"
+],
+"de": [
+"bellow",
+"blow",
+"beyond"
+]
+},
+{
+"word": "inside",
+"pos": "前",
+"meaning": "〜の中に",
+"ipa": "/ɪnˈsaɪd/",
+"example": "Please keep your phone inside your bag.",
+"form": "inside",
+"example_ja": "携帯電話はかばんの中にしまっておいてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の外に",
+"〜を通り抜けて",
+"〜の下に"
+],
+"de": [
+"outside",
+"incite",
+"insight"
+]
+},
+{
+"word": "outside",
+"pos": "前",
+"meaning": "〜の外に",
+"ipa": "/ˌaʊtˈsaɪd/",
+"example": "A long line formed outside the concert hall.",
+"form": "outside",
+"example_ja": "コンサートホールの外に長い行列ができた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の内部に",
+"〜の近くに",
+"〜に沿って"
+],
+"de": [
+"inside",
+"outset",
+"outline"
+]
+},
+{
+"word": "onto",
+"pos": "前",
+"meaning": "〜の上へ",
+"ipa": "/ˈɑːntuː/",
+"example": "The cat jumped onto the table and knocked over a cup.",
+"form": "onto",
+"example_ja": "猫はテーブルに飛び乗り、カップを倒した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の中から",
+"〜の下へ",
+"〜を通って"
+],
+"de": [
+"unto",
+"into",
+"upon"
+]
+},
+{
+"word": "via",
+"pos": "前",
+"meaning": "〜経由で、〜を通じて",
+"ipa": "/ˈvaɪə/",
+"example": "We flew to Rome via Dubai.",
+"form": "via",
+"example_ja": "私たちはドバイ経由でローマへ飛んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に対して",
+"〜なしで",
+"〜の代わりに"
+],
+"de": [
+"vial",
+"visa",
+"versus"
+]
+},
+{
+"word": "versus",
+"pos": "前",
+"meaning": "〜対、〜に対して",
+"ipa": "/ˈvɝːsəs/",
+"example": "Tonight's game is Japan versus Brazil.",
+"form": "versus",
+"example_ja": "今夜の試合は日本対ブラジルだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜経由の",
+"〜と共に",
+"〜を除く"
+],
+"de": [
+"verse",
+"versatile",
+"via"
+]
+},
+{
+"word": "per",
+"pos": "前",
+"meaning": "〜につき、〜ごとに",
+"ipa": "/pɝː/",
+"example": "The car travels about fifteen kilometers per liter.",
+"form": "per",
+"example_ja": "その車は1リットルあたり約15キロ走る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を通して",
+"〜の代わりに",
+"〜の後で"
+],
+"de": [
+"pre",
+"pro",
+"par"
+]
+},
+{
+"word": "except",
+"pos": "前",
+"meaning": "〜を除いて",
+"ipa": "/ɪkˈsept/",
+"example": "The shop is open every day except Monday.",
+"form": "except",
+"example_ja": "その店は月曜日を除いて毎日開いている。",
+"level": 1,
+"derived": [
+"exception 名 例外"
+],
+"dj": [
+"〜を含めて",
+"〜のほかに",
+"〜に加えて"
+],
+"de": [
+"expect",
+"accept",
+"exceed"
+]
+},
+{
+"word": "excluding",
+"pos": "前",
+"meaning": "〜を除いて",
+"ipa": "/ɪkˈskluːdɪŋ/",
+"example": "The price is $50, excluding tax.",
+"form": "excluding",
+"example_ja": "価格は税抜きで50ドルです。",
+"level": 3,
+"derived": [
+"exclude 動 除外する"
+],
+"dj": [
+"〜を含めて",
+"〜に基づいて",
+"〜に関して"
+],
+"de": [
+"including",
+"concluding",
+"excelling"
+]
+},
+{
+"word": "unlike",
+"pos": "前",
+"meaning": "〜と違って",
+"ipa": "/ʌnˈlaɪk/",
+"example": "Unlike his brother, he enjoys quiet evenings at home.",
+"form": "Unlike",
+"example_ja": "兄と違って、彼は家での静かな夜を楽しむ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜のように",
+"〜に反して",
+"〜に似て"
+],
+"de": [
+"unlikely",
+"alike",
+"dislike"
+]
+},
+{
+"word": "opposite",
+"pos": "前",
+"meaning": "〜の向かい側に",
+"ipa": "/ˈɑːpəzɪt/",
+"example": "The bank is opposite the train station.",
+"form": "opposite",
+"example_ja": "銀行は駅の向かい側にある。",
+"level": 2,
+"derived": [
+"oppose 動 反対する"
+],
+"dj": [
+"〜の隣に",
+"〜の真後ろに",
+"〜の近くに"
+],
+"de": [
+"opposed",
+"apposite",
+"composite"
+]
+},
+{
+"word": "regardless",
+"pos": "副",
+"meaning": "それでもかまわず",
+"ipa": "/rɪˈgɑːrdləs/",
+"example": "It rained hard, but they went hiking regardless.",
+"form": "regardless",
+"example_ja": "大雨だったが、彼らはそれでもハイキングに出かけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"喜んで",
+"偶然にも",
+"慎重に"
+],
+"de": [
+"regarding",
+"careless",
+"relentless"
+]
+},
+{
+"word": "nowadays",
+"pos": "副",
+"meaning": "近頃は、今日では",
+"ipa": "/ˈnaʊədeɪz/",
+"example": "Nowadays, many people shop online.",
+"form": "Nowadays",
+"example_ja": "近頃は多くの人がネットで買い物をする。",
+"level": 1,
+"derived": [],
+"dj": [
+"かつては",
+"毎日",
+"やがて"
+],
+"de": [
+"nowhere",
+"workdays",
+"somedays"
+]
+},
+{
+"word": "rarely",
+"pos": "副",
+"meaning": "めったに〜ない",
+"ipa": "/ˈrerli/",
+"example": "It rarely snows in this part of the country.",
+"form": "rarely",
+"example_ja": "この地方ではめったに雪が降らない。",
+"level": 2,
+"derived": [
+"rare 形 まれな"
+],
+"dj": [
+"しばしば",
+"生で",
+"かろうじて"
+],
+"de": [
+"barely",
+"rarity",
+"hardly"
+]
+},
+{
+"word": "frequently",
+"pos": "副",
+"meaning": "頻繁に",
+"ipa": "/ˈfriːkwəntli/",
+"example": "Trains are frequently delayed during heavy snow.",
+"form": "frequently",
+"example_ja": "大雪のときは電車がしばしば遅れる。",
+"level": 2,
+"derived": [
+"frequent 形 頻繁な"
+],
+"dj": [
+"まれに",
+"突然",
+"最近"
+],
+"de": [
+"consequently",
+"fluently",
+"frequency"
+]
+},
+{
+"word": "occasionally",
+"pos": "副",
+"meaning": "ときどき",
+"ipa": "/əˈkeɪʒənəli/",
+"example": "We occasionally eat out on weekends.",
+"form": "occasionally",
+"example_ja": "私たちは週末にときどき外食する。",
+"level": 2,
+"derived": [
+"occasion 名 場合"
+],
+"dj": [
+"たいてい",
+"決して〜ない",
+"常に"
+],
+"de": [
+"originally",
+"occasional",
+"accidentally"
+]
+},
+{
+"word": "constantly",
+"pos": "副",
+"meaning": "絶えず、いつも",
+"ipa": "/ˈkɑːnstəntli/",
+"example": "The baby cries constantly at night.",
+"form": "constantly",
+"example_ja": "その赤ちゃんは夜に絶えず泣く。",
+"level": 2,
+"derived": [
+"constant 形 絶え間ない"
+],
+"dj": [
+"たまに",
+"静かに",
+"一度だけ"
+],
+"de": [
+"instantly",
+"consistently",
+"constructively"
+]
+},
+{
+"word": "absolutely",
+"pos": "副",
+"meaning": "完全に、絶対に",
+"ipa": "/ˈæbsəluːtli/",
+"example": "You are absolutely right about that.",
+"form": "absolutely",
+"example_ja": "その点についてあなたは全く正しい。",
+"level": 2,
+"derived": [
+"absolute 形 絶対的な"
+],
+"dj": [
+"ほとんど",
+"相対的に",
+"一部は"
+],
+"de": [
+"absolve",
+"resolutely",
+"abruptly"
+]
+},
+{
+"word": "completely",
+"pos": "副",
+"meaning": "完全に",
+"ipa": "/kəmˈpliːtli/",
+"example": "The village was completely destroyed by the flood.",
+"form": "completely",
+"example_ja": "その村は洪水で完全に破壊された。",
+"level": 1,
+"derived": [
+"complete 形 完全な"
+],
+"dj": [
+"部分的に",
+"ほとんど",
+"徐々に"
+],
+"de": [
+"competently",
+"completion",
+"comfortably"
+]
+},
+{
+"word": "totally",
+"pos": "副",
+"meaning": "全く、完全に",
+"ipa": "/ˈtoʊtəli/",
+"example": "I totally forgot about the appointment.",
+"form": "totally",
+"example_ja": "私は約束のことを完全に忘れていた。",
+"level": 1,
+"derived": [
+"total 形 全体の"
+],
+"dj": [
+"やや",
+"時々",
+"本当に少し"
+],
+"de": [
+"tolerably",
+"notably",
+"vitally"
+]
+},
+{
+"word": "partly",
+"pos": "副",
+"meaning": "部分的に、一部は",
+"ipa": "/ˈpɑːrtli/",
+"example": "The delay was partly caused by bad weather.",
+"form": "partly",
+"example_ja": "遅れは一部には悪天候が原因だった。",
+"level": 2,
+"derived": [
+"part 名 部分"
+],
+"dj": [
+"完全に",
+"特に",
+"まれに"
+],
+"de": [
+"partially",
+"party",
+"hardly"
+]
+},
+{
+"word": "mainly",
+"pos": "副",
+"meaning": "主に",
+"ipa": "/ˈmeɪnli/",
+"example": "The soup is made mainly of beans and onions.",
+"form": "mainly",
+"example_ja": "そのスープは主に豆とタマネギで作られている。",
+"level": 1,
+"derived": [],
+"dj": [
+"たまたま",
+"わずかに",
+"少なくとも"
+],
+"de": [
+"namely",
+"mainland",
+"manly"
+]
+},
+{
+"word": "chiefly",
+"pos": "副",
+"meaning": "とりわけ、主として",
+"ipa": "/ˈtʃiːfli/",
+"example": "The town is known chiefly for its hot springs.",
+"form": "chiefly",
+"example_ja": "その町は主に温泉で知られている。",
+"level": 3,
+"derived": [
+"chief 形 主要な"
+],
+"dj": [
+"控えめに",
+"突然に",
+"まれに"
+],
+"de": [
+"briefly",
+"chiefdom",
+"cheaply"
+]
+},
+{
+"word": "primarily",
+"pos": "副",
+"meaning": "第一に、主に",
+"ipa": "/praɪˈmerəli/",
+"example": "This course is designed primarily for beginners.",
+"form": "primarily",
+"example_ja": "この講座は主に初心者向けに作られている。",
+"level": 2,
+"derived": [
+"primary 形 主要な"
+],
+"dj": [
+"ついでに",
+"初めて",
+"簡単に"
+],
+"de": [
+"primitively",
+"principally",
+"primly"
+]
+},
+{
+"word": "essentially",
+"pos": "副",
+"meaning": "本質的に、基本的に",
+"ipa": "/ɪˈsenʃəli/",
+"example": "The two plans are essentially the same.",
+"form": "essentially",
+"example_ja": "その2つの計画は本質的に同じだ。",
+"level": 2,
+"derived": [
+"essential 形 不可欠な"
+],
+"dj": [
+"表面的には",
+"偶然に",
+"部分的に"
+],
+"de": [
+"essence",
+"especially",
+"initially"
+]
+},
+{
+"word": "basically",
+"pos": "副",
+"meaning": "基本的に、要するに",
+"ipa": "/ˈbeɪsɪkli/",
+"example": "Basically, the machine works like a big fan.",
+"form": "Basically",
+"example_ja": "基本的に、その機械は大きな扇風機のように動く。",
+"level": 2,
+"derived": [
+"basic 形 基本的な"
+],
+"dj": [
+"詳しく",
+"ほとんど",
+"たいてい"
+],
+"de": [
+"basement",
+"logically",
+"classically"
+]
+},
+{
+"word": "virtually",
+"pos": "副",
+"meaning": "事実上、ほぼ",
+"ipa": "/ˈvɝːtʃuəli/",
+"example": "The two products are virtually identical.",
+"form": "virtually",
+"example_ja": "その2つの製品は事実上同一だ。",
+"level": 3,
+"derived": [
+"virtual 形 事実上の"
+],
+"dj": [
+"全く違って",
+"道徳的に",
+"明らかに"
+],
+"de": [
+"virtuously",
+"visually",
+"actually"
+]
+},
+{
+"word": "practically",
+"pos": "副",
+"meaning": "ほとんど、実際的には",
+"ipa": "/ˈpræktɪkli/",
+"example": "The store is practically empty on weekday mornings.",
+"form": "practically",
+"example_ja": "平日の朝、その店はほとんど空っぽだ。",
+"level": 2,
+"derived": [
+"practical 形 実用的な"
+],
+"dj": [
+"完全に",
+"ときどき",
+"理論的に"
+],
+"de": [
+"practicing",
+"tactically",
+"typically"
+]
+},
+{
+"word": "literally",
+"pos": "副",
+"meaning": "文字通りに",
+"ipa": "/ˈlɪtərəli/",
+"example": "The word is literally translated as \"flower fire.\"",
+"form": "literally",
+"example_ja": "その語は文字通りには「花火」と訳される。",
+"level": 2,
+"derived": [
+"literal 形 文字通りの"
+],
+"dj": [
+"比喩的に",
+"ほぼ",
+"正式に"
+],
+"de": [
+"literary",
+"liberally",
+"laterally"
+]
+},
+{
+"word": "roughly",
+"pos": "副",
+"meaning": "おおよそ、乱暴に",
+"ipa": "/ˈrʌfli/",
+"example": "The trip takes roughly three hours by train.",
+"form": "roughly",
+"example_ja": "電車でおよそ3時間かかる。",
+"level": 2,
+"derived": [
+"rough 形 粗い"
+],
+"dj": [
+"正確に",
+"静かに",
+"滑らかに"
+],
+"de": [
+"rightly",
+"thoroughly",
+"tough"
+]
+},
+{
+"word": "approximately",
+"pos": "副",
+"meaning": "およそ",
+"ipa": "/əˈprɑːksɪmətli/",
+"example": "Approximately two hundred people attended the event.",
+"form": "Approximately",
+"example_ja": "約200人がそのイベントに出席した。",
+"level": 3,
+"derived": [
+"approximate 形 おおよその"
+],
+"dj": [
+"正確に",
+"最大で",
+"少なくとも"
+],
+"de": [
+"appropriately",
+"immediately",
+"proximately"
+]
+},
+{
+"word": "precisely",
+"pos": "副",
+"meaning": "正確に、まさに",
+"ipa": "/prɪˈsaɪsli/",
+"example": "The meeting begins at precisely nine o'clock.",
+"form": "precisely",
+"example_ja": "会議はちょうど9時に始まる。",
+"level": 2,
+"derived": [
+"precise 形 正確な"
+],
+"dj": [
+"おおよそ",
+"ほぼ",
+"たぶん"
+],
+"de": [
+"previously",
+"concisely",
+"decisively"
+]
+},
+{
+"word": "strictly",
+"pos": "副",
+"meaning": "厳しく、厳密に",
+"ipa": "/ˈstrɪktli/",
+"example": "Smoking is strictly forbidden in this building.",
+"form": "strictly",
+"example_ja": "この建物内での喫煙は固く禁じられている。",
+"level": 2,
+"derived": [
+"strict 形 厳しい"
+],
+"dj": [
+"ゆるく",
+"時には",
+"自由に"
+],
+"de": [
+"strikingly",
+"distinctly",
+"directly"
+]
+},
+{
+"word": "deeply",
+"pos": "副",
+"meaning": "深く、非常に",
+"ipa": "/ˈdiːpli/",
+"example": "She was deeply moved by the old man's kindness.",
+"form": "deeply",
+"example_ja": "彼女は老人の親切に深く心を動かされた。",
+"level": 1,
+"derived": [
+"deep 形 深い"
+],
+"dj": [
+"浅く",
+"わずかに",
+"一時的に"
+],
+"de": [
+"deadly",
+"dearly",
+"deftly"
+]
+},
+{
+"word": "widely",
+"pos": "副",
+"meaning": "広く、幅広く",
+"ipa": "/ˈwaɪdli/",
+"example": "English is widely spoken around the world.",
+"form": "widely",
+"example_ja": "英語は世界中で広く話されている。",
+"level": 1,
+"derived": [
+"wide 形 広い"
+],
+"dj": [
+"狭く",
+"まれに",
+"わずかに"
+],
+"de": [
+"wisely",
+"widow",
+"wildly"
+]
+},
+{
+"word": "closely",
+"pos": "副",
+"meaning": "綿密に、密接に",
+"ipa": "/ˈkloʊsli/",
+"example": "The police are closely watching the suspect.",
+"form": "closely",
+"example_ja": "警察は容疑者を綿密に監視している。",
+"level": 2,
+"derived": [
+"close 形 近い"
+],
+"dj": [
+"遠くから",
+"ひそかに",
+"ざっと"
+],
+"de": [
+"clearly",
+"closet",
+"loosely"
+]
+},
+{
+"word": "briefly",
+"pos": "副",
+"meaning": "簡潔に、短時間",
+"ipa": "/ˈbriːfli/",
+"example": "Let me briefly explain how the system works.",
+"form": "briefly",
+"example_ja": "そのしくみについて簡単に説明させてください。",
+"level": 2,
+"derived": [
+"brief 形 簡潔な"
+],
+"dj": [
+"詳細に",
+"長い間",
+"大胆に"
+],
+"de": [
+"bravely",
+"briskly",
+"chiefly"
+]
+},
+{
+"word": "firmly",
+"pos": "副",
+"meaning": "しっかりと、断固として",
+"ipa": "/ˈfɝːmli/",
+"example": "He firmly refused to sign the contract.",
+"form": "firmly",
+"example_ja": "彼は契約書への署名をきっぱり断った。",
+"level": 2,
+"derived": [
+"firm 形 固い"
+],
+"dj": [
+"ためらいがちに",
+"公式に",
+"以前は"
+],
+"de": [
+"formerly",
+"formally",
+"fairly"
+]
+},
+{
+"word": "narrowly",
+"pos": "副",
+"meaning": "かろうじて、狭く",
+"ipa": "/ˈnæroʊli/",
+"example": "The car narrowly missed hitting the child.",
+"form": "narrowly",
+"example_ja": "その車はかろうじて子どもをはねずに済んだ。",
+"level": 3,
+"derived": [
+"narrow 形 狭い"
+],
+"dj": [
+"大きく",
+"故意に",
+"ゆっくりと"
+],
+"de": [
+"barely",
+"normally",
+"nearly"
+]
+},
+{
+"word": "scarcely",
+"pos": "副",
+"meaning": "ほとんど〜ない",
+"ipa": "/ˈskersli/",
+"example": "I could scarcely believe what I was hearing.",
+"form": "scarcely",
+"example_ja": "私は自分が聞いていることをほとんど信じられなかった。",
+"level": 3,
+"derived": [
+"scarce 形 乏しい"
+],
+"dj": [
+"十分に",
+"すぐに",
+"よく"
+],
+"de": [
+"scarcity",
+"scornfully",
+"scantly"
+]
+},
+{
+"word": "somewhat",
+"pos": "副",
+"meaning": "やや、いくぶん",
+"ipa": "/ˈsʌmwʌt/",
+"example": "The exam was somewhat harder than I expected.",
+"form": "somewhat",
+"example_ja": "試験は予想よりもやや難しかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"はるかに",
+"どこかで",
+"決して〜ない"
+],
+"de": [
+"somehow",
+"somewhere",
+"sometime"
+]
+},
+{
+"word": "slightly",
+"pos": "副",
+"meaning": "わずかに、少し",
+"ipa": "/ˈslaɪtli/",
+"example": "The price has risen slightly since last month.",
+"form": "slightly",
+"example_ja": "価格は先月からわずかに上昇した。",
+"level": 2,
+"derived": [
+"slight 形 わずかな"
+],
+"dj": [
+"大幅に",
+"急速に",
+"きわめて"
+],
+"de": [
+"lightly",
+"slimly",
+"sleekly"
+]
+},
+{
+"word": "considerably",
+"pos": "副",
+"meaning": "かなり、大いに",
+"ipa": "/kənˈsɪdɚəbli/",
+"example": "Living costs have increased considerably in recent years.",
+"form": "considerably",
+"example_ja": "近年、生活費はかなり上がった。",
+"level": 2,
+"derived": [
+"considerable 形 かなりの"
+],
+"dj": [
+"わずかに",
+"思慮深く",
+"ほとんど〜ない"
+],
+"de": [
+"considerately",
+"comfortably",
+"reasonably"
+]
+},
+{
+"word": "significantly",
+"pos": "副",
+"meaning": "著しく、意味深く",
+"ipa": "/sɪgˈnɪfɪkəntli/",
+"example": "Sales improved significantly after the new campaign.",
+"form": "significantly",
+"example_ja": "新しいキャンペーンの後、売り上げは著しく向上した。",
+"level": 2,
+"derived": [
+"significant 形 重要な"
+],
+"dj": [
+"かろうじて",
+"無意識に",
+"一時的に"
+],
+"de": [
+"significance",
+"signally",
+"magnificently"
+]
+},
+{
+"word": "substantially",
+"pos": "副",
+"meaning": "大幅に、実質的に",
+"ipa": "/səbˈstænʃəli/",
+"example": "The company has substantially reduced its costs.",
+"form": "substantially",
+"example_ja": "その会社はコストを大幅に削減した。",
+"level": 3,
+"derived": [
+"substantial 形 相当な"
+],
+"dj": [
+"わずかに",
+"ついに",
+"慎重に"
+],
+"de": [
+"subsequently",
+"substance",
+"essentially"
+]
+},
+{
+"word": "increasingly",
+"pos": "副",
+"meaning": "ますます",
+"ipa": "/ɪnˈkriːsɪŋli/",
+"example": "Online learning is increasingly popular among adults.",
+"form": "increasingly",
+"example_ja": "オンライン学習は大人の間でますます人気だ。",
+"level": 2,
+"derived": [
+"increase 動 増える"
+],
+"dj": [
+"次第に減って",
+"かつてないほど",
+"驚くほど"
+],
+"de": [
+"decreasingly",
+"increasing",
+"incredibly"
+]
+},
+{
+"word": "steadily",
+"pos": "副",
+"meaning": "着実に、絶え間なく",
+"ipa": "/ˈstedɪli/",
+"example": "The number of visitors has grown steadily.",
+"form": "steadily",
+"example_ja": "訪問者の数は着実に増え続けている。",
+"level": 2,
+"derived": [
+"steady 形 着実な"
+],
+"dj": [
+"急激に",
+"時々",
+"不規則に"
+],
+"de": [
+"readily",
+"heavily",
+"stably"
+]
+},
+{
+"word": "rapidly",
+"pos": "副",
+"meaning": "急速に",
+"ipa": "/ˈræpɪdli/",
+"example": "Technology is changing rapidly.",
+"form": "rapidly",
+"example_ja": "技術は急速に変化している。",
+"level": 2,
+"derived": [
+"rapid 形 急速な"
+],
+"dj": [
+"ゆっくりと",
+"ひそかに",
+"やや"
+],
+"de": [
+"rarely",
+"rabidly",
+"rapidness"
+]
+},
+{
+"word": "promptly",
+"pos": "副",
+"meaning": "迅速に、時間通りに",
+"ipa": "/ˈprɑːmptli/",
+"example": "She answered the email promptly.",
+"form": "promptly",
+"example_ja": "彼女はそのメールにすぐ返信した。",
+"level": 3,
+"derived": [
+"prompt 形 迅速な"
+],
+"dj": [
+"遅れて",
+"丁寧に",
+"いやいや"
+],
+"de": [
+"promptness",
+"properly",
+"primarily"
+]
+},
+{
+"word": "shortly",
+"pos": "副",
+"meaning": "まもなく、手短に",
+"ipa": "/ˈʃɔːrtli/",
+"example": "The train will arrive shortly.",
+"form": "shortly",
+"example_ja": "電車はまもなく到着します。",
+"level": 2,
+"derived": [
+"short 形 短い"
+],
+"dj": [
+"ずっと前に",
+"ゆっくりと",
+"ついに"
+],
+"de": [
+"sharply",
+"shortage",
+"softly"
+]
+},
+{
+"word": "lately",
+"pos": "副",
+"meaning": "最近",
+"ipa": "/ˈleɪtli/",
+"example": "I have been feeling tired lately.",
+"form": "lately",
+"example_ja": "最近疲れを感じている。",
+"level": 2,
+"derived": [],
+"dj": [
+"遅くに",
+"まもなく",
+"以前は"
+],
+"de": [
+"latterly",
+"lastly",
+"largely"
+]
+},
+{
+"word": "ultimately",
+"pos": "副",
+"meaning": "結局は、最終的に",
+"ipa": "/ˈʌltəmətli/",
+"example": "Ultimately, the decision is yours.",
+"form": "Ultimately",
+"example_ja": "結局のところ、決めるのはあなただ。",
+"level": 2,
+"derived": [
+"ultimate 形 最終の"
+],
+"dj": [
+"最初に",
+"極端に",
+"一時的に"
+],
+"de": [
+"immediately",
+"intimately",
+"ultimatum"
+]
+},
+{
+"word": "initially",
+"pos": "副",
+"meaning": "最初は",
+"ipa": "/ɪˈnɪʃəli/",
+"example": "Initially, I thought the job would be easy.",
+"form": "Initially",
+"example_ja": "最初、私はその仕事は簡単だと思っていた。",
+"level": 2,
+"derived": [
+"initial 形 最初の"
+],
+"dj": [
+"最後に",
+"ついに",
+"公式に"
+],
+"de": [
+"initiative",
+"essentially",
+"originally"
+]
+},
+{
+"word": "originally",
+"pos": "副",
+"meaning": "もとは、独創的に",
+"ipa": "/əˈrɪdʒənəli/",
+"example": "The tower was originally built as a temple.",
+"form": "originally",
+"example_ja": "その塔はもともと寺院として建てられた。",
+"level": 2,
+"derived": [
+"origin 名 起源"
+],
+"dj": [
+"最終的に",
+"偶然",
+"後に"
+],
+"de": [
+"original",
+"normally",
+"occasionally"
+]
+},
+{
+"word": "normally",
+"pos": "副",
+"meaning": "普通は、通常",
+"ipa": "/ˈnɔːrməli/",
+"example": "I normally get up at six on weekdays.",
+"form": "normally",
+"example_ja": "平日は普通6時に起きる。",
+"level": 1,
+"derived": [
+"normal 形 普通の"
+],
+"dj": [
+"たまたま",
+"異常に",
+"まれに"
+],
+"de": [
+"narrowly",
+"formally",
+"nominally"
+]
+},
+{
+"word": "typically",
+"pos": "副",
+"meaning": "典型的に、一般的に",
+"ipa": "/ˈtɪpɪkli/",
+"example": "Teenagers typically need about nine hours of sleep.",
+"form": "typically",
+"example_ja": "10代の若者は通常9時間ほどの睡眠が必要だ。",
+"level": 2,
+"derived": [
+"typical 形 典型的な"
+],
+"dj": [
+"例外的に",
+"偶然",
+"正確に"
+],
+"de": [
+"topically",
+"practically",
+"tropically"
+]
+},
+{
+"word": "generally",
+"pos": "副",
+"meaning": "一般に、たいてい",
+"ipa": "/ˈdʒenrəli/",
+"example": "Generally speaking, children learn languages quickly.",
+"form": "Generally",
+"example_ja": "一般に、子どもは言語を素早く習得する。",
+"level": 1,
+"derived": [
+"general 形 一般的な"
+],
+"dj": [
+"個人的に",
+"特に",
+"正確には"
+],
+"de": [
+"generously",
+"genuinely",
+"generation"
+]
+},
+{
+"word": "naturally",
+"pos": "副",
+"meaning": "自然に、当然",
+"ipa": "/ˈnætʃrəli/",
+"example": "Naturally, she was upset when she heard the news.",
+"form": "Naturally",
+"example_ja": "そのニュースを聞いて、彼女が動揺したのは当然だ。",
+"level": 2,
+"derived": [
+"natural 形 自然な"
+],
+"dj": [
+"人工的に",
+"おそらく",
+"不運にも"
+],
+"de": [
+"nationally",
+"naturalist",
+"neutrally"
+]
+},
+{
+"word": "fortunately",
+"pos": "副",
+"meaning": "幸運にも",
+"ipa": "/ˈfɔːrtʃənətli/",
+"example": "Fortunately, nobody was hurt in the accident.",
+"form": "Fortunately",
+"example_ja": "幸い、事故でけが人は出なかった。",
+"level": 1,
+"derived": [
+"fortune 名 幸運"
+],
+"dj": [
+"残念ながら",
+"驚くことに",
+"おそらく"
+],
+"de": [
+"fortunate",
+"unfortunately",
+"fortnight"
+]
+},
+{
+"word": "unfortunately",
+"pos": "副",
+"meaning": "残念ながら",
+"ipa": "/ʌnˈfɔːrtʃənətli/",
+"example": "Unfortunately, the concert was canceled because of rain.",
+"form": "Unfortunately",
+"example_ja": "残念ながら、雨でコンサートは中止になった。",
+"level": 1,
+"derived": [],
+"dj": [
+"幸運にも",
+"明らかに",
+"もちろん"
+],
+"de": [
+"fortunately",
+"unfairly",
+"unnaturally"
+]
+},
+{
+"word": "surprisingly",
+"pos": "副",
+"meaning": "驚くほど、意外にも",
+"ipa": "/sɚˈpraɪzɪŋli/",
+"example": "The test was surprisingly easy.",
+"form": "surprisingly",
+"example_ja": "テストは驚くほど簡単だった。",
+"level": 2,
+"derived": [
+"surprise 動 驚かせる"
+],
+"dj": [
+"予想通り",
+"幸いにも",
+"いくぶん"
+],
+"de": [
+"surprisedly",
+"suspiciously",
+"promisingly"
+]
+},
+{
+"word": "undoubtedly",
+"pos": "副",
+"meaning": "疑いなく",
+"ipa": "/ʌnˈdaʊtɪdli/",
+"example": "She is undoubtedly the best player on the team.",
+"form": "undoubtedly",
+"example_ja": "彼女は疑いなくチームで一番の選手だ。",
+"level": 2,
+"derived": [
+"doubt 名 疑い"
+],
+"dj": [
+"おそらく",
+"疑わしげに",
+"まだ"
+],
+"de": [
+"doubtfully",
+"undeniably",
+"undoubted"
+]
+},
+{
+"word": "presumably",
+"pos": "副",
+"meaning": "おそらく、たぶん",
+"ipa": "/prɪˈzuːməbli/",
+"example": "He is late; presumably he missed the train.",
+"form": "presumably",
+"example_ja": "彼は遅れている。おそらく電車に乗り遅れたのだろう。",
+"level": 3,
+"derived": [
+"presume 動 推定する"
+],
+"dj": [
+"確かに",
+"うぬぼれて",
+"明らかに"
+],
+"de": [
+"assumingly",
+"presently",
+"reasonably"
+]
+},
+{
+"word": "supposedly",
+"pos": "副",
+"meaning": "〜だとされて、いわゆる",
+"ipa": "/səˈpoʊzɪdli/",
+"example": "The house is supposedly haunted by a ghost.",
+"form": "supposedly",
+"example_ja": "その家には幽霊が出るといわれている。",
+"level": 3,
+"derived": [
+"suppose 動 思う"
+],
+"dj": [
+"確実に",
+"実際には",
+"故意に"
+],
+"de": [
+"supposed",
+"reportedly",
+"admittedly"
+]
+},
+{
+"word": "evidently",
+"pos": "副",
+"meaning": "明らかに",
+"ipa": "/ˈevɪdəntli/",
+"example": "Evidently, nobody had told him about the change.",
+"form": "Evidently",
+"example_ja": "明らかに、誰も彼にその変更を伝えていなかった。",
+"level": 3,
+"derived": [
+"evident 形 明白な"
+],
+"dj": [
+"ひそかに",
+"おそらく",
+"ありがたいことに"
+],
+"de": [
+"evidence",
+"eventually",
+"incidentally"
+]
+},
+{
+"word": "seemingly",
+"pos": "副",
+"meaning": "一見したところ",
+"ipa": "/ˈsiːmɪŋli/",
+"example": "The test seemingly proved that the drug was safe.",
+"form": "seemingly",
+"example_ja": "その試験は一見、その薬が安全だと証明したように見えた。",
+"level": 3,
+"derived": [
+"seem 動 〜のようだ"
+],
+"dj": [
+"確実に",
+"根本的に",
+"辛うじて"
+],
+"de": [
+"seeming",
+"seamlessly",
+"simply"
+]
+},
+{
+"word": "reportedly",
+"pos": "副",
+"meaning": "伝えられるところでは",
+"ipa": "/rɪˈpɔːrtɪdli/",
+"example": "The singer is reportedly planning to retire next year.",
+"form": "reportedly",
+"example_ja": "その歌手は来年引退を計画していると伝えられている。",
+"level": 3,
+"derived": [
+"report 動 報告する"
+],
+"dj": [
+"正式に",
+"繰り返して",
+"必ず"
+],
+"de": [
+"repeatedly",
+"reputedly",
+"reportage"
+]
+},
+{
+"word": "allegedly",
+"pos": "副",
+"meaning": "申し立てによれば",
+"ipa": "/əˈledʒɪdli/",
+"example": "The man allegedly stole a car last week.",
+"form": "allegedly",
+"example_ja": "その男は先週車を盗んだとされている。",
+"level": 3,
+"derived": [
+"allege 動 主張する"
+],
+"dj": [
+"確かに",
+"何度も",
+"偶然に"
+],
+"de": [
+"allergy",
+"alleviate",
+"legally"
+]
+},
+{
+"word": "abroad",
+"pos": "副",
+"meaning": "海外へ、海外で",
+"ipa": "/əˈbrɔːd/",
+"example": "Many students dream of studying abroad.",
+"form": "abroad",
+"example_ja": "多くの学生が留学を夢見ている。",
+"level": 1,
+"derived": [],
+"dj": [
+"国内で",
+"家で",
+"遠くに"
+],
+"de": [
+"aboard",
+"broad",
+"abrupt"
+]
+},
+{
+"word": "overseas",
+"pos": "副",
+"meaning": "海外に",
+"ipa": "/ˌoʊvɚˈsiːz/",
+"example": "Her parents work overseas and visit twice a year.",
+"form": "overseas",
+"example_ja": "彼女の両親は海外で働き、年に2回帰省する。",
+"level": 2,
+"derived": [],
+"dj": [
+"地方に",
+"上空に",
+"隣に"
+],
+"de": [
+"oversee",
+"overhead",
+"abroad"
+]
+},
+{
+"word": "nearby",
+"pos": "副",
+"meaning": "近くに",
+"ipa": "/ˌnɪrˈbaɪ/",
+"example": "A small park is nearby, so we often go there.",
+"form": "nearby",
+"example_ja": "近くに小さな公園があるので、よくそこへ行く。",
+"level": 1,
+"derived": [],
+"dj": [
+"遠くに",
+"すぐ後に",
+"上のほうに"
+],
+"de": [
+"nearly",
+"nearer",
+"nearest"
+]
+},
+{
+"word": "anyway",
+"pos": "副",
+"meaning": "とにかく、それでも",
+"ipa": "/ˈeniweɪ/",
+"example": "It may rain, but we will go anyway.",
+"form": "anyway",
+"example_ja": "雨が降るかもしれないが、とにかく行くつもりだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"どこでも",
+"いつでも",
+"決して"
+],
+"de": [
+"anywhere",
+"anyhow",
+"always"
+]
+},
+{
+"word": "somehow",
+"pos": "副",
+"meaning": "どうにかして、なんとなく",
+"ipa": "/ˈsʌmhaʊ/",
+"example": "We will somehow finish the project by Friday.",
+"form": "somehow",
+"example_ja": "私たちはどうにかして金曜までにその企画を終えるつもりだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"いつか",
+"どこかで",
+"やや"
+],
+"de": [
+"somewhat",
+"sometime",
+"somewhere"
+]
+},
+{
+"word": "forever",
+"pos": "副",
+"meaning": "永遠に",
+"ipa": "/fɚˈevɚ/",
+"example": "I will remember this summer forever.",
+"form": "forever",
+"example_ja": "私はこの夏を永遠に忘れない。",
+"level": 1,
+"derived": [],
+"dj": [
+"一時的に",
+"かつて",
+"もうすぐ"
+],
+"de": [
+"whatever",
+"however",
+"forward"
+]
+},
+{
+"word": "aloud",
+"pos": "副",
+"meaning": "声に出して",
+"ipa": "/əˈlaʊd/",
+"example": "The teacher asked him to read the poem aloud.",
+"form": "aloud",
+"example_ja": "先生は彼にその詩を声に出して読むよう求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"静かに",
+"こっそり",
+"一人で"
+],
+"de": [
+"allowed",
+"loud",
+"alone"
+]
+},
+{
+"word": "twice",
+"pos": "副",
+"meaning": "2回、2倍",
+"ipa": "/twaɪs/",
+"example": "He has been to Canada twice.",
+"form": "twice",
+"example_ja": "彼はカナダに2回行ったことがある。",
+"level": 1,
+"derived": [],
+"dj": [
+"1回",
+"3回",
+"しばしば"
+],
+"de": [
+"thrice",
+"twist",
+"once"
+]
+},
+{
+"word": "upstairs",
+"pos": "副",
+"meaning": "上の階へ",
+"ipa": "/ˌʌpˈsterz/",
+"example": "She went upstairs to change her clothes.",
+"form": "upstairs",
+"example_ja": "彼女は着替えるために上の階へ行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"階下へ",
+"外へ",
+"屋根の上に"
+],
+"de": [
+"downstairs",
+"upward",
+"outdoors"
+]
+}
+]

@@ -1,0 +1,2493 @@
+[
+{
+"word": "bear",
+"pos": "動",
+"meaning": "〜に耐える、〜を産む、〜を支える",
+"ipa": "/bɛr/",
+"example": "She could not bear the pain of losing her closest friend.",
+"form": "bear",
+"example_ja": "彼女は親友を失う痛みに耐えられなかった。",
+"level": 2,
+"derived": [
+"bearable 形 耐えられる",
+"unbearable 形 耐えがたい"
+],
+"dj": [
+"〜を忘れる",
+"〜を売る",
+"〜を借りる"
+],
+"de": [
+"bare",
+"beat",
+"bury"
+]
+},
+{
+"word": "book",
+"pos": "動",
+"meaning": "〜を予約する",
+"ipa": "/bʊk/",
+"example": "We booked a table at the restaurant for seven o'clock.",
+"form": "booked",
+"example_ja": "私たちは7時にそのレストランの席を予約した。",
+"level": 1,
+"derived": [
+"booking 名 予約"
+],
+"dj": [
+"〜を断る",
+"〜を翻訳する",
+"〜を延期する"
+],
+"de": [
+"look",
+"hook",
+"cook"
+]
+},
+{
+"word": "break",
+"pos": "名",
+"meaning": "休憩、中断、骨折",
+"ipa": "/breɪk/",
+"example": "Let's take a short break before we start the next lesson.",
+"form": "break",
+"example_ja": "次の授業を始める前に少し休憩しましょう。",
+"level": 1,
+"derived": [
+"breakdown 名 故障"
+],
+"dj": [
+"到着",
+"約束",
+"競争"
+],
+"de": [
+"brake",
+"bleak",
+"creak"
+]
+},
+{
+"word": "check",
+"pos": "動",
+"meaning": "〜を確認する、〜を抑える",
+"ipa": "/tʃɛk/",
+"example": "Please check your answers carefully before handing in the test.",
+"form": "check",
+"example_ja": "テストを提出する前に答えをよく確認してください。",
+"level": 1,
+"derived": [
+"checkup 名 健康診断"
+],
+"dj": [
+"〜を数える",
+"〜を選ぶ",
+"〜を隠す"
+],
+"de": [
+"cheek",
+"chase",
+"choke"
+]
+},
+{
+"word": "count",
+"pos": "動",
+"meaning": "数える、重要である、〜を頼りにする",
+"ipa": "/kaʊnt/",
+"example": "Every vote counts in a small town election like this one.",
+"form": "counts",
+"example_ja": "こうした小さな町の選挙では一票一票が重要だ。",
+"level": 2,
+"derived": [
+"countless 形 数えきれない"
+],
+"dj": [
+"急ぐ",
+"反対する",
+"変わる"
+],
+"de": [
+"court",
+"mount",
+"fount"
+]
+},
+{
+"word": "cut",
+"pos": "動",
+"meaning": "〜を切る、〜を削減する",
+"ipa": "/kʌt/",
+"example": "The company decided to cut costs by closing two offices.",
+"form": "cut",
+"example_ja": "その会社は事務所を2つ閉鎖して経費を削減することにした。",
+"level": 1,
+"derived": [
+"cutback 名 削減"
+],
+"dj": [
+"〜を拡大する",
+"〜を貸す",
+"〜を混ぜる"
+],
+"de": [
+"cup",
+"cast",
+"cure"
+]
+},
+{
+"word": "deal",
+"pos": "動",
+"meaning": "対処する、取引する、〜を配る",
+"ipa": "/dil/",
+"example": "Teachers must learn how to deal with difficult students.",
+"form": "deal",
+"example_ja": "教師は扱いにくい生徒への対処法を学ばなければならない。",
+"level": 2,
+"derived": [
+"dealer 名 業者"
+],
+"dj": [
+"逃げる",
+"同意する",
+"試す"
+],
+"de": [
+"dial",
+"heal",
+"meal"
+]
+},
+{
+"word": "drive",
+"pos": "動",
+"meaning": "〜を運転する、〜を駆り立てる",
+"ipa": "/draɪv/",
+"example": "Fear of failure drove him to study even harder.",
+"form": "drove",
+"example_ja": "失敗への恐れが彼をさらに熱心に勉強させた。",
+"level": 2,
+"derived": [
+"driver 名 運転手"
+],
+"dj": [
+"〜を妨げる",
+"〜を慰める",
+"〜を設計する"
+],
+"de": [
+"dive",
+"derive",
+"strive"
+]
+},
+{
+"word": "face",
+"pos": "動",
+"meaning": "〜に直面する、〜に面する",
+"ipa": "/feɪs/",
+"example": "Many young people face serious problems when they look for jobs.",
+"form": "face",
+"example_ja": "多くの若者が就職活動の際に深刻な問題に直面する。",
+"level": 1,
+"derived": [
+"facing 形 面している"
+],
+"dj": [
+"〜を逃れる",
+"〜を解決する",
+"〜を無視する"
+],
+"de": [
+"fact",
+"fade",
+"pace"
+]
+},
+{
+"word": "fall",
+"pos": "動",
+"meaning": "落ちる、下がる、〜になる",
+"ipa": "/fɔl/",
+"example": "The price of oil fell sharply last month.",
+"form": "fell",
+"example_ja": "先月、石油価格は急落した。",
+"level": 1,
+"derived": [
+"fallen 形 落ちた"
+],
+"dj": [
+"上昇する",
+"止まる",
+"広がる"
+],
+"de": [
+"fail",
+"fill",
+"feel"
+]
+},
+{
+"word": "fit",
+"pos": "動",
+"meaning": "〜に合う、〜に適合する",
+"ipa": "/fɪt/",
+"example": "This jacket does not fit me because it is too small.",
+"form": "fit",
+"example_ja": "このジャケットは小さすぎて私に合わない。",
+"level": 1,
+"derived": [
+"fitness 名 健康"
+],
+"dj": [
+"〜を壊す",
+"〜を飾る",
+"〜を貸す"
+],
+"de": [
+"fix",
+"hit",
+"fat"
+]
+},
+{
+"word": "handle",
+"pos": "動",
+"meaning": "〜を扱う、〜を処理する",
+"ipa": "/ˈhændəl/",
+"example": "Can you handle this problem by yourself?",
+"form": "handle",
+"example_ja": "この問題を一人で処理できますか。",
+"level": 2,
+"derived": [
+"handling 名 取り扱い"
+],
+"dj": [
+"〜を投げる",
+"〜を諦める",
+"〜を借りる"
+],
+"de": [
+"candle",
+"hand",
+"hurdle"
+]
+},
+{
+"word": "light",
+"pos": "名",
+"meaning": "光、明かり、信号",
+"ipa": "/laɪt/",
+"example": "Light travels much faster than sound.",
+"form": "Light",
+"example_ja": "光は音よりずっと速く進む。",
+"level": 1,
+"derived": [
+"lighten 動 〜を明るくする"
+],
+"dj": [
+"重さ",
+"熱",
+"影"
+],
+"de": [
+"sight",
+"right",
+"might"
+]
+},
+{
+"word": "limit",
+"pos": "名",
+"meaning": "限度、制限",
+"ipa": "/ˈlɪmɪt/",
+"example": "There is a limit to how much a person can learn in one day.",
+"form": "limit",
+"example_ja": "人が一日に学べる量には限度がある。",
+"level": 2,
+"derived": [
+"limited 形 限られた",
+"unlimited 形 無制限の"
+],
+"dj": [
+"利益",
+"機会",
+"習慣"
+],
+"de": [
+"limp",
+"lime",
+"emit"
+]
+},
+{
+"word": "mark",
+"pos": "名",
+"meaning": "印、点数、跡",
+"ipa": "/mɑrk/",
+"example": "She got the highest mark in the whole class.",
+"form": "mark",
+"example_ja": "彼女はクラスで最高の点数を取った。",
+"level": 1,
+"derived": [
+"marked 形 著しい"
+],
+"dj": [
+"順位",
+"宿題",
+"罰"
+],
+"de": [
+"mask",
+"park",
+"mock"
+]
+},
+{
+"word": "match",
+"pos": "動",
+"meaning": "〜に合う、〜に匹敵する",
+"ipa": "/mætʃ/",
+"example": "The color of your bag matches your shoes perfectly.",
+"form": "matches",
+"example_ja": "あなたのかばんの色は靴にぴったり合っている。",
+"level": 2,
+"derived": [
+"matching 形 調和した"
+],
+"dj": [
+"〜を壊す",
+"〜を隠す",
+"〜を避ける"
+],
+"de": [
+"catch",
+"march",
+"patch"
+]
+},
+{
+"word": "measure",
+"pos": "名",
+"meaning": "対策、尺度、寸法",
+"ipa": "/ˈmɛʒər/",
+"example": "The government took strong measures to reduce unemployment.",
+"form": "measures",
+"example_ja": "政府は失業を減らすために強力な対策を講じた。",
+"level": 2,
+"derived": [
+"measurement 名 測定"
+],
+"dj": [
+"理由",
+"結論",
+"証拠"
+],
+"de": [
+"pleasure",
+"treasure",
+"mixture"
+]
+},
+{
+"word": "note",
+"pos": "動",
+"meaning": "〜に気づく、〜に言及する",
+"ipa": "/noʊt/",
+"example": "Please note that the library will be closed on Monday.",
+"form": "note",
+"example_ja": "月曜日は図書館が閉まることにご注意ください。",
+"level": 2,
+"derived": [
+"notable 形 注目すべき"
+],
+"dj": [
+"〜を忘れる",
+"〜を予想する",
+"〜を断る"
+],
+"de": [
+"vote",
+"quote",
+"nod"
+]
+},
+{
+"word": "order",
+"pos": "名",
+"meaning": "順序、秩序、注文、命令",
+"ipa": "/ˈɔrdər/",
+"example": "The students lined up in alphabetical order.",
+"form": "order",
+"example_ja": "生徒たちはアルファベット順に並んだ。",
+"level": 1,
+"derived": [
+"orderly 形 整然とした"
+],
+"dj": [
+"範囲",
+"大きさ",
+"速度"
+],
+"de": [
+"border",
+"odor",
+"ordeal"
+]
+},
+{
+"word": "own",
+"pos": "動",
+"meaning": "〜を所有する、〜を認める",
+"ipa": "/oʊn/",
+"example": "His family owns a small farm near the river.",
+"form": "owns",
+"example_ja": "彼の家族は川の近くに小さな農場を所有している。",
+"level": 2,
+"derived": [
+"owner 名 所有者",
+"ownership 名 所有権"
+],
+"dj": [
+"〜を借りる",
+"〜を壊す",
+"〜を管理する"
+],
+"de": [
+"owe",
+"oven",
+"old"
+]
+},
+{
+"word": "place",
+"pos": "動",
+"meaning": "〜を置く、〜を注文する",
+"ipa": "/pleɪs/",
+"example": "He placed the heavy box carefully on the table.",
+"form": "placed",
+"example_ja": "彼は重い箱をテーブルの上に慎重に置いた。",
+"level": 1,
+"derived": [
+"placement 名 配置"
+],
+"dj": [
+"〜を投げる",
+"〜を隠す",
+"〜を運ぶ"
+],
+"de": [
+"plane",
+"plate",
+"peace"
+]
+},
+{
+"word": "play",
+"pos": "名",
+"meaning": "劇、遊び、役割",
+"ipa": "/pleɪ/",
+"example": "The students performed a famous play at the school festival.",
+"form": "play",
+"example_ja": "生徒たちは文化祭で有名な劇を上演した。",
+"level": 1,
+"derived": [
+"player 名 選手"
+],
+"dj": [
+"歌",
+"試験",
+"地図"
+],
+"de": [
+"plan",
+"pray",
+"plea"
+]
+},
+{
+"word": "press",
+"pos": "動",
+"meaning": "〜を押す、〜に迫る",
+"ipa": "/prɛs/",
+"example": "Press the button twice to turn off the machine.",
+"form": "Press",
+"example_ja": "機械を止めるにはボタンを2回押してください。",
+"level": 1,
+"derived": [
+"pressure 名 圧力"
+],
+"dj": [
+"〜を引く",
+"〜を回す",
+"〜を切る"
+],
+"de": [
+"dress",
+"price",
+"pass"
+]
+},
+{
+"word": "produce",
+"pos": "動",
+"meaning": "〜を生産する、〜を引き起こす",
+"ipa": "/prəˈdus/",
+"example": "Brazil produces more coffee than any other country.",
+"form": "produces",
+"example_ja": "ブラジルは他のどの国よりも多くのコーヒーを生産している。",
+"level": 2,
+"derived": [
+"product 名 製品",
+"producer 名 生産者"
+],
+"dj": [
+"〜を輸入する",
+"〜を消費する",
+"〜を禁止する"
+],
+"de": [
+"reduce",
+"deduce",
+"induce"
+]
+},
+{
+"word": "range",
+"pos": "名",
+"meaning": "範囲、種類、山脈",
+"ipa": "/reɪndʒ/",
+"example": "The shop sells a wide range of products for children.",
+"form": "range",
+"example_ja": "その店は子ども向けの幅広い商品を売っている。",
+"level": 2,
+"derived": [
+"ranging 形 範囲にわたる"
+],
+"dj": [
+"中心",
+"価値",
+"理由"
+],
+"de": [
+"change",
+"rage",
+"strange"
+]
+},
+{
+"word": "rest",
+"pos": "名",
+"meaning": "休息、残り",
+"ipa": "/rɛst/",
+"example": "I ate some of the cake and gave the rest to my sister.",
+"form": "rest",
+"example_ja": "私はケーキを少し食べて、残りを妹にあげた。",
+"level": 1,
+"derived": [
+"restless 形 落ち着かない"
+],
+"dj": [
+"運動",
+"食事",
+"目標"
+],
+"de": [
+"west",
+"wrist",
+"roast"
+]
+},
+{
+"word": "rule",
+"pos": "動",
+"meaning": "〜を支配する、〜を統治する",
+"ipa": "/rul/",
+"example": "The king ruled the country for more than forty years.",
+"form": "ruled",
+"example_ja": "その王は40年以上にわたって国を統治した。",
+"level": 2,
+"derived": [
+"ruler 名 支配者"
+],
+"dj": [
+"〜を破壊する",
+"〜を発見する",
+"〜を守る"
+],
+"de": [
+"rude",
+"rural",
+"ride"
+]
+},
+{
+"word": "run",
+"pos": "動",
+"meaning": "〜を経営する、走る、作動する",
+"ipa": "/rʌn/",
+"example": "My uncle runs a small bakery in the town center.",
+"form": "runs",
+"example_ja": "おじは町の中心部で小さなパン屋を経営している。",
+"level": 1,
+"derived": [
+"runner 名 走者"
+],
+"dj": [
+"〜を売却する",
+"〜を設計する",
+"〜を訪問する"
+],
+"de": [
+"rub",
+"rain",
+"ruin"
+]
+},
+{
+"word": "set",
+"pos": "動",
+"meaning": "〜を置く、〜を設定する、沈む",
+"ipa": "/sɛt/",
+"example": "They set a new record in the swimming competition.",
+"form": "set",
+"example_ja": "彼らは水泳の大会で新記録を樹立した。",
+"level": 1,
+"derived": [
+"setting 名 設定"
+],
+"dj": [
+"〜を壊す",
+"〜を破る",
+"〜を探す"
+],
+"de": [
+"sit",
+"seat",
+"sex"
+]
+},
+{
+"word": "settle",
+"pos": "動",
+"meaning": "定住する、〜を解決する",
+"ipa": "/ˈsɛtəl/",
+"example": "Many immigrants settled in the western part of the country.",
+"form": "settled",
+"example_ja": "多くの移民がその国の西部に定住した。",
+"level": 2,
+"derived": [
+"settlement 名 定住"
+],
+"dj": [
+"旅行する",
+"逃げる",
+"引退する"
+],
+"de": [
+"saddle",
+"battle",
+"subtle"
+]
+},
+{
+"word": "shape",
+"pos": "名",
+"meaning": "形、状態",
+"ipa": "/ʃeɪp/",
+"example": "The cake was baked in the shape of a heart.",
+"form": "shape",
+"example_ja": "そのケーキはハート型に焼かれた。",
+"level": 1,
+"derived": [
+"shaped 形 〜の形をした"
+],
+"dj": [
+"大きさ",
+"重さ",
+"色"
+],
+"de": [
+"shake",
+"shade",
+"shame"
+]
+},
+{
+"word": "sign",
+"pos": "名",
+"meaning": "兆し、標識、合図",
+"ipa": "/saɪn/",
+"example": "A high fever can be a sign of a serious illness.",
+"form": "sign",
+"example_ja": "高熱は重い病気の兆しである可能性がある。",
+"level": 1,
+"derived": [
+"signal 名 合図"
+],
+"dj": [
+"原因",
+"結果",
+"治療"
+],
+"de": [
+"sing",
+"sigh",
+"size"
+]
+},
+{
+"word": "stand",
+"pos": "動",
+"meaning": "立つ、〜に耐える、位置する",
+"ipa": "/stænd/",
+"example": "I cannot stand the noise from the construction site.",
+"form": "stand",
+"example_ja": "私は工事現場の騒音に我慢できない。",
+"level": 2,
+"derived": [
+"standing 形 立っている"
+],
+"dj": [
+"〜を好む",
+"〜を作る",
+"〜を無視する"
+],
+"de": [
+"stain",
+"stamp",
+"stare"
+]
+},
+{
+"word": "store",
+"pos": "動",
+"meaning": "〜を蓄える、〜を保管する",
+"ipa": "/stɔr/",
+"example": "Squirrels store nuts to eat during the winter.",
+"form": "store",
+"example_ja": "リスは冬の間に食べるために木の実を蓄える。",
+"level": 1,
+"derived": [
+"storage 名 保管"
+],
+"dj": [
+"〜を捨てる",
+"〜を洗う",
+"〜を数える"
+],
+"de": [
+"stare",
+"stone",
+"score"
+]
+},
+{
+"word": "strike",
+"pos": "動",
+"meaning": "〜を打つ、〜に襲いかかる、〜に印象を与える",
+"ipa": "/straɪk/",
+"example": "A powerful earthquake struck the northern part of the island.",
+"form": "struck",
+"example_ja": "強い地震が島の北部を襲った。",
+"level": 2,
+"derived": [
+"striking 形 印象的な"
+],
+"dj": [
+"〜を守る",
+"〜を直す",
+"〜を助ける"
+],
+"de": [
+"stripe",
+"stroke",
+"stride"
+]
+},
+{
+"word": "stick",
+"pos": "動",
+"meaning": "くっつく、〜を突き刺す、〜を貼る",
+"ipa": "/stɪk/",
+"example": "The stamp would not stick to the dusty envelope.",
+"form": "stick",
+"example_ja": "切手はほこりだらけの封筒にくっつかなかった。",
+"level": 2,
+"derived": [
+"sticky 形 粘着性の"
+],
+"dj": [
+"離れる",
+"折れる",
+"溶ける"
+],
+"de": [
+"stack",
+"stock",
+"stink"
+]
+},
+{
+"word": "suit",
+"pos": "動",
+"meaning": "〜に似合う、〜に都合がよい",
+"ipa": "/sut/",
+"example": "That blue dress really suits you.",
+"form": "suits",
+"example_ja": "その青いドレスは本当にあなたに似合っている。",
+"level": 2,
+"derived": [
+"suitable 形 適した"
+],
+"dj": [
+"〜を隠す",
+"〜を縮める",
+"〜を汚す"
+],
+"de": [
+"suck",
+"soot",
+"sue"
+]
+},
+{
+"word": "supply",
+"pos": "名",
+"meaning": "供給、備蓄",
+"ipa": "/səˈplaɪ/",
+"example": "The town ran out of its water supply during the drought.",
+"form": "supply",
+"example_ja": "その町は干ばつの間に水の供給が尽きた。",
+"level": 2,
+"derived": [
+"supplier 名 供給者"
+],
+"dj": [
+"需要",
+"価格",
+"輸出"
+],
+"de": [
+"apply",
+"reply",
+"imply"
+]
+},
+{
+"word": "tackle",
+"pos": "動",
+"meaning": "〜に取り組む、〜に立ち向かう",
+"ipa": "/ˈtækəl/",
+"example": "The mayor promised to tackle the city's traffic problems.",
+"form": "tackle",
+"example_ja": "市長は市の交通問題に取り組むと約束した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜を作る",
+"〜を調べる"
+],
+"de": [
+"tickle",
+"cackle",
+"tassel"
+]
+},
+{
+"word": "touch",
+"pos": "動",
+"meaning": "〜に触れる、〜を感動させる",
+"ipa": "/tʌtʃ/",
+"example": "Her kind words touched everyone in the room.",
+"form": "touched",
+"example_ja": "彼女の優しい言葉は部屋にいる全員を感動させた。",
+"level": 2,
+"derived": [
+"touching 形 感動的な"
+],
+"dj": [
+"〜を怒らせる",
+"〜を退屈させる",
+"〜を驚かせる"
+],
+"de": [
+"tough",
+"couch",
+"teach"
+]
+},
+{
+"word": "track",
+"pos": "名",
+"meaning": "跡、走路、線路",
+"ipa": "/træk/",
+"example": "The hunters followed the track of the bear through the snow.",
+"form": "track",
+"example_ja": "猟師たちは雪の中のクマの足跡を追った。",
+"level": 2,
+"derived": [
+"tracking 名 追跡"
+],
+"dj": [
+"場所",
+"影",
+"合図"
+],
+"de": [
+"trick",
+"trade",
+"trap"
+]
+},
+{
+"word": "treat",
+"pos": "動",
+"meaning": "〜を扱う、〜を治療する、〜におごる",
+"ipa": "/trit/",
+"example": "Doctors treated the injured passengers at the scene.",
+"form": "treated",
+"example_ja": "医師たちは現場で負傷した乗客を治療した。",
+"level": 2,
+"derived": [
+"treatment 名 治療"
+],
+"dj": [
+"〜を診断する",
+"〜を予防する",
+"〜を訴える"
+],
+"de": [
+"threat",
+"trade",
+"tread"
+]
+},
+{
+"word": "turn",
+"pos": "動",
+"meaning": "回る、〜になる、〜を向ける",
+"ipa": "/tɜrn/",
+"example": "The leaves turn red and yellow in autumn.",
+"form": "turn",
+"example_ja": "秋になると葉は赤や黄色に変わる。",
+"level": 1,
+"derived": [
+"turning 名 曲がり角"
+],
+"dj": [
+"落ちる",
+"育つ",
+"消える"
+],
+"de": [
+"tune",
+"burn",
+"term"
+]
+},
+{
+"word": "watch",
+"pos": "動",
+"meaning": "〜を見る、〜に注意する",
+"ipa": "/wɑtʃ/",
+"example": "Watch your step on the wet floor.",
+"form": "Watch",
+"example_ja": "濡れた床では足元に気をつけなさい。",
+"level": 1,
+"derived": [
+"watchful 形 用心深い"
+],
+"dj": [
+"〜を忘れる",
+"〜を数える",
+"〜を測る"
+],
+"de": [
+"match",
+"wash",
+"wage"
+]
+},
+{
+"word": "wind",
+"pos": "動",
+"meaning": "〜を巻く、曲がりくねる",
+"ipa": "/waɪnd/",
+"example": "The path winds through the forest and up the hill.",
+"form": "winds",
+"example_ja": "その小道は森を抜けて丘の上へと曲がりくねっている。",
+"level": 3,
+"derived": [
+"winding 形 曲がりくねった"
+],
+"dj": [
+"〜を切る",
+"〜を解く",
+"〜を押す"
+],
+"de": [
+"wine",
+"wand",
+"wound"
+]
+},
+{
+"word": "work",
+"pos": "名",
+"meaning": "作品、仕事、勉強",
+"ipa": "/wɜrk/",
+"example": "This museum has many works by famous Japanese artists.",
+"form": "works",
+"example_ja": "この美術館には有名な日本人芸術家の作品が多数ある。",
+"level": 2,
+"derived": [
+"worker 名 労働者"
+],
+"dj": [
+"道具",
+"遊び",
+"祭り"
+],
+"de": [
+"word",
+"world",
+"walk"
+]
+},
+{
+"word": "appeal",
+"pos": "名",
+"meaning": "魅力、訴え、上訴",
+"ipa": "/əˈpil/",
+"example": "The old town has a special appeal for foreign tourists.",
+"form": "appeal",
+"example_ja": "その古い町は外国人観光客にとって特別な魅力がある。",
+"level": 3,
+"derived": [
+"appealing 形 魅力的な"
+],
+"dj": [
+"危険",
+"費用",
+"歴史"
+],
+"de": [
+"appear",
+"repeal",
+"apply"
+]
+},
+{
+"word": "address",
+"pos": "動",
+"meaning": "〜に取り組む、〜に演説する",
+"ipa": "/əˈdrɛs/",
+"example": "The president addressed the crowd from the balcony.",
+"form": "addressed",
+"example_ja": "大統領はバルコニーから群衆に向かって演説した。",
+"level": 3,
+"derived": [
+"addressee 名 受取人"
+],
+"dj": [
+"〜を批判する",
+"〜を紹介する",
+"〜を許す"
+],
+"de": [
+"adjust",
+"adopt",
+"adore"
+]
+},
+{
+"word": "article",
+"pos": "名",
+"meaning": "記事、品物、条項",
+"ipa": "/ˈɑrtɪkəl/",
+"example": "I read an interesting article about robots in the newspaper.",
+"form": "article",
+"example_ja": "私は新聞でロボットに関する興味深い記事を読んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"広告",
+"手紙",
+"日記"
+],
+"de": [
+"artist",
+"particle",
+"arctic"
+]
+},
+{
+"word": "bill",
+"pos": "名",
+"meaning": "請求書、法案、紙幣",
+"ipa": "/bɪl/",
+"example": "The waiter brought the bill after we finished dinner.",
+"form": "bill",
+"example_ja": "夕食を終えるとウェイターが勘定書を持ってきた。",
+"level": 2,
+"derived": [
+"billion 名 十億"
+],
+"dj": [
+"予約",
+"注文",
+"割引"
+],
+"de": [
+"bell",
+"bull",
+"bile"
+]
+},
+{
+"word": "board",
+"pos": "名",
+"meaning": "板、委員会、掲示板",
+"ipa": "/bɔrd/",
+"example": "The teacher wrote the date on the board.",
+"form": "board",
+"example_ja": "先生は黒板に日付を書いた。",
+"level": 1,
+"derived": [
+"boarding 名 搭乗"
+],
+"dj": [
+"壁",
+"窓",
+"棚"
+],
+"de": [
+"bored",
+"broad",
+"beard"
+]
+},
+{
+"word": "case",
+"pos": "名",
+"meaning": "場合、事例、訴訟、容器",
+"ipa": "/keɪs/",
+"example": "In this case, the best solution is to wait and see.",
+"form": "case",
+"example_ja": "この場合、最善の解決策は様子を見ることだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"理由",
+"時間",
+"目的"
+],
+"de": [
+"cave",
+"cause",
+"cage"
+]
+},
+{
+"word": "charge",
+"pos": "名",
+"meaning": "料金、責任、告発",
+"ipa": "/tʃɑrdʒ/",
+"example": "There is no charge for children under five.",
+"form": "charge",
+"example_ja": "5歳未満の子どもは無料だ。",
+"level": 2,
+"derived": [
+"discharge 動 〜を放出する"
+],
+"dj": [
+"割引",
+"保証",
+"免許"
+],
+"de": [
+"change",
+"charm",
+"large"
+]
+},
+{
+"word": "command",
+"pos": "動",
+"meaning": "〜に命令する、〜を見渡す",
+"ipa": "/kəˈmænd/",
+"example": "The captain commanded his soldiers to stay calm.",
+"form": "commanded",
+"example_ja": "隊長は部下に冷静でいるよう命じた。",
+"level": 3,
+"derived": [
+"commander 名 司令官"
+],
+"dj": [
+"〜に懇願する",
+"〜に助言する",
+"〜に感謝する"
+],
+"de": [
+"commend",
+"demand",
+"comment"
+]
+},
+{
+"word": "content",
+"pos": "名",
+"meaning": "中身、内容",
+"ipa": "/ˈkɑntɛnt/",
+"example": "The content of the speech was both clear and moving.",
+"form": "content",
+"example_ja": "そのスピーチの内容は明快で感動的だった。",
+"level": 2,
+"derived": [
+"contents 名 目次"
+],
+"dj": [
+"長さ",
+"題名",
+"結末"
+],
+"de": [
+"context",
+"contest",
+"contact"
+]
+},
+{
+"word": "course",
+"pos": "名",
+"meaning": "進路、講座、経過",
+"ipa": "/kɔrs/",
+"example": "The river changed its course after the flood.",
+"form": "course",
+"example_ja": "その川は洪水の後に流れを変えた。",
+"level": 2,
+"derived": [],
+"dj": [
+"深さ",
+"幅",
+"源"
+],
+"de": [
+"coarse",
+"court",
+"curse"
+]
+},
+{
+"word": "degree",
+"pos": "名",
+"meaning": "程度、度、学位",
+"ipa": "/dɪˈgri/",
+"example": "She earned a degree in biology from a national university.",
+"form": "degree",
+"example_ja": "彼女は国立大学で生物学の学位を取得した。",
+"level": 2,
+"derived": [],
+"dj": [
+"免許",
+"賞",
+"資格試験"
+],
+"de": [
+"decree",
+"agree",
+"debris"
+]
+},
+{
+"word": "figure",
+"pos": "名",
+"meaning": "数字、人物、姿",
+"ipa": "/ˈfɪgjər/",
+"example": "The figures show that sales have doubled in two years.",
+"form": "figures",
+"example_ja": "その数字は売上が2年で倍増したことを示している。",
+"level": 2,
+"derived": [
+"figurative 形 比喩的な"
+],
+"dj": [
+"地図",
+"文字",
+"記号"
+],
+"de": [
+"finger",
+"fixture",
+"feature"
+]
+},
+{
+"word": "fine",
+"pos": "名",
+"meaning": "罰金",
+"ipa": "/faɪn/",
+"example": "He had to pay a heavy fine for parking illegally.",
+"form": "fine",
+"example_ja": "彼は違法駐車で高額の罰金を払わなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"税金",
+"賃金",
+"保険料"
+],
+"de": [
+"fire",
+"find",
+"fund"
+]
+},
+{
+"word": "firm",
+"pos": "形",
+"meaning": "固い、しっかりした",
+"ipa": "/fɜrm/",
+"example": "The teacher was kind but firm with her students.",
+"form": "firm",
+"example_ja": "その先生は生徒に親切だが毅然としていた。",
+"level": 2,
+"derived": [
+"firmly 副 しっかりと"
+],
+"dj": [
+"柔らかい",
+"退屈な",
+"臆病な"
+],
+"de": [
+"form",
+"farm",
+"frame"
+]
+},
+{
+"word": "fix",
+"pos": "動",
+"meaning": "〜を修理する、〜を固定する、〜を決める",
+"ipa": "/fɪks/",
+"example": "A technician came to fix the broken air conditioner.",
+"form": "fix",
+"example_ja": "技術者が壊れたエアコンを修理しに来た。",
+"level": 2,
+"derived": [
+"fixed 形 固定された"
+],
+"dj": [
+"〜を捨てる",
+"〜を買う",
+"〜を数える"
+],
+"de": [
+"fit",
+"mix",
+"fax"
+]
+},
+{
+"word": "form",
+"pos": "動",
+"meaning": "〜を形成する、〜を作る",
+"ipa": "/fɔrm/",
+"example": "Children form their basic habits at a very early age.",
+"form": "form",
+"example_ja": "子どもはごく幼い頃に基本的な習慣を形成する。",
+"level": 2,
+"derived": [
+"formation 名 形成"
+],
+"dj": [
+"〜を壊す",
+"〜を変える",
+"〜を伝える"
+],
+"de": [
+"farm",
+"firm",
+"fork"
+]
+},
+{
+"word": "ground",
+"pos": "名",
+"meaning": "地面、根拠、運動場",
+"ipa": "/graʊnd/",
+"example": "They had good grounds for refusing the offer.",
+"form": "grounds",
+"example_ja": "彼らにはその申し出を断る十分な根拠があった。",
+"level": 2,
+"derived": [
+"background 名 背景"
+],
+"dj": [
+"結果",
+"方法",
+"危険"
+],
+"de": [
+"round",
+"grown",
+"grand"
+]
+},
+{
+"word": "interest",
+"pos": "名",
+"meaning": "興味、利益、利子",
+"ipa": "/ˈɪntrɪst/",
+"example": "The bank pays a low rate of interest on savings.",
+"form": "interest",
+"example_ja": "その銀行は預金に低い利率の利子を払う。",
+"level": 1,
+"derived": [
+"interesting 形 面白い"
+],
+"dj": [
+"手数料",
+"税金",
+"借金"
+],
+"de": [
+"interact",
+"internet",
+"intrude"
+]
+},
+{
+"word": "land",
+"pos": "動",
+"meaning": "着陸する、〜を獲得する",
+"ipa": "/lænd/",
+"example": "The plane landed safely in spite of the heavy snow.",
+"form": "landed",
+"example_ja": "大雪にもかかわらず飛行機は無事に着陸した。",
+"level": 1,
+"derived": [
+"landing 名 着陸"
+],
+"dj": [
+"離陸する",
+"墜落する",
+"旋回する"
+],
+"de": [
+"lend",
+"lead",
+"load"
+]
+},
+{
+"word": "last",
+"pos": "動",
+"meaning": "続く、持ちこたえる",
+"ipa": "/læst/",
+"example": "The meeting lasted for nearly three hours.",
+"form": "lasted",
+"example_ja": "その会議は3時間近く続いた。",
+"level": 2,
+"derived": [
+"lasting 形 永続的な"
+],
+"dj": [
+"始まる",
+"止まる",
+"遅れる"
+],
+"de": [
+"lost",
+"least",
+"list"
+]
+},
+{
+"word": "lean",
+"pos": "動",
+"meaning": "寄りかかる、傾く",
+"ipa": "/lin/",
+"example": "The old man leaned on his stick as he walked.",
+"form": "leaned",
+"example_ja": "老人は杖に寄りかかりながら歩いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"座る",
+"転ぶ",
+"跳ぶ"
+],
+"de": [
+"lead",
+"learn",
+"lend"
+]
+},
+{
+"word": "level",
+"pos": "名",
+"meaning": "水準、階、高さ",
+"ipa": "/ˈlɛvəl/",
+"example": "The sea level is rising because of global warming.",
+"form": "level",
+"example_ja": "地球温暖化のために海面が上昇している。",
+"level": 1,
+"derived": [],
+"dj": [
+"温度",
+"速度",
+"距離"
+],
+"de": [
+"lever",
+"novel",
+"revel"
+]
+},
+{
+"word": "matter",
+"pos": "動",
+"meaning": "重要である",
+"ipa": "/ˈmætər/",
+"example": "It does not matter whether you win or lose.",
+"form": "matter",
+"example_ja": "勝つか負けるかは重要ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"変わる",
+"起こる",
+"続く"
+],
+"de": [
+"mutter",
+"master",
+"batter"
+]
+},
+{
+"word": "plain",
+"pos": "形",
+"meaning": "明白な、簡素な",
+"ipa": "/pleɪn/",
+"example": "It was plain that he was telling a lie.",
+"form": "plain",
+"example_ja": "彼が嘘をついているのは明白だった。",
+"level": 3,
+"derived": [
+"plainly 副 明らかに"
+],
+"dj": [
+"複雑な",
+"派手な",
+"高価な"
+],
+"de": [
+"plane",
+"plan",
+"plant"
+]
+},
+{
+"word": "pose",
+"pos": "動",
+"meaning": "〜を引き起こす、ポーズをとる",
+"ipa": "/poʊz/",
+"example": "The new virus poses a serious threat to public health.",
+"form": "poses",
+"example_ja": "その新しいウイルスは公衆衛生に深刻な脅威をもたらす。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り除く",
+"〜を軽減する",
+"〜を予測する"
+],
+"de": [
+"pause",
+"praise",
+"prose"
+]
+},
+{
+"word": "present",
+"pos": "動",
+"meaning": "〜を提示する、〜を贈る",
+"ipa": "/prɪˈzɛnt/",
+"example": "The students presented their research to the whole class.",
+"form": "presented",
+"example_ja": "生徒たちは自分たちの研究をクラス全体に発表した。",
+"level": 2,
+"derived": [
+"presentation 名 発表"
+],
+"dj": [
+"〜を隠す",
+"〜を批判する",
+"〜を禁止する"
+],
+"de": [
+"prevent",
+"resent",
+"represent"
+]
+},
+{
+"word": "quarter",
+"pos": "名",
+"meaning": "4分の1、15分、地区",
+"ipa": "/ˈkwɔrtər/",
+"example": "It is a quarter past three, so we should leave soon.",
+"form": "quarter",
+"example_ja": "3時15分なので、そろそろ出発すべきだ。",
+"level": 2,
+"derived": [
+"quarterly 形 年4回の"
+],
+"dj": [
+"半分",
+"3分の1",
+"2倍"
+],
+"de": [
+"quarrel",
+"carter",
+"charter"
+]
+},
+{
+"word": "race",
+"pos": "名",
+"meaning": "競走、人種",
+"ipa": "/reɪs/",
+"example": "She won the race by a few seconds.",
+"form": "race",
+"example_ja": "彼女は数秒差でレースに勝った。",
+"level": 1,
+"derived": [
+"racial 形 人種の"
+],
+"dj": [
+"試合",
+"旅",
+"試験"
+],
+"de": [
+"rice",
+"rage",
+"ace"
+]
+},
+{
+"word": "record",
+"pos": "動",
+"meaning": "〜を記録する、〜を録音する",
+"ipa": "/rɪˈkɔrd/",
+"example": "The band recorded their first album in a small studio.",
+"form": "recorded",
+"example_ja": "そのバンドは小さなスタジオで初めてのアルバムを録音した。",
+"level": 1,
+"derived": [
+"recording 名 録音"
+],
+"dj": [
+"〜を放送する",
+"〜を再生する",
+"〜を削除する"
+],
+"de": [
+"regard",
+"reward",
+"reckon"
+]
+},
+{
+"word": "release",
+"pos": "動",
+"meaning": "〜を解放する、〜を発売する",
+"ipa": "/rɪˈlis/",
+"example": "The prisoner was released after ten years in jail.",
+"form": "released",
+"example_ja": "その囚人は10年間の服役の後に釈放された。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を逮捕する",
+"〜を監視する",
+"〜を訴える"
+],
+"de": [
+"relieve",
+"relate",
+"replace"
+]
+},
+{
+"word": "scale",
+"pos": "名",
+"meaning": "規模、目盛り、はかり",
+"ipa": "/skeɪl/",
+"example": "The scale of the disaster surprised everyone.",
+"form": "scale",
+"example_ja": "災害の規模は皆を驚かせた。",
+"level": 2,
+"derived": [],
+"dj": [
+"原因",
+"被害者",
+"影響"
+],
+"de": [
+"scare",
+"skill",
+"stale"
+]
+},
+{
+"word": "season",
+"pos": "動",
+"meaning": "〜に味をつける",
+"ipa": "/ˈsizən/",
+"example": "Season the soup with salt and pepper before serving.",
+"form": "Season",
+"example_ja": "出す前にスープに塩とこしょうで味をつけなさい。",
+"level": 3,
+"derived": [
+"seasonal 形 季節の"
+],
+"dj": [
+"〜を冷やす",
+"〜を焦がす",
+"〜を薄める"
+],
+"de": [
+"reason",
+"treason",
+"session"
+]
+},
+{
+"word": "sense",
+"pos": "動",
+"meaning": "〜を感じ取る、〜を察知する",
+"ipa": "/sɛns/",
+"example": "Animals can sense danger before people do.",
+"form": "sense",
+"example_ja": "動物は人間よりも先に危険を感じ取ることができる。",
+"level": 2,
+"derived": [
+"sensible 形 分別のある"
+],
+"dj": [
+"〜を避ける",
+"〜を作る",
+"〜を忘れる"
+],
+"de": [
+"since",
+"tense",
+"dense"
+]
+},
+{
+"word": "spare",
+"pos": "動",
+"meaning": "〜を割く、〜を惜しむ、〜を免れさせる",
+"ipa": "/spɛr/",
+"example": "Could you spare a few minutes to help me with this?",
+"form": "spare",
+"example_ja": "これを手伝うために少し時間を割いていただけますか。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無駄にする",
+"〜を借りる",
+"〜を奪う"
+],
+"de": [
+"spear",
+"spread",
+"sparse"
+]
+},
+{
+"word": "spell",
+"pos": "動",
+"meaning": "〜を綴る、〜の結果を招く",
+"ipa": "/spɛl/",
+"example": "How do you spell your last name?",
+"form": "spell",
+"example_ja": "あなたの名字はどう綴りますか。",
+"level": 1,
+"derived": [
+"spelling 名 綴り"
+],
+"dj": [
+"〜を発音する",
+"〜を訳す",
+"〜を省略する"
+],
+"de": [
+"smell",
+"spill",
+"swell"
+]
+},
+{
+"word": "spot",
+"pos": "動",
+"meaning": "〜を見つける",
+"ipa": "/spɑt/",
+"example": "I spotted my old teacher in the crowd.",
+"form": "spotted",
+"example_ja": "私は人混みの中に昔の先生を見つけた。",
+"level": 2,
+"derived": [
+"spotless 形 しみひとつない"
+],
+"dj": [
+"〜を避ける",
+"〜を追い払う",
+"〜を思い出す"
+],
+"de": [
+"spit",
+"stop",
+"slot"
+]
+},
+{
+"word": "state",
+"pos": "動",
+"meaning": "〜をはっきり述べる",
+"ipa": "/steɪt/",
+"example": "Please state your name and address clearly.",
+"form": "state",
+"example_ja": "お名前とご住所をはっきりとお述べください。",
+"level": 2,
+"derived": [
+"statement 名 声明"
+],
+"dj": [
+"〜を隠す",
+"〜を尋ねる",
+"〜を否定する"
+],
+"de": [
+"stare",
+"skate",
+"slate"
+]
+},
+{
+"word": "stress",
+"pos": "動",
+"meaning": "〜を強調する",
+"ipa": "/strɛs/",
+"example": "The doctor stressed the importance of regular exercise.",
+"form": "stressed",
+"example_ja": "医師は定期的な運動の重要性を強調した。",
+"level": 2,
+"derived": [
+"stressful 形 ストレスの多い"
+],
+"dj": [
+"〜を軽視する",
+"〜を疑う",
+"〜を省く"
+],
+"de": [
+"dress",
+"press",
+"stretch"
+]
+},
+{
+"word": "tie",
+"pos": "動",
+"meaning": "〜を結ぶ、引き分ける",
+"ipa": "/taɪ/",
+"example": "The two teams tied at two goals each.",
+"form": "tied",
+"example_ja": "両チームは2対2で引き分けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"勝つ",
+"負ける",
+"棄権する"
+],
+"de": [
+"tile",
+"tide",
+"toe"
+]
+},
+{
+"word": "trace",
+"pos": "名",
+"meaning": "跡、形跡",
+"ipa": "/treɪs/",
+"example": "The police found no trace of the missing man.",
+"form": "trace",
+"example_ja": "警察は行方不明の男性の形跡を何も見つけられなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"写真",
+"手紙",
+"名前"
+],
+"de": [
+"track",
+"trade",
+"grace"
+]
+},
+{
+"word": "trade",
+"pos": "名",
+"meaning": "貿易、取引、職業",
+"ipa": "/treɪd/",
+"example": "Trade between the two countries has grown quickly.",
+"form": "Trade",
+"example_ja": "両国間の貿易は急速に拡大している。",
+"level": 2,
+"derived": [
+"trader 名 商人"
+],
+"dj": [
+"同盟",
+"戦争",
+"旅行"
+],
+"de": [
+"trace",
+"treat",
+"tribe"
+]
+},
+{
+"word": "view",
+"pos": "動",
+"meaning": "〜を見なす、〜を眺める",
+"ipa": "/vju/",
+"example": "Many people view social media as a useful tool.",
+"form": "view",
+"example_ja": "多くの人はソーシャルメディアを便利な道具と見なしている。",
+"level": 2,
+"derived": [
+"viewer 名 視聴者"
+],
+"dj": [
+"〜を疑う",
+"〜を作る",
+"〜を禁じる"
+],
+"de": [
+"vow",
+"review",
+"value"
+]
+},
+{
+"word": "bound",
+"pos": "形",
+"meaning": "〜に違いない、〜行きの、縛られた",
+"ipa": "/baʊnd/",
+"example": "If you keep studying hard, you are bound to succeed.",
+"form": "bound",
+"example_ja": "頑張って勉強し続ければ、きっと成功する。",
+"level": 3,
+"derived": [
+"boundary 名 境界"
+],
+"dj": [
+"〜しそうにない",
+"〜を恐れた",
+"〜を許された"
+],
+"de": [
+"bond",
+"bounce",
+"round"
+]
+},
+{
+"word": "pick",
+"pos": "動",
+"meaning": "〜を選ぶ、〜を摘む",
+"ipa": "/pɪk/",
+"example": "The children picked apples in the orchard.",
+"form": "picked",
+"example_ja": "子どもたちは果樹園でりんごを摘んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を植える",
+"〜を洗う"
+],
+"de": [
+"pack",
+"pink",
+"peek"
+]
+},
+{
+"word": "grow",
+"pos": "動",
+"meaning": "育つ、〜を栽培する、〜になる",
+"ipa": "/groʊ/",
+"example": "Farmers in this region grow rice and vegetables.",
+"form": "grow",
+"example_ja": "この地域の農家は米と野菜を栽培している。",
+"level": 1,
+"derived": [
+"growth 名 成長"
+],
+"dj": [
+"〜を収穫する",
+"〜を売る",
+"〜を輸出する"
+],
+"de": [
+"glow",
+"grew",
+"grab"
+]
+},
+{
+"word": "pack",
+"pos": "動",
+"meaning": "〜を詰める、荷造りをする",
+"ipa": "/pæk/",
+"example": "I packed my suitcase the night before the trip.",
+"form": "packed",
+"example_ja": "私は旅行の前夜にスーツケースに荷物を詰めた。",
+"level": 1,
+"derived": [
+"packing 名 荷造り"
+],
+"dj": [
+"〜を開ける",
+"〜を預ける",
+"〜を運ぶ"
+],
+"de": [
+"pick",
+"peck",
+"park"
+]
+},
+{
+"word": "cast",
+"pos": "動",
+"meaning": "〜を投げる、〜を向ける、〜を配役する",
+"ipa": "/kæst/",
+"example": "The tall tree cast a long shadow across the yard.",
+"form": "cast",
+"example_ja": "その高い木は庭に長い影を落とした。",
+"level": 3,
+"derived": [
+"casting 名 配役"
+],
+"dj": [
+"〜を集める",
+"〜を消す",
+"〜を測る"
+],
+"de": [
+"cost",
+"coast",
+"cart"
+]
+},
+{
+"word": "train",
+"pos": "動",
+"meaning": "〜を訓練する、訓練を受ける",
+"ipa": "/treɪn/",
+"example": "The team trains every day to prepare for the national tournament.",
+"form": "trains",
+"example_ja": "そのチームは全国大会に備えて毎日練習している。",
+"level": 1,
+"derived": [
+"trainer 名 指導者"
+],
+"dj": [
+"〜を雇う",
+"〜を試す",
+"〜を休む"
+],
+"de": [
+"drain",
+"brain",
+"strain"
+]
+},
+{
+"word": "stream",
+"pos": "名",
+"meaning": "小川、流れ",
+"ipa": "/strim/",
+"example": "A clear stream runs through the valley behind our house.",
+"form": "stream",
+"example_ja": "家の裏の谷には澄んだ小川が流れている。",
+"level": 2,
+"derived": [
+"streamline 動 〜を合理化する"
+],
+"dj": [
+"滝",
+"湖",
+"港"
+],
+"de": [
+"steam",
+"scream",
+"strain"
+]
+},
+{
+"word": "term",
+"pos": "名",
+"meaning": "期間、学期、用語、条件",
+"ipa": "/tɜrm/",
+"example": "The president serves a four-year term in office.",
+"form": "term",
+"example_ja": "大統領は4年の任期を務める。",
+"level": 2,
+"derived": [
+"terminal 名 終点"
+],
+"dj": [
+"規則",
+"選挙",
+"権利"
+],
+"de": [
+"team",
+"turn",
+"tame"
+]
+},
+{
+"word": "tip",
+"pos": "名",
+"meaning": "助言、先端、チップ",
+"ipa": "/tɪp/",
+"example": "The guide gave us a useful tip for visiting the temple.",
+"form": "tip",
+"example_ja": "ガイドはその寺を訪れる際の役立つ助言をくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"警告",
+"地図",
+"許可"
+],
+"de": [
+"tap",
+"top",
+"trip"
+]
+},
+{
+"word": "bank",
+"pos": "名",
+"meaning": "銀行、土手",
+"ipa": "/bæŋk/",
+"example": "We had a picnic on the bank of the river.",
+"form": "bank",
+"example_ja": "私たちは川の土手でピクニックをした。",
+"level": 1,
+"derived": [
+"banker 名 銀行家"
+],
+"dj": [
+"橋",
+"畑",
+"島"
+],
+"de": [
+"bunk",
+"band",
+"tank"
+]
+},
+{
+"word": "fair",
+"pos": "形",
+"meaning": "公平な、かなりの、色白の",
+"ipa": "/fɛr/",
+"example": "It is not fair to judge people by their appearance.",
+"form": "fair",
+"example_ja": "人を見た目で判断するのは公平ではない。",
+"level": 2,
+"derived": [
+"unfair 形 不公平な"
+],
+"dj": [
+"残酷な",
+"親切な",
+"無料の"
+],
+"de": [
+"fare",
+"fear",
+"fail"
+]
+},
+{
+"word": "grave",
+"pos": "形",
+"meaning": "重大な、深刻な",
+"ipa": "/greɪv/",
+"example": "The doctor's face showed grave concern about the test results.",
+"form": "grave",
+"example_ja": "医師の顔は検査結果について深刻な懸念を示していた。",
+"level": 3,
+"derived": [
+"gravity 名 重大さ"
+],
+"dj": [
+"軽微な",
+"陽気な",
+"明白な"
+],
+"de": [
+"brave",
+"grace",
+"gravel"
+]
+},
+{
+"word": "right",
+"pos": "名",
+"meaning": "権利、右、正しいこと",
+"ipa": "/raɪt/",
+"example": "Every child has the right to receive an education.",
+"form": "right",
+"example_ja": "すべての子どもには教育を受ける権利がある。",
+"level": 1,
+"derived": [
+"rights 名 権利"
+],
+"dj": [
+"義務",
+"自由",
+"責任"
+],
+"de": [
+"light",
+"write",
+"rite"
+]
+},
+{
+"word": "model",
+"pos": "名",
+"meaning": "模型、手本、型",
+"ipa": "/ˈmɑdəl/",
+"example": "She is a good model for younger students.",
+"form": "model",
+"example_ja": "彼女は年下の生徒たちのよい手本だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"敵",
+"友人",
+"客"
+],
+"de": [
+"mobile",
+"modest",
+"mode"
+]
+},
+{
+"word": "bar",
+"pos": "動",
+"meaning": "〜を禁じる、〜をふさぐ",
+"ipa": "/bɑr/",
+"example": "Children under sixteen are barred from entering the club.",
+"form": "barred",
+"example_ja": "16歳未満の子どもはそのクラブへの入場を禁じられている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を勧める",
+"〜を許す",
+"〜を招く"
+],
+"de": [
+"bare",
+"bark",
+"burn"
+]
+},
+{
+"word": "plant",
+"pos": "名",
+"meaning": "植物、工場",
+"ipa": "/plænt/",
+"example": "The car plant employs more than two thousand workers.",
+"form": "plant",
+"example_ja": "その自動車工場は2000人以上の労働者を雇っている。",
+"level": 2,
+"derived": [
+"plantation 名 大農園"
+],
+"dj": [
+"店",
+"倉庫",
+"学校"
+],
+"de": [
+"plane",
+"plain",
+"planet"
+]
+},
+{
+"word": "tear",
+"pos": "動",
+"meaning": "〜を引き裂く、〜を破る",
+"ipa": "/tɛr/",
+"example": "She tore the letter in half and threw it away.",
+"form": "tore",
+"example_ja": "彼女は手紙を半分に破って捨てた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を折りたたむ",
+"〜を貼る",
+"〜を縫う"
+],
+"de": [
+"tier",
+"tare",
+"tease"
+]
+},
+{
+"word": "sound",
+"pos": "形",
+"meaning": "健全な、確かな",
+"ipa": "/saʊnd/",
+"example": "He gave me some sound advice about my future.",
+"form": "sound",
+"example_ja": "彼は私の将来について的確な助言をくれた。",
+"level": 3,
+"derived": [
+"soundly 副 ぐっすりと"
+],
+"dj": [
+"危険な",
+"古い",
+"不確かな"
+],
+"de": [
+"sand",
+"round",
+"sudden"
+]
+},
+{
+"word": "spring",
+"pos": "動",
+"meaning": "跳ぶ、突然現れる",
+"ipa": "/sprɪŋ/",
+"example": "The cat sprang onto the fence in a single jump.",
+"form": "sprang",
+"example_ja": "猫はひと跳びでフェンスに飛び乗った。",
+"level": 3,
+"derived": [],
+"dj": [
+"這う",
+"潜る",
+"滑る"
+],
+"de": [
+"string",
+"spread",
+"swing"
+]
+},
+{
+"word": "pupil",
+"pos": "名",
+"meaning": "生徒、瞳",
+"ipa": "/ˈpjupəl/",
+"example": "The teacher gave each pupil a copy of the story.",
+"form": "pupil",
+"example_ja": "先生は生徒一人ひとりにその物語の写しを配った。",
+"level": 2,
+"derived": [],
+"dj": [
+"教授",
+"校長",
+"保護者"
+],
+"de": [
+"puppy",
+"purple",
+"people"
+]
+},
+{
+"word": "capital",
+"pos": "名",
+"meaning": "首都、資本、大文字",
+"ipa": "/ˈkæpətəl/",
+"example": "The company needs more capital to open new stores.",
+"form": "capital",
+"example_ja": "その会社は新店舗を開くためにより多くの資本を必要としている。",
+"level": 2,
+"derived": [
+"capitalism 名 資本主義"
+],
+"dj": [
+"利益",
+"負債",
+"税金"
+],
+"de": [
+"capture",
+"capable",
+"capacity"
+]
+},
+{
+"word": "operate",
+"pos": "動",
+"meaning": "作動する、〜を操作する、手術する",
+"ipa": "/ˈɑpəreɪt/",
+"example": "Doctors decided to operate on the patient immediately.",
+"form": "operate",
+"example_ja": "医師たちはすぐにその患者を手術することにした。",
+"level": 2,
+"derived": [
+"operation 名 手術",
+"operator 名 運転者"
+],
+"dj": [
+"〜を診断する",
+"〜を予防する",
+"〜を看病する"
+],
+"de": [
+"cooperate",
+"generate",
+"separate"
+]
+}
+]

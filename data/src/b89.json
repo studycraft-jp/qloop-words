@@ -1,0 +1,1060 @@
+[
+ {
+  "word": "pragmatic",
+  "pos": "形",
+  "meaning": "実際的な、実用的な",
+  "ipa": "/præɡˈmætɪk/",
+  "example": "She took a pragmatic approach to solving the budget problem.",
+  "form": "pragmatic",
+  "example_ja": "彼女は予算問題の解決に実際的なやり方をとった。",
+  "level": 3,
+  "derived": [
+   "pragmatism 名 実用主義",
+   "pragmatically 副 実際的に"
+  ],
+  "dj": [
+   "理論的な",
+   "感情的な",
+   "楽観的な"
+  ],
+  "de": [
+   "idealistic",
+   "hypothetical",
+   "sentimental"
+  ]
+ },
+ {
+  "word": "predominant",
+  "pos": "形",
+  "meaning": "優勢な、主要な",
+  "ipa": "/prɪˈdɑːmɪnənt/",
+  "example": "Rice is the predominant crop in this part of the country.",
+  "form": "predominant",
+  "example_ja": "米はこの地方の主要な作物だ。",
+  "level": 3,
+  "derived": [
+   "predominance 名 優位",
+   "predominantly 副 主に"
+  ],
+  "dj": [
+   "希少な",
+   "一時的な",
+   "補助的な"
+  ],
+  "de": [
+   "scarce",
+   "temporary",
+   "auxiliary"
+  ]
+ },
+ {
+  "word": "preliminary",
+  "pos": "形",
+  "meaning": "予備の、準備的な",
+  "ipa": "/prɪˈlɪmɪneri/",
+  "example": "The preliminary results of the survey were published last week.",
+  "form": "preliminary",
+  "example_ja": "調査の予備的な結果が先週発表された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "最終的な",
+   "公式の",
+   "決定的な"
+  ],
+  "de": [
+   "ultimate",
+   "official",
+   "conclusive"
+  ]
+ },
+ {
+  "word": "pretend",
+  "pos": "動",
+  "meaning": "〜のふりをする",
+  "ipa": "/prɪˈtend/",
+  "example": "The child pretended to be asleep when his mother came in.",
+  "form": "pretended",
+  "example_ja": "母親が入ってきたとき、その子は眠っているふりをした。",
+  "level": 1,
+  "derived": [
+   "pretense 名 見せかけ"
+  ],
+  "dj": [
+   "〜を期待する",
+   "〜を拒む",
+   "〜を想像する"
+  ],
+  "de": [
+   "expect",
+   "refuse",
+   "suppose"
+  ]
+ },
+ {
+  "word": "prevail",
+  "pos": "動",
+  "meaning": "広まっている、勝つ",
+  "ipa": "/prɪˈveɪl/",
+  "example": "Peace will prevail only if both sides are willing to compromise.",
+  "form": "prevail",
+  "example_ja": "双方が妥協する気がある場合にのみ平和は実現するだろう。",
+  "level": 3,
+  "derived": [
+   "prevailing 形 優勢な",
+   "prevalence 名 普及"
+  ],
+  "dj": [
+   "〜を妨げる",
+   "衰える",
+   "〜を避ける"
+  ],
+  "de": [
+   "hinder",
+   "retreat",
+   "vanish"
+  ]
+ },
+ {
+  "word": "proficient",
+  "pos": "形",
+  "meaning": "熟達した",
+  "ipa": "/prəˈfɪʃənt/",
+  "example": "He became proficient in French after living in Paris for five years.",
+  "form": "proficient",
+  "example_ja": "彼はパリに5年住んだ後、フランス語に堪能になった。",
+  "level": 3,
+  "derived": [
+   "proficiency 名 熟達"
+  ],
+  "dj": [
+   "不器用な",
+   "熱心な",
+   "有名な"
+  ],
+  "de": [
+   "clumsy",
+   "eager",
+   "famous"
+  ]
+ },
+ {
+  "word": "prolong",
+  "pos": "動",
+  "meaning": "〜を延ばす、長引かせる",
+  "ipa": "/prəˈlɔːŋ/",
+  "example": "The new treatment may prolong the patient's life by several years.",
+  "form": "prolong",
+  "example_ja": "その新しい治療は患者の寿命を数年延ばすかもしれない。",
+  "level": 3,
+  "derived": [
+   "prolonged 形 長引く"
+  ],
+  "dj": [
+   "〜を短縮する",
+   "〜を終える",
+   "〜を保証する"
+  ],
+  "de": [
+   "shorten",
+   "abandon",
+   "reduce"
+  ]
+ },
+ {
+  "word": "prone",
+  "pos": "形",
+  "meaning": "〜しがちな",
+  "ipa": "/proʊn/",
+  "example": "Young drivers are more prone to accidents than older ones.",
+  "form": "prone",
+  "example_ja": "若い運転手は年配の運転手より事故を起こしやすい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜に免疫のある",
+   "〜を免れている",
+   "〜に反対の"
+  ],
+  "de": [
+   "immune",
+   "exempt",
+   "resistant"
+  ]
+ },
+ {
+  "word": "propel",
+  "pos": "動",
+  "meaning": "〜を前進させる、駆り立てる",
+  "ipa": "/prəˈpel/",
+  "example": "Strong winds propelled the small boat across the bay.",
+  "form": "propelled",
+  "example_ja": "強い風が小さなボートを湾の向こうへ押し進めた。",
+  "level": 3,
+  "derived": [
+   "propeller 名 プロペラ"
+  ],
+  "dj": [
+   "〜を妨げる",
+   "〜を引き止める",
+   "〜を沈める"
+  ],
+  "de": [
+   "hinder",
+   "restrain",
+   "drown"
+  ]
+ },
+ {
+  "word": "proponent",
+  "pos": "名",
+  "meaning": "支持者、提唱者",
+  "ipa": "/prəˈpoʊnənt/",
+  "example": "He is a leading proponent of renewable energy in Japan.",
+  "form": "proponent",
+  "example_ja": "彼は日本における再生可能エネルギーの有力な提唱者だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "反対者",
+   "観察者",
+   "批評家"
+  ],
+  "de": [
+   "opponent",
+   "spectator",
+   "critic"
+  ]
+ },
+ {
+  "word": "portray",
+  "pos": "動",
+  "meaning": "〜を描写する、演じる",
+  "ipa": "/pɔːrˈtreɪ/",
+  "example": "The film portrays the daily life of farmers in the 1930s.",
+  "form": "portrays",
+  "example_ja": "その映画は1930年代の農民の日常生活を描いている。",
+  "level": 2,
+  "derived": [
+   "portrayal 名 描写"
+  ],
+  "dj": [
+   "〜を批判する",
+   "〜を省略する",
+   "〜を暗記する"
+  ],
+  "de": [
+   "criticize",
+   "omit",
+   "memorize"
+  ]
+ },
+ {
+  "word": "postpone",
+  "pos": "動",
+  "meaning": "〜を延期する",
+  "ipa": "/poʊstˈpoʊn/",
+  "example": "The match was postponed because of the heavy rain.",
+  "form": "postponed",
+  "example_ja": "大雨のため試合は延期された。",
+  "level": 1,
+  "derived": [
+   "postponement 名 延期"
+  ],
+  "dj": [
+   "〜を中止する",
+   "〜を早める",
+   "〜を予約する"
+  ],
+  "de": [
+   "cancel",
+   "hasten",
+   "schedule"
+  ]
+ },
+ {
+  "word": "practitioner",
+  "pos": "名",
+  "meaning": "開業者、実践者",
+  "ipa": "/prækˈtɪʃənər/",
+  "example": "A general practitioner is often the first doctor patients see.",
+  "form": "practitioner",
+  "example_ja": "一般開業医は、患者が最初に診てもらう医師であることが多い。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "研究者",
+   "見習い",
+   "患者"
+  ],
+  "de": [
+   "researcher",
+   "apprentice",
+   "patient"
+  ]
+ },
+ {
+  "word": "preside",
+  "pos": "動",
+  "meaning": "議長を務める、司会する",
+  "ipa": "/prɪˈzaɪd/",
+  "example": "The senior judge presided over the trial for three weeks.",
+  "form": "presided",
+  "example_ja": "その上級判事が裁判の裁判長を務めた。",
+  "level": 3,
+  "derived": [
+   "presidency 名 大統領職"
+  ],
+  "dj": [
+   "〜に出席する",
+   "〜に反対する",
+   "〜を傍聴する"
+  ],
+  "de": [
+   "attend",
+   "oppose",
+   "observe"
+  ]
+ },
+ {
+  "word": "procure",
+  "pos": "動",
+  "meaning": "〜を入手する、調達する",
+  "ipa": "/proʊˈkjʊr/",
+  "example": "The company struggled to procure enough raw materials.",
+  "form": "procure",
+  "example_ja": "その会社は十分な原材料を調達するのに苦労した。",
+  "level": 3,
+  "derived": [
+   "procurement 名 調達"
+  ],
+  "dj": [
+   "〜を処分する",
+   "〜を製造する",
+   "〜を輸出する"
+  ],
+  "de": [
+   "dispose",
+   "manufacture",
+   "export"
+  ]
+ },
+ {
+  "word": "proclaim",
+  "pos": "動",
+  "meaning": "〜を宣言する",
+  "ipa": "/proʊˈkleɪm/",
+  "example": "The new king was proclaimed in front of a large crowd.",
+  "form": "proclaimed",
+  "example_ja": "新国王は大勢の群衆の前で宣言された。",
+  "level": 3,
+  "derived": [
+   "proclamation 名 宣言"
+  ],
+  "dj": [
+   "〜を否定する",
+   "〜をささやく",
+   "〜を隠す"
+  ],
+  "de": [
+   "deny",
+   "whisper",
+   "conceal"
+  ]
+ },
+ {
+  "word": "precedent",
+  "pos": "名",
+  "meaning": "前例",
+  "ipa": "/ˈpresɪdənt/",
+  "example": "The court's decision set a precedent for similar cases.",
+  "form": "precedent",
+  "example_ja": "その裁判所の判決は同様の事件の前例となった。",
+  "level": 3,
+  "derived": [
+   "unprecedented 形 前例のない"
+  ],
+  "dj": [
+   "例外",
+   "規則",
+   "陪審"
+  ],
+  "de": [
+   "exception",
+   "regulation",
+   "jury"
+  ]
+ },
+ {
+  "word": "preclude",
+  "pos": "動",
+  "meaning": "〜を妨げる、排除する",
+  "ipa": "/prɪˈkluːd/",
+  "example": "A knee injury precluded him from joining the team.",
+  "form": "precluded",
+  "example_ja": "膝のけがのため、彼はチームに加われなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を促す",
+   "〜を含む",
+   "〜を予測する"
+  ],
+  "de": [
+   "encourage",
+   "include",
+   "predict"
+  ]
+ },
+ {
+  "word": "predicament",
+  "pos": "名",
+  "meaning": "苦境",
+  "ipa": "/prɪˈdɪkəmənt/",
+  "example": "I found myself in a difficult predicament after losing my passport.",
+  "form": "predicament",
+  "example_ja": "パスポートをなくして、私は苦しい立場に陥った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "計画",
+   "予測",
+   "特権"
+  ],
+  "de": [
+   "prediction",
+   "privilege",
+   "procedure"
+  ]
+ },
+ {
+  "word": "proliferate",
+  "pos": "動",
+  "meaning": "急増する、拡散する",
+  "ipa": "/prəˈlɪfəreɪt/",
+  "example": "Fake news tends to proliferate on social media.",
+  "form": "proliferate",
+  "example_ja": "偽ニュースはSNS上で急速に広まりがちだ。",
+  "level": 3,
+  "derived": [
+   "proliferation 名 急増"
+  ],
+  "dj": [
+   "消滅する",
+   "安定する",
+   "衰える"
+  ],
+  "de": [
+   "vanish",
+   "stabilize",
+   "decline"
+  ]
+ },
+ {
+  "word": "provision",
+  "pos": "名",
+  "meaning": "供給、備え、条項",
+  "ipa": "/prəˈvɪʒən/",
+  "example": "The government made provisions for those who lost their homes.",
+  "form": "provisions",
+  "example_ja": "政府は家を失った人々のために備えをした。",
+  "level": 3,
+  "derived": [
+   "provisional 形 暫定的な"
+  ],
+  "dj": [
+   "禁止",
+   "廃止",
+   "制限"
+  ],
+  "de": [
+   "prohibition",
+   "abolition",
+   "restriction"
+  ]
+ },
+ {
+  "word": "pivotal",
+  "pos": "形",
+  "meaning": "極めて重要な",
+  "ipa": "/ˈpɪvətəl/",
+  "example": "She played a pivotal role in the negotiations.",
+  "form": "pivotal",
+  "example_ja": "彼女は交渉で極めて重要な役割を果たした。",
+  "level": 3,
+  "derived": [
+   "pivot 名 軸"
+  ],
+  "dj": [
+   "些細な",
+   "周辺的な",
+   "一時的な"
+  ],
+  "de": [
+   "trivial",
+   "marginal",
+   "temporary"
+  ]
+ },
+ {
+  "word": "potent",
+  "pos": "形",
+  "meaning": "強力な、効き目のある",
+  "ipa": "/ˈpoʊtnt/",
+  "example": "Advertising can be a potent weapon in political campaigns.",
+  "form": "potent",
+  "example_ja": "広告は政治運動において強力な武器になりうる。",
+  "level": 3,
+  "derived": [
+   "potency 名 効力"
+  ],
+  "dj": [
+   "無力な",
+   "有害な",
+   "穏やかな"
+  ],
+  "de": [
+   "feeble",
+   "harmful",
+   "mild"
+  ]
+ },
+ {
+  "word": "stringent",
+  "pos": "形",
+  "meaning": "厳しい",
+  "ipa": "/ˈstrɪndʒənt/",
+  "example": "The country has stringent rules on food imports.",
+  "form": "stringent",
+  "example_ja": "その国には食品輸入に関する厳しい規則がある。",
+  "level": 3,
+  "derived": [
+   "stringency 名 厳しさ"
+  ],
+  "dj": [
+   "寛大な",
+   "曖昧な",
+   "柔軟な"
+  ],
+  "de": [
+   "lenient",
+   "vague",
+   "flexible"
+  ]
+ },
+ {
+  "word": "subordinate",
+  "pos": "名",
+  "meaning": "部下",
+  "ipa": "/səˈbɔːrdɪnət/",
+  "example": "A good manager listens carefully to her subordinates.",
+  "form": "subordinates",
+  "example_ja": "良い管理職は部下の話をよく聞く。",
+  "level": 3,
+  "derived": [
+   "subordinate 形 下位の"
+  ],
+  "dj": [
+   "上司",
+   "同僚",
+   "依頼人"
+  ],
+  "de": [
+   "superior",
+   "colleague",
+   "client"
+  ]
+ },
+ {
+  "word": "subsidiary",
+  "pos": "形",
+  "meaning": "補助的な、付随の",
+  "ipa": "/səbˈsɪdieri/",
+  "example": "Tourism is only a subsidiary source of income for the island.",
+  "form": "subsidiary",
+  "example_ja": "観光はその島にとって補助的な収入源にすぎない。",
+  "level": 3,
+  "derived": [
+   "subsidize 動 補助金を出す"
+  ],
+  "dj": [
+   "主要な",
+   "不安定な",
+   "唯一の"
+  ],
+  "de": [
+   "primary",
+   "unstable",
+   "sole"
+  ]
+ },
+ {
+  "word": "substitute",
+  "pos": "動",
+  "meaning": "〜を代わりに使う",
+  "ipa": "/ˈsʌbstɪtuːt/",
+  "example": "You can substitute honey for sugar in this recipe.",
+  "form": "substitute",
+  "example_ja": "このレシピでは砂糖の代わりにはちみつを使える。",
+  "level": 2,
+  "derived": [
+   "substitution 名 代用"
+  ],
+  "dj": [
+   "〜を混ぜる",
+   "〜を節約する",
+   "〜を加える"
+  ],
+  "de": [
+   "mix",
+   "save",
+   "add"
+  ]
+ },
+ {
+  "word": "succeed",
+  "pos": "動",
+  "meaning": "成功する、〜の跡を継ぐ",
+  "ipa": "/səkˈsiːd/",
+  "example": "He succeeded his father as president of the company.",
+  "form": "succeeded",
+  "example_ja": "彼は父の後を継いで会社の社長になった。",
+  "level": 2,
+  "derived": [
+   "success 名 成功",
+   "successor 名 後継者",
+   "succession 名 連続、継承"
+  ],
+  "dj": [
+   "〜に先行する",
+   "失敗する",
+   "〜を断る"
+  ],
+  "de": [
+   "precede",
+   "fail",
+   "decline"
+  ]
+ },
+ {
+  "word": "suffice",
+  "pos": "動",
+  "meaning": "十分である",
+  "ipa": "/səˈfaɪs/",
+  "example": "A short note will suffice to explain the situation.",
+  "form": "suffice",
+  "example_ja": "簡単なメモで状況の説明には十分だろう。",
+  "level": 3,
+  "derived": [
+   "sufficiency 名 十分"
+  ],
+  "dj": [
+   "不足する",
+   "余る",
+   "遅れる"
+  ],
+  "de": [
+   "lack",
+   "exceed",
+   "delay"
+  ]
+ },
+ {
+  "word": "summon",
+  "pos": "動",
+  "meaning": "〜を呼び出す、召喚する",
+  "ipa": "/ˈsʌmən/",
+  "example": "The manager summoned all the staff to an emergency meeting.",
+  "form": "summoned",
+  "example_ja": "部長は全職員を緊急会議に招集した。",
+  "level": 3,
+  "derived": [
+   "summons 名 召喚状"
+  ],
+  "dj": [
+   "〜を解雇する",
+   "〜を訓練する",
+   "〜を無視する"
+  ],
+  "de": [
+   "dismiss",
+   "train",
+   "ignore"
+  ]
+ },
+ {
+  "word": "suspend",
+  "pos": "動",
+  "meaning": "〜を停止する、つるす",
+  "ipa": "/səˈspend/",
+  "example": "The airline suspended all flights because of the typhoon.",
+  "form": "suspended",
+  "example_ja": "その航空会社は台風のため全便の運航を停止した。",
+  "level": 2,
+  "derived": [
+   "suspension 名 一時停止"
+  ],
+  "dj": [
+   "〜を再開する",
+   "〜を延長する",
+   "〜を増やす"
+  ],
+  "de": [
+   "resume",
+   "extend",
+   "expand"
+  ]
+ },
+ {
+  "word": "suspicious",
+  "pos": "形",
+  "meaning": "疑い深い、疑わしい",
+  "ipa": "/səˈspɪʃəs/",
+  "example": "The guard became suspicious when he saw the man at night.",
+  "form": "suspicious",
+  "example_ja": "警備員は夜にその男を見て疑いを抱いた。",
+  "level": 2,
+  "derived": [
+   "suspicion 名 疑い"
+  ],
+  "dj": [
+   "好奇心のある",
+   "感謝している",
+   "安心した"
+  ],
+  "de": [
+   "curious",
+   "grateful",
+   "relieved"
+  ]
+ },
+ {
+  "word": "swear",
+  "pos": "動",
+  "meaning": "誓う、悪態をつく",
+  "ipa": "/swer/",
+  "example": "He swore to tell the truth in court.",
+  "form": "swore",
+  "example_ja": "彼は法廷で真実を述べると誓った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "否定する",
+   "頼む",
+   "黙る"
+  ],
+  "de": [
+   "deny",
+   "beg",
+   "hesitate"
+  ]
+ },
+ {
+  "word": "steep",
+  "pos": "形",
+  "meaning": "急な、急激な",
+  "ipa": "/stiːp/",
+  "example": "The path up to the temple was too steep for the old man.",
+  "form": "steep",
+  "example_ja": "寺へ続く道は老人には急すぎた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "平らな",
+   "狭い",
+   "滑りやすい"
+  ],
+  "de": [
+   "flat",
+   "narrow",
+   "slippery"
+  ]
+ },
+ {
+  "word": "strive",
+  "pos": "動",
+  "meaning": "努力する",
+  "ipa": "/straɪv/",
+  "example": "Students should strive to improve their writing skills every day.",
+  "form": "strive",
+  "example_ja": "生徒は毎日文章力を高めるよう努力すべきだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "ためらう",
+   "怠ける",
+   "拒む"
+  ],
+  "de": [
+   "hesitate",
+   "idle",
+   "refuse"
+  ]
+ },
+ {
+  "word": "submerge",
+  "pos": "動",
+  "meaning": "〜を水没させる、潜る",
+  "ipa": "/səbˈmɜːrdʒ/",
+  "example": "Heavy rain submerged many roads in the town.",
+  "form": "submerged",
+  "example_ja": "大雨で町の多くの道路が水没した。",
+  "level": 3,
+  "derived": [
+   "submarine 名 潜水艦"
+  ],
+  "dj": [
+   "〜を乾かす",
+   "〜を浮かせる",
+   "〜を掘る"
+  ],
+  "de": [
+   "dry",
+   "lift",
+   "dig"
+  ]
+ },
+ {
+  "word": "supreme",
+  "pos": "形",
+  "meaning": "最高の",
+  "ipa": "/suːˈpriːm/",
+  "example": "She showed supreme confidence before the final match.",
+  "form": "supreme",
+  "example_ja": "彼女は決勝戦の前、絶対的な自信を見せた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "最低の",
+   "平凡な",
+   "不十分な"
+  ],
+  "de": [
+   "minimal",
+   "ordinary",
+   "inadequate"
+  ]
+ },
+ {
+  "word": "solitary",
+  "pos": "形",
+  "meaning": "孤独な、ひとりだけの",
+  "ipa": "/ˈsɑːləteri/",
+  "example": "He enjoys long solitary walks along the river.",
+  "form": "solitary",
+  "example_ja": "彼は川沿いを一人で長く散歩するのが好きだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "社交的な",
+   "騒がしい",
+   "陽気な"
+  ],
+  "de": [
+   "gregarious",
+   "noisy",
+   "cheerful"
+  ]
+ },
+ {
+  "word": "strain",
+  "pos": "名",
+  "meaning": "緊張、負担",
+  "ipa": "/streɪn/",
+  "example": "Years of overwork put a great strain on his health.",
+  "form": "strain",
+  "example_ja": "長年の過労が彼の健康に大きな負担をかけた。",
+  "level": 3,
+  "derived": [
+   "strain 動 〜を痛める"
+  ],
+  "dj": [
+   "利益",
+   "報酬",
+   "休息"
+  ],
+  "de": [
+   "benefit",
+   "reward",
+   "relief"
+  ]
+ },
+ {
+  "word": "strategic",
+  "pos": "形",
+  "meaning": "戦略的な",
+  "ipa": "/strəˈtiːdʒɪk/",
+  "example": "The company made a strategic decision to enter the Asian market.",
+  "form": "strategic",
+  "example_ja": "その会社はアジア市場に参入する戦略的な決定をした。",
+  "level": 2,
+  "derived": [
+   "strategically 副 戦略的に"
+  ],
+  "dj": [
+   "偶然の",
+   "感情的な",
+   "短期の"
+  ],
+  "de": [
+   "accidental",
+   "emotional",
+   "brief"
+  ]
+ },
+ {
+  "word": "stray",
+  "pos": "形",
+  "meaning": "迷い込んだ、はぐれた",
+  "ipa": "/streɪ/",
+  "example": "A stray dog followed me all the way home.",
+  "form": "stray",
+  "example_ja": "野良犬が家までずっとついてきた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "野生の",
+   "病気の",
+   "飼われている"
+  ],
+  "de": [
+   "savage",
+   "sick",
+   "domestic"
+  ]
+ },
+ {
+  "word": "strenuous",
+  "pos": "形",
+  "meaning": "精力的な、激しい",
+  "ipa": "/ˈstrenjuəs/",
+  "example": "Climbing the mountain was a strenuous experience for beginners.",
+  "form": "strenuous",
+  "example_ja": "その山に登るのは初心者には骨の折れる経験だった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "退屈な",
+   "安全な",
+   "楽な"
+  ],
+  "de": [
+   "tedious",
+   "safe",
+   "effortless"
+  ]
+ },
+ {
+  "word": "strip",
+  "pos": "動",
+  "meaning": "〜をはぎ取る",
+  "ipa": "/strɪp/",
+  "example": "The storm stripped the leaves from the trees.",
+  "form": "stripped",
+  "example_ja": "嵐が木々の葉をはぎ取った。",
+  "level": 3,
+  "derived": [
+   "strip 名 細長い一片"
+  ],
+  "dj": [
+   "〜を飾る",
+   "〜を植える",
+   "〜を洗う"
+  ],
+  "de": [
+   "decorate",
+   "plant",
+   "wash"
+  ]
+ },
+ {
+  "word": "stun",
+  "pos": "動",
+  "meaning": "〜をぼう然とさせる",
+  "ipa": "/stʌn/",
+  "example": "The sudden news of his death stunned the whole school.",
+  "form": "stunned",
+  "example_ja": "彼の突然の訃報は学校中をぼう然とさせた。",
+  "level": 3,
+  "derived": [
+   "stunning 形 見事な"
+  ],
+  "dj": [
+   "〜を喜ばせる",
+   "〜を退屈させる",
+   "〜を安心させる"
+  ],
+  "de": [
+   "delight",
+   "bore",
+   "reassure"
+  ]
+ },
+ {
+  "word": "stipulate",
+  "pos": "動",
+  "meaning": "〜を規定する、明記する",
+  "ipa": "/ˈstɪpjuleɪt/",
+  "example": "The contract stipulates that payment must be made within 30 days.",
+  "form": "stipulates",
+  "example_ja": "契約書は30日以内の支払いを義務づけている。",
+  "level": 3,
+  "derived": [
+   "stipulation 名 規定"
+  ],
+  "dj": [
+   "〜を無効にする",
+   "〜を推測する",
+   "〜を延期する"
+  ],
+  "de": [
+   "cancel",
+   "guess",
+   "postpone"
+  ]
+ },
+ {
+  "word": "standard",
+  "pos": "名",
+  "meaning": "基準、水準",
+  "ipa": "/ˈstændərd/",
+  "example": "The school has very high standards for its students.",
+  "form": "standards",
+  "example_ja": "その学校は生徒に非常に高い水準を求めている。",
+  "level": 1,
+  "derived": [
+   "standardize 動 〜を標準化する"
+  ],
+  "dj": [
+   "例外",
+   "予算",
+   "記録"
+  ],
+  "de": [
+   "exception",
+   "budget",
+   "record"
+  ]
+ },
+ {
+  "word": "staple",
+  "pos": "形",
+  "meaning": "主要な、基本的な",
+  "ipa": "/ˈsteɪpl/",
+  "example": "Rice is a staple food in many Asian countries.",
+  "form": "staple",
+  "example_ja": "米は多くのアジア諸国の主食だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "贅沢な",
+   "季節の",
+   "珍しい"
+  ],
+  "de": [
+   "luxurious",
+   "seasonal",
+   "exotic"
+  ]
+ }
+]

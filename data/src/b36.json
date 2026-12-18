@@ -1,0 +1,2483 @@
+[
+{
+"word": "amount",
+"pos": "名",
+"meaning": "量、総額",
+"ipa": "/əˈmaʊnt/",
+"example": "A large amount of water is needed to grow these crops.",
+"form": "amount",
+"example_ja": "これらの作物を育てるには大量の水が必要だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"割合",
+"順番",
+"大きさの違い"
+],
+"de": [
+"account",
+"mount",
+"count"
+]
+},
+{
+"word": "quantity",
+"pos": "名",
+"meaning": "量、数量",
+"ipa": "/ˈkwɑːntəti/",
+"example": "The shop sells rice in large quantities at a lower price.",
+"form": "quantities",
+"example_ja": "その店は米を大量にまとめて安く売っている。",
+"level": 2,
+"derived": [
+"quantitative 形 量的な"
+],
+"dj": [
+"品質",
+"性質",
+"資格"
+],
+"de": [
+"quality",
+"quantum",
+"capacity"
+]
+},
+{
+"word": "numerous",
+"pos": "形",
+"meaning": "多数の",
+"ipa": "/ˈnuːmərəs/",
+"example": "Numerous students applied for the scholarship this year.",
+"form": "Numerous",
+"example_ja": "今年は多くの学生がその奨学金に応募した。",
+"level": 2,
+"derived": [
+"number 名 数"
+],
+"dj": [
+"数少ない",
+"様々な",
+"匿名の"
+],
+"de": [
+"numeral",
+"humorous",
+"nervous"
+]
+},
+{
+"word": "plenty",
+"pos": "名",
+"meaning": "たくさん、十分な量",
+"ipa": "/ˈplenti/",
+"example": "We still have plenty of time before the train leaves.",
+"form": "plenty",
+"example_ja": "電車が出るまでまだ十分な時間がある。",
+"level": 1,
+"derived": [
+"plentiful 形 豊富な"
+],
+"dj": [
+"不足",
+"罰",
+"計画"
+],
+"de": [
+"penalty",
+"twenty",
+"plenary"
+]
+},
+{
+"word": "abundant",
+"pos": "形",
+"meaning": "豊富な、あり余るほどの",
+"ipa": "/əˈbʌndənt/",
+"example": "The region has abundant natural resources such as coal and iron.",
+"form": "abundant",
+"example_ja": "その地域には石炭や鉄などの天然資源が豊富にある。",
+"level": 3,
+"derived": [
+"abundance 名 豊富",
+"abound 動 豊富にある"
+],
+"dj": [
+"乏しい",
+"古くからある",
+"突然の"
+],
+"de": [
+"redundant",
+"abandoned",
+"accidental"
+]
+},
+{
+"word": "scarce",
+"pos": "形",
+"meaning": "乏しい、不足している",
+"ipa": "/skers/",
+"example": "Fresh water is scarce in many parts of the world.",
+"form": "scarce",
+"example_ja": "世界の多くの地域で真水は不足している。",
+"level": 2,
+"derived": [
+"scarcely 副 ほとんど〜ない"
+],
+"dj": [
+"豊富な",
+"危険な",
+"高価な"
+],
+"de": [
+"scare",
+"sparse",
+"scarf"
+]
+},
+{
+"word": "sparse",
+"pos": "形",
+"meaning": "まばらな、希薄な",
+"ipa": "/spɑːrs/",
+"example": "The population in the northern area is sparse.",
+"form": "sparse",
+"example_ja": "北部地域は人口がまばらだ。",
+"level": 3,
+"derived": [
+"sparsely 副 まばらに"
+],
+"dj": [
+"密集した",
+"粗末な",
+"特別な"
+],
+"de": [
+"sparkle",
+"spouse",
+"sparrow"
+]
+},
+{
+"word": "massive",
+"pos": "形",
+"meaning": "巨大な、大規模な",
+"ipa": "/ˈmæsɪv/",
+"example": "The company made a massive investment in new technology.",
+"form": "massive",
+"example_ja": "その会社は新技術に巨額の投資をした。",
+"level": 2,
+"derived": [
+"mass 名 塊、大衆"
+],
+"dj": [
+"ささいな",
+"受動的な",
+"魅力的な"
+],
+"de": [
+"passive",
+"missive",
+"mastery"
+]
+},
+{
+"word": "enormous",
+"pos": "形",
+"meaning": "莫大な、巨大な",
+"ipa": "/ɪˈnɔːrməs/",
+"example": "The new stadium cost an enormous amount of money.",
+"form": "enormous",
+"example_ja": "新しい競技場には莫大な費用がかかった。",
+"level": 2,
+"derived": [
+"enormously 副 非常に"
+],
+"dj": [
+"正常な",
+"わずかな",
+"有名な"
+],
+"de": [
+"enormity",
+"ordinary",
+"famous"
+]
+},
+{
+"word": "immense",
+"pos": "形",
+"meaning": "広大な、計り知れない",
+"ipa": "/ɪˈmens/",
+"example": "The film was a success and brought immense profits to the studio.",
+"form": "immense",
+"example_ja": "その映画は成功し、スタジオに莫大な利益をもたらした。",
+"level": 3,
+"derived": [
+"immensely 副 非常に"
+],
+"dj": [
+"急な",
+"堅固な",
+"親密な"
+],
+"de": [
+"intense",
+"immune",
+"dense"
+]
+},
+{
+"word": "tiny",
+"pos": "形",
+"meaning": "とても小さい",
+"ipa": "/ˈtaɪni/",
+"example": "Tiny insects were crawling on the leaf.",
+"form": "Tiny",
+"example_ja": "小さな虫が葉の上を這っていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"とても古い",
+"とても重い",
+"とても速い"
+],
+"de": [
+"tidy",
+"tiring",
+"thin"
+]
+},
+{
+"word": "minimal",
+"pos": "形",
+"meaning": "最小限の、ごくわずかな",
+"ipa": "/ˈmɪnɪməl/",
+"example": "The storm caused only minimal damage to the village.",
+"form": "minimal",
+"example_ja": "嵐が村に与えた被害はごくわずかだった。",
+"level": 3,
+"derived": [
+"minimum 名 最小限",
+"minimize 動 最小化する"
+],
+"dj": [
+"甚大な",
+"最初の",
+"基本的な"
+],
+"de": [
+"minimum",
+"criminal",
+"maximal"
+]
+},
+{
+"word": "maximum",
+"pos": "名",
+"meaning": "最大(限)、最高",
+"ipa": "/ˈmæksɪməm/",
+"example": "The elevator can carry a maximum of ten people.",
+"form": "maximum",
+"example_ja": "そのエレベーターは最大10人まで乗れる。",
+"level": 2,
+"derived": [
+"maximize 動 最大化する"
+],
+"dj": [
+"最小",
+"平均",
+"全体"
+],
+"de": [
+"minimum",
+"maxim",
+"medium"
+]
+},
+{
+"word": "minimum",
+"pos": "名",
+"meaning": "最小(限)、最低",
+"ipa": "/ˈmɪnɪməm/",
+"example": "You need a minimum of five years of experience for this job.",
+"form": "minimum",
+"example_ja": "この仕事には最低5年の経験が必要だ。",
+"level": 2,
+"derived": [
+"minimal 形 最小限の"
+],
+"dj": [
+"最大",
+"合計",
+"割合"
+],
+"de": [
+"maximum",
+"minimal",
+"minute"
+]
+},
+{
+"word": "average",
+"pos": "名",
+"meaning": "平均、標準",
+"ipa": "/ˈævərɪdʒ/",
+"example": "The average temperature in July is about thirty degrees.",
+"form": "average",
+"example_ja": "7月の平均気温は約30度だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"最高",
+"合計",
+"範囲"
+],
+"de": [
+"advantage",
+"beverage",
+"coverage"
+]
+},
+{
+"word": "ratio",
+"pos": "名",
+"meaning": "比、比率",
+"ipa": "/ˈreɪʃiou/",
+"example": "The ratio of boys to girls in our class is about two to three.",
+"form": "ratio",
+"example_ja": "うちのクラスの男女比はおよそ2対3だ。",
+"level": 3,
+"derived": [
+"rational 形 合理的な"
+],
+"dj": [
+"理由",
+"配給",
+"地域"
+],
+"de": [
+"ration",
+"radio",
+"patio"
+]
+},
+{
+"word": "percentage",
+"pos": "名",
+"meaning": "百分率、割合",
+"ipa": "/pərˈsentɪdʒ/",
+"example": "A high percentage of students use smartphones for study.",
+"form": "percentage",
+"example_ja": "高い割合の生徒が勉強にスマートフォンを使っている。",
+"level": 2,
+"derived": [
+"percent 名 パーセント"
+],
+"dj": [
+"通路",
+"合計",
+"特許"
+],
+"de": [
+"percent",
+"passage",
+"parentage"
+]
+},
+{
+"word": "fraction",
+"pos": "名",
+"meaning": "わずかな部分、分数",
+"ipa": "/ˈfrækʃn/",
+"example": "Only a fraction of the visitors bought something at the museum.",
+"form": "fraction",
+"example_ja": "博物館で何か買った来館者はごく一部だった。",
+"level": 3,
+"derived": [
+"fractional 形 わずかな"
+],
+"dj": [
+"摩擦",
+"行動",
+"全体"
+],
+"de": [
+"friction",
+"faction",
+"traction"
+]
+},
+{
+"word": "portion",
+"pos": "名",
+"meaning": "部分、1人前",
+"ipa": "/ˈpɔːrʃn/",
+"example": "A large portion of his income goes to rent.",
+"form": "portion",
+"example_ja": "彼の収入の大部分は家賃に消える。",
+"level": 2,
+"derived": [
+"proportion 名 割合"
+],
+"dj": [
+"港",
+"位置",
+"姿勢"
+],
+"de": [
+"potion",
+"position",
+"option"
+]
+},
+{
+"word": "double",
+"pos": "動",
+"meaning": "2倍になる、〜を2倍にする",
+"ipa": "/ˈdʌbl/",
+"example": "The price of the ticket has doubled in the last ten years.",
+"form": "doubled",
+"example_ja": "そのチケットの値段はこの10年で2倍になった。",
+"level": 1,
+"derived": [
+"doubtful 形 疑わしい"
+],
+"dj": [
+"半分になる",
+"隠す",
+"疑う"
+],
+"de": [
+"trouble",
+"bubble",
+"doubt"
+]
+},
+{
+"word": "triple",
+"pos": "動",
+"meaning": "3倍になる、〜を3倍にする",
+"ipa": "/ˈtrɪpl/",
+"example": "The number of tourists tripled after the new airport opened.",
+"form": "tripled",
+"example_ja": "新空港の開港後、観光客の数は3倍になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"3分の1になる",
+"3回試す",
+"3つに分ける"
+],
+"de": [
+"tribe",
+"tripod",
+"trifle"
+]
+},
+{
+"word": "multiply",
+"pos": "動",
+"meaning": "増える、〜を掛ける",
+"ipa": "/ˈmʌltɪplaɪ/",
+"example": "Bacteria multiply quickly in warm and wet places.",
+"form": "multiply",
+"example_ja": "細菌は暖かく湿った場所で急速に増殖する。",
+"level": 2,
+"derived": [
+"multiple 形 多数の",
+"multiplication 名 掛け算"
+],
+"dj": [
+"割る",
+"単純化する",
+"〜を満たす"
+],
+"de": [
+"supply",
+"multiple",
+"simplify"
+]
+},
+{
+"word": "increase",
+"pos": "動",
+"meaning": "増える、〜を増やす",
+"ipa": "/ɪnˈkriːs/",
+"example": "The number of foreign visitors has increased every year.",
+"form": "increased",
+"example_ja": "外国人訪問者の数は年々増えている。",
+"level": 1,
+"derived": [
+"increasingly 副 ますます"
+],
+"dj": [
+"〜を減らす",
+"〜を決める",
+"〜を禁じる"
+],
+"de": [
+"decrease",
+"increment",
+"release"
+]
+},
+{
+"word": "decrease",
+"pos": "動",
+"meaning": "減る、〜を減らす",
+"ipa": "/dɪˈkriːs/",
+"example": "The number of children in the town is decreasing.",
+"form": "decreasing",
+"example_ja": "その町の子どもの数は減っている。",
+"level": 1,
+"derived": [
+"decreasingly 副 次第に減って"
+],
+"dj": [
+"増える",
+"育てる",
+"創造する"
+],
+"de": [
+"increase",
+"decree",
+"release"
+]
+},
+{
+"word": "expand",
+"pos": "動",
+"meaning": "拡大する、〜を広げる",
+"ipa": "/ɪkˈspænd/",
+"example": "The company plans to expand its business overseas.",
+"form": "expand",
+"example_ja": "その会社は海外へ事業を拡大する計画だ。",
+"level": 2,
+"derived": [
+"expansion 名 拡大"
+],
+"dj": [
+"〜を縮小する",
+"〜を説明する",
+"〜を輸出する"
+],
+"de": [
+"expend",
+"expense",
+"extend"
+]
+},
+{
+"word": "shrink",
+"pos": "動",
+"meaning": "縮む、減少する",
+"ipa": "/ʃrɪŋk/",
+"example": "My sweater shrank when I washed it in hot water.",
+"form": "shrank",
+"example_ja": "セーターをお湯で洗ったら縮んでしまった。",
+"level": 2,
+"derived": [],
+"dj": [
+"伸びる",
+"沈む",
+"揺れる"
+],
+"de": [
+"shrug",
+"shrine",
+"drink"
+]
+},
+{
+"word": "soar",
+"pos": "動",
+"meaning": "急上昇する、高く舞い上がる",
+"ipa": "/sɔːr/",
+"example": "Housing prices soared in the city center last year.",
+"form": "soared",
+"example_ja": "昨年、市の中心部で住宅価格が急騰した。",
+"level": 3,
+"derived": [],
+"dj": [
+"急落する",
+"ゆっくり進む",
+"傷つく"
+],
+"de": [
+"sore",
+"sour",
+"roar"
+]
+},
+{
+"word": "plunge",
+"pos": "動",
+"meaning": "急落する、飛び込む",
+"ipa": "/plʌndʒ/",
+"example": "Stock prices plunged after the bank announced its losses.",
+"form": "plunged",
+"example_ja": "銀行が損失を発表すると株価は急落した。",
+"level": 3,
+"derived": [],
+"dj": [
+"急騰する",
+"〜を計画する",
+"〜を引き抜く"
+],
+"de": [
+"plunder",
+"plug",
+"plank"
+]
+},
+{
+"word": "surge",
+"pos": "名",
+"meaning": "急増、殺到",
+"ipa": "/sɜːrdʒ/",
+"example": "There was a sudden surge in demand for masks.",
+"form": "surge",
+"example_ja": "マスクの需要が突然急増した。",
+"level": 3,
+"derived": [],
+"dj": [
+"急減",
+"外科手術",
+"隙間"
+],
+"de": [
+"surgery",
+"purge",
+"urge"
+]
+},
+{
+"word": "decline",
+"pos": "動",
+"meaning": "減少する、〜を断る",
+"ipa": "/dɪˈklaɪn/",
+"example": "The birth rate in Japan has been declining for decades.",
+"form": "declining",
+"example_ja": "日本の出生率は数十年間低下し続けている。",
+"level": 2,
+"derived": [],
+"dj": [
+"上昇する",
+"〜を宣言する",
+"〜を傾ける"
+],
+"de": [
+"incline",
+"deceive",
+"define"
+]
+},
+{
+"word": "fluctuate",
+"pos": "動",
+"meaning": "変動する、上下する",
+"ipa": "/ˈflʌktʃueɪt/",
+"example": "Oil prices fluctuate depending on the world situation.",
+"form": "fluctuate",
+"example_ja": "石油価格は世界情勢によって変動する。",
+"level": 3,
+"derived": [
+"fluctuation 名 変動"
+],
+"dj": [
+"安定する",
+"流れる",
+"〜を反映する"
+],
+"de": [
+"fluent",
+"actuate",
+"fertilize"
+]
+},
+{
+"word": "escalate",
+"pos": "動",
+"meaning": "段階的に拡大する、悪化する",
+"ipa": "/ˈeskəleɪt/",
+"example": "The small argument escalated into a serious fight.",
+"form": "escalated",
+"example_ja": "ささいな口論が激しいけんかに発展した。",
+"level": 3,
+"derived": [
+"escalator 名 エスカレーター"
+],
+"dj": [
+"おさまる",
+"〜を逃れる",
+"〜を評価する"
+],
+"de": [
+"evaluate",
+"escape",
+"calculate"
+]
+},
+{
+"word": "boost",
+"pos": "動",
+"meaning": "〜を押し上げる、高める",
+"ipa": "/buːst/",
+"example": "The new policy is expected to boost the local economy.",
+"form": "boost",
+"example_ja": "新政策は地域経済を押し上げると期待されている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を弱める",
+"〜を自慢する",
+"〜を禁止する"
+],
+"de": [
+"boast",
+"roast",
+"boot"
+]
+},
+{
+"word": "amplify",
+"pos": "動",
+"meaning": "〜を増幅する、拡大する",
+"ipa": "/ˈæmplɪfaɪ/",
+"example": "The speaker amplifies the sound of the guitar.",
+"form": "amplifies",
+"example_ja": "スピーカーはギターの音を増幅する。",
+"level": 3,
+"derived": [
+"amplifier 名 増幅器"
+],
+"dj": [
+"〜を弱める",
+"〜を単純にする",
+"〜を例示する"
+],
+"de": [
+"simplify",
+"ample",
+"apply"
+]
+},
+{
+"word": "intensify",
+"pos": "動",
+"meaning": "強まる、〜を強める",
+"ipa": "/ɪnˈtensɪfaɪ/",
+"example": "The competition between the two companies has intensified.",
+"form": "intensified",
+"example_ja": "2社の競争は激しさを増した。",
+"level": 3,
+"derived": [
+"intense 形 激しい"
+],
+"dj": [
+"和らぐ",
+"〜を目指す",
+"〜を誤解する"
+],
+"de": [
+"identify",
+"intend",
+"intensive"
+]
+},
+{
+"word": "magnify",
+"pos": "動",
+"meaning": "〜を拡大する、誇張する",
+"ipa": "/ˈmægnɪfaɪ/",
+"example": "A microscope can magnify small objects hundreds of times.",
+"form": "magnify",
+"example_ja": "顕微鏡は小さな物を何百倍にも拡大できる。",
+"level": 3,
+"derived": [
+"magnitude 名 大きさ"
+],
+"dj": [
+"〜を縮小する",
+"〜を磁化する",
+"〜を修正する"
+],
+"de": [
+"modify",
+"magnet",
+"signify"
+]
+},
+{
+"word": "halve",
+"pos": "動",
+"meaning": "〜を半減させる、2等分する",
+"ipa": "/hæv/",
+"example": "The factory halved its energy use within three years.",
+"form": "halved",
+"example_ja": "その工場は3年以内にエネルギー使用量を半減させた。",
+"level": 3,
+"derived": [
+"half 名 半分"
+],
+"dj": [
+"〜を2倍にする",
+"〜を持つ",
+"〜を癒す"
+],
+"de": [
+"have",
+"heal",
+"halt"
+]
+},
+{
+"word": "dwindle",
+"pos": "動",
+"meaning": "次第に減る、縮小する",
+"ipa": "/ˈdwɪndl/",
+"example": "Our savings slowly dwindled during the long recession.",
+"form": "dwindled",
+"example_ja": "長引く不況の間に私たちの貯金は徐々に減った。",
+"level": 3,
+"derived": [],
+"dj": [
+"急増する",
+"ぶらぶら歩く",
+"〜に住む"
+],
+"de": [
+"kindle",
+"swindle",
+"dwell"
+]
+},
+{
+"word": "lessen",
+"pos": "動",
+"meaning": "〜を減らす、軽くする",
+"ipa": "/ˈlesn/",
+"example": "Regular exercise can lessen the risk of heart disease.",
+"form": "lessen",
+"example_ja": "定期的な運動は心臓病のリスクを減らすことができる。",
+"level": 3,
+"derived": [
+"less 形 より少ない"
+],
+"dj": [
+"〜を教える",
+"〜を増す",
+"〜を聞く"
+],
+"de": [
+"lesson",
+"listen",
+"loosen"
+]
+},
+{
+"word": "abound",
+"pos": "動",
+"meaning": "たくさんある、富む",
+"ipa": "/əˈbaʊnd/",
+"example": "Fish abound in the rivers of this region.",
+"form": "abound",
+"example_ja": "この地域の川には魚がたくさんいる。",
+"level": 3,
+"derived": [
+"abundant 形 豊富な"
+],
+"dj": [
+"〜に戻る",
+"跳ね返る",
+"〜を囲む"
+],
+"de": [
+"abandon",
+"rebound",
+"surround"
+]
+},
+{
+"word": "exaggerate",
+"pos": "動",
+"meaning": "〜を誇張する、大げさに言う",
+"ipa": "/ɪɡˈzædʒəreɪt/",
+"example": "Don't exaggerate the problem; it is not so serious.",
+"form": "exaggerate",
+"example_ja": "問題を大げさに言わないで。そこまで深刻ではない。",
+"level": 3,
+"derived": [
+"exaggeration 名 誇張"
+],
+"dj": [
+"〜を軽視する",
+"〜を実行する",
+"〜を励ます"
+],
+"de": [
+"exacerbate",
+"generate",
+"aggravate"
+]
+},
+{
+"word": "excess",
+"pos": "名",
+"meaning": "超過、過剰",
+"ipa": "/ɪkˈses/",
+"example": "Cut off the excess fat before you cook the meat.",
+"form": "excess",
+"example_ja": "肉を調理する前に余分な脂を切り落としなさい。",
+"level": 3,
+"derived": [
+"exceed 動 超える"
+],
+"dj": [
+"成功",
+"入手",
+"不足"
+],
+"de": [
+"access",
+"process",
+"excuse"
+]
+},
+{
+"word": "excessive",
+"pos": "形",
+"meaning": "過度の、極端な",
+"ipa": "/ɪkˈsesɪv/",
+"example": "Excessive use of smartphones can harm your eyes.",
+"form": "Excessive",
+"example_ja": "スマートフォンの使い過ぎは目に害を与えうる。",
+"level": 3,
+"derived": [
+"excess 名 過剰"
+],
+"dj": [
+"適度な",
+"排他的な",
+"攻撃的な"
+],
+"de": [
+"exclusive",
+"expensive",
+"successive"
+]
+},
+{
+"word": "extensive",
+"pos": "形",
+"meaning": "広範囲の、大規模な",
+"ipa": "/ɪkˈstensɪv/",
+"example": "The professor has done extensive research on climate change.",
+"form": "extensive",
+"example_ja": "その教授は気候変動について広範な研究を行ってきた。",
+"level": 3,
+"derived": [
+"extend 動 広げる",
+"extent 名 範囲"
+],
+"dj": [
+"高価な",
+"外面的な",
+"徹底的に短い"
+],
+"de": [
+"intensive",
+"expensive",
+"extreme"
+]
+},
+{
+"word": "considerable",
+"pos": "形",
+"meaning": "かなりの、相当な",
+"ipa": "/kənˈsɪdərəbl/",
+"example": "It took a considerable amount of time to finish the report.",
+"form": "considerable",
+"example_ja": "報告書を仕上げるのにかなりの時間がかかった。",
+"level": 2,
+"derived": [
+"considerably 副 かなり"
+],
+"dj": [
+"思いやりのある",
+"取るに足らない",
+"考慮されない"
+],
+"de": [
+"considerate",
+"comfortable",
+"reasonable"
+]
+},
+{
+"word": "significant",
+"pos": "形",
+"meaning": "重要な、かなりの",
+"ipa": "/sɪɡˈnɪfɪkənt/",
+"example": "There was a significant difference between the two groups.",
+"form": "significant",
+"example_ja": "2つのグループの間には大きな差があった。",
+"level": 2,
+"derived": [
+"significance 名 重要性"
+],
+"dj": [
+"わずかな",
+"無関係な",
+"標準的な"
+],
+"de": [
+"significance",
+"magnificent",
+"insignificant"
+]
+},
+{
+"word": "tremendous",
+"pos": "形",
+"meaning": "途方もない、すごい",
+"ipa": "/trɪˈmendəs/",
+"example": "The team made a tremendous effort to win the final.",
+"form": "tremendous",
+"example_ja": "チームは決勝に勝つために途方もない努力をした。",
+"level": 3,
+"derived": [
+"tremendously 副 非常に"
+],
+"dj": [
+"ささやかな",
+"恐ろしく震える",
+"一時的な"
+],
+"de": [
+"tremble",
+"horrendous",
+"enormous"
+]
+},
+{
+"word": "vast",
+"pos": "形",
+"meaning": "広大な、膨大な",
+"ipa": "/væst/",
+"example": "A vast desert stretches across the northern part of the country.",
+"form": "vast",
+"example_ja": "国の北部には広大な砂漠が広がっている。",
+"level": 2,
+"derived": [
+"vastly 副 大いに"
+],
+"dj": [
+"狭い",
+"空っぽの",
+"速い"
+],
+"de": [
+"fast",
+"waste",
+"vest"
+]
+},
+{
+"word": "limited",
+"pos": "形",
+"meaning": "限られた、わずかな",
+"ipa": "/ˈlɪmɪtɪd/",
+"example": "We have only a limited number of seats left.",
+"form": "limited",
+"example_ja": "残っている席は限られた数しかない。",
+"level": 1,
+"derived": [
+"limit 名 限度"
+],
+"dj": [
+"無制限の",
+"有名な",
+"荷を積んだ"
+],
+"de": [
+"limitless",
+"unlimited",
+"limping"
+]
+},
+{
+"word": "minor",
+"pos": "形",
+"meaning": "小さい方の、重要でない",
+"ipa": "/ˈmaɪnər/",
+"example": "The driver suffered only minor injuries in the accident.",
+"form": "minor",
+"example_ja": "運転手は事故で軽傷を負っただけだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"致命的な",
+"鉱山の",
+"主要な"
+],
+"de": [
+"major",
+"mirror",
+"miner"
+]
+},
+{
+"word": "major",
+"pos": "形",
+"meaning": "主要な、大きい方の",
+"ipa": "/ˈmeɪdʒər/",
+"example": "Traffic is a major problem in big cities.",
+"form": "major",
+"example_ja": "交通は大都市の大きな問題だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"ささいな",
+"週刊の",
+"魔法の"
+],
+"de": [
+"minor",
+"mayor",
+"manner"
+]
+},
+{
+"word": "moderate",
+"pos": "形",
+"meaning": "適度な、穏やかな",
+"ipa": "/ˈmɑːdərət/",
+"example": "Doctors recommend moderate exercise every day.",
+"form": "moderate",
+"example_ja": "医師は毎日適度な運動を勧めている。",
+"level": 2,
+"derived": [
+"moderately 副 適度に"
+],
+"dj": [
+"過激な",
+"現代的な",
+"謙虚な"
+],
+"de": [
+"modest",
+"modern",
+"generate"
+]
+},
+{
+"word": "mild",
+"pos": "形",
+"meaning": "穏やかな、軽い",
+"ipa": "/maɪld/",
+"example": "The winter in this area is mild and rarely snowy.",
+"form": "mild",
+"example_ja": "この地域の冬は穏やかで雪はめったに降らない。",
+"level": 1,
+"derived": [],
+"dj": [
+"厳しい",
+"野生の",
+"湿った"
+],
+"de": [
+"mile",
+"mind",
+"wild"
+]
+},
+{
+"word": "extreme",
+"pos": "形",
+"meaning": "極端な、極度の",
+"ipa": "/ɪkˈstriːm/",
+"example": "Extreme heat caused many problems for farmers this summer.",
+"form": "Extreme",
+"example_ja": "今夏の猛暑は農家に多くの問題を引き起こした。",
+"level": 2,
+"derived": [
+"extremely 副 極めて"
+],
+"dj": [
+"適度な",
+"外部の",
+"特別に高価な"
+],
+"de": [
+"extra",
+"exterior",
+"supreme"
+]
+},
+{
+"word": "slightly",
+"pos": "副",
+"meaning": "わずかに、少し",
+"ipa": "/ˈslaɪtli/",
+"example": "The test was slightly more difficult than I had expected.",
+"form": "slightly",
+"example_ja": "テストは思っていたよりわずかに難しかった。",
+"level": 2,
+"derived": [
+"slight 形 わずかな"
+],
+"dj": [
+"大いに",
+"滑らかに",
+"ゆっくりと"
+],
+"de": [
+"lightly",
+"sightly",
+"slowly"
+]
+},
+{
+"word": "somewhat",
+"pos": "副",
+"meaning": "いくぶん、多少",
+"ipa": "/ˈsʌmwʌt/",
+"example": "I felt somewhat nervous before the speech.",
+"form": "somewhat",
+"example_ja": "スピーチの前は少し緊張した。",
+"level": 2,
+"derived": [],
+"dj": [
+"全く",
+"どこかで",
+"いつか"
+],
+"de": [
+"somehow",
+"somewhere",
+"sometimes"
+]
+},
+{
+"word": "considerably",
+"pos": "副",
+"meaning": "かなり、大いに",
+"ipa": "/kənˈsɪdərəbli/",
+"example": "Prices have risen considerably over the past few years.",
+"form": "considerably",
+"example_ja": "ここ数年で物価はかなり上昇した。",
+"level": 3,
+"derived": [
+"considerable 形 かなりの"
+],
+"dj": [
+"わずかに",
+"思いやりをもって",
+"慎重に"
+],
+"de": [
+"considerately",
+"reasonably",
+"comfortably"
+]
+},
+{
+"word": "substantially",
+"pos": "副",
+"meaning": "大幅に、実質的に",
+"ipa": "/səbˈstænʃəli/",
+"example": "The new rules reduced waste substantially.",
+"form": "substantially",
+"example_ja": "新しいルールによってごみが大幅に減った。",
+"level": 3,
+"derived": [
+"substantial 形 相当な"
+],
+"dj": [
+"わずかに",
+"形式的に",
+"偶然に"
+],
+"de": [
+"substantial",
+"financially",
+"essentially"
+]
+},
+{
+"word": "significantly",
+"pos": "副",
+"meaning": "著しく、大幅に",
+"ipa": "/sɪɡˈnɪfɪkəntli/",
+"example": "Sales rose significantly after the advertising campaign.",
+"form": "significantly",
+"example_ja": "広告キャンペーンの後、売り上げが著しく伸びた。",
+"level": 3,
+"derived": [
+"significant 形 重要な"
+],
+"dj": [
+"ほとんど変わらず",
+"象徴的に",
+"運よく"
+],
+"de": [
+"magnificently",
+"frequently",
+"fluently"
+]
+},
+{
+"word": "vastly",
+"pos": "副",
+"meaning": "大いに、非常に",
+"ipa": "/ˈvæstli/",
+"example": "The two cities are vastly different in size and culture.",
+"form": "vastly",
+"example_ja": "その2つの都市は規模も文化も大きく異なる。",
+"level": 3,
+"derived": [
+"vast 形 広大な"
+],
+"dj": [
+"わずかに",
+"素早く",
+"静かに"
+],
+"de": [
+"vaguely",
+"vainly",
+"vividly"
+]
+},
+{
+"word": "greatly",
+"pos": "副",
+"meaning": "大いに、非常に",
+"ipa": "/ˈɡreɪtli/",
+"example": "Her advice greatly helped me to prepare for the exam.",
+"form": "greatly",
+"example_ja": "彼女の助言は試験準備に大いに役立った。",
+"level": 1,
+"derived": [],
+"dj": [
+"ほとんど〜ない",
+"美しく",
+"かろうじて"
+],
+"de": [
+"gladly",
+"greedily",
+"grateful"
+]
+},
+{
+"word": "highly",
+"pos": "副",
+"meaning": "非常に、高く",
+"ipa": "/ˈhaɪli/",
+"example": "This book is highly recommended by many teachers.",
+"form": "highly",
+"example_ja": "この本は多くの先生に強く薦められている。",
+"level": 1,
+"derived": [],
+"dj": [
+"わずかに",
+"高い所で",
+"素早く"
+],
+"de": [
+"hardly",
+"heavily",
+"hugely"
+]
+},
+{
+"word": "fully",
+"pos": "副",
+"meaning": "十分に、完全に",
+"ipa": "/ˈfʊli/",
+"example": "I fully understand why you are angry.",
+"form": "fully",
+"example_ja": "あなたが怒る理由は十分に理解している。",
+"level": 1,
+"derived": [
+"full 形 いっぱいの"
+],
+"dj": [
+"部分的に",
+"美しく",
+"偶然に"
+],
+"de": [
+"fuel",
+"fairly",
+"fussy"
+]
+},
+{
+"word": "partly",
+"pos": "副",
+"meaning": "部分的に、一部は",
+"ipa": "/ˈpɑːrtli/",
+"example": "The accident was partly caused by the heavy rain.",
+"form": "partly",
+"example_ja": "その事故は一つには大雨が原因だった。",
+"level": 2,
+"derived": [
+"partial 形 部分的な"
+],
+"dj": [
+"完全に",
+"特に",
+"個人的に"
+],
+"de": [
+"party",
+"partially",
+"poorly"
+]
+},
+{
+"word": "largely",
+"pos": "副",
+"meaning": "主に、大部分は",
+"ipa": "/ˈlɑːrdʒli/",
+"example": "His success was largely due to hard work.",
+"form": "largely",
+"example_ja": "彼の成功は主に努力のおかげだった。",
+"level": 2,
+"derived": [
+"large 形 大きい"
+],
+"dj": [
+"わずかに",
+"大声で",
+"偶然に"
+],
+"de": [
+"lazily",
+"mainly",
+"lately"
+]
+},
+{
+"word": "mostly",
+"pos": "副",
+"meaning": "たいてい、主に",
+"ipa": "/ˈmoʊstli/",
+"example": "The audience was mostly made up of young people.",
+"form": "mostly",
+"example_ja": "観客は主に若者で占められていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"めったに〜ない",
+"最も速く",
+"ほぼ全く〜ない"
+],
+"de": [
+"mainly",
+"modestly",
+"mortally"
+]
+},
+{
+"word": "roughly",
+"pos": "副",
+"meaning": "おおよそ、乱暴に",
+"ipa": "/ˈrʌfli/",
+"example": "The trip takes roughly three hours by train.",
+"form": "roughly",
+"example_ja": "電車でその旅はおよそ3時間かかる。",
+"level": 2,
+"derived": [
+"rough 形 粗い"
+],
+"dj": [
+"正確に",
+"まっすぐに",
+"ちょうど"
+],
+"de": [
+"rightly",
+"thoroughly",
+"rapidly"
+]
+},
+{
+"word": "approximately",
+"pos": "副",
+"meaning": "およそ、ほぼ",
+"ipa": "/əˈprɑːksɪmətli/",
+"example": "Approximately two hundred people attended the meeting.",
+"form": "Approximately",
+"example_ja": "約200人がその会合に出席した。",
+"level": 3,
+"derived": [
+"approximate 形 おおよその"
+],
+"dj": [
+"正確に",
+"直ちに",
+"しばしば"
+],
+"de": [
+"appropriately",
+"apparently",
+"immediately"
+]
+},
+{
+"word": "precisely",
+"pos": "副",
+"meaning": "正確に、まさに",
+"ipa": "/prɪˈsaɪsli/",
+"example": "The train arrived precisely at noon.",
+"form": "precisely",
+"example_ja": "電車はちょうど正午に到着した。",
+"level": 2,
+"derived": [
+"precise 形 正確な"
+],
+"dj": [
+"おおよそ",
+"慎重に",
+"ほとんど"
+],
+"de": [
+"previously",
+"precious",
+"presently"
+]
+},
+{
+"word": "almost",
+"pos": "副",
+"meaning": "ほとんど、もう少しで",
+"ipa": "/ˈɔːlmoʊst/",
+"example": "I almost missed the last bus last night.",
+"form": "almost",
+"example_ja": "昨夜はもう少しで最終バスに乗り遅れるところだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"すでに",
+"一緒に",
+"いつも"
+],
+"de": [
+"already",
+"also",
+"albeit"
+]
+},
+{
+"word": "virtually",
+"pos": "副",
+"meaning": "事実上、ほとんど",
+"ipa": "/ˈvɜːrtʃuəli/",
+"example": "The old castle is virtually unknown to tourists.",
+"form": "virtually",
+"example_ja": "その古城は観光客にはほぼ知られていない。",
+"level": 3,
+"derived": [
+"virtual 形 事実上の"
+],
+"dj": [
+"仮想空間で",
+"徳高く",
+"実際に目立って"
+],
+"de": [
+"virtuously",
+"visually",
+"actually"
+]
+},
+{
+"word": "utterly",
+"pos": "副",
+"meaning": "全く、完全に",
+"ipa": "/ˈʌtərli/",
+"example": "The plan was utterly impossible from the beginning.",
+"form": "utterly",
+"example_ja": "その計画は最初から全く不可能だった。",
+"level": 3,
+"derived": [
+"utter 形 全くの"
+],
+"dj": [
+"部分的に",
+"時々",
+"わずかに"
+],
+"de": [
+"bitterly",
+"otherwise",
+"utmost"
+]
+},
+{
+"word": "absolutely",
+"pos": "副",
+"meaning": "全く、絶対に",
+"ipa": "/ˈæbsəluːtli/",
+"example": "You are absolutely right about the schedule.",
+"form": "absolutely",
+"example_ja": "予定についてはまさにあなたの言う通りだ。",
+"level": 2,
+"derived": [
+"absolute 形 絶対的な"
+],
+"dj": [
+"おそらく",
+"わずかに",
+"相対的に"
+],
+"de": [
+"absently",
+"resolutely",
+"absurdly"
+]
+},
+{
+"word": "thoroughly",
+"pos": "副",
+"meaning": "徹底的に、完全に",
+"ipa": "/ˈθɜːroʊli/",
+"example": "Please wash your hands thoroughly before the meal.",
+"form": "thoroughly",
+"example_ja": "食事の前に手を徹底的に洗ってください。",
+"level": 2,
+"derived": [
+"thorough 形 徹底的な"
+],
+"dj": [
+"軽く",
+"慎重でなく",
+"急いで"
+],
+"de": [
+"throughout",
+"roughly",
+"thoughtfully"
+]
+},
+{
+"word": "deeply",
+"pos": "副",
+"meaning": "深く、非常に",
+"ipa": "/ˈdiːpli/",
+"example": "The story deeply moved everyone in the room.",
+"form": "deeply",
+"example_ja": "その話は部屋にいた全員を深く感動させた。",
+"level": 1,
+"derived": [
+"deep 形 深い"
+],
+"dj": [
+"表面的に",
+"静かに",
+"わずかに"
+],
+"de": [
+"dearly",
+"steeply",
+"densely"
+]
+},
+{
+"word": "sharply",
+"pos": "副",
+"meaning": "急激に、鋭く",
+"ipa": "/ˈʃɑːrpli/",
+"example": "The number of visitors dropped sharply in winter.",
+"form": "sharply",
+"example_ja": "冬には来訪者数が急激に減った。",
+"level": 2,
+"derived": [
+"sharp 形 鋭い"
+],
+"dj": [
+"緩やかに",
+"わずかに",
+"丁寧に"
+],
+"de": [
+"shortly",
+"slightly",
+"shyly"
+]
+},
+{
+"word": "steadily",
+"pos": "副",
+"meaning": "着実に、絶えず",
+"ipa": "/ˈstedɪli/",
+"example": "The company has grown steadily over the past decade.",
+"form": "steadily",
+"example_ja": "その会社は過去10年間着実に成長してきた。",
+"level": 2,
+"derived": [
+"steady 形 着実な"
+],
+"dj": [
+"急激に",
+"偶然に",
+"しぶしぶ"
+],
+"de": [
+"readily",
+"heavily",
+"stealthily"
+]
+},
+{
+"word": "dramatically",
+"pos": "副",
+"meaning": "劇的に、著しく",
+"ipa": "/drəˈmætɪkli/",
+"example": "The city has changed dramatically in the last twenty years.",
+"form": "dramatically",
+"example_ja": "その都市はここ20年で劇的に変化した。",
+"level": 2,
+"derived": [
+"dramatic 形 劇的な"
+],
+"dj": [
+"わずかに",
+"演劇として",
+"ゆっくり"
+],
+"de": [
+"automatically",
+"dynamically",
+"drastically"
+]
+},
+{
+"word": "drastically",
+"pos": "副",
+"meaning": "思い切って、大幅に",
+"ipa": "/ˈdræstɪkli/",
+"example": "The government drastically reduced the budget for roads.",
+"form": "drastically",
+"example_ja": "政府は道路予算を大幅に削減した。",
+"level": 3,
+"derived": [
+"drastic 形 抜本的な"
+],
+"dj": [
+"少しだけ",
+"徐々に",
+"喜んで"
+],
+"de": [
+"dramatically",
+"plastically",
+"elastically"
+]
+},
+{
+"word": "comparable",
+"pos": "形",
+"meaning": "匹敵する、比較できる",
+"ipa": "/ˈkɑːmpərəbl/",
+"example": "The quality of this bag is comparable to that of expensive ones.",
+"form": "comparable",
+"example_ja": "このかばんの品質は高価なものに匹敵する。",
+"level": 3,
+"derived": [
+"compare 動 比べる",
+"comparison 名 比較"
+],
+"dj": [
+"全く違う",
+"快適な",
+"修理できる"
+],
+"de": [
+"comfortable",
+"capable",
+"considerable"
+]
+},
+{
+"word": "superior",
+"pos": "形",
+"meaning": "優れた、上位の",
+"ipa": "/suːˈpɪriər/",
+"example": "This model is superior to the older one in many ways.",
+"form": "superior",
+"example_ja": "このモデルは多くの点で旧型より優れている。",
+"level": 2,
+"derived": [
+"superiority 名 優位"
+],
+"dj": [
+"劣った",
+"同等の",
+"表面的な"
+],
+"de": [
+"interior",
+"inferior",
+"superficial"
+]
+},
+{
+"word": "inferior",
+"pos": "形",
+"meaning": "劣った、下位の",
+"ipa": "/ɪnˈfɪriər/",
+"example": "Cheap products are often inferior in quality.",
+"form": "inferior",
+"example_ja": "安い製品はしばしば品質が劣る。",
+"level": 3,
+"derived": [
+"inferiority 名 劣等"
+],
+"dj": [
+"優れた",
+"内部の",
+"無限の"
+],
+"de": [
+"interior",
+"superior",
+"inferno"
+]
+},
+{
+"word": "identical",
+"pos": "形",
+"meaning": "全く同じの、同一の",
+"ipa": "/aɪˈdentɪkl/",
+"example": "The twins are almost identical in appearance.",
+"form": "identical",
+"example_ja": "その双子は見た目がほとんど同じだ。",
+"level": 2,
+"derived": [
+"identity 名 同一性",
+"identify 動 特定する"
+],
+"dj": [
+"全く異なる",
+"理想的な",
+"似ていない"
+],
+"de": [
+"ideal",
+"identity",
+"idiotic"
+]
+},
+{
+"word": "equivalent",
+"pos": "形",
+"meaning": "同等の、相当する",
+"ipa": "/ɪˈkwɪvələnt/",
+"example": "One dollar is equivalent to about one hundred and fifty yen.",
+"form": "equivalent",
+"example_ja": "1ドルはおよそ150円に相当する。",
+"level": 3,
+"derived": [
+"equal 形 等しい"
+],
+"dj": [
+"劣った",
+"反対の",
+"公平な"
+],
+"de": [
+"equivocal",
+"evident",
+"eloquent"
+]
+},
+{
+"word": "compare",
+"pos": "動",
+"meaning": "〜を比較する、たとえる",
+"ipa": "/kəmˈper/",
+"example": "People often compare their lives with those of others.",
+"form": "compare",
+"example_ja": "人はしばしば自分の生活を他人の生活と比べる。",
+"level": 1,
+"derived": [
+"comparison 名 比較",
+"comparable 形 匹敵する"
+],
+"dj": [
+"〜を修理する",
+"〜を準備する",
+"〜を競う"
+],
+"de": [
+"compete",
+"compose",
+"prepare"
+]
+},
+{
+"word": "outnumber",
+"pos": "動",
+"meaning": "〜より数が多い",
+"ipa": "/ˌaʊtˈnʌmbər/",
+"example": "Women now outnumber men in many universities.",
+"form": "outnumber",
+"example_ja": "今や多くの大学で女性が男性より多い。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に数で劣る",
+"〜に番号をつける",
+"〜を数え上げる"
+],
+"de": [
+"outbreak",
+"outweigh",
+"encounter"
+]
+},
+{
+"word": "outweigh",
+"pos": "動",
+"meaning": "〜に勝る、〜より重要である",
+"ipa": "/ˌaʊtˈweɪ/",
+"example": "The benefits of the plan outweigh its costs.",
+"form": "outweigh",
+"example_ja": "その計画の利益は費用を上回る。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の重さを量る",
+"〜に劣る",
+"〜を追い出す"
+],
+"de": [
+"outwit",
+"overweigh",
+"outlast"
+]
+},
+{
+"word": "outperform",
+"pos": "動",
+"meaning": "〜より優れた成果を出す",
+"ipa": "/ˌaʊtpərˈfɔːrm/",
+"example": "Our team outperformed the other teams in the contest.",
+"form": "outperformed",
+"example_ja": "私たちのチームは大会で他のチームより良い成績を収めた。",
+"level": 3,
+"derived": [
+"performance 名 成績、演技"
+],
+"dj": [
+"〜に見劣りする",
+"〜を上演する",
+"〜を修正する"
+],
+"de": [
+"outnumber",
+"outweigh",
+"reform"
+]
+},
+{
+"word": "overall",
+"pos": "形",
+"meaning": "全体の、総合的な",
+"ipa": "/ˌoʊvərˈɔːl/",
+"example": "The overall cost of the trip was lower than we thought.",
+"form": "overall",
+"example_ja": "旅行の総費用は思ったより安かった。",
+"level": 2,
+"derived": [],
+"dj": [
+"部分的な",
+"年に一度の",
+"外国の"
+],
+"de": [
+"overseas",
+"overhead",
+"overcome"
+]
+},
+{
+"word": "sum",
+"pos": "名",
+"meaning": "合計、金額",
+"ipa": "/sʌm/",
+"example": "He paid a large sum of money for the old painting.",
+"form": "sum",
+"example_ja": "彼はその古い絵に大金を支払った。",
+"level": 1,
+"derived": [
+"summary 名 要約"
+],
+"dj": [
+"平均",
+"差",
+"割合"
+],
+"de": [
+"some",
+"sun",
+"sub"
+]
+},
+{
+"word": "count",
+"pos": "動",
+"meaning": "〜を数える、重要である",
+"ipa": "/kaʊnt/",
+"example": "Every vote counts in a close election.",
+"form": "counts",
+"example_ja": "接戦の選挙では1票1票が重要だ。",
+"level": 1,
+"derived": [
+"countless 形 数えきれない"
+],
+"dj": [
+"〜を隠す",
+"〜を加える",
+"〜を引く"
+],
+"de": [
+"court",
+"mount",
+"amount"
+]
+},
+{
+"word": "measure",
+"pos": "動",
+"meaning": "〜を測る、評価する",
+"ipa": "/ˈmeʒər/",
+"example": "Scientists use special tools to measure the speed of light.",
+"form": "measure",
+"example_ja": "科学者は光の速さを測るために特別な道具を使う。",
+"level": 1,
+"derived": [
+"measurement 名 測定"
+],
+"dj": [
+"〜を比較する",
+"〜を計画する",
+"〜を混ぜる"
+],
+"de": [
+"treasure",
+"pleasure",
+"mixture"
+]
+},
+{
+"word": "dozen",
+"pos": "名",
+"meaning": "12個(1ダース)",
+"ipa": "/ˈdʌzn/",
+"example": "She bought a dozen eggs at the market.",
+"form": "dozen",
+"example_ja": "彼女は市場で卵を1ダース買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"100個",
+"半分",
+"10個"
+],
+"de": [
+"dozy",
+"dose",
+"cousin"
+]
+},
+{
+"word": "couple",
+"pos": "名",
+"meaning": "2、3(の)、夫婦",
+"ipa": "/ˈkʌpl/",
+"example": "I waited for a couple of minutes outside the shop.",
+"form": "couple",
+"example_ja": "店の外で2、3分待った。",
+"level": 1,
+"derived": [],
+"dj": [
+"たくさん",
+"半数",
+"集団"
+],
+"de": [
+"cuddle",
+"double",
+"coupon"
+]
+},
+{
+"word": "handful",
+"pos": "名",
+"meaning": "少数、ひとつかみ",
+"ipa": "/ˈhændfʊl/",
+"example": "Only a handful of people came to the meeting.",
+"form": "handful",
+"example_ja": "会議に来たのはほんの数人だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"大群",
+"手袋",
+"握手"
+],
+"de": [
+"handle",
+"hateful",
+"hopeful"
+]
+},
+{
+"word": "bulk",
+"pos": "名",
+"meaning": "大部分、巨大なかさ",
+"ipa": "/bʌlk/",
+"example": "The bulk of the work was finished by Friday.",
+"form": "bulk",
+"example_ja": "仕事の大部分は金曜日までに終わった。",
+"level": 3,
+"derived": [
+"bulky 形 かさばる"
+],
+"dj": [
+"ごく一部",
+"塊",
+"弾丸"
+],
+"de": [
+"bunk",
+"bulb",
+"hulk"
+]
+},
+{
+"word": "mass",
+"pos": "名",
+"meaning": "大量、塊、大衆",
+"ipa": "/mæs/",
+"example": "A mass of dark clouds was moving toward the town.",
+"form": "mass",
+"example_ja": "黒い雲の塊が町へ向かって動いていた。",
+"level": 2,
+"derived": [
+"massive 形 巨大な"
+],
+"dj": [
+"ごく少量",
+"地図",
+"混乱"
+],
+"de": [
+"mess",
+"mask",
+"mast"
+]
+},
+{
+"word": "volume",
+"pos": "名",
+"meaning": "量、体積、音量",
+"ipa": "/ˈvɑːljuːm/",
+"example": "The volume of traffic increases during the holidays.",
+"form": "volume",
+"example_ja": "休日には交通量が増える。",
+"level": 2,
+"derived": [],
+"dj": [
+"速度",
+"高度",
+"距離"
+],
+"de": [
+"volunteer",
+"column",
+"volcano"
+]
+},
+{
+"word": "degree",
+"pos": "名",
+"meaning": "程度、度、学位",
+"ipa": "/dɪˈɡriː/",
+"example": "The task requires a high degree of concentration.",
+"form": "degree",
+"example_ja": "その作業は高度な集中力を必要とする。",
+"level": 2,
+"derived": [],
+"dj": [
+"種類",
+"理由",
+"順序"
+],
+"de": [
+"decree",
+"agree",
+"degrade"
+]
+},
+{
+"word": "extent",
+"pos": "名",
+"meaning": "程度、範囲",
+"ipa": "/ɪkˈstent/",
+"example": "To some extent, I agree with your opinion.",
+"form": "extent",
+"example_ja": "ある程度は、あなたの意見に賛成だ。",
+"level": 3,
+"derived": [
+"extend 動 広げる"
+],
+"dj": [
+"意図",
+"出来事",
+"費用"
+],
+"de": [
+"extant",
+"extend",
+"content"
+]
+},
+{
+"word": "range",
+"pos": "名",
+"meaning": "範囲、幅",
+"ipa": "/reɪndʒ/",
+"example": "The store offers a wide range of products for children.",
+"form": "range",
+"example_ja": "その店は子ども向けの幅広い商品を扱っている。",
+"level": 2,
+"derived": [
+"arrange 動 手配する"
+],
+"dj": [
+"順位",
+"変化",
+"恐怖"
+],
+"de": [
+"rage",
+"orange",
+"change"
+]
+},
+{
+"word": "limit",
+"pos": "名",
+"meaning": "限界、制限",
+"ipa": "/ˈlɪmɪt/",
+"example": "There is a limit to how much a person can carry.",
+"form": "limit",
+"example_ja": "人が運べる量には限界がある。",
+"level": 1,
+"derived": [
+"limited 形 限られた"
+],
+"dj": [
+"目標",
+"約束",
+"余白"
+],
+"de": [
+"limp",
+"lemon",
+"limb"
+]
+},
+{
+"word": "maximize",
+"pos": "動",
+"meaning": "〜を最大にする",
+"ipa": "/ˈmæksɪmaɪz/",
+"example": "Companies try to maximize their profits every year.",
+"form": "maximize",
+"example_ja": "企業は毎年利益を最大化しようとする。",
+"level": 3,
+"derived": [
+"maximum 名 最大"
+],
+"dj": [
+"〜を最小にする",
+"〜を認識する",
+"〜を要約する"
+],
+"de": [
+"minimize",
+"maximum",
+"magnetize"
+]
+},
+{
+"word": "minimize",
+"pos": "動",
+"meaning": "〜を最小限にする",
+"ipa": "/ˈmɪnɪmaɪz/",
+"example": "We should minimize the use of plastic bags.",
+"form": "minimize",
+"example_ja": "私たちはレジ袋の使用を最小限にすべきだ。",
+"level": 3,
+"derived": [
+"minimum 名 最小"
+],
+"dj": [
+"〜を最大にする",
+"〜を管理する",
+"〜を想像する"
+],
+"de": [
+"maximize",
+"minimum",
+"memorize"
+]
+},
+{
+"word": "plentiful",
+"pos": "形",
+"meaning": "豊富な、たっぷりの",
+"ipa": "/ˈplentɪfl/",
+"example": "Fruit is plentiful in the summer markets.",
+"form": "plentiful",
+"example_ja": "夏の市場には果物が豊富にある。",
+"level": 3,
+"derived": [
+"plenty 名 たくさん"
+],
+"dj": [
+"乏しい",
+"高価な",
+"新鮮でない"
+],
+"de": [
+"plenty",
+"painful",
+"peaceful"
+]
+},
+{
+"word": "scant",
+"pos": "形",
+"meaning": "乏しい、わずかな",
+"ipa": "/skænt/",
+"example": "There is scant evidence to support his claim.",
+"form": "scant",
+"example_ja": "彼の主張を裏づける証拠はほとんどない。",
+"level": 3,
+"derived": [
+"scanty 形 乏しい"
+],
+"dj": [
+"十分な",
+"明白な",
+"複数の"
+],
+"de": [
+"scan",
+"scarce",
+"slant"
+]
+},
+{
+"word": "meager",
+"pos": "形",
+"meaning": "乏しい、貧弱な",
+"ipa": "/ˈmiːɡər/",
+"example": "The workers lived on a meager salary.",
+"form": "meager",
+"example_ja": "労働者たちはわずかな給料で暮らしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"高額な",
+"不規則な",
+"安定した"
+],
+"de": [
+"eager",
+"meaner",
+"major"
+]
+},
+{
+"word": "ample",
+"pos": "形",
+"meaning": "十分な、広々とした",
+"ipa": "/ˈæmpl/",
+"example": "The hotel has ample parking space for guests.",
+"form": "ample",
+"example_ja": "そのホテルには宿泊客用に十分な駐車スペースがある。",
+"level": 3,
+"derived": [
+"amplify 動 増幅する"
+],
+"dj": [
+"不十分な",
+"簡単な",
+"魅力的な"
+],
+"de": [
+"apple",
+"example",
+"simple"
+]
+},
+{
+"word": "negligible",
+"pos": "形",
+"meaning": "無視できるほどの、ごくわずかな",
+"ipa": "/ˈneɡlɪdʒəbl/",
+"example": "The difference in cost is negligible.",
+"form": "negligible",
+"example_ja": "費用の差はごくわずかで取るに足らない。",
+"level": 3,
+"derived": [
+"neglect 動 無視する"
+],
+"dj": [
+"莫大な",
+"交渉可能な",
+"見過ごせない"
+],
+"de": [
+"negligent",
+"eligible",
+"negotiable"
+]
+},
+{
+"word": "abundance",
+"pos": "名",
+"meaning": "豊富、多量",
+"ipa": "/əˈbʌndəns/",
+"example": "The island is famous for its abundance of wildlife.",
+"form": "abundance",
+"example_ja": "その島は野生動物が豊富なことで有名だ。",
+"level": 3,
+"derived": [
+"abundant 形 豊富な"
+],
+"dj": [
+"不足",
+"放棄",
+"到着"
+],
+"de": [
+"abandon",
+"attendance",
+"absence"
+]
+}
+]

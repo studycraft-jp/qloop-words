@@ -1,0 +1,2485 @@
+[
+{
+"word": "hostility",
+"pos": "名",
+"meaning": "敵意、敵対、(複数形で)戦闘行為",
+"ipa": "/hɑːˈstɪləti/",
+"example": "Years of hostility between the two nations made peace talks extremely difficult.",
+"form": "hostility",
+"example_ja": "両国間の長年の敵意が、和平交渉を極めて困難にした。",
+"level": 3,
+"derived": [
+"hostile 形 敵意のある"
+],
+"dj": [
+"友好、親善",
+"無関心、冷淡",
+"警戒、用心"
+],
+"de": [
+"hospitality",
+"hostage",
+"humility"
+]
+},
+{
+"word": "warfare",
+"pos": "名",
+"meaning": "戦争、戦闘行為",
+"ipa": "/ˈwɔːrfer/",
+"example": "Modern warfare relies heavily on information and advanced technology.",
+"form": "warfare",
+"example_ja": "現代の戦争は情報と先端技術に大きく依存している。",
+"level": 3,
+"derived": [
+"welfare 名 福祉"
+],
+"dj": [
+"軍備、兵器",
+"外交、交渉",
+"平和条約"
+],
+"de": [
+"welfare",
+"wayfare",
+"warrant"
+]
+},
+{
+"word": "armistice",
+"pos": "名",
+"meaning": "休戦、停戦協定",
+"ipa": "/ˈɑːrmɪstɪs/",
+"example": "The armistice ended the fighting, but a formal peace treaty took years to sign.",
+"form": "armistice",
+"example_ja": "休戦で戦闘は終わったが、正式な平和条約の調印には何年もかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"宣戦布告",
+"軍縮",
+"降伏"
+],
+"de": [
+"artifice",
+"armament",
+"interstice"
+]
+},
+{
+"word": "siege",
+"pos": "名",
+"meaning": "包囲(攻撃)",
+"ipa": "/siːdʒ/",
+"example": "The city survived the long siege only because of secret food supplies.",
+"form": "siege",
+"example_ja": "その都市は、秘密の食料備蓄のおかげでようやく長い包囲に耐え抜いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"奇襲、待ち伏せ",
+"撤退",
+"同盟"
+],
+"de": [
+"seize",
+"sieve",
+"sedge"
+]
+},
+{
+"word": "casualty",
+"pos": "名",
+"meaning": "死傷者、犠牲者",
+"ipa": "/ˈkæʒuəlti/",
+"example": "Thousands of civilians became casualties of the bombing.",
+"form": "casualties",
+"example_ja": "何千人もの民間人がその爆撃の犠牲者となった。",
+"level": 3,
+"derived": [
+"casual 形 気軽な"
+],
+"dj": [
+"捕虜",
+"退役軍人",
+"難民"
+],
+"de": [
+"causality",
+"penalty",
+"faculty"
+]
+},
+{
+"word": "combat",
+"pos": "名",
+"meaning": "戦闘、闘い",
+"ipa": "/ˈkɑːmbæt/",
+"example": "Many young soldiers had never seen combat before they were sent abroad.",
+"form": "combat",
+"example_ja": "多くの若い兵士は、海外へ派遣される前に戦闘を経験したことがなかった。",
+"level": 2,
+"derived": [
+"combatant 名 戦闘員"
+],
+"dj": [
+"訓練、演習",
+"防衛",
+"勝利"
+],
+"de": [
+"combine",
+"compact",
+"comment"
+]
+},
+{
+"word": "troop",
+"pos": "名",
+"meaning": "(複数形で)軍隊、部隊",
+"ipa": "/truːp/",
+"example": "The government sent troops to the border to prevent further attacks.",
+"form": "troops",
+"example_ja": "政府はさらなる攻撃を防ぐため、国境へ軍隊を送った。",
+"level": 2,
+"derived": [],
+"dj": [
+"武器、兵器",
+"司令官",
+"民間人"
+],
+"de": [
+"troupe",
+"trophy",
+"tribe"
+]
+},
+{
+"word": "militant",
+"pos": "名",
+"meaning": "過激派、闘士",
+"ipa": "/ˈmɪlɪtənt/",
+"example": "Militants attacked the convoy near the capital late last night.",
+"form": "Militants",
+"example_ja": "過激派が昨夜遅く、首都近郊で車列を襲撃した。",
+"level": 3,
+"derived": [
+"military 形 軍の"
+],
+"dj": [
+"平和主義者",
+"外交官",
+"傍観者"
+],
+"de": [
+"mutant",
+"militia",
+"migrant"
+]
+},
+{
+"word": "insurgent",
+"pos": "名",
+"meaning": "反乱者、暴徒",
+"ipa": "/ɪnˈsɜːrdʒənt/",
+"example": "The insurgents hid in the mountains and attacked government forces by surprise.",
+"form": "insurgents",
+"example_ja": "反乱者たちは山中に潜み、政府軍を奇襲した。",
+"level": 3,
+"derived": [
+"insurgency 名 反乱"
+],
+"dj": [
+"亡命者",
+"傭兵",
+"指導者"
+],
+"de": [
+"insurance",
+"indigent",
+"resurgent"
+]
+},
+{
+"word": "invasion",
+"pos": "名",
+"meaning": "侵略、侵入",
+"ipa": "/ɪnˈveɪʒn/",
+"example": "The invasion of the small country shocked the entire world.",
+"form": "invasion",
+"example_ja": "その小国への侵略は全世界に衝撃を与えた。",
+"level": 2,
+"derived": [
+"invade 動 侵略する",
+"invader 名 侵略者"
+],
+"dj": [
+"防衛、守備",
+"撤退",
+"解放"
+],
+"de": [
+"evasion",
+"inversion",
+"occasion"
+]
+},
+{
+"word": "withdraw",
+"pos": "動",
+"meaning": "〜を撤退させる、引き出す、撤回する",
+"ipa": "/wɪðˈdrɔː/",
+"example": "The army promised to withdraw its forces from the occupied region by June.",
+"form": "withdraw",
+"example_ja": "軍は6月までに占領地域から部隊を撤退させると約束した。",
+"level": 2,
+"derived": [
+"withdrawal 名 撤退"
+],
+"dj": [
+"〜を増派する",
+"〜を包囲する",
+"〜を降伏させる"
+],
+"de": [
+"withhold",
+"withstand",
+"withdrew"
+]
+},
+{
+"word": "deploy",
+"pos": "動",
+"meaning": "〜を配備する、展開する",
+"ipa": "/dɪˈplɔɪ/",
+"example": "The country decided to deploy more soldiers along its eastern border.",
+"form": "deploy",
+"example_ja": "その国は東の国境沿いにさらに多くの兵士を配備することを決めた。",
+"level": 3,
+"derived": [
+"deployment 名 配備"
+],
+"dj": [
+"〜を解散させる",
+"〜を訓練する",
+"〜を輸送する"
+],
+"de": [
+"employ",
+"display",
+"destroy"
+]
+},
+{
+"word": "retreat",
+"pos": "動",
+"meaning": "退却する、後退する",
+"ipa": "/rɪˈtriːt/",
+"example": "The exhausted soldiers were forced to retreat before the enemy's advance.",
+"form": "retreat",
+"example_ja": "疲れ果てた兵士たちは、敵の前進を前に退却を余儀なくされた。",
+"level": 3,
+"derived": [
+"retreat 名 退却"
+],
+"dj": [
+"進軍する",
+"突撃する",
+"待機する"
+],
+"de": [
+"treaty",
+"repeat",
+"retire"
+]
+},
+{
+"word": "ally",
+"pos": "名",
+"meaning": "同盟国、味方",
+"ipa": "/ˈælaɪ/",
+"example": "Japan has long been a close ally of the United States.",
+"form": "ally",
+"example_ja": "日本は長年アメリカの緊密な同盟国である。",
+"level": 2,
+"derived": [
+"allied 形 同盟した"
+],
+"dj": [
+"敵国",
+"中立国",
+"植民地"
+],
+"de": [
+"alley",
+"rally",
+"tally"
+]
+},
+{
+"word": "enemy",
+"pos": "名",
+"meaning": "敵、敵国",
+"ipa": "/ˈenəmi/",
+"example": "The two countries were once bitter enemies but are now partners.",
+"form": "enemies",
+"example_ja": "その2国はかつて激しい敵同士だったが、今では協力関係にある。",
+"level": 1,
+"derived": [],
+"dj": [
+"友人、仲間",
+"競争相手",
+"隣人"
+],
+"de": [
+"energy",
+"envoy",
+"empire"
+]
+},
+{
+"word": "weapon",
+"pos": "名",
+"meaning": "武器、兵器",
+"ipa": "/ˈwepən/",
+"example": "The treaty bans the production of chemical weapons.",
+"form": "weapons",
+"example_ja": "その条約は化学兵器の製造を禁じている。",
+"level": 2,
+"derived": [
+"weaponry 名 兵器類"
+],
+"dj": [
+"防具、鎧",
+"軍用車両",
+"軍事基地"
+],
+"de": [
+"wealth",
+"weather",
+"wagon"
+]
+},
+{
+"word": "arsenal",
+"pos": "名",
+"meaning": "兵器庫、保有兵器",
+"ipa": "/ˈɑːrsənəl/",
+"example": "The nation built up a large arsenal during the Cold War.",
+"form": "arsenal",
+"example_ja": "その国は冷戦中に大量の兵器を蓄えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"軍事基地",
+"要塞",
+"兵舎"
+],
+"de": [
+"arsenic",
+"artisan",
+"archive"
+]
+},
+{
+"word": "missile",
+"pos": "名",
+"meaning": "ミサイル、飛び道具",
+"ipa": "/ˈmɪsl/",
+"example": "The country tested a long-range missile despite strong international criticism.",
+"form": "missile",
+"example_ja": "その国は国際社会からの強い批判にもかかわらず、長距離ミサイルを発射実験した。",
+"level": 2,
+"derived": [],
+"dj": [
+"地雷",
+"戦闘機",
+"潜水艦"
+],
+"de": [
+"mission",
+"missal",
+"miracle"
+]
+},
+{
+"word": "bomb",
+"pos": "名",
+"meaning": "爆弾",
+"ipa": "/bɑːm/",
+"example": "A bomb exploded near the station, injuring dozens of people.",
+"form": "bomb",
+"example_ja": "駅の近くで爆弾が爆発し、数十人が負傷した。",
+"level": 1,
+"derived": [
+"bomb 動 〜を爆撃する",
+"bombing 名 爆撃"
+],
+"dj": [
+"銃弾",
+"火薬",
+"砲台"
+],
+"de": [
+"tomb",
+"comb",
+"bond"
+]
+},
+{
+"word": "disarm",
+"pos": "動",
+"meaning": "武装解除する、軍備を縮小する",
+"ipa": "/dɪsˈɑːrm/",
+"example": "Both sides agreed to disarm under the supervision of international observers.",
+"form": "disarm",
+"example_ja": "双方は国際監視団の監督のもとで武装解除することに同意した。",
+"level": 3,
+"derived": [
+"disarmament 名 軍縮"
+],
+"dj": [
+"再軍備する",
+"〜を降伏させる",
+"動員する"
+],
+"de": [
+"alarm",
+"disarray",
+"dismiss"
+]
+},
+{
+"word": "disarmament",
+"pos": "名",
+"meaning": "軍縮、武装解除",
+"ipa": "/dɪsˈɑːrməmənt/",
+"example": "The conference was held to discuss nuclear disarmament.",
+"form": "disarmament",
+"example_ja": "その会議は核軍縮について話し合うために開かれた。",
+"level": 3,
+"derived": [
+"disarm 動 武装解除する"
+],
+"dj": [
+"軍備拡張",
+"徴兵",
+"同盟"
+],
+"de": [
+"armament",
+"arrangement",
+"disagreement"
+]
+},
+{
+"word": "deter",
+"pos": "動",
+"meaning": "〜を思いとどまらせる、抑止する",
+"ipa": "/dɪˈtɜːr/",
+"example": "Strong defenses may deter other countries from attacking.",
+"form": "deter",
+"example_ja": "強固な防衛力は、他国の攻撃を思いとどまらせるかもしれない。",
+"level": 3,
+"derived": [
+"deterrent 名 抑止力"
+],
+"dj": [
+"〜を促す",
+"〜を許可する",
+"〜を挑発する"
+],
+"de": [
+"detect",
+"deliver",
+"defer"
+]
+},
+{
+"word": "deterrent",
+"pos": "名",
+"meaning": "抑止力、抑止するもの",
+"ipa": "/dɪˈtɜːrənt/",
+"example": "Nuclear weapons are often described as a deterrent against war.",
+"form": "deterrent",
+"example_ja": "核兵器はしばしば戦争に対する抑止力と言われる。",
+"level": 3,
+"derived": [
+"deter 動 抑止する"
+],
+"dj": [
+"誘因、刺激",
+"報復",
+"警告"
+],
+"de": [
+"detergent",
+"determinant",
+"deterrence"
+]
+},
+{
+"word": "intervene",
+"pos": "動",
+"meaning": "介入する、仲裁に入る",
+"ipa": "/ˌɪntərˈviːn/",
+"example": "The United Nations decided to intervene to stop the violence.",
+"form": "intervene",
+"example_ja": "国連は暴力を止めるために介入することを決めた。",
+"level": 3,
+"derived": [
+"intervention 名 介入"
+],
+"dj": [
+"傍観する",
+"撤退する",
+"宣戦する"
+],
+"de": [
+"invent",
+"interfere",
+"interview"
+]
+},
+{
+"word": "intervention",
+"pos": "名",
+"meaning": "介入、干渉",
+"ipa": "/ˌɪntərˈvenʃn/",
+"example": "Military intervention in the civil war was strongly opposed by the public.",
+"form": "intervention",
+"example_ja": "内戦への軍事介入は、国民から強く反対された。",
+"level": 3,
+"derived": [
+"intervene 動 介入する"
+],
+"dj": [
+"中立",
+"撤退",
+"占領"
+],
+"de": [
+"invention",
+"prevention",
+"interaction"
+]
+},
+{
+"word": "mediate",
+"pos": "動",
+"meaning": "仲裁する、調停する",
+"ipa": "/ˈmiːdieɪt/",
+"example": "Norway offered to mediate between the two sides in the conflict.",
+"form": "mediate",
+"example_ja": "ノルウェーは紛争の両当事者の間を調停すると申し出た。",
+"level": 3,
+"derived": [
+"mediation 名 調停",
+"mediator 名 調停者"
+],
+"dj": [
+"〜を扇動する",
+"〜を非難する",
+"〜を支配する"
+],
+"de": [
+"meditate",
+"medicate",
+"immediate"
+]
+},
+{
+"word": "mediation",
+"pos": "名",
+"meaning": "調停、仲裁",
+"ipa": "/ˌmiːdiˈeɪʃn/",
+"example": "After months of mediation, the two leaders finally signed the agreement.",
+"form": "mediation",
+"example_ja": "数か月に及ぶ調停の末、両首脳はついに合意書に署名した。",
+"level": 3,
+"derived": [
+"mediate 動 調停する"
+],
+"dj": [
+"瞑想",
+"訴訟",
+"報復"
+],
+"de": [
+"meditation",
+"medication",
+"mutation"
+]
+},
+{
+"word": "reconcile",
+"pos": "動",
+"meaning": "和解させる、調和させる",
+"ipa": "/ˈrekənsaɪl/",
+"example": "It took decades to reconcile the two bitter rivals after the war.",
+"form": "reconcile",
+"example_ja": "戦後、激しく対立した両者を和解させるのに数十年かかった。",
+"level": 3,
+"derived": [
+"reconciliation 名 和解"
+],
+"dj": [
+"〜を分裂させる",
+"〜を処罰する",
+"〜を孤立させる"
+],
+"de": [
+"recognize",
+"reconsider",
+"reconstruct"
+]
+},
+{
+"word": "reconciliation",
+"pos": "名",
+"meaning": "和解、調和",
+"ipa": "/ˌrekənsɪliˈeɪʃn/",
+"example": "The leaders spoke of reconciliation and a new beginning for their countries.",
+"form": "reconciliation",
+"example_ja": "指導者たちは和解と、自国の新たな始まりについて語った。",
+"level": 3,
+"derived": [
+"reconcile 動 和解させる"
+],
+"dj": [
+"報復",
+"分裂",
+"独立"
+],
+"de": [
+"recognition",
+"reconstruction",
+"conciliation"
+]
+},
+{
+"word": "appease",
+"pos": "動",
+"meaning": "〜をなだめる、宥和する",
+"ipa": "/əˈpiːz/",
+"example": "The government tried to appease the angry protesters with promises of reform.",
+"form": "appease",
+"example_ja": "政府は改革を約束して、怒れる抗議者たちをなだめようとした。",
+"level": 3,
+"derived": [
+"appeasement 名 宥和"
+],
+"dj": [
+"〜を怒らせる",
+"〜を弾圧する",
+"〜を追放する"
+],
+"de": [
+"appeal",
+"appraise",
+"release"
+]
+},
+{
+"word": "envoy",
+"pos": "名",
+"meaning": "特使、使節",
+"ipa": "/ˈenvɔɪ/",
+"example": "The president sent a special envoy to negotiate with the rebel leaders.",
+"form": "envoy",
+"example_ja": "大統領は反乱軍の指導者たちと交渉するため、特使を派遣した。",
+"level": 3,
+"derived": [],
+"dj": [
+"通訳",
+"諜報員",
+"人質"
+],
+"de": [
+"enemy",
+"convoy",
+"enjoy"
+]
+},
+{
+"word": "consul",
+"pos": "名",
+"meaning": "領事",
+"ipa": "/ˈkɑːnsl/",
+"example": "The consul helped citizens who lost their passports abroad.",
+"form": "consul",
+"example_ja": "領事は海外でパスポートをなくした国民を助けた。",
+"level": 3,
+"derived": [
+"consulate 名 領事館"
+],
+"dj": [
+"大使",
+"議員",
+"顧問弁護士"
+],
+"de": [
+"council",
+"counsel",
+"console"
+]
+},
+{
+"word": "summit",
+"pos": "名",
+"meaning": "首脳会談、頂上",
+"ipa": "/ˈsʌmɪt/",
+"example": "Leaders from twenty countries attended the summit on climate change.",
+"form": "summit",
+"example_ja": "20か国の首脳が気候変動に関する首脳会談に出席した。",
+"level": 2,
+"derived": [],
+"dj": [
+"予備会談",
+"国民投票",
+"議会"
+],
+"de": [
+"submit",
+"sunset",
+"summary"
+]
+},
+{
+"word": "delegate",
+"pos": "名",
+"meaning": "代表者、使節",
+"ipa": "/ˈdelɪɡət/",
+"example": "Each country sent a delegate to the international peace conference.",
+"form": "delegate",
+"example_ja": "各国が国際平和会議に代表者を一人ずつ派遣した。",
+"level": 3,
+"derived": [
+"delegation 名 代表団"
+],
+"dj": [
+"傍聴人",
+"通訳",
+"警備員"
+],
+"de": [
+"delicate",
+"relegate",
+"deliberate"
+]
+},
+{
+"word": "delegation",
+"pos": "名",
+"meaning": "代表団、委任",
+"ipa": "/ˌdelɪˈɡeɪʃn/",
+"example": "A delegation of officials flew to Geneva to attend the talks.",
+"form": "delegation",
+"example_ja": "政府高官の代表団が会談に出席するためジュネーブへ飛んだ。",
+"level": 3,
+"derived": [
+"delegate 名 代表者"
+],
+"dj": [
+"使節団の解散",
+"軍隊",
+"委員会の報告書"
+],
+"de": [
+"relegation",
+"deliberation",
+"designation"
+]
+},
+{
+"word": "mandate",
+"pos": "名",
+"meaning": "(政府などへの)権限、委任統治",
+"ipa": "/ˈmændeɪt/",
+"example": "The new government claimed it had a mandate from the voters to end the war.",
+"form": "mandate",
+"example_ja": "新政権は、戦争を終わらせるという有権者からの負託を得たと主張した。",
+"level": 3,
+"derived": [
+"mandatory 形 義務的な"
+],
+"dj": [
+"禁止令",
+"拒否権",
+"独立宣言"
+],
+"de": [
+"mundane",
+"maintain",
+"manuscript"
+]
+},
+{
+"word": "sovereignty",
+"pos": "名",
+"meaning": "主権、統治権",
+"ipa": "/ˈsɑːvrənti/",
+"example": "The island nation fiercely defended its sovereignty against foreign pressure.",
+"form": "sovereignty",
+"example_ja": "その島国は外国の圧力から自国の主権を断固として守った。",
+"level": 3,
+"derived": [
+"sovereign 形 主権を有する"
+],
+"dj": [
+"忠誠",
+"独立記念日",
+"国籍"
+],
+"de": [
+"sovereign",
+"seniority",
+"severity"
+]
+},
+{
+"word": "territory",
+"pos": "名",
+"meaning": "領土、領域",
+"ipa": "/ˈterətɔːri/",
+"example": "The two nations have argued over the disputed territory for decades.",
+"form": "territory",
+"example_ja": "両国は何十年もその係争中の領土をめぐって争ってきた。",
+"level": 2,
+"derived": [
+"territorial 形 領土の"
+],
+"dj": [
+"首都",
+"国境",
+"植民地政府"
+],
+"de": [
+"terrain",
+"terror",
+"theory"
+]
+},
+{
+"word": "territorial",
+"pos": "形",
+"meaning": "領土の、縄張りの",
+"ipa": "/ˌterəˈtɔːriəl/",
+"example": "The countries are locked in a territorial dispute over a small group of islands.",
+"form": "territorial",
+"example_ja": "両国は小さな島々をめぐる領土紛争を抱えている。",
+"level": 3,
+"derived": [
+"territory 名 領土"
+],
+"dj": [
+"地域の",
+"国際的な",
+"文化的な"
+],
+"de": [
+"terrestrial",
+"tentative",
+"territory"
+]
+},
+{
+"word": "neutral",
+"pos": "形",
+"meaning": "中立の、どちらにも偏らない",
+"ipa": "/ˈnuːtrəl/",
+"example": "Switzerland has remained neutral in international conflicts for centuries.",
+"form": "neutral",
+"example_ja": "スイスは何世紀にもわたり国際紛争で中立を保ってきた。",
+"level": 2,
+"derived": [
+"neutrality 名 中立"
+],
+"dj": [
+"好戦的な",
+"同盟した",
+"敵対的な"
+],
+"de": [
+"natural",
+"central",
+"neutron"
+]
+},
+{
+"word": "neutrality",
+"pos": "名",
+"meaning": "中立、中立の立場",
+"ipa": "/nuːˈtræləti/",
+"example": "The small country declared its neutrality at the start of the war.",
+"form": "neutrality",
+"example_ja": "その小国は開戦時に中立を宣言した。",
+"level": 3,
+"derived": [
+"neutral 形 中立の"
+],
+"dj": [
+"侵略",
+"同盟",
+"独立"
+],
+"de": [
+"mentality",
+"nationality",
+"normality"
+]
+},
+{
+"word": "hegemony",
+"pos": "名",
+"meaning": "覇権、主導権",
+"ipa": "/hɪˈdʒeməni/",
+"example": "The empire's hegemony in the region lasted for more than two centuries.",
+"form": "hegemony",
+"example_ja": "その帝国の地域における覇権は2世紀以上続いた。",
+"level": 3,
+"derived": [
+"hegemonic 形 覇権の"
+],
+"dj": [
+"同盟関係",
+"自治",
+"従属"
+],
+"de": [
+"harmony",
+"hypocrisy",
+"heredity"
+]
+},
+{
+"word": "bilateral",
+"pos": "形",
+"meaning": "二国間の、双方の",
+"ipa": "/baɪˈlætərəl/",
+"example": "The two leaders signed a bilateral trade agreement in Tokyo.",
+"form": "bilateral",
+"example_ja": "両首脳は東京で二国間貿易協定に署名した。",
+"level": 3,
+"derived": [
+"lateral 形 横の"
+],
+"dj": [
+"多国間の",
+"一方的な",
+"国内の"
+],
+"de": [
+"bilingual",
+"collateral",
+"unilateral"
+]
+},
+{
+"word": "multilateral",
+"pos": "形",
+"meaning": "多国間の、多面的な",
+"ipa": "/ˌmʌltiˈlætərəl/",
+"example": "Multilateral talks involving six countries began in the capital.",
+"form": "Multilateral",
+"example_ja": "6か国が参加する多国間協議が首都で始まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"二国間の",
+"単独の",
+"地域の"
+],
+"de": [
+"multiple",
+"multicultural",
+"bilateral"
+]
+},
+{
+"word": "unilateral",
+"pos": "形",
+"meaning": "一方的な、単独の",
+"ipa": "/ˌjuːnɪˈlætərəl/",
+"example": "The unilateral decision to leave the agreement surprised its allies.",
+"form": "unilateral",
+"example_ja": "協定から離脱するという一方的な決定は、同盟国を驚かせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"相互の",
+"全員一致の",
+"中立の"
+],
+"de": [
+"bilateral",
+"universal",
+"uniform"
+]
+},
+{
+"word": "diplomacy",
+"pos": "名",
+"meaning": "外交、駆け引き",
+"ipa": "/dɪˈploʊməsi/",
+"example": "Skillful diplomacy prevented the crisis from turning into a war.",
+"form": "diplomacy",
+"example_ja": "巧みな外交が、危機が戦争に発展するのを防いだ。",
+"level": 3,
+"derived": [
+"diplomatic 形 外交の"
+],
+"dj": [
+"軍事力",
+"貿易",
+"諜報活動"
+],
+"de": [
+"democracy",
+"bureaucracy",
+"diploma"
+]
+},
+{
+"word": "diplomatic",
+"pos": "形",
+"meaning": "外交の、駆け引きのうまい",
+"ipa": "/ˌdɪpləˈmætɪk/",
+"example": "The two countries restored diplomatic relations after ten years of silence.",
+"form": "diplomatic",
+"example_ja": "両国は10年間の断絶の後、外交関係を回復した。",
+"level": 3,
+"derived": [
+"diplomacy 名 外交"
+],
+"dj": [
+"軍事の",
+"経済の",
+"文化的な"
+],
+"de": [
+"democratic",
+"dramatic",
+"automatic"
+]
+},
+{
+"word": "provoke",
+"pos": "動",
+"meaning": "〜を挑発する、引き起こす",
+"ipa": "/prəˈvoʊk/",
+"example": "The speech was meant to provoke a strong reaction from the enemy.",
+"form": "provoke",
+"example_ja": "その演説は敵から強い反応を引き出すことを狙ったものだった。",
+"level": 3,
+"derived": [
+"provocation 名 挑発"
+],
+"dj": [
+"〜をなだめる",
+"〜を祝福する",
+"〜を阻止する"
+],
+"de": [
+"provide",
+"revoke",
+"evoke"
+]
+},
+{
+"word": "provocation",
+"pos": "名",
+"meaning": "挑発、刺激",
+"ipa": "/ˌprɑːvəˈkeɪʃn/",
+"example": "The attack was a clear provocation that threatened regional stability.",
+"form": "provocation",
+"example_ja": "その攻撃は地域の安定を脅かす明白な挑発だった。",
+"level": 3,
+"derived": [
+"provoke 動 挑発する"
+],
+"dj": [
+"宥和",
+"弁明",
+"警告"
+],
+"de": [
+"vocation",
+"provision",
+"prohibition"
+]
+},
+{
+"word": "escalate",
+"pos": "動",
+"meaning": "段階的に拡大する、悪化する",
+"ipa": "/ˈeskəleɪt/",
+"example": "Fears grew that the local dispute might escalate into a full-scale war.",
+"form": "escalate",
+"example_ja": "地域的な紛争が全面戦争に拡大するのではないかという懸念が高まった。",
+"level": 3,
+"derived": [
+"escalation 名 拡大"
+],
+"dj": [
+"沈静化する",
+"終結する",
+"解決する"
+],
+"de": [
+"escape",
+"calculate",
+"evaluate"
+]
+},
+{
+"word": "retaliate",
+"pos": "動",
+"meaning": "報復する、やり返す",
+"ipa": "/rɪˈtælieɪt/",
+"example": "The country threatened to retaliate if its ships were attacked again.",
+"form": "retaliate",
+"example_ja": "その国は、再び船が攻撃されれば報復すると警告した。",
+"level": 3,
+"derived": [
+"retaliation 名 報復"
+],
+"dj": [
+"降伏する",
+"謝罪する",
+"退却する"
+],
+"de": [
+"relate",
+"alleviate",
+"reiterate"
+]
+},
+{
+"word": "retaliation",
+"pos": "名",
+"meaning": "報復、仕返し",
+"ipa": "/rɪˌtæliˈeɪʃn/",
+"example": "The bombing was seen as retaliation for the earlier attack on the port.",
+"form": "retaliation",
+"example_ja": "その爆撃は、先の港湾への攻撃に対する報復とみなされた。",
+"level": 3,
+"derived": [
+"retaliate 動 報復する"
+],
+"dj": [
+"予防",
+"和解",
+"賠償"
+],
+"de": [
+"relaxation",
+"alliteration",
+"relation"
+]
+},
+{
+"word": "hostage",
+"pos": "名",
+"meaning": "人質",
+"ipa": "/ˈhɑːstɪdʒ/",
+"example": "The rebels held several foreign workers hostage for two weeks.",
+"form": "hostage",
+"example_ja": "反乱軍は外国人労働者数人を2週間人質にとった。",
+"level": 3,
+"derived": [],
+"dj": [
+"捕虜",
+"亡命者",
+"目撃者"
+],
+"de": [
+"hostel",
+"hostile",
+"postage"
+]
+},
+{
+"word": "captive",
+"pos": "名",
+"meaning": "捕虜、とりこ",
+"ipa": "/ˈkæptɪv/",
+"example": "The captives were released after a deal between the two governments.",
+"form": "captives",
+"example_ja": "両政府の取り決めの後、捕虜たちは解放された。",
+"level": 3,
+"derived": [
+"capture 動 〜を捕らえる"
+],
+"dj": [
+"看守",
+"志願兵",
+"密使"
+],
+"de": [
+"captain",
+"active",
+"capable"
+]
+},
+{
+"word": "atrocity",
+"pos": "名",
+"meaning": "残虐行為、蛮行",
+"ipa": "/əˈtrɑːsəti/",
+"example": "The report described atrocities committed against innocent villagers.",
+"form": "atrocities",
+"example_ja": "その報告書は、罪のない村人たちに対して行われた残虐行為を述べていた。",
+"level": 3,
+"derived": [
+"atrocious 形 残虐な"
+],
+"dj": [
+"功績",
+"防衛策",
+"外交儀礼"
+],
+"de": [
+"authority",
+"audacity",
+"atmosphere"
+]
+},
+{
+"word": "massacre",
+"pos": "名",
+"meaning": "大虐殺",
+"ipa": "/ˈmæsəkər/",
+"example": "The massacre of hundreds of villagers shocked the international community.",
+"form": "massacre",
+"example_ja": "数百人の村人の大虐殺は国際社会に衝撃を与えた。",
+"level": 3,
+"derived": [
+"massacre 動 〜を虐殺する"
+],
+"dj": [
+"暴動",
+"集団脱出",
+"戦闘訓練"
+],
+"de": [
+"message",
+"massage",
+"measure"
+]
+},
+{
+"word": "genocide",
+"pos": "名",
+"meaning": "集団虐殺、ジェノサイド",
+"ipa": "/ˈdʒenəsaɪd/",
+"example": "The world promised never to allow genocide to happen again.",
+"form": "genocide",
+"example_ja": "世界は二度とジェノサイドを起こさせないと誓った。",
+"level": 3,
+"derived": [],
+"dj": [
+"自殺",
+"農薬",
+"民族移住"
+],
+"de": [
+"suicide",
+"pesticide",
+"homicide"
+]
+},
+{
+"word": "persecute",
+"pos": "動",
+"meaning": "〜を迫害する、苦しめる",
+"ipa": "/ˈpɜːrsɪkjuːt/",
+"example": "Many families fled the country because the regime persecuted religious minorities.",
+"form": "persecuted",
+"example_ja": "政権が宗教的少数派を迫害したため、多くの家族が国外へ逃れた。",
+"level": 3,
+"derived": [
+"persecution 名 迫害"
+],
+"dj": [
+"〜を保護する",
+"〜を追跡調査する",
+"〜を起訴する"
+],
+"de": [
+"prosecute",
+"persuade",
+"pursue"
+]
+},
+{
+"word": "persecution",
+"pos": "名",
+"meaning": "迫害",
+"ipa": "/ˌpɜːrsɪˈkjuːʃn/",
+"example": "He escaped religious persecution and settled in a new country.",
+"form": "persecution",
+"example_ja": "彼は宗教的迫害を逃れ、新しい国に定住した。",
+"level": 3,
+"derived": [
+"persecute 動 迫害する"
+],
+"dj": [
+"訴追",
+"忍耐",
+"保護"
+],
+"de": [
+"prosecution",
+"persuasion",
+"execution"
+]
+},
+{
+"word": "exile",
+"pos": "名",
+"meaning": "亡命、国外追放",
+"ipa": "/ˈeɡzaɪl/",
+"example": "The former leader lived in exile for more than twenty years.",
+"form": "exile",
+"example_ja": "その元指導者は20年以上亡命生活を送った。",
+"level": 3,
+"derived": [
+"exile 動 〜を追放する"
+],
+"dj": [
+"投獄",
+"隠居",
+"引退"
+],
+"de": [
+"exit",
+"excite",
+"exhale"
+]
+},
+{
+"word": "asylum",
+"pos": "名",
+"meaning": "(政治的)亡命、庇護、保護施設",
+"ipa": "/əˈsaɪləm/",
+"example": "The writer was granted political asylum after criticizing his government.",
+"form": "asylum",
+"example_ja": "その作家は政府を批判した後、政治的庇護を認められた。",
+"level": 3,
+"derived": [],
+"dj": [
+"国籍",
+"通行許可",
+"市民権の剥奪"
+],
+"de": [
+"asthma",
+"assume",
+"assembly"
+]
+},
+{
+"word": "evacuate",
+"pos": "動",
+"meaning": "〜を避難させる、立ち退く",
+"ipa": "/ɪˈvækjueɪt/",
+"example": "Thousands of residents were evacuated before the fighting reached the town.",
+"form": "evacuated",
+"example_ja": "戦闘が町に達する前に、何千人もの住民が避難した。",
+"level": 3,
+"derived": [
+"evacuation 名 避難"
+],
+"dj": [
+"〜を閉じ込める",
+"〜を逮捕する",
+"〜を勧誘する"
+],
+"de": [
+"evaluate",
+"evaporate",
+"educate"
+]
+},
+{
+"word": "displace",
+"pos": "動",
+"meaning": "〜を追い出す、取って代わる",
+"ipa": "/dɪsˈpleɪs/",
+"example": "The war displaced more than a million people from their homes.",
+"form": "displaced",
+"example_ja": "戦争により100万人以上が家を追われた。",
+"level": 3,
+"derived": [
+"displacement 名 強制移動"
+],
+"dj": [
+"〜を雇用する",
+"〜を再定住させる",
+"〜を支援する"
+],
+"de": [
+"display",
+"misplace",
+"replace"
+]
+},
+{
+"word": "devastate",
+"pos": "動",
+"meaning": "〜を荒廃させる、打ちのめす",
+"ipa": "/ˈdevəsteɪt/",
+"example": "The long war devastated the economy and left millions in poverty.",
+"form": "devastated",
+"example_ja": "長い戦争は経済を荒廃させ、何百万人もを貧困に陥れた。",
+"level": 3,
+"derived": [
+"devastation 名 荒廃"
+],
+"dj": [
+"〜を再建する",
+"〜を拡張する",
+"〜を封鎖する"
+],
+"de": [
+"devote",
+"devalue",
+"demonstrate"
+]
+},
+{
+"word": "devastation",
+"pos": "名",
+"meaning": "荒廃、惨状",
+"ipa": "/ˌdevəˈsteɪʃn/",
+"example": "Reporters were shocked by the devastation they saw in the bombed city.",
+"form": "devastation",
+"example_ja": "記者たちは爆撃された都市で目にした惨状に衝撃を受けた。",
+"level": 3,
+"derived": [
+"devastate 動 荒廃させる"
+],
+"dj": [
+"復興",
+"開発",
+"繁栄"
+],
+"de": [
+"devotion",
+"deviation",
+"destination"
+]
+},
+{
+"word": "turmoil",
+"pos": "名",
+"meaning": "混乱、騒乱",
+"ipa": "/ˈtɜːrmɔɪl/",
+"example": "The country fell into turmoil after the president was killed.",
+"form": "turmoil",
+"example_ja": "大統領が殺害された後、その国は混乱に陥った。",
+"level": 3,
+"derived": [],
+"dj": [
+"安定",
+"停滞",
+"繁栄"
+],
+"de": [
+"turnover",
+"tumult",
+"toil"
+]
+},
+{
+"word": "unrest",
+"pos": "名",
+"meaning": "社会不安、騒乱",
+"ipa": "/ʌnˈrest/",
+"example": "Rising food prices led to widespread social unrest across the country.",
+"form": "unrest",
+"example_ja": "食料価格の上昇は、全国に広がる社会不安を招いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"休息",
+"秩序",
+"連帯"
+],
+"de": [
+"upset",
+"unlock",
+"unrule"
+]
+},
+{
+"word": "riot",
+"pos": "名",
+"meaning": "暴動",
+"ipa": "/ˈraɪət/",
+"example": "A riot broke out in the capital after the election results were announced.",
+"form": "riot",
+"example_ja": "選挙結果の発表後、首都で暴動が起きた。",
+"level": 3,
+"derived": [
+"riot 動 暴動を起こす"
+],
+"dj": [
+"行進",
+"集会",
+"革命"
+],
+"de": [
+"rival",
+"right",
+"rite"
+]
+},
+{
+"word": "militia",
+"pos": "名",
+"meaning": "民兵(組織)",
+"ipa": "/məˈlɪʃə/",
+"example": "Local militias controlled many roads in the northern part of the country.",
+"form": "militias",
+"example_ja": "地元の民兵組織が、国の北部の多くの道路を支配していた。",
+"level": 3,
+"derived": [
+"military 形 軍の"
+],
+"dj": [
+"正規軍",
+"警察",
+"外人部隊"
+],
+"de": [
+"militant",
+"malice",
+"politics"
+]
+},
+{
+"word": "guerrilla",
+"pos": "名",
+"meaning": "ゲリラ兵、遊撃隊",
+"ipa": "/ɡəˈrɪlə/",
+"example": "Guerrilla fighters hid in the jungle and attacked supply lines.",
+"form": "Guerrilla",
+"example_ja": "ゲリラ兵はジャングルに潜み、補給路を攻撃した。",
+"level": 3,
+"derived": [],
+"dj": [
+"海軍",
+"空挺部隊",
+"工兵"
+],
+"de": [
+"gorilla",
+"grille",
+"guardian"
+]
+},
+{
+"word": "ambush",
+"pos": "名",
+"meaning": "待ち伏せ、待ち伏せ攻撃",
+"ipa": "/ˈæmbʊʃ/",
+"example": "The convoy was caught in an ambush on the mountain road.",
+"form": "ambush",
+"example_ja": "車列は山道で待ち伏せ攻撃に遭った。",
+"level": 3,
+"derived": [
+"ambush 動 待ち伏せする"
+],
+"dj": [
+"正面攻撃",
+"護衛",
+"偵察"
+],
+"de": [
+"ambition",
+"amuse",
+"bush"
+]
+},
+{
+"word": "raid",
+"pos": "名",
+"meaning": "急襲、奇襲",
+"ipa": "/reɪd/",
+"example": "Early in the morning, soldiers carried out a raid on the enemy camp.",
+"form": "raid",
+"example_ja": "早朝、兵士たちは敵の野営地への奇襲を行った。",
+"level": 2,
+"derived": [
+"raid 動 〜を急襲する"
+],
+"dj": [
+"包囲",
+"停戦",
+"降伏"
+],
+"de": [
+"raise",
+"rain",
+"rapid"
+]
+},
+{
+"word": "fortress",
+"pos": "名",
+"meaning": "要塞、とりで",
+"ipa": "/ˈfɔːrtrəs/",
+"example": "The ancient fortress stood on a hill overlooking the whole valley.",
+"form": "fortress",
+"example_ja": "その古代の要塞は、谷全体を見下ろす丘の上に立っていた。",
+"level": 3,
+"derived": [
+"fortify 動 〜を要塞化する"
+],
+"dj": [
+"宮殿",
+"港湾",
+"兵器庫"
+],
+"de": [
+"fortune",
+"fatigue",
+"fortitude"
+]
+},
+{
+"word": "blockade",
+"pos": "名",
+"meaning": "封鎖",
+"ipa": "/blɑːˈkeɪd/",
+"example": "The naval blockade cut off food and fuel supplies to the island.",
+"form": "blockade",
+"example_ja": "海上封鎖によって、島への食料と燃料の供給が絶たれた。",
+"level": 3,
+"derived": [
+"blockade 動 〜を封鎖する"
+],
+"dj": [
+"解放",
+"輸送",
+"護衛"
+],
+"de": [
+"barricade",
+"brigade",
+"parade"
+]
+},
+{
+"word": "conscription",
+"pos": "名",
+"meaning": "徴兵(制度)",
+"ipa": "/kənˈskrɪpʃn/",
+"example": "Conscription was introduced when the country faced a serious threat.",
+"form": "Conscription",
+"example_ja": "その国が深刻な脅威に直面した際、徴兵制が導入された。",
+"level": 3,
+"derived": [
+"conscript 動 〜を徴兵する"
+],
+"dj": [
+"志願",
+"退役",
+"動員解除"
+],
+"de": [
+"description",
+"prescription",
+"consumption"
+]
+},
+{
+"word": "veteran",
+"pos": "名",
+"meaning": "退役軍人、ベテラン",
+"ipa": "/ˈvetərən/",
+"example": "The veteran told students about his experiences in the war.",
+"form": "veteran",
+"example_ja": "その退役軍人は学生たちに自分の戦争体験を語った。",
+"level": 3,
+"derived": [],
+"dj": [
+"新兵",
+"将軍",
+"傭兵"
+],
+"de": [
+"veterinary",
+"vegetarian",
+"volunteer"
+]
+},
+{
+"word": "soldier",
+"pos": "名",
+"meaning": "兵士、軍人",
+"ipa": "/ˈsoʊldʒər/",
+"example": "The young soldier wrote letters to his family every week.",
+"form": "soldier",
+"example_ja": "その若い兵士は毎週家族に手紙を書いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"警察官",
+"消防士",
+"船員"
+],
+"de": [
+"solder",
+"shoulder",
+"solitude"
+]
+},
+{
+"word": "victor",
+"pos": "名",
+"meaning": "勝利者、戦勝者",
+"ipa": "/ˈvɪktər/",
+"example": "History is often written by the victors of a war.",
+"form": "victors",
+"example_ja": "歴史はしばしば戦争の勝者によって書かれる。",
+"level": 3,
+"derived": [
+"victory 名 勝利"
+],
+"dj": [
+"敗者",
+"傍観者",
+"審判"
+],
+"de": [
+"victim",
+"vector",
+"visitor"
+]
+},
+{
+"word": "triumph",
+"pos": "名",
+"meaning": "大勝利、勝利の喜び",
+"ipa": "/ˈtraɪʌmf/",
+"example": "The peace agreement was hailed as a triumph of diplomacy.",
+"form": "triumph",
+"example_ja": "その和平合意は外交の大勝利と称えられた。",
+"level": 3,
+"derived": [
+"triumphant 形 勝ち誇った"
+],
+"dj": [
+"敗北",
+"妥協",
+"試練"
+],
+"de": [
+"trophy",
+"trumpet",
+"tribute"
+]
+},
+{
+"word": "defeat",
+"pos": "名",
+"meaning": "敗北、打倒",
+"ipa": "/dɪˈfiːt/",
+"example": "The army suffered a crushing defeat and lost control of the capital.",
+"form": "defeat",
+"example_ja": "軍は壊滅的な敗北を喫し、首都の支配を失った。",
+"level": 2,
+"derived": [
+"defeat 動 〜を打ち負かす"
+],
+"dj": [
+"勝利",
+"休戦",
+"逃亡"
+],
+"de": [
+"defect",
+"deceit",
+"defense"
+]
+},
+{
+"word": "overthrow",
+"pos": "動",
+"meaning": "〜を打倒する、くつがえす",
+"ipa": "/ˌoʊvərˈθroʊ/",
+"example": "A group of officers tried to overthrow the government in the middle of the night.",
+"form": "overthrow",
+"example_ja": "将校の一団が真夜中に政府を打倒しようとした。",
+"level": 3,
+"derived": [
+"overthrow 名 打倒"
+],
+"dj": [
+"〜を支持する",
+"〜を選出する",
+"〜を承認する"
+],
+"de": [
+"overlook",
+"overcome",
+"overturn"
+]
+},
+{
+"word": "coup",
+"pos": "名",
+"meaning": "クーデター、政変",
+"ipa": "/kuː/",
+"example": "The military staged a coup and took control of the television station.",
+"form": "coup",
+"example_ja": "軍はクーデターを起こし、テレビ局を掌握した。",
+"level": 3,
+"derived": [],
+"dj": [
+"総選挙",
+"国民投票",
+"弾劾"
+],
+"de": [
+"cope",
+"coupon",
+"cue"
+]
+},
+{
+"word": "civilian",
+"pos": "名",
+"meaning": "民間人、一般市民",
+"ipa": "/səˈvɪljən/",
+"example": "Most of the people killed in the attack were civilians.",
+"form": "civilians",
+"example_ja": "その攻撃で亡くなった人々の大半は民間人だった。",
+"level": 2,
+"derived": [
+"civil 形 市民の"
+],
+"dj": [
+"兵士",
+"政治家",
+"外交官"
+],
+"de": [
+"civilization",
+"musician",
+"physician"
+]
+},
+{
+"word": "humanitarian",
+"pos": "形",
+"meaning": "人道的な、人道主義の",
+"ipa": "/hjuːˌmænɪˈteriən/",
+"example": "Humanitarian groups delivered food and medicine to the war zone.",
+"form": "Humanitarian",
+"example_ja": "人道支援団体が戦闘地域に食料と医薬品を届けた。",
+"level": 3,
+"derived": [
+"humanity 名 人類、人間性"
+],
+"dj": [
+"軍事的な",
+"官僚的な",
+"営利的な"
+],
+"de": [
+"humanistic",
+"vegetarian",
+"authoritarian"
+]
+},
+{
+"word": "famine",
+"pos": "名",
+"meaning": "飢饉、深刻な食糧不足",
+"ipa": "/ˈfæmɪn/",
+"example": "War and drought together caused a terrible famine in the region.",
+"form": "famine",
+"example_ja": "戦争と干ばつが重なり、その地域に恐ろしい飢饉が起きた。",
+"level": 3,
+"derived": [],
+"dj": [
+"疫病",
+"洪水",
+"不況"
+],
+"de": [
+"famous",
+"feminine",
+"fashion"
+]
+},
+{
+"word": "ravage",
+"pos": "動",
+"meaning": "〜を荒らす、荒廃させる",
+"ipa": "/ˈrævɪdʒ/",
+"example": "Years of civil war ravaged the once prosperous country.",
+"form": "ravaged",
+"example_ja": "何年にもわたる内戦が、かつて繁栄していた国を荒廃させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を復興させる",
+"〜を略奪する",
+"〜を占領する"
+],
+"de": [
+"ravel",
+"rage",
+"manage"
+]
+},
+{
+"word": "plunder",
+"pos": "動",
+"meaning": "〜を略奪する、強奪する",
+"ipa": "/ˈplʌndər/",
+"example": "Soldiers plundered the villages and took everything of value.",
+"form": "plundered",
+"example_ja": "兵士たちは村々を略奪し、価値のあるものをすべて奪った。",
+"level": 3,
+"derived": [
+"plunder 名 略奪"
+],
+"dj": [
+"〜を放火する",
+"〜を破壊する",
+"〜を護衛する"
+],
+"de": [
+"wonder",
+"blunder",
+"plunge"
+]
+},
+{
+"word": "annex",
+"pos": "動",
+"meaning": "〜を併合する",
+"ipa": "/əˈneks/",
+"example": "The country annexed the neighboring region after a brief military campaign.",
+"form": "annexed",
+"example_ja": "その国は短期間の軍事作戦の後、隣接地域を併合した。",
+"level": 3,
+"derived": [
+"annexation 名 併合"
+],
+"dj": [
+"〜を分割する",
+"〜を解放する",
+"〜を放棄する"
+],
+"de": [
+"annual",
+"announce",
+"attach"
+]
+},
+{
+"word": "secede",
+"pos": "動",
+"meaning": "(連邦などから)脱退する、分離独立する",
+"ipa": "/sɪˈsiːd/",
+"example": "Several southern states voted to secede from the union.",
+"form": "secede",
+"example_ja": "南部のいくつかの州は連邦からの脱退を票決した。",
+"level": 3,
+"derived": [
+"secession 名 分離"
+],
+"dj": [
+"〜に加盟する",
+"〜に併合される",
+"〜と統合する"
+],
+"de": [
+"succeed",
+"precede",
+"concede"
+]
+},
+{
+"word": "partition",
+"pos": "名",
+"meaning": "分割、仕切り",
+"ipa": "/pɑːrˈtɪʃn/",
+"example": "The partition of the country left many families separated by a new border.",
+"form": "partition",
+"example_ja": "国の分割により、多くの家族が新しい国境で引き離された。",
+"level": 3,
+"derived": [
+"partition 動 〜を分割する"
+],
+"dj": [
+"統一",
+"併合",
+"合併"
+],
+"de": [
+"petition",
+"position",
+"repetition"
+]
+},
+{
+"word": "espionage",
+"pos": "名",
+"meaning": "スパイ活動、諜報",
+"ipa": "/ˈespiənɑːʒ/",
+"example": "He was arrested on charges of espionage and sentenced to ten years in prison.",
+"form": "espionage",
+"example_ja": "彼はスパイ容疑で逮捕され、懲役10年を言い渡された。",
+"level": 3,
+"derived": [
+"spy 名 スパイ"
+],
+"dj": [
+"軍事演習",
+"外交儀礼",
+"報道規制"
+],
+"de": [
+"espresso",
+"sabotage",
+"espouse"
+]
+},
+{
+"word": "spy",
+"pos": "名",
+"meaning": "スパイ、密偵",
+"ipa": "/spaɪ/",
+"example": "The spy sent secret information about the army to a foreign government.",
+"form": "spy",
+"example_ja": "そのスパイは軍に関する機密情報を外国政府に送った。",
+"level": 2,
+"derived": [
+"spy 動 スパイをする"
+],
+"dj": [
+"警備員",
+"報道記者",
+"亡命者"
+],
+"de": [
+"sky",
+"spa",
+"spell"
+]
+},
+{
+"word": "infiltrate",
+"pos": "動",
+"meaning": "〜に潜入する、浸透する",
+"ipa": "/ˈɪnfɪltreɪt/",
+"example": "Agents tried to infiltrate the group to learn about its plans.",
+"form": "infiltrate",
+"example_ja": "工作員たちは計画を探るため、その集団に潜入しようとした。",
+"level": 3,
+"derived": [
+"infiltration 名 潜入"
+],
+"dj": [
+"〜を解散させる",
+"〜を包囲する",
+"〜を指揮する"
+],
+"de": [
+"filtrate",
+"illustrate",
+"inflate"
+]
+},
+{
+"word": "rival",
+"pos": "名",
+"meaning": "競争相手、ライバル",
+"ipa": "/ˈraɪvl/",
+"example": "The two powers were rivals for control of the region's oil.",
+"form": "rivals",
+"example_ja": "2つの大国は、その地域の石油の支配権を争うライバルだった。",
+"level": 2,
+"derived": [
+"rivalry 名 競争"
+],
+"dj": [
+"同盟者",
+"仲介者",
+"後継者"
+],
+"de": [
+"arrival",
+"revival",
+"rifle"
+]
+},
+{
+"word": "rivalry",
+"pos": "名",
+"meaning": "競争、対抗意識",
+"ipa": "/ˈraɪvlri/",
+"example": "The rivalry between the two superpowers shaped world politics for decades.",
+"form": "rivalry",
+"example_ja": "2つの超大国の対立は、数十年にわたり世界政治を形づくった。",
+"level": 3,
+"derived": [
+"rival 名 競争相手"
+],
+"dj": [
+"協力",
+"同盟",
+"平等"
+],
+"de": [
+"revelry",
+"royalty",
+"arrival"
+]
+},
+{
+"word": "accord",
+"pos": "名",
+"meaning": "合意、協定",
+"ipa": "/əˈkɔːrd/",
+"example": "The two leaders reached a peace accord after three days of talks.",
+"form": "accord",
+"example_ja": "両首脳は3日間の協議の末、和平合意に達した。",
+"level": 3,
+"derived": [
+"accord 動 〜を一致させる"
+],
+"dj": [
+"決裂",
+"宣戦布告",
+"最後通告"
+],
+"de": [
+"record",
+"accent",
+"discord"
+]
+},
+{
+"word": "pact",
+"pos": "名",
+"meaning": "協定、条約",
+"ipa": "/pækt/",
+"example": "The nations signed a security pact to protect one another from attack.",
+"form": "pact",
+"example_ja": "諸国は互いを攻撃から守るための安全保障協定に署名した。",
+"level": 3,
+"derived": [],
+"dj": [
+"宣言",
+"制裁",
+"提案"
+],
+"de": [
+"pack",
+"fact",
+"pace"
+]
+},
+{
+"word": "concession",
+"pos": "名",
+"meaning": "譲歩、特権",
+"ipa": "/kənˈseʃn/",
+"example": "Neither side was willing to make any concessions during the talks.",
+"form": "concessions",
+"example_ja": "協議の間、どちらの側も譲歩しようとしなかった。",
+"level": 3,
+"derived": [
+"concede 動 譲歩する"
+],
+"dj": [
+"抗議",
+"要求",
+"拒否"
+],
+"de": [
+"confession",
+"conception",
+"session"
+]
+},
+{
+"word": "embassy",
+"pos": "名",
+"meaning": "大使館",
+"ipa": "/ˈembəsi/",
+"example": "Protesters gathered outside the embassy to demand the release of prisoners.",
+"form": "embassy",
+"example_ja": "抗議者たちは捕虜の釈放を求めて大使館の外に集まった。",
+"level": 2,
+"derived": [
+"ambassador 名 大使"
+],
+"dj": [
+"領事館",
+"議事堂",
+"裁判所"
+],
+"de": [
+"embargo",
+"embrace",
+"emergency"
+]
+},
+{
+"word": "bloc",
+"pos": "名",
+"meaning": "(政治・経済上の)ブロック、連合",
+"ipa": "/blɑːk/",
+"example": "The countries formed a trade bloc to strengthen their economic power.",
+"form": "bloc",
+"example_ja": "それらの国々は経済力を強めるため、貿易ブロックを形成した。",
+"level": 3,
+"derived": [],
+"dj": [
+"障壁",
+"禁輸",
+"分割"
+],
+"de": [
+"block",
+"blog",
+"bloom"
+]
+},
+{
+"word": "pacifism",
+"pos": "名",
+"meaning": "平和主義",
+"ipa": "/ˈpæsəfɪzəm/",
+"example": "His pacifism led him to refuse to take part in the war.",
+"form": "pacifism",
+"example_ja": "平和主義のため、彼は戦争への参加を拒んだ。",
+"level": 3,
+"derived": [
+"pacifist 名 平和主義者"
+],
+"dj": [
+"軍国主義",
+"民族主義",
+"孤立主義"
+],
+"de": [
+"pessimism",
+"specifism",
+"patriotism"
+]
+},
+{
+"word": "military",
+"pos": "形",
+"meaning": "軍の、軍事の",
+"ipa": "/ˈmɪləteri/",
+"example": "The military leaders met to discuss the plan for the new operation.",
+"form": "military",
+"example_ja": "軍の指導者たちは新たな作戦の計画を話し合うために集まった。",
+"level": 2,
+"derived": [
+"militarism 名 軍国主義"
+],
+"dj": [
+"民間の",
+"外交の",
+"行政の"
+],
+"de": [
+"millionaire",
+"militant",
+"ministry"
+]
+},
+{
+"word": "armed",
+"pos": "形",
+"meaning": "武装した、武力による",
+"ipa": "/ɑːrmd/",
+"example": "Armed groups blocked the main road leading to the capital.",
+"form": "Armed",
+"example_ja": "武装集団が首都へ通じる幹線道路を封鎖した。",
+"level": 2,
+"derived": [
+"arm 動 〜を武装させる"
+],
+"dj": [
+"非武装の",
+"負傷した",
+"軍事訓練を受けた"
+],
+"de": [
+"alarmed",
+"aimed",
+"charmed"
+]
+},
+{
+"word": "peaceful",
+"pos": "形",
+"meaning": "平和的な、穏やかな",
+"ipa": "/ˈpiːsfl/",
+"example": "The two countries agreed to find a peaceful solution to the dispute.",
+"form": "peaceful",
+"example_ja": "両国は紛争の平和的解決を見出すことで合意した。",
+"level": 1,
+"derived": [
+"peace 名 平和"
+],
+"dj": [
+"暴力的な",
+"攻撃的な",
+"好戦的な"
+],
+"de": [
+"powerful",
+"playful",
+"painful"
+]
+},
+{
+"word": "wartime",
+"pos": "名",
+"meaning": "戦時、戦争中",
+"ipa": "/ˈwɔːrtaɪm/",
+"example": "Food was strictly rationed in wartime to make sure everyone had enough.",
+"form": "wartime",
+"example_ja": "戦時中は、誰もが十分に食べられるよう食料は厳しく配給制だった。",
+"level": 2,
+"derived": [
+"peacetime 名 平時"
+],
+"dj": [
+"平時",
+"停戦中",
+"休暇中"
+],
+"de": [
+"wintertime",
+"daytime",
+"sometime"
+]
+},
+{
+"word": "militarism",
+"pos": "名",
+"meaning": "軍国主義",
+"ipa": "/ˈmɪlətərɪzəm/",
+"example": "The rise of militarism in the 1930s pushed the country toward war.",
+"form": "militarism",
+"example_ja": "1930年代の軍国主義の台頭は、その国を戦争へと向かわせた。",
+"level": 3,
+"derived": [
+"military 形 軍の"
+],
+"dj": [
+"平和主義",
+"民主主義",
+"全体主義"
+],
+"de": [
+"militancy",
+"materialism",
+"imperialism"
+]
+},
+{
+"word": "allied",
+"pos": "形",
+"meaning": "同盟した、連合国の",
+"ipa": "/ˈælaɪd/",
+"example": "Allied forces landed on the coast early in the morning.",
+"form": "Allied",
+"example_ja": "連合軍は早朝に海岸に上陸した。",
+"level": 2,
+"derived": [
+"ally 名 同盟国"
+],
+"dj": [
+"敵対した",
+"中立の",
+"独立した"
+],
+"de": [
+"alleyed",
+"applied",
+"allowed"
+]
+},
+{
+"word": "garrison",
+"pos": "名",
+"meaning": "守備隊、駐屯地",
+"ipa": "/ˈɡærɪsn/",
+"example": "A small garrison guarded the border town against sudden attacks.",
+"form": "garrison",
+"example_ja": "小さな守備隊が、突然の攻撃から国境の町を守っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"義勇軍",
+"艦隊",
+"捕虜収容所"
+],
+"de": [
+"garrulous",
+"carriage",
+"guardian"
+]
+},
+{
+"word": "strife",
+"pos": "名",
+"meaning": "争い、対立",
+"ipa": "/straɪf/",
+"example": "Ethnic strife has troubled the region for generations.",
+"form": "strife",
+"example_ja": "民族間の争いは何世代にもわたってその地域を悩ませてきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"協調",
+"繁栄",
+"秩序"
+],
+"de": [
+"stripe",
+"strike",
+"strive"
+]
+},
+{
+"word": "menace",
+"pos": "名",
+"meaning": "脅威、危険なもの",
+"ipa": "/ˈmenəs/",
+"example": "Many leaders see terrorism as a menace to world peace.",
+"form": "menace",
+"example_ja": "多くの指導者はテロリズムを世界平和への脅威だとみなしている。",
+"level": 3,
+"derived": [
+"menace 動 〜を脅かす"
+],
+"dj": [
+"救済",
+"利益",
+"保証"
+],
+"de": [
+"mention",
+"manage",
+"menu"
+]
+}
+]

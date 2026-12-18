@@ -1,0 +1,2546 @@
+[
+{
+"word": "cheerful",
+"pos": "形",
+"meaning": "陽気な、機嫌のよい",
+"ipa": "/ˈtʃɪrfəl/",
+"example": "The cheerful waiter greeted every customer with a big smile.",
+"form": "cheerful",
+"example_ja": "陽気なウェイターはすべての客に満面の笑みで挨拶した。",
+"level": 1,
+"derived": [
+"cheer 動 〜を元気づける",
+"cheerfully 副 陽気に"
+],
+"dj": [
+"怒りっぽい",
+"臆病な",
+"退屈な"
+],
+"de": [
+"careful",
+"fearful",
+"tearful"
+]
+},
+{
+"word": "gloomy",
+"pos": "形",
+"meaning": "憂うつな、暗い",
+"ipa": "/ˈɡluːmi/",
+"example": "He felt gloomy about his future after failing the entrance exam.",
+"form": "gloomy",
+"example_ja": "入試に落ちた後、彼は将来について憂うつな気分になった。",
+"level": 2,
+"derived": [
+"gloom 名 暗がり、憂うつ"
+],
+"dj": [
+"陽気な",
+"誇らしい",
+"穏やかな"
+],
+"de": [
+"glossy",
+"groomy",
+"lonely"
+]
+},
+{
+"word": "anxious",
+"pos": "形",
+"meaning": "心配して、切望して",
+"ipa": "/ˈæŋkʃəs/",
+"example": "Many students feel anxious before an important test.",
+"form": "anxious",
+"example_ja": "多くの生徒は大切な試験の前に不安を感じる。",
+"level": 2,
+"derived": [
+"anxiously 副 心配して"
+],
+"dj": [
+"退屈して",
+"満足して",
+"腹を立てて"
+],
+"de": [
+"anxiety",
+"curious",
+"nervous"
+]
+},
+{
+"word": "nervous",
+"pos": "形",
+"meaning": "緊張した、神経質な",
+"ipa": "/ˈnɝːvəs/",
+"example": "I always get nervous when I have to speak in public.",
+"form": "nervous",
+"example_ja": "人前で話さなければならないとき、私はいつも緊張する。",
+"level": 1,
+"derived": [
+"nervously 副 緊張して"
+],
+"dj": [
+"眠い",
+"親切な",
+"退屈な"
+],
+"de": [
+"nerve",
+"various",
+"anxious"
+]
+},
+{
+"word": "jealous",
+"pos": "形",
+"meaning": "嫉妬深い、うらやんで",
+"ipa": "/ˈdʒeləs/",
+"example": "She was jealous of her sister's success in school.",
+"form": "jealous",
+"example_ja": "彼女は妹の学校での成功をうらやんだ。",
+"level": 2,
+"derived": [
+"jealousy 名 嫉妬"
+],
+"dj": [
+"感謝して",
+"誇りに思って",
+"無関心で"
+],
+"de": [
+"zealous",
+"generous",
+"envious"
+]
+},
+{
+"word": "lonely",
+"pos": "形",
+"meaning": "孤独な、寂しい",
+"ipa": "/ˈloʊnli/",
+"example": "Many elderly people living alone feel lonely at night.",
+"form": "lonely",
+"example_ja": "一人暮らしの多くの高齢者は夜に寂しさを感じる。",
+"level": 1,
+"derived": [
+"loneliness 名 孤独"
+],
+"dj": [
+"騒がしい",
+"人気のある",
+"忙しい"
+],
+"de": [
+"lovely",
+"lively",
+"gloomy"
+]
+},
+{
+"word": "shy",
+"pos": "形",
+"meaning": "内気な、恥ずかしがりの",
+"ipa": "/ʃaɪ/",
+"example": "The shy boy hid behind his mother when the guests arrived.",
+"form": "shy",
+"example_ja": "内気な男の子は客が来たとき母親の後ろに隠れた。",
+"level": 1,
+"derived": [
+"shyness 名 内気"
+],
+"dj": [
+"大胆な",
+"騒がしい",
+"礼儀正しい"
+],
+"de": [
+"sly",
+"shine",
+"sky"
+]
+},
+{
+"word": "brave",
+"pos": "形",
+"meaning": "勇敢な",
+"ipa": "/breɪv/",
+"example": "The brave firefighter rushed into the burning house to save the child.",
+"form": "brave",
+"example_ja": "勇敢な消防士は子どもを救うため燃える家に飛び込んだ。",
+"level": 1,
+"derived": [
+"bravery 名 勇気",
+"bravely 副 勇敢に"
+],
+"dj": [
+"臆病な",
+"賢い",
+"やさしい"
+],
+"de": [
+"grave",
+"brief",
+"crave"
+]
+},
+{
+"word": "cowardly",
+"pos": "形",
+"meaning": "臆病な、卑怯な",
+"ipa": "/ˈkaʊɚdli/",
+"example": "It was cowardly of him to run away from the problem.",
+"form": "cowardly",
+"example_ja": "問題から逃げるなんて彼は卑怯だった。",
+"level": 3,
+"derived": [
+"coward 名 臆病者"
+],
+"dj": [
+"勇敢な",
+"のんきな",
+"正直な"
+],
+"de": [
+"cordial",
+"coarsely",
+"timid"
+]
+},
+{
+"word": "stubborn",
+"pos": "形",
+"meaning": "頑固な、強情な",
+"ipa": "/ˈstʌbɚn/",
+"example": "My grandfather is too stubborn to admit that he was wrong.",
+"form": "stubborn",
+"example_ja": "祖父は頑固すぎて自分の間違いを認めない。",
+"level": 2,
+"derived": [
+"stubbornly 副 頑固に"
+],
+"dj": [
+"素直な",
+"気前のよい",
+"退屈な"
+],
+"de": [
+"stumble",
+"suburban",
+"sturdy"
+]
+},
+{
+"word": "honest",
+"pos": "形",
+"meaning": "正直な、誠実な",
+"ipa": "/ˈɑːnɪst/",
+"example": "An honest person always tells the truth, even when it is difficult.",
+"form": "honest",
+"example_ja": "正直な人は難しいときでも常に真実を話す。",
+"level": 1,
+"derived": [
+"honesty 名 正直",
+"honestly 副 正直に"
+],
+"dj": [
+"ずるい",
+"臆病な",
+"けちな"
+],
+"de": [
+"honor",
+"modest",
+"harvest"
+]
+},
+{
+"word": "selfish",
+"pos": "形",
+"meaning": "自分勝手な、利己的な",
+"ipa": "/ˈselfɪʃ/",
+"example": "It is selfish to take the last piece of cake without asking.",
+"form": "selfish",
+"example_ja": "聞かずに最後のケーキを取るのは自分勝手だ。",
+"level": 1,
+"derived": [
+"selfishness 名 わがまま"
+],
+"dj": [
+"寛大な",
+"孤独な",
+"勤勉な"
+],
+"de": [
+"selfless",
+"foolish",
+"stylish"
+]
+},
+{
+"word": "greedy",
+"pos": "形",
+"meaning": "欲張りな、貪欲な",
+"ipa": "/ˈɡriːdi/",
+"example": "The greedy king wanted more gold than he could ever use.",
+"form": "greedy",
+"example_ja": "欲深い王は使い切れないほどの金を欲しがった。",
+"level": 2,
+"derived": [
+"greed 名 強欲"
+],
+"dj": [
+"気前のよい",
+"空腹の",
+"陽気な"
+],
+"de": [
+"growing",
+"needy",
+"steady"
+]
+},
+{
+"word": "lazy",
+"pos": "形",
+"meaning": "怠惰な、無精な",
+"ipa": "/ˈleɪzi/",
+"example": "He was too lazy to clean his room even on weekends.",
+"form": "lazy",
+"example_ja": "彼は週末でさえ部屋を掃除しないほど怠け者だった。",
+"level": 1,
+"derived": [
+"laziness 名 怠惰"
+],
+"dj": [
+"勤勉な",
+"眠たい",
+"疲れた"
+],
+"de": [
+"crazy",
+"lucky",
+"lady"
+]
+},
+{
+"word": "diligent",
+"pos": "形",
+"meaning": "勤勉な、熱心な",
+"ipa": "/ˈdɪlɪdʒənt/",
+"example": "She is a diligent student who studies every day after school.",
+"form": "diligent",
+"example_ja": "彼女は放課後毎日勉強する勤勉な生徒だ。",
+"level": 2,
+"derived": [
+"diligence 名 勤勉",
+"diligently 副 熱心に"
+],
+"dj": [
+"怠惰な",
+"聡明な",
+"従順な"
+],
+"de": [
+"intelligent",
+"indulgent",
+"negligent"
+]
+},
+{
+"word": "clever",
+"pos": "形",
+"meaning": "利口な、巧みな",
+"ipa": "/ˈklevɚ/",
+"example": "The clever fox found a way to open the farmer's gate.",
+"form": "clever",
+"example_ja": "利口なキツネは農夫の門を開ける方法を見つけた。",
+"level": 1,
+"derived": [
+"cleverly 副 利口に"
+],
+"dj": [
+"愚かな",
+"勇敢な",
+"正直な"
+],
+"de": [
+"clear",
+"lever",
+"cleaver"
+]
+},
+{
+"word": "foolish",
+"pos": "形",
+"meaning": "愚かな、ばかげた",
+"ipa": "/ˈfuːlɪʃ/",
+"example": "It would be foolish to ignore the doctor's advice.",
+"form": "foolish",
+"example_ja": "医者の助言を無視するのは愚かだろう。",
+"level": 1,
+"derived": [
+"fool 名 愚か者",
+"foolishly 副 愚かにも"
+],
+"dj": [
+"賢明な",
+"冷静な",
+"親切な"
+],
+"de": [
+"selfish",
+"stylish",
+"fuel"
+]
+},
+{
+"word": "wise",
+"pos": "形",
+"meaning": "賢明な、思慮深い",
+"ipa": "/waɪz/",
+"example": "It was wise of you to save some money for emergencies.",
+"form": "wise",
+"example_ja": "緊急時に備えてお金を貯めておいたのは賢明だった。",
+"level": 1,
+"derived": [
+"wisely 副 賢明に"
+],
+"dj": [
+"軽率な",
+"裕福な",
+"けちな"
+],
+"de": [
+"wide",
+"wish",
+"rise"
+]
+},
+{
+"word": "gentle",
+"pos": "形",
+"meaning": "優しい、穏やかな",
+"ipa": "/ˈdʒentl/",
+"example": "The gentle nurse spoke softly to the frightened patient.",
+"form": "gentle",
+"example_ja": "優しい看護師は怯える患者にそっと話しかけた。",
+"level": 1,
+"derived": [
+"gently 副 優しく"
+],
+"dj": [
+"乱暴な",
+"頑固な",
+"陽気な"
+],
+"de": [
+"genuine",
+"gentleman",
+"single"
+]
+},
+{
+"word": "cruel",
+"pos": "形",
+"meaning": "残酷な、冷酷な",
+"ipa": "/ˈkruːəl/",
+"example": "Some people think it is cruel to keep birds in small cages.",
+"form": "cruel",
+"example_ja": "鳥を小さなかごで飼うのは残酷だと考える人もいる。",
+"level": 2,
+"derived": [
+"cruelty 名 残酷さ"
+],
+"dj": [
+"寛大な",
+"賢い",
+"繊細な"
+],
+"de": [
+"cruise",
+"crude",
+"rural"
+]
+},
+{
+"word": "kind",
+"pos": "形",
+"meaning": "親切な、優しい",
+"ipa": "/kaɪnd/",
+"example": "A kind stranger helped me carry my heavy bags upstairs.",
+"form": "kind",
+"example_ja": "親切な見知らぬ人が重いかばんを上の階へ運ぶのを手伝ってくれた。",
+"level": 1,
+"derived": [
+"kindness 名 親切",
+"kindly 副 親切に"
+],
+"dj": [
+"厳しい",
+"内気な",
+"退屈な"
+],
+"de": [
+"mind",
+"blind",
+"king"
+]
+},
+{
+"word": "patient",
+"pos": "形",
+"meaning": "忍耐強い",
+"ipa": "/ˈpeɪʃnt/",
+"example": "You need to be patient when you learn a new language.",
+"form": "patient",
+"example_ja": "新しい言語を学ぶときは忍耐強くなければならない。",
+"level": 1,
+"derived": [
+"patience 名 忍耐",
+"patiently 副 辛抱強く"
+],
+"dj": [
+"短気な",
+"活発な",
+"従順な"
+],
+"de": [
+"ancient",
+"potent",
+"impatient"
+]
+},
+{
+"word": "impatient",
+"pos": "形",
+"meaning": "我慢できない、いらだつ",
+"ipa": "/ɪmˈpeɪʃnt/",
+"example": "The impatient customer kept looking at his watch in the queue.",
+"form": "impatient",
+"example_ja": "待ちきれない客は列に並びながら何度も時計を見た。",
+"level": 2,
+"derived": [
+"impatience 名 短気"
+],
+"dj": [
+"辛抱強い",
+"礼儀正しい",
+"穏やかな"
+],
+"de": [
+"impotent",
+"important",
+"patient"
+]
+},
+{
+"word": "curious",
+"pos": "形",
+"meaning": "好奇心の強い、奇妙な",
+"ipa": "/ˈkjʊriəs/",
+"example": "Small children are curious about everything around them.",
+"form": "curious",
+"example_ja": "幼い子どもは身の回りのあらゆることに好奇心を持つ。",
+"level": 1,
+"derived": [
+"curiosity 名 好奇心",
+"curiously 副 不思議そうに"
+],
+"dj": [
+"無関心な",
+"恐ろしい",
+"疲れた"
+],
+"de": [
+"furious",
+"serious",
+"anxious"
+]
+},
+{
+"word": "confident",
+"pos": "形",
+"meaning": "自信のある、確信して",
+"ipa": "/ˈkɑːnfɪdənt/",
+"example": "She felt confident that she would pass the interview.",
+"form": "confident",
+"example_ja": "彼女は面接に受かる自信があった。",
+"level": 1,
+"derived": [
+"confidence 名 自信",
+"confidently 副 自信を持って"
+],
+"dj": [
+"不安な",
+"内気な",
+"傲慢な"
+],
+"de": [
+"confidential",
+"convenient",
+"consistent"
+]
+},
+{
+"word": "arrogant",
+"pos": "形",
+"meaning": "傲慢な、横柄な",
+"ipa": "/ˈærəɡənt/",
+"example": "His arrogant attitude made it hard for others to work with him.",
+"form": "arrogant",
+"example_ja": "彼の傲慢な態度のせいで、周りは一緒に働きにくかった。",
+"level": 3,
+"derived": [
+"arrogance 名 傲慢"
+],
+"dj": [
+"謙虚な",
+"寛大な",
+"臆病な"
+],
+"de": [
+"elegant",
+"ignorant",
+"arrogate"
+]
+},
+{
+"word": "proud",
+"pos": "形",
+"meaning": "誇りに思う、高慢な",
+"ipa": "/praʊd/",
+"example": "My parents were proud of me when I won the speech contest.",
+"form": "proud",
+"example_ja": "私がスピーチコンテストで優勝して両親は誇らしかった。",
+"level": 1,
+"derived": [
+"pride 名 誇り",
+"proudly 副 誇らしげに"
+],
+"dj": [
+"恥じている",
+"うらやんで",
+"驚いた"
+],
+"de": [
+"loud",
+"crowd",
+"prompt"
+]
+},
+{
+"word": "ashamed",
+"pos": "形",
+"meaning": "恥じて、恥ずかしい",
+"ipa": "/əˈʃeɪmd/",
+"example": "He felt ashamed of lying to his best friend.",
+"form": "ashamed",
+"example_ja": "彼は親友に嘘をついたことを恥ずかしく思った。",
+"level": 2,
+"derived": [
+"shame 名 恥"
+],
+"dj": [
+"誇らしい",
+"腹立たしい",
+"疲れた"
+],
+"de": [
+"ashore",
+"asleep",
+"embarrassed"
+]
+},
+{
+"word": "embarrassed",
+"pos": "形",
+"meaning": "当惑した、きまり悪い",
+"ipa": "/ɪmˈbærəst/",
+"example": "She was embarrassed when she forgot her own phone number.",
+"form": "embarrassed",
+"example_ja": "彼女は自分の電話番号を忘れてきまりが悪かった。",
+"level": 2,
+"derived": [
+"embarrass 動 〜を当惑させる",
+"embarrassing 形 きまり悪い"
+],
+"dj": [
+"得意になった",
+"怒った",
+"悲しんだ"
+],
+"de": [
+"harassed",
+"ashamed",
+"exhausted"
+]
+},
+{
+"word": "delighted",
+"pos": "形",
+"meaning": "大喜びの",
+"ipa": "/dɪˈlaɪtɪd/",
+"example": "We were delighted to hear that our team had won the game.",
+"form": "delighted",
+"example_ja": "私たちはチームが試合に勝ったと聞いて大喜びした。",
+"level": 2,
+"derived": [
+"delight 名 喜び",
+"delightful 形 楽しい"
+],
+"dj": [
+"がっかりした",
+"驚いた",
+"恐れた"
+],
+"de": [
+"delicate",
+"excited",
+"deleted"
+]
+},
+{
+"word": "thrilled",
+"pos": "形",
+"meaning": "わくわくした、大喜びの",
+"ipa": "/θrɪld/",
+"example": "The kids were thrilled to see the fireworks over the lake.",
+"form": "thrilled",
+"example_ja": "子どもたちは湖の上の花火を見てわくわくした。",
+"level": 2,
+"derived": [
+"thrill 名 スリル",
+"thrilling 形 ぞくぞくする"
+],
+"dj": [
+"退屈した",
+"心配した",
+"疲れた"
+],
+"de": [
+"thrived",
+"drilled",
+"chilled"
+]
+},
+{
+"word": "furious",
+"pos": "形",
+"meaning": "激怒した",
+"ipa": "/ˈfjʊriəs/",
+"example": "The coach was furious when the players ignored his instructions.",
+"form": "furious",
+"example_ja": "選手たちが指示を無視したのでコーチは激怒した。",
+"level": 2,
+"derived": [
+"fury 名 激怒"
+],
+"dj": [
+"喜んだ",
+"退屈した",
+"疑い深い"
+],
+"de": [
+"curious",
+"serious",
+"various"
+]
+},
+{
+"word": "annoyed",
+"pos": "形",
+"meaning": "いらだった、腹を立てた",
+"ipa": "/əˈnɔɪd/",
+"example": "I got annoyed when my brother kept interrupting me.",
+"form": "annoyed",
+"example_ja": "兄が何度も邪魔するので私はいらだった。",
+"level": 1,
+"derived": [
+"annoy 動 〜をいらだたせる",
+"annoying 形 迷惑な"
+],
+"dj": [
+"感動した",
+"がっかりした",
+"眠い"
+],
+"de": [
+"enjoyed",
+"employed",
+"avoided"
+]
+},
+{
+"word": "upset",
+"pos": "形",
+"meaning": "動揺した、取り乱した",
+"ipa": "/ʌpˈset/",
+"example": "She was upset because nobody remembered her birthday.",
+"form": "upset",
+"example_ja": "誰も彼女の誕生日を覚えていなかったので、彼女は動揺した。",
+"level": 1,
+"derived": [],
+"dj": [
+"落ち着いた",
+"うれしい",
+"自慢の"
+],
+"de": [
+"offset",
+"setup",
+"unset"
+]
+},
+{
+"word": "cautious",
+"pos": "形",
+"meaning": "用心深い、慎重な",
+"ipa": "/ˈkɔːʃəs/",
+"example": "Be cautious when you cross the road at night.",
+"form": "cautious",
+"example_ja": "夜に道路を渡るときは用心しなさい。",
+"level": 2,
+"derived": [
+"caution 名 用心",
+"cautiously 副 慎重に"
+],
+"dj": [
+"大胆な",
+"無関心な",
+"好奇心の強い"
+],
+"de": [
+"cautions",
+"conscious",
+"precious"
+]
+},
+{
+"word": "careless",
+"pos": "形",
+"meaning": "不注意な、軽率な",
+"ipa": "/ˈkerləs/",
+"example": "A careless mistake cost him several points on the exam.",
+"form": "careless",
+"example_ja": "不注意なミスのせいで彼は試験で数点を失った。",
+"level": 1,
+"derived": [
+"carelessly 副 不注意に"
+],
+"dj": [
+"几帳面な",
+"正直な",
+"勤勉な"
+],
+"de": [
+"careful",
+"useless",
+"restless"
+]
+},
+{
+"word": "creative",
+"pos": "形",
+"meaning": "創造的な",
+"ipa": "/kriˈeɪtɪv/",
+"example": "The teacher asked us to think of a creative solution to the problem.",
+"form": "creative",
+"example_ja": "先生は私たちにその問題への創造的な解決策を考えるよう求めた。",
+"level": 2,
+"derived": [
+"creativity 名 創造性"
+],
+"dj": [
+"伝統的な",
+"破壊的な",
+"受け身の"
+],
+"de": [
+"relative",
+"creature",
+"active"
+]
+},
+{
+"word": "sensible",
+"pos": "形",
+"meaning": "分別のある、賢明な",
+"ipa": "/ˈsensəbl/",
+"example": "A sensible person would not spend all his money in one day.",
+"form": "sensible",
+"example_ja": "分別のある人なら一日で全財産を使いはしないだろう。",
+"level": 2,
+"derived": [
+"sense 名 分別、感覚"
+],
+"dj": [
+"敏感な",
+"感情的な",
+"不愉快な"
+],
+"de": [
+"sensitive",
+"visible",
+"possible"
+]
+},
+{
+"word": "sensitive",
+"pos": "形",
+"meaning": "敏感な、繊細な",
+"ipa": "/ˈsensətɪv/",
+"example": "He is very sensitive to criticism from his coach.",
+"form": "sensitive",
+"example_ja": "彼はコーチからの批判にとても敏感だ。",
+"level": 2,
+"derived": [
+"sensitivity 名 敏感さ"
+],
+"dj": [
+"鈍感な",
+"分別のある",
+"感情のない"
+],
+"de": [
+"sensible",
+"sensational",
+"positive"
+]
+},
+{
+"word": "thoughtful",
+"pos": "形",
+"meaning": "思いやりのある、思慮深い",
+"ipa": "/ˈθɔːtfəl/",
+"example": "It was thoughtful of you to send me flowers when I was sick.",
+"form": "thoughtful",
+"example_ja": "病気のとき花を送ってくれて思いやりがあるね。",
+"level": 2,
+"derived": [
+"thoughtfully 副 思いやりを持って"
+],
+"dj": [
+"軽率な",
+"冷淡な",
+"夢見がちな"
+],
+"de": [
+"thankful",
+"doubtful",
+"thoughtless"
+]
+},
+{
+"word": "considerate",
+"pos": "形",
+"meaning": "思いやりのある",
+"ipa": "/kənˈsɪdərət/",
+"example": "A considerate neighbor turns down the music late at night.",
+"form": "considerate",
+"example_ja": "思いやりのある隣人は夜遅くには音楽の音量を下げる。",
+"level": 3,
+"derived": [
+"consideration 名 思いやり"
+],
+"dj": [
+"利己的な",
+"重要な",
+"かなりの"
+],
+"de": [
+"considerable",
+"moderate",
+"desperate"
+]
+},
+{
+"word": "grateful",
+"pos": "形",
+"meaning": "感謝している",
+"ipa": "/ˈɡreɪtfəl/",
+"example": "I am grateful for all the help you gave me.",
+"form": "grateful",
+"example_ja": "あなたがくれたすべての助けに感謝しています。",
+"level": 2,
+"derived": [
+"gratitude 名 感謝"
+],
+"dj": [
+"腹を立てた",
+"うらやましい",
+"申し訳ない"
+],
+"de": [
+"graceful",
+"greatly",
+"careful"
+]
+},
+{
+"word": "sincere",
+"pos": "形",
+"meaning": "誠実な、心からの",
+"ipa": "/sɪnˈsɪr/",
+"example": "Please accept my sincere apologies for being late.",
+"form": "sincere",
+"example_ja": "遅刻したことを心からお詫びします。",
+"level": 2,
+"derived": [
+"sincerely 副 心から",
+"sincerity 名 誠実さ"
+],
+"dj": [
+"偽りの",
+"丁寧な",
+"厳しい"
+],
+"de": [
+"severe",
+"sensible",
+"secure"
+]
+},
+{
+"word": "faithful",
+"pos": "形",
+"meaning": "忠実な、誠実な",
+"ipa": "/ˈfeɪθfəl/",
+"example": "The dog stayed faithful to its owner until the end.",
+"form": "faithful",
+"example_ja": "その犬は最後まで飼い主に忠実だった。",
+"level": 2,
+"derived": [
+"faith 名 信頼、信仰"
+],
+"dj": [
+"不誠実な",
+"従順な",
+"勇敢な"
+],
+"de": [
+"faithless",
+"fateful",
+"fruitful"
+]
+},
+{
+"word": "optimistic",
+"pos": "形",
+"meaning": "楽観的な",
+"ipa": "/ˌɑːptɪˈmɪstɪk/",
+"example": "She is optimistic that the weather will improve by tomorrow.",
+"form": "optimistic",
+"example_ja": "彼女は明日までに天気が回復すると楽観している。",
+"level": 2,
+"derived": [
+"optimism 名 楽観主義"
+],
+"dj": [
+"悲観的な",
+"現実的な",
+"批判的な"
+],
+"de": [
+"optional",
+"realistic",
+"artistic"
+]
+},
+{
+"word": "pessimistic",
+"pos": "形",
+"meaning": "悲観的な",
+"ipa": "/ˌpesɪˈmɪstɪk/",
+"example": "Don't be so pessimistic about your chances of winning.",
+"form": "pessimistic",
+"example_ja": "勝つ見込みについてそんなに悲観的になるな。",
+"level": 3,
+"derived": [
+"pessimism 名 悲観主義"
+],
+"dj": [
+"楽観的な",
+"懐疑的な",
+"積極的な"
+],
+"de": [
+"pessimist",
+"realistic",
+"statistic"
+]
+},
+{
+"word": "enthusiastic",
+"pos": "形",
+"meaning": "熱心な、熱狂的な",
+"ipa": "/ɪnˌθuːziˈæstɪk/",
+"example": "The enthusiastic fans cheered loudly throughout the whole game.",
+"form": "enthusiastic",
+"example_ja": "熱狂的なファンは試合中ずっと大声で声援を送った。",
+"level": 2,
+"derived": [
+"enthusiasm 名 熱意"
+],
+"dj": [
+"無関心な",
+"批判的な",
+"落ち着いた"
+],
+"de": [
+"energetic",
+"fantastic",
+"dramatic"
+]
+},
+{
+"word": "passionate",
+"pos": "形",
+"meaning": "情熱的な、熱烈な",
+"ipa": "/ˈpæʃənət/",
+"example": "He is passionate about protecting the environment.",
+"form": "passionate",
+"example_ja": "彼は環境保護に情熱を注いでいる。",
+"level": 2,
+"derived": [
+"passion 名 情熱"
+],
+"dj": [
+"冷淡な",
+"受け身の",
+"忍耐強い"
+],
+"de": [
+"compassionate",
+"fashionable",
+"patient"
+]
+},
+{
+"word": "calm",
+"pos": "形",
+"meaning": "落ち着いた、穏やかな",
+"ipa": "/kɑːm/",
+"example": "Stay calm and follow the teacher's instructions during the drill.",
+"form": "calm",
+"example_ja": "訓練中は落ち着いて先生の指示に従いなさい。",
+"level": 1,
+"derived": [
+"calmly 副 落ち着いて"
+],
+"dj": [
+"騒々しい",
+"寒い",
+"弱い"
+],
+"de": [
+"claim",
+"palm",
+"clam"
+]
+},
+{
+"word": "relaxed",
+"pos": "形",
+"meaning": "くつろいだ、リラックスした",
+"ipa": "/rɪˈlækst/",
+"example": "After a long bath, I felt relaxed and ready to sleep.",
+"form": "relaxed",
+"example_ja": "長風呂のあと、私はくつろいで眠る準備ができた。",
+"level": 1,
+"derived": [
+"relax 動 くつろぐ",
+"relaxing 形 気分が安らぐ"
+],
+"dj": [
+"緊張した",
+"忙しい",
+"疲れ果てた"
+],
+"de": [
+"released",
+"related",
+"relaxing"
+]
+},
+{
+"word": "tense",
+"pos": "形",
+"meaning": "緊張した、張りつめた",
+"ipa": "/tens/",
+"example": "The room was tense as we waited for the exam results.",
+"form": "tense",
+"example_ja": "試験の結果を待つ間、部屋は張りつめていた。",
+"level": 2,
+"derived": [
+"tension 名 緊張"
+],
+"dj": [
+"くつろいだ",
+"静かな",
+"暖かい"
+],
+"de": [
+"tent",
+"dense",
+"tender"
+]
+},
+{
+"word": "shocked",
+"pos": "形",
+"meaning": "衝撃を受けた、ぎょっとした",
+"ipa": "/ʃɑːkt/",
+"example": "Everyone was shocked to hear the sudden news.",
+"form": "shocked",
+"example_ja": "全員がその突然の知らせを聞いて衝撃を受けた。",
+"level": 1,
+"derived": [
+"shock 名 衝撃",
+"shocking 形 衝撃的な"
+],
+"dj": [
+"安心した",
+"退屈した",
+"満足した"
+],
+"de": [
+"shaken",
+"chocked",
+"shaped"
+]
+},
+{
+"word": "disappointed",
+"pos": "形",
+"meaning": "がっかりした",
+"ipa": "/ˌdɪsəˈpɔɪntɪd/",
+"example": "I was disappointed that the concert was cancelled.",
+"form": "disappointed",
+"example_ja": "コンサートが中止になって私はがっかりした。",
+"level": 1,
+"derived": [
+"disappoint 動 〜をがっかりさせる",
+"disappointment 名 失望"
+],
+"dj": [
+"感激した",
+"驚いた",
+"安心した"
+],
+"de": [
+"appointed",
+"disappeared",
+"discounted"
+]
+},
+{
+"word": "frustrated",
+"pos": "形",
+"meaning": "欲求不満の、いらだった",
+"ipa": "/ˈfrʌstreɪtɪd/",
+"example": "He felt frustrated because he could not solve the puzzle.",
+"form": "frustrated",
+"example_ja": "パズルが解けなくて彼はいらだった。",
+"level": 2,
+"derived": [
+"frustrate 動 〜を挫折させる",
+"frustration 名 挫折感"
+],
+"dj": [
+"満足した",
+"落ち着いた",
+"驚いた"
+],
+"de": [
+"illustrated",
+"frustrating",
+"fascinated"
+]
+},
+{
+"word": "puzzled",
+"pos": "形",
+"meaning": "困惑した、当惑した",
+"ipa": "/ˈpʌzld/",
+"example": "She looked puzzled by the strange message on her phone.",
+"form": "puzzled",
+"example_ja": "彼女は携帯の奇妙なメッセージに困惑した様子だった。",
+"level": 2,
+"derived": [
+"puzzle 名 なぞ、パズル"
+],
+"dj": [
+"納得した",
+"喜んだ",
+"眠そうな"
+],
+"de": [
+"muzzled",
+"puzzling",
+"dazzled"
+]
+},
+{
+"word": "confused",
+"pos": "形",
+"meaning": "混乱した、困惑した",
+"ipa": "/kənˈfjuːzd/",
+"example": "The tourists were confused by the complicated subway map.",
+"form": "confused",
+"example_ja": "観光客は複雑な地下鉄の路線図に混乱した。",
+"level": 1,
+"derived": [
+"confuse 動 〜を混乱させる",
+"confusion 名 混乱"
+],
+"dj": [
+"確信した",
+"怒った",
+"退屈した"
+],
+"de": [
+"confined",
+"refused",
+"contused"
+]
+},
+{
+"word": "terrified",
+"pos": "形",
+"meaning": "ひどくおびえた",
+"ipa": "/ˈterəfaɪd/",
+"example": "The little girl was terrified of the dark basement.",
+"form": "terrified",
+"example_ja": "その幼い女の子は暗い地下室をひどく怖がった。",
+"level": 2,
+"derived": [
+"terrify 動 〜をおびえさせる",
+"terrible 形 恐ろしい"
+],
+"dj": [
+"わくわくした",
+"うんざりした",
+"安心した"
+],
+"de": [
+"horrified",
+"terrific",
+"satisfied"
+]
+},
+{
+"word": "scared",
+"pos": "形",
+"meaning": "怖がった、おびえた",
+"ipa": "/skerd/",
+"example": "I was scared when I heard a strange noise downstairs.",
+"form": "scared",
+"example_ja": "階下で奇妙な音がして私は怖かった。",
+"level": 1,
+"derived": [
+"scare 動 〜を怖がらせる"
+],
+"dj": [
+"うれしい",
+"怒った",
+"疲れた"
+],
+"de": [
+"scarce",
+"sacred",
+"scored"
+]
+},
+{
+"word": "eager",
+"pos": "形",
+"meaning": "熱望して、熱心な",
+"ipa": "/ˈiːɡɚ/",
+"example": "The students were eager to start the school trip.",
+"form": "eager",
+"example_ja": "生徒たちは修学旅行を始めたくてたまらなかった。",
+"level": 2,
+"derived": [
+"eagerly 副 熱心に",
+"eagerness 名 熱意"
+],
+"dj": [
+"嫌がって",
+"遠慮して",
+"退屈して"
+],
+"de": [
+"eagle",
+"easier",
+"eagerly"
+]
+},
+{
+"word": "keen",
+"pos": "形",
+"meaning": "熱心な、鋭い",
+"ipa": "/kiːn/",
+"example": "She has a keen interest in ancient history.",
+"form": "keen",
+"example_ja": "彼女は古代史に強い関心を持っている。",
+"level": 3,
+"derived": [
+"keenly 副 鋭く"
+],
+"dj": [
+"無関心な",
+"鈍い",
+"浅い"
+],
+"de": [
+"keep",
+"seen",
+"kin"
+]
+},
+{
+"word": "bored",
+"pos": "形",
+"meaning": "退屈した、うんざりした",
+"ipa": "/bɔːrd/",
+"example": "The children got bored during the long speech.",
+"form": "bored",
+"example_ja": "子どもたちは長いスピーチの間に退屈してしまった。",
+"level": 1,
+"derived": [
+"boredom 名 退屈",
+"boring 形 退屈な"
+],
+"dj": [
+"興奮した",
+"疲れた",
+"怒った"
+],
+"de": [
+"board",
+"bared",
+"bold"
+]
+},
+{
+"word": "content",
+"pos": "形",
+"meaning": "満足して",
+"ipa": "/kənˈtent/",
+"example": "He seemed content with his quiet life in the countryside.",
+"form": "content",
+"example_ja": "彼は田舎での静かな暮らしに満足しているようだった。",
+"level": 3,
+"derived": [
+"contentment 名 満足"
+],
+"dj": [
+"不満な",
+"忙しい",
+"孤独な"
+],
+"de": [
+"contest",
+"context",
+"intent"
+]
+},
+{
+"word": "miserable",
+"pos": "形",
+"meaning": "惨めな、みじめな",
+"ipa": "/ˈmɪzrəbl/",
+"example": "We felt miserable standing in the cold rain for an hour.",
+"form": "miserable",
+"example_ja": "私たちは冷たい雨の中に1時間立って惨めな気持ちだった。",
+"level": 2,
+"derived": [
+"misery 名 惨めさ"
+],
+"dj": [
+"幸福な",
+"立派な",
+"気前のよい"
+],
+"de": [
+"miserly",
+"reasonable",
+"memorable"
+]
+},
+{
+"word": "joyful",
+"pos": "形",
+"meaning": "喜びに満ちた",
+"ipa": "/ˈdʒɔɪfəl/",
+"example": "The streets were full of joyful people on New Year's Day.",
+"form": "joyful",
+"example_ja": "元日、通りは喜びに満ちた人々であふれていた。",
+"level": 2,
+"derived": [
+"joy 名 喜び"
+],
+"dj": [
+"悲しみに沈んだ",
+"退屈な",
+"恐ろしい"
+],
+"de": [
+"joyous",
+"useful",
+"awful"
+]
+},
+{
+"word": "sad",
+"pos": "形",
+"meaning": "悲しい",
+"ipa": "/sæd/",
+"example": "I felt sad when my best friend moved to another city.",
+"form": "sad",
+"example_ja": "親友が別の都市へ引っ越したとき、私は悲しかった。",
+"level": 1,
+"derived": [
+"sadness 名 悲しみ",
+"sadly 副 悲しいことに"
+],
+"dj": [
+"うれしい",
+"怖い",
+"眠い"
+],
+"de": [
+"mad",
+"sand",
+"said"
+]
+},
+{
+"word": "bitter",
+"pos": "形",
+"meaning": "苦い、つらい",
+"ipa": "/ˈbɪtɚ/",
+"example": "She still has bitter memories of the war.",
+"form": "bitter",
+"example_ja": "彼女は今でも戦争のつらい記憶を持っている。",
+"level": 2,
+"derived": [
+"bitterly 副 苦々しく"
+],
+"dj": [
+"甘い",
+"懐かしい",
+"楽しい"
+],
+"de": [
+"batter",
+"better",
+"butter"
+]
+},
+{
+"word": "timid",
+"pos": "形",
+"meaning": "臆病な、おどおどした",
+"ipa": "/ˈtɪmɪd/",
+"example": "The timid rabbit ran into the bushes at the slightest noise.",
+"form": "timid",
+"example_ja": "臆病なウサギはわずかな物音でやぶに逃げ込んだ。",
+"level": 3,
+"derived": [
+"timidly 副 おずおずと"
+],
+"dj": [
+"大胆な",
+"利口な",
+"凶暴な"
+],
+"de": [
+"tidy",
+"timed",
+"tepid"
+]
+},
+{
+"word": "bold",
+"pos": "形",
+"meaning": "大胆な、太字の",
+"ipa": "/boʊld/",
+"example": "It was a bold decision to quit his job and start a company.",
+"form": "bold",
+"example_ja": "仕事を辞めて会社を始めるのは大胆な決断だった。",
+"level": 2,
+"derived": [
+"boldly 副 大胆に"
+],
+"dj": [
+"臆病な",
+"賢明な",
+"慎重な"
+],
+"de": [
+"bald",
+"bolt",
+"hold"
+]
+},
+{
+"word": "fierce",
+"pos": "形",
+"meaning": "獰猛な、激しい",
+"ipa": "/fɪrs/",
+"example": "The fierce lion roared at the approaching hunters.",
+"form": "fierce",
+"example_ja": "獰猛なライオンは近づく猟師に向かってほえた。",
+"level": 2,
+"derived": [
+"fiercely 副 激しく"
+],
+"dj": [
+"穏やかな",
+"大きな",
+"臆病な"
+],
+"de": [
+"pierce",
+"fiery",
+"fine"
+]
+},
+{
+"word": "tender",
+"pos": "形",
+"meaning": "優しい、柔らかい",
+"ipa": "/ˈtendɚ/",
+"example": "She gave her baby a tender kiss on the forehead.",
+"form": "tender",
+"example_ja": "彼女は赤ちゃんの額に優しくキスをした。",
+"level": 3,
+"derived": [
+"tenderly 副 優しく",
+"tenderness 名 優しさ"
+],
+"dj": [
+"冷たい",
+"硬い",
+"厳しい"
+],
+"de": [
+"tense",
+"tend",
+"slender"
+]
+},
+{
+"word": "friendly",
+"pos": "形",
+"meaning": "親しみやすい、友好的な",
+"ipa": "/ˈfrendli/",
+"example": "The people in this town are very friendly to visitors.",
+"form": "friendly",
+"example_ja": "この町の人々は訪問者にとても親しみやすい。",
+"level": 1,
+"derived": [
+"friendship 名 友情"
+],
+"dj": [
+"敵意のある",
+"よそよそしい",
+"忙しい"
+],
+"de": [
+"friend",
+"lively",
+"fairly"
+]
+},
+{
+"word": "outgoing",
+"pos": "形",
+"meaning": "外向的な、社交的な",
+"ipa": "/ˈaʊtɡoʊɪŋ/",
+"example": "My outgoing sister makes friends wherever she goes.",
+"form": "outgoing",
+"example_ja": "外向的な姉はどこへ行っても友達を作る。",
+"level": 2,
+"derived": [],
+"dj": [
+"内向的な",
+"到着した",
+"退屈な"
+],
+"de": [
+"ongoing",
+"incoming",
+"outgrowing"
+]
+},
+{
+"word": "talkative",
+"pos": "形",
+"meaning": "おしゃべりな",
+"ipa": "/ˈtɔːkətɪv/",
+"example": "The talkative girl chatted with everyone on the bus.",
+"form": "talkative",
+"example_ja": "おしゃべりな女の子はバスの中で皆とおしゃべりした。",
+"level": 2,
+"derived": [],
+"dj": [
+"無口な",
+"親切な",
+"静かな"
+],
+"de": [
+"tentative",
+"active",
+"attractive"
+]
+},
+{
+"word": "quiet",
+"pos": "形",
+"meaning": "静かな、おとなしい",
+"ipa": "/ˈkwaɪət/",
+"example": "Please be quiet in the library because others are studying.",
+"form": "quiet",
+"example_ja": "他の人が勉強しているので図書館では静かにしてください。",
+"level": 1,
+"derived": [
+"quietly 副 静かに"
+],
+"dj": [
+"騒がしい",
+"安全な",
+"完全な"
+],
+"de": [
+"quite",
+"quit",
+"quote"
+]
+},
+{
+"word": "silent",
+"pos": "形",
+"meaning": "沈黙した、静寂の",
+"ipa": "/ˈsaɪlənt/",
+"example": "The audience remained silent while the pianist played.",
+"form": "silent",
+"example_ja": "ピアニストが演奏している間、聴衆は静まり返っていた。",
+"level": 1,
+"derived": [
+"silence 名 沈黙",
+"silently 副 黙って"
+],
+"dj": [
+"騒々しい",
+"暗い",
+"不気味な"
+],
+"de": [
+"salient",
+"violent",
+"silver"
+]
+},
+{
+"word": "energetic",
+"pos": "形",
+"meaning": "精力的な、元気な",
+"ipa": "/ˌenɚˈdʒetɪk/",
+"example": "The energetic puppy ran around the garden all afternoon.",
+"form": "energetic",
+"example_ja": "元気な子犬は午後ずっと庭を走り回った。",
+"level": 2,
+"derived": [
+"energy 名 エネルギー"
+],
+"dj": [
+"怠惰な",
+"臆病な",
+"静かな"
+],
+"de": [
+"enthusiastic",
+"synthetic",
+"genetic"
+]
+},
+{
+"word": "lively",
+"pos": "形",
+"meaning": "活発な、にぎやかな",
+"ipa": "/ˈlaɪvli/",
+"example": "We enjoyed the lively atmosphere of the summer festival.",
+"form": "lively",
+"example_ja": "私たちは夏祭りのにぎやかな雰囲気を楽しんだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"退屈な",
+"寂しい",
+"危険な"
+],
+"de": [
+"lonely",
+"lovely",
+"live"
+]
+},
+{
+"word": "dull",
+"pos": "形",
+"meaning": "退屈な、鈍い",
+"ipa": "/dʌl/",
+"example": "The movie was so dull that I almost fell asleep.",
+"form": "dull",
+"example_ja": "その映画はとても退屈で私はほとんど眠りそうになった。",
+"level": 2,
+"derived": [
+"dullness 名 鈍さ"
+],
+"dj": [
+"刺激的な",
+"明るい",
+"鋭い"
+],
+"de": [
+"doll",
+"dual",
+"full"
+]
+},
+{
+"word": "serious",
+"pos": "形",
+"meaning": "真剣な、深刻な",
+"ipa": "/ˈsɪriəs/",
+"example": "He had a serious expression on his face during the meeting.",
+"form": "serious",
+"example_ja": "会議中、彼は真剣な表情をしていた。",
+"level": 1,
+"derived": [
+"seriously 副 真剣に",
+"seriousness 名 真剣さ"
+],
+"dj": [
+"冗談好きな",
+"退屈な",
+"幸せな"
+],
+"de": [
+"curious",
+"various",
+"furious"
+]
+},
+{
+"word": "playful",
+"pos": "形",
+"meaning": "遊び好きな、ふざけた",
+"ipa": "/ˈpleɪfəl/",
+"example": "The playful kitten chased a ball of yarn across the floor.",
+"form": "playful",
+"example_ja": "遊び好きな子猫は毛糸玉を追って床を走った。",
+"level": 2,
+"derived": [
+"playfully 副 ふざけて"
+],
+"dj": [
+"真面目な",
+"臆病な",
+"疲れた"
+],
+"de": [
+"plentiful",
+"painful",
+"helpful"
+]
+},
+{
+"word": "mature",
+"pos": "形",
+"meaning": "成熟した、大人びた",
+"ipa": "/məˈtʃʊr/",
+"example": "She is very mature for her age and rarely loses her temper.",
+"form": "mature",
+"example_ja": "彼女は年齢のわりにとても大人びていて、めったに腹を立てない。",
+"level": 2,
+"derived": [
+"maturity 名 成熟"
+],
+"dj": [
+"幼稚な",
+"老いた",
+"確かな"
+],
+"de": [
+"nature",
+"mixture",
+"manner"
+]
+},
+{
+"word": "childish",
+"pos": "形",
+"meaning": "子どもっぽい、幼稚な",
+"ipa": "/ˈtʃaɪldɪʃ/",
+"example": "It was childish of him to refuse to talk to her.",
+"form": "childish",
+"example_ja": "彼女と口をきかないなんて彼は子どもっぽかった。",
+"level": 2,
+"derived": [
+"childhood 名 子ども時代"
+],
+"dj": [
+"大人びた",
+"無邪気な",
+"けなげな"
+],
+"de": [
+"childlike",
+"foolish",
+"selfish"
+]
+},
+{
+"word": "naive",
+"pos": "形",
+"meaning": "世間知らずの、純朴な",
+"ipa": "/naɪˈiːv/",
+"example": "It is naive to believe everything you see on the internet.",
+"form": "naive",
+"example_ja": "ネットで見るものをすべて信じるのは世間知らずだ。",
+"level": 3,
+"derived": [
+"naively 副 素朴に"
+],
+"dj": [
+"抜け目ない",
+"賢明な",
+"皮肉な"
+],
+"de": [
+"native",
+"nave",
+"motive"
+]
+},
+{
+"word": "ignorant",
+"pos": "形",
+"meaning": "無知の、知らない",
+"ipa": "/ˈɪɡnərənt/",
+"example": "He was ignorant of the danger and walked onto the thin ice.",
+"form": "ignorant",
+"example_ja": "彼は危険を知らず、薄い氷の上を歩いた。",
+"level": 3,
+"derived": [
+"ignorance 名 無知",
+"ignore 動 〜を無視する"
+],
+"dj": [
+"博識な",
+"傲慢な",
+"賢明な"
+],
+"de": [
+"ignore",
+"arrogant",
+"elegant"
+]
+},
+{
+"word": "wicked",
+"pos": "形",
+"meaning": "邪悪な、意地の悪い",
+"ipa": "/ˈwɪkɪd/",
+"example": "The wicked witch in the story cast a spell on the prince.",
+"form": "wicked",
+"example_ja": "物語の邪悪な魔女は王子に魔法をかけた。",
+"level": 3,
+"derived": [
+"wickedness 名 邪悪"
+],
+"dj": [
+"善良な",
+"賢い",
+"臆病な"
+],
+"de": [
+"wicker",
+"wicket",
+"wooden"
+]
+},
+{
+"word": "gorgeous",
+"pos": "形",
+"meaning": "豪華な、すばらしい",
+"ipa": "/ˈɡɔːrdʒəs/",
+"example": "She wore a gorgeous dress to the wedding.",
+"form": "gorgeous",
+"example_ja": "彼女は結婚式に豪華なドレスを着ていった。",
+"level": 2,
+"derived": [],
+"dj": [
+"質素な",
+"地味な",
+"古い"
+],
+"de": [
+"generous",
+"courageous",
+"gracious"
+]
+},
+{
+"word": "elegant",
+"pos": "形",
+"meaning": "優雅な、上品な",
+"ipa": "/ˈelɪɡənt/",
+"example": "The elegant woman entered the hall in a long blue dress.",
+"form": "elegant",
+"example_ja": "上品な女性は青い長いドレスを着て広間に入った。",
+"level": 2,
+"derived": [
+"elegance 名 優雅さ"
+],
+"dj": [
+"粗野な",
+"派手な",
+"質素な"
+],
+"de": [
+"eloquent",
+"arrogant",
+"relevant"
+]
+},
+{
+"word": "plain",
+"pos": "形",
+"meaning": "飾らない、明白な",
+"ipa": "/pleɪn/",
+"example": "She preferred a plain white shirt to a patterned one.",
+"form": "plain",
+"example_ja": "彼女は柄物よりも飾りのない白いシャツを好んだ。",
+"level": 2,
+"derived": [
+"plainly 副 明らかに"
+],
+"dj": [
+"派手な",
+"高価な",
+"複雑な"
+],
+"de": [
+"plane",
+"plan",
+"plant"
+]
+},
+{
+"word": "pale",
+"pos": "形",
+"meaning": "青白い、淡い",
+"ipa": "/peɪl/",
+"example": "His face turned pale when he saw the test result.",
+"form": "pale",
+"example_ja": "試験結果を見て彼の顔は青ざめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"赤い",
+"日焼けした",
+"暗い"
+],
+"de": [
+"pile",
+"pane",
+"male"
+]
+},
+{
+"word": "slim",
+"pos": "形",
+"meaning": "ほっそりした、わずかな",
+"ipa": "/slɪm/",
+"example": "She stayed slim by walking to work every day.",
+"form": "slim",
+"example_ja": "彼女は毎日歩いて通勤してほっそりした体型を保った。",
+"level": 2,
+"derived": [],
+"dj": [
+"太った",
+"背の高い",
+"強い"
+],
+"de": [
+"slip",
+"slime",
+"skim"
+]
+},
+{
+"word": "muscular",
+"pos": "形",
+"meaning": "筋肉質の、たくましい",
+"ipa": "/ˈmʌskjələr/",
+"example": "The muscular athlete lifted the heavy weights with ease.",
+"form": "muscular",
+"example_ja": "筋肉質のその選手は重いバーベルを楽々と持ち上げた。",
+"level": 3,
+"derived": [
+"muscle 名 筋肉"
+],
+"dj": [
+"ひ弱な",
+"背の低い",
+"素早い"
+],
+"de": [
+"molecular",
+"particular",
+"regular"
+]
+},
+{
+"word": "tidy",
+"pos": "形",
+"meaning": "きちんとした、整頓された",
+"ipa": "/ˈtaɪdi/",
+"example": "He keeps his desk tidy so he can find things easily.",
+"form": "tidy",
+"example_ja": "彼は物をすぐ見つけられるよう机を整頓している。",
+"level": 2,
+"derived": [
+"tidily 副 きちんと"
+],
+"dj": [
+"散らかった",
+"新しい",
+"広い"
+],
+"de": [
+"tiny",
+"tight",
+"timid"
+]
+},
+{
+"word": "messy",
+"pos": "形",
+"meaning": "散らかった、乱雑な",
+"ipa": "/ˈmesi/",
+"example": "His room was so messy that he could not find his keys.",
+"form": "messy",
+"example_ja": "彼の部屋はひどく散らかっていて鍵が見つからなかった。",
+"level": 2,
+"derived": [
+"mess 名 散らかり"
+],
+"dj": [
+"整頓された",
+"狭い",
+"暗い"
+],
+"de": [
+"missy",
+"mercy",
+"muddy"
+]
+},
+{
+"word": "shabby",
+"pos": "形",
+"meaning": "みすぼらしい、ぼろぼろの",
+"ipa": "/ˈʃæbi/",
+"example": "The old man wore a shabby coat in the winter.",
+"form": "shabby",
+"example_ja": "その老人は冬にみすぼらしいコートを着ていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"高級な",
+"流行の",
+"清潔な"
+],
+"de": [
+"shady",
+"chubby",
+"shaggy"
+]
+},
+{
+"word": "graceful",
+"pos": "形",
+"meaning": "優雅な、しなやかな",
+"ipa": "/ˈɡreɪsfəl/",
+"example": "The dancer made a graceful movement across the stage.",
+"form": "graceful",
+"example_ja": "ダンサーは舞台の上を優雅に動いた。",
+"level": 3,
+"derived": [
+"grace 名 優雅さ",
+"gracefully 副 優雅に"
+],
+"dj": [
+"不器用な",
+"力強い",
+"素早い"
+],
+"de": [
+"grateful",
+"gracious",
+"careful"
+]
+},
+{
+"word": "awkward",
+"pos": "形",
+"meaning": "ぎこちない、気まずい",
+"ipa": "/ˈɔːkwɚd/",
+"example": "There was an awkward silence after his unexpected question.",
+"form": "awkward",
+"example_ja": "彼の予想外の質問のあと、気まずい沈黙が流れた。",
+"level": 2,
+"derived": [
+"awkwardly 副 ぎこちなく"
+],
+"dj": [
+"和やかな",
+"優雅な",
+"騒がしい"
+],
+"de": [
+"backward",
+"forward",
+"awful"
+]
+},
+{
+"word": "clumsy",
+"pos": "形",
+"meaning": "不器用な、ぎこちない",
+"ipa": "/ˈklʌmzi/",
+"example": "I am so clumsy that I often drop my cup.",
+"form": "clumsy",
+"example_ja": "私はとても不器用でよくカップを落とす。",
+"level": 3,
+"derived": [
+"clumsily 副 不器用に"
+],
+"dj": [
+"器用な",
+"勤勉な",
+"慎重な"
+],
+"de": [
+"clammy",
+"crumbly",
+"clever"
+]
+},
+{
+"word": "stylish",
+"pos": "形",
+"meaning": "流行の、おしゃれな",
+"ipa": "/ˈstaɪlɪʃ/",
+"example": "She wore a stylish hat to the garden party.",
+"form": "stylish",
+"example_ja": "彼女はガーデンパーティーにおしゃれな帽子をかぶっていった。",
+"level": 2,
+"derived": [
+"style 名 流行、様式"
+],
+"dj": [
+"時代遅れの",
+"地味な",
+"高価な"
+],
+"de": [
+"selfish",
+"foolish",
+"stately"
+]
+},
+{
+"word": "attractive",
+"pos": "形",
+"meaning": "魅力的な",
+"ipa": "/əˈtræktɪv/",
+"example": "The company offered an attractive salary to the new engineers.",
+"form": "attractive",
+"example_ja": "その会社は新しい技術者に魅力的な給料を提示した。",
+"level": 2,
+"derived": [
+"attract 動 〜を引きつける",
+"attraction 名 魅力"
+],
+"dj": [
+"不快な",
+"退屈な",
+"平凡な"
+],
+"de": [
+"active",
+"abstract",
+"attentive"
+]
+},
+{
+"word": "ugly",
+"pos": "形",
+"meaning": "醜い、不快な",
+"ipa": "/ˈʌɡli/",
+"example": "The ugly building was torn down to make room for a park.",
+"form": "ugly",
+"example_ja": "その醜い建物は公園を作るため取り壊された。",
+"level": 1,
+"derived": [
+"ugliness 名 醜さ"
+],
+"dj": [
+"美しい",
+"古い",
+"大きい"
+],
+"de": [
+"early",
+"ugh",
+"lovely"
+]
+},
+{
+"word": "handsome",
+"pos": "形",
+"meaning": "ハンサムな、立派な",
+"ipa": "/ˈhænsəm/",
+"example": "The handsome actor smiled at the cameras outside the theater.",
+"form": "handsome",
+"example_ja": "ハンサムな俳優は劇場の外のカメラに向かって微笑んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"醜い",
+"無作法な",
+"貧しい"
+],
+"de": [
+"awesome",
+"hands",
+"wholesome"
+]
+},
+{
+"word": "charming",
+"pos": "形",
+"meaning": "魅力的な、すてきな",
+"ipa": "/ˈtʃɑːrmɪŋ/",
+"example": "We stayed in a charming little hotel by the sea.",
+"form": "charming",
+"example_ja": "私たちは海辺のすてきな小さなホテルに泊まった。",
+"level": 2,
+"derived": [
+"charm 名 魅力"
+],
+"dj": [
+"不快な",
+"退屈な",
+"高級な"
+],
+"de": [
+"alarming",
+"chaining",
+"harming"
+]
+},
+{
+"word": "adorable",
+"pos": "形",
+"meaning": "愛らしい、かわいらしい",
+"ipa": "/əˈdɔːrəbl/",
+"example": "The adorable baby giggled and reached for the toy.",
+"form": "adorable",
+"example_ja": "愛らしい赤ちゃんはくすくす笑っておもちゃに手を伸ばした。",
+"level": 3,
+"derived": [
+"adore 動 〜を熱愛する"
+],
+"dj": [
+"恐ろしい",
+"騒がしい",
+"厄介な"
+],
+"de": [
+"admirable",
+"adaptable",
+"affordable"
+]
+},
+{
+"word": "cute",
+"pos": "形",
+"meaning": "かわいい",
+"ipa": "/kjuːt/",
+"example": "What a cute puppy you have!",
+"form": "cute",
+"example_ja": "なんてかわいい子犬を飼っているの。",
+"level": 1,
+"derived": [
+"cutely 副 かわいらしく"
+],
+"dj": [
+"恐ろしい",
+"大きい",
+"古い"
+],
+"de": [
+"cut",
+"acute",
+"mute"
+]
+},
+{
+"word": "weary",
+"pos": "形",
+"meaning": "疲れ果てた、うんざりした",
+"ipa": "/ˈwɪri/",
+"example": "The weary travelers finally reached the village at midnight.",
+"form": "weary",
+"example_ja": "疲れ果てた旅人たちはようやく真夜中に村に着いた。",
+"level": 3,
+"derived": [
+"weariness 名 疲労"
+],
+"dj": [
+"元気な",
+"用心深い",
+"陽気な"
+],
+"de": [
+"wary",
+"worry",
+"dreary"
+]
+},
+{
+"word": "exhausted",
+"pos": "形",
+"meaning": "疲れ果てた、使い果たした",
+"ipa": "/ɪɡˈzɔːstɪd/",
+"example": "The runners were exhausted after finishing the marathon.",
+"form": "exhausted",
+"example_ja": "ランナーたちはマラソンを走り終えて疲れ果てていた。",
+"level": 2,
+"derived": [
+"exhaust 動 〜を使い果たす",
+"exhaustion 名 疲労"
+],
+"dj": [
+"活力に満ちた",
+"興奮した",
+"空腹の"
+],
+"de": [
+"excited",
+"exhibited",
+"existed"
+]
+},
+{
+"word": "sleepy",
+"pos": "形",
+"meaning": "眠い、眠そうな",
+"ipa": "/ˈsliːpi/",
+"example": "I always feel sleepy after eating a big lunch.",
+"form": "sleepy",
+"example_ja": "私は昼食をたくさん食べたあといつも眠くなる。",
+"level": 1,
+"derived": [
+"sleep 名 眠り"
+],
+"dj": [
+"目が覚めた",
+"空腹の",
+"元気な"
+],
+"de": [
+"sloppy",
+"steady",
+"sleeve"
+]
+},
+{
+"word": "restless",
+"pos": "形",
+"meaning": "落ち着かない、眠れない",
+"ipa": "/ˈrestləs/",
+"example": "The restless children kept moving in their seats.",
+"form": "restless",
+"example_ja": "落ち着かない子どもたちは席で動き続けた。",
+"level": 3,
+"derived": [
+"restlessly 副 落ち着きなく"
+],
+"dj": [
+"静かな",
+"疲れた",
+"穏やかな"
+],
+"de": [
+"reckless",
+"careless",
+"useless"
+]
+},
+{
+"word": "reckless",
+"pos": "形",
+"meaning": "無謀な、向こう見ずな",
+"ipa": "/ˈrekləs/",
+"example": "Reckless driving causes many serious accidents every year.",
+"form": "Reckless",
+"example_ja": "無謀な運転は毎年多くの重大な事故を引き起こす。",
+"level": 3,
+"derived": [
+"recklessly 副 無謀に"
+],
+"dj": [
+"慎重な",
+"退屈な",
+"高価な"
+],
+"de": [
+"restless",
+"careless",
+"wreckage"
+]
+},
+{
+"word": "cunning",
+"pos": "形",
+"meaning": "ずる賢い、抜け目ない",
+"ipa": "/ˈkʌnɪŋ/",
+"example": "The cunning thief tricked the guard and escaped.",
+"form": "cunning",
+"example_ja": "ずる賢い泥棒は警備員をだまして逃げた。",
+"level": 3,
+"derived": [
+"cunningly 副 ずる賢く"
+],
+"dj": [
+"純真な",
+"勇敢な",
+"正直な"
+],
+"de": [
+"running",
+"coming",
+"gunning"
+]
+}
+]

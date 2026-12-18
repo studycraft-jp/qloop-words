@@ -1,0 +1,2506 @@
+[
+{
+"word": "manager",
+"pos": "名",
+"meaning": "経営者、支配人、監督",
+"ipa": "/ˈmænɪdʒər/",
+"example": "The manager of the shop asked everyone to arrive ten minutes early.",
+"form": "manager",
+"example_ja": "店長は全員に10分早く来るよう頼んだ。",
+"level": 1,
+"derived": [
+"manage 動 〜を経営する",
+"management 名 経営"
+],
+"dj": [
+"看板、広告",
+"常連客",
+"店員の制服"
+],
+"de": [
+"manner",
+"manger",
+"message"
+]
+},
+{
+"word": "director",
+"pos": "名",
+"meaning": "取締役、責任者、監督",
+"ipa": "/dəˈrɛktər/",
+"example": "The director of the museum welcomed students from several schools.",
+"form": "director",
+"example_ja": "博物館の館長は数校の生徒を歓迎した。",
+"level": 2,
+"derived": [
+"direct 動 〜を指揮する",
+"direction 名 方向、指示"
+],
+"dj": [
+"道案内の標識",
+"建築の設計者",
+"会計の担当者"
+],
+"de": [
+"detector",
+"directory",
+"dictator"
+]
+},
+{
+"word": "executive",
+"pos": "名",
+"meaning": "重役、幹部、経営幹部",
+"ipa": "/ɪɡˈzɛkjətɪv/",
+"example": "A senior executive explained the new plan to the staff.",
+"form": "executive",
+"example_ja": "上級幹部が新しい計画を社員に説明した。",
+"level": 3,
+"derived": [
+"execute 動 〜を実行する",
+"execution 名 実行"
+],
+"dj": [
+"試験官",
+"新入社員",
+"裁判の傍聴人"
+],
+"de": [
+"exclusive",
+"excursive",
+"expressive"
+]
+},
+{
+"word": "supervisor",
+"pos": "名",
+"meaning": "監督者、上司、管理者",
+"ipa": "/ˈsuːpərvaɪzər/",
+"example": "My supervisor gave me useful advice about my first report.",
+"form": "supervisor",
+"example_ja": "上司は私の最初の報告書に役立つ助言をくれた。",
+"level": 3,
+"derived": [
+"supervise 動 〜を監督する",
+"supervision 名 監督"
+],
+"dj": [
+"顧客",
+"見習い",
+"同級生"
+],
+"de": [
+"supervision",
+"survivor",
+"supporter"
+]
+},
+{
+"word": "employ",
+"pos": "動",
+"meaning": "〜を雇う、〜を用いる",
+"ipa": "/ɪmˈplɔɪ/",
+"example": "The factory plans to employ fifty more people next spring.",
+"form": "employ",
+"example_ja": "その工場は来春さらに50人を雇う予定だ。",
+"level": 2,
+"derived": [
+"employment 名 雇用",
+"unemployed 形 失業した"
+],
+"dj": [
+"〜を解雇する",
+"〜を楽しませる",
+"〜を配達する"
+],
+"de": [
+"enjoy",
+"deploy",
+"employee"
+]
+},
+{
+"word": "hire",
+"pos": "動",
+"meaning": "〜を雇う、〜を賃借りする",
+"ipa": "/haɪər/",
+"example": "The restaurant decided to hire two more cooks for the summer.",
+"form": "hire",
+"example_ja": "そのレストランは夏のためにコックをさらに2人雇うことにした。",
+"level": 1,
+"derived": [
+"hired 形 雇われた"
+],
+"dj": [
+"〜を解雇する",
+"〜を訓練する",
+"〜を昇進させる"
+],
+"de": [
+"higher",
+"hear",
+"here"
+]
+},
+{
+"word": "resign",
+"pos": "動",
+"meaning": "辞職する、〜を辞める",
+"ipa": "/rɪˈzaɪn/",
+"example": "The minister had to resign after the scandal became public.",
+"form": "resign",
+"example_ja": "その大臣は不祥事が公になって辞職せざるを得なかった。",
+"level": 3,
+"derived": [
+"resignation 名 辞職"
+],
+"dj": [
+"署名する",
+"再び設計する",
+"〜に抵抗する"
+],
+"de": [
+"design",
+"reside",
+"assign"
+]
+},
+{
+"word": "retire",
+"pos": "動",
+"meaning": "退職する、引退する",
+"ipa": "/rɪˈtaɪər/",
+"example": "My grandfather will retire from the bank at the end of March.",
+"form": "retire",
+"example_ja": "祖父は3月末に銀行を退職する予定だ。",
+"level": 2,
+"derived": [
+"retirement 名 退職",
+"retired 形 退職した"
+],
+"dj": [
+"転職する",
+"疲れ果てる",
+"再び雇われる"
+],
+"de": [
+"tire",
+"require",
+"rewire"
+]
+},
+{
+"word": "retirement",
+"pos": "名",
+"meaning": "退職、引退、定年",
+"ipa": "/rɪˈtaɪərmənt/",
+"example": "After retirement, she began to teach English to children.",
+"form": "retirement",
+"example_ja": "退職後、彼女は子どもたちに英語を教え始めた。",
+"level": 2,
+"derived": [
+"retire 動 退職する"
+],
+"dj": [
+"就職",
+"休暇",
+"転勤"
+],
+"de": [
+"requirement",
+"retailment",
+"refinement"
+]
+},
+{
+"word": "unemployment",
+"pos": "名",
+"meaning": "失業、失業率",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"example": "Unemployment among young people has become a serious problem.",
+"form": "Unemployment",
+"example_ja": "若者の失業は深刻な問題になっている。",
+"level": 2,
+"derived": [
+"unemployed 形 失業した"
+],
+"dj": [
+"就職活動",
+"賃金の上昇",
+"長時間労働"
+],
+"de": [
+"employment",
+"enjoyment",
+"deployment"
+]
+},
+{
+"word": "wage",
+"pos": "名",
+"meaning": "賃金、給料",
+"ipa": "/weɪdʒ/",
+"example": "Workers asked the company to raise their hourly wage.",
+"form": "wage",
+"example_ja": "労働者たちは会社に時給の引き上げを求めた。",
+"level": 2,
+"derived": [
+"wage 動 (戦争など)を行う"
+],
+"dj": [
+"税金",
+"賞金",
+"手数料"
+],
+"de": [
+"wave",
+"age",
+"page"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpɛnʃən/",
+"example": "Many elderly people depend on their pension for living costs.",
+"form": "pension",
+"example_ja": "多くの高齢者が生活費を年金に頼っている。",
+"level": 3,
+"derived": [
+"pensioner 名 年金受給者"
+],
+"dj": [
+"保険料",
+"宿泊施設",
+"緊張"
+],
+"de": [
+"tension",
+"passion",
+"mansion"
+]
+},
+{
+"word": "promotion",
+"pos": "名",
+"meaning": "昇進、促進、販売促進",
+"ipa": "/prəˈmoʊʃən/",
+"example": "He worked hard for years and finally got a promotion.",
+"form": "promotion",
+"example_ja": "彼は何年も懸命に働き、ついに昇進した。",
+"level": 2,
+"derived": [
+"promote 動 〜を昇進させる"
+],
+"dj": [
+"降格",
+"転勤",
+"解雇"
+],
+"de": [
+"emotion",
+"motion",
+"commotion"
+]
+},
+{
+"word": "labor",
+"pos": "名",
+"meaning": "労働、労働者、骨折り",
+"ipa": "/ˈleɪbər/",
+"example": "The country needs more skilled labor to build new railways.",
+"form": "labor",
+"example_ja": "その国は新しい鉄道建設のためにより多くの熟練労働力を必要としている。",
+"level": 2,
+"derived": [
+"laborer 名 労働者",
+"laboratory 名 研究室"
+],
+"dj": [
+"余暇",
+"資本",
+"製品"
+],
+"de": [
+"lever",
+"laboratory",
+"lavatory"
+]
+},
+{
+"word": "worker",
+"pos": "名",
+"meaning": "労働者、働く人",
+"ipa": "/ˈwɜːrkər/",
+"example": "Each worker received a small bonus at the end of the year.",
+"form": "worker",
+"example_ja": "各労働者は年末に少額のボーナスを受け取った。",
+"level": 1,
+"derived": [
+"work 動 働く"
+],
+"dj": [
+"経営者",
+"客",
+"見習い生"
+],
+"de": [
+"walker",
+"marker",
+"worry"
+]
+},
+{
+"word": "staff",
+"pos": "名",
+"meaning": "職員、従業員、スタッフ",
+"ipa": "/stæf/",
+"example": "The hospital staff worked all night to help the injured.",
+"form": "staff",
+"example_ja": "病院の職員は負傷者を助けるために一晩中働いた。",
+"level": 2,
+"derived": [
+"staffing 名 人員配置"
+],
+"dj": [
+"患者",
+"設備",
+"会議"
+],
+"de": [
+"stuff",
+"stiff",
+"staple"
+]
+},
+{
+"word": "personnel",
+"pos": "名",
+"meaning": "人員、職員、人事部",
+"ipa": "/ˌpɜːrsəˈnɛl/",
+"example": "Only authorized personnel may enter this area of the building.",
+"form": "personnel",
+"example_ja": "許可された職員だけがこの区域に入れる。",
+"level": 3,
+"derived": [
+"personal 形 個人の"
+],
+"dj": [
+"訪問客",
+"個人の資産",
+"人間の性格"
+],
+"de": [
+"personal",
+"personality",
+"persuasion"
+]
+},
+{
+"word": "workplace",
+"pos": "名",
+"meaning": "職場、仕事場",
+"ipa": "/ˈwɜːrkpleɪs/",
+"example": "A friendly workplace helps employees feel more comfortable.",
+"form": "workplace",
+"example_ja": "親しみやすい職場は従業員がより快適に感じる助けになる。",
+"level": 2,
+"derived": [],
+"dj": [
+"住居",
+"駅",
+"競技場"
+],
+"de": [
+"workshop",
+"marketplace",
+"playground"
+]
+},
+{
+"word": "overtime",
+"pos": "名",
+"meaning": "時間外労働、残業",
+"ipa": "/ˈoʊvərtaɪm/",
+"example": "She had to work overtime to finish the project on schedule.",
+"form": "overtime",
+"example_ja": "彼女は予定通りに計画を終えるため残業しなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"有給休暇",
+"昼休み",
+"出張"
+],
+"de": [
+"overseas",
+"overdue",
+"outcome"
+]
+},
+{
+"word": "profit",
+"pos": "名",
+"meaning": "利益、もうけ",
+"ipa": "/ˈprɑːfɪt/",
+"example": "The small shop made a good profit during the holiday season.",
+"form": "profit",
+"example_ja": "その小さな店は休暇シーズンに大きな利益を上げた。",
+"level": 2,
+"derived": [
+"profitable 形 利益になる"
+],
+"dj": [
+"損失",
+"資本",
+"借金"
+],
+"de": [
+"prophet",
+"prefix",
+"project"
+]
+},
+{
+"word": "income",
+"pos": "名",
+"meaning": "収入、所得",
+"ipa": "/ˈɪnkʌm/",
+"example": "Their monthly income is not enough to cover the rent.",
+"form": "income",
+"example_ja": "彼らの月収では家賃をまかなうのに足りない。",
+"level": 2,
+"derived": [
+"outcome 名 結果"
+],
+"dj": [
+"支出",
+"貯金",
+"物価"
+],
+"de": [
+"outcome",
+"incline",
+"indoor"
+]
+},
+{
+"word": "company",
+"pos": "名",
+"meaning": "会社、仲間、同席",
+"ipa": "/ˈkʌmpəni/",
+"example": "My uncle works for a company that makes electric cars.",
+"form": "company",
+"example_ja": "おじは電気自動車を作る会社で働いている。",
+"level": 1,
+"derived": [
+"accompany 動 〜に同行する"
+],
+"dj": [
+"工場",
+"市場",
+"学校"
+],
+"de": [
+"country",
+"compass",
+"comfort"
+]
+},
+{
+"word": "corporation",
+"pos": "名",
+"meaning": "株式会社、法人、大企業",
+"ipa": "/ˌkɔːrpəˈreɪʃən/",
+"example": "The large corporation opened a new office in Osaka.",
+"form": "corporation",
+"example_ja": "その大企業は大阪に新しい事務所を開設した。",
+"level": 3,
+"derived": [
+"corporate 形 企業の"
+],
+"dj": [
+"協力",
+"合併",
+"出張"
+],
+"de": [
+"cooperation",
+"corruption",
+"operation"
+]
+},
+{
+"word": "enterprise",
+"pos": "名",
+"meaning": "企業、事業、進取の気性",
+"ipa": "/ˈɛntərpraɪz/",
+"example": "Small enterprises play an important role in local economies.",
+"form": "enterprises",
+"example_ja": "中小企業は地域経済で重要な役割を果たしている。",
+"level": 3,
+"derived": [
+"entrepreneur 名 起業家"
+],
+"dj": [
+"娯楽",
+"入場",
+"進入"
+],
+"de": [
+"entertain",
+"entrance",
+"interpret"
+]
+},
+{
+"word": "organization",
+"pos": "名",
+"meaning": "組織、団体、準備",
+"ipa": "/ˌɔːrɡənəˈzeɪʃən/",
+"example": "She joined an international organization that helps poor children.",
+"form": "organization",
+"example_ja": "彼女は貧しい子どもを助ける国際組織に加わった。",
+"level": 2,
+"derived": [
+"organize 動 〜を組織する"
+],
+"dj": [
+"建物",
+"会議",
+"制度"
+],
+"de": [
+"origination",
+"operation",
+"orientation"
+]
+},
+{
+"word": "association",
+"pos": "名",
+"meaning": "協会、連想、関連",
+"ipa": "/əˌsoʊsiˈeɪʃən/",
+"example": "The teachers' association held a meeting about school reform.",
+"form": "association",
+"example_ja": "教員協会は学校改革についての会合を開いた。",
+"level": 3,
+"derived": [
+"associate 動 〜を連想する"
+],
+"dj": [
+"仮説",
+"攻撃",
+"同意"
+],
+"de": [
+"assassination",
+"assumption",
+"assistance"
+]
+},
+{
+"word": "union",
+"pos": "名",
+"meaning": "労働組合、連合、結合",
+"ipa": "/ˈjuːnjən/",
+"example": "The union asked the company to improve working conditions.",
+"form": "union",
+"example_ja": "労働組合は会社に労働条件の改善を求めた。",
+"level": 2,
+"derived": [
+"unite 動 〜を結合する"
+],
+"dj": [
+"経営陣",
+"取引先",
+"競合他社"
+],
+"de": [
+"onion",
+"unit",
+"unique"
+]
+},
+{
+"word": "committee",
+"pos": "名",
+"meaning": "委員会",
+"ipa": "/kəˈmɪti/",
+"example": "The committee will decide who gets the scholarship.",
+"form": "committee",
+"example_ja": "委員会が誰が奨学金を得るかを決める。",
+"level": 2,
+"derived": [
+"commit 動 〜を委ねる"
+],
+"dj": [
+"議会",
+"観客",
+"会計係"
+],
+"de": [
+"community",
+"commodity",
+"commitment"
+]
+},
+{
+"word": "department",
+"pos": "名",
+"meaning": "部門、学部、省",
+"ipa": "/dɪˈpɑːrtmənt/",
+"example": "He moved to the sales department last year.",
+"form": "department",
+"example_ja": "彼は昨年営業部に異動した。",
+"level": 1,
+"derived": [
+"depart 動 出発する"
+],
+"dj": [
+"出発",
+"約束",
+"経営者"
+],
+"de": [
+"apartment",
+"departure",
+"development"
+]
+},
+{
+"word": "headquarters",
+"pos": "名",
+"meaning": "本部、本社",
+"ipa": "/ˈhɛdkwɔːrtərz/",
+"example": "The company's headquarters is located in the center of Tokyo.",
+"form": "headquarters",
+"example_ja": "その会社の本社は東京の中心にある。",
+"level": 3,
+"derived": [],
+"dj": [
+"支店",
+"工場",
+"倉庫"
+],
+"de": [
+"quarters",
+"headlines",
+"headmaster"
+]
+},
+{
+"word": "branch",
+"pos": "名",
+"meaning": "支店、枝、支流",
+"ipa": "/bræntʃ/",
+"example": "The bank opened a new branch near the station.",
+"form": "branch",
+"example_ja": "その銀行は駅の近くに新しい支店を開いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"本店",
+"根",
+"幹"
+],
+"de": [
+"brunch",
+"branded",
+"bench"
+]
+},
+{
+"word": "agency",
+"pos": "名",
+"meaning": "代理店、機関、庁",
+"ipa": "/ˈeɪdʒənsi/",
+"example": "She found a part-time job through an employment agency.",
+"form": "agency",
+"example_ja": "彼女は職業紹介所を通じてアルバイトを見つけた。",
+"level": 2,
+"derived": [
+"agent 名 代理人"
+],
+"dj": [
+"時代",
+"議題",
+"年齢"
+],
+"de": [
+"agenda",
+"urgency",
+"regency"
+]
+},
+{
+"word": "institution",
+"pos": "名",
+"meaning": "機関、施設、制度",
+"ipa": "/ˌɪnstɪˈtuːʃən/",
+"example": "The university is a respected institution in this region.",
+"form": "institution",
+"example_ja": "その大学はこの地域で尊敬されている機関だ。",
+"level": 3,
+"derived": [
+"institute 名 研究所"
+],
+"dj": [
+"構造",
+"指示",
+"直感"
+],
+"de": [
+"constitution",
+"instruction",
+"intuition"
+]
+},
+{
+"word": "foundation",
+"pos": "名",
+"meaning": "財団、基礎、設立",
+"ipa": "/faʊnˈdeɪʃən/",
+"example": "The foundation gives money to young scientists every year.",
+"form": "foundation",
+"example_ja": "その財団は毎年若い科学者に資金を提供している。",
+"level": 2,
+"derived": [
+"found 動 〜を設立する"
+],
+"dj": [
+"噴水",
+"発見",
+"改革"
+],
+"de": [
+"fundamental",
+"formation",
+"donation"
+]
+},
+{
+"word": "charity",
+"pos": "名",
+"meaning": "慈善、慈善団体、思いやり",
+"ipa": "/ˈtʃærəti/",
+"example": "They gave part of their income to a local charity.",
+"form": "charity",
+"example_ja": "彼らは収入の一部を地元の慈善団体に寄付した。",
+"level": 2,
+"derived": [
+"charitable 形 慈善の"
+],
+"dj": [
+"投資",
+"警察",
+"政党"
+],
+"de": [
+"clarity",
+"chastity",
+"charm"
+]
+},
+{
+"word": "engineer",
+"pos": "名",
+"meaning": "技師、技術者",
+"ipa": "/ˌɛndʒɪˈnɪr/",
+"example": "An engineer checked the bridge for any damage.",
+"form": "engineer",
+"example_ja": "技師が橋に損傷がないか点検した。",
+"level": 2,
+"derived": [
+"engineering 名 工学"
+],
+"dj": [
+"農家",
+"画家",
+"弁護士"
+],
+"de": [
+"engine",
+"pioneer",
+"mountaineer"
+]
+},
+{
+"word": "architect",
+"pos": "名",
+"meaning": "建築家、設計者",
+"ipa": "/ˈɑːrkɪtɛkt/",
+"example": "The architect designed a house that uses solar energy.",
+"form": "architect",
+"example_ja": "建築家は太陽エネルギーを利用する家を設計した。",
+"level": 2,
+"derived": [
+"architecture 名 建築"
+],
+"dj": [
+"大工",
+"画家",
+"彫刻家"
+],
+"de": [
+"archive",
+"artifact",
+"archaeologist"
+]
+},
+{
+"word": "scientist",
+"pos": "名",
+"meaning": "科学者",
+"ipa": "/ˈsaɪəntɪst/",
+"example": "The scientist spent ten years studying the habits of bees.",
+"form": "scientist",
+"example_ja": "その科学者は10年間ミツバチの習性を研究した。",
+"level": 1,
+"derived": [
+"science 名 科学"
+],
+"dj": [
+"哲学者",
+"技術者",
+"発明家"
+],
+"de": [
+"scholar",
+"scientific",
+"sciences"
+]
+},
+{
+"word": "researcher",
+"pos": "名",
+"meaning": "研究者",
+"ipa": "/rɪˈsɜːrtʃər/",
+"example": "The researcher shared her findings at an international conference.",
+"form": "researcher",
+"example_ja": "その研究者は国際会議で研究成果を発表した。",
+"level": 2,
+"derived": [
+"research 名 研究"
+],
+"dj": [
+"探検家",
+"調査員の助手",
+"出版者"
+],
+"de": [
+"searcher",
+"reviewer",
+"resource"
+]
+},
+{
+"word": "lawyer",
+"pos": "名",
+"meaning": "弁護士",
+"ipa": "/ˈlɔɪər/",
+"example": "The lawyer advised her client not to sign the contract.",
+"form": "lawyer",
+"example_ja": "弁護士は依頼人に契約書に署名しないよう助言した。",
+"level": 1,
+"derived": [
+"law 名 法律"
+],
+"dj": [
+"裁判官",
+"警察官",
+"検察官の助手"
+],
+"de": [
+"layer",
+"lover",
+"liar"
+]
+},
+{
+"word": "nurse",
+"pos": "名",
+"meaning": "看護師、乳母",
+"ipa": "/nɜːrs/",
+"example": "The nurse checked the patient's temperature every hour.",
+"form": "nurse",
+"example_ja": "看護師は1時間ごとに患者の体温を測った。",
+"level": 1,
+"derived": [
+"nursing 名 看護"
+],
+"dj": [
+"医者",
+"薬剤師",
+"受付係"
+],
+"de": [
+"purse",
+"nerve",
+"worse"
+]
+},
+{
+"word": "surgeon",
+"pos": "名",
+"meaning": "外科医",
+"ipa": "/ˈsɜːrdʒən/",
+"example": "The surgeon performed the operation for six hours.",
+"form": "surgeon",
+"example_ja": "外科医は6時間にわたって手術を行った。",
+"level": 2,
+"derived": [
+"surgery 名 手術"
+],
+"dj": [
+"歯科医",
+"内科医",
+"獣医"
+],
+"de": [
+"sergeant",
+"surgery",
+"sturgeon"
+]
+},
+{
+"word": "dentist",
+"pos": "名",
+"meaning": "歯科医",
+"ipa": "/ˈdɛntɪst/",
+"example": "I have an appointment with the dentist on Friday.",
+"form": "dentist",
+"example_ja": "私は金曜日に歯医者の予約がある。",
+"level": 1,
+"derived": [
+"dental 形 歯の"
+],
+"dj": [
+"眼科医",
+"整形外科医",
+"薬剤師"
+],
+"de": [
+"dentin",
+"tourist",
+"artist"
+]
+},
+{
+"word": "pharmacist",
+"pos": "名",
+"meaning": "薬剤師",
+"ipa": "/ˈfɑːrməsɪst/",
+"example": "The pharmacist explained how to take the medicine.",
+"form": "pharmacist",
+"example_ja": "薬剤師は薬の飲み方を説明した。",
+"level": 3,
+"derived": [
+"pharmacy 名 薬局"
+],
+"dj": [
+"看護助手",
+"栄養士",
+"調理師"
+],
+"de": [
+"physicist",
+"chemist",
+"pharmacy"
+]
+},
+{
+"word": "pilot",
+"pos": "名",
+"meaning": "操縦士、パイロット",
+"ipa": "/ˈpaɪlət/",
+"example": "The pilot told the passengers that the flight would be late.",
+"form": "pilot",
+"example_ja": "操縦士は乗客に飛行機が遅れると伝えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"客室乗務員",
+"整備士",
+"管制官"
+],
+"de": [
+"pivot",
+"pirate",
+"plot"
+]
+},
+{
+"word": "journalist",
+"pos": "名",
+"meaning": "ジャーナリスト、報道記者",
+"ipa": "/ˈdʒɜːrnəlɪst/",
+"example": "The journalist interviewed several people who saw the accident.",
+"form": "journalist",
+"example_ja": "記者は事故を目撃した数人にインタビューした。",
+"level": 2,
+"derived": [
+"journal 名 新聞、雑誌"
+],
+"dj": [
+"小説家",
+"詩人",
+"出版社"
+],
+"de": [
+"journey",
+"jurist",
+"novelist"
+]
+},
+{
+"word": "reporter",
+"pos": "名",
+"meaning": "記者、報告者",
+"ipa": "/rɪˈpɔːrtər/",
+"example": "A reporter asked the mayor about the new bus system.",
+"form": "reporter",
+"example_ja": "記者は市長に新しいバス制度について尋ねた。",
+"level": 1,
+"derived": [
+"report 名 報告"
+],
+"dj": [
+"編集者",
+"視聴者",
+"目撃者"
+],
+"de": [
+"porter",
+"repeater",
+"reviewer"
+]
+},
+{
+"word": "editor",
+"pos": "名",
+"meaning": "編集者、編集長",
+"ipa": "/ˈɛdɪtər/",
+"example": "The editor corrected several mistakes in the article.",
+"form": "editor",
+"example_ja": "編集者は記事のいくつかの誤りを訂正した。",
+"level": 2,
+"derived": [
+"edit 動 〜を編集する",
+"editorial 名 社説"
+],
+"dj": [
+"作家",
+"翻訳者",
+"印刷工"
+],
+"de": [
+"creditor",
+"educator",
+"auditor"
+]
+},
+{
+"word": "author",
+"pos": "名",
+"meaning": "著者、作家",
+"ipa": "/ˈɔːθər/",
+"example": "The author signed copies of her new book at the store.",
+"form": "author",
+"example_ja": "著者は店で新刊に署名した。",
+"level": 1,
+"derived": [
+"authority 名 権威"
+],
+"dj": [
+"読者",
+"書店員",
+"批評家"
+],
+"de": [
+"actor",
+"anchor",
+"authority"
+]
+},
+{
+"word": "musician",
+"pos": "名",
+"meaning": "音楽家、ミュージシャン",
+"ipa": "/mjuˈzɪʃən/",
+"example": "The young musician practices the violin every morning.",
+"form": "musician",
+"example_ja": "その若い音楽家は毎朝バイオリンを練習している。",
+"level": 1,
+"derived": [
+"music 名 音楽"
+],
+"dj": [
+"画家",
+"俳優",
+"舞踊家"
+],
+"de": [
+"magician",
+"physician",
+"mathematician"
+]
+},
+{
+"word": "carpenter",
+"pos": "名",
+"meaning": "大工",
+"ipa": "/ˈkɑːrpəntər/",
+"example": "The carpenter built a wooden table for our kitchen.",
+"form": "carpenter",
+"example_ja": "大工は私たちの台所用に木のテーブルを作った。",
+"level": 2,
+"derived": [],
+"dj": [
+"石工",
+"配管工",
+"庭師"
+],
+"de": [
+"carpet",
+"captain",
+"carrier"
+]
+},
+{
+"word": "plumber",
+"pos": "名",
+"meaning": "配管工",
+"ipa": "/ˈplʌmər/",
+"example": "We called a plumber because the pipe was leaking.",
+"form": "plumber",
+"example_ja": "パイプが漏れていたので私たちは配管工を呼んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"電気技師",
+"塗装工",
+"清掃員"
+],
+"de": [
+"plumage",
+"number",
+"plunder"
+]
+},
+{
+"word": "electrician",
+"pos": "名",
+"meaning": "電気技師、電気工",
+"ipa": "/ɪˌlɛkˈtrɪʃən/",
+"example": "An electrician came to repair the broken lights.",
+"form": "electrician",
+"example_ja": "電気技師が壊れた照明を修理しに来た。",
+"level": 3,
+"derived": [
+"electric 形 電気の"
+],
+"dj": [
+"数学者",
+"配管工",
+"機械工"
+],
+"de": [
+"electricity",
+"electronics",
+"technician"
+]
+},
+{
+"word": "mechanic",
+"pos": "名",
+"meaning": "機械工、修理工",
+"ipa": "/məˈkænɪk/",
+"example": "The mechanic found a problem with the car's brakes.",
+"form": "mechanic",
+"example_ja": "修理工は車のブレーキに問題を見つけた。",
+"level": 2,
+"derived": [
+"mechanical 形 機械の"
+],
+"dj": [
+"運転手",
+"販売員",
+"塗装工"
+],
+"de": [
+"mechanism",
+"mechanical",
+"magnetic"
+]
+},
+{
+"word": "firefighter",
+"pos": "名",
+"meaning": "消防士",
+"ipa": "/ˈfaɪərfaɪtər/",
+"example": "The firefighter rescued a child from the burning house.",
+"form": "firefighter",
+"example_ja": "消防士は燃える家から子どもを救出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"警察官",
+"救急隊員",
+"兵士"
+],
+"de": [
+"fireplace",
+"fisherman",
+"fighter"
+]
+},
+{
+"word": "detective",
+"pos": "名",
+"meaning": "刑事、探偵",
+"ipa": "/dɪˈtɛktɪv/",
+"example": "The detective examined the room for any clues.",
+"form": "detective",
+"example_ja": "刑事は手がかりを求めて部屋を調べた。",
+"level": 2,
+"derived": [
+"detect 動 〜を見つける"
+],
+"dj": [
+"裁判官",
+"目撃者",
+"容疑者"
+],
+"de": [
+"defective",
+"detector",
+"protective"
+]
+},
+{
+"word": "soldier",
+"pos": "名",
+"meaning": "兵士、軍人",
+"ipa": "/ˈsoʊldʒər/",
+"example": "The soldier returned home after two years abroad.",
+"form": "soldier",
+"example_ja": "その兵士は2年間の海外勤務の後に帰国した。",
+"level": 1,
+"derived": [],
+"dj": [
+"将軍",
+"警官",
+"船員"
+],
+"de": [
+"solder",
+"shoulder",
+"solidarity"
+]
+},
+{
+"word": "officer",
+"pos": "名",
+"meaning": "役人、警察官、将校",
+"ipa": "/ˈɔːfɪsər/",
+"example": "A police officer stopped the car at the corner.",
+"form": "officer",
+"example_ja": "警察官は角で車を止めた。",
+"level": 1,
+"derived": [
+"office 名 事務所"
+],
+"dj": [
+"運転手",
+"店主",
+"市民"
+],
+"de": [
+"official",
+"offer",
+"offense"
+]
+},
+{
+"word": "clerk",
+"pos": "名",
+"meaning": "事務員、店員",
+"ipa": "/klɜːrk/",
+"example": "The clerk at the hotel gave me a map of the town.",
+"form": "clerk",
+"example_ja": "ホテルの係員が私に町の地図をくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"支配人",
+"客",
+"通訳"
+],
+"de": [
+"clock",
+"clerk's",
+"click"
+]
+},
+{
+"word": "secretary",
+"pos": "名",
+"meaning": "秘書、書記、長官",
+"ipa": "/ˈsɛkrəˌtɛri/",
+"example": "The secretary arranged all the meetings for the president.",
+"form": "secretary",
+"example_ja": "秘書は社長のためにすべての会議を手配した。",
+"level": 2,
+"derived": [],
+"dj": [
+"運転手",
+"警備員",
+"受験者"
+],
+"de": [
+"secret",
+"security",
+"sanctuary"
+]
+},
+{
+"word": "assistant",
+"pos": "名",
+"meaning": "助手、補佐、店員",
+"ipa": "/əˈsɪstənt/",
+"example": "The shop assistant helped me choose a gift for my mother.",
+"form": "assistant",
+"example_ja": "店員は私が母への贈り物を選ぶのを手伝ってくれた。",
+"level": 1,
+"derived": [
+"assist 動 〜を助ける"
+],
+"dj": [
+"責任者",
+"競争相手",
+"見学者"
+],
+"de": [
+"resistant",
+"assistance",
+"consistent"
+]
+},
+{
+"word": "accountant",
+"pos": "名",
+"meaning": "会計士、経理担当者",
+"ipa": "/əˈkaʊntənt/",
+"example": "An accountant carefully checked all of the company's financial records.",
+"form": "accountant",
+"example_ja": "会計士は会社の財務記録を確認した。",
+"level": 3,
+"derived": [
+"account 名 勘定"
+],
+"dj": [
+"銀行強盗",
+"統計学者",
+"事務の補助員"
+],
+"de": [
+"accounting",
+"assistant",
+"applicant"
+]
+},
+{
+"word": "banker",
+"pos": "名",
+"meaning": "銀行家、銀行員",
+"ipa": "/ˈbæŋkər/",
+"example": "The banker explained how the loan would work.",
+"form": "banker",
+"example_ja": "銀行員はそのローンの仕組みを説明した。",
+"level": 2,
+"derived": [
+"bank 名 銀行"
+],
+"dj": [
+"保険の外交員",
+"露天商",
+"税務署員"
+],
+"de": [
+"banner",
+"bunker",
+"bacon"
+]
+},
+{
+"word": "merchant",
+"pos": "名",
+"meaning": "商人、貿易商",
+"ipa": "/ˈmɜːrtʃənt/",
+"example": "The merchant sold silk and spices at the harbor market.",
+"form": "merchant",
+"example_ja": "商人は港の市場で絹と香辛料を売った。",
+"level": 3,
+"derived": [
+"merchandise 名 商品"
+],
+"dj": [
+"船乗り",
+"農民",
+"職人"
+],
+"de": [
+"merchandise",
+"mercenary",
+"merger"
+]
+},
+{
+"word": "broker",
+"pos": "名",
+"meaning": "仲買人、ブローカー",
+"ipa": "/ˈbroʊkər/",
+"example": "The broker helped the couple find an affordable house.",
+"form": "broker",
+"example_ja": "仲介人は夫婦が手頃な家を見つけるのを手伝った。",
+"level": 3,
+"derived": [],
+"dj": [
+"建築家",
+"大家",
+"借家人"
+],
+"de": [
+"broken",
+"bracket",
+"brother"
+]
+},
+{
+"word": "consultant",
+"pos": "名",
+"meaning": "相談役、コンサルタント",
+"ipa": "/kənˈsʌltənt/",
+"example": "The company hired a consultant to improve its sales.",
+"form": "consultant",
+"example_ja": "会社は売上を改善するためにコンサルタントを雇った。",
+"level": 3,
+"derived": [
+"consult 動 〜に相談する"
+],
+"dj": [
+"請負業者",
+"競争相手",
+"株主"
+],
+"de": [
+"consultation",
+"constant",
+"consumer"
+]
+},
+{
+"word": "translator",
+"pos": "名",
+"meaning": "翻訳者",
+"ipa": "/trænsˈleɪtər/",
+"example": "The translator spent a year working on the novel.",
+"form": "translator",
+"example_ja": "翻訳者はその小説に1年間取り組んだ。",
+"level": 2,
+"derived": [
+"translate 動 〜を翻訳する"
+],
+"dj": [
+"編集長",
+"朗読者",
+"校正者の助手"
+],
+"de": [
+"translation",
+"transmitter",
+"translucent"
+]
+},
+{
+"word": "interpreter",
+"pos": "名",
+"meaning": "通訳者、解釈する人",
+"ipa": "/ɪnˈtɜːrprɪtər/",
+"example": "An interpreter helped the two leaders talk to each other.",
+"form": "interpreter",
+"example_ja": "通訳者が二人の指導者の会話を助けた。",
+"level": 3,
+"derived": [
+"interpret 動 〜を解釈する"
+],
+"dj": [
+"司会者",
+"記録係",
+"講演者"
+],
+"de": [
+"interpretation",
+"interrupter",
+"interviewer"
+]
+},
+{
+"word": "instructor",
+"pos": "名",
+"meaning": "指導者、講師",
+"ipa": "/ɪnˈstrʌktər/",
+"example": "The swimming instructor taught the children how to float.",
+"form": "instructor",
+"example_ja": "水泳の指導員は子どもたちに浮き方を教えた。",
+"level": 2,
+"derived": [
+"instruct 動 〜を教える"
+],
+"dj": [
+"生徒",
+"管理人",
+"審判"
+],
+"de": [
+"instrument",
+"constructor",
+"instruction"
+]
+},
+{
+"word": "professor",
+"pos": "名",
+"meaning": "教授",
+"ipa": "/prəˈfɛsər/",
+"example": "The professor gave a lecture on climate change.",
+"form": "professor",
+"example_ja": "教授は気候変動について講義をした。",
+"level": 1,
+"derived": [
+"profession 名 職業"
+],
+"dj": [
+"校長",
+"事務員",
+"卒業生"
+],
+"de": [
+"processor",
+"producer",
+"progress"
+]
+},
+{
+"word": "scholar",
+"pos": "名",
+"meaning": "学者、研究者",
+"ipa": "/ˈskɑːlər/",
+"example": "The scholar published many books about ancient Rome.",
+"form": "scholar",
+"example_ja": "その学者は古代ローマに関する本を多数出版した。",
+"level": 2,
+"derived": [
+"scholarship 名 奨学金"
+],
+"dj": [
+"旅行者",
+"政治家",
+"詩人"
+],
+"de": [
+"scholarly",
+"scalar",
+"scholastic"
+]
+},
+{
+"word": "librarian",
+"pos": "名",
+"meaning": "図書館員、司書",
+"ipa": "/laɪˈbrɛriən/",
+"example": "The librarian showed me where to find old newspapers.",
+"form": "librarian",
+"example_ja": "司書は私に古い新聞のある場所を教えてくれた。",
+"level": 2,
+"derived": [
+"library 名 図書館"
+],
+"dj": [
+"書店員",
+"出版者",
+"印刷工"
+],
+"de": [
+"vegetarian",
+"grammarian",
+"historian"
+]
+},
+{
+"word": "janitor",
+"pos": "名",
+"meaning": "管理人、用務員",
+"ipa": "/ˈdʒænɪtər/",
+"example": "The janitor locks all the school doors at night.",
+"form": "janitor",
+"example_ja": "用務員は夜に学校のすべての扉に鍵をかける。",
+"level": 3,
+"derived": [],
+"dj": [
+"警官",
+"校長",
+"運転手"
+],
+"de": [
+"jargon",
+"junior",
+"jailer"
+]
+},
+{
+"word": "waiter",
+"pos": "名",
+"meaning": "給仕、ウェイター",
+"ipa": "/ˈweɪtər/",
+"example": "The waiter brought us water and the menu.",
+"form": "waiter",
+"example_ja": "ウェイターが私たちに水とメニューを持ってきた。",
+"level": 1,
+"derived": [
+"waitress 名 女性の給仕"
+],
+"dj": [
+"料理人",
+"皿洗い",
+"客"
+],
+"de": [
+"water",
+"writer",
+"waiver"
+]
+},
+{
+"word": "chef",
+"pos": "名",
+"meaning": "料理長、シェフ",
+"ipa": "/ʃɛf/",
+"example": "The chef created a new dish using local vegetables.",
+"form": "chef",
+"example_ja": "シェフは地元の野菜を使って新しい料理を作った。",
+"level": 2,
+"derived": [],
+"dj": [
+"給仕",
+"食品店主",
+"栄養士"
+],
+"de": [
+"chief",
+"chaff",
+"check"
+]
+},
+{
+"word": "tailor",
+"pos": "名",
+"meaning": "仕立屋、洋服屋",
+"ipa": "/ˈteɪlər/",
+"example": "The tailor made a suit that fit him perfectly.",
+"form": "tailor",
+"example_ja": "仕立屋は彼にぴったり合うスーツを作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"靴職人",
+"染物師",
+"洗濯屋"
+],
+"de": [
+"trailer",
+"tailed",
+"taller"
+]
+},
+{
+"word": "apprentice",
+"pos": "名",
+"meaning": "見習い、弟子",
+"ipa": "/əˈprɛntɪs/",
+"example": "He worked as an apprentice to a famous potter.",
+"form": "apprentice",
+"example_ja": "彼は有名な陶芸家の弟子として働いた。",
+"level": 3,
+"derived": [
+"apprenticeship 名 見習い期間"
+],
+"dj": [
+"師匠",
+"客",
+"批評家"
+],
+"de": [
+"appreciate",
+"apprehend",
+"appraise"
+]
+},
+{
+"word": "intern",
+"pos": "名",
+"meaning": "実習生、インターン",
+"ipa": "/ˈɪntɜːrn/",
+"example": "The summer intern learned a lot about the publishing business.",
+"form": "intern",
+"example_ja": "夏のインターンは出版業について多くを学んだ。",
+"level": 3,
+"derived": [
+"internship 名 インターンシップ"
+],
+"dj": [
+"正社員",
+"経営者",
+"顧客"
+],
+"de": [
+"internal",
+"intend",
+"interim"
+]
+},
+{
+"word": "veteran",
+"pos": "名",
+"meaning": "ベテラン、退役軍人",
+"ipa": "/ˈvɛtərən/",
+"example": "The veteran teacher knew how to calm a noisy class.",
+"form": "veteran",
+"example_ja": "ベテラン教師は騒がしいクラスを落ち着かせる方法を知っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"新任者",
+"見習い",
+"代理人"
+],
+"de": [
+"vegetarian",
+"venture",
+"vertical"
+]
+},
+{
+"word": "specialist",
+"pos": "名",
+"meaning": "専門家、専門医",
+"ipa": "/ˈspɛʃəlɪst/",
+"example": "You should see a specialist about that pain in your back.",
+"form": "specialist",
+"example_ja": "その背中の痛みについては専門医に診てもらうべきだ。",
+"level": 2,
+"derived": [
+"special 形 特別な",
+"specialize 動 専門にする"
+],
+"dj": [
+"初心者",
+"看護師",
+"受付"
+],
+"de": [
+"specialty",
+"socialist",
+"specialize"
+]
+},
+{
+"word": "expert",
+"pos": "名",
+"meaning": "専門家、熟練者",
+"ipa": "/ˈɛkspɜːrt/",
+"example": "An expert in birds identified the song immediately.",
+"form": "expert",
+"example_ja": "鳥の専門家はその鳴き声をすぐに特定した。",
+"level": 2,
+"derived": [
+"expertise 名 専門知識"
+],
+"dj": [
+"初心者",
+"観光客",
+"批評家"
+],
+"de": [
+"export",
+"expect",
+"expense"
+]
+},
+{
+"word": "professional",
+"pos": "形",
+"meaning": "職業上の、プロの、専門的な",
+"ipa": "/prəˈfɛʃənl/",
+"example": "She decided to become a professional tennis player.",
+"form": "professional",
+"example_ja": "彼女はプロのテニス選手になることを決めた。",
+"level": 2,
+"derived": [
+"profession 名 職業"
+],
+"dj": [
+"素人の",
+"趣味の",
+"臨時の"
+],
+"de": [
+"provisional",
+"traditional",
+"profound"
+]
+},
+{
+"word": "amateur",
+"pos": "名",
+"meaning": "アマチュア、素人",
+"ipa": "/ˈæmətʃʊr/",
+"example": "The amateur painter sold her first picture last year.",
+"form": "amateur",
+"example_ja": "そのアマチュア画家は昨年初めての絵を売った。",
+"level": 3,
+"derived": [],
+"dj": [
+"プロ",
+"指導者",
+"批評家"
+],
+"de": [
+"ambition",
+"amusement",
+"amend"
+]
+},
+{
+"word": "qualification",
+"pos": "名",
+"meaning": "資格、適性、条件",
+"ipa": "/ˌkwɑːləfɪˈkeɪʃən/",
+"example": "A teaching qualification is required for this position.",
+"form": "qualification",
+"example_ja": "この職には教員資格が必要だ。",
+"level": 3,
+"derived": [
+"qualify 動 資格を得る"
+],
+"dj": [
+"質問",
+"数量",
+"免許の更新"
+],
+"de": [
+"quantification",
+"qualitative",
+"classification"
+]
+},
+{
+"word": "qualify",
+"pos": "動",
+"meaning": "資格を得る、〜に資格を与える",
+"ipa": "/ˈkwɑːləfaɪ/",
+"example": "You must pass this test to qualify for the course.",
+"form": "qualify",
+"example_ja": "その課程の資格を得るにはこのテストに合格しなければならない。",
+"level": 3,
+"derived": [
+"qualified 形 資格のある"
+],
+"dj": [
+"〜を数える",
+"〜を拒否する",
+"〜を証明する"
+],
+"de": [
+"quantify",
+"clarify",
+"justify"
+]
+},
+{
+"word": "skilled",
+"pos": "形",
+"meaning": "熟練した、腕のよい",
+"ipa": "/skɪld/",
+"example": "A skilled worker can finish this job in an hour.",
+"form": "skilled",
+"example_ja": "熟練した労働者ならこの仕事を1時間で終えられる。",
+"level": 2,
+"derived": [
+"skill 名 技能"
+],
+"dj": [
+"未熟な",
+"疲れた",
+"怠惰な"
+],
+"de": [
+"skilful",
+"killed",
+"skied"
+]
+},
+{
+"word": "vocational",
+"pos": "形",
+"meaning": "職業の、職業上の",
+"ipa": "/voʊˈkeɪʃənl/",
+"example": "He entered a vocational school to become a cook.",
+"form": "vocational",
+"example_ja": "彼は料理人になるために職業学校に入った。",
+"level": 3,
+"derived": [
+"vocation 名 天職"
+],
+"dj": [
+"語彙の",
+"声の",
+"休暇の"
+],
+"de": [
+"vacation",
+"occasional",
+"educational"
+]
+},
+{
+"word": "diligent",
+"pos": "形",
+"meaning": "勤勉な、熱心な",
+"ipa": "/ˈdɪlədʒənt/",
+"example": "She is a diligent student who never misses homework.",
+"form": "diligent",
+"example_ja": "彼女は宿題を決して欠かさない勤勉な生徒だ。",
+"level": 3,
+"derived": [
+"diligence 名 勤勉"
+],
+"dj": [
+"怠惰な",
+"賢い",
+"臆病な"
+],
+"de": [
+"delegate",
+"intelligent",
+"negligent"
+]
+},
+{
+"word": "productive",
+"pos": "形",
+"meaning": "生産的な、多産の",
+"ipa": "/prəˈdʌktɪv/",
+"example": "We had a productive meeting and solved the problem.",
+"form": "productive",
+"example_ja": "私たちは実りある会議をし、問題を解決した。",
+"level": 2,
+"derived": [
+"productivity 名 生産性"
+],
+"dj": [
+"破壊的な",
+"退屈な",
+"形式的な"
+],
+"de": [
+"protective",
+"productivity",
+"destructive"
+]
+},
+{
+"word": "efficient",
+"pos": "形",
+"meaning": "効率的な、有能な",
+"ipa": "/ɪˈfɪʃənt/",
+"example": "An efficient system saves both time and money.",
+"form": "efficient",
+"example_ja": "効率的な仕組みは時間と金の両方を節約する。",
+"level": 2,
+"derived": [
+"efficiency 名 効率"
+],
+"dj": [
+"十分な",
+"有害な",
+"高価な"
+],
+"de": [
+"sufficient",
+"effective",
+"deficient"
+]
+},
+{
+"word": "competent",
+"pos": "形",
+"meaning": "有能な、力量のある",
+"ipa": "/ˈkɑːmpɪtənt/",
+"example": "We need a competent person to lead this project.",
+"form": "competent",
+"example_ja": "私たちはこの計画を率いる有能な人が必要だ。",
+"level": 3,
+"derived": [
+"competence 名 能力"
+],
+"dj": [
+"競争的な",
+"適度な",
+"親切な"
+],
+"de": [
+"competitive",
+"complacent",
+"component"
+]
+},
+{
+"word": "delegate",
+"pos": "動",
+"meaning": "〜を委任する、〜を代表として送る",
+"ipa": "/ˈdɛlɪɡeɪt/",
+"example": "A good leader knows when to delegate tasks to others.",
+"form": "delegate",
+"example_ja": "良い指導者は仕事をいつ他人に任せるべきかを知っている。",
+"level": 3,
+"derived": [
+"delegation 名 代表団"
+],
+"dj": [
+"〜を禁止する",
+"〜を延期する",
+"〜を妨害する"
+],
+"de": [
+"relegate",
+"deliberate",
+"dedicate"
+]
+},
+{
+"word": "appoint",
+"pos": "動",
+"meaning": "〜を任命する、〜を指定する",
+"ipa": "/əˈpɔɪnt/",
+"example": "The president will appoint a new minister next week.",
+"form": "appoint",
+"example_ja": "大統領は来週新しい大臣を任命する。",
+"level": 3,
+"derived": [
+"appointment 名 任命"
+],
+"dj": [
+"〜を解任する",
+"〜を批判する",
+"〜を選挙で選ぶ"
+],
+"de": [
+"disappoint",
+"anoint",
+"approach"
+]
+},
+{
+"word": "dismiss",
+"pos": "動",
+"meaning": "〜を解雇する、〜を退ける",
+"ipa": "/dɪsˈmɪs/",
+"example": "The company decided to dismiss him for breaking the rules.",
+"form": "dismiss",
+"example_ja": "会社は規則違反で彼を解雇することにした。",
+"level": 3,
+"derived": [
+"dismissal 名 解雇"
+],
+"dj": [
+"〜を任命する",
+"〜を見逃す",
+"〜を訪問する"
+],
+"de": [
+"dismay",
+"discuss",
+"dissolve"
+]
+},
+{
+"word": "assign",
+"pos": "動",
+"meaning": "〜を割り当てる、〜を任命する",
+"ipa": "/əˈsaɪn/",
+"example": "The teacher will assign a different topic to each student.",
+"form": "assign",
+"example_ja": "先生は各生徒に異なるテーマを割り当てる。",
+"level": 2,
+"derived": [
+"assignment 名 課題"
+],
+"dj": [
+"〜に署名する",
+"〜を設計する",
+"〜を辞退する"
+],
+"de": [
+"resign",
+"design",
+"assume"
+]
+},
+{
+"word": "collaborate",
+"pos": "動",
+"meaning": "協力する、共同で働く",
+"ipa": "/kəˈlæbəreɪt/",
+"example": "Scientists from many countries collaborate on this research.",
+"form": "collaborate",
+"example_ja": "多くの国の科学者がこの研究で協力している。",
+"level": 3,
+"derived": [
+"collaboration 名 協力"
+],
+"dj": [
+"競争する",
+"対立する",
+"独立する"
+],
+"de": [
+"elaborate",
+"corroborate",
+"calculate"
+]
+},
+{
+"word": "supervise",
+"pos": "動",
+"meaning": "〜を監督する、〜を指導する",
+"ipa": "/ˈsuːpərvaɪz/",
+"example": "Teachers supervise the students closely during their lunch break.",
+"form": "supervise",
+"example_ja": "教師は昼休みに生徒を監督する。",
+"level": 3,
+"derived": [
+"supervisor 名 監督者"
+],
+"dj": [
+"〜を驚かせる",
+"〜を無視する",
+"〜を雇う"
+],
+"de": [
+"supervision",
+"survive",
+"supply"
+]
+},
+{
+"word": "administration",
+"pos": "名",
+"meaning": "管理、行政、政権",
+"ipa": "/ədˌmɪnɪˈstreɪʃən/",
+"example": "The school administration changed the rules about uniforms.",
+"form": "administration",
+"example_ja": "学校の運営側は制服に関する規則を変更した。",
+"level": 3,
+"derived": [
+"administer 動 〜を管理する"
+],
+"dj": [
+"広告",
+"賛成",
+"採用"
+],
+"de": [
+"admiration",
+"demonstration",
+"registration"
+]
+},
+{
+"word": "strike",
+"pos": "名",
+"meaning": "ストライキ、打撃",
+"ipa": "/straɪk/",
+"example": "The train drivers went on strike for higher pay.",
+"form": "strike",
+"example_ja": "電車の運転手は賃上げを求めてストライキを行った。",
+"level": 2,
+"derived": [
+"striking 形 目立つ"
+],
+"dj": [
+"休暇",
+"会議",
+"競争"
+],
+"de": [
+"stroke",
+"stripe",
+"strict"
+]
+},
+{
+"word": "contract",
+"pos": "名",
+"meaning": "契約、契約書",
+"ipa": "/ˈkɑːntrækt/",
+"example": "She signed a two-year contract with the company.",
+"form": "contract",
+"example_ja": "彼女は会社と2年契約を結んだ。",
+"level": 2,
+"derived": [
+"contractor 名 請負人"
+],
+"dj": [
+"広告",
+"約束の変更",
+"収入"
+],
+"de": [
+"contrast",
+"contact",
+"construct"
+]
+},
+{
+"word": "commute",
+"pos": "動",
+"meaning": "通勤する、通学する",
+"ipa": "/kəˈmjuːt/",
+"example": "Many people commute to the city by train every day.",
+"form": "commute",
+"example_ja": "多くの人が毎日電車で市内に通勤する。",
+"level": 2,
+"derived": [
+"commuter 名 通勤者"
+],
+"dj": [
+"引っ越す",
+"連絡する",
+"出張する"
+],
+"de": [
+"compute",
+"commit",
+"communicate"
+]
+},
+{
+"word": "workshop",
+"pos": "名",
+"meaning": "作業場、講習会",
+"ipa": "/ˈwɜːrkʃɑːp/",
+"example": "He fixed the bicycle in his father's workshop.",
+"form": "workshop",
+"example_ja": "彼は父の作業場で自転車を修理した。",
+"level": 2,
+"derived": [],
+"dj": [
+"事務所",
+"食堂",
+"売店"
+],
+"de": [
+"workplace",
+"worship",
+"workout"
+]
+},
+{
+"word": "employment",
+"pos": "名",
+"meaning": "雇用、就業、職",
+"ipa": "/ɪmˈplɔɪmənt/",
+"example": "The new factory will provide employment for hundreds of people.",
+"form": "employment",
+"example_ja": "新しい工場は数百人に雇用を提供するだろう。",
+"level": 2,
+"derived": [
+"employ 動 〜を雇う"
+],
+"dj": [
+"解雇",
+"退職",
+"転職"
+],
+"de": [
+"employee",
+"enjoyment",
+"engagement"
+]
+},
+{
+"word": "applicant",
+"pos": "名",
+"meaning": "応募者、志願者",
+"ipa": "/ˈæplɪkənt/",
+"example": "There were more than two hundred applicants for the job.",
+"form": "applicants",
+"example_ja": "その職には200人以上の応募者がいた。",
+"level": 3,
+"derived": [
+"apply 動 申し込む",
+"application 名 申込"
+],
+"dj": [
+"採用担当者",
+"面接官",
+"推薦者"
+],
+"de": [
+"applicable",
+"appliance",
+"accountant"
+]
+},
+{
+"word": "vacancy",
+"pos": "名",
+"meaning": "欠員、空室",
+"ipa": "/ˈveɪkənsi/",
+"example": "The hotel has no vacancy tonight because of the festival.",
+"form": "vacancy",
+"example_ja": "祭りのため、そのホテルは今夜空室がない。",
+"level": 3,
+"derived": [
+"vacant 形 空いている"
+],
+"dj": [
+"休暇",
+"予約",
+"宿泊料"
+],
+"de": [
+"vacation",
+"vagrancy",
+"valency"
+]
+},
+{
+"word": "industry",
+"pos": "名",
+"meaning": "産業、工業、勤勉",
+"ipa": "/ˈɪndəstri/",
+"example": "The car industry employs many people in this region.",
+"form": "industry",
+"example_ja": "自動車産業はこの地域で多くの人を雇っている。",
+"level": 2,
+"derived": [
+"industrial 形 産業の"
+],
+"dj": [
+"農業",
+"貿易",
+"教育"
+],
+"de": [
+"industrious",
+"entry",
+"inquiry"
+]
+},
+{
+"word": "trade",
+"pos": "名",
+"meaning": "貿易、取引、職業",
+"ipa": "/treɪd/",
+"example": "Trade between the two countries has grown quickly.",
+"form": "Trade",
+"example_ja": "両国間の貿易は急速に拡大した。",
+"level": 2,
+"derived": [
+"trader 名 商人"
+],
+"dj": [
+"旅行",
+"輸送",
+"協定"
+],
+"de": [
+"trail",
+"tread",
+"trace"
+]
+},
+{
+"word": "manufacture",
+"pos": "動",
+"meaning": "〜を製造する",
+"ipa": "/ˌmænjəˈfæktʃər/",
+"example": "The company manufactures many parts for electric trains.",
+"form": "manufactures",
+"example_ja": "その会社は電車の部品を製造している。",
+"level": 2,
+"derived": [
+"manufacturer 名 製造業者"
+],
+"dj": [
+"〜を輸入する",
+"〜を修理する",
+"〜を販売する"
+],
+"de": [
+"manufacturer",
+"manuscript",
+"manage"
+]
+},
+{
+"word": "contractor",
+"pos": "名",
+"meaning": "請負業者、契約者",
+"ipa": "/ˈkɑːntræktər/",
+"example": "The contractor promised to finish the new building by June.",
+"form": "contractor",
+"example_ja": "請負業者は新しい建物を6月までに完成させると約束した。",
+"level": 3,
+"derived": [
+"contract 名 契約"
+],
+"dj": [
+"設計者",
+"建物の所有者",
+"不動産の仲介人"
+],
+"de": [
+"contrast",
+"constructor",
+"contributor"
+]
+},
+{
+"word": "entrepreneur",
+"pos": "名",
+"meaning": "起業家",
+"ipa": "/ˌɑːntrəprəˈnɜːr/",
+"example": "The young entrepreneur started a company at the age of twenty.",
+"form": "entrepreneur",
+"example_ja": "その若い起業家は20歳で会社を始めた。",
+"level": 3,
+"derived": [
+"enterprise 名 企業"
+],
+"dj": [
+"投資家",
+"会社員",
+"経営コンサルタント"
+],
+"de": [
+"enterprise",
+"entertainer",
+"engineer"
+]
+}
+]

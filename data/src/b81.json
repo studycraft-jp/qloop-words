@@ -1,0 +1,1643 @@
+[
+ {
+  "word": "sabotage",
+  "pos": "動",
+  "meaning": "〜を妨害する、破壊する",
+  "ipa": "/ˈsæbətɑːʒ/",
+  "example": "The rebels tried to sabotage the railway to stop the army.",
+  "form": "sabotage",
+  "example_ja": "反乱軍は軍を止めるため鉄道を破壊しようとした。",
+  "level": 3,
+  "derived": [
+   "saboteur 名 破壊工作員"
+  ],
+  "dj": [
+   "〜を補助する",
+   "〜を偵察する",
+   "〜を輸送する"
+  ],
+  "de": [
+   "salvage",
+   "sanction",
+   "scavenge"
+  ]
+ },
+ {
+  "word": "saturate",
+  "pos": "動",
+  "meaning": "〜を飽和させる、びしょ濡れにする",
+  "ipa": "/ˈsætʃəreɪt/",
+  "example": "The heavy rain saturated the soil, and the river began to rise.",
+  "form": "saturated",
+  "example_ja": "大雨で土が水浸しになり、川の水位が上がり始めた。",
+  "level": 3,
+  "derived": [
+   "saturation 名 飽和"
+  ],
+  "dj": [
+   "〜を乾燥させる",
+   "〜を耕す",
+   "〜を浄化する"
+  ],
+  "de": [
+   "satisfy",
+   "saunter",
+   "scatter"
+  ]
+ },
+ {
+  "word": "savage",
+  "pos": "形",
+  "meaning": "野蛮な、獰猛な",
+  "ipa": "/ˈsævɪdʒ/",
+  "example": "The explorers were attacked by a savage animal in the jungle.",
+  "form": "savage",
+  "example_ja": "探検家たちはジャングルで獰猛な動物に襲われた。",
+  "level": 3,
+  "derived": [
+   "savagery 名 野蛮さ"
+  ],
+  "dj": [
+   "上品な",
+   "臆病な",
+   "風変わりな"
+  ],
+  "de": [
+   "salient",
+   "sage",
+   "sane"
+  ]
+ },
+ {
+  "word": "savor",
+  "pos": "動",
+  "meaning": "〜をじっくり味わう",
+  "ipa": "/ˈseɪvər/",
+  "example": "She sat by the window and savored every sip of her tea.",
+  "form": "savored",
+  "example_ja": "彼女は窓辺に座り、紅茶を一口ずつじっくり味わった。",
+  "level": 3,
+  "derived": [
+   "savory 形 風味のよい"
+  ],
+  "dj": [
+   "〜を急いで食べる",
+   "〜を調理する",
+   "〜を保存する"
+  ],
+  "de": [
+   "serve",
+   "save",
+   "season"
+  ]
+ },
+ {
+  "word": "scaffold",
+  "pos": "名",
+  "meaning": "足場、(建築用の)足組み",
+  "ipa": "/ˈskæfoʊld/",
+  "example": "Workers stood on a high scaffold to paint the outside of the building.",
+  "form": "scaffold",
+  "example_ja": "作業員は高い足場に立って建物の外壁を塗った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "階段",
+   "屋根",
+   "基礎"
+  ],
+  "de": [
+   "scaffolding",
+   "shaft",
+   "shelter"
+  ]
+ },
+ {
+  "word": "scam",
+  "pos": "名",
+  "meaning": "詐欺、ぺてん",
+  "ipa": "/skæm/",
+  "example": "Many elderly people lost money in an online scam last year.",
+  "form": "scam",
+  "example_ja": "昨年、多くの高齢者がネット詐欺でお金を失った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "契約",
+   "広告",
+   "保険"
+  ],
+  "de": [
+   "scan",
+   "scar",
+   "scheme"
+  ]
+ },
+ {
+  "word": "scenario",
+  "pos": "名",
+  "meaning": "筋書き、シナリオ、想定される状況",
+  "ipa": "/səˈnærioʊ/",
+  "example": "In the worst scenario, the company would have to close all its stores.",
+  "form": "scenario",
+  "example_ja": "最悪の場合、その会社は全店舗を閉めなければならないだろう。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "風景",
+   "舞台装置",
+   "観客"
+  ],
+  "de": [
+   "scenery",
+   "scene",
+   "sequence"
+  ]
+ },
+ {
+  "word": "scheme",
+  "pos": "名",
+  "meaning": "計画、陰謀",
+  "ipa": "/skiːm/",
+  "example": "The government announced a new scheme to help young farmers.",
+  "form": "scheme",
+  "example_ja": "政府は若い農家を支援する新しい計画を発表した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "学説",
+   "予算",
+   "競争"
+  ],
+  "de": [
+   "scene",
+   "scream",
+   "schedule"
+  ]
+ },
+ {
+  "word": "scorn",
+  "pos": "名",
+  "meaning": "軽蔑、あざけり",
+  "ipa": "/skɔːrn/",
+  "example": "He felt only scorn for people who cheated on exams.",
+  "form": "scorn",
+  "example_ja": "彼は試験でカンニングをする人々に軽蔑しか感じなかった。",
+  "level": 3,
+  "derived": [
+   "scornful 形 軽蔑的な"
+  ],
+  "dj": [
+   "称賛",
+   "同情",
+   "恐怖"
+  ],
+  "de": [
+   "scold",
+   "scorch",
+   "scour"
+  ]
+ },
+ {
+  "word": "scout",
+  "pos": "名",
+  "meaning": "斥候、偵察者、スカウト",
+  "ipa": "/skaʊt/",
+  "example": "The army sent a scout ahead to check whether the bridge was safe.",
+  "form": "scout",
+  "example_ja": "軍は橋が安全か確かめるため斥候を先に送った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "指揮官",
+   "捕虜",
+   "通訳"
+  ],
+  "de": [
+   "scour",
+   "shout",
+   "sprout"
+  ]
+ },
+ {
+  "word": "scramble",
+  "pos": "動",
+  "meaning": "よじ登る、急いで動く、〜をかき混ぜる",
+  "ipa": "/ˈskræmbəl/",
+  "example": "The hikers scrambled up the rocky slope to reach the top.",
+  "form": "scrambled",
+  "example_ja": "ハイカーたちは頂上に着くため岩場の斜面をよじ登った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "ゆっくり歩く",
+   "滑り降りる",
+   "飛び越える"
+  ],
+  "de": [
+   "scrabble",
+   "scribble",
+   "scratch"
+  ]
+ },
+ {
+  "word": "scrap",
+  "pos": "名",
+  "meaning": "切れ端、くず",
+  "ipa": "/skræp/",
+  "example": "He wrote her phone number on a scrap of paper.",
+  "form": "scrap",
+  "example_ja": "彼は紙切れに彼女の電話番号を書いた。",
+  "level": 2,
+  "derived": [
+   "scrapbook 名 スクラップブック"
+  ],
+  "dj": [
+   "宝石",
+   "巻物",
+   "見本"
+  ],
+  "de": [
+   "scrape",
+   "strap",
+   "scarf"
+  ]
+ },
+ {
+  "word": "screen",
+  "pos": "名",
+  "meaning": "画面、スクリーン、仕切り",
+  "ipa": "/skriːn/",
+  "example": "Looking at a screen for too long can make your eyes tired.",
+  "form": "screen",
+  "example_ja": "画面を長時間見すぎると目が疲れることがある。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "鍵盤",
+   "時計",
+   "電池"
+  ],
+  "de": [
+   "scene",
+   "stream",
+   "scheme"
+  ]
+ },
+ {
+  "word": "scroll",
+  "pos": "動",
+  "meaning": "(画面を)スクロールする",
+  "ipa": "/skroʊl/",
+  "example": "Please scroll down to see the rest of the message.",
+  "form": "scroll",
+  "example_ja": "残りのメッセージを見るには下にスクロールしてください。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を印刷する",
+   "〜を保存する",
+   "〜を削除する"
+  ],
+  "de": [
+   "stroll",
+   "scrawl",
+   "scrub"
+  ]
+ },
+ {
+  "word": "seal",
+  "pos": "動",
+  "meaning": "〜を封印する、〜に封をする",
+  "ipa": "/siːl/",
+  "example": "She sealed the envelope and put a stamp on it.",
+  "form": "sealed",
+  "example_ja": "彼女は封筒に封をして切手を貼った。",
+  "level": 2,
+  "derived": [
+   "sealed 形 密閉された"
+  ],
+  "dj": [
+   "〜を開ける",
+   "〜を破る",
+   "〜を宛名書きする"
+  ],
+  "de": [
+   "seam",
+   "seat",
+   "steal"
+  ]
+ },
+ {
+  "word": "seam",
+  "pos": "名",
+  "meaning": "縫い目、継ぎ目",
+  "ipa": "/siːm/",
+  "example": "The seam of his jacket came apart when he raised his arm.",
+  "form": "seam",
+  "example_ja": "腕を上げると、彼の上着の縫い目がほころびた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "襟",
+   "ポケット",
+   "裏地"
+  ],
+  "de": [
+   "seal",
+   "seem",
+   "team"
+  ]
+ },
+ {
+  "word": "secrecy",
+  "pos": "名",
+  "meaning": "秘密、秘密にしておくこと",
+  "ipa": "/ˈsiːkrəsi/",
+  "example": "The project was carried out in complete secrecy for three years.",
+  "form": "secrecy",
+  "example_ja": "その計画は3年間完全に秘密裏に進められた。",
+  "level": 3,
+  "derived": [
+   "secret 名 秘密"
+  ],
+  "dj": [
+   "公開",
+   "安全",
+   "責任"
+  ],
+  "de": [
+   "secretary",
+   "security",
+   "sacrifice"
+  ]
+ },
+ {
+  "word": "secretive",
+  "pos": "形",
+  "meaning": "秘密主義の、隠したがる",
+  "ipa": "/ˈsiːkrətɪv/",
+  "example": "The company is very secretive about its new products.",
+  "form": "secretive",
+  "example_ja": "その会社は新製品について非常に秘密主義だ。",
+  "level": 3,
+  "derived": [
+   "secretively 副 こっそりと"
+  ],
+  "dj": [
+   "社交的な",
+   "親切な",
+   "敏感な"
+  ],
+  "de": [
+   "secretary",
+   "selective",
+   "sensitive"
+  ]
+ },
+ {
+  "word": "seduce",
+  "pos": "動",
+  "meaning": "〜を誘惑する、そそのかす",
+  "ipa": "/sɪˈduːs/",
+  "example": "Advertisements often seduce young people into buying things they do not need.",
+  "form": "seduce",
+  "example_ja": "広告はしばしば若者を誘惑して不要な物を買わせる。",
+  "level": 3,
+  "derived": [
+   "seduction 名 誘惑"
+  ],
+  "dj": [
+   "〜を脅す",
+   "〜を説得して止める",
+   "〜を教育する"
+  ],
+  "de": [
+   "deduce",
+   "induce",
+   "reduce"
+  ]
+ },
+ {
+  "word": "segment",
+  "pos": "名",
+  "meaning": "区分、部分",
+  "ipa": "/ˈsegmənt/",
+  "example": "The program is aimed at a segment of the market that is growing fast.",
+  "form": "segment",
+  "example_ja": "その番組は急成長している市場の一部層を対象にしている。",
+  "level": 3,
+  "derived": [
+   "segmentation 名 分割"
+  ],
+  "dj": [
+   "全体",
+   "限界",
+   "契約"
+  ],
+  "de": [
+   "sediment",
+   "sentiment",
+   "fragment"
+  ]
+ },
+ {
+  "word": "sedentary",
+  "pos": "形",
+  "meaning": "座りがちな、定住性の",
+  "ipa": "/ˈsedənteri/",
+  "example": "A sedentary lifestyle can lead to serious health problems.",
+  "form": "sedentary",
+  "example_ja": "座りがちな生活は深刻な健康問題を招くことがある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "活動的な",
+   "規則正しい",
+   "質素な"
+  ],
+  "de": [
+   "sedative",
+   "secondary",
+   "sedate"
+  ]
+ },
+ {
+  "word": "select",
+  "pos": "動",
+  "meaning": "〜を選ぶ、選択する",
+  "ipa": "/sɪˈlekt/",
+  "example": "Students may select two subjects from the list below.",
+  "form": "select",
+  "example_ja": "生徒は下の一覧から2科目を選んでよい。",
+  "level": 2,
+  "derived": [
+   "selection 名 選択"
+  ],
+  "dj": [
+   "〜を捨てる",
+   "〜を提出する",
+   "〜を比較する"
+  ],
+  "de": [
+   "elect",
+   "collect",
+   "neglect"
+  ]
+ },
+ {
+  "word": "seek",
+  "pos": "動",
+  "meaning": "〜を探し求める、〜しようとする",
+  "ipa": "/siːk/",
+  "example": "Many young people move to big cities to seek better jobs.",
+  "form": "seek",
+  "example_ja": "多くの若者がより良い仕事を求めて大都市へ移る。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を避ける",
+   "〜を提供する",
+   "〜を断る"
+  ],
+  "de": [
+   "seem",
+   "speak",
+   "seize"
+  ]
+ },
+ {
+  "word": "seem",
+  "pos": "動",
+  "meaning": "〜のように思われる",
+  "ipa": "/siːm/",
+  "example": "The test seemed easy at first, but it was actually quite hard.",
+  "form": "seemed",
+  "example_ja": "そのテストは最初は簡単に思えたが、実際はかなり難しかった。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "〜を見る",
+   "〜を意味する",
+   "〜を感じる"
+  ],
+  "de": [
+   "seek",
+   "seam",
+   "stream"
+  ]
+ },
+ {
+  "word": "seep",
+  "pos": "動",
+  "meaning": "しみ出る、漏れる",
+  "ipa": "/siːp/",
+  "example": "Water began to seep through the cracks in the old wall.",
+  "form": "seep",
+  "example_ja": "古い壁のひびから水がしみ出し始めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "噴き出す",
+   "凍る",
+   "蒸発する"
+  ],
+  "de": [
+   "sweep",
+   "steep",
+   "sleep"
+  ]
+ },
+ {
+  "word": "seizure",
+  "pos": "名",
+  "meaning": "発作、押収、没収",
+  "ipa": "/ˈsiːʒər/",
+  "example": "The police announced the seizure of a large amount of illegal drugs.",
+  "form": "seizure",
+  "example_ja": "警察は大量の違法薬物を押収したと発表した。",
+  "level": 3,
+  "derived": [
+   "seize 動 つかむ"
+  ],
+  "dj": [
+   "解放",
+   "治療",
+   "発見"
+  ],
+  "de": [
+   "closure",
+   "seclusion",
+   "exposure"
+  ]
+ },
+ {
+  "word": "selfless",
+  "pos": "形",
+  "meaning": "無私の、利他的な",
+  "ipa": "/ˈselfləs/",
+  "example": "The nurse was praised for her selfless work during the disaster.",
+  "form": "selfless",
+  "example_ja": "その看護師は災害時の無私の働きぶりを称賛された。",
+  "level": 3,
+  "derived": [
+   "selfishness 名 利己心"
+  ],
+  "dj": [
+   "利己的な",
+   "怠惰な",
+   "臆病な"
+  ],
+  "de": [
+   "selfish",
+   "shameless",
+   "careless"
+  ]
+ },
+ {
+  "word": "semblance",
+  "pos": "名",
+  "meaning": "外見、見せかけ、わずかな面影",
+  "ipa": "/ˈsembləns/",
+  "example": "After the storm, the town slowly returned to some semblance of normal life.",
+  "form": "semblance",
+  "example_ja": "嵐の後、町はゆっくりと普通の生活らしさを取り戻した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "類似点",
+   "反対",
+   "区別"
+  ],
+  "de": [
+   "resemblance",
+   "sentence",
+   "sequence"
+  ]
+ },
+ {
+  "word": "senior",
+  "pos": "形",
+  "meaning": "年上の、上級の",
+  "ipa": "/ˈsiːnjər/",
+  "example": "She became a senior manager after ten years at the firm.",
+  "form": "senior",
+  "example_ja": "彼女はその会社で10年働いた後、上級管理職になった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "初級の",
+   "臨時の",
+   "外部の"
+  ],
+  "de": [
+   "junior",
+   "sensible",
+   "serious"
+  ]
+ },
+ {
+  "word": "sentimental",
+  "pos": "形",
+  "meaning": "感傷的な、情にもろい",
+  "ipa": "/ˌsentɪˈmentəl/",
+  "example": "He kept the old watch for sentimental reasons.",
+  "form": "sentimental",
+  "example_ja": "彼は感傷的な理由でその古い腕時計を取っておいた。",
+  "level": 3,
+  "derived": [
+   "sentiment 名 感情"
+  ],
+  "dj": [
+   "実用的な",
+   "経済的な",
+   "偶然の"
+  ],
+  "de": [
+   "fundamental",
+   "continental",
+   "experimental"
+  ]
+ },
+ {
+  "word": "separate",
+  "pos": "動",
+  "meaning": "〜を分ける、分かれる",
+  "ipa": "/ˈsepəreɪt/",
+  "example": "A high fence separates the garden from the road.",
+  "form": "separates",
+  "example_ja": "高いフェンスが庭と道路を隔てている。",
+  "level": 1,
+  "derived": [
+   "separation 名 分離"
+  ],
+  "dj": [
+   "〜を結ぶ",
+   "〜を飾る",
+   "〜を修理する"
+  ],
+  "de": [
+   "prepare",
+   "operate",
+   "desperate"
+  ]
+ },
+ {
+  "word": "sequel",
+  "pos": "名",
+  "meaning": "続編、続き",
+  "ipa": "/ˈsiːkwəl/",
+  "example": "The sequel to the film was not as popular as the original.",
+  "form": "sequel",
+  "example_ja": "その映画の続編は元の作品ほど人気がなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "原作",
+   "予告",
+   "批評"
+  ],
+  "de": [
+   "sequence",
+   "sentence",
+   "subsequent"
+  ]
+ },
+ {
+  "word": "serial",
+  "pos": "形",
+  "meaning": "連続の、連載の",
+  "ipa": "/ˈsɪriəl/",
+  "example": "The novel first appeared as a serial in a weekly magazine.",
+  "form": "serial",
+  "example_ja": "その小説は最初、週刊誌に連載として載った。",
+  "level": 3,
+  "derived": [
+   "series 名 連続"
+  ],
+  "dj": [
+   "無作為の",
+   "並行の",
+   "例外的な"
+  ],
+  "de": [
+   "several",
+   "serious",
+   "cereal"
+  ]
+ },
+ {
+  "word": "series",
+  "pos": "名",
+  "meaning": "連続、シリーズ",
+  "ipa": "/ˈsɪriːz/",
+  "example": "A series of earthquakes struck the region last month.",
+  "form": "series",
+  "example_ja": "先月、その地域を一連の地震が襲った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "結果",
+   "規模",
+   "原因"
+  ],
+  "de": [
+   "serious",
+   "species",
+   "sequence"
+  ]
+ },
+ {
+  "word": "servant",
+  "pos": "名",
+  "meaning": "召使い、使用人",
+  "ipa": "/ˈsɜːrvənt/",
+  "example": "The servant brought tea to the guests in the garden.",
+  "form": "servant",
+  "example_ja": "召使いは庭の客たちにお茶を運んできた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "主人",
+   "客",
+   "親戚"
+  ],
+  "de": [
+   "sergeant",
+   "severe",
+   "serving"
+  ]
+ },
+ {
+  "word": "service",
+  "pos": "名",
+  "meaning": "サービス、奉仕、公共事業",
+  "ipa": "/ˈsɜːrvɪs/",
+  "example": "The hotel is famous for its excellent service.",
+  "form": "service",
+  "example_ja": "そのホテルは優れたサービスで有名だ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "設備",
+   "値段",
+   "場所"
+  ],
+  "de": [
+   "survey",
+   "surface",
+   "servant"
+  ]
+ },
+ {
+  "word": "session",
+  "pos": "名",
+  "meaning": "会合、(活動の)期間、学期",
+  "ipa": "/ˈseʃən/",
+  "example": "The court will hold a special session on Monday.",
+  "form": "session",
+  "example_ja": "裁判所は月曜日に特別開廷を行う。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "判決",
+   "休暇",
+   "試験"
+  ],
+  "de": [
+   "secession",
+   "section",
+   "passion"
+  ]
+ },
+ {
+  "word": "setting",
+  "pos": "名",
+  "meaning": "環境、設定、舞台",
+  "ipa": "/ˈsetɪŋ/",
+  "example": "The story's setting is a small fishing village in the 1950s.",
+  "form": "setting",
+  "example_ja": "その物語の舞台は1950年代の小さな漁村だ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "結末",
+   "主題",
+   "作者"
+  ],
+  "de": [
+   "setback",
+   "seating",
+   "settling"
+  ]
+ },
+ {
+  "word": "sack",
+  "pos": "名",
+  "meaning": "大きな袋",
+  "ipa": "/sæk/",
+  "example": "He carried a sack of rice on his back.",
+  "form": "sack",
+  "example_ja": "彼は背中に米の袋を担いで運んだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "箱",
+   "瓶",
+   "かご"
+  ],
+  "de": [
+   "sock",
+   "pack",
+   "shack"
+  ]
+ },
+ {
+  "word": "saint",
+  "pos": "名",
+  "meaning": "聖人",
+  "ipa": "/seɪnt/",
+  "example": "The village celebrates the day of its patron saint every spring.",
+  "form": "saint",
+  "example_ja": "その村は毎春、守護聖人の日を祝う。",
+  "level": 2,
+  "derived": [
+   "sainthood 名 聖人であること"
+  ],
+  "dj": [
+   "預言者",
+   "王子",
+   "兵士"
+  ],
+  "de": [
+   "sacred",
+   "scent",
+   "sane"
+  ]
+ },
+ {
+  "word": "salute",
+  "pos": "動",
+  "meaning": "〜に敬礼する、〜に挨拶する",
+  "ipa": "/səˈluːt/",
+  "example": "The soldiers saluted the flag as it was raised.",
+  "form": "saluted",
+  "example_ja": "兵士たちは旗が掲げられると敬礼した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を侮辱する",
+   "〜を追い払う",
+   "〜を逮捕する"
+  ],
+  "de": [
+   "solute",
+   "salvage",
+   "shelter"
+  ]
+ },
+ {
+  "word": "sane",
+  "pos": "形",
+  "meaning": "正気の、分別のある",
+  "ipa": "/seɪn/",
+  "example": "No sane person would walk into that storm without a coat.",
+  "form": "sane",
+  "example_ja": "正気の人なら誰も、あの嵐の中を上着なしで歩いたりしない。",
+  "level": 3,
+  "derived": [
+   "sanity 名 正気"
+  ],
+  "dj": [
+   "凶暴な",
+   "孤独な",
+   "無邪気な"
+  ],
+  "de": [
+   "sage",
+   "same",
+   "sine"
+  ]
+ },
+ {
+  "word": "saunter",
+  "pos": "動",
+  "meaning": "ぶらぶら歩く",
+  "ipa": "/ˈsɔːntər/",
+  "example": "They sauntered along the beach, enjoying the evening breeze.",
+  "form": "sauntered",
+  "example_ja": "彼らは夕方のそよ風を楽しみながら浜辺をぶらぶら歩いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "全速力で走る",
+   "つまずく",
+   "這う"
+  ],
+  "de": [
+   "saturate",
+   "stagger",
+   "stammer"
+  ]
+ },
+ {
+  "word": "savvy",
+  "pos": "形",
+  "meaning": "実際的な知識のある、抜け目のない",
+  "ipa": "/ˈsævi/",
+  "example": "Young people today are very savvy about using social media.",
+  "form": "savvy",
+  "example_ja": "今日の若者はSNSの使い方に非常に精通している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "無知な",
+   "内気な",
+   "不器用な"
+  ],
+  "de": [
+   "savage",
+   "sassy",
+   "saving"
+  ]
+ },
+ {
+  "word": "saying",
+  "pos": "名",
+  "meaning": "ことわざ、言うこと",
+  "ipa": "/ˈseɪɪŋ/",
+  "example": "There is an old saying that practice makes perfect.",
+  "form": "saying",
+  "example_ja": "習うより慣れよという古いことわざがある。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "規則",
+   "演説",
+   "議論"
+  ],
+  "de": [
+   "sewing",
+   "sailing",
+   "slaying"
+  ]
+ },
+ {
+  "word": "scorch",
+  "pos": "動",
+  "meaning": "〜を焦がす、〜を焼け焦がす",
+  "ipa": "/skɔːrtʃ/",
+  "example": "The hot iron scorched the shirt and left a brown mark.",
+  "form": "scorched",
+  "example_ja": "熱いアイロンがシャツを焦がし、茶色い跡を残した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を凍らせる",
+   "〜を洗う",
+   "〜を縮ませる"
+  ],
+  "de": [
+   "scotch",
+   "scratch",
+   "scorn"
+  ]
+ },
+ {
+  "word": "scribble",
+  "pos": "動",
+  "meaning": "走り書きする、落書きする",
+  "ipa": "/ˈskrɪbəl/",
+  "example": "He scribbled a quick note and left it on the table.",
+  "form": "scribbled",
+  "example_ja": "彼はメモを走り書きして、テーブルの上に置いていった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を清書する",
+   "〜を朗読する",
+   "〜を暗記する"
+  ],
+  "de": [
+   "scramble",
+   "scrabble",
+   "scrub"
+  ]
+ },
+ {
+  "word": "scrupulous",
+  "pos": "形",
+  "meaning": "細心の、良心的な",
+  "ipa": "/ˈskruːpjələs/",
+  "example": "The accountant was scrupulous about checking every figure.",
+  "form": "scrupulous",
+  "example_ja": "その会計士はすべての数字を細心に確認した。",
+  "level": 3,
+  "derived": [
+   "scrupulously 副 細心に"
+  ],
+  "dj": [
+   "大ざっぱな",
+   "無関心な",
+   "気前のよい"
+  ],
+  "de": [
+   "meticulous",
+   "ruthless",
+   "suspicious"
+  ]
+ },
+ {
+  "word": "seasonal",
+  "pos": "形",
+  "meaning": "季節的な、季節の",
+  "ipa": "/ˈsiːzənəl/",
+  "example": "Many farmers hire seasonal workers during the harvest.",
+  "form": "seasonal",
+  "example_ja": "多くの農家は収穫期に季節労働者を雇う。",
+  "level": 2,
+  "derived": [
+   "season 名 季節"
+  ],
+  "dj": [
+   "永続的な",
+   "国際的な",
+   "地方の"
+  ],
+  "de": [
+   "seasoned",
+   "sensational",
+   "personal"
+  ]
+ },
+ {
+  "word": "seclusion",
+  "pos": "名",
+  "meaning": "隔離、人里離れた状態",
+  "ipa": "/sɪˈkluːʒən/",
+  "example": "The writer lived in seclusion in the mountains for many years.",
+  "form": "seclusion",
+  "example_ja": "その作家は長年山中で隠遁生活を送った。",
+  "level": 3,
+  "derived": [
+   "secluded 形 人里離れた"
+  ],
+  "dj": [
+   "交流",
+   "名声",
+   "自由"
+  ],
+  "de": [
+   "exclusion",
+   "inclusion",
+   "conclusion"
+  ]
+ },
+ {
+  "word": "sever",
+  "pos": "動",
+  "meaning": "〜を切断する、〜を断つ",
+  "ipa": "/ˈsevər/",
+  "example": "The country severed diplomatic ties with its neighbor.",
+  "form": "severed",
+  "example_ja": "その国は隣国との外交関係を断絶した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を築く",
+   "〜を結ぶ",
+   "〜を修復する"
+  ],
+  "de": [
+   "serve",
+   "several",
+   "severe"
+  ]
+ },
+ {
+  "word": "saga",
+  "pos": "名",
+  "meaning": "長編物語、武勇伝",
+  "ipa": "/ˈsɑːgə/",
+  "example": "The family saga spans four generations and two continents.",
+  "form": "saga",
+  "example_ja": "その一族の物語は4世代、2つの大陸にまたがっている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "短編",
+   "辞書",
+   "伝記"
+  ],
+  "de": [
+   "sage",
+   "sago",
+   "sauce"
+  ]
+ },
+ {
+  "word": "salient",
+  "pos": "形",
+  "meaning": "顕著な、目立った",
+  "ipa": "/ˈseɪliənt/",
+  "example": "The report highlights the salient points of the new law.",
+  "form": "salient",
+  "example_ja": "その報告書は新法の重要な点を強調している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "些細な",
+   "曖昧な",
+   "隠れた"
+  ],
+  "de": [
+   "silent",
+   "sanguine",
+   "saline"
+  ]
+ },
+ {
+  "word": "salvage",
+  "pos": "動",
+  "meaning": "〜を救出する、〜を回収する",
+  "ipa": "/ˈsælvɪdʒ/",
+  "example": "Divers worked to salvage valuable items from the sunken ship.",
+  "form": "salvage",
+  "example_ja": "ダイバーたちは沈没船から貴重品を引き揚げようと作業した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を沈める",
+   "〜を略奪する",
+   "〜を処分する"
+  ],
+  "de": [
+   "savage",
+   "sabotage",
+   "scavenge"
+  ]
+ },
+ {
+  "word": "scandalous",
+  "pos": "形",
+  "meaning": "けしからぬ、恥ずべき",
+  "ipa": "/ˈskændələs/",
+  "example": "It is scandalous that the city ignored the safety warnings.",
+  "form": "scandalous",
+  "example_ja": "市が安全の警告を無視したのは恥ずべきことだ。",
+  "level": 3,
+  "derived": [
+   "scandal 名 スキャンダル"
+  ],
+  "dj": [
+   "称賛に値する",
+   "当然の",
+   "秘密の"
+  ],
+  "de": [
+   "scandal",
+   "sensational",
+   "scrupulous"
+  ]
+ },
+ {
+  "word": "selection",
+  "pos": "名",
+  "meaning": "選択、選ばれた物",
+  "ipa": "/sɪˈlekʃən/",
+  "example": "The store offers a wide selection of fresh vegetables.",
+  "form": "selection",
+  "example_ja": "その店は豊富な種類の新鮮な野菜を扱っている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "収集",
+   "製造",
+   "予約"
+  ],
+  "de": [
+   "election",
+   "section",
+   "collection"
+  ]
+ },
+ {
+  "word": "settler",
+  "pos": "名",
+  "meaning": "入植者",
+  "ipa": "/ˈsetlər/",
+  "example": "The first settlers built small houses near the river.",
+  "form": "settlers",
+  "example_ja": "最初の入植者たちは川の近くに小さな家を建てた。",
+  "level": 3,
+  "derived": [
+   "settle 動 定住する"
+  ],
+  "dj": [
+   "探検家",
+   "商人",
+   "宣教師"
+  ],
+  "de": [
+   "setter",
+   "sailor",
+   "sculptor"
+  ]
+ },
+ {
+  "word": "severity",
+  "pos": "名",
+  "meaning": "厳しさ、深刻さ",
+  "ipa": "/sɪˈverəti/",
+  "example": "Doctors were surprised by the severity of his injuries.",
+  "form": "severity",
+  "example_ja": "医師たちは彼のけがの深刻さに驚いた。",
+  "level": 3,
+  "derived": [
+   "severe 形 厳しい"
+  ],
+  "dj": [
+   "軽さ",
+   "頻度",
+   "原因"
+  ],
+  "de": [
+   "serenity",
+   "sensitivity",
+   "security"
+  ]
+ },
+ {
+  "word": "satisfy",
+  "pos": "動",
+  "meaning": "〜を満足させる、〜を満たす",
+  "ipa": "/ˈsætɪsfaɪ/",
+  "example": "It is hard to satisfy everyone in a large group.",
+  "form": "satisfy",
+  "example_ja": "大人数の集団で全員を満足させるのは難しい。",
+  "level": 2,
+  "derived": [
+   "satisfied 形 満足した"
+  ],
+  "dj": [
+   "〜を失望させる",
+   "〜を無視する",
+   "〜を驚かす"
+  ],
+  "de": [
+   "saturate",
+   "simplify",
+   "signify"
+  ]
+ },
+ {
+  "word": "satisfaction",
+  "pos": "名",
+  "meaning": "満足、満たすこと",
+  "ipa": "/ˌsætɪsˈfækʃən/",
+  "example": "She felt great satisfaction after finishing the marathon.",
+  "form": "satisfaction",
+  "example_ja": "彼女はマラソンを完走して大きな満足感を覚えた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "後悔",
+   "疲労",
+   "緊張"
+  ],
+  "de": [
+   "satisfactory",
+   "attraction",
+   "subtraction"
+  ]
+ },
+ {
+  "word": "scientific",
+  "pos": "形",
+  "meaning": "科学的な、科学の",
+  "ipa": "/ˌsaɪənˈtɪfɪk/",
+  "example": "The scientific evidence clearly supports the new theory.",
+  "form": "scientific",
+  "example_ja": "科学的証拠はその新理論を明確に裏づけている。",
+  "level": 2,
+  "derived": [
+   "scientifically 副 科学的に"
+  ],
+  "dj": [
+   "芸術的な",
+   "歴史的な",
+   "宗教的な"
+  ],
+  "de": [
+   "specific",
+   "scenic",
+   "scientist"
+  ]
+ },
+ {
+  "word": "science",
+  "pos": "名",
+  "meaning": "科学、理科",
+  "ipa": "/ˈsaɪəns/",
+  "example": "Science has changed the way we live in many ways.",
+  "form": "Science",
+  "example_ja": "科学は多くの面で私たちの生活のあり方を変えてきた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "芸術",
+   "宗教",
+   "哲学"
+  ],
+  "de": [
+   "silence",
+   "sentence",
+   "conscience"
+  ]
+ },
+ {
+  "word": "saddle",
+  "pos": "名",
+  "meaning": "鞍、サドル",
+  "ipa": "/ˈsædəl/",
+  "example": "The rider put a saddle on the horse and got on.",
+  "form": "saddle",
+  "example_ja": "騎手は馬に鞍を置いて乗った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "手綱",
+   "蹄",
+   "檻"
+  ],
+  "de": [
+   "paddle",
+   "settle",
+   "handle"
+  ]
+ },
+ {
+  "word": "scrape",
+  "pos": "動",
+  "meaning": "〜をこする、〜をこすり落とす",
+  "ipa": "/skreɪp/",
+  "example": "He scraped the ice off the car window with a card.",
+  "form": "scraped",
+  "example_ja": "彼はカードで車の窓の氷をこすり落とした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を塗る",
+   "〜を磨く",
+   "〜を叩く"
+  ],
+  "de": [
+   "scrap",
+   "scratch",
+   "shape"
+  ]
+ },
+ {
+  "word": "seat",
+  "pos": "名",
+  "meaning": "席、座席",
+  "ipa": "/siːt/",
+  "example": "Please take a seat and wait for a moment.",
+  "form": "seat",
+  "example_ja": "どうぞ席にかけて少しお待ちください。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "鍵",
+   "部屋",
+   "窓"
+  ],
+  "de": [
+   "sheet",
+   "suit",
+   "sweat"
+  ]
+ },
+ {
+  "word": "sensitivity",
+  "pos": "名",
+  "meaning": "敏感さ、感受性",
+  "ipa": "/ˌsensəˈtɪvəti/",
+  "example": "The cream is designed for people with skin sensitivity.",
+  "form": "sensitivity",
+  "example_ja": "そのクリームは肌が敏感な人向けに作られている。",
+  "level": 3,
+  "derived": [
+   "sensitive 形 敏感な"
+  ],
+  "dj": [
+   "頑丈さ",
+   "無関心",
+   "正確さ"
+  ],
+  "de": [
+   "sensibility",
+   "sensation",
+   "severity"
+  ]
+ },
+ {
+  "word": "separation",
+  "pos": "名",
+  "meaning": "分離、別居",
+  "ipa": "/ˌsepəˈreɪʃən/",
+  "example": "The separation of church and state is a basic principle there.",
+  "form": "separation",
+  "example_ja": "政教分離はそこでは基本原則である。",
+  "level": 3,
+  "derived": [
+   "separate 動 分ける"
+  ],
+  "dj": [
+   "統合",
+   "参加",
+   "結婚"
+  ],
+  "de": [
+   "preparation",
+   "operation",
+   "desperation"
+  ]
+ },
+ {
+  "word": "serenity",
+  "pos": "名",
+  "meaning": "穏やかさ、静けさ",
+  "ipa": "/səˈrenəti/",
+  "example": "The lake was famous for its serenity at dawn.",
+  "form": "serenity",
+  "example_ja": "その湖は夜明けの静けさで有名だった。",
+  "level": 3,
+  "derived": [
+   "serene 形 穏やかな"
+  ],
+  "dj": [
+   "混雑",
+   "危険",
+   "冷たさ"
+  ],
+  "de": [
+   "severity",
+   "security",
+   "sanity"
+  ]
+ },
+ {
+  "word": "sequential",
+  "pos": "形",
+  "meaning": "連続する、順番の",
+  "ipa": "/sɪˈkwenʃəl/",
+  "example": "The steps must be done in sequential order.",
+  "form": "sequential",
+  "example_ja": "その手順は順番どおりに行わなければならない。",
+  "level": 3,
+  "derived": [
+   "sequence 名 連続"
+  ],
+  "dj": [
+   "同時の",
+   "任意の",
+   "逆の"
+  ],
+  "de": [
+   "consequential",
+   "essential",
+   "potential"
+  ]
+ },
+ {
+  "word": "scent",
+  "pos": "名",
+  "meaning": "におい、香り",
+  "ipa": "/sent/",
+  "example": "The scent of fresh bread filled the kitchen.",
+  "form": "scent",
+  "example_ja": "焼きたてのパンの香りが台所に満ちた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "音",
+   "味",
+   "色"
+  ],
+  "de": [
+   "cent",
+   "sense",
+   "spent"
+  ]
+ },
+ {
+  "word": "sake",
+  "pos": "名",
+  "meaning": "ため、目的",
+  "ipa": "/seɪk/",
+  "example": "For the sake of your health, you should sleep more.",
+  "form": "sake",
+  "example_ja": "健康のために、もっと睡眠をとるべきだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "結果",
+   "原因",
+   "危険"
+  ],
+  "de": [
+   "sack",
+   "shake",
+   "snake"
+  ]
+ },
+ {
+  "word": "sedate",
+  "pos": "形",
+  "meaning": "落ち着いた、穏やかな",
+  "ipa": "/sɪˈdeɪt/",
+  "example": "They walked at a sedate pace along the quiet path.",
+  "form": "sedate",
+  "example_ja": "彼らは静かな小道を落ち着いたペースで歩いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "急な",
+   "騒々しい",
+   "不規則な"
+  ],
+  "de": [
+   "sedative",
+   "senate",
+   "separate"
+  ]
+ },
+ {
+  "word": "sanitize",
+  "pos": "動",
+  "meaning": "〜を衛生的にする、消毒する",
+  "ipa": "/ˈsænɪtaɪz/",
+  "example": "Please sanitize your hands before entering the room.",
+  "form": "sanitize",
+  "example_ja": "部屋に入る前に手を消毒してください。",
+  "level": 3,
+  "derived": [
+   "sanitary 形 衛生的な"
+  ],
+  "dj": [
+   "〜を濡らす",
+   "〜を温める",
+   "〜を乾かす"
+  ],
+  "de": [
+   "sanction",
+   "satirize",
+   "summarize"
+  ]
+ },
+ {
+  "word": "seclude",
+  "pos": "動",
+  "meaning": "〜を隔離する、閉じこもらせる",
+  "ipa": "/sɪˈkluːd/",
+  "example": "He secluded himself in his room to prepare for the exam.",
+  "form": "secluded",
+  "example_ja": "彼は試験勉強のために自室に閉じこもった。",
+  "level": 3,
+  "derived": [
+   "seclusion 名 隔離"
+  ],
+  "dj": [
+   "〜を招待する",
+   "〜を紹介する",
+   "〜を励ます"
+  ],
+  "de": [
+   "exclude",
+   "conclude",
+   "include"
+  ]
+ },
+ {
+  "word": "salon",
+  "pos": "名",
+  "meaning": "美容院、サロン",
+  "ipa": "/səˈlɑːn/",
+  "example": "She made an appointment at a hair salon for Friday.",
+  "form": "salon",
+  "example_ja": "彼女は金曜日に美容院を予約した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "図書館",
+   "診療所",
+   "市場"
+  ],
+  "de": [
+   "saloon",
+   "lesson",
+   "season"
+  ]
+ }
+]

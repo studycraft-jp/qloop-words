@@ -1,0 +1,2425 @@
+[
+ {
+  "word": "insect",
+  "pos": "名",
+  "meaning": "昆虫",
+  "ipa": "/ˈɪnsɛkt/",
+  "example": "Many insects are attracted to bright lights at night.",
+  "form": "insects",
+  "example_ja": "多くの昆虫は夜、明るい光に引き寄せられる。",
+  "level": 1,
+  "derived": [
+   "insecticide 名 殺虫剤"
+  ],
+  "dj": [
+   "魚類",
+   "鳥類",
+   "哺乳動物"
+  ],
+  "de": [
+   "inject",
+   "insight",
+   "incest"
+  ]
+ },
+ {
+  "word": "reptile",
+  "pos": "名",
+  "meaning": "爬虫類",
+  "ipa": "/ˈrɛptaɪl/",
+  "example": "A snake is a reptile that has no legs.",
+  "form": "reptile",
+  "example_ja": "ヘビは足のない爬虫類だ。",
+  "level": 2,
+  "derived": [
+   "reptilian 形 爬虫類の"
+  ],
+  "dj": [
+   "両生類",
+   "昆虫",
+   "甲殻類"
+  ],
+  "de": [
+   "rapture",
+   "repeal",
+   "recital"
+  ]
+ },
+ {
+  "word": "wolf",
+  "pos": "名",
+  "meaning": "オオカミ",
+  "ipa": "/wʊlf/",
+  "example": "A wolf howled in the distance as the sun went down.",
+  "form": "wolf",
+  "example_ja": "日が沈むと、遠くでオオカミが遠吠えした。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "キツネ",
+   "ライオン",
+   "ネズミ"
+  ],
+  "de": [
+   "woof",
+   "wolfram",
+   "golf"
+  ]
+ },
+ {
+  "word": "whale",
+  "pos": "名",
+  "meaning": "クジラ",
+  "ipa": "/weɪl/",
+  "example": "The whale rose to the surface to breathe.",
+  "form": "whale",
+  "example_ja": "そのクジラは息をするために水面に上がってきた。",
+  "level": 1,
+  "derived": [
+   "whaling 名 捕鯨"
+  ],
+  "dj": [
+   "サメ",
+   "イルカ",
+   "タコ"
+  ],
+  "de": [
+   "wheel",
+   "while",
+   "wail"
+  ]
+ },
+ {
+  "word": "dolphin",
+  "pos": "名",
+  "meaning": "イルカ",
+  "ipa": "/ˈdɑːlfɪn/",
+  "example": "Dolphins communicate with each other using sounds.",
+  "form": "Dolphins",
+  "example_ja": "イルカは音を使って互いに意思疎通する。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "アザラシ",
+   "ペンギン",
+   "カメ"
+  ],
+  "de": [
+   "dolly",
+   "delphic",
+   "doll"
+  ]
+ },
+ {
+  "word": "eagle",
+  "pos": "名",
+  "meaning": "ワシ",
+  "ipa": "/ˈiːɡəl/",
+  "example": "An eagle flew high above the mountains looking for food.",
+  "form": "eagle",
+  "example_ja": "ワシが食べ物を探して山の上高くを飛んだ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "ハト",
+   "カラス",
+   "ツバメ"
+  ],
+  "de": [
+   "eager",
+   "legal",
+   "ogle"
+  ]
+ },
+ {
+  "word": "butterfly",
+  "pos": "名",
+  "meaning": "チョウ",
+  "ipa": "/ˈbʌtərflaɪ/",
+  "example": "A butterfly landed gently on the yellow flower.",
+  "form": "butterfly",
+  "example_ja": "チョウが黄色い花にそっと止まった。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "ハチ",
+   "トンボ",
+   "ガ"
+  ],
+  "de": [
+   "buttery",
+   "butler",
+   "firefly"
+  ]
+ },
+ {
+  "word": "mosquito",
+  "pos": "名",
+  "meaning": "蚊",
+  "ipa": "/məˈskiːtoʊ/",
+  "example": "The mosquito bit me several times while I was sleeping.",
+  "form": "mosquito",
+  "example_ja": "寝ている間に蚊に何度も刺された。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "ハエ",
+   "ノミ",
+   "ダニ"
+  ],
+  "de": [
+   "mosque",
+   "masquerade",
+   "moustache"
+  ]
+ },
+ {
+  "word": "spider",
+  "pos": "名",
+  "meaning": "クモ",
+  "ipa": "/ˈspaɪdər/",
+  "example": "A spider was spinning a web in the corner of the room.",
+  "form": "spider",
+  "example_ja": "クモが部屋の隅で巣を張っていた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "アリ",
+   "ムカデ",
+   "サソリ"
+  ],
+  "de": [
+   "spinner",
+   "spicer",
+   "spire"
+  ]
+ },
+ {
+  "word": "rabbit",
+  "pos": "名",
+  "meaning": "ウサギ",
+  "ipa": "/ˈræbɪt/",
+  "example": "The rabbit ran into a hole in the ground.",
+  "form": "rabbit",
+  "example_ja": "ウサギは地面の穴に駆け込んだ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "リス",
+   "ネズミ",
+   "シカ"
+  ],
+  "de": [
+   "rabid",
+   "habit",
+   "rabbi"
+  ]
+ },
+ {
+  "word": "sheep",
+  "pos": "名",
+  "meaning": "羊",
+  "ipa": "/ʃiːp/",
+  "example": "The farmer keeps over a hundred sheep on his land.",
+  "form": "sheep",
+  "example_ja": "その農家は土地で100頭以上の羊を飼っている。",
+  "level": 1,
+  "derived": [
+   "shepherd 名 羊飼い"
+  ],
+  "dj": [
+   "ヤギ",
+   "牛",
+   "豚"
+  ],
+  "de": [
+   "sleep",
+   "sheet",
+   "ship"
+  ]
+ },
+ {
+  "word": "cattle",
+  "pos": "名",
+  "meaning": "牛（集合的）、家畜",
+  "ipa": "/ˈkætəl/",
+  "example": "Cattle were grazing quietly in the green field.",
+  "form": "Cattle",
+  "example_ja": "牛が緑の野原で静かに草を食べていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "鶏",
+   "馬",
+   "野鳥"
+  ],
+  "de": [
+   "kettle",
+   "battle",
+   "cuttle"
+  ]
+ },
+ {
+  "word": "hunt",
+  "pos": "動",
+  "meaning": "〜を狩る、〜を捜し求める",
+  "ipa": "/hʌnt/",
+  "example": "Lions hunt in groups to catch large animals.",
+  "form": "hunt",
+  "example_ja": "ライオンは大きな動物を捕らえるために群れで狩りをする。",
+  "level": 1,
+  "derived": [
+   "hunter 名 狩猟者",
+   "hunting 名 狩猟"
+  ],
+  "dj": [
+   "〜を飼う",
+   "〜を逃がす",
+   "〜を育てる"
+  ],
+  "de": [
+   "hurt",
+   "haunt",
+   "hunk"
+  ]
+ },
+ {
+  "word": "nest",
+  "pos": "名",
+  "meaning": "巣",
+  "ipa": "/nɛst/",
+  "example": "The bird built a nest in the old oak tree.",
+  "form": "nest",
+  "example_ja": "その鳥は古いカシの木に巣を作った。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "檻",
+   "穴",
+   "卵"
+  ],
+  "de": [
+   "next",
+   "nestle",
+   "rest"
+  ]
+ },
+ {
+  "word": "feather",
+  "pos": "名",
+  "meaning": "羽、羽毛",
+  "ipa": "/ˈfɛðər/",
+  "example": "She found a white feather on the beach.",
+  "form": "feather",
+  "example_ja": "彼女は浜辺で白い羽を見つけた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "爪",
+   "くちばし",
+   "しっぽ"
+  ],
+  "de": [
+   "leather",
+   "father",
+   "weather"
+  ]
+ },
+ {
+  "word": "wing",
+  "pos": "名",
+  "meaning": "翼、（建物の）翼棟",
+  "ipa": "/wɪŋ/",
+  "example": "The injured bird could not move its left wing.",
+  "form": "wing",
+  "example_ja": "そのけがをした鳥は左の翼を動かせなかった。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "脚",
+   "背骨",
+   "しっぽ"
+  ],
+  "de": [
+   "wind",
+   "wink",
+   "wring"
+  ]
+ },
+ {
+  "word": "tail",
+  "pos": "名",
+  "meaning": "しっぽ、尾",
+  "ipa": "/teɪl/",
+  "example": "The dog wagged its tail when it saw its owner.",
+  "form": "tail",
+  "example_ja": "犬は飼い主を見るとしっぽを振った。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "耳",
+   "角",
+   "ひげ"
+  ],
+  "de": [
+   "tale",
+   "tall",
+   "trail"
+  ]
+ },
+ {
+  "word": "claw",
+  "pos": "名",
+  "meaning": "爪、かぎづめ",
+  "ipa": "/klɔː/",
+  "example": "The cat sharpened its claws on the old sofa.",
+  "form": "claws",
+  "example_ja": "猫は古いソファで爪をといだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "牙",
+   "くちばし",
+   "ひづめ"
+  ],
+  "de": [
+   "clay",
+   "claim",
+   "clap"
+  ]
+ },
+ {
+  "word": "fur",
+  "pos": "名",
+  "meaning": "毛皮、柔らかい毛",
+  "ipa": "/fɜːr/",
+  "example": "This coat is made of soft fur from a rabbit.",
+  "form": "fur",
+  "example_ja": "このコートはウサギの柔らかい毛皮で作られている。",
+  "level": 2,
+  "derived": [
+   "furry 形 毛皮で覆われた"
+  ],
+  "dj": [
+   "皮革",
+   "羽毛",
+   "織物"
+  ],
+  "de": [
+   "fir",
+   "fair",
+   "fear"
+  ]
+ },
+ {
+  "word": "pest",
+  "pos": "名",
+  "meaning": "害虫、害獣",
+  "ipa": "/pɛst/",
+  "example": "Farmers use chemicals to protect crops from pests.",
+  "form": "pests",
+  "example_ja": "農家は作物を害虫から守るために薬品を使う。",
+  "level": 3,
+  "derived": [
+   "pesticide 名 殺虫剤"
+  ],
+  "dj": [
+   "雑草",
+   "病気",
+   "肥料"
+  ],
+  "de": [
+   "pet",
+   "post",
+   "past"
+  ]
+ },
+ {
+  "word": "seed",
+  "pos": "名",
+  "meaning": "種",
+  "ipa": "/siːd/",
+  "example": "Plant the seeds in spring and water them every day.",
+  "form": "seeds",
+  "example_ja": "春に種をまき、毎日水をやりなさい。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "果実",
+   "根",
+   "芽"
+  ],
+  "de": [
+   "speed",
+   "seat",
+   "sheed"
+  ]
+ },
+ {
+  "word": "root",
+  "pos": "名",
+  "meaning": "根、根源",
+  "ipa": "/ruːt/",
+  "example": "The roots of the old tree spread deep under the road.",
+  "form": "roots",
+  "example_ja": "その古木の根は道路の下深くまで広がっている。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "枝",
+   "葉",
+   "幹"
+  ],
+  "de": [
+   "route",
+   "rood",
+   "rut"
+  ]
+ },
+ {
+  "word": "branch",
+  "pos": "名",
+  "meaning": "枝、支店",
+  "ipa": "/bræntʃ/",
+  "example": "A heavy branch fell from the tree during the storm.",
+  "form": "branch",
+  "example_ja": "嵐の間に太い枝が木から落ちた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "幹",
+   "根",
+   "つぼみ"
+  ],
+  "de": [
+   "bench",
+   "brunch",
+   "brand"
+  ]
+ },
+ {
+  "word": "leaf",
+  "pos": "名",
+  "meaning": "葉",
+  "ipa": "/liːf/",
+  "example": "Each autumn, the leaf of the maple turns bright red.",
+  "form": "leaf",
+  "example_ja": "毎年秋になると、カエデの葉は鮮やかな赤に変わる。",
+  "level": 1,
+  "derived": [
+   "leaves 名 葉（複数）"
+  ],
+  "dj": [
+   "花びら",
+   "とげ",
+   "茎"
+  ],
+  "de": [
+   "leave",
+   "loaf",
+   "lief"
+  ]
+ },
+ {
+  "word": "blossom",
+  "pos": "名",
+  "meaning": "（果樹の）花",
+  "ipa": "/ˈblɑːsəm/",
+  "example": "The cherry blossoms are at their best in early April.",
+  "form": "blossoms",
+  "example_ja": "桜の花は4月上旬が見ごろだ。",
+  "level": 2,
+  "derived": [
+   "blossom 動 花が咲く"
+  ],
+  "dj": [
+   "果実",
+   "つぼみ",
+   "種"
+  ],
+  "de": [
+   "bosom",
+   "blister",
+   "possum"
+  ]
+ },
+ {
+  "word": "bloom",
+  "pos": "動",
+  "meaning": "花が咲く、栄える",
+  "ipa": "/bluːm/",
+  "example": "Roses bloom in the garden from May to October.",
+  "form": "bloom",
+  "example_ja": "バラは5月から10月まで庭で咲く。",
+  "level": 2,
+  "derived": [
+   "bloom 名 開花"
+  ],
+  "dj": [
+   "枯れる",
+   "しぼむ",
+   "実る"
+  ],
+  "de": [
+   "boom",
+   "gloom",
+   "broom"
+  ]
+ },
+ {
+  "word": "grass",
+  "pos": "名",
+  "meaning": "草、芝生",
+  "ipa": "/ɡræs/",
+  "example": "The children were lying on the grass and looking at the sky.",
+  "form": "grass",
+  "example_ja": "子どもたちは芝生に寝ころんで空を見ていた。",
+  "level": 1,
+  "derived": [
+   "grassy 形 草の茂った"
+  ],
+  "dj": [
+   "砂",
+   "土",
+   "泥"
+  ],
+  "de": [
+   "glass",
+   "grasp",
+   "brass"
+  ]
+ },
+ {
+  "word": "weed",
+  "pos": "名",
+  "meaning": "雑草",
+  "ipa": "/wiːd/",
+  "example": "I spent the morning pulling weeds out of the garden.",
+  "form": "weeds",
+  "example_ja": "私は午前中ずっと庭の雑草を抜いていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "野菜",
+   "害虫",
+   "種"
+  ],
+  "de": [
+   "week",
+   "weep",
+   "wheat"
+  ]
+ },
+ {
+  "word": "bush",
+  "pos": "名",
+  "meaning": "茂み、低木",
+  "ipa": "/bʊʃ/",
+  "example": "A small bird was hiding in the bush near the gate.",
+  "form": "bush",
+  "example_ja": "小鳥が門の近くの茂みに隠れていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "草原",
+   "大木",
+   "生け垣の門"
+  ],
+  "de": [
+   "push",
+   "brush",
+   "bus"
+  ]
+ },
+ {
+  "word": "stem",
+  "pos": "名",
+  "meaning": "茎、幹",
+  "ipa": "/stɛm/",
+  "example": "The stem of this flower is long and very thin.",
+  "form": "stem",
+  "example_ja": "この花の茎は長くてとても細い。",
+  "level": 2,
+  "derived": [
+   "stem 動 〜から生じる"
+  ],
+  "dj": [
+   "花びら",
+   "根",
+   "葉"
+  ],
+  "de": [
+   "steam",
+   "stamp",
+   "step"
+  ]
+ },
+ {
+  "word": "thorn",
+  "pos": "名",
+  "meaning": "とげ",
+  "ipa": "/θɔːrn/",
+  "example": "She pricked her finger on a thorn while cutting roses.",
+  "form": "thorn",
+  "example_ja": "バラを切っている時、彼女はとげで指を刺した。",
+  "level": 3,
+  "derived": [
+   "thorny 形 とげのある"
+  ],
+  "dj": [
+   "棘皮動物",
+   "つる",
+   "針金"
+  ],
+  "de": [
+   "torn",
+   "horn",
+   "thorough"
+  ]
+ },
+ {
+  "word": "moss",
+  "pos": "名",
+  "meaning": "コケ",
+  "ipa": "/mɔːs/",
+  "example": "The old stone wall was covered with green moss.",
+  "form": "moss",
+  "example_ja": "その古い石垣は緑のコケで覆われていた。",
+  "level": 3,
+  "derived": [
+   "mossy 形 コケに覆われた"
+  ],
+  "dj": [
+   "カビ",
+   "芝",
+   "つた"
+  ],
+  "de": [
+   "mass",
+   "most",
+   "mess"
+  ]
+ },
+ {
+  "word": "weather",
+  "pos": "名",
+  "meaning": "天気、天候",
+  "ipa": "/ˈwɛðər/",
+  "example": "The weather will be fine for the school trip tomorrow.",
+  "form": "weather",
+  "example_ja": "明日の遠足は天気がよいだろう。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "気候",
+   "季節",
+   "気温"
+  ],
+  "de": [
+   "whether",
+   "feather",
+   "leather"
+  ]
+ },
+ {
+  "word": "thunder",
+  "pos": "名",
+  "meaning": "雷鳴、雷",
+  "ipa": "/ˈθʌndər/",
+  "example": "We heard thunder and ran back to the house.",
+  "form": "thunder",
+  "example_ja": "雷鳴が聞こえて、私たちは家へ走って戻った。",
+  "level": 1,
+  "derived": [
+   "thunderstorm 名 雷雨"
+  ],
+  "dj": [
+   "稲妻",
+   "突風",
+   "地震"
+  ],
+  "de": [
+   "under",
+   "wonder",
+   "blunder"
+  ]
+ },
+ {
+  "word": "lightning",
+  "pos": "名",
+  "meaning": "稲妻、雷光",
+  "ipa": "/ˈlaɪtnɪŋ/",
+  "example": "Lightning struck the tall tree behind our school.",
+  "form": "Lightning",
+  "example_ja": "稲妻が学校の裏の高い木に落ちた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "雷鳴",
+   "竜巻",
+   "霧"
+  ],
+  "de": [
+   "lighting",
+   "frightening",
+   "tightening"
+  ]
+ },
+ {
+  "word": "storm",
+  "pos": "名",
+  "meaning": "嵐",
+  "ipa": "/stɔːrm/",
+  "example": "The ship was lost in a terrible storm at sea.",
+  "form": "storm",
+  "example_ja": "その船は海上のひどい嵐で行方不明になった。",
+  "level": 1,
+  "derived": [
+   "stormy 形 嵐の"
+  ],
+  "dj": [
+   "穏やかな日",
+   "霧",
+   "小雨"
+  ],
+  "de": [
+   "store",
+   "stern",
+   "swarm"
+  ]
+ },
+ {
+  "word": "hurricane",
+  "pos": "名",
+  "meaning": "ハリケーン",
+  "ipa": "/ˈhɜːrəkeɪn/",
+  "example": "The hurricane destroyed hundreds of houses along the coast.",
+  "form": "hurricane",
+  "example_ja": "ハリケーンは沿岸の数百軒の家を破壊した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "竜巻",
+   "吹雪",
+   "津波"
+  ],
+  "de": [
+   "hurry",
+   "furnace",
+   "harrison"
+  ]
+ },
+ {
+  "word": "typhoon",
+  "pos": "名",
+  "meaning": "台風",
+  "ipa": "/taɪˈfuːn/",
+  "example": "All trains stopped because a typhoon was approaching Japan.",
+  "form": "typhoon",
+  "example_ja": "台風が日本に接近していたため、全ての電車が止まった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "高潮",
+   "猛暑",
+   "豪雪"
+  ],
+  "de": [
+   "tycoon",
+   "cartoon",
+   "tying"
+  ]
+ },
+ {
+  "word": "breeze",
+  "pos": "名",
+  "meaning": "そよ風",
+  "ipa": "/briːz/",
+  "example": "A cool breeze came in through the open window.",
+  "form": "breeze",
+  "example_ja": "開いた窓から涼しいそよ風が入ってきた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "突風",
+   "暴風",
+   "熱風"
+  ],
+  "de": [
+   "freeze",
+   "breath",
+   "bleeze"
+  ]
+ },
+ {
+  "word": "fog",
+  "pos": "名",
+  "meaning": "霧",
+  "ipa": "/fɔːɡ/",
+  "example": "Thick fog made it hard to see the road ahead.",
+  "form": "fog",
+  "example_ja": "濃い霧で前方の道が見えにくかった。",
+  "level": 2,
+  "derived": [
+   "foggy 形 霧のかかった"
+  ],
+  "dj": [
+   "雲",
+   "露",
+   "煙"
+  ],
+  "de": [
+   "fig",
+   "frog",
+   "fork"
+  ]
+ },
+ {
+  "word": "mist",
+  "pos": "名",
+  "meaning": "薄い霧、もや",
+  "ipa": "/mɪst/",
+  "example": "Morning mist covered the lake and the hills beyond.",
+  "form": "mist",
+  "example_ja": "朝のもやが湖とその向こうの丘を覆っていた。",
+  "level": 3,
+  "derived": [
+   "misty 形 霧のかかった"
+  ],
+  "dj": [
+   "霜",
+   "雹",
+   "雪"
+  ],
+  "de": [
+   "mess",
+   "must",
+   "missed"
+  ]
+ },
+ {
+  "word": "frost",
+  "pos": "名",
+  "meaning": "霜",
+  "ipa": "/frɔːst/",
+  "example": "The garden was white with frost on a cold morning.",
+  "form": "frost",
+  "example_ja": "寒い朝、庭は霜で真っ白だった。",
+  "level": 2,
+  "derived": [
+   "frosty 形 霜の降りる"
+  ],
+  "dj": [
+   "露",
+   "雪",
+   "氷河"
+  ],
+  "de": [
+   "forest",
+   "first",
+   "fruit"
+  ]
+ },
+ {
+  "word": "drizzle",
+  "pos": "名",
+  "meaning": "霧雨、小雨",
+  "ipa": "/ˈdrɪzəl/",
+  "example": "A light drizzle fell on the town all afternoon.",
+  "form": "drizzle",
+  "example_ja": "午後ずっと町に小雨が降っていた。",
+  "level": 3,
+  "derived": [
+   "drizzle 動 霧雨が降る"
+  ],
+  "dj": [
+   "豪雨",
+   "雷雨",
+   "にわか雪"
+  ],
+  "de": [
+   "dazzle",
+   "puzzle",
+   "drink"
+  ]
+ },
+ {
+  "word": "humid",
+  "pos": "形",
+  "meaning": "湿度の高い、蒸し暑い",
+  "ipa": "/ˈhjuːmɪd/",
+  "example": "Summer in Japan is hot and humid.",
+  "form": "humid",
+  "example_ja": "日本の夏は暑くて湿度が高い。",
+  "level": 2,
+  "derived": [
+   "humidity 名 湿度"
+  ],
+  "dj": [
+   "乾燥した",
+   "涼しい",
+   "凍える"
+  ],
+  "de": [
+   "humble",
+   "human",
+   "humane"
+  ]
+ },
+ {
+  "word": "blizzard",
+  "pos": "名",
+  "meaning": "猛吹雪",
+  "ipa": "/ˈblɪzərd/",
+  "example": "The blizzard closed the highway for two days.",
+  "form": "blizzard",
+  "example_ja": "猛吹雪で幹線道路は2日間閉鎖された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "霧雨",
+   "雷雨",
+   "暴風雨"
+  ],
+  "de": [
+   "lizard",
+   "wizard",
+   "buzzard"
+  ]
+ },
+ {
+  "word": "tornado",
+  "pos": "名",
+  "meaning": "竜巻",
+  "ipa": "/tɔːrˈneɪdoʊ/",
+  "example": "A tornado swept across the farmland and destroyed barns.",
+  "form": "tornado",
+  "example_ja": "竜巻が農地を横切り、納屋を壊した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "台風",
+   "津波",
+   "洪水"
+  ],
+  "de": [
+   "torpedo",
+   "turnip",
+   "tomato"
+  ]
+ },
+ {
+  "word": "forecast",
+  "pos": "名",
+  "meaning": "予報",
+  "ipa": "/ˈfɔːrkæst/",
+  "example": "The weather forecast says it will rain tomorrow.",
+  "form": "forecast",
+  "example_ja": "天気予報によると明日は雨だ。",
+  "level": 2,
+  "derived": [
+   "forecast 動 〜を予報する"
+  ],
+  "dj": [
+   "回想",
+   "警告",
+   "記録"
+  ],
+  "de": [
+   "foresight",
+   "broadcast",
+   "forecourt"
+  ]
+ },
+ {
+  "word": "rainbow",
+  "pos": "名",
+  "meaning": "虹",
+  "ipa": "/ˈreɪnboʊ/",
+  "example": "After the rain, a beautiful rainbow appeared in the sky.",
+  "form": "rainbow",
+  "example_ja": "雨のあと、空に美しい虹が出た。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "夕焼け",
+   "稲妻",
+   "朝焼け"
+  ],
+  "de": [
+   "raincoat",
+   "rainfall",
+   "reindeer"
+  ]
+ },
+ {
+  "word": "cloud",
+  "pos": "名",
+  "meaning": "雲",
+  "ipa": "/klaʊd/",
+  "example": "Dark clouds gathered over the stadium before the game.",
+  "form": "clouds",
+  "example_ja": "試合前、スタジアムの上に黒い雲が集まった。",
+  "level": 1,
+  "derived": [
+   "cloudy 形 曇った"
+  ],
+  "dj": [
+   "霧",
+   "煙",
+   "蒸気"
+  ],
+  "de": [
+   "crowd",
+   "clod",
+   "loud"
+  ]
+ },
+ {
+  "word": "damp",
+  "pos": "形",
+  "meaning": "湿った、じめじめした",
+  "ipa": "/dæmp/",
+  "example": "The basement was cold and damp after the heavy rain.",
+  "form": "damp",
+  "example_ja": "大雨のあとで地下室は冷たくじめじめしていた。",
+  "level": 3,
+  "derived": [
+   "dampen 動 〜を湿らせる"
+  ],
+  "dj": [
+   "乾いた",
+   "凍った",
+   "暑い"
+  ],
+  "de": [
+   "dump",
+   "dame",
+   "camp"
+  ]
+ },
+ {
+  "word": "chilly",
+  "pos": "形",
+  "meaning": "肌寒い",
+  "ipa": "/ˈtʃɪli/",
+  "example": "It was a chilly evening, so I put on a jacket.",
+  "form": "chilly",
+  "example_ja": "肌寒い夕方だったので、私は上着を着た。",
+  "level": 2,
+  "derived": [
+   "chill 名 冷気"
+  ],
+  "dj": [
+   "蒸し暑い",
+   "うららかな",
+   "凍てつく"
+  ],
+  "de": [
+   "chilli",
+   "chili",
+   "silly"
+  ]
+ },
+ {
+  "word": "mild",
+  "pos": "形",
+  "meaning": "穏やかな、温暖な",
+  "ipa": "/maɪld/",
+  "example": "The winters here are mild and it rarely snows.",
+  "form": "mild",
+  "example_ja": "ここの冬は温暖で、めったに雪が降らない。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "厳しい",
+   "極寒の",
+   "乾燥した"
+  ],
+  "de": [
+   "mile",
+   "mind",
+   "wild"
+  ]
+ },
+ {
+  "word": "gust",
+  "pos": "名",
+  "meaning": "突風、一陣の風",
+  "ipa": "/ɡʌst/",
+  "example": "A sudden gust of wind blew my hat off.",
+  "form": "gust",
+  "example_ja": "突然の突風で私の帽子が飛ばされた。",
+  "level": 3,
+  "derived": [
+   "gusty 形 風の強い"
+  ],
+  "dj": [
+   "そよ風",
+   "旋風",
+   "波"
+  ],
+  "de": [
+   "guest",
+   "just",
+   "dust"
+  ]
+ },
+ {
+  "word": "river",
+  "pos": "名",
+  "meaning": "川",
+  "ipa": "/ˈrɪvər/",
+  "example": "We went fishing in the river last Sunday.",
+  "form": "river",
+  "example_ja": "私たちは先週の日曜日に川へ釣りに行った。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "湖",
+   "池",
+   "運河"
+  ],
+  "de": [
+   "rival",
+   "driver",
+   "liver"
+  ]
+ },
+ {
+  "word": "stream",
+  "pos": "名",
+  "meaning": "小川、流れ",
+  "ipa": "/striːm/",
+  "example": "A clear stream runs through the village.",
+  "form": "stream",
+  "example_ja": "澄んだ小川がその村を流れている。",
+  "level": 2,
+  "derived": [
+   "stream 動 流れる"
+  ],
+  "dj": [
+   "滝",
+   "海峡",
+   "沼"
+  ],
+  "de": [
+   "steam",
+   "scream",
+   "dream"
+  ]
+ },
+ {
+  "word": "ocean",
+  "pos": "名",
+  "meaning": "海洋、大洋",
+  "ipa": "/ˈoʊʃən/",
+  "example": "The Pacific is the largest ocean in the world.",
+  "form": "ocean",
+  "example_ja": "太平洋は世界で最も大きな海洋だ。",
+  "level": 1,
+  "derived": [
+   "oceanic 形 海洋の"
+  ],
+  "dj": [
+   "湾",
+   "運河",
+   "砂漠"
+  ],
+  "de": [
+   "notion",
+   "option",
+   "ocher"
+  ]
+ },
+ {
+  "word": "lake",
+  "pos": "名",
+  "meaning": "湖",
+  "ipa": "/leɪk/",
+  "example": "We rented a small boat on the lake.",
+  "form": "lake",
+  "example_ja": "私たちは湖で小さなボートを借りた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "池",
+   "川",
+   "海"
+  ],
+  "de": [
+   "lack",
+   "like",
+   "leak"
+  ]
+ },
+ {
+  "word": "cliff",
+  "pos": "名",
+  "meaning": "崖",
+  "ipa": "/klɪf/",
+  "example": "The house stands on a cliff above the sea.",
+  "form": "cliff",
+  "example_ja": "その家は海を見下ろす崖の上に建っている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "丘",
+   "谷",
+   "洞窟"
+  ],
+  "de": [
+   "clip",
+   "click",
+   "cloth"
+  ]
+ },
+ {
+  "word": "mountain",
+  "pos": "名",
+  "meaning": "山",
+  "ipa": "/ˈmaʊntən/",
+  "example": "They climbed the mountain before the sun rose.",
+  "form": "mountain",
+  "example_ja": "彼らは日の出前にその山に登った。",
+  "level": 1,
+  "derived": [
+   "mountainous 形 山の多い"
+  ],
+  "dj": [
+   "丘",
+   "谷",
+   "島"
+  ],
+  "de": [
+   "fountain",
+   "maintain",
+   "mouton"
+  ]
+ },
+ {
+  "word": "cave",
+  "pos": "名",
+  "meaning": "洞窟",
+  "ipa": "/keɪv/",
+  "example": "Bats were sleeping on the ceiling of the dark cave.",
+  "form": "cave",
+  "example_ja": "コウモリが暗い洞窟の天井で眠っていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "トンネル",
+   "穴蔵の倉庫",
+   "崖"
+  ],
+  "de": [
+   "cove",
+   "gave",
+   "cage"
+  ]
+ },
+ {
+  "word": "shore",
+  "pos": "名",
+  "meaning": "岸、海岸",
+  "ipa": "/ʃɔːr/",
+  "example": "We walked along the shore and picked up shells.",
+  "form": "shore",
+  "example_ja": "私たちは海岸沿いを歩いて貝殻を拾った。",
+  "level": 2,
+  "derived": [
+   "offshore 形 沖合の"
+  ],
+  "dj": [
+   "港",
+   "橋",
+   "堤防"
+  ],
+  "de": [
+   "short",
+   "share",
+   "chore"
+  ]
+ },
+ {
+  "word": "pond",
+  "pos": "名",
+  "meaning": "池",
+  "ipa": "/pɑːnd/",
+  "example": "Carp swim in the small pond in the park.",
+  "form": "pond",
+  "example_ja": "公園の小さな池にコイが泳いでいる。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "川",
+   "湖",
+   "井戸"
+  ],
+  "de": [
+   "pound",
+   "bond",
+   "point"
+  ]
+ },
+ {
+  "word": "wave",
+  "pos": "名",
+  "meaning": "波",
+  "ipa": "/weɪv/",
+  "example": "A huge wave hit the boat and soaked everyone.",
+  "form": "wave",
+  "example_ja": "大きな波が船にぶつかり、全員がずぶぬれになった。",
+  "level": 1,
+  "derived": [
+   "wave 動 手を振る"
+  ],
+  "dj": [
+   "潮",
+   "流れ",
+   "泡"
+  ],
+  "de": [
+   "wove",
+   "waive",
+   "save"
+  ]
+ },
+ {
+  "word": "waterfall",
+  "pos": "名",
+  "meaning": "滝",
+  "ipa": "/ˈwɔːtərfɔːl/",
+  "example": "Tourists took photos of the huge waterfall.",
+  "form": "waterfall",
+  "example_ja": "観光客はその巨大な滝の写真を撮った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "噴水",
+   "運河",
+   "温泉"
+  ],
+  "de": [
+   "watershed",
+   "waterproof",
+   "waterfront"
+  ]
+ },
+ {
+  "word": "sand",
+  "pos": "名",
+  "meaning": "砂",
+  "ipa": "/sænd/",
+  "example": "The children built a castle out of wet sand.",
+  "form": "sand",
+  "example_ja": "子どもたちは湿った砂で城を作った。",
+  "level": 1,
+  "derived": [
+   "sandy 形 砂地の"
+  ],
+  "dj": [
+   "泥",
+   "小石",
+   "土"
+  ],
+  "de": [
+   "send",
+   "sound",
+   "stand"
+  ]
+ },
+ {
+  "word": "mud",
+  "pos": "名",
+  "meaning": "泥",
+  "ipa": "/mʌd/",
+  "example": "His boots were covered in mud after the hike.",
+  "form": "mud",
+  "example_ja": "ハイキングのあと、彼のブーツは泥だらけだった。",
+  "level": 2,
+  "derived": [
+   "muddy 形 泥だらけの"
+  ],
+  "dj": [
+   "砂",
+   "灰",
+   "ほこり"
+  ],
+  "de": [
+   "mad",
+   "mug",
+   "mood"
+  ]
+ },
+ {
+  "word": "peak",
+  "pos": "名",
+  "meaning": "頂上、ピーク",
+  "ipa": "/piːk/",
+  "example": "They reached the peak of the mountain at noon.",
+  "form": "peak",
+  "example_ja": "彼らは正午に山の頂上に着いた。",
+  "level": 2,
+  "derived": [
+   "peak 動 最高に達する"
+  ],
+  "dj": [
+   "麓",
+   "斜面",
+   "谷底"
+  ],
+  "de": [
+   "pick",
+   "speak",
+   "beak"
+  ]
+ },
+ {
+  "word": "slope",
+  "pos": "名",
+  "meaning": "斜面、坂",
+  "ipa": "/sloʊp/",
+  "example": "Children were sliding down the snowy slope.",
+  "form": "slope",
+  "example_ja": "子どもたちが雪の斜面を滑り降りていた。",
+  "level": 2,
+  "derived": [
+   "slope 動 傾斜する"
+  ],
+  "dj": [
+   "崖",
+   "平野",
+   "谷"
+  ],
+  "de": [
+   "slop",
+   "scope",
+   "slip"
+  ]
+ },
+ {
+  "word": "swamp",
+  "pos": "名",
+  "meaning": "沼地、湿地",
+  "ipa": "/swɑːmp/",
+  "example": "Crocodiles live in the swamp near the river.",
+  "form": "swamp",
+  "example_ja": "ワニは川の近くの沼地に生息している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "砂漠",
+   "草原",
+   "氷原"
+  ],
+  "de": [
+   "swap",
+   "stamp",
+   "swarm"
+  ]
+ },
+ {
+  "word": "jungle",
+  "pos": "名",
+  "meaning": "ジャングル",
+  "ipa": "/ˈdʒʌŋɡəl/",
+  "example": "The explorers cut their way through the thick jungle.",
+  "form": "jungle",
+  "example_ja": "探検家たちは深いジャングルを切り開いて進んだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "砂漠",
+   "草原",
+   "湿地"
+  ],
+  "de": [
+   "jingle",
+   "juggle",
+   "angle"
+  ]
+ },
+ {
+  "word": "meadow",
+  "pos": "名",
+  "meaning": "牧草地、草原",
+  "ipa": "/ˈmɛdoʊ/",
+  "example": "Cows were eating grass in the green meadow.",
+  "form": "meadow",
+  "example_ja": "牛が緑の牧草地で草を食べていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "果樹園",
+   "湿原",
+   "畑"
+  ],
+  "de": [
+   "medal",
+   "window",
+   "shadow"
+  ]
+ },
+ {
+  "word": "canyon",
+  "pos": "名",
+  "meaning": "峡谷",
+  "ipa": "/ˈkænjən/",
+  "example": "The Grand Canyon attracts millions of visitors each year.",
+  "form": "Canyon",
+  "example_ja": "グランドキャニオンは毎年何百万人もの観光客を引きつける。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "火山",
+   "洞窟",
+   "海峡"
+  ],
+  "de": [
+   "cannon",
+   "canon",
+   "canal"
+  ]
+ },
+ {
+  "word": "summit",
+  "pos": "名",
+  "meaning": "頂上、首脳会談",
+  "ipa": "/ˈsʌmɪt/",
+  "example": "He finally reached the summit after six hours of climbing.",
+  "form": "summit",
+  "example_ja": "6時間登って、彼はついに頂上に着いた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "麓",
+   "中腹",
+   "尾根"
+  ],
+  "de": [
+   "submit",
+   "summon",
+   "sum"
+  ]
+ },
+ {
+  "word": "reef",
+  "pos": "名",
+  "meaning": "岩礁、サンゴ礁",
+  "ipa": "/riːf/",
+  "example": "Many colorful fish live around the coral reef.",
+  "form": "reef",
+  "example_ja": "多くの色鮮やかな魚がサンゴ礁の周りに生息している。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "岬",
+   "入り江",
+   "砂州"
+  ],
+  "de": [
+   "leaf",
+   "reed",
+   "beef"
+  ]
+ },
+ {
+  "word": "breed",
+  "pos": "動",
+  "meaning": "（動物が）子を産む、〜を飼育する",
+  "ipa": "/briːd/",
+  "example": "Farmers breed horses for racing in this area.",
+  "form": "breed",
+  "example_ja": "この地域では農家が競走用に馬を飼育している。",
+  "level": 2,
+  "derived": [
+   "breed 名 品種",
+   "breeding 名 繁殖"
+  ],
+  "dj": [
+   "〜を訓練する",
+   "〜を狩る",
+   "〜を捕まえる"
+  ],
+  "de": [
+   "bread",
+   "breeze",
+   "bleed"
+  ]
+ },
+ {
+  "word": "graze",
+  "pos": "動",
+  "meaning": "（家畜が）草を食べる",
+  "ipa": "/ɡreɪz/",
+  "example": "Sheep graze on the hills all summer.",
+  "form": "graze",
+  "example_ja": "羊は夏の間ずっと丘で草を食べる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "眠る",
+   "走る",
+   "群れる"
+  ],
+  "de": [
+   "grace",
+   "gaze",
+   "glaze"
+  ]
+ },
+ {
+  "word": "bud",
+  "pos": "名",
+  "meaning": "つぼみ、芽",
+  "ipa": "/bʌd/",
+  "example": "Buds appear on the branches in early spring.",
+  "form": "Buds",
+  "example_ja": "早春に枝につぼみが現れる。",
+  "level": 2,
+  "derived": [
+   "bud 動 芽を出す"
+  ],
+  "dj": [
+   "果実",
+   "花びら",
+   "種"
+  ],
+  "de": [
+   "bug",
+   "bid",
+   "bad"
+  ]
+ },
+ {
+  "word": "fertile",
+  "pos": "形",
+  "meaning": "肥沃な、多産な",
+  "ipa": "/ˈfɜːrtl/",
+  "example": "The river valley has fertile soil good for growing rice.",
+  "form": "fertile",
+  "example_ja": "その川の谷は稲作に適した肥沃な土壌だ。",
+  "level": 3,
+  "derived": [
+   "fertility 名 肥沃",
+   "fertilize 動 〜に肥料をやる"
+  ],
+  "dj": [
+   "不毛の",
+   "乾燥した",
+   "湿った"
+  ],
+  "de": [
+   "futile",
+   "fragile",
+   "feeble"
+  ]
+ },
+ {
+  "word": "barren",
+  "pos": "形",
+  "meaning": "不毛の、実を結ばない",
+  "ipa": "/ˈbærən/",
+  "example": "Nothing could grow in the barren desert land.",
+  "form": "barren",
+  "example_ja": "不毛の砂漠の土地では何も育たなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肥沃な",
+   "緑豊かな",
+   "湿潤な"
+  ],
+  "de": [
+   "baron",
+   "barn",
+   "barrel"
+  ]
+ },
+ {
+  "word": "wither",
+  "pos": "動",
+  "meaning": "しおれる、枯れる",
+  "ipa": "/ˈwɪðər/",
+  "example": "The flowers withered because nobody watered them.",
+  "form": "withered",
+  "example_ja": "誰も水をやらなかったので花はしおれた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "花開く",
+   "茂る",
+   "芽吹く"
+  ],
+  "de": [
+   "whither",
+   "weather",
+   "wilt"
+  ]
+ },
+ {
+  "word": "shade",
+  "pos": "名",
+  "meaning": "日陰、陰",
+  "ipa": "/ʃeɪd/",
+  "example": "We sat in the shade of a large tree to rest.",
+  "form": "shade",
+  "example_ja": "私たちは大きな木の陰に座って休んだ。",
+  "level": 2,
+  "derived": [
+   "shady 形 日陰の"
+  ],
+  "dj": [
+   "日なた",
+   "光",
+   "影法師"
+  ],
+  "de": [
+   "shape",
+   "shake",
+   "shadow"
+  ]
+ },
+ {
+  "word": "pollen",
+  "pos": "名",
+  "meaning": "花粉",
+  "ipa": "/ˈpɑːlən/",
+  "example": "Bees carry pollen from one flower to another.",
+  "form": "pollen",
+  "example_ja": "ミツバチは花粉をある花から別の花へ運ぶ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "蜜",
+   "種",
+   "胞子の殻"
+  ],
+  "de": [
+   "pollution",
+   "pollack",
+   "palace"
+  ]
+ },
+ {
+  "word": "bee",
+  "pos": "名",
+  "meaning": "ハチ、ミツバチ",
+  "ipa": "/biː/",
+  "example": "A bee is collecting honey from the flowers.",
+  "form": "bee",
+  "example_ja": "ミツバチが花から蜜を集めている。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "アリ",
+   "ハエ",
+   "チョウ"
+  ],
+  "de": [
+   "be",
+   "beer",
+   "bean"
+  ]
+ },
+ {
+  "word": "ant",
+  "pos": "名",
+  "meaning": "アリ",
+  "ipa": "/ænt/",
+  "example": "Ants carry food back to their nest in a line.",
+  "form": "Ants",
+  "example_ja": "アリは列を作って食べ物を巣に運ぶ。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "ハチ",
+   "クモ",
+   "ハエ"
+  ],
+  "de": [
+   "aunt",
+   "and",
+   "ankle"
+  ]
+ },
+ {
+  "word": "beast",
+  "pos": "名",
+  "meaning": "獣",
+  "ipa": "/biːst/",
+  "example": "The hunters were afraid of the wild beast in the forest.",
+  "form": "beast",
+  "example_ja": "猟師たちは森の野獣を恐れていた。",
+  "level": 3,
+  "derived": [
+   "beastly 形 獣のような"
+  ],
+  "dj": [
+   "鳥",
+   "魚",
+   "昆虫"
+  ],
+  "de": [
+   "beat",
+   "feast",
+   "best"
+  ]
+ },
+ {
+  "word": "creature",
+  "pos": "名",
+  "meaning": "生き物",
+  "ipa": "/ˈkriːtʃər/",
+  "example": "Deep in the sea live strange creatures we know little about.",
+  "form": "creatures",
+  "example_ja": "深海には、私たちがほとんど知らない奇妙な生き物が住んでいる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "植物",
+   "機械",
+   "作物"
+  ],
+  "de": [
+   "culture",
+   "feature",
+   "curator"
+  ]
+ },
+ {
+  "word": "hatch",
+  "pos": "動",
+  "meaning": "（卵が）かえる、〜をかえす",
+  "ipa": "/hætʃ/",
+  "example": "The eggs will hatch in about three weeks.",
+  "form": "hatch",
+  "example_ja": "その卵は約3週間でかえる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を産む",
+   "〜を温める",
+   "〜を割る"
+  ],
+  "de": [
+   "hutch",
+   "hitch",
+   "patch"
+  ]
+ },
+ {
+  "word": "herd",
+  "pos": "名",
+  "meaning": "（動物の）群れ",
+  "ipa": "/hɜːrd/",
+  "example": "A herd of elephants crossed the river slowly.",
+  "form": "herd",
+  "example_ja": "ゾウの群れがゆっくりと川を渡った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "鳥の群れ",
+   "魚の群れ",
+   "小屋"
+  ],
+  "de": [
+   "heard",
+   "hard",
+   "hurt"
+  ]
+ },
+ {
+  "word": "flock",
+  "pos": "名",
+  "meaning": "（鳥・羊の）群れ",
+  "ipa": "/flɑːk/",
+  "example": "A flock of birds flew south for the winter.",
+  "form": "flock",
+  "example_ja": "鳥の群れが冬に備えて南へ飛んで行った。",
+  "level": 3,
+  "derived": [
+   "flock 動 群がる"
+  ],
+  "dj": [
+   "大木",
+   "巣箱",
+   "えさ"
+  ],
+  "de": [
+   "clock",
+   "block",
+   "flick"
+  ]
+ },
+ {
+  "word": "swarm",
+  "pos": "名",
+  "meaning": "（昆虫の）群れ",
+  "ipa": "/swɔːrm/",
+  "example": "A swarm of bees attacked the farmer.",
+  "form": "swarm",
+  "example_ja": "ミツバチの群れが農夫を襲った。",
+  "level": 3,
+  "derived": [
+   "swarm 動 群がる"
+  ],
+  "dj": [
+   "巣",
+   "針",
+   "卵"
+  ],
+  "de": [
+   "storm",
+   "warm",
+   "swamp"
+  ]
+ },
+ {
+  "word": "wild",
+  "pos": "形",
+  "meaning": "野生の、荒れた",
+  "ipa": "/waɪld/",
+  "example": "Wild animals are disappearing as forests are cut down.",
+  "form": "Wild",
+  "example_ja": "森が伐採されるにつれて野生動物が姿を消している。",
+  "level": 1,
+  "derived": [
+   "wilderness 名 荒野"
+  ],
+  "dj": [
+   "飼いならされた",
+   "希少な",
+   "小型の"
+  ],
+  "de": [
+   "wide",
+   "wind",
+   "mild"
+  ]
+ },
+ {
+  "word": "tame",
+  "pos": "形",
+  "meaning": "飼いならされた",
+  "ipa": "/teɪm/",
+  "example": "The deer in this park are so tame that they take food from your hand.",
+  "form": "tame",
+  "example_ja": "この公園のシカはとても人に慣れていて、手から餌を食べる。",
+  "level": 3,
+  "derived": [
+   "tame 動 〜を飼いならす"
+  ],
+  "dj": [
+   "野生の",
+   "凶暴な",
+   "病気の"
+  ],
+  "de": [
+   "team",
+   "time",
+   "tape"
+  ]
+ },
+ {
+  "word": "hibernate",
+  "pos": "動",
+  "meaning": "冬眠する",
+  "ipa": "/ˈhaɪbərneɪt/",
+  "example": "Bears hibernate in caves during the cold winter months.",
+  "form": "hibernate",
+  "example_ja": "クマは寒い冬の間、洞窟で冬眠する。",
+  "level": 3,
+  "derived": [
+   "hibernation 名 冬眠"
+  ],
+  "dj": [
+   "移動する",
+   "繁殖する",
+   "狩りをする"
+  ],
+  "de": [
+   "hibernian",
+   "alternate",
+   "hesitate"
+  ]
+ },
+ {
+  "word": "shiver",
+  "pos": "動",
+  "meaning": "震える",
+  "ipa": "/ˈʃɪvər/",
+  "example": "I shivered in the cold wind at the bus stop.",
+  "form": "shivered",
+  "example_ja": "私はバス停で冷たい風に震えた。",
+  "level": 2,
+  "derived": [
+   "shiver 名 身震い"
+  ],
+  "dj": [
+   "汗をかく",
+   "くしゃみをする",
+   "あくびをする"
+  ],
+  "de": [
+   "shaver",
+   "silver",
+   "shelter"
+  ]
+ },
+ {
+  "word": "scorching",
+  "pos": "形",
+  "meaning": "焼けつくように暑い",
+  "ipa": "/ˈskɔːrtʃɪŋ/",
+  "example": "We stayed inside during the scorching afternoon heat.",
+  "form": "scorching",
+  "example_ja": "私たちは焼けつくような午後の暑さの間は屋内にいた。",
+  "level": 3,
+  "derived": [
+   "scorch 動 〜を焦がす"
+  ],
+  "dj": [
+   "凍えるような",
+   "じめじめした",
+   "穏やかな"
+  ],
+  "de": [
+   "scratching",
+   "scorning",
+   "searching"
+  ]
+ },
+ {
+  "word": "pour",
+  "pos": "動",
+  "meaning": "激しく降る、〜を注ぐ",
+  "ipa": "/pɔːr/",
+  "example": "It began to pour just as we left the station.",
+  "form": "pour",
+  "example_ja": "駅を出たとたん、雨が激しく降り出した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "しとしと降る",
+   "〜を拭く",
+   "〜を乾かす"
+  ],
+  "de": [
+   "poor",
+   "power",
+   "pure"
+  ]
+ },
+ {
+  "word": "drift",
+  "pos": "動",
+  "meaning": "漂う、流される",
+  "ipa": "/drɪft/",
+  "example": "Snow began to drift across the empty road.",
+  "form": "drift",
+  "example_ja": "雪が人気のない道の上を漂い始めた。",
+  "level": 3,
+  "derived": [
+   "drift 名 流れ、吹きだまり"
+  ],
+  "dj": [
+   "沈む",
+   "燃える",
+   "跳ねる"
+  ],
+  "de": [
+   "draft",
+   "drip",
+   "shift"
+  ]
+ },
+ {
+  "word": "melt",
+  "pos": "動",
+  "meaning": "溶ける、〜を溶かす",
+  "ipa": "/mɛlt/",
+  "example": "The snow on the mountains begins to melt in April.",
+  "form": "melt",
+  "example_ja": "山の雪は4月に溶け始める。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "凍る",
+   "固まる",
+   "積もる"
+  ],
+  "de": [
+   "meat",
+   "mild",
+   "belt"
+  ]
+ },
+ {
+  "word": "freeze",
+  "pos": "動",
+  "meaning": "凍る、〜を凍らせる",
+  "ipa": "/friːz/",
+  "example": "The lake freezes over every winter.",
+  "form": "freezes",
+  "example_ja": "その湖は毎年冬に全面凍結する。",
+  "level": 1,
+  "derived": [
+   "frozen 形 凍った"
+  ],
+  "dj": [
+   "溶ける",
+   "蒸発する",
+   "沸騰する"
+  ],
+  "de": [
+   "breeze",
+   "frieze",
+   "freed"
+  ]
+ },
+ {
+  "word": "evaporate",
+  "pos": "動",
+  "meaning": "蒸発する",
+  "ipa": "/ɪˈvæpəreɪt/",
+  "example": "Water evaporates quickly on a hot day.",
+  "form": "evaporates",
+  "example_ja": "暑い日には水はすぐに蒸発する。",
+  "level": 3,
+  "derived": [
+   "evaporation 名 蒸発"
+  ],
+  "dj": [
+   "凝縮する",
+   "凍る",
+   "沈殿する"
+  ],
+  "de": [
+   "evaluate",
+   "evacuate",
+   "elaborate"
+  ]
+ },
+ {
+  "word": "sprout",
+  "pos": "動",
+  "meaning": "芽を出す、急成長する",
+  "ipa": "/spraʊt/",
+  "example": "The beans began to sprout within a week.",
+  "form": "sprout",
+  "example_ja": "豆は1週間以内に芽を出し始めた。",
+  "level": 3,
+  "derived": [
+   "sprout 名 新芽"
+  ],
+  "dj": [
+   "しおれる",
+   "実る",
+   "腐る"
+  ],
+  "de": [
+   "spout",
+   "scout",
+   "sport"
+  ]
+ },
+ {
+  "word": "tropical",
+  "pos": "形",
+  "meaning": "熱帯の",
+  "ipa": "/ˈtrɑːpɪkəl/",
+  "example": "Bananas grow well in tropical countries.",
+  "form": "tropical",
+  "example_ja": "バナナは熱帯の国々でよく育つ。",
+  "level": 2,
+  "derived": [
+   "tropics 名 熱帯地方"
+  ],
+  "dj": [
+   "寒帯の",
+   "温帯の",
+   "乾燥した"
+  ],
+  "de": [
+   "topical",
+   "typical",
+   "tropic"
+  ]
+ },
+ {
+  "word": "horizon",
+  "pos": "名",
+  "meaning": "水平線、地平線",
+  "ipa": "/həˈraɪzn/",
+  "example": "The sun slowly sank below the horizon.",
+  "form": "horizon",
+  "example_ja": "太陽がゆっくりと水平線の下に沈んだ。",
+  "level": 2,
+  "derived": [
+   "horizontal 形 水平な"
+  ],
+  "dj": [
+   "頂上",
+   "海岸線",
+   "山脈"
+  ],
+  "de": [
+   "horizontal",
+   "hazard",
+   "hormone"
+  ]
+ },
+ {
+  "word": "ripe",
+  "pos": "形",
+  "meaning": "熟した",
+  "ipa": "/raɪp/",
+  "example": "These peaches are ripe and ready to eat.",
+  "form": "ripe",
+  "example_ja": "この桃は熟していてすぐ食べられる。",
+  "level": 2,
+  "derived": [
+   "ripen 動 熟す"
+  ],
+  "dj": [
+   "腐った",
+   "青い",
+   "堅い"
+  ],
+  "de": [
+   "rip",
+   "rope",
+   "ride"
+  ]
+ },
+ {
+  "word": "timber",
+  "pos": "名",
+  "meaning": "木材、材木",
+  "ipa": "/ˈtɪmbər/",
+  "example": "Much of the timber is used to build houses.",
+  "form": "timber",
+  "example_ja": "木材の多くは家を建てるのに使われる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "鉄鋼",
+   "石材",
+   "紙"
+  ],
+  "de": [
+   "timer",
+   "limber",
+   "tumble"
+  ]
+ },
+ {
+  "word": "lawn",
+  "pos": "名",
+  "meaning": "芝生",
+  "ipa": "/lɔːn/",
+  "example": "He mows the lawn every Saturday morning.",
+  "form": "lawn",
+  "example_ja": "彼は毎週土曜の朝に芝刈りをする。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "花壇",
+   "垣根",
+   "庭の小道"
+  ],
+  "de": [
+   "lane",
+   "loan",
+   "dawn"
+  ]
+ },
+ {
+  "word": "orchard",
+  "pos": "名",
+  "meaning": "果樹園",
+  "ipa": "/ˈɔːrtʃərd/",
+  "example": "They grow apples in a large orchard on the hill.",
+  "form": "orchard",
+  "example_ja": "彼らは丘の大きな果樹園でリンゴを育てている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "牧場",
+   "田んぼ",
+   "温室"
+  ],
+  "de": [
+   "orchid",
+   "orchestra",
+   "archer"
+  ]
+ },
+ {
+  "word": "shallow",
+  "pos": "形",
+  "meaning": "浅い、浅はかな",
+  "ipa": "/ˈʃæloʊ/",
+  "example": "Children can play safely in the shallow water.",
+  "form": "shallow",
+  "example_ja": "子どもたちは浅い水の中で安全に遊べる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "深い",
+   "冷たい",
+   "濁った"
+  ],
+  "de": [
+   "swallow",
+   "hollow",
+   "shadow"
+  ]
+ },
+ {
+  "word": "lizard",
+  "pos": "名",
+  "meaning": "トカゲ",
+  "ipa": "/ˈlɪzərd/",
+  "example": "A lizard ran across the warm rock.",
+  "form": "lizard",
+  "example_ja": "トカゲが暖かい岩の上を走って行った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "カエル",
+   "ヘビ",
+   "カメ"
+  ],
+  "de": [
+   "wizard",
+   "blizzard",
+   "liar"
+  ]
+ },
+ {
+  "word": "pine",
+  "pos": "名",
+  "meaning": "マツ",
+  "ipa": "/paɪn/",
+  "example": "Tall pine trees line the road to the temple.",
+  "form": "pine",
+  "example_ja": "高いマツの木が寺への道に並んでいる。",
+  "level": 2,
+  "derived": [
+   "pine 動 恋い焦がれる"
+  ],
+  "dj": [
+   "スギ",
+   "カシ",
+   "ヤナギ"
+  ],
+  "de": [
+   "pint",
+   "pain",
+   "fine"
+  ]
+ }
+]

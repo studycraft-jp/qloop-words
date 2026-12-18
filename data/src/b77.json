@@ -1,0 +1,1658 @@
+[
+{
+"word": "obtain",
+"pos": "動",
+"meaning": "〜を手に入れる、獲得する",
+"ipa": "/əbˈteɪn/",
+"example": "You need to obtain permission from your parents before joining the trip.",
+"form": "obtain",
+"example_ja": "旅行に参加する前に、両親の許可を得る必要があります。",
+"level": 2,
+"derived": [
+"obtainable 形 入手可能な"
+],
+"dj": [
+"〜を禁止する",
+"〜を維持する",
+"〜を取り消す"
+],
+"de": [
+"contain",
+"retain",
+"attain"
+]
+},
+{
+"word": "occasion",
+"pos": "名",
+"meaning": "場合、機会、行事",
+"ipa": "/əˈkeɪʒən/",
+"example": "We wear formal clothes only on special occasions.",
+"form": "occasions",
+"example_ja": "私たちは特別な行事のときだけ正装をします。",
+"level": 2,
+"derived": [
+"occasional 形 時折の"
+],
+"dj": [
+"理由",
+"場所",
+"習慣"
+],
+"de": [
+"occupation",
+"vocation",
+"evasion"
+]
+},
+{
+"word": "odds",
+"pos": "名",
+"meaning": "見込み、可能性、勝ち目",
+"ipa": "/ɑːdz/",
+"example": "The odds of winning the lottery are extremely low.",
+"form": "odds",
+"example_ja": "宝くじに当たる確率は極めて低い。",
+"level": 3,
+"derived": [],
+"dj": [
+"結果",
+"費用",
+"危険"
+],
+"de": [
+"ends",
+"adds",
+"ordeals"
+]
+},
+{
+"word": "offend",
+"pos": "動",
+"meaning": "〜の気分を害する、罪を犯す",
+"ipa": "/əˈfend/",
+"example": "I did not mean to offend you with my careless remark.",
+"form": "offend",
+"example_ja": "軽率な発言であなたを不快にさせるつもりはありませんでした。",
+"level": 3,
+"derived": [
+"offense 名 侮辱",
+"offensive 形 不快な"
+],
+"dj": [
+"〜を励ます",
+"〜を弁護する",
+"〜を提供する"
+],
+"de": [
+"defend",
+"extend",
+"amend"
+]
+},
+{
+"word": "omen",
+"pos": "名",
+"meaning": "前兆、兆し",
+"ipa": "/ˈoʊmən/",
+"example": "Many people believe that a black cat crossing the road is a bad omen.",
+"form": "omen",
+"example_ja": "道を横切る黒猫は不吉な前兆だと信じる人は多い。",
+"level": 3,
+"derived": [
+"ominous 形 不吉な"
+],
+"dj": [
+"伝説",
+"警告",
+"迷信の儀式"
+],
+"de": [
+"omit",
+"women",
+"amen"
+]
+},
+{
+"word": "omission",
+"pos": "名",
+"meaning": "省略、脱落",
+"ipa": "/oʊˈmɪʃən/",
+"example": "The omission of a single word changed the meaning of the sentence.",
+"form": "omission",
+"example_ja": "たった1語の省略で、その文の意味が変わった。",
+"level": 3,
+"derived": [
+"omit 動 〜を省く"
+],
+"dj": [
+"追加",
+"訂正",
+"挿入"
+],
+"de": [
+"emission",
+"admission",
+"commission"
+]
+},
+{
+"word": "onset",
+"pos": "名",
+"meaning": "始まり、開始",
+"ipa": "/ˈɑːnset/",
+"example": "Early treatment can slow the onset of the disease.",
+"form": "onset",
+"example_ja": "早期の治療は病気の発症を遅らせることができる。",
+"level": 3,
+"derived": [],
+"dj": [
+"終わり",
+"原因",
+"広がり"
+],
+"de": [
+"outset",
+"upset",
+"unset"
+]
+},
+{
+"word": "opera",
+"pos": "名",
+"meaning": "オペラ、歌劇",
+"ipa": "/ˈɑːprə/",
+"example": "She took her grandmother to see an opera for her birthday.",
+"form": "opera",
+"example_ja": "彼女は誕生日に祖母をオペラに連れて行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"交響曲",
+"喜劇",
+"舞踏"
+],
+"de": [
+"operate",
+"opener",
+"orchestra"
+]
+},
+{
+"word": "operation",
+"pos": "名",
+"meaning": "手術、運転、作戦",
+"ipa": "/ˌɑːpəˈreɪʃən/",
+"example": "The patient needed an operation on his heart.",
+"form": "operation",
+"example_ja": "その患者は心臓の手術を必要とした。",
+"level": 1,
+"derived": [
+"operate 動 手術する、作動する"
+],
+"dj": [
+"検査",
+"治療薬",
+"診断"
+],
+"de": [
+"cooperation",
+"observation",
+"operator"
+]
+},
+{
+"word": "opportunity",
+"pos": "名",
+"meaning": "機会、好機",
+"ipa": "/ˌɑːpərˈtuːnəti/",
+"example": "Studying abroad gave him an opportunity to meet people from many countries.",
+"form": "opportunity",
+"example_ja": "留学は彼に多くの国の人々と出会う機会を与えた。",
+"level": 1,
+"derived": [
+"opportune 形 好都合な"
+],
+"dj": [
+"責任",
+"危険",
+"能力"
+],
+"de": [
+"opposition",
+"community",
+"unity"
+]
+},
+{
+"word": "opposition",
+"pos": "名",
+"meaning": "反対、対立、野党",
+"ipa": "/ˌɑːpəˈzɪʃən/",
+"example": "There was strong opposition to the plan to build a new airport.",
+"form": "opposition",
+"example_ja": "新空港建設計画には強い反対があった。",
+"level": 2,
+"derived": [
+"oppose 動 〜に反対する"
+],
+"dj": [
+"賛成",
+"提案",
+"妥協"
+],
+"de": [
+"position",
+"proposition",
+"composition"
+]
+},
+{
+"word": "option",
+"pos": "名",
+"meaning": "選択肢、選択の自由",
+"ipa": "/ˈɑːpʃən/",
+"example": "We have no other option but to cancel the event.",
+"form": "option",
+"example_ja": "私たちにはそのイベントを中止するしか選択肢がない。",
+"level": 1,
+"derived": [
+"optional 形 任意の"
+],
+"dj": [
+"義務",
+"結果",
+"条件"
+],
+"de": [
+"potion",
+"motion",
+"caption"
+]
+},
+{
+"word": "organize",
+"pos": "動",
+"meaning": "〜を組織する、整理する、準備する",
+"ipa": "/ˈɔːrɡənaɪz/",
+"example": "The students organized a charity concert for the local hospital.",
+"form": "organized",
+"example_ja": "生徒たちは地元の病院のためにチャリティーコンサートを企画した。",
+"level": 1,
+"derived": [
+"organization 名 組織",
+"organizer 名 主催者"
+],
+"dj": [
+"〜を破壊する",
+"〜を延期する",
+"〜を禁止する"
+],
+"de": [
+"organ",
+"originate",
+"realize"
+]
+},
+{
+"word": "orient",
+"pos": "動",
+"meaning": "〜を適応させる、〜の向きを定める",
+"ipa": "/ˈɔːrient/",
+"example": "The school holds a session to orient new students to campus life.",
+"form": "orient",
+"example_ja": "その学校は新入生を学校生活に慣れさせる説明会を開く。",
+"level": 3,
+"derived": [
+"orientation 名 方向づけ"
+],
+"dj": [
+"〜を分散させる",
+"〜を拒絶する",
+"〜を翻訳する"
+],
+"de": [
+"orbit",
+"ornament",
+"orchestrate"
+]
+},
+{
+"word": "origin",
+"pos": "名",
+"meaning": "起源、生まれ",
+"ipa": "/ˈɔːrɪdʒɪn/",
+"example": "Scientists are still studying the origin of life on Earth.",
+"form": "origin",
+"example_ja": "科学者たちは今も地球上の生命の起源を研究している。",
+"level": 1,
+"derived": [
+"original 形 最初の",
+"originate 動 始まる"
+],
+"dj": [
+"結末",
+"進化",
+"目的"
+],
+"de": [
+"region",
+"organ",
+"margin"
+]
+},
+{
+"word": "oust",
+"pos": "動",
+"meaning": "〜を追放する、追い出す",
+"ipa": "/aʊst/",
+"example": "The rebels managed to oust the president from power.",
+"form": "oust",
+"example_ja": "反乱軍は大統領を権力の座から追い出すことに成功した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を支援する",
+"〜を選出する",
+"〜を保護する"
+],
+"de": [
+"bust",
+"adjust",
+"ouster"
+]
+},
+{
+"word": "outdated",
+"pos": "形",
+"meaning": "時代遅れの、旧式の",
+"ipa": "/ˌaʊtˈdeɪtɪd/",
+"example": "Many of the school's computers are outdated and need to be replaced.",
+"form": "outdated",
+"example_ja": "その学校のコンピューターの多くは旧式で、交換が必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"最新の",
+"高価な",
+"壊れやすい"
+],
+"de": [
+"overdue",
+"outlined",
+"outgoing"
+]
+},
+{
+"word": "outdoor",
+"pos": "形",
+"meaning": "屋外の、野外の",
+"ipa": "/ˈaʊtdɔːr/",
+"example": "My brother enjoys outdoor activities such as camping and fishing.",
+"form": "outdoor",
+"example_ja": "兄はキャンプや釣りなどの野外活動を楽しんでいる。",
+"level": 1,
+"derived": [
+"outdoors 副 屋外で"
+],
+"dj": [
+"屋内の",
+"地下の",
+"室温の"
+],
+"de": [
+"outer",
+"indoor",
+"outdated"
+]
+},
+{
+"word": "outer",
+"pos": "形",
+"meaning": "外側の、外部の",
+"ipa": "/ˈaʊtər/",
+"example": "The outer layer of the fruit is thick and hard to peel.",
+"form": "outer",
+"example_ja": "その果物の外側の層は厚くて、むきにくい。",
+"level": 2,
+"derived": [],
+"dj": [
+"内側の",
+"上部の",
+"中央の"
+],
+"de": [
+"outdoor",
+"other",
+"utter"
+]
+},
+{
+"word": "outlet",
+"pos": "名",
+"meaning": "はけ口、出口、コンセント",
+"ipa": "/ˈaʊtlet/",
+"example": "Sports can be a healthy outlet for stress.",
+"form": "outlet",
+"example_ja": "スポーツはストレスの健全なはけ口になりうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"原因",
+"治療法",
+"入り口"
+],
+"de": [
+"outlook",
+"outlay",
+"outset"
+]
+},
+{
+"word": "outrage",
+"pos": "名",
+"meaning": "激怒、憤慨、暴力行為",
+"ipa": "/ˈaʊtreɪdʒ/",
+"example": "The decision to close the library caused public outrage.",
+"form": "outrage",
+"example_ja": "図書館を閉鎖する決定は市民の激しい怒りを招いた。",
+"level": 3,
+"derived": [
+"outrageous 形 ひどい"
+],
+"dj": [
+"歓迎",
+"無関心",
+"悲しみ"
+],
+"de": [
+"courage",
+"outage",
+"outbreak"
+]
+},
+{
+"word": "outright",
+"pos": "形",
+"meaning": "完全な、あからさまな",
+"ipa": "/ˈaʊtraɪt/",
+"example": "His story was an outright lie, and everyone knew it.",
+"form": "outright",
+"example_ja": "彼の話はまったくの嘘で、誰もがそれを知っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"部分的な",
+"微妙な",
+"一時的な"
+],
+"de": [
+"upright",
+"outlook",
+"overnight"
+]
+},
+{
+"word": "outset",
+"pos": "名",
+"meaning": "最初、発端",
+"ipa": "/ˈaʊtset/",
+"example": "I should have told you the truth at the outset.",
+"form": "outset",
+"example_ja": "最初から本当のことを言うべきだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"結論",
+"途中",
+"余談"
+],
+"de": [
+"onset",
+"outlet",
+"upset"
+]
+},
+{
+"word": "outward",
+"pos": "形",
+"meaning": "外側への、外見上の",
+"ipa": "/ˈaʊtwərd/",
+"example": "Despite his calm outward appearance, he was very nervous inside.",
+"form": "outward",
+"example_ja": "外見は落ち着いていたが、彼は内心とても緊張していた。",
+"level": 3,
+"derived": [
+"outwardly 副 外見上は"
+],
+"dj": [
+"内面の",
+"後ろ向きの",
+"永続的な"
+],
+"de": [
+"onward",
+"outdoor",
+"awkward"
+]
+},
+{
+"word": "outwit",
+"pos": "動",
+"meaning": "〜の裏をかく、出し抜く",
+"ipa": "/ˌaʊtˈwɪt/",
+"example": "The clever fox managed to outwit the hunters.",
+"form": "outwit",
+"example_ja": "賢いキツネは猟師たちの裏をかくことに成功した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を笑わせる",
+"〜を追跡する",
+"〜に降伏する"
+],
+"de": [
+"outwear",
+"outweigh",
+"outdo"
+]
+},
+{
+"word": "oval",
+"pos": "形",
+"meaning": "卵形の、楕円形の",
+"ipa": "/ˈoʊvəl/",
+"example": "We sat around an oval table in the meeting room.",
+"form": "oval",
+"example_ja": "私たちは会議室で楕円形のテーブルを囲んで座った。",
+"level": 2,
+"derived": [],
+"dj": [
+"四角い",
+"三角形の",
+"らせん状の"
+],
+"de": [
+"oral",
+"oven",
+"moral"
+]
+},
+{
+"word": "overcast",
+"pos": "形",
+"meaning": "曇った、どんよりした",
+"ipa": "/ˌoʊvərˈkæst/",
+"example": "The sky was overcast, so we canceled the picnic.",
+"form": "overcast",
+"example_ja": "空が曇っていたので、私たちはピクニックを中止した。",
+"level": 3,
+"derived": [],
+"dj": [
+"晴れ渡った",
+"風の強い",
+"蒸し暑い"
+],
+"de": [
+"overall",
+"outcast",
+"overlook"
+]
+},
+{
+"word": "overcrowded",
+"pos": "形",
+"meaning": "超満員の、過密の",
+"ipa": "/ˌoʊvərˈkraʊdɪd/",
+"example": "The train was so overcrowded that I could not even move.",
+"form": "overcrowded",
+"example_ja": "電車は超満員で、身動きすらできなかった。",
+"level": 2,
+"derived": [
+"overcrowding 名 過密"
+],
+"dj": [
+"がらがらの",
+"清潔な",
+"老朽化した"
+],
+"de": [
+"overloaded",
+"overdue",
+"overgrown"
+]
+},
+{
+"word": "overestimate",
+"pos": "動",
+"meaning": "〜を過大評価する",
+"ipa": "/ˌoʊvərˈestɪmeɪt/",
+"example": "Don't overestimate your abilities, or you may fail the exam.",
+"form": "overestimate",
+"example_ja": "自分の能力を過大評価してはいけない。さもないと試験に落ちるかもしれない。",
+"level": 3,
+"derived": [
+"underestimate 動 〜を過小評価する"
+],
+"dj": [
+"〜を過小評価する",
+"〜を測定する",
+"〜を推測する"
+],
+"de": [
+"overlook",
+"estimate",
+"overreact"
+]
+},
+{
+"word": "overflow",
+"pos": "動",
+"meaning": "あふれる、〜からあふれ出る",
+"ipa": "/ˌoʊvərˈfloʊ/",
+"example": "After the heavy rain, the river began to overflow.",
+"form": "overflow",
+"example_ja": "大雨の後、川があふれ始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"干上がる",
+"凍る",
+"蒸発する"
+],
+"de": [
+"overthrow",
+"overlook",
+"outflow"
+]
+},
+{
+"word": "overhear",
+"pos": "動",
+"meaning": "〜をふと耳にする、立ち聞きする",
+"ipa": "/ˌoʊvərˈhɪr/",
+"example": "I accidentally overheard them talking about a surprise party.",
+"form": "overheard",
+"example_ja": "私は彼らがサプライズパーティーの話をしているのをたまたま耳にした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を聞き逃す",
+"〜を録音する",
+"〜を大声で言う"
+],
+"de": [
+"overhead",
+"overdo",
+"oversee"
+]
+},
+{
+"word": "overjoyed",
+"pos": "形",
+"meaning": "大喜びの、狂喜した",
+"ipa": "/ˌoʊvərˈdʒɔɪd/",
+"example": "She was overjoyed to hear that she had passed the exam.",
+"form": "overjoyed",
+"example_ja": "試験に合格したと聞いて、彼女は大喜びした。",
+"level": 3,
+"derived": [],
+"dj": [
+"がっかりした",
+"驚いた",
+"うんざりした"
+],
+"de": [
+"overdue",
+"overwhelmed",
+"overcrowded"
+]
+},
+{
+"word": "overlap",
+"pos": "動",
+"meaning": "重なる、部分的に重複する",
+"ipa": "/ˌoʊvərˈlæp/",
+"example": "The two events overlap, so I cannot attend both of them.",
+"form": "overlap",
+"example_ja": "その2つの行事は重なっているので、両方には出られない。",
+"level": 2,
+"derived": [],
+"dj": [
+"離れる",
+"連続する",
+"対立する"
+],
+"de": [
+"overlook",
+"overturn",
+"overdo"
+]
+},
+{
+"word": "overnight",
+"pos": "副",
+"meaning": "一晩中、一夜にして",
+"ipa": "/ˌoʊvərˈnaɪt/",
+"example": "Nobody becomes a great pianist overnight without years of hard practice.",
+"form": "overnight",
+"example_ja": "長年の努力なしに、一夜にして偉大なピアニストになる人などいない。",
+"level": 2,
+"derived": [],
+"dj": [
+"徐々に",
+"偶然に",
+"幸いにも"
+],
+"de": [
+"overseas",
+"outright",
+"overhead"
+]
+},
+{
+"word": "overpower",
+"pos": "動",
+"meaning": "〜を圧倒する、打ち負かす",
+"ipa": "/ˌoʊvərˈpaʊər/",
+"example": "The strong smell of the paint almost overpowered me.",
+"form": "overpowered",
+"example_ja": "ペンキの強いにおいに私は圧倒されそうになった。",
+"level": 3,
+"derived": [
+"overpowering 形 圧倒的な"
+],
+"dj": [
+"〜を励ます",
+"〜を修理する",
+"〜を保護する"
+],
+"de": [
+"overwhelm",
+"overthrow",
+"overtake"
+]
+},
+{
+"word": "overreact",
+"pos": "動",
+"meaning": "過剰に反応する",
+"ipa": "/ˌoʊvərriˈækt/",
+"example": "Try not to overreact when your friends tease you.",
+"form": "overreact",
+"example_ja": "友達にからかわれても、過剰に反応しないようにしなさい。",
+"level": 3,
+"derived": [
+"overreaction 名 過剰反応"
+],
+"dj": [
+"無視する",
+"冷静に従う",
+"反省する"
+],
+"de": [
+"overact",
+"overlook",
+"overcome"
+]
+},
+{
+"word": "oversee",
+"pos": "動",
+"meaning": "〜を監督する、監視する",
+"ipa": "/ˌoʊvərˈsiː/",
+"example": "A manager was hired to oversee the construction of the new school.",
+"form": "oversee",
+"example_ja": "新校舎の建設を監督するために責任者が雇われた。",
+"level": 3,
+"derived": [
+"oversight 名 監督"
+],
+"dj": [
+"〜を見逃す",
+"〜を設計する",
+"〜を妨害する"
+],
+"de": [
+"overlook",
+"overhear",
+"oversleep"
+]
+},
+{
+"word": "overtake",
+"pos": "動",
+"meaning": "〜を追い越す、〜に追いつく",
+"ipa": "/ˌoʊvərˈteɪk/",
+"example": "The truck tried to overtake the bus on the narrow road.",
+"form": "overtake",
+"example_ja": "トラックは狭い道でバスを追い越そうとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を引き離す",
+"〜に衝突する",
+"〜を迂回する"
+],
+"de": [
+"overthrow",
+"undertake",
+"overturn"
+]
+},
+{
+"word": "overturn",
+"pos": "動",
+"meaning": "〜をひっくり返す、覆す",
+"ipa": "/ˌoʊvərˈtɜːrn/",
+"example": "The court decided to overturn the earlier decision.",
+"form": "overturn",
+"example_ja": "裁判所は以前の判決を覆すことを決定した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を支持する",
+"〜を延期する",
+"〜を公表する"
+],
+"de": [
+"overthrow",
+"overtake",
+"overrule"
+]
+},
+{
+"word": "overwork",
+"pos": "動",
+"meaning": "働きすぎる、〜を酷使する",
+"ipa": "/ˌoʊvərˈwɜːrk/",
+"example": "Many doctors overwork and rarely have time to rest.",
+"form": "overwork",
+"example_ja": "多くの医師は働きすぎで、休む時間がほとんどない。",
+"level": 3,
+"derived": [],
+"dj": [
+"怠ける",
+"転職する",
+"引退する"
+],
+"de": [
+"overdo",
+"overlook",
+"overwrite"
+]
+},
+{
+"word": "owner",
+"pos": "名",
+"meaning": "所有者、持ち主",
+"ipa": "/ˈoʊnər/",
+"example": "The owner of the shop greets every customer with a smile.",
+"form": "owner",
+"example_ja": "その店の店主は、すべての客に笑顔で挨拶する。",
+"level": 1,
+"derived": [
+"own 動 〜を所有する",
+"ownership 名 所有権"
+],
+"dj": [
+"借り手",
+"従業員",
+"客"
+],
+"de": [
+"owing",
+"honor",
+"donor"
+]
+},
+{
+"word": "ownership",
+"pos": "名",
+"meaning": "所有権、所有",
+"ipa": "/ˈoʊnərʃɪp/",
+"example": "The ownership of the land has been disputed for many years.",
+"form": "ownership",
+"example_ja": "その土地の所有権は長年争われてきた。",
+"level": 3,
+"derived": [
+"owner 名 所有者"
+],
+"dj": [
+"賃貸",
+"管理",
+"相続税"
+],
+"de": [
+"leadership",
+"membership",
+"partnership"
+]
+},
+{
+"word": "obedient",
+"pos": "形",
+"meaning": "従順な、素直な",
+"ipa": "/oʊˈbiːdiənt/",
+"example": "The dog is very obedient and always follows its owner's orders.",
+"form": "obedient",
+"example_ja": "その犬はとても従順で、いつも飼い主の命令に従う。",
+"level": 2,
+"derived": [
+"obedience 名 服従",
+"obey 動 従う"
+],
+"dj": [
+"反抗的な",
+"臆病な",
+"怠惰な"
+],
+"de": [
+"obvious",
+"ingredient",
+"expedient"
+]
+},
+{
+"word": "objection",
+"pos": "名",
+"meaning": "反対、異議",
+"ipa": "/əbˈdʒekʃən/",
+"example": "I have no objection to your plan, so let us begin tomorrow.",
+"form": "objection",
+"example_ja": "私はあなたの計画に異論はないので、明日始めましょう。",
+"level": 2,
+"derived": [
+"object 動 反対する"
+],
+"dj": [
+"同意",
+"質問",
+"提案"
+],
+"de": [
+"objective",
+"injection",
+"rejection"
+]
+},
+{
+"word": "observer",
+"pos": "名",
+"meaning": "観察者、傍観者、オブザーバー",
+"ipa": "/əbˈzɜːrvər/",
+"example": "An observer at the meeting noticed that nobody spoke up.",
+"form": "observer",
+"example_ja": "会議の傍聴者は、誰も発言しないことに気づいた。",
+"level": 2,
+"derived": [
+"observe 動 観察する"
+],
+"dj": [
+"参加者",
+"司会者",
+"記録係"
+],
+"de": [
+"server",
+"reserve",
+"observant"
+]
+},
+{
+"word": "occupant",
+"pos": "名",
+"meaning": "居住者、占有者",
+"ipa": "/ˈɑːkjəpənt/",
+"example": "The previous occupant of the apartment left a note for us.",
+"form": "occupant",
+"example_ja": "そのアパートの前の住人が私たちにメモを残していた。",
+"level": 3,
+"derived": [
+"occupy 動 〜を占める"
+],
+"dj": [
+"所有者",
+"管理人",
+"訪問者"
+],
+"de": [
+"occupation",
+"applicant",
+"participant"
+]
+},
+{
+"word": "occurrence",
+"pos": "名",
+"meaning": "出来事、発生",
+"ipa": "/əˈkɜːrəns/",
+"example": "Earthquakes are a fairly common occurrence in Japan, so we practice drills.",
+"form": "occurrence",
+"example_ja": "日本では地震はかなりよくある出来事なので、私たちは訓練をする。",
+"level": 2,
+"derived": [
+"occur 動 起こる"
+],
+"dj": [
+"予測",
+"防止",
+"報告"
+],
+"de": [
+"occupation",
+"recurrence",
+"currency"
+]
+},
+{
+"word": "offering",
+"pos": "名",
+"meaning": "供物、提供されるもの、寄付",
+"ipa": "/ˈɔːfərɪŋ/",
+"example": "The villagers made an offering of rice to the gods.",
+"form": "offering",
+"example_ja": "村人たちは神々に米を供えた。",
+"level": 3,
+"derived": [
+"offer 動 〜を提供する"
+],
+"dj": [
+"借金",
+"税金",
+"報酬"
+],
+"de": [
+"suffering",
+"opening",
+"offspring"
+]
+},
+{
+"word": "offshore",
+"pos": "形",
+"meaning": "沖合の、海外の",
+"ipa": "/ˌɔːfˈʃɔːr/",
+"example": "The country plans to build an offshore wind farm.",
+"form": "offshore",
+"example_ja": "その国は沖合に風力発電所を建設する計画だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"内陸の",
+"海岸の",
+"地下の"
+],
+"de": [
+"overseas",
+"onshore",
+"outdoor"
+]
+},
+{
+"word": "opening",
+"pos": "名",
+"meaning": "開始、空き、隙間、求人",
+"ipa": "/ˈoʊpənɪŋ/",
+"example": "There is an opening for a teacher at our school.",
+"form": "opening",
+"example_ja": "私たちの学校には教師の欠員がある。",
+"level": 2,
+"derived": [
+"open 動 開く"
+],
+"dj": [
+"解雇",
+"昇進",
+"終了"
+],
+"de": [
+"offering",
+"opinion",
+"openness"
+]
+},
+{
+"word": "openly",
+"pos": "副",
+"meaning": "公然と、率直に",
+"ipa": "/ˈoʊpənli/",
+"example": "She spoke openly about her failures in front of the class.",
+"form": "openly",
+"example_ja": "彼女はクラスの前で自分の失敗について率直に話した。",
+"level": 2,
+"derived": [
+"open 形 率直な"
+],
+"dj": [
+"こっそりと",
+"慎重に",
+"不本意ながら"
+],
+"de": [
+"obviously",
+"only",
+"oddly"
+]
+},
+{
+"word": "operator",
+"pos": "名",
+"meaning": "操作する人、運転者、交換手",
+"ipa": "/ˈɑːpəreɪtər/",
+"example": "The crane operator stopped work because of the strong wind.",
+"form": "operator",
+"example_ja": "クレーンの操縦士は強風のため作業を中止した。",
+"level": 2,
+"derived": [
+"operate 動 操作する"
+],
+"dj": [
+"設計者",
+"見物人",
+"監督者"
+],
+"de": [
+"operation",
+"cooperator",
+"orator"
+]
+},
+{
+"word": "opt",
+"pos": "動",
+"meaning": "選ぶ、〜することにする",
+"ipa": "/ɑːpt/",
+"example": "Many students opt for online classes instead of attending in person.",
+"form": "opt",
+"example_ja": "多くの学生が、対面ではなくオンライン授業を選ぶ。",
+"level": 3,
+"derived": [
+"option 名 選択肢"
+],
+"dj": [
+"拒否する",
+"迷う",
+"推薦する"
+],
+"de": [
+"adopt",
+"opposite",
+"oppose"
+]
+},
+{
+"word": "opulent",
+"pos": "形",
+"meaning": "豪華な、裕福な",
+"ipa": "/ˈɑːpjələnt/",
+"example": "The king lived in an opulent palace full of gold and jewels.",
+"form": "opulent",
+"example_ja": "王は金と宝石に満ちた豪華な宮殿に住んでいた。",
+"level": 3,
+"derived": [
+"opulence 名 豪華"
+],
+"dj": [
+"質素な",
+"古びた",
+"巨大な"
+],
+"de": [
+"opaque",
+"insolent",
+"affluent"
+]
+},
+{
+"word": "organizer",
+"pos": "名",
+"meaning": "主催者、まとめ役",
+"ipa": "/ˈɔːrɡənaɪzər/",
+"example": "The organizer of the festival thanked all the volunteers.",
+"form": "organizer",
+"example_ja": "祭りの主催者はすべてのボランティアに感謝した。",
+"level": 2,
+"derived": [
+"organize 動 組織する"
+],
+"dj": [
+"参加者",
+"出資者",
+"審査員"
+],
+"de": [
+"organism",
+"originator",
+"realizer"
+]
+},
+{
+"word": "orderly",
+"pos": "形",
+"meaning": "整頓された、秩序ある",
+"ipa": "/ˈɔːrdərli/",
+"example": "The students left the building in an orderly way during the fire drill.",
+"form": "orderly",
+"example_ja": "避難訓練中、生徒たちは秩序正しく建物を出た。",
+"level": 3,
+"derived": [
+"order 名 秩序"
+],
+"dj": [
+"混乱した",
+"急いだ",
+"騒々しい"
+],
+"de": [
+"ordinary",
+"elderly",
+"ordinarily"
+]
+},
+{
+"word": "ounce",
+"pos": "名",
+"meaning": "オンス、ごくわずか",
+"ipa": "/aʊns/",
+"example": "He doesn't have an ounce of courage in him.",
+"form": "ounce",
+"example_ja": "彼には勇気がひとかけらもない。",
+"level": 3,
+"derived": [],
+"dj": [
+"大量",
+"重荷",
+"単位"
+],
+"de": [
+"pounce",
+"bounce",
+"announce"
+]
+},
+{
+"word": "oversleep",
+"pos": "動",
+"meaning": "寝過ごす",
+"ipa": "/ˌoʊvərˈsliːp/",
+"example": "I overslept this morning and missed the first train.",
+"form": "overslept",
+"example_ja": "今朝は寝過ごして、始発電車に乗り遅れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"早起きする",
+"夜更かしする",
+"うとうとする"
+],
+"de": [
+"overlook",
+"oversee",
+"overwork"
+]
+},
+{
+"word": "outcry",
+"pos": "名",
+"meaning": "激しい抗議、叫び声",
+"ipa": "/ˈaʊtkraɪ/",
+"example": "There was a public outcry against the tax increase.",
+"form": "outcry",
+"example_ja": "増税に対して世論の激しい抗議が起こった。",
+"level": 3,
+"derived": [],
+"dj": [
+"歓声",
+"賛成",
+"沈黙"
+],
+"de": [
+"outcome",
+"outlay",
+"outbreak"
+]
+},
+{
+"word": "onward",
+"pos": "副",
+"meaning": "前方へ、先へ",
+"ipa": "/ˈɑːnwərd/",
+"example": "From that day onward, he studied English every morning.",
+"form": "onward",
+"example_ja": "その日以来、彼は毎朝英語を勉強した。",
+"level": 3,
+"derived": [],
+"dj": [
+"後方へ",
+"遅れて",
+"まれに"
+],
+"de": [
+"outward",
+"upward",
+"forward"
+]
+},
+{
+"word": "optimum",
+"pos": "形",
+"meaning": "最適の、最善の",
+"ipa": "/ˈɑːptɪməm/",
+"example": "Plants grow best when kept at the optimum temperature and light.",
+"form": "optimum",
+"example_ja": "植物は最適な温度と光のもとで育てると最もよく育つ。",
+"level": 3,
+"derived": [
+"optimal 形 最適な"
+],
+"dj": [
+"最低限の",
+"平均的な",
+"危険な"
+],
+"de": [
+"optimism",
+"optional",
+"maximum"
+]
+},
+{
+"word": "ostrich",
+"pos": "名",
+"meaning": "ダチョウ",
+"ipa": "/ˈɔːstrɪtʃ/",
+"example": "The ostrich is the largest bird in the world, but it cannot fly.",
+"form": "ostrich",
+"example_ja": "ダチョウは世界最大の鳥だが、飛べない。",
+"level": 2,
+"derived": [],
+"dj": [
+"ワシ",
+"ペンギン",
+"クジャク"
+],
+"de": [
+"orchid",
+"ostracism",
+"oyster"
+]
+},
+{
+"word": "otter",
+"pos": "名",
+"meaning": "カワウソ",
+"ipa": "/ˈɑːtər/",
+"example": "An otter was swimming in the river with a fish in its mouth.",
+"form": "otter",
+"example_ja": "カワウソが魚を口にくわえて川を泳いでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ビーバー",
+"アザラシ",
+"イタチ"
+],
+"de": [
+"outer",
+"utter",
+"odder"
+]
+},
+{
+"word": "owl",
+"pos": "名",
+"meaning": "フクロウ",
+"ipa": "/aʊl/",
+"example": "The owl sleeps during the day and hunts small animals at night.",
+"form": "owl",
+"example_ja": "フクロウは昼間は眠り、夜に小さな動物を狩る。",
+"level": 1,
+"derived": [],
+"dj": [
+"コウモリ",
+"ワシ",
+"カラス"
+],
+"de": [
+"fowl",
+"bowl",
+"howl"
+]
+},
+{
+"word": "oyster",
+"pos": "名",
+"meaning": "カキ（牡蠣）",
+"ipa": "/ˈɔɪstər/",
+"example": "Some oysters produce pearls inside their shells over many years.",
+"form": "oysters",
+"example_ja": "何年もかけて殻の中に真珠を作るカキもいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"ホタテ",
+"エビ",
+"イカ"
+],
+"de": [
+"moister",
+"roster",
+"lobster"
+]
+},
+{
+"word": "oasis",
+"pos": "名",
+"meaning": "オアシス、憩いの場",
+"ipa": "/oʊˈeɪsɪs/",
+"example": "The travelers rested at an oasis in the middle of the desert.",
+"form": "oasis",
+"example_ja": "旅人たちは砂漠の真ん中のオアシスで休んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"砂丘",
+"洞窟",
+"蜃気楼"
+],
+"de": [
+"oats",
+"basis",
+"oyster"
+]
+},
+{
+"word": "obituary",
+"pos": "名",
+"meaning": "死亡記事、訃報",
+"ipa": "/oʊˈbɪtʃueri/",
+"example": "I read the obituary of the famous scientist in the newspaper.",
+"form": "obituary",
+"example_ja": "私は新聞でその有名な科学者の訃報を読んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"社説",
+"自叙伝",
+"広告"
+],
+"de": [
+"obstacle",
+"observatory",
+"ordinary"
+]
+},
+{
+"word": "oblivious",
+"pos": "形",
+"meaning": "気づいていない、無頓着な",
+"ipa": "/əˈblɪviəs/",
+"example": "He was oblivious to the danger and walked right into the storm.",
+"form": "oblivious",
+"example_ja": "彼は危険に気づかず、嵐の中へ歩いていった。",
+"level": 3,
+"derived": [
+"oblivion 名 忘却"
+],
+"dj": [
+"敏感な",
+"恐れている",
+"用心深い"
+],
+"de": [
+"obvious",
+"obnoxious",
+"oblique"
+]
+},
+{
+"word": "obnoxious",
+"pos": "形",
+"meaning": "非常に不愉快な、嫌な",
+"ipa": "/əbˈnɑːkʃəs/",
+"example": "His obnoxious behavior at the party annoyed everyone.",
+"form": "obnoxious",
+"example_ja": "パーティーでの彼の不愉快な振る舞いにみんなが腹を立てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"魅力的な",
+"控えめな",
+"陽気な"
+],
+"de": [
+"noxious",
+"oblivious",
+"obvious"
+]
+},
+{
+"word": "outdo",
+"pos": "動",
+"meaning": "〜に勝る、〜を上回る",
+"ipa": "/ˌaʊtˈduː/",
+"example": "The two brothers always try to outdo each other in sports.",
+"form": "outdo",
+"example_ja": "その兄弟二人は、スポーツでいつもお互いに勝とうとする。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に従う",
+"〜に協力する",
+"〜を真似する"
+],
+"de": [
+"outwit",
+"overdo",
+"undo"
+]
+},
+{
+"word": "outgrow",
+"pos": "動",
+"meaning": "〜より大きくなる、成長して〜をやめる",
+"ipa": "/ˌaʊtˈɡroʊ/",
+"example": "Children quickly outgrow their shoes and clothes as they get taller.",
+"form": "outgrow",
+"example_ja": "子どもは背が伸びるとすぐに靴や服が小さくなる。",
+"level": 3,
+"derived": [
+"outgrowth 名 副産物"
+],
+"dj": [
+"〜を育てる",
+"〜を植える",
+"〜を縮める"
+],
+"de": [
+"outgo",
+"overgrow",
+"outlive"
+]
+},
+{
+"word": "outlive",
+"pos": "動",
+"meaning": "〜より長生きする、〜より長持ちする",
+"ipa": "/ˌaʊtˈlɪv/",
+"example": "Women in many countries tend to outlive men.",
+"form": "outlive",
+"example_ja": "多くの国で、女性は男性より長生きする傾向がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜より早く死ぬ",
+"〜と共に暮らす",
+"〜を養う"
+],
+"de": [
+"outgrow",
+"outlaw",
+"survive"
+]
+},
+{
+"word": "overdo",
+"pos": "動",
+"meaning": "〜をやりすぎる、誇張する",
+"ipa": "/ˌoʊvərˈduː/",
+"example": "Exercise is good for you, but don't overdo it.",
+"form": "overdo",
+"example_ja": "運動は体によいが、やりすぎてはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をやり直す",
+"〜をやり遂げる",
+"〜を怠る"
+],
+"de": [
+"outdo",
+"overdue",
+"undo"
+]
+},
+{
+"word": "overhead",
+"pos": "副",
+"meaning": "頭上に、頭上で",
+"ipa": "/ˌoʊvərˈhed/",
+"example": "A flock of birds flew overhead as we walked along the beach.",
+"form": "overhead",
+"example_ja": "浜辺を歩いていると、鳥の群れが頭上を飛んでいった。",
+"level": 3,
+"derived": [],
+"dj": [
+"足元に",
+"遠くに",
+"背後に"
+],
+"de": [
+"overheat",
+"overhear",
+"overseas"
+]
+},
+{
+"word": "outlaw",
+"pos": "動",
+"meaning": "〜を違法とする、禁止する",
+"ipa": "/ˈaʊtlɔː/",
+"example": "Many countries have outlawed smoking in public places.",
+"form": "outlawed",
+"example_ja": "多くの国が公共の場での喫煙を禁止している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を許可する",
+"〜を推奨する",
+"〜を課税する"
+],
+"de": [
+"outlay",
+"outlast",
+"outline"
+]
+}
+]

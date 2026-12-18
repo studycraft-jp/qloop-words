@@ -1,0 +1,2455 @@
+[
+{
+"word": "kinship",
+"pos": "名",
+"meaning": "親族関係、血縁、親近感",
+"ipa": "/ˈkɪnʃɪp/",
+"example": "In many societies, kinship determines who you can marry and whom you must support.",
+"form": "kinship",
+"example_ja": "多くの社会では、親族関係が誰と結婚できるか、誰を支えるべきかを決める。",
+"level": 3,
+"derived": [
+"kin 名 親族"
+],
+"dj": [
+"友情、親交",
+"隣人関係",
+"師弟関係"
+],
+"de": [
+"kingship",
+"hardship",
+"relationship"
+]
+},
+{
+"word": "clan",
+"pos": "名",
+"meaning": "氏族、一族、派閥",
+"ipa": "/klæn/",
+"example": "Each clan in the village traces its origin to a single ancestor.",
+"form": "clan",
+"example_ja": "その村の各氏族は、一人の祖先にその起源をたどる。",
+"level": 3,
+"derived": [
+"clannish 形 排他的な"
+],
+"dj": [
+"集会、会合",
+"小さな村",
+"労働組合"
+],
+"de": [
+"clam",
+"plan",
+"class"
+]
+},
+{
+"word": "nomad",
+"pos": "名",
+"meaning": "遊牧民、放浪者",
+"ipa": "/ˈnoʊmæd/",
+"example": "The nomads moved their sheep across the plains in search of fresh grass.",
+"form": "nomads",
+"example_ja": "遊牧民たちは新しい牧草を求めて平原を越えて羊を移動させた。",
+"level": 3,
+"derived": [
+"nomadic 形 遊牧の"
+],
+"dj": [
+"開拓者、入植者",
+"農民、小作人",
+"旅行者、観光客"
+],
+"de": [
+"nomen",
+"monad",
+"nomenclature"
+]
+},
+{
+"word": "taboo",
+"pos": "名",
+"meaning": "タブー、禁忌",
+"ipa": "/tæˈbuː/",
+"example": "In some cultures, talking about death at the dinner table is a taboo.",
+"form": "taboo",
+"example_ja": "文化によっては、食卓で死について話すことはタブーである。",
+"level": 3,
+"derived": [],
+"dj": [
+"礼儀作法",
+"古い習慣、伝統",
+"迷信、言い伝え"
+],
+"de": [
+"tattoo",
+"tycoon",
+"tabloid"
+]
+},
+{
+"word": "myth",
+"pos": "名",
+"meaning": "神話、根拠のない通説",
+"ipa": "/mɪθ/",
+"example": "Many ancient myths explain why the sun rises and the seasons change.",
+"form": "myths",
+"example_ja": "多くの古代神話は、なぜ太陽が昇り季節が変わるのかを説明している。",
+"level": 2,
+"derived": [
+"mythical 形 神話の",
+"mythology 名 神話学"
+],
+"dj": [
+"歴史的事実",
+"伝記、伝記物語",
+"科学的証拠"
+],
+"de": [
+"math",
+"moth",
+"mist"
+]
+},
+{
+"word": "folklore",
+"pos": "名",
+"meaning": "民間伝承、民俗学",
+"ipa": "/ˈfoʊklɔːr/",
+"example": "Japanese folklore is full of stories about foxes and mountain spirits.",
+"form": "folklore",
+"example_ja": "日本の民間伝承には、キツネや山の精霊の話がたくさんある。",
+"level": 3,
+"derived": [
+"folk 名 人々"
+],
+"dj": [
+"現代小説",
+"歴史教科書",
+"宗教の教義"
+],
+"de": [
+"folio",
+"forelock",
+"folktale"
+]
+},
+{
+"word": "elder",
+"pos": "名",
+"meaning": "年長者、長老",
+"ipa": "/ˈeldər/",
+"example": "The village elders gathered to decide how to share the water.",
+"form": "elders",
+"example_ja": "村の長老たちは水の分け方を決めるために集まった。",
+"level": 2,
+"derived": [
+"elderly 形 年配の"
+],
+"dj": [
+"後継者",
+"指導者、将軍",
+"子孫"
+],
+"de": [
+"alder",
+"older",
+"eldest"
+]
+},
+{
+"word": "metropolis",
+"pos": "名",
+"meaning": "大都市、主要都市",
+"ipa": "/məˈtrɑːpəlɪs/",
+"example": "Tokyo is a huge metropolis where millions of people commute every day.",
+"form": "metropolis",
+"example_ja": "東京は毎日何百万人もが通勤する巨大な大都市である。",
+"level": 3,
+"derived": [
+"metropolitan 形 大都市の"
+],
+"dj": [
+"小さな町",
+"首都圏の郊外",
+"農村地帯"
+],
+"de": [
+"necropolis",
+"metaphor",
+"monopoly"
+]
+},
+{
+"word": "slum",
+"pos": "名",
+"meaning": "スラム、貧民街",
+"ipa": "/slʌm/",
+"example": "Millions of people in the city live in a crowded slum without clean water.",
+"form": "slum",
+"example_ja": "その都市の何百万もの人々が、きれいな水のない過密なスラムで暮らしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"高級住宅街",
+"工業地帯",
+"繁華街"
+],
+"de": [
+"slump",
+"slim",
+"sum"
+]
+},
+{
+"word": "ghetto",
+"pos": "名",
+"meaning": "少数民族居住区、貧困地区",
+"ipa": "/ˈɡetoʊ/",
+"example": "Many immigrants once lived in a ghetto because they were not allowed elsewhere.",
+"form": "ghetto",
+"example_ja": "他の場所に住むことを許されなかったため、多くの移民がかつてゲットーに住んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"観光名所",
+"新興住宅地",
+"商店街"
+],
+"de": [
+"gadget",
+"getaway",
+"ghost"
+]
+},
+{
+"word": "neighborhood",
+"pos": "名",
+"meaning": "近所、地域、近隣住民",
+"ipa": "/ˈneɪbərhʊd/",
+"example": "She grew up in a quiet neighborhood where everyone knew each other.",
+"form": "neighborhood",
+"example_ja": "彼女は皆が顔見知りの静かな地域で育った。",
+"level": 2,
+"derived": [
+"neighbor 名 隣人"
+],
+"dj": [
+"首都、中心街",
+"国境地帯",
+"大通り"
+],
+"de": [
+"brotherhood",
+"childhood",
+"neighboring"
+]
+},
+{
+"word": "commuter",
+"pos": "名",
+"meaning": "通勤者、通学者",
+"ipa": "/kəˈmjuːtər/",
+"example": "Thousands of commuters crowd the station every morning during rush hour.",
+"form": "commuters",
+"example_ja": "毎朝のラッシュ時には何千人もの通勤者が駅にあふれる。",
+"level": 2,
+"derived": [
+"commute 動 通勤する"
+],
+"dj": [
+"旅行者",
+"配達員",
+"運転手"
+],
+"de": [
+"computer",
+"community",
+"commuting"
+]
+},
+{
+"word": "skyscraper",
+"pos": "名",
+"meaning": "超高層ビル",
+"ipa": "/ˈskaɪskreɪpər/",
+"example": "A new skyscraper was built in the center of the city last year.",
+"form": "skyscraper",
+"example_ja": "昨年、市の中心部に新しい超高層ビルが建てられた。",
+"level": 2,
+"derived": [],
+"dj": [
+"大きな橋",
+"地下鉄の駅",
+"高速道路"
+],
+"de": [
+"scraper",
+"skylight",
+"scaffold"
+]
+},
+{
+"word": "congestion",
+"pos": "名",
+"meaning": "混雑、渋滞、充血",
+"ipa": "/kənˈdʒestʃən/",
+"example": "The city introduced a fee to reduce traffic congestion downtown.",
+"form": "congestion",
+"example_ja": "市は中心街の交通渋滞を減らすために料金制度を導入した。",
+"level": 3,
+"derived": [
+"congested 形 混雑した"
+],
+"dj": [
+"事故",
+"建設",
+"汚染"
+],
+"de": [
+"suggestion",
+"digestion",
+"conclusion"
+]
+},
+{
+"word": "sprawl",
+"pos": "名",
+"meaning": "（都市の）無秩序な拡大",
+"ipa": "/sprɔːl/",
+"example": "Urban sprawl has eaten up farmland around many large cities.",
+"form": "sprawl",
+"example_ja": "都市の無秩序な拡大が、多くの大都市周辺の農地を食いつぶしてきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"再開発",
+"人口減少",
+"都市計画"
+],
+"de": [
+"scrawl",
+"spawn",
+"crawl"
+]
+},
+{
+"word": "resident",
+"pos": "名",
+"meaning": "居住者、住民",
+"ipa": "/ˈrezɪdənt/",
+"example": "Local residents complained about the noise from the new factory.",
+"form": "residents",
+"example_ja": "地元住民は新しい工場の騒音について苦情を言った。",
+"level": 2,
+"derived": [
+"reside 動 居住する",
+"residence 名 住居"
+],
+"dj": [
+"訪問者",
+"従業員",
+"所有者"
+],
+"de": [
+"president",
+"resistant",
+"incident"
+]
+},
+{
+"word": "dweller",
+"pos": "名",
+"meaning": "居住者、住人",
+"ipa": "/ˈdwelər/",
+"example": "City dwellers often miss the quiet of the countryside.",
+"form": "dwellers",
+"example_ja": "都会の住人はしばしば田舎の静けさを恋しく思う。",
+"level": 3,
+"derived": [
+"dwell 動 住む"
+],
+"dj": [
+"旅行者",
+"建築家",
+"不動産業者"
+],
+"de": [
+"dwarf",
+"seller",
+"dwelling"
+]
+},
+{
+"word": "homeless",
+"pos": "形",
+"meaning": "家のない、ホームレスの",
+"ipa": "/ˈhoʊmləs/",
+"example": "The charity provides meals for homeless people in the winter.",
+"form": "homeless",
+"example_ja": "その慈善団体は冬の間、家のない人々に食事を提供している。",
+"level": 2,
+"derived": [
+"homelessness 名 ホームレス状態"
+],
+"dj": [
+"無職の",
+"病気の",
+"孤独な"
+],
+"de": [
+"hopeless",
+"homesick",
+"harmless"
+]
+},
+{
+"word": "landlord",
+"pos": "名",
+"meaning": "家主、大家",
+"ipa": "/ˈlændlɔːrd/",
+"example": "Our landlord raised the rent for the third year in a row.",
+"form": "landlord",
+"example_ja": "家主は3年連続で家賃を上げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"借家人",
+"不動産の仲介人",
+"建設業者"
+],
+"de": [
+"landmark",
+"warlord",
+"landlady"
+]
+},
+{
+"word": "tenant",
+"pos": "名",
+"meaning": "借家人、賃借人",
+"ipa": "/ˈtenənt/",
+"example": "The tenant must pay the rent by the end of each month.",
+"form": "tenant",
+"example_ja": "借家人は毎月末までに家賃を払わなければならない。",
+"level": 3,
+"derived": [
+"tenancy 名 賃借"
+],
+"dj": [
+"所有者",
+"管理人",
+"建築業者"
+],
+"de": [
+"tennis",
+"tenor",
+"tenure"
+]
+},
+{
+"word": "mortgage",
+"pos": "名",
+"meaning": "住宅ローン、抵当",
+"ipa": "/ˈmɔːrɡɪdʒ/",
+"example": "They took out a mortgage to buy their first house.",
+"form": "mortgage",
+"example_ja": "彼らは初めての家を買うために住宅ローンを組んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"家賃",
+"保険料",
+"相続税"
+],
+"de": [
+"message",
+"mortality",
+"marriage"
+]
+},
+{
+"word": "pedestrian",
+"pos": "名",
+"meaning": "歩行者",
+"ipa": "/pəˈdestriən/",
+"example": "The new law gives pedestrians priority at crossings in the city center.",
+"form": "pedestrians",
+"example_ja": "新しい法律は、市の中心部の横断歩道で歩行者を優先させる。",
+"level": 3,
+"derived": [],
+"dj": [
+"自転車の運転者",
+"通勤電車の乗客",
+"道路工事の作業員"
+],
+"de": [
+"equestrian",
+"pediatrician",
+"pedestal"
+]
+},
+{
+"word": "sidewalk",
+"pos": "名",
+"meaning": "歩道",
+"ipa": "/ˈsaɪdwɔːk/",
+"example": "Please do not park your bicycle on the sidewalk.",
+"form": "sidewalk",
+"example_ja": "歩道に自転車を止めないでください。",
+"level": 2,
+"derived": [],
+"dj": [
+"車道",
+"横断歩道",
+"路地"
+],
+"de": [
+"sideline",
+"crosswalk",
+"sidestep"
+]
+},
+{
+"word": "plaza",
+"pos": "名",
+"meaning": "広場、市場広場",
+"ipa": "/ˈplɑːzə/",
+"example": "People gather in the central plaza every weekend to enjoy music and food.",
+"form": "plaza",
+"example_ja": "人々は毎週末、音楽と食事を楽しむために中央広場に集まる。",
+"level": 3,
+"derived": [],
+"dj": [
+"地下道",
+"展望台",
+"駐車場"
+],
+"de": [
+"plague",
+"plateau",
+"plaque"
+]
+},
+{
+"word": "monument",
+"pos": "名",
+"meaning": "記念碑、遺跡",
+"ipa": "/ˈmɑːnjumənt/",
+"example": "A monument was built to honor the soldiers who died in the war.",
+"form": "monument",
+"example_ja": "戦争で亡くなった兵士たちをたたえるために記念碑が建てられた。",
+"level": 2,
+"derived": [
+"monumental 形 記念碑的な"
+],
+"dj": [
+"博物館",
+"墓地",
+"公園"
+],
+"de": [
+"movement",
+"moment",
+"document"
+]
+},
+{
+"word": "landmark",
+"pos": "名",
+"meaning": "目印、名所、画期的出来事",
+"ipa": "/ˈlændmɑːrk/",
+"example": "The old clock tower is a famous landmark of the town.",
+"form": "landmark",
+"example_ja": "古い時計塔は町の有名な名所である。",
+"level": 3,
+"derived": [],
+"dj": [
+"境界線",
+"地図",
+"私有地"
+],
+"de": [
+"landlord",
+"bookmark",
+"trademark"
+]
+},
+{
+"word": "metropolitan",
+"pos": "形",
+"meaning": "大都市の、首都圏の",
+"ipa": "/ˌmetrəˈpɑːlɪtən/",
+"example": "Over a third of the population lives in the metropolitan area.",
+"form": "metropolitan",
+"example_ja": "人口の3分の1以上が首都圏に住んでいる。",
+"level": 3,
+"derived": [
+"metropolis 名 大都市"
+],
+"dj": [
+"田舎の",
+"国際的な",
+"歴史的な"
+],
+"de": [
+"cosmopolitan",
+"municipal",
+"mechanical"
+]
+},
+{
+"word": "cosmopolitan",
+"pos": "形",
+"meaning": "国際色豊かな、世界的な",
+"ipa": "/ˌkɑːzməˈpɑːlɪtən/",
+"example": "London is a cosmopolitan city where people from all over the world live.",
+"form": "cosmopolitan",
+"example_ja": "ロンドンは世界中の人々が暮らす国際色豊かな都市である。",
+"level": 3,
+"derived": [],
+"dj": [
+"閉鎖的な",
+"地方独特の",
+"保守的な"
+],
+"de": [
+"metropolitan",
+"comprehensive",
+"contemporary"
+]
+},
+{
+"word": "multicultural",
+"pos": "形",
+"meaning": "多文化の、多民族の",
+"ipa": "/ˌmʌltiˈkʌltʃərəl/",
+"example": "Canada is proud of being a multicultural society.",
+"form": "multicultural",
+"example_ja": "カナダは多文化社会であることを誇りにしている。",
+"level": 3,
+"derived": [
+"multiculturalism 名 多文化主義"
+],
+"dj": [
+"単一民族の",
+"多言語の",
+"多国籍企業の"
+],
+"de": [
+"multilateral",
+"agricultural",
+"intellectual"
+]
+},
+{
+"word": "indigenous",
+"pos": "形",
+"meaning": "先住の、固有の",
+"ipa": "/ɪnˈdɪdʒənəs/",
+"example": "The indigenous people of the island have lived there for thousands of years.",
+"form": "indigenous",
+"example_ja": "その島の先住民は何千年もそこで暮らしてきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"移住してきた",
+"外来の",
+"国際的な"
+],
+"de": [
+"ingenious",
+"ambiguous",
+"indignant"
+]
+},
+{
+"word": "nomadic",
+"pos": "形",
+"meaning": "遊牧の、放浪の",
+"ipa": "/noʊˈmædɪk/",
+"example": "The nomadic tribes follow their herds from season to season.",
+"form": "nomadic",
+"example_ja": "遊牧の部族は季節ごとに家畜の群れを追って移動する。",
+"level": 3,
+"derived": [
+"nomad 名 遊牧民"
+],
+"dj": [
+"定住の",
+"農耕の",
+"狩猟の"
+],
+"de": [
+"nomination",
+"dramatic",
+"monastic"
+]
+},
+{
+"word": "tribal",
+"pos": "形",
+"meaning": "部族の",
+"ipa": "/ˈtraɪbəl/",
+"example": "Tribal leaders met to settle the dispute over land.",
+"form": "Tribal",
+"example_ja": "部族の指導者たちは土地をめぐる争いを解決するために集まった。",
+"level": 3,
+"derived": [
+"tribe 名 部族"
+],
+"dj": [
+"王室の",
+"国家の",
+"宗教の"
+],
+"de": [
+"trivial",
+"tribute",
+"trial"
+]
+},
+{
+"word": "ancestral",
+"pos": "形",
+"meaning": "祖先の、先祖伝来の",
+"ipa": "/ænˈsestrəl/",
+"example": "They returned to their ancestral home after the war ended.",
+"form": "ancestral",
+"example_ja": "戦争が終わると、彼らは先祖伝来の家に戻った。",
+"level": 3,
+"derived": [
+"ancestor 名 祖先"
+],
+"dj": [
+"子孫の",
+"相続税の",
+"近隣の"
+],
+"de": [
+"ancestor",
+"ancient",
+"ancestry"
+]
+},
+{
+"word": "communal",
+"pos": "形",
+"meaning": "共同体の、共同の",
+"ipa": "/kəˈmjuːnl/",
+"example": "The villagers share a communal well and a small garden.",
+"form": "communal",
+"example_ja": "村人たちは共同の井戸と小さな庭を共有している。",
+"level": 3,
+"derived": [
+"commune 名 共同体"
+],
+"dj": [
+"私的な",
+"商業的な",
+"政治的な"
+],
+"de": [
+"commercial",
+"communist",
+"commonplace"
+]
+},
+{
+"word": "patriarchal",
+"pos": "形",
+"meaning": "家父長制の、男性中心の",
+"ipa": "/ˌpeɪtriˈɑːrkl/",
+"example": "In a patriarchal society, men hold most of the power and property.",
+"form": "patriarchal",
+"example_ja": "家父長制社会では、男性が権力と財産の大半を握っている。",
+"level": 3,
+"derived": [
+"patriarchy 名 家父長制"
+],
+"dj": [
+"母系の",
+"民主的な",
+"君主制の"
+],
+"de": [
+"patriotic",
+"parental",
+"paternal"
+]
+},
+{
+"word": "lineage",
+"pos": "名",
+"meaning": "血統、家系",
+"ipa": "/ˈlɪniɪdʒ/",
+"example": "He is proud of his family's noble lineage.",
+"form": "lineage",
+"example_ja": "彼は自分の家の高貴な血統を誇りにしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"遺産",
+"職業",
+"財産"
+],
+"de": [
+"language",
+"linkage",
+"mileage"
+]
+},
+{
+"word": "descendant",
+"pos": "名",
+"meaning": "子孫",
+"ipa": "/dɪˈsendənt/",
+"example": "She is a descendant of one of the first families to settle here.",
+"form": "descendant",
+"example_ja": "彼女はここに最初に定住した家族の一つの子孫である。",
+"level": 3,
+"derived": [
+"descend 動 下る"
+],
+"dj": [
+"祖先",
+"親戚",
+"後見人"
+],
+"de": [
+"dependent",
+"ascendant",
+"defendant"
+]
+},
+{
+"word": "offspring",
+"pos": "名",
+"meaning": "子、子孫、成果",
+"ipa": "/ˈɔːfsprɪŋ/",
+"example": "Many animals protect their offspring from danger until they grow up.",
+"form": "offspring",
+"example_ja": "多くの動物は子が成長するまで危険から守る。",
+"level": 3,
+"derived": [],
+"dj": [
+"両親",
+"群れ",
+"縄張り"
+],
+"de": [
+"upbringing",
+"outcome",
+"spring"
+]
+},
+{
+"word": "household",
+"pos": "名",
+"meaning": "世帯、家庭",
+"ipa": "/ˈhaʊshoʊld/",
+"example": "The average household spends more on food than it did ten years ago.",
+"form": "household",
+"example_ja": "平均的な世帯は10年前より食費に多くを使っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"家具",
+"住宅",
+"町内会"
+],
+"de": [
+"housewife",
+"threshold",
+"housework"
+]
+},
+{
+"word": "spouse",
+"pos": "名",
+"meaning": "配偶者",
+"ipa": "/spaʊs/",
+"example": "You may bring your spouse to the company party.",
+"form": "spouse",
+"example_ja": "会社のパーティーには配偶者を連れてきてもよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"婚約者",
+"同僚",
+"保護者"
+],
+"de": [
+"sponsor",
+"spice",
+"souse"
+]
+},
+{
+"word": "wedding",
+"pos": "名",
+"meaning": "結婚式",
+"ipa": "/ˈwedɪŋ/",
+"example": "Traditional weddings in the region last for three days.",
+"form": "weddings",
+"example_ja": "その地域の伝統的な結婚式は3日間続く。",
+"level": 1,
+"derived": [],
+"dj": [
+"葬式",
+"誕生日",
+"卒業式"
+],
+"de": [
+"wedge",
+"weeding",
+"wending"
+]
+},
+{
+"word": "funeral",
+"pos": "名",
+"meaning": "葬式",
+"ipa": "/ˈfjuːnərəl/",
+"example": "Hundreds of people attended the funeral of the beloved teacher.",
+"form": "funeral",
+"example_ja": "何百人もの人々が愛された教師の葬式に参列した。",
+"level": 2,
+"derived": [],
+"dj": [
+"結婚式",
+"祝賀会",
+"記念式典"
+],
+"de": [
+"fundamental",
+"funnel",
+"general"
+]
+},
+{
+"word": "pilgrim",
+"pos": "名",
+"meaning": "巡礼者",
+"ipa": "/ˈpɪlɡrɪm/",
+"example": "Pilgrims from many countries visit the holy site each year.",
+"form": "Pilgrims",
+"example_ja": "毎年多くの国からの巡礼者がその聖地を訪れる。",
+"level": 3,
+"derived": [
+"pilgrimage 名 巡礼"
+],
+"dj": [
+"探検家",
+"宣教師",
+"移民"
+],
+"de": [
+"program",
+"grim",
+"primrose"
+]
+},
+{
+"word": "pilgrimage",
+"pos": "名",
+"meaning": "巡礼、聖地訪問",
+"ipa": "/ˈpɪlɡrɪmɪdʒ/",
+"example": "Every year, thousands make a pilgrimage to the mountain temple.",
+"form": "pilgrimage",
+"example_ja": "毎年、何千人もがその山の寺へ巡礼に訪れる。",
+"level": 3,
+"derived": [
+"pilgrim 名 巡礼者"
+],
+"dj": [
+"遠足",
+"探検",
+"留学"
+],
+"de": [
+"percentage",
+"pioneer",
+"passage"
+]
+},
+{
+"word": "sacred",
+"pos": "形",
+"meaning": "神聖な、宗教的な",
+"ipa": "/ˈseɪkrɪd/",
+"example": "The river is sacred to millions of people in India.",
+"form": "sacred",
+"example_ja": "その川はインドの何百万もの人々にとって神聖である。",
+"level": 2,
+"derived": [],
+"dj": [
+"危険な",
+"有名な",
+"古い"
+],
+"de": [
+"scared",
+"secret",
+"scarce"
+]
+},
+{
+"word": "superstition",
+"pos": "名",
+"meaning": "迷信",
+"ipa": "/ˌsuːpərˈstɪʃn/",
+"example": "There is a superstition that breaking a mirror brings bad luck.",
+"form": "superstition",
+"example_ja": "鏡を割ると不運が訪れるという迷信がある。",
+"level": 3,
+"derived": [
+"superstitious 形 迷信深い"
+],
+"dj": [
+"科学的事実",
+"宗教儀式",
+"集団心理"
+],
+"de": [
+"suspicion",
+"superstructure",
+"supervision"
+]
+},
+{
+"word": "folk",
+"pos": "名",
+"meaning": "人々、庶民、民間の",
+"ipa": "/foʊk/",
+"example": "Folk songs are passed down from parents to children.",
+"form": "Folk",
+"example_ja": "民謡は親から子へと受け継がれる。",
+"level": 2,
+"derived": [
+"folklore 名 民間伝承"
+],
+"dj": [
+"貴族",
+"外国人",
+"専門家"
+],
+"de": [
+"fork",
+"fold",
+"folio"
+]
+},
+{
+"word": "initiation",
+"pos": "名",
+"meaning": "入会の儀式、開始",
+"ipa": "/ɪˌnɪʃiˈeɪʃn/",
+"example": "In some tribes, an initiation marks the passage from childhood to adulthood.",
+"form": "initiation",
+"example_ja": "一部の部族では、通過儀礼が子どもから大人への移行を示す。",
+"level": 3,
+"derived": [
+"initiate 動 始める"
+],
+"dj": [
+"卒業",
+"引退",
+"結婚"
+],
+"de": [
+"imitation",
+"invitation",
+"inhibition"
+]
+},
+{
+"word": "rite",
+"pos": "名",
+"meaning": "儀式、儀礼",
+"ipa": "/raɪt/",
+"example": "The coming-of-age rite is held once a year in the village.",
+"form": "rite",
+"example_ja": "成人の儀式は村で年に一度行われる。",
+"level": 3,
+"derived": [
+"ritual 名 儀式"
+],
+"dj": [
+"権利",
+"規則",
+"祝日"
+],
+"de": [
+"rift",
+"ride",
+"write"
+]
+},
+{
+"word": "customary",
+"pos": "形",
+"meaning": "慣習的な、いつもの",
+"ipa": "/ˈkʌstəmeri/",
+"example": "It is customary to remove your shoes before entering a Japanese home.",
+"form": "customary",
+"example_ja": "日本の家に入る前に靴を脱ぐのが習慣である。",
+"level": 3,
+"derived": [
+"custom 名 習慣"
+],
+"dj": [
+"義務的な",
+"例外的な",
+"禁止された"
+],
+"de": [
+"customer",
+"necessary",
+"monetary"
+]
+},
+{
+"word": "etiquette",
+"pos": "名",
+"meaning": "エチケット、礼儀作法",
+"ipa": "/ˈetɪket/",
+"example": "Good etiquette requires you to greet your host politely.",
+"form": "etiquette",
+"example_ja": "良い礼儀作法では、主催者に丁寧にあいさつすることが求められる。",
+"level": 3,
+"derived": [],
+"dj": [
+"法律",
+"習慣的な食事",
+"宗教の戒律"
+],
+"de": [
+"ethic",
+"exquisite",
+"equity"
+]
+},
+{
+"word": "hospitality",
+"pos": "名",
+"meaning": "もてなし、歓待",
+"ipa": "/ˌhɑːspɪˈtæləti/",
+"example": "We were touched by the warm hospitality of our host family.",
+"form": "hospitality",
+"example_ja": "私たちはホームステイ先の温かいもてなしに心を打たれた。",
+"level": 3,
+"derived": [
+"hospitable 形 もてなしのよい"
+],
+"dj": [
+"入院",
+"敵意",
+"贈り物"
+],
+"de": [
+"hospital",
+"hostility",
+"humanity"
+]
+},
+{
+"word": "courtesy",
+"pos": "名",
+"meaning": "礼儀正しさ、好意",
+"ipa": "/ˈkɜːrtəsi/",
+"example": "He showed courtesy to every guest at the party.",
+"form": "courtesy",
+"example_ja": "彼はパーティーのどの客にも礼儀正しく接した。",
+"level": 2,
+"derived": [
+"courteous 形 礼儀正しい"
+],
+"dj": [
+"傲慢",
+"冷淡",
+"寛容"
+],
+"de": [
+"curiosity",
+"courage",
+"currency"
+]
+},
+{
+"word": "conformity",
+"pos": "名",
+"meaning": "順応、一致、従うこと",
+"ipa": "/kənˈfɔːrməti/",
+"example": "Strong pressure for conformity can discourage people from sharing new ideas.",
+"form": "conformity",
+"example_ja": "順応への強い圧力は、人々が新しい考えを共有する意欲を削ぐことがある。",
+"level": 3,
+"derived": [
+"conform 動 従う"
+],
+"dj": [
+"反抗",
+"多様性",
+"自由"
+],
+"de": [
+"conference",
+"uniformity",
+"confirmation"
+]
+},
+{
+"word": "deviance",
+"pos": "名",
+"meaning": "逸脱、社会規範からの逸脱",
+"ipa": "/ˈdiːviəns/",
+"example": "Sociologists study how society defines deviance and punishes it.",
+"form": "deviance",
+"example_ja": "社会学者は、社会が逸脱をどう定義し罰するかを研究する。",
+"level": 3,
+"derived": [
+"deviate 動 逸れる"
+],
+"dj": [
+"順応",
+"差別",
+"貧困"
+],
+"de": [
+"defiance",
+"deviation",
+"device"
+]
+},
+{
+"word": "delinquent",
+"pos": "形",
+"meaning": "非行の、怠慢な",
+"ipa": "/dɪˈlɪŋkwənt/",
+"example": "The program helps delinquent teenagers return to school.",
+"form": "delinquent",
+"example_ja": "そのプログラムは非行少年少女が学校に戻る手助けをしている。",
+"level": 3,
+"derived": [
+"delinquency 名 非行"
+],
+"dj": [
+"優秀な",
+"孤独な",
+"反抗的な"
+],
+"de": [
+"eloquent",
+"diligent",
+"negligent"
+]
+},
+{
+"word": "offender",
+"pos": "名",
+"meaning": "犯罪者、違反者",
+"ipa": "/əˈfendər/",
+"example": "First-time offenders are often given a chance to avoid prison.",
+"form": "offenders",
+"example_ja": "初犯者はしばしば刑務所を避ける機会を与えられる。",
+"level": 3,
+"derived": [
+"offend 動 怒らせる"
+],
+"dj": [
+"被害者",
+"目撃者",
+"弁護士"
+],
+"de": [
+"defender",
+"offering",
+"fender"
+]
+},
+{
+"word": "elite",
+"pos": "名",
+"meaning": "エリート、選ばれた人々",
+"ipa": "/eɪˈliːt/",
+"example": "Only a small elite had access to higher education in the past.",
+"form": "elite",
+"example_ja": "過去には、ごく少数のエリートだけが高等教育を受けられた。",
+"level": 3,
+"derived": [],
+"dj": [
+"庶民",
+"外国人",
+"専門職"
+],
+"de": [
+"elect",
+"elegant",
+"eligible"
+]
+},
+{
+"word": "aristocracy",
+"pos": "名",
+"meaning": "貴族階級、貴族社会",
+"ipa": "/ˌærɪˈstɑːkrəsi/",
+"example": "The aristocracy owned most of the land in the country.",
+"form": "aristocracy",
+"example_ja": "貴族階級がその国の土地の大半を所有していた。",
+"level": 3,
+"derived": [
+"aristocrat 名 貴族"
+],
+"dj": [
+"民主主義",
+"農民階級",
+"軍隊"
+],
+"de": [
+"democracy",
+"autocracy",
+"bureaucracy"
+]
+},
+{
+"word": "peasant",
+"pos": "名",
+"meaning": "小作農、農民",
+"ipa": "/ˈpeznt/",
+"example": "Most peasants in the Middle Ages worked hard and lived in poverty.",
+"form": "peasants",
+"example_ja": "中世の農民の多くは懸命に働き、貧しい暮らしをしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地主",
+"商人",
+"騎士"
+],
+"de": [
+"pleasant",
+"present",
+"pheasant"
+]
+},
+{
+"word": "caste",
+"pos": "名",
+"meaning": "カースト、世襲的階級",
+"ipa": "/kæst/",
+"example": "The caste system once decided a person's job and marriage partner in India.",
+"form": "caste",
+"example_ja": "インドではかつてカースト制度が人の職業と結婚相手を決めていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"宗派",
+"人種",
+"学歴"
+],
+"de": [
+"cast",
+"coast",
+"cashier"
+]
+},
+{
+"word": "destitute",
+"pos": "形",
+"meaning": "困窮した、極貧の",
+"ipa": "/ˈdestɪtuːt/",
+"example": "The war left thousands of families destitute and homeless.",
+"form": "destitute",
+"example_ja": "戦争は何千もの家族を困窮させ、家を失わせた。",
+"level": 3,
+"derived": [
+"destitution 名 極貧"
+],
+"dj": [
+"裕福な",
+"病弱な",
+"孤立した"
+],
+"de": [
+"constitute",
+"institute",
+"substitute"
+]
+},
+{
+"word": "unemployment",
+"pos": "名",
+"meaning": "失業、失業率",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"example": "High unemployment among young people is a serious social problem.",
+"form": "unemployment",
+"example_ja": "若者の高い失業率は深刻な社会問題である。",
+"level": 2,
+"derived": [
+"unemployed 形 失業した"
+],
+"dj": [
+"退職",
+"転職",
+"賃上げ"
+],
+"de": [
+"employment",
+"enjoyment",
+"unemployed"
+]
+},
+{
+"word": "charity",
+"pos": "名",
+"meaning": "慈善、慈善団体",
+"ipa": "/ˈtʃærəti/",
+"example": "The concert raised money for a local charity.",
+"form": "charity",
+"example_ja": "そのコンサートは地元の慈善団体のために資金を集めた。",
+"level": 2,
+"derived": [
+"charitable 形 慈悲深い"
+],
+"dj": [
+"商売",
+"投資",
+"借金"
+],
+"de": [
+"clarity",
+"chastity",
+"charm"
+]
+},
+{
+"word": "philanthropy",
+"pos": "名",
+"meaning": "慈善活動、博愛",
+"ipa": "/fɪˈlænθrəpi/",
+"example": "Her philanthropy built schools and libraries in poor regions.",
+"form": "philanthropy",
+"example_ja": "彼女の慈善活動は貧しい地域に学校や図書館を建てた。",
+"level": 3,
+"derived": [
+"philanthropist 名 慈善家"
+],
+"dj": [
+"人間嫌い",
+"貿易",
+"政治活動"
+],
+"de": [
+"philosophy",
+"anthropology",
+"photography"
+]
+},
+{
+"word": "donation",
+"pos": "名",
+"meaning": "寄付、寄贈",
+"ipa": "/doʊˈneɪʃn/",
+"example": "The school received a large donation from a former student.",
+"form": "donation",
+"example_ja": "その学校は卒業生から多額の寄付を受け取った。",
+"level": 2,
+"derived": [
+"donate 動 寄付する"
+],
+"dj": [
+"借金",
+"報酬",
+"税金"
+],
+"de": [
+"duration",
+"domination",
+"donkey"
+]
+},
+{
+"word": "civic",
+"pos": "形",
+"meaning": "市民の、都市の",
+"ipa": "/ˈsɪvɪk/",
+"example": "Voting is an important civic duty in a democracy.",
+"form": "civic",
+"example_ja": "投票は民主主義における重要な市民の義務である。",
+"level": 3,
+"derived": [],
+"dj": [
+"軍事の",
+"私的な",
+"国際的な"
+],
+"de": [
+"civil",
+"cynic",
+"critic"
+]
+},
+{
+"word": "bystander",
+"pos": "名",
+"meaning": "傍観者、通行人",
+"ipa": "/ˈbaɪstændər/",
+"example": "A bystander called the police when she saw the accident.",
+"form": "bystander",
+"example_ja": "傍観者の一人がその事故を見て警察に通報した。",
+"level": 3,
+"derived": [],
+"dj": [
+"加害者",
+"目撃証人",
+"被害者"
+],
+"de": [
+"bystreet",
+"bandwagon",
+"understander"
+]
+},
+{
+"word": "outsider",
+"pos": "名",
+"meaning": "部外者、よそ者",
+"ipa": "/ˌaʊtˈsaɪdər/",
+"example": "As an outsider, he found it hard to join the close community.",
+"form": "outsider",
+"example_ja": "よそ者として、彼は結束の固い共同体に加わるのが難しいと感じた。",
+"level": 2,
+"derived": [],
+"dj": [
+"創設者",
+"会員",
+"指導者"
+],
+"de": [
+"insider",
+"outlier",
+"outcome"
+]
+},
+{
+"word": "newcomer",
+"pos": "名",
+"meaning": "新参者、新入り",
+"ipa": "/ˈnuːkʌmər/",
+"example": "Newcomers to the town were welcomed with a small party.",
+"form": "Newcomers",
+"example_ja": "町の新参者たちは小さなパーティーで歓迎された。",
+"level": 2,
+"derived": [],
+"dj": [
+"古参",
+"訪問者",
+"観光客"
+],
+"de": [
+"newspaper",
+"comer",
+"latecomer"
+]
+},
+{
+"word": "foreigner",
+"pos": "名",
+"meaning": "外国人",
+"ipa": "/ˈfɔːrənər/",
+"example": "Many foreigners visit the temple during the cherry blossom season.",
+"form": "foreigners",
+"example_ja": "桜の季節には多くの外国人がその寺を訪れる。",
+"level": 1,
+"derived": [
+"foreign 形 外国の"
+],
+"dj": [
+"同胞",
+"地元民",
+"在外邦人"
+],
+"de": [
+"forerunner",
+"foreman",
+"former"
+]
+},
+{
+"word": "alien",
+"pos": "名",
+"meaning": "外国人、異星人",
+"ipa": "/ˈeɪliən/",
+"example": "The law requires every alien to register with the local office.",
+"form": "alien",
+"example_ja": "その法律はすべての外国人が地元の役所に登録することを求めている。",
+"level": 3,
+"derived": [
+"alienate 動 疎外する"
+],
+"dj": [
+"市民",
+"難民",
+"先住民"
+],
+"de": [
+"align",
+"alike",
+"alibi"
+]
+},
+{
+"word": "emigrate",
+"pos": "動",
+"meaning": "（他国へ）移住する",
+"ipa": "/ˈemɪɡreɪt/",
+"example": "Many Irish people emigrated to America to escape the famine.",
+"form": "emigrated",
+"example_ja": "多くのアイルランド人が飢饉から逃れるためにアメリカへ移住した。",
+"level": 3,
+"derived": [
+"emigrant 名 移民"
+],
+"dj": [
+"（他国から）入国する",
+"帰国する",
+"旅行する"
+],
+"de": [
+"immigrate",
+"migrate",
+"emerge"
+]
+},
+{
+"word": "immigration",
+"pos": "名",
+"meaning": "（他国からの）移住、入国管理",
+"ipa": "/ˌɪmɪˈɡreɪʃn/",
+"example": "Immigration has changed the culture of many European countries.",
+"form": "Immigration",
+"example_ja": "移民の流入は多くのヨーロッパ諸国の文化を変えた。",
+"level": 3,
+"derived": [
+"immigrate 動 入国する"
+],
+"dj": [
+"出国",
+"観光",
+"貿易"
+],
+"de": [
+"emigration",
+"imagination",
+"integration"
+]
+},
+{
+"word": "diaspora",
+"pos": "名",
+"meaning": "ディアスポラ、離散した民",
+"ipa": "/daɪˈæspərə/",
+"example": "The Chinese diaspora has formed communities around the world.",
+"form": "diaspora",
+"example_ja": "中国系の離散した人々は世界中に共同体を作ってきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"統一国家",
+"先住民",
+"難民キャンプ"
+],
+"de": [
+"diagram",
+"dilemma",
+"dialect"
+]
+},
+{
+"word": "exile",
+"pos": "名",
+"meaning": "亡命、追放",
+"ipa": "/ˈeksaɪl/",
+"example": "The king lived in exile for twenty years before returning home.",
+"form": "exile",
+"example_ja": "その王は20年間亡命生活を送った後、帰国した。",
+"level": 3,
+"derived": [],
+"dj": [
+"即位",
+"休暇",
+"引退"
+],
+"de": [
+"exhale",
+"expire",
+"exist"
+]
+},
+{
+"word": "segregation",
+"pos": "名",
+"meaning": "分離、人種隔離",
+"ipa": "/ˌseɡrɪˈɡeɪʃn/",
+"example": "Racial segregation in schools was ended after a long struggle.",
+"form": "segregation",
+"example_ja": "学校での人種隔離は長い闘いの末に廃止された。",
+"level": 3,
+"derived": [
+"segregate 動 分離する"
+],
+"dj": [
+"統合",
+"移民",
+"差別的な発言"
+],
+"de": [
+"integration",
+"aggregation",
+"separation"
+]
+},
+{
+"word": "xenophobia",
+"pos": "名",
+"meaning": "外国人嫌い",
+"ipa": "/ˌzenəˈfoʊbiə/",
+"example": "Economic problems sometimes increase xenophobia in a country.",
+"form": "xenophobia",
+"example_ja": "経済問題は時に国内の外国人嫌いを増大させる。",
+"level": 3,
+"derived": [],
+"dj": [
+"高所恐怖症",
+"愛国心",
+"国際親善"
+],
+"de": [
+"claustrophobia",
+"hydrophobia",
+"euphoria"
+]
+},
+{
+"word": "bigotry",
+"pos": "名",
+"meaning": "偏見、頑迷",
+"ipa": "/ˈbɪɡətri/",
+"example": "The speech was a strong attack on racial bigotry.",
+"form": "bigotry",
+"example_ja": "その演説は人種的偏見への強い批判であった。",
+"level": 3,
+"derived": [
+"bigot 名 頑迷な人"
+],
+"dj": [
+"寛容",
+"正義",
+"謙虚"
+],
+"de": [
+"bigamy",
+"bigness",
+"burglary"
+]
+},
+{
+"word": "racism",
+"pos": "名",
+"meaning": "人種差別",
+"ipa": "/ˈreɪsɪzəm/",
+"example": "Schools should teach students how to fight racism.",
+"form": "racism",
+"example_ja": "学校は生徒に人種差別とどう闘うかを教えるべきだ。",
+"level": 2,
+"derived": [
+"racist 形 人種差別の"
+],
+"dj": [
+"民族主義",
+"宗教",
+"性差別"
+],
+"de": [
+"racket",
+"realism",
+"racing"
+]
+},
+{
+"word": "sexism",
+"pos": "名",
+"meaning": "性差別",
+"ipa": "/ˈseksɪzəm/",
+"example": "Sexism in the workplace still limits women's career opportunities.",
+"form": "Sexism",
+"example_ja": "職場での性差別は今も女性のキャリアの機会を制限している。",
+"level": 3,
+"derived": [
+"sexist 形 性差別的な"
+],
+"dj": [
+"年齢差別",
+"人種差別",
+"階級制度"
+],
+"de": [
+"sexton",
+"skeptic",
+"seism"
+]
+},
+{
+"word": "feminism",
+"pos": "名",
+"meaning": "フェミニズム、男女同権主義",
+"ipa": "/ˈfemənɪzəm/",
+"example": "Feminism has changed how society views the role of women.",
+"form": "Feminism",
+"example_ja": "フェミニズムは、社会が女性の役割をどう見るかを変えてきた。",
+"level": 3,
+"derived": [
+"feminist 名 フェミニスト"
+],
+"dj": [
+"軍国主義",
+"共産主義",
+"個人主義"
+],
+"de": [
+"feminine",
+"famine",
+"fanaticism"
+]
+},
+{
+"word": "patriarchy",
+"pos": "名",
+"meaning": "家父長制、男性支配",
+"ipa": "/ˈpeɪtriɑːrki/",
+"example": "Some scholars argue that patriarchy still shapes family life today.",
+"form": "patriarchy",
+"example_ja": "一部の学者は、家父長制が今も家庭生活を形作っていると主張する。",
+"level": 3,
+"derived": [
+"patriarchal 形 家父長制の"
+],
+"dj": [
+"民主制",
+"君主制",
+"母系制"
+],
+"de": [
+"patriotism",
+"monarchy",
+"oligarchy"
+]
+},
+{
+"word": "subculture",
+"pos": "名",
+"meaning": "サブカルチャー、下位文化",
+"ipa": "/ˈsʌbkʌltʃər/",
+"example": "Skateboarding grew into a youth subculture with its own fashion and music.",
+"form": "subculture",
+"example_ja": "スケートボードは独自のファッションと音楽を持つ若者のサブカルチャーに成長した。",
+"level": 3,
+"derived": [],
+"dj": [
+"伝統文化",
+"国際文化",
+"農業"
+],
+"de": [
+"subtitle",
+"agriculture",
+"subscript"
+]
+},
+{
+"word": "mainstream",
+"pos": "名",
+"meaning": "主流、本流",
+"ipa": "/ˈmeɪnstriːm/",
+"example": "The idea was once strange but has now entered the mainstream.",
+"form": "mainstream",
+"example_ja": "その考えはかつては奇妙だったが、今では主流になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"少数派",
+"伝統",
+"周辺"
+],
+"de": [
+"maintain",
+"downstream",
+"mainland"
+]
+},
+{
+"word": "consumerism",
+"pos": "名",
+"meaning": "消費主義、消費者運動",
+"ipa": "/kənˈsuːmərɪzəm/",
+"example": "Critics say that consumerism makes people care more about things than people.",
+"form": "consumerism",
+"example_ja": "批評家は、消費主義が人々を人間より物に関心を持たせると言う。",
+"level": 3,
+"derived": [
+"consumer 名 消費者"
+],
+"dj": [
+"環境保護",
+"国際主義",
+"生産性"
+],
+"de": [
+"consumption",
+"consumer",
+"consensus"
+]
+},
+{
+"word": "materialism",
+"pos": "名",
+"meaning": "物質主義、唯物論",
+"ipa": "/məˈtɪriəlɪzəm/",
+"example": "Many young people reject materialism and prefer simple lifestyles.",
+"form": "materialism",
+"example_ja": "多くの若者は物質主義を拒み、質素な生活様式を好む。",
+"level": 3,
+"derived": [
+"material 形 物質の"
+],
+"dj": [
+"理想主義",
+"現実主義",
+"楽観主義"
+],
+"de": [
+"maternalism",
+"imperialism",
+"memorial"
+]
+},
+{
+"word": "individualism",
+"pos": "名",
+"meaning": "個人主義",
+"ipa": "/ˌɪndɪˈvɪdʒuəlɪzəm/",
+"example": "American culture is often said to value individualism highly.",
+"form": "individualism",
+"example_ja": "アメリカ文化は個人主義を高く評価するとよく言われる。",
+"level": 3,
+"derived": [
+"individual 名 個人"
+],
+"dj": [
+"集団主義",
+"国家主義",
+"共産主義"
+],
+"de": [
+"individuality",
+"industrialism",
+"idealism"
+]
+},
+{
+"word": "collective",
+"pos": "形",
+"meaning": "集団の、共同の",
+"ipa": "/kəˈlektɪv/",
+"example": "The decision was a collective effort by the whole team.",
+"form": "collective",
+"example_ja": "その決定はチーム全体による共同の努力だった。",
+"level": 3,
+"derived": [
+"collectively 副 集団で"
+],
+"dj": [
+"個人の",
+"一時的な",
+"秘密の"
+],
+"de": [
+"selective",
+"collection",
+"connective"
+]
+},
+{
+"word": "society",
+"pos": "名",
+"meaning": "社会、協会",
+"ipa": "/səˈsaɪəti/",
+"example": "A healthy society takes care of its elderly and its children.",
+"form": "society",
+"example_ja": "健全な社会は高齢者と子どもの面倒を見る。",
+"level": 1,
+"derived": [
+"social 形 社会の",
+"sociology 名 社会学"
+],
+"dj": [
+"個人",
+"政府",
+"学校"
+],
+"de": [
+"anxiety",
+"variety",
+"sobriety"
+]
+},
+{
+"word": "sociology",
+"pos": "名",
+"meaning": "社会学",
+"ipa": "/ˌsoʊsiˈɑːlədʒi/",
+"example": "She studies sociology to understand why crime rates differ by city.",
+"form": "sociology",
+"example_ja": "彼女は犯罪率が都市ごとに違う理由を理解するために社会学を学んでいる。",
+"level": 3,
+"derived": [
+"sociologist 名 社会学者"
+],
+"dj": [
+"心理学",
+"経済学",
+"人類学"
+],
+"de": [
+"psychology",
+"biology",
+"technology"
+]
+},
+{
+"word": "civilized",
+"pos": "形",
+"meaning": "文明化した、礼儀をわきまえた",
+"ipa": "/ˈsɪvəlaɪzd/",
+"example": "A civilized society settles its disagreements without violence.",
+"form": "civilized",
+"example_ja": "文明社会は暴力なしに意見の相違を解決する。",
+"level": 2,
+"derived": [
+"civilize 動 文明化する"
+],
+"dj": [
+"野蛮な",
+"古代の",
+"未発達の"
+],
+"de": [
+"civilian",
+"visualized",
+"summarized"
+]
+},
+{
+"word": "prehistoric",
+"pos": "形",
+"meaning": "有史以前の、先史時代の",
+"ipa": "/ˌpriːhɪˈstɔːrɪk/",
+"example": "Prehistoric people painted animals on the walls of caves.",
+"form": "Prehistoric",
+"example_ja": "先史時代の人々は洞窟の壁に動物を描いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"近代の",
+"歴史的な",
+"中世の"
+],
+"de": [
+"prescriptive",
+"historic",
+"prophetic"
+]
+},
+{
+"word": "excavate",
+"pos": "動",
+"meaning": "〜を発掘する、掘る",
+"ipa": "/ˈekskəveɪt/",
+"example": "Archaeologists excavated an ancient village near the river.",
+"form": "excavated",
+"example_ja": "考古学者たちは川の近くで古代の村を発掘した。",
+"level": 3,
+"derived": [
+"excavation 名 発掘"
+],
+"dj": [
+"〜を保存する",
+"〜を埋める",
+"〜を修復する"
+],
+"de": [
+"exaggerate",
+"evacuate",
+"educate"
+]
+},
+{
+"word": "relic",
+"pos": "名",
+"meaning": "遺物、名残",
+"ipa": "/ˈrelɪk/",
+"example": "The museum displays relics from the ancient civilization.",
+"form": "relics",
+"example_ja": "その博物館は古代文明の遺物を展示している。",
+"level": 3,
+"derived": [],
+"dj": [
+"複製品",
+"新製品",
+"遺言"
+],
+"de": [
+"relish",
+"relay",
+"relief"
+]
+},
+{
+"word": "tomb",
+"pos": "名",
+"meaning": "墓、墓所",
+"ipa": "/tuːm/",
+"example": "The king's tomb was discovered under the ruins of the palace.",
+"form": "tomb",
+"example_ja": "王の墓は宮殿の遺跡の下から発見された。",
+"level": 2,
+"derived": [],
+"dj": [
+"宮殿",
+"神殿",
+"城壁"
+],
+"de": [
+"comb",
+"tube",
+"bomb"
+]
+},
+{
+"word": "shrine",
+"pos": "名",
+"meaning": "神社、聖堂",
+"ipa": "/ʃraɪn/",
+"example": "Many people visit the shrine on New Year's Day to pray.",
+"form": "shrine",
+"example_ja": "元日には多くの人が祈るためにその神社を訪れる。",
+"level": 2,
+"derived": [],
+"dj": [
+"市場",
+"学校",
+"城"
+],
+"de": [
+"shrink",
+"shrimp",
+"sprain"
+]
+},
+{
+"word": "cathedral",
+"pos": "名",
+"meaning": "大聖堂",
+"ipa": "/kəˈθiːdrəl/",
+"example": "The cathedral took more than a hundred years to build.",
+"form": "cathedral",
+"example_ja": "その大聖堂は建てるのに100年以上かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"修道院",
+"図書館",
+"要塞"
+],
+"de": [
+"cafeteria",
+"catalog",
+"cabinet"
+]
+},
+{
+"word": "ruin",
+"pos": "名",
+"meaning": "遺跡、廃墟、破滅",
+"ipa": "/ˈruːɪn/",
+"example": "Tourists walked through the ruin of the old castle.",
+"form": "ruin",
+"example_ja": "観光客は古い城の廃墟を歩いて回った。",
+"level": 2,
+"derived": [],
+"dj": [
+"再建",
+"改築",
+"博物館"
+],
+"de": [
+"rain",
+"ruling",
+"routine"
+]
+},
+{
+"word": "populous",
+"pos": "形",
+"meaning": "人口の多い、人口密度の高い",
+"ipa": "/ˈpɑːpjələs/",
+"example": "China and India are the most populous countries in the world.",
+"form": "populous",
+"example_ja": "中国とインドは世界で最も人口の多い国である。",
+"level": 3,
+"derived": [
+"population 名 人口"
+],
+"dj": [
+"人気のある",
+"豊かな",
+"広大な"
+],
+"de": [
+"popular",
+"populist",
+"porous"
+]
+},
+{
+"word": "density",
+"pos": "名",
+"meaning": "密度、濃さ",
+"ipa": "/ˈdensəti/",
+"example": "The population density of Tokyo is much higher than that of rural areas.",
+"form": "density",
+"example_ja": "東京の人口密度は地方よりもはるかに高い。",
+"level": 3,
+"derived": [
+"dense 形 密集した"
+],
+"dj": [
+"割合",
+"重量",
+"面積"
+],
+"de": [
+"destiny",
+"intensity",
+"dignity"
+]
+},
+{
+"word": "crowded",
+"pos": "形",
+"meaning": "混雑した、込み合った",
+"ipa": "/ˈkraʊdɪd/",
+"example": "The train was so crowded that I could not find a seat.",
+"form": "crowded",
+"example_ja": "電車はとても混んでいて、座る席を見つけられなかった。",
+"level": 1,
+"derived": [
+"crowd 名 群衆"
+],
+"dj": [
+"空いた",
+"汚れた",
+"遅れた"
+],
+"de": [
+"crawled",
+"cloudy",
+"proud"
+]
+},
+{
+"word": "isolation",
+"pos": "名",
+"meaning": "孤立、隔離",
+"ipa": "/ˌaɪsəˈleɪʃn/",
+"example": "Many elderly people suffer from isolation after their spouses die.",
+"form": "isolation",
+"example_ja": "多くの高齢者は配偶者の死後、孤立に苦しむ。",
+"level": 3,
+"derived": [
+"isolate 動 孤立させる"
+],
+"dj": [
+"交流",
+"結婚",
+"統合"
+],
+"de": [
+"insulation",
+"violation",
+"solution"
+]
+},
+{
+"word": "loneliness",
+"pos": "名",
+"meaning": "孤独、寂しさ",
+"ipa": "/ˈloʊnlinəs/",
+"example": "Loneliness among city residents has become a growing concern.",
+"form": "Loneliness",
+"example_ja": "都市住民の孤独は高まる懸念となっている。",
+"level": 2,
+"derived": [
+"lonely 形 孤独な"
+],
+"dj": [
+"静けさ",
+"自由",
+"退屈"
+],
+"de": [
+"likeness",
+"loveliness",
+"lowliness"
+]
+},
+{
+"word": "alienation",
+"pos": "名",
+"meaning": "疎外、疎外感",
+"ipa": "/ˌeɪliəˈneɪʃn/",
+"example": "Workers may feel alienation when their jobs have no clear purpose.",
+"form": "alienation",
+"example_ja": "仕事に明確な目的がないと、労働者は疎外感を覚えることがある。",
+"level": 3,
+"derived": [
+"alienate 動 疎外する"
+],
+"dj": [
+"連帯",
+"協力",
+"興奮"
+],
+"de": [
+"alliance",
+"allegation",
+"annihilation"
+]
+},
+{
+"word": "anonymity",
+"pos": "名",
+"meaning": "匿名、匿名性",
+"ipa": "/ˌænəˈnɪməti/",
+"example": "Big cities offer a degree of anonymity that small towns do not.",
+"form": "anonymity",
+"example_ja": "大都市には、小さな町にはない程度の匿名性がある。",
+"level": 3,
+"derived": [
+"anonymous 形 匿名の"
+],
+"dj": [
+"知名度",
+"親密さ",
+"公開"
+],
+"de": [
+"unanimity",
+"animosity",
+"autonomy"
+]
+},
+{
+"word": "acquaintance",
+"pos": "名",
+"meaning": "知人、面識",
+"ipa": "/əˈkweɪntəns/",
+"example": "He is just an acquaintance, not a close friend.",
+"form": "acquaintance",
+"example_ja": "彼はただの知人で、親しい友人ではない。",
+"level": 2,
+"derived": [
+"acquainted 形 知り合いの"
+],
+"dj": [
+"親友",
+"恋人",
+"同級生"
+],
+"de": [
+"acceptance",
+"assistance",
+"appearance"
+]
+},
+{
+"word": "sibling",
+"pos": "名",
+"meaning": "きょうだい",
+"ipa": "/ˈsɪblɪŋ/",
+"example": "Having a sibling teaches children how to share and compromise.",
+"form": "sibling",
+"example_ja": "きょうだいがいると、子どもは分け合うことや妥協することを学ぶ。",
+"level": 3,
+"derived": [],
+"dj": [
+"いとこ",
+"双子",
+"孫"
+],
+"de": [
+"sibyl",
+"simply",
+"sapling"
+]
+},
+{
+"word": "adolescent",
+"pos": "名",
+"meaning": "青年、思春期の若者",
+"ipa": "/ˌædəˈlesnt/",
+"example": "Adolescents often rely on their friends more than their parents.",
+"form": "Adolescents",
+"example_ja": "思春期の若者は、親より友人を頼りにすることが多い。",
+"level": 3,
+"derived": [
+"adolescence 名 思春期"
+],
+"dj": [
+"幼児",
+"高齢者",
+"成人"
+],
+"de": [
+"adequate",
+"absorbent",
+"adjacent"
+]
+},
+{
+"word": "orphan",
+"pos": "名",
+"meaning": "孤児",
+"ipa": "/ˈɔːrfn/",
+"example": "The orphan was raised by his grandparents after the accident.",
+"form": "orphan",
+"example_ja": "その孤児は事故の後、祖父母に育てられた。",
+"level": 3,
+"derived": [
+"orphanage 名 孤児院"
+],
+"dj": [
+"未亡人",
+"難民",
+"養子の親"
+],
+"de": [
+"organ",
+"orchard",
+"urban"
+]
+}
+]

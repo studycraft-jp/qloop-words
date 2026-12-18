@@ -1,0 +1,2451 @@
+[
+{
+"word": "afford",
+"pos": "動",
+"meaning": "〜する余裕がある",
+"ipa": "/əˈfɔːrd/",
+"example": "We cannot afford a new car this year because prices are so high.",
+"form": "afford",
+"example_ja": "物価がとても高いので、今年は新しい車を買う余裕がありません。",
+"level": 2,
+"derived": [
+"affordable 形 手頃な"
+],
+"dj": [
+"〜を断る",
+"〜を借りる",
+"〜を奪う"
+],
+"de": [
+"affirm",
+"offend",
+"effort"
+]
+},
+{
+"word": "budget",
+"pos": "名",
+"meaning": "予算",
+"ipa": "/ˈbʌdʒɪt/",
+"example": "Our school club has a very small budget for equipment.",
+"form": "budget",
+"example_ja": "私たちの部活動は備品のための予算がとても少ないです。",
+"level": 2,
+"derived": [
+"budgetary 形 予算の"
+],
+"dj": [
+"予告",
+"賞品",
+"請求書"
+],
+"de": [
+"budge",
+"bucket",
+"gadget"
+]
+},
+{
+"word": "debt",
+"pos": "名",
+"meaning": "借金、負債",
+"ipa": "/det/",
+"example": "He worked two jobs to pay off his debt as soon as possible.",
+"form": "debt",
+"example_ja": "彼はできるだけ早く借金を返すために仕事を二つ掛け持ちした。",
+"level": 2,
+"derived": [
+"debtor 名 債務者"
+],
+"dj": [
+"貯金",
+"賞金",
+"収入"
+],
+"de": [
+"doubt",
+"dept",
+"deck"
+]
+},
+{
+"word": "loan",
+"pos": "名",
+"meaning": "貸付金、ローン",
+"ipa": "/loʊn/",
+"example": "She took out a bank loan to start her own bakery.",
+"form": "loan",
+"example_ja": "彼女は自分のパン屋を始めるために銀行ローンを組んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"預金",
+"税金",
+"罰金"
+],
+"de": [
+"lawn",
+"lone",
+"loon"
+]
+},
+{
+"word": "interest",
+"pos": "名",
+"meaning": "利子、利息、関心",
+"ipa": "/ˈɪntrəst/",
+"example": "The bank pays very little interest on savings accounts these days.",
+"form": "interest",
+"example_ja": "最近、銀行は普通預金にほとんど利子をつけません。",
+"level": 2,
+"derived": [
+"interesting 形 興味深い"
+],
+"dj": [
+"元金",
+"手数料",
+"配当"
+],
+"de": [
+"intrude",
+"invest",
+"insist"
+]
+},
+{
+"word": "tax",
+"pos": "名",
+"meaning": "税、税金",
+"ipa": "/tæks/",
+"example": "The government raised the tax on tobacco to reduce smoking.",
+"form": "tax",
+"example_ja": "政府は喫煙を減らすためにたばこへの税を引き上げた。",
+"level": 1,
+"derived": [
+"taxation 名 課税",
+"taxpayer 名 納税者"
+],
+"dj": [
+"切符",
+"運賃",
+"賃金"
+],
+"de": [
+"task",
+"tux",
+"fax"
+]
+},
+{
+"word": "income",
+"pos": "名",
+"meaning": "収入、所得",
+"ipa": "/ˈɪnkʌm/",
+"example": "Families with a low income often receive support from the city.",
+"form": "income",
+"example_ja": "収入の低い家庭はしばしば市から支援を受ける。",
+"level": 2,
+"derived": [],
+"dj": [
+"支出",
+"財産",
+"利益率"
+],
+"de": [
+"outcome",
+"inclined",
+"incline"
+]
+},
+{
+"word": "wage",
+"pos": "名",
+"meaning": "賃金、給料",
+"ipa": "/weɪdʒ/",
+"example": "Workers asked for a higher wage after the company made record profits.",
+"form": "wage",
+"example_ja": "会社が過去最高の利益を出した後、労働者は賃上げを求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"年金",
+"年齢",
+"税率"
+],
+"de": [
+"wade",
+"wag",
+"wave"
+]
+},
+{
+"word": "profit",
+"pos": "名",
+"meaning": "利益、もうけ",
+"ipa": "/ˈprɑːfɪt/",
+"example": "The shop made a small profit in its first year.",
+"form": "profit",
+"example_ja": "その店は最初の年に小さな利益を出した。",
+"level": 2,
+"derived": [
+"profitable 形 もうかる"
+],
+"dj": [
+"損失",
+"予言",
+"計画"
+],
+"de": [
+"prophet",
+"prefix",
+"project"
+]
+},
+{
+"word": "invest",
+"pos": "動",
+"meaning": "〜を投資する",
+"ipa": "/ɪnˈvest/",
+"example": "Many young people invest a part of their money in stocks.",
+"form": "invest",
+"example_ja": "多くの若者がお金の一部を株に投資している。",
+"level": 2,
+"derived": [
+"investment 名 投資",
+"investor 名 投資家"
+],
+"dj": [
+"〜を調査する",
+"〜を発明する",
+"〜に招待する"
+],
+"de": [
+"invent",
+"inspect",
+"interest"
+]
+},
+{
+"word": "investment",
+"pos": "名",
+"meaning": "投資、出資",
+"ipa": "/ɪnˈvestmənt/",
+"example": "Education is an investment in your future.",
+"form": "investment",
+"example_ja": "教育はあなたの未来への投資です。",
+"level": 2,
+"derived": [
+"invest 動 投資する"
+],
+"dj": [
+"調査",
+"発明",
+"投票"
+],
+"de": [
+"investigation",
+"instrument",
+"establishment"
+]
+},
+{
+"word": "investor",
+"pos": "名",
+"meaning": "投資家",
+"ipa": "/ɪnˈvestər/",
+"example": "A wise investor never puts all of the money into one company.",
+"form": "investor",
+"example_ja": "賢い投資家は全てのお金を一つの会社に投じたりしない。",
+"level": 3,
+"derived": [
+"invest 動 投資する"
+],
+"dj": [
+"発明家",
+"調査員",
+"相続人"
+],
+"de": [
+"inventor",
+"investigator",
+"inspector"
+]
+},
+{
+"word": "stock",
+"pos": "名",
+"meaning": "株、在庫",
+"ipa": "/stɑːk/",
+"example": "The price of that company's stock rose sharply this morning.",
+"form": "stock",
+"example_ja": "その会社の株価は今朝急上昇した。",
+"level": 2,
+"derived": [],
+"dj": [
+"債券",
+"通貨",
+"家畜小屋"
+],
+"de": [
+"stick",
+"stack",
+"shock"
+]
+},
+{
+"word": "bond",
+"pos": "名",
+"meaning": "債券、きずな",
+"ipa": "/bɑːnd/",
+"example": "The city sold bonds to pay for a new bridge.",
+"form": "bonds",
+"example_ja": "市は新しい橋の費用を賄うために債券を売り出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"株式",
+"保証",
+"請求"
+],
+"de": [
+"bound",
+"bone",
+"band"
+]
+},
+{
+"word": "asset",
+"pos": "名",
+"meaning": "資産、財産、強み",
+"ipa": "/ˈæset/",
+"example": "Her fluent English is a great asset in her career.",
+"form": "asset",
+"example_ja": "彼女の流暢な英語は仕事上の大きな強みだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"負債",
+"欠点",
+"課題"
+],
+"de": [
+"assert",
+"assess",
+"assist"
+]
+},
+{
+"word": "capital",
+"pos": "名",
+"meaning": "資本、首都、大文字",
+"ipa": "/ˈkæpɪtl/",
+"example": "He needed more capital to expand his small business.",
+"form": "capital",
+"example_ja": "彼は小さな事業を拡大するためにもっと資本が必要だった。",
+"level": 3,
+"derived": [
+"capitalism 名 資本主義"
+],
+"dj": [
+"利子",
+"運河",
+"文化"
+],
+"de": [
+"capacity",
+"capture",
+"capable"
+]
+},
+{
+"word": "credit",
+"pos": "名",
+"meaning": "信用貸し、功績、単位",
+"ipa": "/ˈkredɪt/",
+"example": "You can buy the sofa on credit and pay for it monthly.",
+"form": "credit",
+"example_ja": "そのソファは掛けで買って、毎月支払うことができます。",
+"level": 2,
+"derived": [
+"creditor 名 債権者"
+],
+"dj": [
+"現金",
+"割引",
+"保証金"
+],
+"de": [
+"credible",
+"creed",
+"crude"
+]
+},
+{
+"word": "deposit",
+"pos": "名",
+"meaning": "預金、手付金",
+"ipa": "/dɪˈpɑːzɪt/",
+"example": "She made a deposit of ten thousand yen at the bank.",
+"form": "deposit",
+"example_ja": "彼女は銀行に一万円を預け入れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"引き出し",
+"借入金",
+"請求額"
+],
+"de": [
+"depose",
+"dispose",
+"opposite"
+]
+},
+{
+"word": "withdraw",
+"pos": "動",
+"meaning": "〜を引き出す、撤退する",
+"ipa": "/wɪðˈdrɔː/",
+"example": "I need to withdraw some cash from the ATM before dinner.",
+"form": "withdraw",
+"example_ja": "夕食の前にATMで現金を少し引き出す必要がある。",
+"level": 2,
+"derived": [
+"withdrawal 名 引き出し、撤退"
+],
+"dj": [
+"〜を預ける",
+"〜を描く",
+"〜を保つ"
+],
+"de": [
+"withhold",
+"withstand",
+"draw"
+]
+},
+{
+"word": "mortgage",
+"pos": "名",
+"meaning": "住宅ローン、抵当",
+"ipa": "/ˈmɔːrɡɪdʒ/",
+"example": "They are still paying the mortgage on their house.",
+"form": "mortgage",
+"example_ja": "彼らはまだ家の住宅ローンを払っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"家賃",
+"保険料",
+"相続税"
+],
+"de": [
+"morale",
+"message",
+"mortality"
+]
+},
+{
+"word": "rent",
+"pos": "名",
+"meaning": "家賃、賃貸料",
+"ipa": "/rent/",
+"example": "The rent for this apartment is too high for a student.",
+"form": "rent",
+"example_ja": "このアパートの家賃は学生には高すぎる。",
+"level": 1,
+"derived": [
+"rental 名 賃貸"
+],
+"dj": [
+"電気代",
+"税金",
+"保証金"
+],
+"de": [
+"rant",
+"rental",
+"rend"
+]
+},
+{
+"word": "lease",
+"pos": "動",
+"meaning": "〜を賃貸借する",
+"ipa": "/liːs/",
+"example": "The company decided to lease the office instead of buying it.",
+"form": "lease",
+"example_ja": "会社はオフィスを買わずに賃借することに決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を解放する",
+"〜を許す",
+"〜を減らす"
+],
+"de": [
+"least",
+"lessen",
+"release"
+]
+},
+{
+"word": "fee",
+"pos": "名",
+"meaning": "料金、手数料、謝礼",
+"ipa": "/fiː/",
+"example": "There is a small fee for entering the museum.",
+"form": "fee",
+"example_ja": "その博物館に入るには少額の料金がかかる。",
+"level": 1,
+"derived": [],
+"dj": [
+"罰",
+"足",
+"感情"
+],
+"de": [
+"fare",
+"fix",
+"fur"
+]
+},
+{
+"word": "fare",
+"pos": "名",
+"meaning": "運賃、乗車料金",
+"ipa": "/fer/",
+"example": "The bus fare went up by twenty yen in April.",
+"form": "fare",
+"example_ja": "バス運賃は4月に20円値上がりした。",
+"level": 2,
+"derived": [],
+"dj": [
+"食べ物",
+"公園",
+"市場"
+],
+"de": [
+"fair",
+"fear",
+"far"
+]
+},
+{
+"word": "fund",
+"pos": "名",
+"meaning": "基金、資金",
+"ipa": "/fʌnd/",
+"example": "The students raised a fund to help the flood victims.",
+"form": "fund",
+"example_ja": "学生たちは洪水の被災者を助けるために基金を集めた。",
+"level": 2,
+"derived": [
+"fundraising 名 資金集め"
+],
+"dj": [
+"基礎",
+"楽しみ",
+"合併"
+],
+"de": [
+"fond",
+"found",
+"fun"
+]
+},
+{
+"word": "finance",
+"pos": "名",
+"meaning": "財政、金融",
+"ipa": "/ˈfaɪnæns/",
+"example": "He studied finance at university and now works at a bank.",
+"form": "finance",
+"example_ja": "彼は大学で金融を学び、今は銀行で働いている。",
+"level": 2,
+"derived": [
+"financial 形 財政の"
+],
+"dj": [
+"財産",
+"距離",
+"調査"
+],
+"de": [
+"fiance",
+"finish",
+"fine"
+]
+},
+{
+"word": "financial",
+"pos": "形",
+"meaning": "財政上の、金融の",
+"ipa": "/faɪˈnænʃl/",
+"example": "The company is facing serious financial problems this year.",
+"form": "financial",
+"example_ja": "その会社は今年、深刻な財政問題に直面している。",
+"level": 2,
+"derived": [
+"finance 名 財政"
+],
+"dj": [
+"最終的な",
+"物理的な",
+"個人的な"
+],
+"de": [
+"official",
+"fictional",
+"initial"
+]
+},
+{
+"word": "economy",
+"pos": "名",
+"meaning": "経済、節約",
+"ipa": "/ɪˈkɑːnəmi/",
+"example": "The economy of the country has grown steadily for ten years.",
+"form": "economy",
+"example_ja": "その国の経済は10年間着実に成長してきた。",
+"level": 2,
+"derived": [
+"economic 形 経済の",
+"economical 形 経済的な"
+],
+"dj": [
+"環境",
+"生態",
+"教育"
+],
+"de": [
+"autonomy",
+"astronomy",
+"ecology"
+]
+},
+{
+"word": "economic",
+"pos": "形",
+"meaning": "経済の、経済上の",
+"ipa": "/ˌiːkəˈnɑːmɪk/",
+"example": "The country is trying to solve its economic problems.",
+"form": "economic",
+"example_ja": "その国は経済問題を解決しようとしている。",
+"level": 2,
+"derived": [
+"economy 名 経済"
+],
+"dj": [
+"生態学の",
+"環境の",
+"政治の"
+],
+"de": [
+"ecological",
+"economical",
+"academic"
+]
+},
+{
+"word": "economics",
+"pos": "名",
+"meaning": "経済学",
+"ipa": "/ˌiːkəˈnɑːmɪks/",
+"example": "My sister is studying economics at a university in Tokyo.",
+"form": "economics",
+"example_ja": "姉は東京の大学で経済学を勉強している。",
+"level": 2,
+"derived": [
+"economist 名 経済学者"
+],
+"dj": [
+"生態学",
+"統計学",
+"天文学"
+],
+"de": [
+"economy",
+"ecology",
+"electronics"
+]
+},
+{
+"word": "economist",
+"pos": "名",
+"meaning": "経済学者",
+"ipa": "/ɪˈkɑːnəmɪst/",
+"example": "The economist warned that prices would keep rising next year.",
+"form": "economist",
+"example_ja": "その経済学者は来年も物価が上がり続けると警告した。",
+"level": 3,
+"derived": [
+"economics 名 経済学"
+],
+"dj": [
+"生態学者",
+"天文学者",
+"統計係"
+],
+"de": [
+"ecologist",
+"astronomer",
+"economy"
+]
+},
+{
+"word": "trade",
+"pos": "名",
+"meaning": "貿易、取引",
+"ipa": "/treɪd/",
+"example": "Trade between the two countries has increased in recent years.",
+"form": "Trade",
+"example_ja": "2国間の貿易は近年増加している。",
+"level": 2,
+"derived": [
+"trader 名 商人"
+],
+"dj": [
+"輸送",
+"旅行",
+"交通"
+],
+"de": [
+"tread",
+"trace",
+"trail"
+]
+},
+{
+"word": "export",
+"pos": "動",
+"meaning": "〜を輸出する",
+"ipa": "/ɪkˈspɔːrt/",
+"example": "Japan exports a large number of cars to Europe.",
+"form": "exports",
+"example_ja": "日本は多くの自動車をヨーロッパに輸出している。",
+"level": 2,
+"derived": [
+"exportation 名 輸出"
+],
+"dj": [
+"〜を輸入する",
+"〜を説明する",
+"〜を探検する"
+],
+"de": [
+"import",
+"expert",
+"expose"
+]
+},
+{
+"word": "import",
+"pos": "動",
+"meaning": "〜を輸入する",
+"ipa": "/ɪmˈpɔːrt/",
+"example": "Japan imports most of its oil from the Middle East.",
+"form": "imports",
+"example_ja": "日本は石油のほとんどを中東から輸入している。",
+"level": 2,
+"derived": [
+"importation 名 輸入"
+],
+"dj": [
+"〜を輸出する",
+"〜を印象づける",
+"〜を課す"
+],
+"de": [
+"export",
+"impose",
+"impart"
+]
+},
+{
+"word": "market",
+"pos": "名",
+"meaning": "市場、需要",
+"ipa": "/ˈmɑːrkɪt/",
+"example": "The new phone has quickly found a market among teenagers.",
+"form": "market",
+"example_ja": "その新しい携帯電話は10代の若者の間ですぐに市場を見つけた。",
+"level": 1,
+"derived": [
+"marketing 名 マーケティング"
+],
+"dj": [
+"記号",
+"標識",
+"地図"
+],
+"de": [
+"marker",
+"mask",
+"marvel"
+]
+},
+{
+"word": "merchant",
+"pos": "名",
+"meaning": "商人",
+"ipa": "/ˈmɜːrtʃənt/",
+"example": "The merchant sold silk and spices at the busy port.",
+"form": "merchant",
+"example_ja": "その商人はにぎやかな港で絹や香辛料を売っていた。",
+"level": 3,
+"derived": [
+"merchandise 名 商品"
+],
+"dj": [
+"旅行者",
+"船員",
+"職人"
+],
+"de": [
+"merchandise",
+"marching",
+"mechanic"
+]
+},
+{
+"word": "retail",
+"pos": "名",
+"meaning": "小売り",
+"ipa": "/ˈriːteɪl/",
+"example": "She works in retail and is on her feet all day.",
+"form": "retail",
+"example_ja": "彼女は小売業で働いており、一日中立ちっぱなしだ。",
+"level": 3,
+"derived": [
+"retailer 名 小売業者"
+],
+"dj": [
+"尾",
+"再生",
+"保持"
+],
+"de": [
+"detail",
+"retain",
+"recall"
+]
+},
+{
+"word": "wholesale",
+"pos": "名",
+"meaning": "卸売り",
+"ipa": "/ˈhoʊlseɪl/",
+"example": "The shop buys vegetables at wholesale and sells them at a profit.",
+"form": "wholesale",
+"example_ja": "その店は野菜を卸売りで買い、利益を乗せて売っている。",
+"level": 3,
+"derived": [
+"wholesaler 名 卸売業者"
+],
+"dj": [
+"小売り",
+"特売",
+"競売"
+],
+"de": [
+"wholesome",
+"retail",
+"holiday"
+]
+},
+{
+"word": "purchase",
+"pos": "動",
+"meaning": "〜を購入する",
+"ipa": "/ˈpɜːrtʃəs/",
+"example": "You can purchase tickets online up to a week before the show.",
+"form": "purchase",
+"example_ja": "チケットは公演の1週間前までオンラインで購入できます。",
+"level": 2,
+"derived": [
+"purchaser 名 購入者"
+],
+"dj": [
+"〜を売却する",
+"〜を追跡する",
+"〜を比較する"
+],
+"de": [
+"purpose",
+"purge",
+"pursue"
+]
+},
+{
+"word": "expense",
+"pos": "名",
+"meaning": "費用、出費",
+"ipa": "/ɪkˈspens/",
+"example": "Renting a room in Tokyo is a big expense for students.",
+"form": "expense",
+"example_ja": "東京で部屋を借りることは学生にとって大きな出費だ。",
+"level": 2,
+"derived": [
+"expensive 形 高価な"
+],
+"dj": [
+"経験",
+"専門知識",
+"拡張"
+],
+"de": [
+"expanse",
+"experience",
+"expertise"
+]
+},
+{
+"word": "costly",
+"pos": "形",
+"meaning": "費用のかかる、高価な",
+"ipa": "/ˈkɔːstli/",
+"example": "Repairing the old bridge would be too costly for the town.",
+"form": "costly",
+"example_ja": "古い橋を修理するのは町にとって費用がかかりすぎるだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"安全な",
+"古風な",
+"有名な"
+],
+"de": [
+"cozy",
+"costume",
+"coastal"
+]
+},
+{
+"word": "cheap",
+"pos": "形",
+"meaning": "安い、安っぽい",
+"ipa": "/tʃiːp/",
+"example": "I found a cheap flight to Okinawa for next month.",
+"form": "cheap",
+"example_ja": "来月の沖縄行きの安い航空券を見つけた。",
+"level": 1,
+"derived": [
+"cheaply 副 安く"
+],
+"dj": [
+"高価な",
+"深い",
+"速い"
+],
+"de": [
+"chip",
+"cheer",
+"chief"
+]
+},
+{
+"word": "wealth",
+"pos": "名",
+"meaning": "富、財産、豊富さ",
+"ipa": "/welθ/",
+"example": "Many people believe that wealth does not always bring happiness.",
+"form": "wealth",
+"example_ja": "富が必ずしも幸福をもたらすわけではないと多くの人が信じている。",
+"level": 2,
+"derived": [
+"wealthy 形 裕福な"
+],
+"dj": [
+"健康",
+"力",
+"知恵"
+],
+"de": [
+"health",
+"weld",
+"wreath"
+]
+},
+{
+"word": "wealthy",
+"pos": "形",
+"meaning": "裕福な、豊かな",
+"ipa": "/ˈwelθi/",
+"example": "The wealthy family owned several houses around the world.",
+"form": "wealthy",
+"example_ja": "その裕福な一家は世界各地に何軒もの家を所有していた。",
+"level": 2,
+"derived": [
+"wealth 名 富"
+],
+"dj": [
+"健康な",
+"賢明な",
+"有名な"
+],
+"de": [
+"healthy",
+"worthy",
+"weary"
+]
+},
+{
+"word": "fortune",
+"pos": "名",
+"meaning": "大金、財産、運",
+"ipa": "/ˈfɔːrtʃən/",
+"example": "He made a fortune by selling his software company.",
+"form": "fortune",
+"example_ja": "彼はソフトウェア会社を売却して財産を築いた。",
+"level": 2,
+"derived": [
+"fortunate 形 幸運な"
+],
+"dj": [
+"未来",
+"失敗",
+"才能"
+],
+"de": [
+"fortress",
+"fortnight",
+"future"
+]
+},
+{
+"word": "thrifty",
+"pos": "形",
+"meaning": "倹約的な、つましい",
+"ipa": "/ˈθrɪfti/",
+"example": "My thrifty grandmother never throws away anything useful.",
+"form": "thrifty",
+"example_ja": "倹約家の祖母は役に立つものは何も捨てない。",
+"level": 3,
+"derived": [
+"thrift 名 倹約"
+],
+"dj": [
+"寛大な",
+"勇敢な",
+"健康的な"
+],
+"de": [
+"thirsty",
+"shifty",
+"thrilling"
+]
+},
+{
+"word": "frugal",
+"pos": "形",
+"meaning": "質素な、倹約する",
+"ipa": "/ˈfruːɡl/",
+"example": "The frugal couple saved enough to buy a small house.",
+"form": "frugal",
+"example_ja": "その質素な夫婦は小さな家を買えるだけの貯金をした。",
+"level": 3,
+"derived": [
+"frugality 名 倹約"
+],
+"dj": [
+"豪華な",
+"新鮮な",
+"怠惰な"
+],
+"de": [
+"fragile",
+"fugal",
+"frail"
+]
+},
+{
+"word": "lavish",
+"pos": "形",
+"meaning": "豪華な、惜しみない",
+"ipa": "/ˈlævɪʃ/",
+"example": "The hotel held a lavish party for its hundredth anniversary.",
+"form": "lavish",
+"example_ja": "そのホテルは創業100周年に豪華なパーティーを開いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"質素な",
+"静かな",
+"短い"
+],
+"de": [
+"lavatory",
+"lavender",
+"languish"
+]
+},
+{
+"word": "extravagant",
+"pos": "形",
+"meaning": "浪費的な、法外な",
+"ipa": "/ɪkˈstrævəɡənt/",
+"example": "It is extravagant to spend a month's salary on one meal.",
+"form": "extravagant",
+"example_ja": "一食に1か月分の給料を使うのは浪費的だ。",
+"level": 3,
+"derived": [
+"extravagance 名 浪費"
+],
+"dj": [
+"外向的な",
+"極端に寒い",
+"余分な"
+],
+"de": [
+"elegant",
+"arrogant",
+"extraordinary"
+]
+},
+{
+"word": "stingy",
+"pos": "形",
+"meaning": "けちな、出し惜しみする",
+"ipa": "/ˈstɪndʒi/",
+"example": "He is so stingy that he never buys his friends a drink.",
+"form": "stingy",
+"example_ja": "彼はとてもけちで、友人に飲み物をおごったことがない。",
+"level": 3,
+"derived": [],
+"dj": [
+"親切な",
+"臆病な",
+"活発な"
+],
+"de": [
+"stinky",
+"sticky",
+"string"
+]
+},
+{
+"word": "donate",
+"pos": "動",
+"meaning": "〜を寄付する",
+"ipa": "/ˈdoʊneɪt/",
+"example": "Many people donated clothes and food after the earthquake.",
+"form": "donated",
+"example_ja": "地震の後、多くの人が衣類や食べ物を寄付した。",
+"level": 2,
+"derived": [
+"donation 名 寄付"
+],
+"dj": [
+"〜を貸す",
+"〜を投票する",
+"〜を売る"
+],
+"de": [
+"dominate",
+"denote",
+"nominate"
+]
+},
+{
+"word": "donation",
+"pos": "名",
+"meaning": "寄付、寄贈",
+"ipa": "/doʊˈneɪʃn/",
+"example": "The hospital received a large donation from an anonymous man.",
+"form": "donation",
+"example_ja": "その病院は匿名の男性から多額の寄付を受けた。",
+"level": 2,
+"derived": [
+"donate 動 寄付する"
+],
+"dj": [
+"投票",
+"目的地",
+"国民"
+],
+"de": [
+"domination",
+"duration",
+"donor"
+]
+},
+{
+"word": "charity",
+"pos": "名",
+"meaning": "慈善、慈善団体",
+"ipa": "/ˈtʃærəti/",
+"example": "The concert raised money for a local charity.",
+"form": "charity",
+"example_ja": "そのコンサートは地元の慈善団体のための資金を集めた。",
+"level": 2,
+"derived": [
+"charitable 形 慈善の"
+],
+"dj": [
+"性格",
+"魅力",
+"明確さ"
+],
+"de": [
+"clarity",
+"chastity",
+"character"
+]
+},
+{
+"word": "reward",
+"pos": "名",
+"meaning": "報酬、ほうび",
+"ipa": "/rɪˈwɔːrd/",
+"example": "The police offered a reward for information about the missing dog.",
+"form": "reward",
+"example_ja": "警察は行方不明の犬の情報に対して報奨金を出した。",
+"level": 2,
+"derived": [
+"rewarding 形 やりがいのある"
+],
+"dj": [
+"罰",
+"警告",
+"返事"
+],
+"de": [
+"regard",
+"rework",
+"reword"
+]
+},
+{
+"word": "bonus",
+"pos": "名",
+"meaning": "ボーナス、賞与",
+"ipa": "/ˈboʊnəs/",
+"example": "All the staff received a bonus at the end of the year.",
+"form": "bonus",
+"example_ja": "全従業員が年末にボーナスをもらった。",
+"level": 2,
+"derived": [],
+"dj": [
+"残業代",
+"退職金",
+"年会費"
+],
+"de": [
+"bonnet",
+"bonds",
+"bounce"
+]
+},
+{
+"word": "bill",
+"pos": "名",
+"meaning": "請求書、勘定、紙幣",
+"ipa": "/bɪl/",
+"example": "Could we have the bill, please?",
+"form": "bill",
+"example_ja": "お勘定をお願いします。",
+"level": 1,
+"derived": [],
+"dj": [
+"領収書",
+"切符",
+"予約"
+],
+"de": [
+"bell",
+"bull",
+"ball"
+]
+},
+{
+"word": "invoice",
+"pos": "名",
+"meaning": "請求書、送り状",
+"ipa": "/ˈɪnvɔɪs/",
+"example": "Please send us an invoice by the end of this week.",
+"form": "invoice",
+"example_ja": "今週末までに請求書をお送りください。",
+"level": 3,
+"derived": [],
+"dj": [
+"招待状",
+"領収書",
+"契約書"
+],
+"de": [
+"invite",
+"voice",
+"involve"
+]
+},
+{
+"word": "account",
+"pos": "名",
+"meaning": "口座、説明、勘定",
+"ipa": "/əˈkaʊnt/",
+"example": "She opened a savings account at the bank near her school.",
+"form": "account",
+"example_ja": "彼女は学校の近くの銀行で普通預金口座を開いた。",
+"level": 2,
+"derived": [
+"accountant 名 会計士"
+],
+"dj": [
+"到着",
+"事故",
+"告発"
+],
+"de": [
+"accent",
+"amount",
+"accuse"
+]
+},
+{
+"word": "balance",
+"pos": "名",
+"meaning": "残高、均衡",
+"ipa": "/ˈbæləns/",
+"example": "Please check the balance of your account before you shop.",
+"form": "balance",
+"example_ja": "買い物をする前に口座の残高を確認してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"利子",
+"限度額",
+"手数料"
+],
+"de": [
+"ballet",
+"valance",
+"balloon"
+]
+},
+{
+"word": "cash",
+"pos": "名",
+"meaning": "現金",
+"ipa": "/kæʃ/",
+"example": "I only had a little cash in my pocket.",
+"form": "cash",
+"example_ja": "ポケットには少しの現金しかなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"小切手",
+"硬貨",
+"領収書"
+],
+"de": [
+"cast",
+"case",
+"crash"
+]
+},
+{
+"word": "transaction",
+"pos": "名",
+"meaning": "取引、処理",
+"ipa": "/trænˈzækʃn/",
+"example": "The bank keeps a record of every transaction you make.",
+"form": "transaction",
+"example_ja": "銀行はあなたが行うすべての取引の記録を保管している。",
+"level": 3,
+"derived": [
+"transact 動 取引する"
+],
+"dj": [
+"翻訳",
+"輸送",
+"変換"
+],
+"de": [
+"transition",
+"translation",
+"traction"
+]
+},
+{
+"word": "transfer",
+"pos": "動",
+"meaning": "〜を移す、振り込む",
+"ipa": "/trænsˈfɜːr/",
+"example": "I will transfer the money to your account tomorrow morning.",
+"form": "transfer",
+"example_ja": "明日の朝、あなたの口座にお金を振り込みます。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を翻訳する",
+"〜を変える",
+"〜を輸出する"
+],
+"de": [
+"transform",
+"transmit",
+"transport"
+]
+},
+{
+"word": "reimburse",
+"pos": "動",
+"meaning": "〜に払い戻す、弁償する",
+"ipa": "/ˌriːɪmˈbɜːrs/",
+"example": "The company will reimburse you for your travel costs.",
+"form": "reimburse",
+"example_ja": "会社はあなたの交通費を払い戻してくれるでしょう。",
+"level": 3,
+"derived": [
+"reimbursement 名 払い戻し"
+],
+"dj": [
+"〜を雇う",
+"〜を訴える",
+"〜を罰する"
+],
+"de": [
+"disburse",
+"rehearse",
+"rebuke"
+]
+},
+{
+"word": "insure",
+"pos": "動",
+"meaning": "〜に保険をかける",
+"ipa": "/ɪnˈʃʊr/",
+"example": "He insured his house against fire and floods.",
+"form": "insured",
+"example_ja": "彼は火事と洪水に備えて家に保険をかけた。",
+"level": 3,
+"derived": [
+"insurance 名 保険"
+],
+"dj": [
+"〜を修理する",
+"〜を建てる",
+"〜を売る"
+],
+"de": [
+"ensure",
+"assure",
+"inspire"
+]
+},
+{
+"word": "insurance",
+"pos": "名",
+"meaning": "保険、保険金",
+"ipa": "/ɪnˈʃʊrəns/",
+"example": "Travel insurance covered the cost of his hospital stay abroad.",
+"form": "insurance",
+"example_ja": "旅行保険が彼の海外での入院費用をまかなった。",
+"level": 2,
+"derived": [
+"insure 動 保険をかける"
+],
+"dj": [
+"保証人",
+"納税",
+"相続"
+],
+"de": [
+"assurance",
+"endurance",
+"insistence"
+]
+},
+{
+"word": "pension",
+"pos": "名",
+"meaning": "年金",
+"ipa": "/ˈpenʃn/",
+"example": "My grandfather lives on his pension and small savings.",
+"form": "pension",
+"example_ja": "祖父は年金とわずかな貯金で暮らしている。",
+"level": 2,
+"derived": [
+"pensioner 名 年金受給者"
+],
+"dj": [
+"下宿屋",
+"緊張",
+"宿泊"
+],
+"de": [
+"tension",
+"passion",
+"mansion"
+]
+},
+{
+"word": "property",
+"pos": "名",
+"meaning": "財産、不動産、特性",
+"ipa": "/ˈprɑːpərti/",
+"example": "The old man left all his property to his daughter.",
+"form": "property",
+"example_ja": "その老人は全財産を娘に残した。",
+"level": 2,
+"derived": [],
+"dj": [
+"提案",
+"割合",
+"約束"
+],
+"de": [
+"proper",
+"prosperity",
+"propaganda"
+]
+},
+{
+"word": "landlord",
+"pos": "名",
+"meaning": "家主、大家",
+"ipa": "/ˈlændlɔːrd/",
+"example": "The landlord told us to pay the rent by the end of the month.",
+"form": "landlord",
+"example_ja": "大家は私たちに月末までに家賃を払うよう言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"借家人",
+"農夫",
+"領事"
+],
+"de": [
+"landlady",
+"landmark",
+"warlord"
+]
+},
+{
+"word": "tenant",
+"pos": "名",
+"meaning": "借家人、賃借人",
+"ipa": "/ˈtenənt/",
+"example": "The tenants complained about the noise from the street.",
+"form": "tenants",
+"example_ja": "借家人たちは通りの騒音について苦情を言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"家主",
+"隣人",
+"管理人"
+],
+"de": [
+"tenet",
+"tender",
+"tennis"
+]
+},
+{
+"word": "auction",
+"pos": "名",
+"meaning": "競売、オークション",
+"ipa": "/ˈɔːkʃn/",
+"example": "The painting was sold at an auction for a million dollars.",
+"form": "auction",
+"example_ja": "その絵は競売で100万ドルで売れた。",
+"level": 3,
+"derived": [
+"auctioneer 名 競売人"
+],
+"dj": [
+"展覧会",
+"行動",
+"作品"
+],
+"de": [
+"action",
+"caution",
+"option"
+]
+},
+{
+"word": "barter",
+"pos": "動",
+"meaning": "物々交換をする",
+"ipa": "/ˈbɑːrtər/",
+"example": "In the village, people still barter eggs for vegetables.",
+"form": "barter",
+"example_ja": "その村では、今も卵を野菜と物々交換している。",
+"level": 3,
+"derived": [],
+"dj": [
+"値上げする",
+"寄付する",
+"競争する"
+],
+"de": [
+"barber",
+"barrier",
+"batter"
+]
+},
+{
+"word": "broker",
+"pos": "名",
+"meaning": "仲買人、ブローカー",
+"ipa": "/ˈbroʊkər/",
+"example": "The broker helped him buy shares at a good price.",
+"form": "broker",
+"example_ja": "仲買人は彼がよい価格で株を買う手助けをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"配達人",
+"会計士",
+"弁護士"
+],
+"de": [
+"broken",
+"brother",
+"baker"
+]
+},
+{
+"word": "vendor",
+"pos": "名",
+"meaning": "売り手、行商人",
+"ipa": "/ˈvendər/",
+"example": "A street vendor was selling hot sweet potatoes.",
+"form": "vendor",
+"example_ja": "道端の売り手が焼き芋を売っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"買い手",
+"客",
+"運転手"
+],
+"de": [
+"vendetta",
+"venture",
+"vengeance"
+]
+},
+{
+"word": "supplier",
+"pos": "名",
+"meaning": "供給者、納入業者",
+"ipa": "/səˈplaɪər/",
+"example": "The shop changed its supplier to get cheaper fruit.",
+"form": "supplier",
+"example_ja": "その店はより安い果物を得るために仕入れ先を変えた。",
+"level": 3,
+"derived": [
+"supply 動 供給する"
+],
+"dj": [
+"消費者",
+"従業員",
+"競争相手"
+],
+"de": [
+"supporter",
+"applier",
+"surplus"
+]
+},
+{
+"word": "supply",
+"pos": "名",
+"meaning": "供給、備蓄",
+"ipa": "/səˈplaɪ/",
+"example": "The supply of fresh water was cut off after the storm.",
+"form": "supply",
+"example_ja": "嵐の後、真水の供給が止まった。",
+"level": 2,
+"derived": [
+"supplier 名 供給者"
+],
+"dj": [
+"需要",
+"輸送",
+"計画"
+],
+"de": [
+"supplement",
+"apply",
+"supple"
+]
+},
+{
+"word": "shortage",
+"pos": "名",
+"meaning": "不足",
+"ipa": "/ˈʃɔːrtɪdʒ/",
+"example": "A shortage of rice pushed up the price last summer.",
+"form": "shortage",
+"example_ja": "昨年の夏、米不足が価格を押し上げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"過剰",
+"収穫",
+"配達"
+],
+"de": [
+"shortcut",
+"storage",
+"shortness"
+]
+},
+{
+"word": "boom",
+"pos": "名",
+"meaning": "好景気、急増",
+"ipa": "/buːm/",
+"example": "The city enjoyed an economic boom after the factory opened.",
+"form": "boom",
+"example_ja": "工場が開業した後、その市は好景気にわいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"不況",
+"衝突",
+"騒動"
+],
+"de": [
+"bloom",
+"boost",
+"boon"
+]
+},
+{
+"word": "crisis",
+"pos": "名",
+"meaning": "危機、重大局面",
+"ipa": "/ˈkraɪsɪs/",
+"example": "The country faced a serious financial crisis last year.",
+"form": "crisis",
+"example_ja": "その国は昨年、深刻な金融危機に直面した。",
+"level": 2,
+"derived": [],
+"dj": [
+"批評",
+"危険",
+"好機"
+],
+"de": [
+"crisp",
+"criteria",
+"cruise"
+]
+},
+{
+"word": "depression",
+"pos": "名",
+"meaning": "不況、憂うつ",
+"ipa": "/dɪˈpreʃn/",
+"example": "Many families lost their homes during the Great Depression.",
+"form": "Depression",
+"example_ja": "大恐慌の間に多くの家族が家を失った。",
+"level": 3,
+"derived": [
+"depress 動 落ち込ませる"
+],
+"dj": [
+"好景気",
+"圧力",
+"表現"
+],
+"de": [
+"expression",
+"impression",
+"suppression"
+]
+},
+{
+"word": "unemployment",
+"pos": "名",
+"meaning": "失業",
+"ipa": "/ˌʌnɪmˈplɔɪmənt/",
+"example": "Unemployment among young people has risen sharply this year.",
+"form": "Unemployment",
+"example_ja": "今年、若者の失業が急増している。",
+"level": 2,
+"derived": [
+"unemployed 形 失業した"
+],
+"dj": [
+"退職",
+"昇進",
+"移民"
+],
+"de": [
+"employment",
+"enjoyment",
+"unrest"
+]
+},
+{
+"word": "unemployed",
+"pos": "形",
+"meaning": "失業した、仕事のない",
+"ipa": "/ˌʌnɪmˈplɔɪd/",
+"example": "He has been unemployed since the factory closed in March.",
+"form": "unemployed",
+"example_ja": "3月に工場が閉鎖されて以来、彼は失業している。",
+"level": 2,
+"derived": [
+"unemployment 名 失業"
+],
+"dj": [
+"退職した",
+"多忙な",
+"不満な"
+],
+"de": [
+"employed",
+"unenjoyed",
+"unplayed"
+]
+},
+{
+"word": "employ",
+"pos": "動",
+"meaning": "〜を雇う、〜を用いる",
+"ipa": "/ɪmˈplɔɪ/",
+"example": "The factory employs about two hundred people from the town.",
+"form": "employs",
+"example_ja": "その工場は町の約200人を雇っている。",
+"level": 2,
+"derived": [
+"employment 名 雇用"
+],
+"dj": [
+"〜を解雇する",
+"〜を楽しむ",
+"〜を送る"
+],
+"de": [
+"deploy",
+"enjoy",
+"imply"
+]
+},
+{
+"word": "labor",
+"pos": "名",
+"meaning": "労働、労働者",
+"ipa": "/ˈleɪbər/",
+"example": "Cheap labor is one reason why the product is so inexpensive.",
+"form": "labor",
+"example_ja": "安い労働力が、その製品がとても安い理由の一つだ。",
+"level": 2,
+"derived": [
+"laborer 名 労働者"
+],
+"dj": [
+"実験室",
+"余暇",
+"土地"
+],
+"de": [
+"lavender",
+"laboratory",
+"labyrinth"
+]
+},
+{
+"word": "profitable",
+"pos": "形",
+"meaning": "もうかる、有益な",
+"ipa": "/ˈprɑːfɪtəbl/",
+"example": "Running a small cafe can be profitable if you choose the right place.",
+"form": "profitable",
+"example_ja": "適切な場所を選べば、小さなカフェの経営はもうかることがある。",
+"level": 3,
+"derived": [
+"profit 名 利益"
+],
+"dj": [
+"予測可能な",
+"耐えられる",
+"有名な"
+],
+"de": [
+"portable",
+"probable",
+"prohibitive"
+]
+},
+{
+"word": "worth",
+"pos": "形",
+"meaning": "〜の価値がある",
+"ipa": "/wɜːrθ/",
+"example": "This old watch is worth more than you think.",
+"form": "worth",
+"example_ja": "この古い腕時計はあなたが思うより価値がある。",
+"level": 2,
+"derived": [
+"worthy 形 値する"
+],
+"dj": [
+"〜に近い",
+"〜を欠いた",
+"〜に等しくない"
+],
+"de": [
+"worse",
+"worry",
+"worship"
+]
+},
+{
+"word": "value",
+"pos": "名",
+"meaning": "価値、価格、価値観",
+"ipa": "/ˈvæljuː/",
+"example": "The value of the land has doubled in ten years.",
+"form": "value",
+"example_ja": "その土地の価値は10年で2倍になった。",
+"level": 1,
+"derived": [
+"valuable 形 貴重な"
+],
+"dj": [
+"量",
+"物語",
+"勇気"
+],
+"de": [
+"valley",
+"volume",
+"venue"
+]
+},
+{
+"word": "valuable",
+"pos": "形",
+"meaning": "貴重な、高価な",
+"ipa": "/ˈvæljuəbl/",
+"example": "Please do not leave any valuable items in the room.",
+"form": "valuable",
+"example_ja": "部屋に貴重品を置いていかないでください。",
+"level": 2,
+"derived": [
+"value 名 価値"
+],
+"dj": [
+"利用できる",
+"変わりやすい",
+"可能な"
+],
+"de": [
+"available",
+"variable",
+"valid"
+]
+},
+{
+"word": "owe",
+"pos": "動",
+"meaning": "〜に借りがある、〜のおかげである",
+"ipa": "/oʊ/",
+"example": "I owe my friend five hundred yen for lunch.",
+"form": "owe",
+"example_ja": "私は友達に昼食代の500円を借りている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を所有する",
+"〜を開ける",
+"〜を追う"
+],
+"de": [
+"own",
+"owl",
+"oath"
+]
+},
+{
+"word": "spend",
+"pos": "動",
+"meaning": "〜を使う、費やす",
+"ipa": "/spend/",
+"example": "She spends a lot of money on books every month.",
+"form": "spends",
+"example_ja": "彼女は毎月本にたくさんお金を使う。",
+"level": 1,
+"derived": [
+"spending 名 支出"
+],
+"dj": [
+"〜を送る",
+"〜を作る",
+"〜を止める"
+],
+"de": [
+"send",
+"spent",
+"speed"
+]
+},
+{
+"word": "squander",
+"pos": "動",
+"meaning": "〜を浪費する",
+"ipa": "/ˈskwɑːndər/",
+"example": "He squandered his inheritance within a few years.",
+"form": "squandered",
+"example_ja": "彼は数年のうちに遺産を使い果たした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を相続する",
+"〜を貯える",
+"〜を投資する"
+],
+"de": [
+"wander",
+"squash",
+"scatter"
+]
+},
+{
+"word": "hoard",
+"pos": "動",
+"meaning": "〜を貯め込む、買いだめする",
+"ipa": "/hɔːrd/",
+"example": "People began to hoard rice and water before the typhoon.",
+"form": "hoard",
+"example_ja": "台風の前に、人々は米と水を買いだめし始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を配る",
+"〜を栽培する"
+],
+"de": [
+"board",
+"horde",
+"hold"
+]
+},
+{
+"word": "lucrative",
+"pos": "形",
+"meaning": "もうかる、利益の多い",
+"ipa": "/ˈluːkrətɪv/",
+"example": "He left school to start a lucrative business online.",
+"form": "lucrative",
+"example_ja": "彼はオンラインでもうかる事業を始めるために学校をやめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"非合法の",
+"危険な",
+"退屈な"
+],
+"de": [
+"lucid",
+"creative",
+"literate"
+]
+},
+{
+"word": "expenditure",
+"pos": "名",
+"meaning": "支出、経費",
+"ipa": "/ɪkˈspendɪtʃər/",
+"example": "The government plans to reduce its public expenditure next year.",
+"form": "expenditure",
+"example_ja": "政府は来年、公共支出を減らす計画だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"収入",
+"探検",
+"拡大"
+],
+"de": [
+"expedition",
+"expertise",
+"expense"
+]
+},
+{
+"word": "gamble",
+"pos": "動",
+"meaning": "賭け事をする、一か八かやる",
+"ipa": "/ˈɡæmbl/",
+"example": "He lost his house because he liked to gamble.",
+"form": "gamble",
+"example_ja": "彼は賭け事が好きだったので家を失った。",
+"level": 3,
+"derived": [
+"gambler 名 賭博師"
+],
+"dj": [
+"歩き回る",
+"口論する",
+"はしゃぐ"
+],
+"de": [
+"gabble",
+"ramble",
+"scramble"
+]
+},
+{
+"word": "fraud",
+"pos": "名",
+"meaning": "詐欺、ペテン師",
+"ipa": "/frɔːd/",
+"example": "The man was arrested for credit card fraud.",
+"form": "fraud",
+"example_ja": "その男はクレジットカード詐欺で逮捕された。",
+"level": 3,
+"derived": [
+"fraudulent 形 詐欺の"
+],
+"dj": [
+"窃盗",
+"暴力",
+"放火"
+],
+"de": [
+"fraught",
+"fray",
+"fault"
+]
+},
+{
+"word": "counterfeit",
+"pos": "形",
+"meaning": "偽造の、にせの",
+"ipa": "/ˈkaʊntərfɪt/",
+"example": "The police found a large amount of counterfeit money in the car.",
+"form": "counterfeit",
+"example_ja": "警察は車の中から大量の偽札を見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"本物の",
+"古代の",
+"盗まれた"
+],
+"de": [
+"counterpart",
+"comfort",
+"forfeit"
+]
+},
+{
+"word": "tip",
+"pos": "名",
+"meaning": "チップ、助言、先端",
+"ipa": "/tɪp/",
+"example": "In the United States, it is common to leave a tip at restaurants.",
+"form": "tip",
+"example_ja": "アメリカでは、レストランでチップを置くのが普通だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"割引",
+"手数料",
+"注文"
+],
+"de": [
+"trip",
+"tap",
+"type"
+]
+},
+{
+"word": "commerce",
+"pos": "名",
+"meaning": "商業、通商",
+"ipa": "/ˈkɑːmɜːrs/",
+"example": "The port city grew rich through commerce with foreign countries.",
+"form": "commerce",
+"example_ja": "その港町は外国との通商によって豊かになった。",
+"level": 3,
+"derived": [
+"commercial 形 商業の"
+],
+"dj": [
+"共同体",
+"通信",
+"競争"
+],
+"de": [
+"commence",
+"commentary",
+"commuter"
+]
+},
+{
+"word": "commercial",
+"pos": "形",
+"meaning": "商業の、営利的な",
+"ipa": "/kəˈmɜːrʃl/",
+"example": "This area is mainly used for commercial purposes, not housing.",
+"form": "commercial",
+"example_ja": "この地域は主に住宅ではなく商業目的に使われている。",
+"level": 2,
+"derived": [
+"commerce 名 商業"
+],
+"dj": [
+"社会的な",
+"公式の",
+"工業の"
+],
+"de": [
+"official",
+"crucial",
+"communal"
+]
+},
+{
+"word": "consumer",
+"pos": "名",
+"meaning": "消費者",
+"ipa": "/kənˈsuːmər/",
+"example": "Consumers are becoming more careful about what they buy.",
+"form": "Consumers",
+"example_ja": "消費者は買うものについてより慎重になっている。",
+"level": 2,
+"derived": [
+"consume 動 消費する"
+],
+"dj": [
+"生産者",
+"投資家",
+"販売員"
+],
+"de": [
+"consumption",
+"customer",
+"assumer"
+]
+},
+{
+"word": "manufacture",
+"pos": "動",
+"meaning": "〜を製造する",
+"ipa": "/ˌmænjuˈfæktʃər/",
+"example": "The company manufactures car parts in several countries.",
+"form": "manufactures",
+"example_ja": "その会社は数か国で自動車部品を製造している。",
+"level": 2,
+"derived": [
+"manufacturer 名 製造業者"
+],
+"dj": [
+"〜を修理する",
+"〜を輸送する",
+"〜を設計する"
+],
+"de": [
+"manufacturer",
+"manipulate",
+"fracture"
+]
+},
+{
+"word": "monetary",
+"pos": "形",
+"meaning": "貨幣の、金銭上の",
+"ipa": "/ˈmɑːnəteri/",
+"example": "The bank changed its monetary policy to control prices.",
+"form": "monetary",
+"example_ja": "銀行は物価を抑えるために金融政策を変更した。",
+"level": 3,
+"derived": [
+"money 名 お金"
+],
+"dj": [
+"月ごとの",
+"軍事の",
+"道徳的な"
+],
+"de": [
+"momentary",
+"monastery",
+"military"
+]
+},
+{
+"word": "dividend",
+"pos": "名",
+"meaning": "配当金",
+"ipa": "/ˈdɪvɪdend/",
+"example": "The company paid a dividend to its shareholders for the first time.",
+"form": "dividend",
+"example_ja": "その会社は初めて株主に配当金を支払った。",
+"level": 3,
+"derived": [],
+"dj": [
+"利子",
+"手数料",
+"元本"
+],
+"de": [
+"division",
+"diverse",
+"individual"
+]
+},
+{
+"word": "bid",
+"pos": "動",
+"meaning": "入札する、競り値をつける",
+"ipa": "/bɪd/",
+"example": "Three collectors bid for the rare stamp at the auction.",
+"form": "bid",
+"example_ja": "3人の収集家が競売でその珍しい切手に値をつけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を隠す",
+"〜を縛る",
+"〜を噛む"
+],
+"de": [
+"bit",
+"bite",
+"bind"
+]
+},
+{
+"word": "haggle",
+"pos": "動",
+"meaning": "値切る、交渉する",
+"ipa": "/ˈhæɡl/",
+"example": "Tourists often haggle with sellers at the street market.",
+"form": "haggle",
+"example_ja": "観光客は路上市場で売り手とよく値切り交渉をする。",
+"level": 3,
+"derived": [],
+"dj": [
+"言い争いを避ける",
+"値上げする",
+"寄付する"
+],
+"de": [
+"handle",
+"hassle",
+"gaggle"
+]
+},
+{
+"word": "premium",
+"pos": "名",
+"meaning": "保険料、割増金、景品",
+"ipa": "/ˈpriːmiəm/",
+"example": "The insurance premium goes up as you get older.",
+"form": "premium",
+"example_ja": "保険料は年をとるにつれて上がる。",
+"level": 3,
+"derived": [],
+"dj": [
+"割引",
+"配当",
+"手数料"
+],
+"de": [
+"premier",
+"promise",
+"premise"
+]
+},
+{
+"word": "prosper",
+"pos": "動",
+"meaning": "繁栄する、成功する",
+"ipa": "/ˈprɑːspər/",
+"example": "Small shops prosper when many tourists visit the town.",
+"form": "prosper",
+"example_ja": "多くの観光客が町を訪れると、小さな店は繁盛する。",
+"level": 3,
+"derived": [
+"prosperous 形 繁栄した"
+],
+"dj": [
+"衰える",
+"破産する",
+"移住する"
+],
+"de": [
+"prosecute",
+"prospect",
+"proper"
+]
+},
+{
+"word": "goods",
+"pos": "名",
+"meaning": "商品、品物",
+"ipa": "/ɡʊdz/",
+"example": "The store sells goods from all over the world.",
+"form": "goods",
+"example_ja": "その店は世界中の商品を売っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"利益",
+"サービス",
+"お金"
+],
+"de": [
+"goals",
+"gods",
+"woods"
+]
+},
+{
+"word": "economical",
+"pos": "形",
+"meaning": "経済的な、節約になる",
+"ipa": "/ˌiːkəˈnɑːmɪkl/",
+"example": "A small car is more economical than a large one.",
+"form": "economical",
+"example_ja": "小型車は大型車より経済的だ。",
+"level": 3,
+"derived": [
+"economy 名 経済"
+],
+"dj": [
+"経済学の",
+"生態学的な",
+"天文学的な"
+],
+"de": [
+"economic",
+"ecological",
+"astronomical"
+]
+},
+{
+"word": "estate",
+"pos": "名",
+"meaning": "地所、財産",
+"ipa": "/ɪˈsteɪt/",
+"example": "She works at a real estate company in Osaka.",
+"form": "estate",
+"example_ja": "彼女は大阪の不動産会社で働いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"状態",
+"見積もり",
+"地位"
+],
+"de": [
+"state",
+"estimate",
+"establish"
+]
+}
+]

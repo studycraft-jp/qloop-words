@@ -1,0 +1,2493 @@
+[
+{
+"word": "plaintiff",
+"pos": "名",
+"meaning": "原告",
+"ipa": "/ˈpleɪntɪf/",
+"example": "The plaintiff claimed that the company had ignored safety rules.",
+"form": "plaintiff",
+"example_ja": "原告は、その会社が安全規則を無視していたと主張した。",
+"level": 3,
+"derived": [
+"defendant 名 被告"
+],
+"dj": [
+"被告",
+"証人",
+"弁護人"
+],
+"de": [
+"plaintive",
+"prosecutor",
+"applicant"
+]
+},
+{
+"word": "jury",
+"pos": "名",
+"meaning": "陪審、陪審員団",
+"ipa": "/ˈdʒʊri/",
+"example": "The jury listened carefully to the evidence before reaching a decision.",
+"form": "jury",
+"example_ja": "陪審は評決に至る前に証拠に注意深く耳を傾けた。",
+"level": 3,
+"derived": [
+"juror 名 陪審員"
+],
+"dj": [
+"裁判長",
+"傍聴人",
+"検察官"
+],
+"de": [
+"jewelry",
+"injury",
+"fury"
+]
+},
+{
+"word": "trial",
+"pos": "名",
+"meaning": "裁判、公判、試験",
+"ipa": "/ˈtraɪəl/",
+"example": "The trial lasted for three weeks and attracted national attention.",
+"form": "trial",
+"example_ja": "その裁判は3週間続き、全国の注目を集めた。",
+"level": 2,
+"derived": [
+"try 動 〜を裁く"
+],
+"dj": [
+"判決",
+"告訴",
+"勝利"
+],
+"de": [
+"trail",
+"tribe",
+"rival"
+]
+},
+{
+"word": "lawyer",
+"pos": "名",
+"meaning": "弁護士、法律家",
+"ipa": "/ˈlɔɪər/",
+"example": "She hired a lawyer to help her with the contract dispute.",
+"form": "lawyer",
+"example_ja": "彼女は契約をめぐる争いのために弁護士を雇った。",
+"level": 2,
+"derived": [],
+"dj": [
+"裁判官",
+"警察官",
+"会計士"
+],
+"de": [
+"layer",
+"lover",
+"loyal"
+]
+},
+{
+"word": "appeal",
+"pos": "名",
+"meaning": "上訴、控訴、訴え、魅力",
+"ipa": "/əˈpiːl/",
+"example": "The defendant filed an appeal against the court's decision.",
+"form": "appeal",
+"example_ja": "被告は裁判所の判決に対して控訴した。",
+"level": 3,
+"derived": [
+"appealing 形 魅力的な"
+],
+"dj": [
+"起訴",
+"弁明",
+"却下"
+],
+"de": [
+"appear",
+"appraisal",
+"approval"
+]
+},
+{
+"word": "bail",
+"pos": "名",
+"meaning": "保釈、保釈金",
+"ipa": "/beɪl/",
+"example": "The judge refused to grant bail because he might flee the country.",
+"form": "bail",
+"example_ja": "裁判官は、彼が国外に逃亡するおそれがあるとして保釈を認めなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"執行猶予",
+"釈放命令",
+"罰金"
+],
+"de": [
+"bill",
+"bait",
+"bale"
+]
+},
+{
+"word": "arrest",
+"pos": "動",
+"meaning": "〜を逮捕する、〜を止める",
+"ipa": "/əˈrɛst/",
+"example": "The police arrested two men on suspicion of robbery.",
+"form": "arrested",
+"example_ja": "警察は強盗の疑いで男2人を逮捕した。",
+"level": 2,
+"derived": [
+"arrest 名 逮捕"
+],
+"dj": [
+"〜を起訴する",
+"〜を尋問する",
+"〜を釈放する"
+],
+"de": [
+"attest",
+"resist",
+"arouse"
+]
+},
+{
+"word": "felony",
+"pos": "名",
+"meaning": "重罪",
+"ipa": "/ˈfɛləni/",
+"example": "Murder is considered a felony in almost every country.",
+"form": "felony",
+"example_ja": "殺人はほとんどの国で重罪とみなされる。",
+"level": 3,
+"derived": [
+"felon 名 重罪犯人"
+],
+"dj": [
+"軽犯罪",
+"違反切符",
+"民事訴訟"
+],
+"de": [
+"colony",
+"fantasy",
+"fallacy"
+]
+},
+{
+"word": "offender",
+"pos": "名",
+"meaning": "犯罪者、違反者",
+"ipa": "/əˈfɛndər/",
+"example": "First-time offenders are often given a lighter punishment.",
+"form": "offenders",
+"example_ja": "初犯者はしばしばより軽い刑を科される。",
+"level": 3,
+"derived": [
+"offend 動 罪を犯す",
+"offense 名 犯罪"
+],
+"dj": [
+"被害者",
+"目撃者",
+"保証人"
+],
+"de": [
+"defender",
+"offering",
+"pretender"
+]
+},
+{
+"word": "victim",
+"pos": "名",
+"meaning": "被害者、犠牲者",
+"ipa": "/ˈvɪktɪm/",
+"example": "The victim was taken to the hospital after the attack.",
+"form": "victim",
+"example_ja": "被害者は襲撃の後、病院に運ばれた。",
+"level": 2,
+"derived": [
+"victimize 動 〜を犠牲にする"
+],
+"dj": [
+"加害者",
+"容疑者",
+"目撃者"
+],
+"de": [
+"victory",
+"vision",
+"vitamin"
+]
+},
+{
+"word": "suspect",
+"pos": "名",
+"meaning": "容疑者",
+"ipa": "/ˈsʌspɛkt/",
+"example": "The main suspect was questioned by detectives for several hours.",
+"form": "suspect",
+"example_ja": "主要な容疑者は刑事に数時間事情を聴かれた。",
+"level": 2,
+"derived": [
+"suspicion 名 疑い",
+"suspicious 形 疑わしい"
+],
+"dj": [
+"被告人",
+"証言者",
+"逃亡者"
+],
+"de": [
+"subject",
+"respect",
+"aspect"
+]
+},
+{
+"word": "alibi",
+"pos": "名",
+"meaning": "アリバイ、現場不在証明",
+"ipa": "/ˈæləbaɪ/",
+"example": "He had a perfect alibi because he was abroad at the time.",
+"form": "alibi",
+"example_ja": "彼はその時海外にいたので、完璧なアリバイがあった。",
+"level": 3,
+"derived": [],
+"dj": [
+"自白",
+"動機",
+"指紋"
+],
+"de": [
+"alley",
+"alloy",
+"alien"
+]
+},
+{
+"word": "perjury",
+"pos": "名",
+"meaning": "偽証(罪)",
+"ipa": "/ˈpɜːrdʒəri/",
+"example": "The witness was charged with perjury after lying under oath.",
+"form": "perjury",
+"example_ja": "その証人は宣誓したうえで嘘をついたため、偽証罪で起訴された。",
+"level": 3,
+"derived": [],
+"dj": [
+"贈賄",
+"誘拐",
+"名誉毀損"
+],
+"de": [
+"injury",
+"periphery",
+"surgery"
+]
+},
+{
+"word": "fraud",
+"pos": "名",
+"meaning": "詐欺、詐欺師",
+"ipa": "/frɔːd/",
+"example": "The manager was arrested for committing fraud against his clients.",
+"form": "fraud",
+"example_ja": "そのマネージャーは顧客に対する詐欺を働いたとして逮捕された。",
+"level": 3,
+"derived": [
+"fraudulent 形 詐欺の"
+],
+"dj": [
+"窃盗",
+"横領",
+"脅迫"
+],
+"de": [
+"fraught",
+"freight",
+"fray"
+]
+},
+{
+"word": "forgery",
+"pos": "名",
+"meaning": "偽造、偽造品",
+"ipa": "/ˈfɔːrdʒəri/",
+"example": "The painting turned out to be a clever forgery.",
+"form": "forgery",
+"example_ja": "その絵は巧妙な偽造品だと判明した。",
+"level": 3,
+"derived": [
+"forge 動 〜を偽造する"
+],
+"dj": [
+"複製",
+"盗品",
+"原画"
+],
+"de": [
+"forgiveness",
+"foresight",
+"fortune"
+]
+},
+{
+"word": "custody",
+"pos": "名",
+"meaning": "拘留、親権、保管",
+"ipa": "/ˈkʌstədi/",
+"example": "The suspect is still in police custody and has not been charged.",
+"form": "custody",
+"example_ja": "容疑者はまだ警察に拘留されており、起訴されていない。",
+"level": 3,
+"derived": [
+"custodian 名 管理人"
+],
+"dj": [
+"釈放",
+"慣習",
+"通関"
+],
+"de": [
+"customs",
+"custom",
+"costume"
+]
+},
+{
+"word": "sentence",
+"pos": "名",
+"meaning": "刑、判決、文",
+"ipa": "/ˈsɛntns/",
+"example": "The court gave him a five-year prison sentence.",
+"form": "sentence",
+"example_ja": "裁判所は彼に懲役5年の刑を言い渡した。",
+"level": 2,
+"derived": [
+"sentence 動 〜に刑を宣告する"
+],
+"dj": [
+"罰金",
+"容疑",
+"判例"
+],
+"de": [
+"sentiment",
+"sequence",
+"substance"
+]
+},
+{
+"word": "litigation",
+"pos": "名",
+"meaning": "訴訟",
+"ipa": "/ˌlɪtəˈɡeɪʃn/",
+"example": "The company is currently involved in litigation over the patent.",
+"form": "litigation",
+"example_ja": "その会社は現在、特許をめぐる訴訟に関わっている。",
+"level": 3,
+"derived": [
+"litigate 動 訴訟を起こす"
+],
+"dj": [
+"仲裁",
+"立法",
+"示談"
+],
+"de": [
+"mitigation",
+"legislation",
+"investigation"
+]
+},
+{
+"word": "tribunal",
+"pos": "名",
+"meaning": "裁判所、法廷、審判委員会",
+"ipa": "/traɪˈbjuːnl/",
+"example": "An international tribunal was set up to judge war crimes.",
+"form": "tribunal",
+"example_ja": "戦争犯罪を裁くために国際法廷が設置された。",
+"level": 3,
+"derived": [],
+"dj": [
+"議会",
+"警察署",
+"刑務所"
+],
+"de": [
+"tribute",
+"terminal",
+"tribune"
+]
+},
+{
+"word": "magistrate",
+"pos": "名",
+"meaning": "治安判事、行政官",
+"ipa": "/ˈmædʒɪstreɪt/",
+"example": "The magistrate heard the case and fined the driver.",
+"form": "magistrate",
+"example_ja": "治安判事はその事件を審理し、運転手に罰金を科した。",
+"level": 3,
+"derived": [],
+"dj": [
+"検事総長",
+"執事",
+"陪審員"
+],
+"de": [
+"magnitude",
+"majesty",
+"migrate"
+]
+},
+{
+"word": "warrant",
+"pos": "名",
+"meaning": "令状、正当な理由",
+"ipa": "/ˈwɔːrənt/",
+"example": "The police obtained a warrant to search his house.",
+"form": "warrant",
+"example_ja": "警察は彼の家を捜索する令状を取った。",
+"level": 3,
+"derived": [
+"warrant 動 〜を正当化する"
+],
+"dj": [
+"保証書",
+"許可証",
+"召喚状"
+],
+"de": [
+"warranty",
+"warrior",
+"war"
+]
+},
+{
+"word": "injunction",
+"pos": "名",
+"meaning": "差し止め命令、禁止命令",
+"ipa": "/ɪnˈdʒʌŋkʃn/",
+"example": "The court issued an injunction to stop the factory from polluting the river.",
+"form": "injunction",
+"example_ja": "裁判所は工場による川の汚染をやめさせる差し止め命令を出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"逮捕状",
+"判決",
+"勧告"
+],
+"de": [
+"junction",
+"injection",
+"induction"
+]
+},
+{
+"word": "liability",
+"pos": "名",
+"meaning": "法的責任、負債、足かせ",
+"ipa": "/ˌlaɪəˈbɪləti/",
+"example": "The firm accepted liability for the damage caused by the accident.",
+"form": "liability",
+"example_ja": "その会社は事故による損害の法的責任を認めた。",
+"level": 3,
+"derived": [
+"liable 形 責任がある"
+],
+"dj": [
+"利益",
+"信頼性",
+"可能性"
+],
+"de": [
+"reliability",
+"ability",
+"probability"
+]
+},
+{
+"word": "breach",
+"pos": "名",
+"meaning": "違反、不履行、裂け目",
+"ipa": "/briːtʃ/",
+"example": "Selling the data was a serious breach of the contract.",
+"form": "breach",
+"example_ja": "そのデータを売ることは契約の重大な違反だった。",
+"level": 3,
+"derived": [
+"breach 動 〜に違反する"
+],
+"dj": [
+"更新",
+"解除",
+"締結"
+],
+"de": [
+"branch",
+"preach",
+"bleach"
+]
+},
+{
+"word": "clause",
+"pos": "名",
+"meaning": "(法律・契約の)条項、節",
+"ipa": "/klɔːz/",
+"example": "There is a clause in the contract that limits the company's responsibility.",
+"form": "clause",
+"example_ja": "契約書にはその会社の責任を制限する条項がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"署名",
+"前文",
+"抜け穴"
+],
+"de": [
+"cause",
+"close",
+"clue"
+]
+},
+{
+"word": "tort",
+"pos": "名",
+"meaning": "不法行為",
+"ipa": "/tɔːrt/",
+"example": "Causing harm through carelessness may count as a tort under civil law.",
+"form": "tort",
+"example_ja": "不注意によって損害を与えることは民法上の不法行為になりうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"重罪",
+"契約",
+"遺産"
+],
+"de": [
+"torch",
+"tart",
+"tore"
+]
+},
+{
+"word": "ordinance",
+"pos": "名",
+"meaning": "(地方自治体の)条例、法令",
+"ipa": "/ˈɔːrdnəns/",
+"example": "The city passed an ordinance banning smoking in public parks.",
+"form": "ordinance",
+"example_ja": "市は公園での喫煙を禁じる条例を可決した。",
+"level": 3,
+"derived": [],
+"dj": [
+"憲法",
+"勅語",
+"指令"
+],
+"de": [
+"ordinary",
+"ordeal",
+"ordination"
+]
+},
+{
+"word": "decree",
+"pos": "名",
+"meaning": "法令、政令、布告",
+"ipa": "/dɪˈkriː/",
+"example": "The king issued a decree forbidding the export of grain.",
+"form": "decree",
+"example_ja": "王は穀物の輸出を禁じる布告を出した。",
+"level": 3,
+"derived": [
+"decree 動 〜を命じる"
+],
+"dj": [
+"請願",
+"条約",
+"宣誓"
+],
+"de": [
+"degree",
+"decrease",
+"descend"
+]
+},
+{
+"word": "mandate",
+"pos": "名",
+"meaning": "(選挙民から与えられた)権限、命令",
+"ipa": "/ˈmændeɪt/",
+"example": "The new president said that voters had given him a clear mandate for reform.",
+"form": "mandate",
+"example_ja": "新大統領は、有権者が改革への明確な権限を自分に与えたと述べた。",
+"level": 3,
+"derived": [
+"mandatory 形 義務的な"
+],
+"dj": [
+"任期",
+"公約",
+"拒否権"
+],
+"de": [
+"mandarin",
+"maintain",
+"manuscript"
+]
+},
+{
+"word": "veto",
+"pos": "名",
+"meaning": "拒否権、拒否",
+"ipa": "/ˈviːtoʊ/",
+"example": "The president used his veto to block the new tax bill.",
+"form": "veto",
+"example_ja": "大統領は新しい税法案を阻止するために拒否権を行使した。",
+"level": 3,
+"derived": [
+"veto 動 〜に拒否権を行使する"
+],
+"dj": [
+"投票",
+"弾劾",
+"承認"
+],
+"de": [
+"vote",
+"vector",
+"verse"
+]
+},
+{
+"word": "lobby",
+"pos": "動",
+"meaning": "陳情する、働きかける",
+"ipa": "/ˈlɑːbi/",
+"example": "Farmers lobbied the government to keep the subsidies.",
+"form": "lobbied",
+"example_ja": "農家は補助金を維持するよう政府に働きかけた。",
+"level": 3,
+"derived": [
+"lobby 名 圧力団体、ロビー",
+"lobbyist 名 ロビイスト"
+],
+"dj": [
+"〜を弾劾する",
+"〜に投票する",
+"〜を抗議する"
+],
+"de": [
+"hobby",
+"lobster",
+"lure"
+]
+},
+{
+"word": "senator",
+"pos": "名",
+"meaning": "上院議員",
+"ipa": "/ˈsɛnətər/",
+"example": "The senator gave a long speech against the proposed law.",
+"form": "senator",
+"example_ja": "その上院議員は提案された法律に反対する長い演説をした。",
+"level": 3,
+"derived": [
+"senate 名 上院"
+],
+"dj": [
+"下院議員",
+"知事",
+"大使"
+],
+"de": [
+"senior",
+"sensor",
+"separator"
+]
+},
+{
+"word": "cabinet",
+"pos": "名",
+"meaning": "内閣、閣僚、戸棚",
+"ipa": "/ˈkæbɪnət/",
+"example": "The prime minister held an emergency meeting with his cabinet.",
+"form": "cabinet",
+"example_ja": "首相は閣僚たちと緊急会議を開いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"議会",
+"官僚",
+"政党"
+],
+"de": [
+"cabin",
+"casket",
+"capital"
+]
+},
+{
+"word": "premier",
+"pos": "名",
+"meaning": "首相",
+"ipa": "/prɪˈmɪr/",
+"example": "The premier promised to lower taxes during his campaign.",
+"form": "premier",
+"example_ja": "首相は選挙運動中に減税を約束した。",
+"level": 3,
+"derived": [
+"premier 形 首位の"
+],
+"dj": [
+"大統領",
+"君主",
+"長官"
+],
+"de": [
+"premium",
+"premise",
+"pioneer"
+]
+},
+{
+"word": "politician",
+"pos": "名",
+"meaning": "政治家",
+"ipa": "/ˌpɑːləˈtɪʃn/",
+"example": "Many young people do not trust politicians these days.",
+"form": "politicians",
+"example_ja": "最近は多くの若者が政治家を信用していない。",
+"level": 2,
+"derived": [
+"politics 名 政治",
+"political 形 政治の"
+],
+"dj": [
+"政策",
+"外交官",
+"官僚"
+],
+"de": [
+"physician",
+"politeness",
+"technician"
+]
+},
+{
+"word": "referendum",
+"pos": "名",
+"meaning": "国民投票、住民投票",
+"ipa": "/ˌrɛfəˈrɛndəm/",
+"example": "A referendum was held to decide whether the country should join the union.",
+"form": "referendum",
+"example_ja": "その国が連合に加盟すべきかを決めるため国民投票が行われた。",
+"level": 3,
+"derived": [],
+"dj": [
+"総選挙",
+"世論調査",
+"議決"
+],
+"de": [
+"reference",
+"referee",
+"reformation"
+]
+},
+{
+"word": "suffrage",
+"pos": "名",
+"meaning": "選挙権、参政権",
+"ipa": "/ˈsʌfrɪdʒ/",
+"example": "Women in many countries won suffrage in the early twentieth century.",
+"form": "suffrage",
+"example_ja": "多くの国の女性が20世紀初頭に選挙権を獲得した。",
+"level": 3,
+"derived": [],
+"dj": [
+"被選挙権",
+"納税義務",
+"市民権"
+],
+"de": [
+"suffering",
+"sacrifice",
+"surface"
+]
+},
+{
+"word": "electorate",
+"pos": "名",
+"meaning": "有権者(全体)、選挙民",
+"ipa": "/ɪˈlɛktərət/",
+"example": "The electorate was divided over the issue of immigration.",
+"form": "electorate",
+"example_ja": "有権者は移民問題をめぐって意見が分かれていた。",
+"level": 3,
+"derived": [
+"elector 名 有権者"
+],
+"dj": [
+"候補者",
+"議員団",
+"政党"
+],
+"de": [
+"electricity",
+"elaborate",
+"moderate"
+]
+},
+{
+"word": "constituency",
+"pos": "名",
+"meaning": "選挙区、支持層",
+"ipa": "/kənˈstɪtʃuənsi/",
+"example": "The member of parliament visited every village in his constituency.",
+"form": "constituency",
+"example_ja": "その国会議員は自分の選挙区のすべての村を訪れた。",
+"level": 3,
+"derived": [
+"constituent 名 選挙区民"
+],
+"dj": [
+"憲法",
+"連合",
+"首都"
+],
+"de": [
+"consistency",
+"constitution",
+"consequence"
+]
+},
+{
+"word": "incumbent",
+"pos": "名",
+"meaning": "現職者",
+"ipa": "/ɪnˈkʌmbənt/",
+"example": "The incumbent lost the election to a young challenger.",
+"form": "incumbent",
+"example_ja": "現職は若い対立候補に選挙で敗れた。",
+"level": 3,
+"derived": [
+"incumbent 形 現職の"
+],
+"dj": [
+"後継者",
+"立候補者",
+"前任者"
+],
+"de": [
+"recumbent",
+"ingredient",
+"inhabitant"
+]
+},
+{
+"word": "oath",
+"pos": "名",
+"meaning": "宣誓、誓い",
+"ipa": "/oʊθ/",
+"example": "Witnesses must take an oath to tell the truth in court.",
+"form": "oath",
+"example_ja": "証人は法廷で真実を述べると宣誓しなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"署名",
+"約款",
+"祈り"
+],
+"de": [
+"oats",
+"bath",
+"path"
+]
+},
+{
+"word": "oligarchy",
+"pos": "名",
+"meaning": "寡頭政治",
+"ipa": "/ˈɑːləɡɑːrki/",
+"example": "Under the oligarchy, a small group of rich families controlled the nation.",
+"form": "oligarchy",
+"example_ja": "寡頭政治の下では、少数の富裕な家系が国を支配していた。",
+"level": 3,
+"derived": [],
+"dj": [
+"民主制",
+"君主制",
+"無政府状態"
+],
+"de": [
+"monarchy",
+"hierarchy",
+"anarchy"
+]
+},
+{
+"word": "autocracy",
+"pos": "名",
+"meaning": "独裁政治、専制政治",
+"ipa": "/ɔːˈtɑːkrəsi/",
+"example": "Citizens had no freedom of speech under the autocracy.",
+"form": "autocracy",
+"example_ja": "専制政治の下では市民に言論の自由がなかった。",
+"level": 3,
+"derived": [
+"autocrat 名 独裁者"
+],
+"dj": [
+"共和制",
+"自治",
+"連邦制"
+],
+"de": [
+"democracy",
+"aristocracy",
+"bureaucracy"
+]
+},
+{
+"word": "anarchy",
+"pos": "名",
+"meaning": "無政府状態、混乱",
+"ipa": "/ˈænərki/",
+"example": "After the government collapsed, the country fell into anarchy.",
+"form": "anarchy",
+"example_ja": "政府が崩壊した後、その国は無政府状態に陥った。",
+"level": 3,
+"derived": [],
+"dj": [
+"独立",
+"専制",
+"平和"
+],
+"de": [
+"monarchy",
+"autonomy",
+"anatomy"
+]
+},
+{
+"word": "dissent",
+"pos": "名",
+"meaning": "反対意見、異議",
+"ipa": "/dɪˈsɛnt/",
+"example": "The government does not tolerate any public dissent.",
+"form": "dissent",
+"example_ja": "政府は公の場でのいかなる異議も容認しない。",
+"level": 3,
+"derived": [
+"dissent 動 異議を唱える"
+],
+"dj": [
+"合意",
+"同意",
+"忠誠"
+],
+"de": [
+"descent",
+"dissolve",
+"distant"
+]
+},
+{
+"word": "dissident",
+"pos": "名",
+"meaning": "反体制派の人",
+"ipa": "/ˈdɪsɪdənt/",
+"example": "The dissident was forced to leave the country for criticizing the regime.",
+"form": "dissident",
+"example_ja": "その反体制派の人物は体制を批判したため国を去らざるをえなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"亡命者",
+"革命家",
+"支持者"
+],
+"de": [
+"resident",
+"accident",
+"incident"
+]
+},
+{
+"word": "amnesty",
+"pos": "名",
+"meaning": "恩赦、大赦",
+"ipa": "/ˈæmnəsti/",
+"example": "The new government granted amnesty to all political prisoners.",
+"form": "amnesty",
+"example_ja": "新政府はすべての政治犯に恩赦を与えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"死刑",
+"保釈",
+"起訴猶予"
+],
+"de": [
+"amnesia",
+"enmity",
+"ministry"
+]
+},
+{
+"word": "asylum",
+"pos": "名",
+"meaning": "亡命、庇護、収容施設",
+"ipa": "/əˈsaɪləm/",
+"example": "Many people in the war zone applied for asylum in neighboring countries.",
+"form": "asylum",
+"example_ja": "戦争地域の多くの人々が近隣諸国に亡命を申請した。",
+"level": 3,
+"derived": [],
+"dj": [
+"帰化",
+"移住",
+"国籍"
+],
+"de": [
+"asthma",
+"assembly",
+"symptom"
+]
+},
+{
+"word": "exile",
+"pos": "名",
+"meaning": "追放、亡命(生活)",
+"ipa": "/ˈɛɡzaɪl/",
+"example": "The former leader spent twenty years in exile abroad.",
+"form": "exile",
+"example_ja": "元指導者は海外で20年間亡命生活を送った。",
+"level": 3,
+"derived": [
+"exile 動 〜を追放する"
+],
+"dj": [
+"引退",
+"投獄",
+"帰国"
+],
+"de": [
+"exit",
+"excite",
+"exhale"
+]
+},
+{
+"word": "immunity",
+"pos": "名",
+"meaning": "免責(特権)、免疫",
+"ipa": "/ɪˈmjuːnəti/",
+"example": "Diplomats enjoy immunity from prosecution in the country where they work.",
+"form": "immunity",
+"example_ja": "外交官は赴任先の国で訴追を免れる特権を持つ。",
+"level": 3,
+"derived": [
+"immune 形 免疫の、免れた"
+],
+"dj": [
+"時効",
+"責任",
+"権威"
+],
+"de": [
+"community",
+"impunity",
+"unity"
+]
+},
+{
+"word": "legitimacy",
+"pos": "名",
+"meaning": "正当性、合法性",
+"ipa": "/lɪˈdʒɪtəməsi/",
+"example": "Many countries refused to recognize the legitimacy of the new government.",
+"form": "legitimacy",
+"example_ja": "多くの国が新政権の正当性を認めることを拒んだ。",
+"level": 3,
+"derived": [
+"legitimate 形 正当な"
+],
+"dj": [
+"違法性",
+"独立性",
+"公平性"
+],
+"de": [
+"legibility",
+"legacy",
+"literacy"
+]
+},
+{
+"word": "accountability",
+"pos": "名",
+"meaning": "説明責任",
+"ipa": "/əˌkaʊntəˈbɪləti/",
+"example": "Voters demanded greater accountability from public officials.",
+"form": "accountability",
+"example_ja": "有権者は公務員にいっそうの説明責任を求めた。",
+"level": 3,
+"derived": [
+"accountable 形 説明責任がある"
+],
+"dj": [
+"会計",
+"信頼",
+"効率"
+],
+"de": [
+"availability",
+"accuracy",
+"acceptability"
+]
+},
+{
+"word": "transparency",
+"pos": "名",
+"meaning": "透明性、公開性",
+"ipa": "/trænsˈpærənsi/",
+"example": "Citizens want more transparency in how tax money is spent.",
+"form": "transparency",
+"example_ja": "市民は税金の使われ方についてもっと透明性を求めている。",
+"level": 3,
+"derived": [
+"transparent 形 透明な"
+],
+"dj": [
+"秘密",
+"効率",
+"正確さ"
+],
+"de": [
+"transition",
+"translation",
+"transaction"
+]
+},
+{
+"word": "sue",
+"pos": "動",
+"meaning": "〜を訴える",
+"ipa": "/suː/",
+"example": "He decided to sue the hospital for its mistake.",
+"form": "sue",
+"example_ja": "彼はその病院の過失について病院を訴えることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を逮捕する",
+"〜を弁護する",
+"〜を告白する"
+],
+"de": [
+"sew",
+"suit",
+"soothe"
+]
+},
+{
+"word": "acquit",
+"pos": "動",
+"meaning": "〜に無罪を言い渡す",
+"ipa": "/əˈkwɪt/",
+"example": "The jury acquitted her of all charges.",
+"form": "acquitted",
+"example_ja": "陪審は彼女にすべての容疑について無罪の評決を下した。",
+"level": 3,
+"derived": [
+"acquittal 名 無罪判決"
+],
+"dj": [
+"〜に有罪を宣告する",
+"〜を獲得する",
+"〜を要求する"
+],
+"de": [
+"acquire",
+"require",
+"quit"
+]
+},
+{
+"word": "imprison",
+"pos": "動",
+"meaning": "〜を投獄する、収監する",
+"ipa": "/ɪmˈprɪzn/",
+"example": "The activist was imprisoned for ten years without a fair trial.",
+"form": "imprisoned",
+"example_ja": "その活動家は公正な裁判を受けずに10年間投獄された。",
+"level": 3,
+"derived": [
+"imprisonment 名 投獄"
+],
+"dj": [
+"〜を釈放する",
+"〜を追放する",
+"〜を処刑する"
+],
+"de": [
+"impress",
+"imprint",
+"surprise"
+]
+},
+{
+"word": "violate",
+"pos": "動",
+"meaning": "〜に違反する、〜を侵害する",
+"ipa": "/ˈvaɪəleɪt/",
+"example": "The factory violated environmental laws by dumping waste into the river.",
+"form": "violated",
+"example_ja": "その工場は川に廃棄物を捨て、環境法に違反した。",
+"level": 3,
+"derived": [
+"violation 名 違反",
+"violator 名 違反者"
+],
+"dj": [
+"〜を制定する",
+"〜を遵守する",
+"〜を改正する"
+],
+"de": [
+"violent",
+"isolate",
+"validate"
+]
+},
+{
+"word": "infringe",
+"pos": "動",
+"meaning": "〜を侵害する、違反する",
+"ipa": "/ɪnˈfrɪndʒ/",
+"example": "The new law may infringe on people's right to privacy.",
+"form": "infringe",
+"example_ja": "その新法は人々のプライバシーの権利を侵害するかもしれない。",
+"level": 3,
+"derived": [
+"infringement 名 侵害"
+],
+"dj": [
+"〜を保護する",
+"〜を拡大する",
+"〜を主張する"
+],
+"de": [
+"fringe",
+"impinge",
+"enrage"
+]
+},
+{
+"word": "comply",
+"pos": "動",
+"meaning": "(規則などに)従う",
+"ipa": "/kəmˈplaɪ/",
+"example": "All companies must comply with the new safety standards.",
+"form": "comply",
+"example_ja": "すべての企業は新しい安全基準に従わなければならない。",
+"level": 3,
+"derived": [
+"compliance 名 遵守"
+],
+"dj": [
+"〜に反論する",
+"〜と競争する",
+"〜を補完する"
+],
+"de": [
+"apply",
+"imply",
+"reply"
+]
+},
+{
+"word": "regulate",
+"pos": "動",
+"meaning": "〜を規制する、調整する",
+"ipa": "/ˈrɛɡjuleɪt/",
+"example": "The government plans to regulate the sale of online medicine.",
+"form": "regulate",
+"example_ja": "政府はオンラインでの薬の販売を規制する計画だ。",
+"level": 3,
+"derived": [
+"regulation 名 規制",
+"regulatory 形 規制する"
+],
+"dj": [
+"〜を禁止する",
+"〜を廃止する",
+"〜を促進する"
+],
+"de": [
+"regenerate",
+"relegate",
+"circulate"
+]
+},
+{
+"word": "legalize",
+"pos": "動",
+"meaning": "〜を合法化する",
+"ipa": "/ˈliːɡəlaɪz/",
+"example": "Several states voted to legalize same-sex marriage.",
+"form": "legalize",
+"example_ja": "いくつかの州が同性婚を合法化することに賛成票を投じた。",
+"level": 3,
+"derived": [
+"legal 形 合法の"
+],
+"dj": [
+"〜を非合法化する",
+"〜を批准する",
+"〜を正当化する"
+],
+"de": [
+"legislate",
+"realize",
+"localize"
+]
+},
+{
+"word": "nominate",
+"pos": "動",
+"meaning": "〜を指名する、推薦する",
+"ipa": "/ˈnɑːmɪneɪt/",
+"example": "The party nominated her as its candidate for governor.",
+"form": "nominated",
+"example_ja": "党は彼女を知事候補に指名した。",
+"level": 3,
+"derived": [
+"nomination 名 指名"
+],
+"dj": [
+"〜を選出する",
+"〜を解任する",
+"〜を弾劾する"
+],
+"de": [
+"dominate",
+"terminate",
+"innovate"
+]
+},
+{
+"word": "impeach",
+"pos": "動",
+"meaning": "〜を弾劾する",
+"ipa": "/ɪmˈpiːtʃ/",
+"example": "Congress voted to impeach the president for abuse of power.",
+"form": "impeach",
+"example_ja": "議会は権力乱用で大統領を弾劾することを議決した。",
+"level": 3,
+"derived": [
+"impeachment 名 弾劾"
+],
+"dj": [
+"〜を任命する",
+"〜を支持する",
+"〜を起訴する"
+],
+"de": [
+"impeccable",
+"impact",
+"preach"
+]
+},
+{
+"word": "resign",
+"pos": "動",
+"meaning": "辞職する、〜を辞する",
+"ipa": "/rɪˈzaɪn/",
+"example": "The minister resigned after the scandal became public.",
+"form": "resigned",
+"example_ja": "スキャンダルが公になった後、大臣は辞職した。",
+"level": 2,
+"derived": [
+"resignation 名 辞職"
+],
+"dj": [
+"再選される",
+"降伏する",
+"引退を撤回する"
+],
+"de": [
+"design",
+"reside",
+"resist"
+]
+},
+{
+"word": "inaugurate",
+"pos": "動",
+"meaning": "〜を就任させる、〜を開始する",
+"ipa": "/ɪˈnɔːɡjəreɪt/",
+"example": "The new president will be inaugurated in January.",
+"form": "inaugurated",
+"example_ja": "新大統領は1月に就任式を迎える予定だ。",
+"level": 3,
+"derived": [
+"inauguration 名 就任式"
+],
+"dj": [
+"〜を選出する",
+"〜を解任する",
+"〜を任命する"
+],
+"de": [
+"integrate",
+"investigate",
+"illustrate"
+]
+},
+{
+"word": "secede",
+"pos": "動",
+"meaning": "脱退する、分離独立する",
+"ipa": "/sɪˈsiːd/",
+"example": "Several southern states seceded from the union in 1861.",
+"form": "seceded",
+"example_ja": "1861年、南部のいくつかの州が連邦から脱退した。",
+"level": 3,
+"derived": [
+"secession 名 脱退"
+],
+"dj": [
+"併合する",
+"同盟を結ぶ",
+"降伏する"
+],
+"de": [
+"succeed",
+"recede",
+"precede"
+]
+},
+{
+"word": "extradite",
+"pos": "動",
+"meaning": "(容疑者を)引き渡す",
+"ipa": "/ˈɛkstrədaɪt/",
+"example": "The country agreed to extradite the suspect to the United States.",
+"form": "extradite",
+"example_ja": "その国は容疑者を米国に引き渡すことに同意した。",
+"level": 3,
+"derived": [
+"extradition 名 犯罪人引き渡し"
+],
+"dj": [
+"追放する",
+"護送する",
+"釈放する"
+],
+"de": [
+"expedite",
+"extend",
+"exterminate"
+]
+},
+{
+"word": "enfranchise",
+"pos": "動",
+"meaning": "〜に選挙権を与える",
+"ipa": "/ɪnˈfræntʃaɪz/",
+"example": "The reform enfranchised millions of working-class men.",
+"form": "enfranchised",
+"example_ja": "その改革は数百万人の労働者階級の男性に選挙権を与えた。",
+"level": 3,
+"derived": [
+"disenfranchise 動 選挙権を奪う"
+],
+"dj": [
+"〜の選挙権を奪う",
+"〜を徴兵する",
+"〜を帰化させる"
+],
+"de": [
+"franchise",
+"enhance",
+"enchant"
+]
+},
+{
+"word": "legislate",
+"pos": "動",
+"meaning": "法律を制定する",
+"ipa": "/ˈlɛdʒɪsleɪt/",
+"example": "Parliament has the power to legislate on matters of national security.",
+"form": "legislate",
+"example_ja": "議会には国家安全保障に関して法律を制定する権限がある。",
+"level": 3,
+"derived": [
+"legislator 名 立法者"
+],
+"dj": [
+"法を破る",
+"法を廃止する",
+"法を執行する"
+],
+"de": [
+"legalize",
+"regulate",
+"relegate"
+]
+},
+{
+"word": "arbitrate",
+"pos": "動",
+"meaning": "〜を仲裁する",
+"ipa": "/ˈɑːrbɪtreɪt/",
+"example": "A neutral judge was asked to arbitrate the dispute between the two companies.",
+"form": "arbitrate",
+"example_ja": "中立の裁判官が2社の争いを仲裁するよう求められた。",
+"level": 3,
+"derived": [
+"arbitration 名 仲裁"
+],
+"dj": [
+"〜を扇動する",
+"〜を告発する",
+"〜を悪化させる"
+],
+"de": [
+"arbitrary",
+"arrest",
+"aggravate"
+]
+},
+{
+"word": "deport",
+"pos": "動",
+"meaning": "〜を国外追放する",
+"ipa": "/dɪˈpɔːrt/",
+"example": "Authorities deported the man for staying in the country illegally.",
+"form": "deported",
+"example_ja": "当局はその男を不法滞在のため国外へ追放した。",
+"level": 3,
+"derived": [
+"deportation 名 国外追放"
+],
+"dj": [
+"〜を入国させる",
+"〜を輸出する",
+"〜を帰化させる"
+],
+"de": [
+"depart",
+"deposit",
+"report"
+]
+},
+{
+"word": "detain",
+"pos": "動",
+"meaning": "〜を拘留する、引き止める",
+"ipa": "/dɪˈteɪn/",
+"example": "Police detained several protesters outside the government building.",
+"form": "detained",
+"example_ja": "警察は官庁舎の外で数人の抗議者を拘束した。",
+"level": 3,
+"derived": [
+"detention 名 拘留"
+],
+"dj": [
+"〜を釈放する",
+"〜を護衛する",
+"〜を訴える"
+],
+"de": [
+"retain",
+"contain",
+"obtain"
+]
+},
+{
+"word": "indict",
+"pos": "動",
+"meaning": "〜を起訴する",
+"ipa": "/ɪnˈdaɪt/",
+"example": "The grand jury indicted the mayor on charges of corruption.",
+"form": "indicted",
+"example_ja": "大陪審は汚職の罪で市長を起訴した。",
+"level": 3,
+"derived": [
+"indictment 名 起訴"
+],
+"dj": [
+"〜を無罪にする",
+"〜を釈放する",
+"〜を指示する"
+],
+"de": [
+"indicate",
+"invite",
+"inflict"
+]
+},
+{
+"word": "interrogate",
+"pos": "動",
+"meaning": "〜を尋問する、取り調べる",
+"ipa": "/ɪnˈtɛrəɡeɪt/",
+"example": "Detectives interrogated the suspect for six hours.",
+"form": "interrogated",
+"example_ja": "刑事たちは容疑者を6時間取り調べた。",
+"level": 3,
+"derived": [
+"interrogation 名 尋問"
+],
+"dj": [
+"〜を弁護する",
+"〜を護送する",
+"〜を告発する"
+],
+"de": [
+"interrupt",
+"integrate",
+"investigate"
+]
+},
+{
+"word": "plead",
+"pos": "動",
+"meaning": "(罪状を)申し立てる、嘆願する",
+"ipa": "/pliːd/",
+"example": "The defendant pleaded not guilty to all charges.",
+"form": "pleaded",
+"example_ja": "被告はすべての容疑について無罪を主張した。",
+"level": 3,
+"derived": [
+"plea 名 嘆願、答弁"
+],
+"dj": [
+"〜を自白する",
+"〜を宣誓する",
+"〜を命じる"
+],
+"de": [
+"pleat",
+"pledge",
+"please"
+]
+},
+{
+"word": "kidnap",
+"pos": "動",
+"meaning": "〜を誘拐する",
+"ipa": "/ˈkɪdnæp/",
+"example": "The gang kidnapped the businessman and demanded a large ransom.",
+"form": "kidnapped",
+"example_ja": "一味はその実業家を誘拐し、多額の身代金を要求した。",
+"level": 2,
+"derived": [
+"kidnapper 名 誘拐犯"
+],
+"dj": [
+"〜を殺害する",
+"〜を脅迫する",
+"〜を救出する"
+],
+"de": [
+"kindle",
+"snap",
+"hijack"
+]
+},
+{
+"word": "smuggle",
+"pos": "動",
+"meaning": "〜を密輸する",
+"ipa": "/ˈsmʌɡl/",
+"example": "He was caught trying to smuggle drugs across the border.",
+"form": "smuggle",
+"example_ja": "彼は麻薬を国境越しに密輸しようとして捕まった。",
+"level": 3,
+"derived": [
+"smuggler 名 密輸業者"
+],
+"dj": [
+"〜を輸出する",
+"〜を没収する",
+"〜を申告する"
+],
+"de": [
+"struggle",
+"snuggle",
+"smash"
+]
+},
+{
+"word": "bribe",
+"pos": "動",
+"meaning": "〜に賄賂を贈る",
+"ipa": "/braɪb/",
+"example": "He tried to bribe the officer to ignore the traffic violation.",
+"form": "bribe",
+"example_ja": "彼は交通違反を見逃してもらおうと警官に賄賂を贈ろうとした。",
+"level": 3,
+"derived": [
+"bribery 名 贈収賄"
+],
+"dj": [
+"〜を脅迫する",
+"〜を誘拐する",
+"〜を雇う"
+],
+"de": [
+"tribe",
+"bride",
+"brine"
+]
+},
+{
+"word": "embezzle",
+"pos": "動",
+"meaning": "〜を横領する",
+"ipa": "/ɪmˈbɛzl/",
+"example": "The accountant embezzled thousands of dollars from the charity.",
+"form": "embezzled",
+"example_ja": "その会計士は慈善団体から数千ドルを横領した。",
+"level": 3,
+"derived": [
+"embezzlement 名 横領"
+],
+"dj": [
+"〜を寄付する",
+"〜を偽造する",
+"〜を投資する"
+],
+"de": [
+"embrace",
+"embroider",
+"puzzle"
+]
+},
+{
+"word": "boycott",
+"pos": "動",
+"meaning": "〜をボイコットする、不買運動をする",
+"ipa": "/ˈbɔɪkɑːt/",
+"example": "Many customers boycotted the store after the owner made rude comments.",
+"form": "boycotted",
+"example_ja": "店主が無礼な発言をした後、多くの客がその店をボイコットした。",
+"level": 3,
+"derived": [
+"boycott 名 ボイコット"
+],
+"dj": [
+"〜を襲撃する",
+"〜を支持する",
+"〜を宣伝する"
+],
+"de": [
+"buy",
+"bypass",
+"bonus"
+]
+},
+{
+"word": "petition",
+"pos": "名",
+"meaning": "請願(書)、嘆願",
+"ipa": "/pəˈtɪʃn/",
+"example": "Over ten thousand people signed a petition against the new road.",
+"form": "petition",
+"example_ja": "1万人以上が新しい道路に反対する請願書に署名した。",
+"level": 3,
+"derived": [
+"petition 動 請願する"
+],
+"dj": [
+"宣言",
+"投票",
+"公約"
+],
+"de": [
+"position",
+"partition",
+"competition"
+]
+},
+{
+"word": "riot",
+"pos": "名",
+"meaning": "暴動",
+"ipa": "/ˈraɪət/",
+"example": "A riot broke out in the city after the unfair election.",
+"form": "riot",
+"example_ja": "不公正な選挙の後、その都市で暴動が起きた。",
+"level": 3,
+"derived": [
+"riot 動 暴動を起こす"
+],
+"dj": [
+"革命",
+"行進",
+"集会"
+],
+"de": [
+"rival",
+"ride",
+"rite"
+]
+},
+{
+"word": "unlawful",
+"pos": "形",
+"meaning": "違法な、不法な",
+"ipa": "/ʌnˈlɔːfl/",
+"example": "It is unlawful to drive without a license.",
+"form": "unlawful",
+"example_ja": "免許なしで運転することは違法だ。",
+"level": 3,
+"derived": [
+"lawful 形 合法的な"
+],
+"dj": [
+"合法な",
+"無礼な",
+"不運な"
+],
+"de": [
+"unlikely",
+"unwilling",
+"unfaithful"
+]
+},
+{
+"word": "illegal",
+"pos": "形",
+"meaning": "違法な",
+"ipa": "/ɪˈliːɡl/",
+"example": "Copying the software without permission is illegal.",
+"form": "illegal",
+"example_ja": "許可なくそのソフトをコピーすることは違法だ。",
+"level": 2,
+"derived": [
+"illegally 副 不法に"
+],
+"dj": [
+"不可能な",
+"不道徳な",
+"読みにくい"
+],
+"de": [
+"illegible",
+"illiterate",
+"illogical"
+]
+},
+{
+"word": "illicit",
+"pos": "形",
+"meaning": "不法な、不義の",
+"ipa": "/ɪˈlɪsɪt/",
+"example": "The police broke up a network that sold illicit drugs.",
+"form": "illicit",
+"example_ja": "警察は違法薬物を売る組織を摘発した。",
+"level": 3,
+"derived": [],
+"dj": [
+"高価な",
+"明白な",
+"公認の"
+],
+"de": [
+"elicit",
+"explicit",
+"implicit"
+]
+},
+{
+"word": "lawful",
+"pos": "形",
+"meaning": "合法的な、法律上認められた",
+"ipa": "/ˈlɔːfl/",
+"example": "The court decided that the arrest was lawful.",
+"form": "lawful",
+"example_ja": "裁判所はその逮捕は合法だったと判断した。",
+"level": 3,
+"derived": [],
+"dj": [
+"違法な",
+"無罪の",
+"義務的な"
+],
+"de": [
+"awful",
+"lawless",
+"useful"
+]
+},
+{
+"word": "liable",
+"pos": "形",
+"meaning": "法的責任がある、〜しがちな",
+"ipa": "/ˈlaɪəbl/",
+"example": "The owner is liable for any damage caused by his dog.",
+"form": "liable",
+"example_ja": "飼い主は自分の犬が引き起こすあらゆる損害に責任を負う。",
+"level": 3,
+"derived": [
+"liability 名 責任"
+],
+"dj": [
+"免除された",
+"信頼できる",
+"有能な"
+],
+"de": [
+"reliable",
+"viable",
+"likable"
+]
+},
+{
+"word": "partisan",
+"pos": "形",
+"meaning": "党派的な、偏った",
+"ipa": "/ˈpɑːrtəzn/",
+"example": "The debate was full of partisan attacks rather than real discussion.",
+"form": "partisan",
+"example_ja": "その討論は本当の議論というより党派的な攻撃に満ちていた。",
+"level": 3,
+"derived": [
+"partisan 名 熱心な支持者"
+],
+"dj": [
+"公平な",
+"部分的な",
+"国際的な"
+],
+"de": [
+"partial",
+"participant",
+"patisserie"
+]
+},
+{
+"word": "bipartisan",
+"pos": "形",
+"meaning": "二大政党による、超党派の",
+"ipa": "/baɪˈpɑːrtəzn/",
+"example": "The bill received bipartisan support in Congress.",
+"form": "bipartisan",
+"example_ja": "その法案は議会で超党派の支持を得た。",
+"level": 3,
+"derived": [],
+"dj": [
+"一党独裁の",
+"二国間の",
+"二重の"
+],
+"de": [
+"bilateral",
+"bilingual",
+"bicentennial"
+]
+},
+{
+"word": "authoritarian",
+"pos": "形",
+"meaning": "権威主義的な、独裁的な",
+"ipa": "/əˌθɔːrəˈtɛriən/",
+"example": "The country has been ruled by an authoritarian leader for decades.",
+"form": "authoritarian",
+"example_ja": "その国は数十年間、権威主義的な指導者に統治されてきた。",
+"level": 3,
+"derived": [
+"authority 名 権威"
+],
+"dj": [
+"民主的な",
+"自由主義的な",
+"寛容な"
+],
+"de": [
+"authentic",
+"authorized",
+"humanitarian"
+]
+},
+{
+"word": "totalitarian",
+"pos": "形",
+"meaning": "全体主義の",
+"ipa": "/toʊˌtælɪˈtɛriən/",
+"example": "The novel describes a frightening totalitarian society.",
+"form": "totalitarian",
+"example_ja": "その小説は恐ろしい全体主義社会を描いている。",
+"level": 3,
+"derived": [
+"totalitarianism 名 全体主義"
+],
+"dj": [
+"多元的な",
+"民族主義の",
+"資本主義の"
+],
+"de": [
+"total",
+"utilitarian",
+"vegetarian"
+]
+},
+{
+"word": "constitutional",
+"pos": "形",
+"meaning": "憲法上の、立憲的な",
+"ipa": "/ˌkɑːnstɪˈtuːʃənl/",
+"example": "The court is deciding whether the law is constitutional.",
+"form": "constitutional",
+"example_ja": "裁判所はその法律が合憲かどうかを判断しているところだ。",
+"level": 3,
+"derived": [
+"constitution 名 憲法"
+],
+"dj": [
+"体質の",
+"制度上の",
+"国際的な"
+],
+"de": [
+"institutional",
+"conventional",
+"confidential"
+]
+},
+{
+"word": "unconstitutional",
+"pos": "形",
+"meaning": "憲法違反の、違憲の",
+"ipa": "/ˌʌnkɑːnstɪˈtuːʃənl/",
+"example": "The supreme court ruled that the new tax was unconstitutional.",
+"form": "unconstitutional",
+"example_ja": "最高裁は新しい税が違憲であるとの判決を下した。",
+"level": 3,
+"derived": [],
+"dj": [
+"法令に基づく",
+"非公式の",
+"非民主的な"
+],
+"de": [
+"unconditional",
+"unconventional",
+"unconscious"
+]
+},
+{
+"word": "impartial",
+"pos": "形",
+"meaning": "公平な、偏らない",
+"ipa": "/ɪmˈpɑːrʃl/",
+"example": "A judge must remain impartial throughout the trial.",
+"form": "impartial",
+"example_ja": "裁判官は裁判の間ずっと公平でなければならない。",
+"level": 3,
+"derived": [
+"impartiality 名 公平"
+],
+"dj": [
+"不完全な",
+"党派的な",
+"無関心な"
+],
+"de": [
+"important",
+"imperial",
+"immortal"
+]
+},
+{
+"word": "corrupt",
+"pos": "形",
+"meaning": "堕落した、汚職の",
+"ipa": "/kəˈrʌpt/",
+"example": "The corrupt official accepted money from local businesses.",
+"form": "corrupt",
+"example_ja": "その汚職官僚は地元企業から金を受け取っていた。",
+"level": 3,
+"derived": [
+"corrupt 動 〜を堕落させる",
+"corruption 名 汚職"
+],
+"dj": [
+"有能な",
+"勤勉な",
+"高潔な"
+],
+"de": [
+"abrupt",
+"erupt",
+"interrupt"
+]
+},
+{
+"word": "criminal",
+"pos": "形",
+"meaning": "犯罪の、刑事上の",
+"ipa": "/ˈkrɪmɪnl/",
+"example": "He has no criminal record and has never been arrested.",
+"form": "criminal",
+"example_ja": "彼には犯罪歴がなく、逮捕されたことは一度もない。",
+"level": 2,
+"derived": [
+"criminal 名 犯罪者",
+"crime 名 犯罪"
+],
+"dj": [
+"民事の",
+"重大な",
+"批評的な"
+],
+"de": [
+"critical",
+"original",
+"minimal"
+]
+},
+{
+"word": "judicial",
+"pos": "形",
+"meaning": "司法の、裁判の",
+"ipa": "/dʒuˈdɪʃl/",
+"example": "The judicial system must be independent of the government.",
+"form": "judicial",
+"example_ja": "司法制度は政府から独立していなければならない。",
+"level": 3,
+"derived": [
+"judiciary 名 司法部"
+],
+"dj": [
+"行政の",
+"立法の",
+"懲罰的な"
+],
+"de": [
+"judicious",
+"official",
+"artificial"
+]
+},
+{
+"word": "legislative",
+"pos": "形",
+"meaning": "立法の、立法権のある",
+"ipa": "/ˈlɛdʒɪsleɪtɪv/",
+"example": "The legislative branch is responsible for making laws.",
+"form": "legislative",
+"example_ja": "立法府は法律を作る責任を負っている。",
+"level": 3,
+"derived": [
+"legislature 名 立法府"
+],
+"dj": [
+"司法の",
+"行政の",
+"外交の"
+],
+"de": [
+"legitimate",
+"legislation",
+"relative"
+]
+},
+{
+"word": "executive",
+"pos": "形",
+"meaning": "行政の、執行権のある、重役の",
+"ipa": "/ɪɡˈzɛkjətɪv/",
+"example": "The executive branch carries out the laws passed by the legislature.",
+"form": "executive",
+"example_ja": "行政府は立法府が成立させた法律を執行する。",
+"level": 3,
+"derived": [
+"execute 動 〜を実行する",
+"executive 名 重役"
+],
+"dj": [
+"立法の",
+"司法の",
+"地方の"
+],
+"de": [
+"exclusive",
+"excessive",
+"expensive"
+]
+},
+{
+"word": "sovereignty",
+"pos": "名",
+"meaning": "主権、統治権",
+"ipa": "/ˈsɑːvrənti/",
+"example": "The island nation fought hard to protect its sovereignty.",
+"form": "sovereignty",
+"example_ja": "その島国は主権を守るために懸命に戦った。",
+"level": 3,
+"derived": [
+"sovereign 形 主権を有する"
+],
+"dj": [
+"同盟",
+"領土",
+"忠誠"
+],
+"de": [
+"sovereign",
+"certainty",
+"royalty"
+]
+},
+{
+"word": "federation",
+"pos": "名",
+"meaning": "連邦、連合",
+"ipa": "/ˌfɛdəˈreɪʃn/",
+"example": "The country is a federation of fifty states.",
+"form": "federation",
+"example_ja": "その国は50の州からなる連邦である。",
+"level": 3,
+"derived": [
+"federal 形 連邦の"
+],
+"dj": [
+"帝国",
+"共和国",
+"植民地"
+],
+"de": [
+"federalism",
+"fertilization",
+"formation"
+]
+},
+{
+"word": "populist",
+"pos": "名",
+"meaning": "ポピュリスト、大衆迎合の政治家",
+"ipa": "/ˈpɑːpjəlɪst/",
+"example": "The populist promised to give power back to ordinary people.",
+"form": "populist",
+"example_ja": "そのポピュリストは普通の人々に権力を取り戻すと約束した。",
+"level": 3,
+"derived": [
+"populism 名 ポピュリズム"
+],
+"dj": [
+"急進派",
+"保守派",
+"国粋主義者"
+],
+"de": [
+"populace",
+"pupil",
+"specialist"
+]
+},
+{
+"word": "conservative",
+"pos": "形",
+"meaning": "保守的な、控えめな",
+"ipa": "/kənˈsɜːrvətɪv/",
+"example": "My grandfather has conservative views on family and tradition.",
+"form": "conservative",
+"example_ja": "祖父は家族や伝統について保守的な考えを持っている。",
+"level": 2,
+"derived": [
+"conserve 動 〜を保存する"
+],
+"dj": [
+"革新的な",
+"自由な",
+"過激な"
+],
+"de": [
+"conservation",
+"preservative",
+"conversation"
+]
+},
+{
+"word": "progressive",
+"pos": "形",
+"meaning": "進歩的な、漸進的な",
+"ipa": "/prəˈɡrɛsɪv/",
+"example": "The city has a progressive policy on public transport.",
+"form": "progressive",
+"example_ja": "その市は公共交通に関して進歩的な政策をとっている。",
+"level": 3,
+"derived": [
+"progress 名 進歩"
+],
+"dj": [
+"保守的な",
+"積極的な",
+"攻撃的な"
+],
+"de": [
+"aggressive",
+"progressively",
+"impressive"
+]
+},
+{
+"word": "regulation",
+"pos": "名",
+"meaning": "規制、規則",
+"ipa": "/ˌrɛɡjuˈleɪʃn/",
+"example": "Stricter regulation of banks is needed to avoid another crisis.",
+"form": "regulation",
+"example_ja": "再び危機が起こらないよう、銀行へのより厳しい規制が必要だ。",
+"level": 3,
+"derived": [
+"regulate 動 〜を規制する"
+],
+"dj": [
+"革命",
+"登録",
+"統治"
+],
+"de": [
+"relation",
+"regeneration",
+"resolution"
+]
+},
+{
+"word": "compliance",
+"pos": "名",
+"meaning": "(法令・規則の)遵守、服従",
+"ipa": "/kəmˈplaɪəns/",
+"example": "The company ensured compliance with all safety laws.",
+"form": "compliance",
+"example_ja": "その会社はすべての安全法規の遵守を徹底した。",
+"level": 3,
+"derived": [
+"comply 動 従う"
+],
+"dj": [
+"反抗",
+"補償",
+"競争"
+],
+"de": [
+"compliment",
+"compassion",
+"appliance"
+]
+},
+{
+"word": "homicide",
+"pos": "名",
+"meaning": "殺人(罪)",
+"ipa": "/ˈhɑːməsaɪd/",
+"example": "Police are treating the death as a case of homicide.",
+"form": "homicide",
+"example_ja": "警察はその死を殺人事件として扱っている。",
+"level": 3,
+"derived": [
+"suicide 名 自殺"
+],
+"dj": [
+"自殺",
+"誘拐",
+"暴行"
+],
+"de": [
+"pesticide",
+"suicide",
+"homestead"
+]
+},
+{
+"word": "burglar",
+"pos": "名",
+"meaning": "強盗、押し入り泥棒",
+"ipa": "/ˈbɜːrɡlər/",
+"example": "A burglar broke into the house while the family was on vacation.",
+"form": "burglar",
+"example_ja": "家族が休暇に出かけている間に、泥棒がその家に押し入った。",
+"level": 3,
+"derived": [
+"burglary 名 押し込み強盗"
+],
+"dj": [
+"スリ",
+"詐欺師",
+"密輸業者"
+],
+"de": [
+"burger",
+"bugler",
+"bargain"
+]
+},
+{
+"word": "ruling",
+"pos": "名",
+"meaning": "判決、裁定",
+"ipa": "/ˈruːlɪŋ/",
+"example": "The supreme court's ruling surprised many legal experts.",
+"form": "ruling",
+"example_ja": "最高裁の判決は多くの法律専門家を驚かせた。",
+"level": 3,
+"derived": [
+"rule 動 〜を裁定する"
+],
+"dj": [
+"規則",
+"起訴",
+"弁論"
+],
+"de": [
+"rolling",
+"ruin",
+"ruler"
+]
+},
+{
+"word": "prosecutor",
+"pos": "名",
+"meaning": "検察官、起訴者",
+"ipa": "/ˈprɑːsɪkjuːtər/",
+"example": "The prosecutor argued that the evidence proved his guilt.",
+"form": "prosecutor",
+"example_ja": "検察官は証拠が彼の有罪を証明していると主張した。",
+"level": 3,
+"derived": [
+"prosecute 動 〜を起訴する"
+],
+"dj": [
+"弁護人",
+"裁判長",
+"陪審員"
+],
+"de": [
+"persecutor",
+"protector",
+"processor"
+]
+}
+]

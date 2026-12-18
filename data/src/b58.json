@@ -1,0 +1,2493 @@
+[
+{
+"word": "meticulous",
+"pos": "形",
+"meaning": "細心の、きちょうめんな",
+"ipa": "/məˈtɪkjələs/",
+"example": "The scientist was meticulous about recording every detail of the experiment.",
+"form": "meticulous",
+"example_ja": "その科学者は実験のあらゆる詳細を記録することに細心だった。",
+"level": 3,
+"derived": [
+"meticulously 副 細心に"
+],
+"dj": [
+"大胆な",
+"怠惰な",
+"寛大な"
+],
+"de": [
+"ridiculous",
+"miraculous",
+"meager"
+]
+},
+{
+"word": "prudent",
+"pos": "形",
+"meaning": "慎重な、賢明な",
+"ipa": "/ˈpruːdnt/",
+"example": "It is prudent to save some money for unexpected expenses.",
+"form": "prudent",
+"example_ja": "予期せぬ出費に備えていくらか貯金しておくのは賢明だ。",
+"level": 3,
+"derived": [
+"prudence 名 慎重さ",
+"prudently 副 慎重に"
+],
+"dj": [
+"向こう見ずな",
+"貪欲な",
+"退屈な"
+],
+"de": [
+"student",
+"patient",
+"pedant"
+]
+},
+{
+"word": "candid",
+"pos": "形",
+"meaning": "率直な、偽りのない",
+"ipa": "/ˈkændɪd/",
+"example": "She gave a candid answer about her mistakes during the interview.",
+"form": "candid",
+"example_ja": "彼女は面接で自分の失敗について率直に答えた。",
+"level": 3,
+"derived": [
+"candor 名 率直さ",
+"candidly 副 率直に"
+],
+"dj": [
+"遠回しな",
+"不誠実な",
+"図々しい"
+],
+"de": [
+"candle",
+"handy",
+"cordial"
+]
+},
+{
+"word": "frugal",
+"pos": "形",
+"meaning": "倹約的な、質素な",
+"ipa": "/ˈfruːɡl/",
+"example": "My grandmother is frugal and never wastes food or money.",
+"form": "frugal",
+"example_ja": "祖母は倹約家で、食べ物もお金も決して無駄にしない。",
+"level": 3,
+"derived": [
+"frugality 名 倹約"
+],
+"dj": [
+"浪費的な",
+"気前のよい",
+"派手な"
+],
+"de": [
+"fragile",
+"fertile",
+"fugitive"
+]
+},
+{
+"word": "lucid",
+"pos": "形",
+"meaning": "明快な、明晰な",
+"ipa": "/ˈluːsɪd/",
+"example": "The teacher gave a lucid explanation of the difficult theory.",
+"form": "lucid",
+"example_ja": "先生はその難しい理論を明快に説明してくれた。",
+"level": 3,
+"derived": [
+"lucidity 名 明晰さ",
+"lucidly 副 明快に"
+],
+"dj": [
+"曖昧な",
+"複雑な",
+"不思議な"
+],
+"de": [
+"lurid",
+"liquid",
+"lucrative"
+]
+},
+{
+"word": "tenacious",
+"pos": "形",
+"meaning": "粘り強い、しつこい",
+"ipa": "/təˈneɪʃəs/",
+"example": "The tenacious reporter kept searching until he found the truth.",
+"form": "tenacious",
+"example_ja": "粘り強い記者は真実を見つけるまで探し続けた。",
+"level": 3,
+"derived": [
+"tenacity 名 粘り強さ"
+],
+"dj": [
+"気弱な",
+"移り気な",
+"寛容な"
+],
+"de": [
+"tentative",
+"spacious",
+"tendentious"
+]
+},
+{
+"word": "lenient",
+"pos": "形",
+"meaning": "寛大な、甘い",
+"ipa": "/ˈliːniənt/",
+"example": "The judge was lenient and gave the young man a light sentence.",
+"form": "lenient",
+"example_ja": "裁判官は寛大で、その青年に軽い刑を言い渡した。",
+"level": 3,
+"derived": [
+"leniency 名 寛大さ"
+],
+"dj": [
+"厳格な",
+"冷酷な",
+"気難しい"
+],
+"de": [
+"lean",
+"legible",
+"lethal"
+]
+},
+{
+"word": "arrogant",
+"pos": "形",
+"meaning": "傲慢な、横柄な",
+"ipa": "/ˈærəɡənt/",
+"example": "His arrogant attitude made it hard for others to work with him.",
+"form": "arrogant",
+"example_ja": "彼の傲慢な態度のせいで、周りは彼と働きにくかった。",
+"level": 2,
+"derived": [
+"arrogance 名 傲慢"
+],
+"dj": [
+"謙虚な",
+"臆病な",
+"親切な"
+],
+"de": [
+"elegant",
+"ignorant",
+"abundant"
+]
+},
+{
+"word": "elusive",
+"pos": "形",
+"meaning": "とらえどころのない、捕まえにくい",
+"ipa": "/ɪˈluːsɪv/",
+"example": "The answer to this question has remained elusive for decades.",
+"form": "elusive",
+"example_ja": "この問いの答えは数十年間とらえどころのないままだ。",
+"level": 3,
+"derived": [
+"elude 動 〜を巧みに逃れる"
+],
+"dj": [
+"明白な",
+"退屈な",
+"排他的な"
+],
+"de": [
+"illusive",
+"exclusive",
+"allusive"
+]
+},
+{
+"word": "ubiquitous",
+"pos": "形",
+"meaning": "至る所にある、遍在する",
+"ipa": "/juːˈbɪkwɪtəs/",
+"example": "Smartphones have become ubiquitous in modern society.",
+"form": "ubiquitous",
+"example_ja": "スマートフォンは現代社会のどこにでもある存在になった。",
+"level": 3,
+"derived": [
+"ubiquity 名 遍在"
+],
+"dj": [
+"きわめて珍しい",
+"高価な",
+"時代遅れの"
+],
+"de": [
+"ambiguous",
+"obvious",
+"unique"
+]
+},
+{
+"word": "transient",
+"pos": "形",
+"meaning": "一時的な、はかない",
+"ipa": "/ˈtrænʃnt/",
+"example": "Fame can be transient, so he never took it for granted.",
+"form": "transient",
+"example_ja": "名声ははかないものなので、彼はそれを当然とは思わなかった。",
+"level": 3,
+"derived": [
+"transience 名 はかなさ"
+],
+"dj": [
+"永続的な",
+"重大な",
+"透明な"
+],
+"de": [
+"transparent",
+"transit",
+"ancient"
+]
+},
+{
+"word": "blunt",
+"pos": "形",
+"meaning": "鈍い、ぶっきらぼうな",
+"ipa": "/blʌnt/",
+"example": "His blunt comments sometimes hurt his colleagues' feelings.",
+"form": "blunt",
+"example_ja": "彼のぶっきらぼうな発言は時に同僚の心を傷つけた。",
+"level": 3,
+"derived": [
+"bluntly 副 ぶっきらぼうに"
+],
+"dj": [
+"鋭い",
+"丁寧な",
+"上品な"
+],
+"de": [
+"blurt",
+"brunt",
+"blond"
+]
+},
+{
+"word": "eloquent",
+"pos": "形",
+"meaning": "雄弁な、説得力のある",
+"ipa": "/ˈeləkwənt/",
+"example": "The president gave an eloquent speech about freedom.",
+"form": "eloquent",
+"example_ja": "大統領は自由について雄弁な演説を行った。",
+"level": 3,
+"derived": [
+"eloquence 名 雄弁"
+],
+"dj": [
+"口下手な",
+"短気な",
+"簡潔すぎる"
+],
+"de": [
+"elegant",
+"eminent",
+"frequent"
+]
+},
+{
+"word": "diligent",
+"pos": "形",
+"meaning": "勤勉な、熱心な",
+"ipa": "/ˈdɪlɪdʒənt/",
+"example": "She is a diligent student who studies every day after school.",
+"form": "diligent",
+"example_ja": "彼女は放課後毎日勉強する勤勉な生徒だ。",
+"level": 2,
+"derived": [
+"diligence 名 勤勉",
+"diligently 副 熱心に"
+],
+"dj": [
+"怠惰な",
+"聡明な",
+"頑固な"
+],
+"de": [
+"intelligent",
+"indulgent",
+"negligent"
+]
+},
+{
+"word": "complacent",
+"pos": "形",
+"meaning": "現状に満足した、自己満足の",
+"ipa": "/kəmˈpleɪsnt/",
+"example": "We must not become complacent just because we won last year.",
+"form": "complacent",
+"example_ja": "昨年勝ったからといって、現状に満足してはならない。",
+"level": 3,
+"derived": [
+"complacency 名 自己満足"
+],
+"dj": [
+"不満な",
+"従順な",
+"親切な"
+],
+"de": [
+"compliant",
+"complaisant",
+"competent"
+]
+},
+{
+"word": "ambitious",
+"pos": "形",
+"meaning": "野心的な、大がかりな",
+"ipa": "/æmˈbɪʃəs/",
+"example": "The city announced an ambitious plan to plant a million trees.",
+"form": "ambitious",
+"example_ja": "市は100万本の植樹という野心的な計画を発表した。",
+"level": 2,
+"derived": [
+"ambition 名 野心"
+],
+"dj": [
+"控えめな",
+"無謀な",
+"不可能な"
+],
+"de": [
+"ambiguous",
+"anxious",
+"cautious"
+]
+},
+{
+"word": "lavish",
+"pos": "形",
+"meaning": "豪華な、惜しみない",
+"ipa": "/ˈlævɪʃ/",
+"example": "They held a lavish wedding party at a famous hotel.",
+"form": "lavish",
+"example_ja": "彼らは有名なホテルで豪華な結婚パーティーを開いた。",
+"level": 3,
+"derived": [
+"lavishly 副 惜しみなく"
+],
+"dj": [
+"質素な",
+"小規模な",
+"形式的な"
+],
+"de": [
+"lavatory",
+"ravish",
+"lush"
+]
+},
+{
+"word": "scarce",
+"pos": "形",
+"meaning": "乏しい、不足した",
+"ipa": "/skers/",
+"example": "Fresh water is scarce in many parts of the world.",
+"form": "scarce",
+"example_ja": "世界の多くの地域で真水は不足している。",
+"level": 2,
+"derived": [
+"scarcity 名 不足",
+"scarcely 副 ほとんど〜ない"
+],
+"dj": [
+"豊富な",
+"危険な",
+"高価な"
+],
+"de": [
+"scare",
+"sparse",
+"scatter"
+]
+},
+{
+"word": "stern",
+"pos": "形",
+"meaning": "厳格な、厳しい",
+"ipa": "/stɝːn/",
+"example": "The stern teacher never allowed students to talk during class.",
+"form": "stern",
+"example_ja": "その厳格な先生は授業中の私語を決して許さなかった。",
+"level": 3,
+"derived": [
+"sternly 副 厳しく"
+],
+"dj": [
+"優しい",
+"陽気な",
+"退屈な"
+],
+"de": [
+"stem",
+"stir",
+"stark"
+]
+},
+{
+"word": "vivid",
+"pos": "形",
+"meaning": "鮮明な、生き生きした",
+"ipa": "/ˈvɪvɪd/",
+"example": "I still have a vivid memory of my first day at school.",
+"form": "vivid",
+"example_ja": "私は学校の初日の鮮明な記憶を今も持っている。",
+"level": 2,
+"derived": [
+"vividly 副 鮮明に"
+],
+"dj": [
+"ぼんやりした",
+"悲しい",
+"古い"
+],
+"de": [
+"livid",
+"rigid",
+"vivacious"
+]
+},
+{
+"word": "fragile",
+"pos": "形",
+"meaning": "壊れやすい、もろい",
+"ipa": "/ˈfrædʒl/",
+"example": "Please handle the glass carefully because it is very fragile.",
+"form": "fragile",
+"example_ja": "このガラスはとても壊れやすいので、慎重に扱ってください。",
+"level": 2,
+"derived": [
+"fragility 名 もろさ"
+],
+"dj": [
+"頑丈な",
+"透明な",
+"重い"
+],
+"de": [
+"fertile",
+"agile",
+"fragrant"
+]
+},
+{
+"word": "mundane",
+"pos": "形",
+"meaning": "平凡な、日常的な",
+"ipa": "/mʌnˈdeɪn/",
+"example": "He wanted to escape from his mundane office job.",
+"form": "mundane",
+"example_ja": "彼は平凡な事務の仕事から抜け出したかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"刺激的な",
+"不思議な",
+"重要な"
+],
+"de": [
+"humane",
+"profane",
+"immune"
+]
+},
+{
+"word": "notorious",
+"pos": "形",
+"meaning": "悪名高い",
+"ipa": "/noʊˈtɔːriəs/",
+"example": "The area is notorious for its heavy traffic during rush hour.",
+"form": "notorious",
+"example_ja": "その地域はラッシュ時の渋滞で悪名高い。",
+"level": 3,
+"derived": [
+"notoriety 名 悪評"
+],
+"dj": [
+"有名で尊敬される",
+"目立たない",
+"古風な"
+],
+"de": [
+"glorious",
+"notable",
+"laborious"
+]
+},
+{
+"word": "eminent",
+"pos": "形",
+"meaning": "著名な、傑出した",
+"ipa": "/ˈemɪnənt/",
+"example": "An eminent professor will speak at the university next week.",
+"form": "eminent",
+"example_ja": "著名な教授が来週その大学で講演する。",
+"level": 3,
+"derived": [
+"eminence 名 名声"
+],
+"dj": [
+"切迫した",
+"無名の",
+"内在する"
+],
+"de": [
+"imminent",
+"prominent",
+"immanent"
+]
+},
+{
+"word": "prolific",
+"pos": "形",
+"meaning": "多作の、多産の",
+"ipa": "/prəˈlɪfɪk/",
+"example": "She was a prolific writer who published over fifty novels.",
+"form": "prolific",
+"example_ja": "彼女は50作以上の小説を出版した多作な作家だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"寡作の",
+"無名の",
+"独創的な"
+],
+"de": [
+"terrific",
+"specific",
+"proficient"
+]
+},
+{
+"word": "redundant",
+"pos": "形",
+"meaning": "余分な、冗長な",
+"ipa": "/rɪˈdʌndənt/",
+"example": "Cut any redundant words from your essay before you submit it.",
+"form": "redundant",
+"example_ja": "提出する前にエッセイから余分な語を削りなさい。",
+"level": 3,
+"derived": [
+"redundancy 名 冗長"
+],
+"dj": [
+"不可欠な",
+"難解な",
+"古い"
+],
+"de": [
+"abundant",
+"resident",
+"relevant"
+]
+},
+{
+"word": "arduous",
+"pos": "形",
+"meaning": "骨の折れる、困難な",
+"ipa": "/ˈɑːrdʒuəs/",
+"example": "The climbers faced an arduous journey up the steep mountain.",
+"form": "arduous",
+"example_ja": "登山者たちは険しい山を登る骨の折れる旅に直面した。",
+"level": 3,
+"derived": [],
+"dj": [
+"楽しい",
+"短い",
+"危険のない"
+],
+"de": [
+"ardent",
+"ambiguous",
+"adjacent"
+]
+},
+{
+"word": "gloomy",
+"pos": "形",
+"meaning": "憂うつな、薄暗い",
+"ipa": "/ˈɡluːmi/",
+"example": "The gloomy weather made everyone feel tired and sad.",
+"form": "gloomy",
+"example_ja": "どんよりした天気でみんなが疲れて悲しい気分になった。",
+"level": 2,
+"derived": [
+"gloom 名 暗闇、憂うつ"
+],
+"dj": [
+"陽気な",
+"寒い",
+"穏やかな"
+],
+"de": [
+"glossy",
+"grumpy",
+"groggy"
+]
+},
+{
+"word": "vigorous",
+"pos": "形",
+"meaning": "精力的な、活発な",
+"ipa": "/ˈvɪɡərəs/",
+"example": "Vigorous exercise is good for both the body and the mind.",
+"form": "Vigorous",
+"example_ja": "激しい運動は心身の両方によい。",
+"level": 3,
+"derived": [
+"vigor 名 活力",
+"vigorously 副 精力的に"
+],
+"dj": [
+"弱々しい",
+"慎重な",
+"単調な"
+],
+"de": [
+"rigorous",
+"virtuous",
+"vicious"
+]
+},
+{
+"word": "abrupt",
+"pos": "形",
+"meaning": "突然の、ぶっきらぼうな",
+"ipa": "/əˈbrʌpt/",
+"example": "The meeting came to an abrupt end when the power went out.",
+"form": "abrupt",
+"example_ja": "停電で会議は突然終わった。",
+"level": 3,
+"derived": [
+"abruptly 副 突然に"
+],
+"dj": [
+"緩やかな",
+"予定通りの",
+"丁寧な"
+],
+"de": [
+"corrupt",
+"erupt",
+"absurd"
+]
+},
+{
+"word": "benign",
+"pos": "形",
+"meaning": "良性の、優しい",
+"ipa": "/bɪˈnaɪn/",
+"example": "The doctor said the tumor was benign and not dangerous.",
+"form": "benign",
+"example_ja": "医者はその腫瘍は良性で危険ではないと言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"悪性の",
+"慢性の",
+"遺伝性の"
+],
+"de": [
+"benefit",
+"bygone",
+"design"
+]
+},
+{
+"word": "malicious",
+"pos": "形",
+"meaning": "悪意のある",
+"ipa": "/məˈlɪʃəs/",
+"example": "The company was damaged by malicious rumors spread online.",
+"form": "malicious",
+"example_ja": "その会社はネットで広まった悪意あるうわさで打撃を受けた。",
+"level": 3,
+"derived": [
+"malice 名 悪意"
+],
+"dj": [
+"善意の",
+"根拠のない",
+"匿名の"
+],
+"de": [
+"delicious",
+"suspicious",
+"ambitious"
+]
+},
+{
+"word": "cautious",
+"pos": "形",
+"meaning": "用心深い、慎重な",
+"ipa": "/ˈkɔːʃəs/",
+"example": "Be cautious when you cross the road at night.",
+"form": "cautious",
+"example_ja": "夜に道路を渡るときは用心しなさい。",
+"level": 2,
+"derived": [
+"caution 名 用心",
+"cautiously 副 慎重に"
+],
+"dj": [
+"大胆な",
+"親切な",
+"気まぐれな"
+],
+"de": [
+"curious",
+"anxious",
+"cautionary"
+]
+},
+{
+"word": "conspicuous",
+"pos": "形",
+"meaning": "目立つ、顕著な",
+"ipa": "/kənˈspɪkjuəs/",
+"example": "Her bright red coat made her conspicuous in the crowd.",
+"form": "conspicuous",
+"example_ja": "真っ赤なコートのせいで彼女は群衆の中で目立った。",
+"level": 3,
+"derived": [
+"conspicuously 副 目立って"
+],
+"dj": [
+"目立たない",
+"疑わしい",
+"陰気な"
+],
+"de": [
+"suspicious",
+"continuous",
+"inconspicuous"
+]
+},
+{
+"word": "gullible",
+"pos": "形",
+"meaning": "だまされやすい",
+"ipa": "/ˈɡʌləbl/",
+"example": "Gullible people often lose money to online scams.",
+"form": "Gullible",
+"example_ja": "だまされやすい人はよくネット詐欺でお金を失う。",
+"level": 3,
+"derived": [
+"gullibility 名 だまされやすさ"
+],
+"dj": [
+"疑い深い",
+"賢い",
+"頑固な"
+],
+"de": [
+"gullet",
+"credible",
+"edible"
+]
+},
+{
+"word": "desolate",
+"pos": "形",
+"meaning": "荒涼とした、わびしい",
+"ipa": "/ˈdesələt/",
+"example": "The village looked desolate after everyone had moved away.",
+"form": "desolate",
+"example_ja": "みんなが引っ越した後、その村は荒涼として見えた。",
+"level": 3,
+"derived": [
+"desolation 名 荒廃"
+],
+"dj": [
+"にぎやかな",
+"肥沃な",
+"美しい"
+],
+"de": [
+"isolate",
+"resolute",
+"dissolute"
+]
+},
+{
+"word": "dire",
+"pos": "形",
+"meaning": "悲惨な、差し迫った",
+"ipa": "/daɪr/",
+"example": "The flood left thousands of people in dire need of help.",
+"form": "dire",
+"example_ja": "洪水で何千人もの人が切実に助けを必要とする状況に陥った。",
+"level": 3,
+"derived": [],
+"dj": [
+"ささいな",
+"喜ばしい",
+"直接の"
+],
+"de": [
+"dim",
+"dear",
+"direct"
+]
+},
+{
+"word": "enormous",
+"pos": "形",
+"meaning": "巨大な、莫大な",
+"ipa": "/ɪˈnɔːrməs/",
+"example": "The company made an enormous profit last year.",
+"form": "enormous",
+"example_ja": "その会社は昨年莫大な利益を上げた。",
+"level": 2,
+"derived": [
+"enormously 副 非常に"
+],
+"dj": [
+"わずかな",
+"正常な",
+"不規則な"
+],
+"de": [
+"enormity",
+"normal",
+"ominous"
+]
+},
+{
+"word": "erratic",
+"pos": "形",
+"meaning": "不規則な、気まぐれな",
+"ipa": "/ɪˈrætɪk/",
+"example": "The patient's heartbeat became erratic during the operation.",
+"form": "erratic",
+"example_ja": "手術中、患者の心拍が不規則になった。",
+"level": 3,
+"derived": [
+"erratically 副 不規則に"
+],
+"dj": [
+"安定した",
+"力強い",
+"弱い"
+],
+"de": [
+"ecstatic",
+"aromatic",
+"erotic"
+]
+},
+{
+"word": "fertile",
+"pos": "形",
+"meaning": "肥沃な、多産の",
+"ipa": "/ˈfɝːtl/",
+"example": "The river valley has fertile soil that is ideal for farming.",
+"form": "fertile",
+"example_ja": "その川の谷は農業に理想的な肥沃な土壌を持つ。",
+"level": 3,
+"derived": [
+"fertility 名 肥沃さ"
+],
+"dj": [
+"不毛な",
+"湿った",
+"石の多い"
+],
+"de": [
+"fragile",
+"futile",
+"hostile"
+]
+},
+{
+"word": "frail",
+"pos": "形",
+"meaning": "虚弱な、もろい",
+"ipa": "/freɪl/",
+"example": "My grandfather has become frail since he turned ninety.",
+"form": "frail",
+"example_ja": "祖父は90歳になってから体が弱くなった。",
+"level": 3,
+"derived": [
+"frailty 名 虚弱"
+],
+"dj": [
+"たくましい",
+"陽気な",
+"年老いた"
+],
+"de": [
+"fail",
+"trail",
+"frank"
+]
+},
+{
+"word": "futile",
+"pos": "形",
+"meaning": "無駄な、むなしい",
+"ipa": "/ˈfjuːtl/",
+"example": "Their efforts to stop the fire were futile.",
+"form": "futile",
+"example_ja": "火を止めようとする彼らの努力は無駄だった。",
+"level": 3,
+"derived": [
+"futility 名 無益"
+],
+"dj": [
+"有益な",
+"勇敢な",
+"必死の"
+],
+"de": [
+"fertile",
+"subtle",
+"fatal"
+]
+},
+{
+"word": "grave",
+"pos": "形",
+"meaning": "重大な、深刻な",
+"ipa": "/ɡreɪv/",
+"example": "The doctor looked grave as he explained the situation.",
+"form": "grave",
+"example_ja": "医者は状況を説明するとき深刻な顔つきだった。",
+"level": 3,
+"derived": [
+"gravity 名 重大さ"
+],
+"dj": [
+"軽微な",
+"親しみやすい",
+"退屈な"
+],
+"de": [
+"brave",
+"grace",
+"gradual"
+]
+},
+{
+"word": "haphazard",
+"pos": "形",
+"meaning": "行き当たりばったりの",
+"ipa": "/hæpˈhæzərd/",
+"example": "The books were piled in a haphazard way on the floor.",
+"form": "haphazard",
+"example_ja": "本は床の上に無造作に積み上げられていた。",
+"level": 3,
+"derived": [
+"haphazardly 副 無計画に"
+],
+"dj": [
+"計画的な",
+"整然とした",
+"危険な"
+],
+"de": [
+"hapless",
+"hazardous",
+"harmful"
+]
+},
+{
+"word": "hasty",
+"pos": "形",
+"meaning": "急ぎの、軽率な",
+"ipa": "/ˈheɪsti/",
+"example": "Don't make a hasty decision before you hear all the facts.",
+"form": "hasty",
+"example_ja": "すべての事実を聞く前に軽率な決断をしてはいけない。",
+"level": 2,
+"derived": [
+"haste 名 急ぎ",
+"hastily 副 急いで"
+],
+"dj": [
+"慎重な",
+"遅い",
+"正しい"
+],
+"de": [
+"tasty",
+"hardy",
+"nasty"
+]
+},
+{
+"word": "impartial",
+"pos": "形",
+"meaning": "公平な、偏らない",
+"ipa": "/ɪmˈpɑːrʃl/",
+"example": "A judge must remain impartial throughout the trial.",
+"form": "impartial",
+"example_ja": "裁判官は裁判の間ずっと公平でなければならない。",
+"level": 3,
+"derived": [
+"impartiality 名 公平"
+],
+"dj": [
+"偏った",
+"全体の",
+"不完全な"
+],
+"de": [
+"imperial",
+"partial",
+"impatient"
+]
+},
+{
+"word": "imminent",
+"pos": "形",
+"meaning": "差し迫った",
+"ipa": "/ˈɪmɪnənt/",
+"example": "Dark clouds warned us that a storm was imminent.",
+"form": "imminent",
+"example_ja": "暗い雲は嵐が差し迫っていることを知らせていた。",
+"level": 3,
+"derived": [
+"imminence 名 切迫"
+],
+"dj": [
+"遠い将来の",
+"著名な",
+"避けられた"
+],
+"de": [
+"eminent",
+"prominent",
+"immanent"
+]
+},
+{
+"word": "impulsive",
+"pos": "形",
+"meaning": "衝動的な",
+"ipa": "/ɪmˈpʌlsɪv/",
+"example": "He regretted his impulsive purchase of an expensive watch.",
+"form": "impulsive",
+"example_ja": "彼は高価な腕時計を衝動買いしたことを後悔した。",
+"level": 3,
+"derived": [
+"impulsively 副 衝動的に"
+],
+"dj": [
+"計画的な",
+"消極的な",
+"理性的な"
+],
+"de": [
+"expulsive",
+"repulsive",
+"impetuous"
+]
+},
+{
+"word": "indifferent",
+"pos": "形",
+"meaning": "無関心な",
+"ipa": "/ɪnˈdɪfrənt/",
+"example": "Many young people seem indifferent to politics.",
+"form": "indifferent",
+"example_ja": "多くの若者は政治に無関心なようだ。",
+"level": 3,
+"derived": [
+"indifference 名 無関心"
+],
+"dj": [
+"熱心な",
+"敏感な",
+"同一の"
+],
+"de": [
+"different",
+"independent",
+"inefficient"
+]
+},
+{
+"word": "indigenous",
+"pos": "形",
+"meaning": "土着の、固有の",
+"ipa": "/ɪnˈdɪdʒənəs/",
+"example": "The indigenous people of the island have lived there for centuries.",
+"form": "indigenous",
+"example_ja": "その島の先住民は何世紀もそこで暮らしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"外来の",
+"国際的な",
+"巧妙な"
+],
+"de": [
+"ingenious",
+"indigent",
+"ingenuous"
+]
+},
+{
+"word": "infinite",
+"pos": "形",
+"meaning": "無限の、果てしない",
+"ipa": "/ˈɪnfɪnət/",
+"example": "The universe seems to offer infinite possibilities for discovery.",
+"form": "infinite",
+"example_ja": "宇宙は発見への無限の可能性を与えてくれるように思える。",
+"level": 2,
+"derived": [
+"infinity 名 無限"
+],
+"dj": [
+"有限の",
+"ごく小さな",
+"明確な"
+],
+"de": [
+"definite",
+"infinitive",
+"infant"
+]
+},
+{
+"word": "inquisitive",
+"pos": "形",
+"meaning": "好奇心の強い、詮索好きな",
+"ipa": "/ɪnˈkwɪzətɪv/",
+"example": "Children are naturally inquisitive and ask many questions.",
+"form": "inquisitive",
+"example_ja": "子どもは生まれつき好奇心が強く、たくさん質問する。",
+"level": 3,
+"derived": [
+"inquire 動 尋ねる"
+],
+"dj": [
+"無関心な",
+"内気な",
+"疑い深い"
+],
+"de": [
+"acquisitive",
+"exquisite",
+"inclusive"
+]
+},
+{
+"word": "keen",
+"pos": "形",
+"meaning": "熱心な、鋭い",
+"ipa": "/kiːn/",
+"example": "She has a keen interest in Japanese history.",
+"form": "keen",
+"example_ja": "彼女は日本史に強い関心を持っている。",
+"level": 2,
+"derived": [
+"keenly 副 鋭く"
+],
+"dj": [
+"冷淡な",
+"鈍い",
+"わずかな"
+],
+"de": [
+"keep",
+"kind",
+"clean"
+]
+},
+{
+"word": "lethal",
+"pos": "形",
+"meaning": "致命的な",
+"ipa": "/ˈliːθl/",
+"example": "Even a small amount of this poison can be lethal.",
+"form": "lethal",
+"example_ja": "この毒はごく少量でも致命的になりうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"無害な",
+"強力な",
+"一時的な"
+],
+"de": [
+"lethargic",
+"legal",
+"literal"
+]
+},
+{
+"word": "lofty",
+"pos": "形",
+"meaning": "高尚な、非常に高い",
+"ipa": "/ˈlɔːfti/",
+"example": "The young man had lofty goals of ending world hunger.",
+"form": "lofty",
+"example_ja": "その青年は世界の飢餓をなくすという高い志を持っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"卑近な",
+"現実的な",
+"短期の"
+],
+"de": [
+"loyal",
+"lowly",
+"lonely"
+]
+},
+{
+"word": "mediocre",
+"pos": "形",
+"meaning": "平凡な、並以下の",
+"ipa": "/ˌmiːdiˈoʊkər/",
+"example": "The restaurant's food was mediocre and the service was slow.",
+"form": "mediocre",
+"example_ja": "そのレストランの料理は平凡で、サービスも遅かった。",
+"level": 3,
+"derived": [
+"mediocrity 名 凡庸"
+],
+"dj": [
+"卓越した",
+"中程度の",
+"極端な"
+],
+"de": [
+"medieval",
+"immediate",
+"moderate"
+]
+},
+{
+"word": "momentous",
+"pos": "形",
+"meaning": "重大な",
+"ipa": "/moʊˈmentəs/",
+"example": "The signing of the treaty was a momentous event in history.",
+"form": "momentous",
+"example_ja": "その条約の調印は歴史上の重大な出来事だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"一瞬の",
+"ささいな",
+"騒がしい"
+],
+"de": [
+"momentary",
+"tremendous",
+"monotonous"
+]
+},
+{
+"word": "naive",
+"pos": "形",
+"meaning": "世間知らずの、純真な",
+"ipa": "/naɪˈiːv/",
+"example": "It was naive of us to believe everything he said.",
+"form": "naive",
+"example_ja": "彼の言うことをすべて信じたのは私たちが世間知らずだった。",
+"level": 3,
+"derived": [
+"naivety 名 単純さ"
+],
+"dj": [
+"老練な",
+"利己的な",
+"冷酷な"
+],
+"de": [
+"native",
+"naval",
+"nasty"
+]
+},
+{
+"word": "negligible",
+"pos": "形",
+"meaning": "無視できるほどの、わずかな",
+"ipa": "/ˈneɡlɪdʒəbl/",
+"example": "The difference between the two results was negligible.",
+"form": "negligible",
+"example_ja": "二つの結果の差はごくわずかだった。",
+"level": 3,
+"derived": [
+"negligence 名 怠慢"
+],
+"dj": [
+"重大な",
+"許しがたい",
+"測定不能の"
+],
+"de": [
+"negligent",
+"eligible",
+"legible"
+]
+},
+{
+"word": "noble",
+"pos": "形",
+"meaning": "高貴な、気高い",
+"ipa": "/ˈnoʊbl/",
+"example": "It was a noble act to give up his seat for the old woman.",
+"form": "noble",
+"example_ja": "老婦人に席を譲ったのは気高い行いだった。",
+"level": 2,
+"derived": [
+"nobility 名 高貴さ"
+],
+"dj": [
+"卑しい",
+"古い",
+"勇ましい"
+],
+"de": [
+"novel",
+"noisy",
+"notable"
+]
+},
+{
+"word": "numerous",
+"pos": "形",
+"meaning": "数多くの",
+"ipa": "/ˈnuːmərəs/",
+"example": "Numerous studies have shown that sleep improves memory.",
+"form": "Numerous",
+"example_ja": "数多くの研究が、睡眠が記憶を高めることを示している。",
+"level": 2,
+"derived": [],
+"dj": [
+"ごくわずかな",
+"数字の",
+"独特の"
+],
+"de": [
+"numeral",
+"humorous",
+"enormous"
+]
+},
+{
+"word": "obstinate",
+"pos": "形",
+"meaning": "頑固な",
+"ipa": "/ˈɑːbstɪnət/",
+"example": "The obstinate old man refused to change his mind.",
+"form": "obstinate",
+"example_ja": "頑固な老人は考えを変えようとしなかった。",
+"level": 3,
+"derived": [
+"obstinacy 名 頑固さ"
+],
+"dj": [
+"従順な",
+"勤勉な",
+"優柔不断な"
+],
+"de": [
+"obsolete",
+"abstinent",
+"obscene"
+]
+},
+{
+"word": "ominous",
+"pos": "形",
+"meaning": "不吉な",
+"ipa": "/ˈɑːmɪnəs/",
+"example": "An ominous silence filled the room after the announcement.",
+"form": "ominous",
+"example_ja": "発表の後、不吉な静けさが部屋を満たした。",
+"level": 3,
+"derived": [],
+"dj": [
+"縁起のよい",
+"穏やかな",
+"重苦しくない"
+],
+"de": [
+"omnivorous",
+"enormous",
+"anonymous"
+]
+},
+{
+"word": "opaque",
+"pos": "形",
+"meaning": "不透明な、不明瞭な",
+"ipa": "/oʊˈpeɪk/",
+"example": "The windows were made of opaque glass for privacy.",
+"form": "opaque",
+"example_ja": "窓はプライバシーのため不透明なガラスでできていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"透明な",
+"割れにくい",
+"着色された"
+],
+"de": [
+"oblique",
+"antique",
+"opaline"
+]
+},
+{
+"word": "optimal",
+"pos": "形",
+"meaning": "最適の、最善の",
+"ipa": "/ˈɑːptɪməl/",
+"example": "Sleeping eight hours is optimal for most teenagers.",
+"form": "optimal",
+"example_ja": "ほとんどの十代にとって8時間睡眠が最適だ。",
+"level": 3,
+"derived": [
+"optimize 動 〜を最適化する"
+],
+"dj": [
+"最悪の",
+"平均的な",
+"任意の"
+],
+"de": [
+"optional",
+"optimistic",
+"minimal"
+]
+},
+{
+"word": "peculiar",
+"pos": "形",
+"meaning": "奇妙な、独特の",
+"ipa": "/pɪˈkjuːljər/",
+"example": "There was a peculiar smell coming from the kitchen.",
+"form": "peculiar",
+"example_ja": "台所から奇妙なにおいがしていた。",
+"level": 3,
+"derived": [
+"peculiarity 名 特徴、奇妙さ"
+],
+"dj": [
+"ありふれた",
+"心地よい",
+"腐った"
+],
+"de": [
+"particular",
+"familiar",
+"popular"
+]
+},
+{
+"word": "pessimistic",
+"pos": "形",
+"meaning": "悲観的な",
+"ipa": "/ˌpesɪˈmɪstɪk/",
+"example": "He is pessimistic about the future of the economy.",
+"form": "pessimistic",
+"example_ja": "彼は経済の将来について悲観的だ。",
+"level": 2,
+"derived": [
+"pessimism 名 悲観主義"
+],
+"dj": [
+"楽観的な",
+"現実的な",
+"無関心な"
+],
+"de": [
+"optimistic",
+"realistic",
+"pessimist"
+]
+},
+{
+"word": "precarious",
+"pos": "形",
+"meaning": "不安定な、危うい",
+"ipa": "/prɪˈkeriəs/",
+"example": "The climber was in a precarious position on the narrow ledge.",
+"form": "precarious",
+"example_ja": "登山者は狭い岩棚で危うい体勢にあった。",
+"level": 3,
+"derived": [],
+"dj": [
+"安全な",
+"事前の",
+"貴重な"
+],
+"de": [
+"previous",
+"precious",
+"vicarious"
+]
+},
+{
+"word": "radiant",
+"pos": "形",
+"meaning": "輝く、晴れやかな",
+"ipa": "/ˈreɪdiənt/",
+"example": "The bride looked radiant in her white dress.",
+"form": "radiant",
+"example_ja": "花嫁は白いドレスを着て輝いて見えた。",
+"level": 3,
+"derived": [
+"radiance 名 輝き"
+],
+"dj": [
+"青ざめた",
+"控えめな",
+"疲れた"
+],
+"de": [
+"radical",
+"gradient",
+"reluctant"
+]
+},
+{
+"word": "rash",
+"pos": "形",
+"meaning": "軽率な、無謀な",
+"ipa": "/ræʃ/",
+"example": "It would be rash to quit your job without another one.",
+"form": "rash",
+"example_ja": "次の仕事もなく辞めるのは軽率だろう。",
+"level": 3,
+"derived": [
+"rashly 副 軽率に"
+],
+"dj": [
+"慎重な",
+"正直な",
+"寛大な"
+],
+"de": [
+"rush",
+"raw",
+"rare"
+]
+},
+{
+"word": "reckless",
+"pos": "形",
+"meaning": "無謀な、向こう見ずな",
+"ipa": "/ˈrekləs/",
+"example": "Reckless driving causes many serious accidents every year.",
+"form": "Reckless",
+"example_ja": "無謀な運転が毎年多くの重大事故を引き起こしている。",
+"level": 3,
+"derived": [
+"recklessly 副 無謀に"
+],
+"dj": [
+"安全な",
+"遅い",
+"退屈な"
+],
+"de": [
+"careless",
+"restless",
+"relentless"
+]
+},
+{
+"word": "resolute",
+"pos": "形",
+"meaning": "断固とした、決意の固い",
+"ipa": "/ˈrezəluːt/",
+"example": "The team remained resolute even after losing three games.",
+"form": "resolute",
+"example_ja": "チームは3連敗した後も断固とした態度を保った。",
+"level": 3,
+"derived": [
+"resolutely 副 断固として"
+],
+"dj": [
+"優柔不断な",
+"楽観的な",
+"絶望した"
+],
+"de": [
+"absolute",
+"desolate",
+"resilient"
+]
+},
+{
+"word": "rigorous",
+"pos": "形",
+"meaning": "厳密な、厳しい",
+"ipa": "/ˈrɪɡərəs/",
+"example": "The new drug went through rigorous testing before approval.",
+"form": "rigorous",
+"example_ja": "その新薬は承認前に厳密な試験を受けた。",
+"level": 3,
+"derived": [
+"rigor 名 厳密さ"
+],
+"dj": [
+"いい加減な",
+"活発な",
+"短期間の"
+],
+"de": [
+"vigorous",
+"rigid",
+"ridiculous"
+]
+},
+{
+"word": "robust",
+"pos": "形",
+"meaning": "頑健な、しっかりした",
+"ipa": "/roʊˈbʌst/",
+"example": "The country has a robust economy with low unemployment.",
+"form": "robust",
+"example_ja": "その国は失業率が低く、堅調な経済を持つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"脆弱な",
+"不安定な",
+"新興の"
+],
+"de": [
+"rubbish",
+"robot",
+"rustic"
+]
+},
+{
+"word": "scant",
+"pos": "形",
+"meaning": "乏しい、わずかな",
+"ipa": "/skænt/",
+"example": "There is scant evidence that the plan will succeed.",
+"form": "scant",
+"example_ja": "その計画が成功する証拠はほとんどない。",
+"level": 3,
+"derived": [
+"scanty 形 乏しい"
+],
+"dj": [
+"十分な",
+"明白な",
+"疑わしい"
+],
+"de": [
+"scan",
+"scent",
+"slant"
+]
+},
+{
+"word": "serene",
+"pos": "形",
+"meaning": "穏やかな、落ち着いた",
+"ipa": "/səˈriːn/",
+"example": "The lake was serene in the early morning light.",
+"form": "serene",
+"example_ja": "早朝の光の中で湖は穏やかだった。",
+"level": 3,
+"derived": [
+"serenity 名 平穏"
+],
+"dj": [
+"荒れた",
+"冷たい",
+"深い"
+],
+"de": [
+"severe",
+"sincere",
+"scene"
+]
+},
+{
+"word": "shrewd",
+"pos": "形",
+"meaning": "抜け目ない、賢明な",
+"ipa": "/ʃruːd/",
+"example": "She is a shrewd businesswoman who rarely makes mistakes.",
+"form": "shrewd",
+"example_ja": "彼女は抜け目のない実業家で、めったに間違えない。",
+"level": 3,
+"derived": [
+"shrewdly 副 抜け目なく"
+],
+"dj": [
+"愚かな",
+"正直な",
+"傲慢な"
+],
+"de": [
+"shrug",
+"crude",
+"stern"
+]
+},
+{
+"word": "sluggish",
+"pos": "形",
+"meaning": "鈍い、不振の",
+"ipa": "/ˈslʌɡɪʃ/",
+"example": "The sluggish economy made it hard for graduates to find jobs.",
+"form": "sluggish",
+"example_ja": "不振の経済のせいで卒業生は仕事を見つけにくかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"活況の",
+"不安定な",
+"急激な"
+],
+"de": [
+"slight",
+"sloppy",
+"selfish"
+]
+},
+{
+"word": "sober",
+"pos": "形",
+"meaning": "しらふの、真面目な",
+"ipa": "/ˈsoʊbər/",
+"example": "He stayed sober all evening because he had to drive home.",
+"form": "sober",
+"example_ja": "彼は車で帰らねばならないので、一晩中しらふでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"酔った",
+"陽気な",
+"孤独な"
+],
+"de": [
+"sombre",
+"solar",
+"sour"
+]
+},
+{
+"word": "solemn",
+"pos": "形",
+"meaning": "厳粛な、まじめな",
+"ipa": "/ˈsɑːləm/",
+"example": "The ceremony was a solemn occasion for the whole town.",
+"form": "solemn",
+"example_ja": "その式典は町全体にとって厳粛な行事だった。",
+"level": 3,
+"derived": [
+"solemnly 副 厳かに"
+],
+"dj": [
+"陽気な",
+"単独の",
+"豪華な"
+],
+"de": [
+"solitary",
+"sullen",
+"salient"
+]
+},
+{
+"word": "sturdy",
+"pos": "形",
+"meaning": "頑丈な、丈夫な",
+"ipa": "/ˈstɝːdi/",
+"example": "We built a sturdy shelter with logs and branches.",
+"form": "sturdy",
+"example_ja": "私たちは丸太と枝で頑丈な避難小屋を作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"華奢な",
+"大きな",
+"快適な"
+],
+"de": [
+"steady",
+"stable",
+"shady"
+]
+},
+{
+"word": "stubborn",
+"pos": "形",
+"meaning": "頑固な、強情な",
+"ipa": "/ˈstʌbərn/",
+"example": "My brother is too stubborn to admit he was wrong.",
+"form": "stubborn",
+"example_ja": "兄は頑固すぎて自分の間違いを認めない。",
+"level": 2,
+"derived": [
+"stubbornly 副 頑固に"
+],
+"dj": [
+"素直な",
+"臆病な",
+"怠け者の"
+],
+"de": [
+"stable",
+"stumble",
+"sturdy"
+]
+},
+{
+"word": "superficial",
+"pos": "形",
+"meaning": "表面的な、浅薄な",
+"ipa": "/ˌsuːpərˈfɪʃl/",
+"example": "The report gave only a superficial analysis of the problem.",
+"form": "superficial",
+"example_ja": "その報告書は問題について表面的な分析しかしていなかった。",
+"level": 3,
+"derived": [
+"superficially 副 表面的に"
+],
+"dj": [
+"徹底した",
+"最高の",
+"人工の"
+],
+"de": [
+"superior",
+"artificial",
+"superfluous"
+]
+},
+{
+"word": "superfluous",
+"pos": "形",
+"meaning": "余計な、不必要な",
+"ipa": "/suːˈpɝːfluəs/",
+"example": "Delete any superfluous details from your summary.",
+"form": "superfluous",
+"example_ja": "要約から余計な詳細は削除しなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"不可欠な",
+"流れるような",
+"豪華な"
+],
+"de": [
+"superficial",
+"influential",
+"fluent"
+]
+},
+{
+"word": "susceptible",
+"pos": "形",
+"meaning": "影響されやすい、かかりやすい",
+"ipa": "/səˈseptəbl/",
+"example": "Young children are susceptible to colds in winter.",
+"form": "susceptible",
+"example_ja": "幼い子どもは冬に風邪をひきやすい。",
+"level": 3,
+"derived": [],
+"dj": [
+"免疫のある",
+"受け入れがたい",
+"疑い深い"
+],
+"de": [
+"suspicious",
+"acceptable",
+"perceptible"
+]
+},
+{
+"word": "sympathetic",
+"pos": "形",
+"meaning": "同情的な、好意的な",
+"ipa": "/ˌsɪmpəˈθetɪk/",
+"example": "My teacher was sympathetic when I told her about my problems.",
+"form": "sympathetic",
+"example_ja": "私が悩みを話すと、先生は同情的だった。",
+"level": 2,
+"derived": [
+"sympathy 名 同情",
+"sympathize 動 同情する"
+],
+"dj": [
+"冷淡な",
+"似ている",
+"皮肉な"
+],
+"de": [
+"empathetic",
+"synthetic",
+"pathetic"
+]
+},
+{
+"word": "tentative",
+"pos": "形",
+"meaning": "仮の、ためらいがちな",
+"ipa": "/ˈtentətɪv/",
+"example": "We made a tentative plan for the trip but nothing is final.",
+"form": "tentative",
+"example_ja": "旅行の仮の計画を立てたが、確定したものは何もない。",
+"level": 3,
+"derived": [
+"tentatively 副 仮に"
+],
+"dj": [
+"最終的な",
+"野心的な",
+"完全な"
+],
+"de": [
+"tenacious",
+"attentive",
+"tenuous"
+]
+},
+{
+"word": "timid",
+"pos": "形",
+"meaning": "臆病な、内気な",
+"ipa": "/ˈtɪmɪd/",
+"example": "The timid boy was afraid to speak in front of the class.",
+"form": "timid",
+"example_ja": "臆病な少年はクラスの前で話すのを怖がった。",
+"level": 3,
+"derived": [
+"timidly 副 おずおずと"
+],
+"dj": [
+"勇敢な",
+"無礼な",
+"賢い"
+],
+"de": [
+"tepid",
+"timer",
+"humid"
+]
+},
+{
+"word": "tranquil",
+"pos": "形",
+"meaning": "穏やかな、静かな",
+"ipa": "/ˈtræŋkwɪl/",
+"example": "They enjoyed a tranquil weekend in a quiet mountain village.",
+"form": "tranquil",
+"example_ja": "彼らは静かな山村で穏やかな週末を楽しんだ。",
+"level": 3,
+"derived": [
+"tranquility 名 静けさ"
+],
+"dj": [
+"騒がしい",
+"退屈な",
+"不気味な"
+],
+"de": [
+"trivial",
+"tragic",
+"tropical"
+]
+},
+{
+"word": "turbulent",
+"pos": "形",
+"meaning": "荒れた、動乱の",
+"ipa": "/ˈtɝːbjələnt/",
+"example": "The country went through a turbulent period of political change.",
+"form": "turbulent",
+"example_ja": "その国は政治変革の動乱の時期を経験した。",
+"level": 3,
+"derived": [
+"turbulence 名 乱気流、動乱"
+],
+"dj": [
+"平穏な",
+"長い",
+"豊かな"
+],
+"de": [
+"turbine",
+"truculent",
+"translucent"
+]
+},
+{
+"word": "unanimous",
+"pos": "形",
+"meaning": "満場一致の",
+"ipa": "/juˈnænɪməs/",
+"example": "The committee reached a unanimous decision after a short discussion.",
+"form": "unanimous",
+"example_ja": "委員会は短い議論の後、満場一致の決定に達した。",
+"level": 3,
+"derived": [
+"unanimously 副 満場一致で"
+],
+"dj": [
+"多数決の",
+"匿名の",
+"物議をかもす"
+],
+"de": [
+"anonymous",
+"enormous",
+"unique"
+]
+},
+{
+"word": "vacant",
+"pos": "形",
+"meaning": "空いている、空虚な",
+"ipa": "/ˈveɪkənt/",
+"example": "There are no vacant rooms at the hotel tonight.",
+"form": "vacant",
+"example_ja": "今夜そのホテルに空室はない。",
+"level": 2,
+"derived": [
+"vacancy 名 空き"
+],
+"dj": [
+"満員の",
+"清潔な",
+"高級な"
+],
+"de": [
+"vacuum",
+"valiant",
+"variant"
+]
+},
+{
+"word": "vain",
+"pos": "形",
+"meaning": "無駄な、うぬぼれの強い",
+"ipa": "/veɪn/",
+"example": "They made a vain attempt to save the old building.",
+"form": "vain",
+"example_ja": "彼らは古い建物を救おうとして無駄な試みをした。",
+"level": 3,
+"derived": [
+"vanity 名 虚栄心"
+],
+"dj": [
+"有効な",
+"勇敢な",
+"謙虚な"
+],
+"de": [
+"vein",
+"vague",
+"main"
+]
+},
+{
+"word": "verbose",
+"pos": "形",
+"meaning": "冗長な、口数の多い",
+"ipa": "/vɝːˈboʊs/",
+"example": "His verbose report was too long for anyone to read.",
+"form": "verbose",
+"example_ja": "彼の冗長な報告書は長すぎて誰も読めなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"簡潔な",
+"口頭の",
+"正確な"
+],
+"de": [
+"verbal",
+"adverse",
+"versatile"
+]
+},
+{
+"word": "vulgar",
+"pos": "形",
+"meaning": "下品な、俗悪な",
+"ipa": "/ˈvʌlɡər/",
+"example": "The comedian was criticized for his vulgar jokes on TV.",
+"form": "vulgar",
+"example_ja": "そのコメディアンはテレビでの下品な冗談を批判された。",
+"level": 3,
+"derived": [
+"vulgarity 名 下品さ"
+],
+"dj": [
+"上品な",
+"古典的な",
+"国民的な"
+],
+"de": [
+"vulnerable",
+"regular",
+"singular"
+]
+},
+{
+"word": "wary",
+"pos": "形",
+"meaning": "用心深い、警戒した",
+"ipa": "/ˈweri/",
+"example": "Be wary of strangers who offer you free gifts online.",
+"form": "wary",
+"example_ja": "ネットで無料の贈り物を申し出る見知らぬ人には警戒しなさい。",
+"level": 3,
+"derived": [
+"warily 副 用心して"
+],
+"dj": [
+"疲れた",
+"無防備な",
+"気前のよい"
+],
+"de": [
+"weary",
+"wavy",
+"warm"
+]
+},
+{
+"word": "wholesome",
+"pos": "形",
+"meaning": "健康的な、健全な",
+"ipa": "/ˈhoʊlsəm/",
+"example": "The school serves wholesome meals made with fresh vegetables.",
+"form": "wholesome",
+"example_ja": "その学校は新鮮な野菜を使った健康的な食事を出している。",
+"level": 3,
+"derived": [],
+"dj": [
+"有害な",
+"高価な",
+"不完全な"
+],
+"de": [
+"handsome",
+"wholly",
+"awesome"
+]
+},
+{
+"word": "wretched",
+"pos": "形",
+"meaning": "みじめな、ひどい",
+"ipa": "/ˈretʃɪd/",
+"example": "The refugees lived in wretched conditions in the camp.",
+"form": "wretched",
+"example_ja": "難民たちはキャンプでみじめな状況で暮らしていた。",
+"level": 3,
+"derived": [
+"wretchedly 副 みじめに"
+],
+"dj": [
+"快適な",
+"仮設の",
+"清潔な"
+],
+"de": [
+"wicked",
+"stretched",
+"reached"
+]
+},
+{
+"word": "zealous",
+"pos": "形",
+"meaning": "熱心な、熱狂的な",
+"ipa": "/ˈzeləs/",
+"example": "The zealous volunteers worked day and night to help the victims.",
+"form": "zealous",
+"example_ja": "熱心なボランティアたちは被災者を助けるため昼夜働いた。",
+"level": 3,
+"derived": [
+"zeal 名 熱意"
+],
+"dj": [
+"冷淡な",
+"嫉妬深い",
+"退屈した"
+],
+"de": [
+"jealous",
+"zesty",
+"callous"
+]
+},
+{
+"word": "adept",
+"pos": "形",
+"meaning": "熟達した、巧みな",
+"ipa": "/əˈdept/",
+"example": "She is adept at solving complex math problems quickly.",
+"form": "adept",
+"example_ja": "彼女は複雑な数学の問題を素早く解くのに長けている。",
+"level": 3,
+"derived": [],
+"dj": [
+"不器用な",
+"熱心な",
+"適応した"
+],
+"de": [
+"adopt",
+"adapt",
+"adjust"
+]
+},
+{
+"word": "ample",
+"pos": "形",
+"meaning": "十分な、広々とした",
+"ipa": "/ˈæmpl/",
+"example": "There is ample space in the car for all our luggage.",
+"form": "ample",
+"example_ja": "車には私たちの荷物すべてを入れる十分な広さがある。",
+"level": 3,
+"derived": [
+"amply 副 十分に"
+],
+"dj": [
+"窮屈な",
+"単純な",
+"高価な"
+],
+"de": [
+"amiable",
+"apt",
+"ambitious"
+]
+},
+{
+"word": "austere",
+"pos": "形",
+"meaning": "厳格な、質素な",
+"ipa": "/ɔːˈstɪr/",
+"example": "The monks lead an austere life with very few possessions.",
+"form": "austere",
+"example_ja": "修道士たちはほとんど持ち物のない質素な生活を送る。",
+"level": 3,
+"derived": [
+"austerity 名 緊縮、簡素"
+],
+"dj": [
+"贅沢な",
+"陽気な",
+"自由な"
+],
+"de": [
+"austral",
+"aesthetic",
+"sincere"
+]
+},
+{
+"word": "bleak",
+"pos": "形",
+"meaning": "荒涼とした、暗い",
+"ipa": "/bliːk/",
+"example": "The economic outlook for next year looks bleak.",
+"form": "bleak",
+"example_ja": "来年の経済の見通しは暗い。",
+"level": 3,
+"derived": [
+"bleakly 副 暗く"
+],
+"dj": [
+"明るい",
+"不確かな",
+"穏やかな"
+],
+"de": [
+"bleach",
+"blank",
+"break"
+]
+},
+{
+"word": "brisk",
+"pos": "形",
+"meaning": "活発な、きびきびした",
+"ipa": "/brɪsk/",
+"example": "A brisk walk every morning keeps him healthy.",
+"form": "brisk",
+"example_ja": "毎朝の速足の散歩が彼を健康に保っている。",
+"level": 3,
+"derived": [
+"briskly 副 きびきびと"
+],
+"dj": [
+"ゆっくりした",
+"長い",
+"苦しい"
+],
+"de": [
+"brick",
+"risky",
+"brusque"
+]
+},
+{
+"word": "compulsory",
+"pos": "形",
+"meaning": "義務的な、必修の",
+"ipa": "/kəmˈpʌlsəri/",
+"example": "Education is compulsory for children between six and fifteen.",
+"form": "compulsory",
+"example_ja": "6歳から15歳の子どもには教育が義務である。",
+"level": 2,
+"derived": [
+"compulsion 名 強制"
+],
+"dj": [
+"任意の",
+"無料の",
+"高度な"
+],
+"de": [
+"compulsive",
+"complex",
+"compact"
+]
+},
+{
+"word": "dormant",
+"pos": "形",
+"meaning": "休眠中の、潜在的な",
+"ipa": "/ˈdɔːrmənt/",
+"example": "The volcano has been dormant for more than two hundred years.",
+"form": "dormant",
+"example_ja": "その火山は200年以上休眠状態にある。",
+"level": 3,
+"derived": [],
+"dj": [
+"活発な",
+"危険な",
+"巨大な"
+],
+"de": [
+"dominant",
+"dormitory",
+"dormer"
+]
+},
+{
+"word": "exquisite",
+"pos": "形",
+"meaning": "精巧な、絶妙な",
+"ipa": "/ɪkˈskwɪzɪt/",
+"example": "The museum displays exquisite pottery from ancient China.",
+"form": "exquisite",
+"example_ja": "その博物館は古代中国の精巧な陶器を展示している。",
+"level": 3,
+"derived": [
+"exquisitely 副 見事に"
+],
+"dj": [
+"粗雑な",
+"ありふれた",
+"高価すぎる"
+],
+"de": [
+"inquisitive",
+"requisite",
+"exclusive"
+]
+},
+{
+"word": "dubious",
+"pos": "形",
+"meaning": "疑わしい、怪しい",
+"ipa": "/ˈduːbiəs/",
+"example": "I am dubious about the claim that the medicine works for everyone.",
+"form": "dubious",
+"example_ja": "その薬が誰にでも効くという主張は疑わしいと思う。",
+"level": 3,
+"derived": [],
+"dj": [
+"確実な",
+"危険な",
+"有名な"
+],
+"de": [
+"devious",
+"obvious",
+"dumb"
+]
+},
+{
+"word": "fierce",
+"pos": "形",
+"meaning": "激しい、獰猛な",
+"ipa": "/fɪrs/",
+"example": "There was fierce competition for the few available jobs.",
+"form": "fierce",
+"example_ja": "わずかな求人をめぐって激しい競争があった。",
+"level": 2,
+"derived": [
+"fiercely 副 激しく"
+],
+"dj": [
+"穏やかな",
+"公正な",
+"不毛な"
+],
+"de": [
+"fence",
+"fertile",
+"fragile"
+]
+},
+{
+"word": "placid",
+"pos": "形",
+"meaning": "穏やかな、物静かな",
+"ipa": "/ˈplæsɪd/",
+"example": "The placid lake reflected the mountains like a mirror.",
+"form": "placid",
+"example_ja": "穏やかな湖は山々を鏡のように映していた。",
+"level": 3,
+"derived": [
+"placidly 副 穏やかに"
+],
+"dj": [
+"荒れた",
+"深い",
+"冷たい"
+],
+"de": [
+"plastic",
+"splendid",
+"rapid"
+]
+}
+]

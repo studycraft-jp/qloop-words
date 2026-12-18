@@ -1,0 +1,1614 @@
+[
+{
+"word": "nourish",
+"pos": "動",
+"meaning": "〜に栄養を与える、〜を育む",
+"ipa": "/ˈnɝːɪʃ/",
+"example": "Fresh vegetables nourish the body and help children grow strong.",
+"form": "nourish",
+"example_ja": "新鮮な野菜は体に栄養を与え、子どもが丈夫に育つのを助ける。",
+"level": 3,
+"derived": [
+"nourishment 名 栄養",
+"nourishing 形 栄養のある"
+],
+"dj": [
+"〜を禁止する",
+"〜を観察する",
+"〜を取り除く"
+],
+"de": [
+"flourish",
+"punish",
+"finish"
+]
+},
+{
+"word": "nuisance",
+"pos": "名",
+"meaning": "迷惑(な人・物)、厄介者",
+"ipa": "/ˈnuːsns/",
+"example": "Loud music late at night can be a real nuisance to the neighbors.",
+"form": "nuisance",
+"example_ja": "夜遅くの大音量の音楽は近所にとって本当に迷惑になりうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"必要性",
+"新聞",
+"通知"
+],
+"de": [
+"nuance",
+"nutrient",
+"sentence"
+]
+},
+{
+"word": "nonsense",
+"pos": "名",
+"meaning": "ばかげたこと、無意味な言葉",
+"ipa": "/ˈnɑːnsens/",
+"example": "He said the rumor was complete nonsense and refused to discuss it.",
+"form": "nonsense",
+"example_ja": "彼はそのうわさは全くのナンセンスだと言い、話し合うのを拒んだ。",
+"level": 2,
+"derived": [
+"nonsensical 形 ばかげた"
+],
+"dj": [
+"良識",
+"感覚",
+"常識"
+],
+"de": [
+"sense",
+"nuisance",
+"nonetheless"
+]
+},
+{
+"word": "naughty",
+"pos": "形",
+"meaning": "いたずらな、行儀の悪い",
+"ipa": "/ˈnɔːti/",
+"example": "The naughty boy hid his sister's shoes under the sofa.",
+"form": "naughty",
+"example_ja": "そのいたずらな男の子は姉の靴をソファの下に隠した。",
+"level": 2,
+"derived": [],
+"dj": [
+"内気な",
+"正直な",
+"疲れた"
+],
+"de": [
+"haughty",
+"nasty",
+"noisy"
+]
+},
+{
+"word": "navy",
+"pos": "名",
+"meaning": "海軍",
+"ipa": "/ˈneɪvi/",
+"example": "My grandfather served in the navy for twenty years.",
+"form": "navy",
+"example_ja": "祖父は20年間海軍に勤めた。",
+"level": 2,
+"derived": [
+"naval 形 海軍の"
+],
+"dj": [
+"空軍",
+"陸軍",
+"警察"
+],
+"de": [
+"nave",
+"wavy",
+"gravy"
+]
+},
+{
+"word": "neat",
+"pos": "形",
+"meaning": "きちんとした、整頓された",
+"ipa": "/niːt/",
+"example": "She keeps her desk neat and tidy even during exams.",
+"form": "neat",
+"example_ja": "彼女は試験中でも机をきちんと整頓している。",
+"level": 2,
+"derived": [
+"neatly 副 きちんと"
+],
+"dj": [
+"古い",
+"巨大な",
+"騒々しい"
+],
+"de": [
+"net",
+"next",
+"heat"
+]
+},
+{
+"word": "needle",
+"pos": "名",
+"meaning": "針",
+"ipa": "/ˈniːdl/",
+"example": "She threaded the needle and began to sew the button back on.",
+"form": "needle",
+"example_ja": "彼女は針に糸を通し、ボタンを縫い付け直し始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"糸",
+"はさみ",
+"布"
+],
+"de": [
+"noodle",
+"needy",
+"nettle"
+]
+},
+{
+"word": "nephew",
+"pos": "名",
+"meaning": "甥",
+"ipa": "/ˈnefjuː/",
+"example": "My nephew visits us every summer and loves swimming in the river.",
+"form": "nephew",
+"example_ja": "甥は毎年夏に私たちを訪ね、川で泳ぐのが大好きだ。",
+"level": 2,
+"derived": [
+"niece 名 姪"
+],
+"dj": [
+"従兄弟",
+"孫",
+"叔父"
+],
+"de": [
+"niece",
+"newly",
+"knew"
+]
+},
+{
+"word": "niece",
+"pos": "名",
+"meaning": "姪",
+"ipa": "/niːs/",
+"example": "My niece sent me a drawing for my birthday.",
+"form": "niece",
+"example_ja": "姪が誕生日に私に絵を送ってくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"従姉妹",
+"孫娘",
+"叔母"
+],
+"de": [
+"nephew",
+"piece",
+"nice"
+]
+},
+{
+"word": "noisy",
+"pos": "形",
+"meaning": "騒がしい、うるさい",
+"ipa": "/ˈnɔɪzi/",
+"example": "The classroom was so noisy that the teacher could hardly speak.",
+"form": "noisy",
+"example_ja": "教室はとても騒がしく、先生はほとんど話せなかった。",
+"level": 2,
+"derived": [
+"noise 名 騒音"
+],
+"dj": [
+"静かな",
+"清潔な",
+"暗い"
+],
+"de": [
+"nosy",
+"noble",
+"nasty"
+]
+},
+{
+"word": "numb",
+"pos": "形",
+"meaning": "感覚のない、しびれた",
+"ipa": "/nʌm/",
+"example": "My fingers went numb after I held the ice for several minutes.",
+"form": "numb",
+"example_ja": "数分間氷を持っていたら指の感覚がなくなった。",
+"level": 3,
+"derived": [
+"numbness 名 しびれ"
+],
+"dj": [
+"痛む",
+"熱い",
+"弱い"
+],
+"de": [
+"dumb",
+"number",
+"nub"
+]
+},
+{
+"word": "nursery",
+"pos": "名",
+"meaning": "保育所、育児室",
+"ipa": "/ˈnɝːsəri/",
+"example": "The young couple left their baby at a nursery while they worked.",
+"form": "nursery",
+"example_ja": "その若い夫婦は仕事の間、赤ちゃんを保育所に預けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"図書館",
+"診療所",
+"寄宿舎"
+],
+"de": [
+"nurse",
+"nursing",
+"surgery"
+]
+},
+{
+"word": "nickname",
+"pos": "名",
+"meaning": "あだ名、愛称",
+"ipa": "/ˈnɪkneɪm/",
+"example": "Everyone in the club uses his nickname instead of his real name.",
+"form": "nickname",
+"example_ja": "クラブの誰もが本名ではなく彼のあだ名を使っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"署名",
+"名字",
+"肩書き"
+],
+"de": [
+"surname",
+"nick",
+"nominee"
+]
+},
+{
+"word": "notch",
+"pos": "名",
+"meaning": "切り込み、段階",
+"ipa": "/nɑːtʃ/",
+"example": "He cut a small notch in the stick to mark the depth.",
+"form": "notch",
+"example_ja": "彼は深さの印として棒に小さな切り込みを入れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"穴",
+"先端",
+"継ぎ目"
+],
+"de": [
+"botch",
+"watch",
+"niche"
+]
+},
+{
+"word": "nudge",
+"pos": "動",
+"meaning": "〜を(ひじで)軽く突く、促す",
+"ipa": "/nʌdʒ/",
+"example": "She nudged her friend to wake him up during the lecture.",
+"form": "nudged",
+"example_ja": "彼女は講義中に友人を軽く突いて起こした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を殴る",
+"〜を引きずる",
+"〜をくすぐる"
+],
+"de": [
+"judge",
+"budge",
+"smudge"
+]
+},
+{
+"word": "nominee",
+"pos": "名",
+"meaning": "指名された人、候補者",
+"ipa": "/ˌnɑːməˈniː/",
+"example": "The nominee for the award thanked her family in her speech.",
+"form": "nominee",
+"example_ja": "その賞の候補者はスピーチで家族に感謝した。",
+"level": 3,
+"derived": [
+"nominate 動 〜を指名する"
+],
+"dj": [
+"受賞者",
+"審査員",
+"司会者"
+],
+"de": [
+"nomad",
+"nominal",
+"employee"
+]
+},
+{
+"word": "nomination",
+"pos": "名",
+"meaning": "指名、推薦、候補に挙げること",
+"ipa": "/ˌnɑːmɪˈneɪʃn/",
+"example": "The film received a nomination for best picture this year.",
+"form": "nomination",
+"example_ja": "その映画は今年、作品賞にノミネートされた。",
+"level": 3,
+"derived": [],
+"dj": [
+"発表",
+"投票",
+"拒否"
+],
+"de": [
+"nation",
+"domination",
+"destination"
+]
+},
+{
+"word": "necessity",
+"pos": "名",
+"meaning": "必要(性)、必需品",
+"ipa": "/nəˈsesəti/",
+"example": "Water is a basic necessity for all living things.",
+"form": "necessity",
+"example_ja": "水はすべての生き物にとって基本的な必需品である。",
+"level": 2,
+"derived": [
+"necessary 形 必要な"
+],
+"dj": [
+"贅沢品",
+"可能性",
+"能力"
+],
+"de": [
+"necessarily",
+"security",
+"nobility"
+]
+},
+{
+"word": "necklace",
+"pos": "名",
+"meaning": "ネックレス、首飾り",
+"ipa": "/ˈnekləs/",
+"example": "He gave her a silver necklace for their anniversary.",
+"form": "necklace",
+"example_ja": "彼は記念日に彼女に銀のネックレスを贈った。",
+"level": 2,
+"derived": [],
+"dj": [
+"腕輪",
+"指輪",
+"耳飾り"
+],
+"de": [
+"neckline",
+"bracelet",
+"necktie"
+]
+},
+{
+"word": "nasty",
+"pos": "形",
+"meaning": "不快な、意地の悪い",
+"ipa": "/ˈnæsti/",
+"example": "There was a nasty smell coming from the old refrigerator.",
+"form": "nasty",
+"example_ja": "古い冷蔵庫から不快なにおいがしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"心地よい",
+"新鮮な",
+"かすかな"
+],
+"de": [
+"nifty",
+"hasty",
+"naughty"
+]
+},
+{
+"word": "naval",
+"pos": "形",
+"meaning": "海軍の",
+"ipa": "/ˈneɪvl/",
+"example": "The naval base was built on the coast during the war.",
+"form": "naval",
+"example_ja": "その海軍基地は戦時中に海岸に建設された。",
+"level": 3,
+"derived": [],
+"dj": [
+"空軍の",
+"自然の",
+"国民の"
+],
+"de": [
+"navel",
+"natural",
+"novel"
+]
+},
+{
+"word": "navigation",
+"pos": "名",
+"meaning": "航海、航行、ナビゲーション",
+"ipa": "/ˌnævɪˈɡeɪʃn/",
+"example": "Modern navigation depends heavily on satellite technology.",
+"form": "navigation",
+"example_ja": "現代の航行は衛星技術に大きく依存している。",
+"level": 3,
+"derived": [
+"navigator 名 航海士"
+],
+"dj": [
+"通信",
+"観測",
+"輸送"
+],
+"de": [
+"negotiation",
+"nomination",
+"navigate"
+]
+},
+{
+"word": "nag",
+"pos": "動",
+"meaning": "〜にがみがみ言う、しつこく責める",
+"ipa": "/næɡ/",
+"example": "My mother nags me to clean my room every weekend.",
+"form": "nags",
+"example_ja": "母は毎週末、部屋を掃除しろと私にがみがみ言う。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をほめる",
+"〜を無視する",
+"〜を許す"
+],
+"de": [
+"nap",
+"gag",
+"tag"
+]
+},
+{
+"word": "nanny",
+"pos": "名",
+"meaning": "乳母、ベビーシッター",
+"ipa": "/ˈnæni/",
+"example": "The family hired a nanny to look after the children.",
+"form": "nanny",
+"example_ja": "その家族は子どもの世話をするためにベビーシッターを雇った。",
+"level": 3,
+"derived": [],
+"dj": [
+"家庭教師",
+"看護師",
+"料理人"
+],
+"de": [
+"nurse",
+"nursery",
+"nappy"
+]
+},
+{
+"word": "napkin",
+"pos": "名",
+"meaning": "ナプキン",
+"ipa": "/ˈnæpkɪn/",
+"example": "He spread a napkin on his lap before starting to eat.",
+"form": "napkin",
+"example_ja": "彼は食べ始める前にひざにナプキンを広げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"皿",
+"手袋",
+"エプロン"
+],
+"de": [
+"napping",
+"nipkin",
+"pumpkin"
+]
+},
+{
+"word": "negate",
+"pos": "動",
+"meaning": "〜を無効にする、否定する",
+"ipa": "/nɪˈɡeɪt/",
+"example": "One careless mistake can negate hours of careful work.",
+"form": "negate",
+"example_ja": "一つの不注意なミスが何時間もの丁寧な作業を無にしかねない。",
+"level": 3,
+"derived": [
+"negation 名 否定"
+],
+"dj": [
+"〜を強化する",
+"〜を証明する",
+"〜を延長する"
+],
+"de": [
+"navigate",
+"neglect",
+"negotiate"
+]
+},
+{
+"word": "negotiable",
+"pos": "形",
+"meaning": "交渉の余地がある",
+"ipa": "/nɪˈɡoʊʃiəbl/",
+"example": "The price is negotiable if you buy more than one.",
+"form": "negotiable",
+"example_ja": "複数買うなら価格は交渉可能です。",
+"level": 3,
+"derived": [],
+"dj": [
+"変更できない",
+"受け入れがたい",
+"割引された"
+],
+"de": [
+"negligible",
+"notable",
+"navigable"
+]
+},
+{
+"word": "nemesis",
+"pos": "名",
+"meaning": "宿敵、天罰",
+"ipa": "/ˈneməsɪs/",
+"example": "The champion finally defeated his old nemesis in the final.",
+"form": "nemesis",
+"example_ja": "チャンピオンはついに決勝で長年の宿敵を倒した。",
+"level": 3,
+"derived": [],
+"dj": [
+"師匠",
+"相棒",
+"後継者"
+],
+"de": [
+"genesis",
+"nuisance",
+"enemy"
+]
+},
+{
+"word": "nestle",
+"pos": "動",
+"meaning": "心地よく身を寄せる、すり寄る",
+"ipa": "/ˈnesl/",
+"example": "The kitten nestled against her arm and fell asleep.",
+"form": "nestled",
+"example_ja": "子猫は彼女の腕に寄り添って眠ってしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を飛び越える",
+"〜に噛みつく",
+"〜から逃げる"
+],
+"de": [
+"nettle",
+"wrestle",
+"settle"
+]
+},
+{
+"word": "newborn",
+"pos": "形",
+"meaning": "生まれたばかりの",
+"ipa": "/ˈnuːbɔːrn/",
+"example": "The newborn baby slept most of the day in the hospital.",
+"form": "newborn",
+"example_ja": "生まれたばかりの赤ちゃんは病院で一日の大半を眠って過ごした。",
+"level": 3,
+"derived": [],
+"dj": [
+"未熟な",
+"健康な",
+"双子の"
+],
+"de": [
+"newcomer",
+"unborn",
+"nurtured"
+]
+},
+{
+"word": "nimble",
+"pos": "形",
+"meaning": "素早い、機敏な",
+"ipa": "/ˈnɪmbl/",
+"example": "The nimble gymnast jumped from one bar to the other.",
+"form": "nimble",
+"example_ja": "機敏な体操選手は一方のバーからもう一方へ跳び移った。",
+"level": 3,
+"derived": [],
+"dj": [
+"不器用な",
+"重い",
+"臆病な"
+],
+"de": [
+"humble",
+"nibble",
+"noble"
+]
+},
+{
+"word": "nobility",
+"pos": "名",
+"meaning": "貴族(階級)、高潔さ",
+"ipa": "/noʊˈbɪləti/",
+"example": "In the past, members of the nobility owned most of the land.",
+"form": "nobility",
+"example_ja": "かつては貴族階級の人々が土地の大半を所有していた。",
+"level": 3,
+"derived": [
+"noble 形 高貴な"
+],
+"dj": [
+"農民",
+"聖職者",
+"市民"
+],
+"de": [
+"mobility",
+"nobleness",
+"ability"
+]
+},
+{
+"word": "nobody",
+"pos": "代",
+"meaning": "誰も〜ない",
+"ipa": "/ˈnoʊbɑːdi/",
+"example": "Nobody knew where the missing keys had gone.",
+"form": "Nobody",
+"example_ja": "なくなった鍵がどこへ行ったのか誰も知らなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"誰でも",
+"誰か",
+"みんな"
+],
+"de": [
+"nowhere",
+"anybody",
+"somebody"
+]
+},
+{
+"word": "none",
+"pos": "代",
+"meaning": "どれも〜ない、誰も〜ない",
+"ipa": "/nʌn/",
+"example": "None of the students could answer the last question.",
+"form": "None",
+"example_ja": "生徒の誰もその最後の問題に答えられなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"ほとんど全部",
+"いくつか",
+"どちらも"
+],
+"de": [
+"nine",
+"nun",
+"one"
+]
+},
+{
+"word": "nonchalant",
+"pos": "形",
+"meaning": "無頓着な、平然とした",
+"ipa": "/ˌnɑːnʃəˈlɑːnt/",
+"example": "He seemed nonchalant about the result, though he was actually nervous.",
+"form": "nonchalant",
+"example_ja": "彼は結果に無頓着なふりをしていたが、実は緊張していた。",
+"level": 3,
+"derived": [],
+"dj": [
+"熱心な",
+"怒った",
+"用心深い"
+],
+"de": [
+"nonsense",
+"negligent",
+"insolent"
+]
+},
+{
+"word": "noon",
+"pos": "名",
+"meaning": "正午",
+"ipa": "/nuːn/",
+"example": "We agreed to meet in front of the station at noon.",
+"form": "noon",
+"example_ja": "私たちは正午に駅前で会うことにした。",
+"level": 1,
+"derived": [],
+"dj": [
+"夕方",
+"真夜中",
+"夜明け"
+],
+"de": [
+"moon",
+"soon",
+"noun"
+]
+},
+{
+"word": "normalize",
+"pos": "動",
+"meaning": "〜を正常化する、標準化する",
+"ipa": "/ˈnɔːrməlaɪz/",
+"example": "The two countries worked to normalize their relations after the conflict.",
+"form": "normalize",
+"example_ja": "両国は紛争後の関係を正常化するために努力した。",
+"level": 3,
+"derived": [
+"normalization 名 正常化"
+],
+"dj": [
+"〜を悪化させる",
+"〜を断絶する",
+"〜を複雑にする"
+],
+"de": [
+"neutralize",
+"naturalize",
+"nationalize"
+]
+},
+{
+"word": "nourishment",
+"pos": "名",
+"meaning": "栄養(物)、滋養",
+"ipa": "/ˈnɝːɪʃmənt/",
+"example": "The patient needed more nourishment to recover from the illness.",
+"form": "nourishment",
+"example_ja": "その患者は病気から回復するためにもっと栄養が必要だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"休養",
+"治療",
+"運動"
+],
+"de": [
+"punishment",
+"nutrition",
+"establishment"
+]
+},
+{
+"word": "novelty",
+"pos": "名",
+"meaning": "目新しさ、珍しい物",
+"ipa": "/ˈnɑːvlti/",
+"example": "The novelty of the new game wore off after a few weeks.",
+"form": "novelty",
+"example_ja": "その新しいゲームの目新しさは数週間で薄れた。",
+"level": 3,
+"derived": [
+"novel 形 斬新な"
+],
+"dj": [
+"伝統",
+"必需品",
+"人気"
+],
+"de": [
+"novelist",
+"nobility",
+"royalty"
+]
+},
+{
+"word": "nowhere",
+"pos": "副",
+"meaning": "どこにも〜ない",
+"ipa": "/ˈnoʊwer/",
+"example": "The missing wallet was nowhere to be found in the house.",
+"form": "nowhere",
+"example_ja": "なくなった財布は家のどこにも見つからなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"どこでも",
+"どこかに",
+"すぐ近くに"
+],
+"de": [
+"nobody",
+"somewhere",
+"elsewhere"
+]
+},
+{
+"word": "nullify",
+"pos": "動",
+"meaning": "〜を無効にする",
+"ipa": "/ˈnʌlɪfaɪ/",
+"example": "The court decided to nullify the contract because of the fraud.",
+"form": "nullify",
+"example_ja": "裁判所は詐欺を理由にその契約を無効にすることを決めた。",
+"level": 3,
+"derived": [
+"null 形 無効の"
+],
+"dj": [
+"〜を更新する",
+"〜を署名する",
+"〜を保証する"
+],
+"de": [
+"notify",
+"nourish",
+"justify"
+]
+},
+{
+"word": "noun",
+"pos": "名",
+"meaning": "名詞",
+"ipa": "/naʊn/",
+"example": "The teacher asked us to underline every noun in the sentence.",
+"form": "noun",
+"example_ja": "先生は私たちに、その文中のすべての名詞に下線を引くように言った。",
+"level": 1,
+"derived": [],
+"dj": [
+"動詞",
+"形容詞",
+"副詞"
+],
+"de": [
+"noon",
+"nun",
+"known"
+]
+},
+{
+"word": "novice",
+"pos": "名",
+"meaning": "初心者、新参者",
+"ipa": "/ˈnɑːvɪs/",
+"example": "Even a novice can use this simple program without any training.",
+"form": "novice",
+"example_ja": "初心者でもこの簡単なプログラムは訓練なしで使える。",
+"level": 3,
+"derived": [],
+"dj": [
+"専門家",
+"指導者",
+"見物人"
+],
+"de": [
+"novel",
+"notice",
+"novelist"
+]
+},
+{
+"word": "nude",
+"pos": "形",
+"meaning": "裸の",
+"ipa": "/nuːd/",
+"example": "The museum has many famous nude paintings from the Renaissance.",
+"form": "nude",
+"example_ja": "その美術館にはルネサンス期の有名な裸体画が多数ある。",
+"level": 3,
+"derived": [],
+"dj": [
+"派手な",
+"古代の",
+"色あせた"
+],
+"de": [
+"rude",
+"crude",
+"node"
+]
+},
+{
+"word": "null",
+"pos": "形",
+"meaning": "無効の、ゼロの",
+"ipa": "/nʌl/",
+"example": "The agreement became null and void when the company went bankrupt.",
+"form": "null",
+"example_ja": "その合意は会社が倒産したときに無効になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"有効な",
+"正式な",
+"永久の"
+],
+"de": [
+"dull",
+"numb",
+"nil"
+]
+},
+{
+"word": "nylon",
+"pos": "名",
+"meaning": "ナイロン",
+"ipa": "/ˈnaɪlɑːn/",
+"example": "The backpack is made of strong nylon that does not tear easily.",
+"form": "nylon",
+"example_ja": "そのリュックは簡単には破れない丈夫なナイロン製だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"綿",
+"羊毛",
+"絹"
+],
+"de": [
+"neon",
+"nylons",
+"lemon"
+]
+},
+{
+"word": "northern",
+"pos": "形",
+"meaning": "北の、北部の",
+"ipa": "/ˈnɔːrðərn/",
+"example": "Northern regions of the country receive heavy snow every winter.",
+"form": "Northern",
+"example_ja": "その国の北部地域では毎冬大雪が降る。",
+"level": 1,
+"derived": [],
+"dj": [
+"南の",
+"東の",
+"西の"
+],
+"de": [
+"southern",
+"northward",
+"nuclear"
+]
+},
+{
+"word": "nostril",
+"pos": "名",
+"meaning": "鼻の穴",
+"ipa": "/ˈnɑːstrəl/",
+"example": "Cold air entered through each nostril as he took a deep breath.",
+"form": "nostril",
+"example_ja": "彼が深呼吸すると冷たい空気が両方の鼻の穴から入った。",
+"level": 3,
+"derived": [],
+"dj": [
+"喉",
+"まぶた",
+"耳たぶ"
+],
+"de": [
+"nostalgia",
+"nutrient",
+"mistral"
+]
+},
+{
+"word": "nerd",
+"pos": "名",
+"meaning": "オタク、勉強ばかりの人",
+"ipa": "/nɝːd/",
+"example": "He was called a nerd at school because he loved math.",
+"form": "nerd",
+"example_ja": "彼は数学が大好きだったので学校でガリ勉と呼ばれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"人気者",
+"運動選手",
+"いじめっ子"
+],
+"de": [
+"nerve",
+"herd",
+"nod"
+]
+},
+{
+"word": "neurotic",
+"pos": "形",
+"meaning": "神経質な、神経症の",
+"ipa": "/nʊˈrɑːtɪk/",
+"example": "She became neurotic about cleanliness after the long illness.",
+"form": "neurotic",
+"example_ja": "長い闘病の後、彼女は清潔さに神経質になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"楽天的な",
+"無口な",
+"社交的な"
+],
+"de": [
+"neural",
+"narcotic",
+"nostalgic"
+]
+},
+{
+"word": "nutritional",
+"pos": "形",
+"meaning": "栄養に関する",
+"ipa": "/nuˈtrɪʃənl/",
+"example": "The label shows the nutritional value of each food.",
+"form": "nutritional",
+"example_ja": "そのラベルには各食品の栄養価が示されている。",
+"level": 3,
+"derived": [
+"nutritionist 名 栄養士"
+],
+"dj": [
+"経済的な",
+"伝統的な",
+"感情的な"
+],
+"de": [
+"nutritious",
+"national",
+"notional"
+]
+},
+{
+"word": "nab",
+"pos": "動",
+"meaning": "〜を捕まえる、ひっつかむ",
+"ipa": "/næb/",
+"example": "The police managed to nab the thief near the station.",
+"form": "nab",
+"example_ja": "警察は駅の近くでその泥棒をなんとか捕まえた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を逃がす",
+"〜を尋問する",
+"〜を釈放する"
+],
+"de": [
+"nag",
+"nap",
+"slab"
+]
+},
+{
+"word": "nectar",
+"pos": "名",
+"meaning": "花の蜜",
+"ipa": "/ˈnektər/",
+"example": "Bees collect nectar from flowers to make honey.",
+"form": "nectar",
+"example_ja": "ミツバチは蜂蜜を作るために花から蜜を集める。",
+"level": 3,
+"derived": [],
+"dj": [
+"花粉",
+"樹液",
+"種子"
+],
+"de": [
+"nature",
+"vector",
+"neuter"
+]
+},
+{
+"word": "needless",
+"pos": "形",
+"meaning": "不必要な、無用の",
+"ipa": "/ˈniːdləs/",
+"example": "They caused needless trouble by ignoring the safety rules.",
+"form": "needless",
+"example_ja": "彼らは安全規則を無視して不必要な問題を引き起こした。",
+"level": 3,
+"derived": [],
+"dj": [
+"必須の",
+"有益な",
+"危険な"
+],
+"de": [
+"needy",
+"careless",
+"endless"
+]
+},
+{
+"word": "nifty",
+"pos": "形",
+"meaning": "気の利いた、素敵な",
+"ipa": "/ˈnɪfti/",
+"example": "He showed us a nifty trick for folding a shirt quickly.",
+"form": "nifty",
+"example_ja": "彼はシャツを素早くたたむ気の利いたコツを教えてくれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"退屈な",
+"危険な",
+"高価な"
+],
+"de": [
+"nasty",
+"thrifty",
+"shifty"
+]
+},
+{
+"word": "nightfall",
+"pos": "名",
+"meaning": "夕暮れ、日暮れ",
+"ipa": "/ˈnaɪtfɔːl/",
+"example": "We hurried down the mountain to reach the village before nightfall.",
+"form": "nightfall",
+"example_ja": "私たちは日暮れ前に村に着くよう急いで下山した。",
+"level": 3,
+"derived": [],
+"dj": [
+"夜明け",
+"真昼",
+"満月"
+],
+"de": [
+"nightmare",
+"downfall",
+"landfall"
+]
+},
+{
+"word": "nuptial",
+"pos": "形",
+"meaning": "結婚の、婚礼の",
+"ipa": "/ˈnʌpʃl/",
+"example": "The nuptial ceremony was held in a small church by the sea.",
+"form": "nuptial",
+"example_ja": "結婚式は海辺の小さな教会で行われた。",
+"level": 3,
+"derived": [],
+"dj": [
+"葬儀の",
+"卒業の",
+"宗教の"
+],
+"de": [
+"nocturnal",
+"natal",
+"partial"
+]
+},
+{
+"word": "nominal",
+"pos": "形",
+"meaning": "名目上の、わずかな",
+"ipa": "/ˈnɑːmɪnl/",
+"example": "The museum charges only a nominal fee for students.",
+"form": "nominal",
+"example_ja": "その博物館は学生にはわずかな料金しか取らない。",
+"level": 3,
+"derived": [],
+"dj": [
+"高額な",
+"年間の",
+"追加の"
+],
+"de": [
+"nominee",
+"normal",
+"notional"
+]
+},
+{
+"word": "nebulous",
+"pos": "形",
+"meaning": "曖昧な、ぼんやりした",
+"ipa": "/ˈnebjələs/",
+"example": "The plan was so nebulous that nobody understood what to do.",
+"form": "nebulous",
+"example_ja": "その計画はあまりに曖昧で、誰も何をすべきか分からなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"綿密な",
+"画期的な",
+"現実的な"
+],
+"de": [
+"numerous",
+"nervous",
+"fabulous"
+]
+},
+{
+"word": "nepotism",
+"pos": "名",
+"meaning": "縁故主義、身内びいき",
+"ipa": "/ˈnepətɪzəm/",
+"example": "The company was criticized for nepotism after promoting the owner's son.",
+"form": "nepotism",
+"example_ja": "その会社は社長の息子を昇進させ、縁故主義だと批判された。",
+"level": 3,
+"derived": [],
+"dj": [
+"能力主義",
+"官僚主義",
+"独裁主義"
+],
+"de": [
+"nationalism",
+"optimism",
+"neutrality"
+]
+},
+{
+"word": "negotiator",
+"pos": "名",
+"meaning": "交渉者、交渉人",
+"ipa": "/nɪˈɡoʊʃieɪtər/",
+"example": "The skilled negotiator persuaded both sides to sign the agreement.",
+"form": "negotiator",
+"example_ja": "その熟練した交渉人は双方を説得して合意書に署名させた。",
+"level": 3,
+"derived": [
+"negotiation 名 交渉"
+],
+"dj": [
+"裁判官",
+"弁護士",
+"通訳者"
+],
+"de": [
+"navigator",
+"narrator",
+"investigator"
+]
+},
+{
+"word": "navigator",
+"pos": "名",
+"meaning": "航海士、ナビゲーター",
+"ipa": "/ˈnævɪɡeɪtər/",
+"example": "The navigator checked the map and told the pilot to turn left.",
+"form": "navigator",
+"example_ja": "航法士は地図を確認し、パイロットに左へ曲がるよう伝えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"船長",
+"整備士",
+"乗客"
+],
+"de": [
+"negotiator",
+"narrator",
+"novelist"
+]
+},
+{
+"word": "notification",
+"pos": "名",
+"meaning": "通知、通告",
+"ipa": "/ˌnoʊtɪfɪˈkeɪʃn/",
+"example": "I received a notification that my package had been delivered.",
+"form": "notification",
+"example_ja": "荷物が配達されたという通知を受け取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"請求書",
+"許可",
+"注文"
+],
+"de": [
+"nomination",
+"notation",
+"modification"
+]
+},
+{
+"word": "normality",
+"pos": "名",
+"meaning": "正常(な状態)",
+"ipa": "/nɔːrˈmæləti/",
+"example": "Life slowly returned to normality after the storm passed.",
+"form": "normality",
+"example_ja": "嵐が過ぎ去った後、生活は徐々に正常に戻った。",
+"level": 3,
+"derived": [],
+"dj": [
+"混乱",
+"危機",
+"孤独"
+],
+"de": [
+"nationality",
+"neutrality",
+"mortality"
+]
+},
+{
+"word": "nationalize",
+"pos": "動",
+"meaning": "〜を国有化する",
+"ipa": "/ˈnæʃnəlaɪz/",
+"example": "The government decided to nationalize the railway system.",
+"form": "nationalize",
+"example_ja": "政府は鉄道網を国有化することを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を民営化する",
+"〜を輸出する",
+"〜を解体する"
+],
+"de": [
+"naturalize",
+"normalize",
+"neutralize"
+]
+},
+{
+"word": "nibble",
+"pos": "動",
+"meaning": "〜を少しずつかじる",
+"ipa": "/ˈnɪbl/",
+"example": "The rabbit nibbled the carrot slowly in the corner of the cage.",
+"form": "nibbled",
+"example_ja": "ウサギはかごの隅でニンジンをゆっくりかじった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を丸のみする",
+"〜を投げ捨てる",
+"〜を煮込む"
+],
+"de": [
+"nimble",
+"noble",
+"scribble"
+]
+},
+{
+"word": "nick",
+"pos": "名",
+"meaning": "小さな切り傷、欠け目",
+"ipa": "/nɪk/",
+"example": "There was a small nick on the edge of the old wooden table.",
+"form": "nick",
+"example_ja": "古い木のテーブルの端に小さな欠け目があった。",
+"level": 3,
+"derived": [],
+"dj": [
+"大きな穴",
+"汚れ",
+"しみ"
+],
+"de": [
+"neck",
+"kick",
+"notch"
+]
+},
+{
+"word": "noticeable",
+"pos": "形",
+"meaning": "目立つ、人目を引く",
+"ipa": "/ˈnoʊtɪsəbl/",
+"example": "There has been a noticeable improvement in his English this year.",
+"form": "noticeable",
+"example_ja": "今年、彼の英語には顕著な上達が見られた。",
+"level": 3,
+"derived": [
+"notice 動 〜に気づく"
+],
+"dj": [
+"隠れた",
+"取るに足りない",
+"一時的な"
+],
+"de": [
+"notable",
+"negligible",
+"notorious"
+]
+},
+{
+"word": "nourishing",
+"pos": "形",
+"meaning": "栄養のある",
+"ipa": "/ˈnɝːɪʃɪŋ/",
+"example": "A bowl of warm, nourishing soup is perfect on a cold day.",
+"form": "nourishing",
+"example_ja": "温かくて栄養のあるスープは寒い日にぴったりだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"有害な",
+"味気ない",
+"辛い"
+],
+"de": [
+"nutritious",
+"flourishing",
+"punishing"
+]
+},
+{
+"word": "nugget",
+"pos": "名",
+"meaning": "塊、(金などの)天然塊",
+"ipa": "/ˈnʌɡɪt/",
+"example": "The miner found a gold nugget in the river.",
+"form": "nugget",
+"example_ja": "その鉱夫は川で金の塊を見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"砂粒",
+"鉱脈",
+"化石"
+],
+"de": [
+"nudge",
+"nuggets",
+"budget"
+]
+},
+{
+"word": "nutritionist",
+"pos": "名",
+"meaning": "栄養士",
+"ipa": "/nuˈtrɪʃənɪst/",
+"example": "A nutritionist advised him to eat more fruit and fish.",
+"form": "nutritionist",
+"example_ja": "栄養士は彼にもっと果物や魚を食べるよう勧めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"調理師",
+"外科医",
+"薬剤師"
+],
+"de": [
+"nationalist",
+"novelist",
+"optimist"
+]
+},
+{
+"word": "nosy",
+"pos": "形",
+"meaning": "詮索好きな",
+"ipa": "/ˈnoʊzi/",
+"example": "My nosy neighbor always asks where I am going.",
+"form": "nosy",
+"example_ja": "詮索好きな隣人は私がどこへ行くのかいつも尋ねる。",
+"level": 3,
+"derived": [],
+"dj": [
+"無口な",
+"親切な",
+"鈍感な"
+],
+"de": [
+"noisy",
+"rosy",
+"cozy"
+]
+},
+{
+"word": "nasal",
+"pos": "形",
+"meaning": "鼻の、鼻にかかった",
+"ipa": "/ˈneɪzl/",
+"example": "The doctor gave her a nasal spray for her cold.",
+"form": "nasal",
+"example_ja": "医者は風邪の彼女に点鼻薬を出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"喉の",
+"耳の",
+"肺の"
+],
+"de": [
+"naval",
+"natal",
+"neural"
+]
+},
+{
+"word": "nightly",
+"pos": "形",
+"meaning": "毎夜の、夜ごとの",
+"ipa": "/ˈnaɪtli/",
+"example": "The nightly news begins at nine o'clock on this channel.",
+"form": "nightly",
+"example_ja": "この局の夜のニュースは9時に始まる。",
+"level": 3,
+"derived": [],
+"dj": [
+"毎朝の",
+"毎週の",
+"真夜中の"
+],
+"de": [
+"nightfall",
+"nearly",
+"daily"
+]
+},
+{
+"word": "nonexistent",
+"pos": "形",
+"meaning": "存在しない",
+"ipa": "/ˌnɑːnɪɡˈzɪstənt/",
+"example": "Public transportation in the small village is almost nonexistent.",
+"form": "nonexistent",
+"example_ja": "その小さな村では公共交通機関はほとんど存在しない。",
+"level": 3,
+"derived": [],
+"dj": [
+"非常に多い",
+"有名な",
+"急速な"
+],
+"de": [
+"nonsense",
+"persistent",
+"nonchalant"
+]
+}
+]

@@ -1,0 +1,1626 @@
+[
+ {
+  "word": "habitual",
+  "pos": "形",
+  "meaning": "習慣的な、いつもの",
+  "ipa": "/həˈbɪtʃuəl/",
+  "example": "He was a habitual late arriver, so nobody was surprised when he missed the bus again.",
+  "form": "habitual",
+  "example_ja": "彼はいつも遅刻する人だったので、またバスに乗り遅れても誰も驚かなかった。",
+  "level": 3,
+  "derived": [
+   "habit 名 習慣"
+  ],
+  "dj": [
+   "突然の",
+   "一時的な",
+   "例外的な"
+  ],
+  "de": [
+   "habitat",
+   "habitable",
+   "hospitable"
+  ]
+ },
+ {
+  "word": "hail",
+  "pos": "動",
+  "meaning": "〜を歓迎する、〜と称賛する",
+  "ipa": "/heɪl/",
+  "example": "Critics hailed the film as a masterpiece of modern cinema.",
+  "form": "hailed",
+  "example_ja": "批評家たちはその映画を現代映画の傑作と称賛した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を非難する",
+   "〜を無視する",
+   "〜を中止する"
+  ],
+  "de": [
+   "hall",
+   "haul",
+   "hale"
+  ]
+ },
+ {
+  "word": "hallmark",
+  "pos": "名",
+  "meaning": "特徴、品質の証",
+  "ipa": "/ˈhɔːlmɑːrk/",
+  "example": "Careful attention to detail is the hallmark of a good scientist.",
+  "form": "hallmark",
+  "example_ja": "細部への注意深さは優れた科学者の特徴である。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "欠点",
+   "起源",
+   "報酬"
+  ],
+  "de": [
+   "landmark",
+   "trademark",
+   "bookmark"
+  ]
+ },
+ {
+  "word": "harass",
+  "pos": "動",
+  "meaning": "〜を悩ます、〜に嫌がらせをする",
+  "ipa": "/həˈræs/",
+  "example": "Students should never harass their classmates online or in person.",
+  "form": "harass",
+  "example_ja": "生徒はオンラインでも対面でも、クラスメートに嫌がらせをしてはならない。",
+  "level": 3,
+  "derived": [
+   "harassment 名 嫌がらせ"
+  ],
+  "dj": [
+   "〜を励ます",
+   "〜を招待する",
+   "〜を見逃す"
+  ],
+  "de": [
+   "harness",
+   "embarrass",
+   "harvest"
+  ]
+ },
+ {
+  "word": "hardy",
+  "pos": "形",
+  "meaning": "頑健な、耐寒性の",
+  "ipa": "/ˈhɑːrdi/",
+  "example": "These hardy plants can survive even the coldest winters in the north.",
+  "form": "hardy",
+  "example_ja": "この丈夫な植物は北部の最も寒い冬でも生き延びられる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "繊細な",
+   "古風な",
+   "退屈な"
+  ],
+  "de": [
+   "handy",
+   "hasty",
+   "tardy"
+  ]
+ },
+ {
+  "word": "haste",
+  "pos": "名",
+  "meaning": "急ぎ、あわてること",
+  "ipa": "/heɪst/",
+  "example": "In his haste to leave, he forgot his wallet on the table.",
+  "form": "haste",
+  "example_ja": "急いで出かけようとして、彼は財布をテーブルに置き忘れた。",
+  "level": 3,
+  "derived": [
+   "hasty 形 あわただしい",
+   "hasten 動 急がせる"
+  ],
+  "dj": [
+   "怠惰",
+   "休息",
+   "慎重"
+  ],
+  "de": [
+   "taste",
+   "waste",
+   "paste"
+  ]
+ },
+ {
+  "word": "haul",
+  "pos": "動",
+  "meaning": "〜を引きずる、〜を運搬する",
+  "ipa": "/hɔːl/",
+  "example": "Workers hauled the heavy boxes up the stairs one by one.",
+  "form": "hauled",
+  "example_ja": "作業員たちは重い箱を一つずつ階段で運び上げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を落とす",
+   "〜を数える",
+   "〜を隠す"
+  ],
+  "de": [
+   "hall",
+   "hail",
+   "howl"
+  ]
+ },
+ {
+  "word": "haven",
+  "pos": "名",
+  "meaning": "避難所、安息の地",
+  "ipa": "/ˈheɪvn/",
+  "example": "The small library was a quiet haven for students during exam week.",
+  "form": "haven",
+  "example_ja": "その小さな図書館は試験週間中、生徒たちにとって静かな安息の場だった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "監獄",
+   "市場",
+   "競技場"
+  ],
+  "de": [
+   "heaven",
+   "harbor",
+   "hazard"
+  ]
+ },
+ {
+  "word": "havoc",
+  "pos": "名",
+  "meaning": "大混乱、大破壊",
+  "ipa": "/ˈhævək/",
+  "example": "The sudden storm wreaked havoc on the town's power supply.",
+  "form": "havoc",
+  "example_ja": "突然の嵐が町の電力供給に大混乱をもたらした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "秩序",
+   "回復",
+   "収穫"
+  ],
+  "de": [
+   "hazard",
+   "habit",
+   "hatch"
+  ]
+ },
+ {
+  "word": "hearty",
+  "pos": "形",
+  "meaning": "心のこもった、たっぷりの",
+  "ipa": "/ˈhɑːrti/",
+  "example": "After the long hike, we enjoyed a hearty meal at the lodge.",
+  "form": "hearty",
+  "example_ja": "長いハイキングの後、私たちは山小屋でたっぷりした食事を楽しんだ。",
+  "level": 3,
+  "derived": [
+   "heartily 副 心から"
+  ],
+  "dj": [
+   "冷淡な",
+   "わずかな",
+   "不健康な"
+  ],
+  "de": [
+   "healthy",
+   "hardy",
+   "hasty"
+  ]
+ },
+ {
+  "word": "heed",
+  "pos": "動",
+  "meaning": "〜に注意を払う、〜に従う",
+  "ipa": "/hiːd/",
+  "example": "You should heed the doctor's advice and get more rest.",
+  "form": "heed",
+  "example_ja": "医者の助言に従って、もっと休息を取るべきだ。",
+  "level": 3,
+  "derived": [
+   "heedless 形 無頓着な"
+  ],
+  "dj": [
+   "〜に反論する",
+   "〜を忘れる",
+   "〜を笑う"
+  ],
+  "de": [
+   "heal",
+   "need",
+   "hid"
+  ]
+ },
+ {
+  "word": "hemisphere",
+  "pos": "名",
+  "meaning": "半球",
+  "ipa": "/ˈhemɪsfɪr/",
+  "example": "Japan is located in the northern hemisphere, where summer comes in July.",
+  "form": "hemisphere",
+  "example_ja": "日本は北半球にあり、夏は7月に訪れる。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "大陸",
+   "赤道",
+   "地平線"
+  ],
+  "de": [
+   "atmosphere",
+   "horizon",
+   "hydrogen"
+  ]
+ },
+ {
+  "word": "heterogeneous",
+  "pos": "形",
+  "meaning": "異種の、多様な",
+  "ipa": "/ˌhetərəˈdʒiːniəs/",
+  "example": "The city has a heterogeneous population with many different cultures.",
+  "form": "heterogeneous",
+  "example_ja": "その都市には多くの異なる文化を持つ多様な人々が住んでいる。",
+  "level": 3,
+  "derived": [
+   "homogeneous 形 同質の"
+  ],
+  "dj": [
+   "均一な",
+   "古代の",
+   "孤立した"
+  ],
+  "de": [
+   "homogeneous",
+   "hereditary",
+   "hypothetical"
+  ]
+ },
+ {
+  "word": "hideous",
+  "pos": "形",
+  "meaning": "ぞっとするような、醜悪な",
+  "ipa": "/ˈhɪdiəs/",
+  "example": "The villain in the story wore a hideous mask that scared the children.",
+  "form": "hideous",
+  "example_ja": "物語の悪役は子供たちを怖がらせる恐ろしい仮面をつけていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "魅力的な",
+   "退屈な",
+   "親切な"
+  ],
+  "de": [
+   "hilarious",
+   "hazardous",
+   "hostile"
+  ]
+ },
+ {
+  "word": "hindrance",
+  "pos": "名",
+  "meaning": "妨げ、障害",
+  "ipa": "/ˈhɪndrəns/",
+  "example": "Noise from the road was a serious hindrance to my studies.",
+  "form": "hindrance",
+  "example_ja": "道路の騒音は私の勉強の大きな妨げだった。",
+  "level": 3,
+  "derived": [
+   "hinder 動 〜を妨げる"
+  ],
+  "dj": [
+   "助力",
+   "報酬",
+   "機会"
+  ],
+  "de": [
+   "guidance",
+   "hardship",
+   "handicap"
+  ]
+ },
+ {
+  "word": "historian",
+  "pos": "名",
+  "meaning": "歴史家",
+  "ipa": "/hɪˈstɔːriən/",
+  "example": "The historian spent ten years studying letters written during the war.",
+  "form": "historian",
+  "example_ja": "その歴史家は戦時中に書かれた手紙の研究に10年を費やした。",
+  "level": 2,
+  "derived": [
+   "history 名 歴史"
+  ],
+  "dj": [
+   "地理学者",
+   "政治家",
+   "考古学者"
+  ],
+  "de": [
+   "librarian",
+   "physician",
+   "magician"
+  ]
+ },
+ {
+  "word": "hollow",
+  "pos": "形",
+  "meaning": "空洞の、うつろな",
+  "ipa": "/ˈhɑːloʊ/",
+  "example": "The old tree was hollow, and a family of owls lived inside it.",
+  "form": "hollow",
+  "example_ja": "その古木は空洞で、中にフクロウの家族が住んでいた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "頑丈な",
+   "透明な",
+   "柔らかい"
+  ],
+  "de": [
+   "shallow",
+   "fellow",
+   "hallow"
+  ]
+ },
+ {
+  "word": "homage",
+  "pos": "名",
+  "meaning": "敬意、賛辞",
+  "ipa": "/ˈhɑːmɪdʒ/",
+  "example": "The students paid homage to their teacher at the retirement party.",
+  "form": "homage",
+  "example_ja": "生徒たちは退職記念パーティーで恩師に敬意を表した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "非難",
+   "借金",
+   "注文"
+  ],
+  "de": [
+   "hostage",
+   "heritage",
+   "manage"
+  ]
+ },
+ {
+  "word": "homogeneous",
+  "pos": "形",
+  "meaning": "同質の、均質な",
+  "ipa": "/ˌhoʊməˈdʒiːniəs/",
+  "example": "Japan is often described as a homogeneous society, though this is changing.",
+  "form": "homogeneous",
+  "example_ja": "日本はしばしば同質的な社会と言われるが、それは変わりつつある。",
+  "level": 3,
+  "derived": [
+   "heterogeneous 形 異種の"
+  ],
+  "dj": [
+   "多様な",
+   "複雑な",
+   "不安定な"
+  ],
+  "de": [
+   "heterogeneous",
+   "hospitable",
+   "hypothetical"
+  ]
+ },
+ {
+  "word": "hover",
+  "pos": "動",
+  "meaning": "空中に浮かぶ、うろつく",
+  "ipa": "/ˈhʌvər/",
+  "example": "A helicopter hovered above the field while rescuers searched for the hikers.",
+  "form": "hovered",
+  "example_ja": "救助隊がハイカーを捜す間、ヘリコプターが野原の上空に停止していた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "急降下する",
+   "墜落する",
+   "着陸する"
+  ],
+  "de": [
+   "hoover",
+   "cover",
+   "hobble"
+  ]
+ },
+ {
+  "word": "howl",
+  "pos": "動",
+  "meaning": "遠吠えする、わめく",
+  "ipa": "/haʊl/",
+  "example": "Wolves howled in the distance as the night grew darker.",
+  "form": "howled",
+  "example_ja": "夜が深まるにつれ、遠くでオオカミが遠吠えした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "ささやく",
+   "つぶやく",
+   "歌う"
+  ],
+  "de": [
+   "growl",
+   "hail",
+   "haul"
+  ]
+ },
+ {
+  "word": "hull",
+  "pos": "名",
+  "meaning": "船体",
+  "ipa": "/hʌl/",
+  "example": "A large hole in the hull caused the ship to sink within hours.",
+  "form": "hull",
+  "example_ja": "船体の大きな穴のせいで、船は数時間のうちに沈没した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "帆",
+   "甲板",
+   "錨"
+  ],
+  "de": [
+   "hall",
+   "hill",
+   "hole"
+  ]
+ },
+ {
+  "word": "hurdle",
+  "pos": "名",
+  "meaning": "障害、ハードル",
+  "ipa": "/ˈhɜːrdl/",
+  "example": "Raising enough money was the biggest hurdle for the new project.",
+  "form": "hurdle",
+  "example_ja": "十分な資金を集めることが、新事業の最大の障害だった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "利点",
+   "目標",
+   "動機"
+  ],
+  "de": [
+   "hurry",
+   "hurt",
+   "huddle"
+  ]
+ },
+ {
+  "word": "hustle",
+  "pos": "動",
+  "meaning": "急いで進む、せき立てる",
+  "ipa": "/ˈhʌsl/",
+  "example": "Commuters hustled through the station to catch their trains.",
+  "form": "hustled",
+  "example_ja": "通勤客たちは電車に間に合うよう駅を急いで通り抜けた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "のんびり歩く",
+   "立ち止まる",
+   "振り返る"
+  ],
+  "de": [
+   "hurtle",
+   "bustle",
+   "huddle"
+  ]
+ },
+ {
+  "word": "hybrid",
+  "pos": "名",
+  "meaning": "混合物、ハイブリッド車",
+  "ipa": "/ˈhaɪbrɪd/",
+  "example": "Many drivers are switching to a hybrid to save money on fuel.",
+  "form": "hybrid",
+  "example_ja": "多くの運転者は燃料費を節約するためハイブリッド車に乗り換えている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "原型",
+   "廃棄物",
+   "試作品"
+  ],
+  "de": [
+   "habitat",
+   "hydrogen",
+   "hormone"
+  ]
+ },
+ {
+  "word": "hypothetical",
+  "pos": "形",
+  "meaning": "仮定の、仮説の",
+  "ipa": "/ˌhaɪpəˈθetɪkl/",
+  "example": "Let us consider a hypothetical case in which prices suddenly double.",
+  "form": "hypothetical",
+  "example_ja": "物価が突然2倍になるという仮定の場合を考えてみよう。",
+  "level": 3,
+  "derived": [
+   "hypothesis 名 仮説"
+  ],
+  "dj": [
+   "現実の",
+   "歴史的な",
+   "確実な"
+  ],
+  "de": [
+   "theoretical",
+   "hysterical",
+   "heretical"
+  ]
+ },
+ {
+  "word": "hysterical",
+  "pos": "形",
+  "meaning": "ひどく興奮した、ヒステリックな",
+  "ipa": "/hɪˈsterɪkl/",
+  "example": "The crowd became hysterical when the famous singer walked onto the stage.",
+  "form": "hysterical",
+  "example_ja": "有名な歌手がステージに現れると、観客は狂乱状態になった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "冷静な",
+   "退屈した",
+   "眠そうな"
+  ],
+  "de": [
+   "historical",
+   "hypothetical",
+   "hilarious"
+  ]
+ },
+ {
+  "word": "hub",
+  "pos": "名",
+  "meaning": "中心、拠点",
+  "ipa": "/hʌb/",
+  "example": "Singapore is a major hub for air travel in Asia.",
+  "form": "hub",
+  "example_ja": "シンガポールはアジアの航空旅行の主要な拠点である。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "端",
+   "出口",
+   "境界"
+  ],
+  "de": [
+   "hug",
+   "hum",
+   "tub"
+  ]
+ },
+ {
+  "word": "huddle",
+  "pos": "動",
+  "meaning": "身を寄せ合う",
+  "ipa": "/ˈhʌdl/",
+  "example": "The children huddled together under the tree to escape the cold rain.",
+  "form": "huddled",
+  "example_ja": "子供たちは冷たい雨を避けて木の下で身を寄せ合った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "散らばる",
+   "競争する",
+   "整列する"
+  ],
+  "de": [
+   "hurdle",
+   "puddle",
+   "muddle"
+  ]
+ },
+ {
+  "word": "hue",
+  "pos": "名",
+  "meaning": "色合い、色調",
+  "ipa": "/hjuː/",
+  "example": "The sky changed from blue to a deep orange hue at sunset.",
+  "form": "hue",
+  "example_ja": "夕暮れに空は青から濃いオレンジ色に変わった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "輪郭",
+   "影",
+   "光沢の欠如"
+  ],
+  "de": [
+   "hug",
+   "due",
+   "huge"
+  ]
+ },
+ {
+  "word": "hush",
+  "pos": "動",
+  "meaning": "〜を静かにさせる",
+  "ipa": "/hʌʃ/",
+  "example": "The mother tried to hush the crying baby by singing softly.",
+  "form": "hush",
+  "example_ja": "母親は優しく歌って泣いている赤ん坊を静かにさせようとした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を起こす",
+   "〜を叱る",
+   "〜を笑わせる"
+  ],
+  "de": [
+   "rush",
+   "hash",
+   "husk"
+  ]
+ },
+ {
+  "word": "hygienic",
+  "pos": "形",
+  "meaning": "衛生的な",
+  "ipa": "/haɪˈdʒenɪk/",
+  "example": "Restaurants must keep their kitchens clean and hygienic at all times.",
+  "form": "hygienic",
+  "example_ja": "レストランは厨房を常に清潔で衛生的に保たなければならない。",
+  "level": 3,
+  "derived": [
+   "hygiene 名 衛生"
+  ],
+  "dj": [
+   "高価な",
+   "便利な",
+   "伝統的な"
+  ],
+  "de": [
+   "hygiene",
+   "genetic",
+   "energetic"
+  ]
+ },
+ {
+  "word": "hype",
+  "pos": "名",
+  "meaning": "誇大広告、大げさな宣伝",
+  "ipa": "/haɪp/",
+  "example": "The movie did not live up to all the hype surrounding it.",
+  "form": "hype",
+  "example_ja": "その映画は、周囲の大げさな宣伝ほどの出来ではなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "批判",
+   "沈黙",
+   "予算"
+  ],
+  "de": [
+   "hike",
+   "hope",
+   "type"
+  ]
+ },
+ {
+  "word": "hamlet",
+  "pos": "名",
+  "meaning": "小さな村",
+  "ipa": "/ˈhæmlət/",
+  "example": "They lived in a tiny hamlet with only a few houses and a church.",
+  "form": "hamlet",
+  "example_ja": "彼らは数軒の家と教会しかない小さな村に住んでいた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "大都市",
+   "郊外",
+   "港町"
+  ],
+  "de": [
+   "helmet",
+   "harlot",
+   "hammer"
+  ]
+ },
+ {
+  "word": "hesitant",
+  "pos": "形",
+  "meaning": "ためらう、乗り気でない",
+  "ipa": "/ˈhezɪtənt/",
+  "example": "She was hesitant to speak up in front of so many strangers.",
+  "form": "hesitant",
+  "example_ja": "彼女は大勢の知らない人の前で発言するのをためらった。",
+  "level": 2,
+  "derived": [
+   "hesitate 動 ためらう"
+  ],
+  "dj": [
+   "熱心な",
+   "大胆な",
+   "正直な"
+  ],
+  "de": [
+   "hesitate",
+   "resistant",
+   "hesitation"
+  ]
+ },
+ {
+  "word": "hefty",
+  "pos": "形",
+  "meaning": "かなり重い、多額の",
+  "ipa": "/ˈhefti/",
+  "example": "He had to pay a hefty fine for parking in the wrong place.",
+  "form": "hefty",
+  "example_ja": "彼は駐車違反で多額の罰金を払わなければならなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "わずかな",
+   "公正な",
+   "無料の"
+  ],
+  "de": [
+   "hearty",
+   "healthy",
+   "heavy"
+  ]
+ },
+ {
+  "word": "hedge",
+  "pos": "名",
+  "meaning": "生け垣",
+  "ipa": "/hedʒ/",
+  "example": "A tall hedge around the garden kept the neighbors from seeing inside.",
+  "form": "hedge",
+  "example_ja": "庭を囲む高い生け垣のおかげで、近所の人は中を見られなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "塀",
+   "溝",
+   "門"
+  ],
+  "de": [
+   "ledge",
+   "edge",
+   "wedge"
+  ]
+ },
+ {
+  "word": "heel",
+  "pos": "名",
+  "meaning": "かかと",
+  "ipa": "/hiːl/",
+  "example": "She bought new shoes, but they hurt her heel when she walked.",
+  "form": "heel",
+  "example_ja": "彼女は新しい靴を買ったが、歩くとかかとが痛んだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "つま先",
+   "手首",
+   "膝"
+  ],
+  "de": [
+   "heal",
+   "hill",
+   "hell"
+  ]
+ },
+ {
+  "word": "heave",
+  "pos": "動",
+  "meaning": "〜を持ち上げる、〜を投げる",
+  "ipa": "/hiːv/",
+  "example": "Two men heaved the heavy trunk onto the back of the truck.",
+  "form": "heaved",
+  "example_ja": "男2人が重い大型トランクをトラックの荷台に持ち上げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を軽く押す",
+   "〜を削る",
+   "〜を磨く"
+  ],
+  "de": [
+   "heal",
+   "leave",
+   "weave"
+  ]
+ },
+ {
+  "word": "hermit",
+  "pos": "名",
+  "meaning": "隠者、世捨て人",
+  "ipa": "/ˈhɜːrmɪt/",
+  "example": "The hermit lived alone in the mountains for more than thirty years.",
+  "form": "hermit",
+  "example_ja": "その隠者は30年以上、山中で一人暮らしをした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "旅行者",
+   "農民",
+   "探検家"
+  ],
+  "de": [
+   "hermitage",
+   "permit",
+   "hermetic"
+  ]
+ },
+ {
+  "word": "hiss",
+  "pos": "動",
+  "meaning": "シューッという音を出す",
+  "ipa": "/hɪs/",
+  "example": "The snake hissed at us when we came too close.",
+  "form": "hissed",
+  "example_ja": "近づきすぎるとヘビが私たちに向かってシューッと音を立てた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "うなる",
+   "鳴く",
+   "吠える"
+  ],
+  "de": [
+   "kiss",
+   "his",
+   "miss"
+  ]
+ },
+ {
+  "word": "hive",
+  "pos": "名",
+  "meaning": "ミツバチの巣箱",
+  "ipa": "/haɪv/",
+  "example": "The beekeeper checked each hive carefully before collecting the honey.",
+  "form": "hive",
+  "example_ja": "養蜂家は蜂蜜を集める前に、巣箱を一つずつ丁寧に調べた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "鳥の巣",
+   "穴蔵",
+   "蜘蛛の巣"
+  ],
+  "de": [
+   "hike",
+   "five",
+   "dive"
+  ]
+ },
+ {
+  "word": "hook",
+  "pos": "名",
+  "meaning": "かぎ、留め金",
+  "ipa": "/hʊk/",
+  "example": "He hung his wet coat on a hook behind the door.",
+  "form": "hook",
+  "example_ja": "彼は濡れたコートをドアの後ろのかぎに掛けた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "棚",
+   "引き出し",
+   "鍵穴"
+  ],
+  "de": [
+   "book",
+   "hood",
+   "look"
+  ]
+ },
+ {
+  "word": "hospitalize",
+  "pos": "動",
+  "meaning": "〜を入院させる",
+  "ipa": "/ˈhɑːspɪtəlaɪz/",
+  "example": "The boy was hospitalized for three days after falling from his bike.",
+  "form": "hospitalized",
+  "example_ja": "その少年は自転車から落ちて3日間入院した。",
+  "level": 3,
+  "derived": [
+   "hospital 名 病院"
+  ],
+  "dj": [
+   "〜を退院させる",
+   "〜を診察する",
+   "〜を訓練する"
+  ],
+  "de": [
+   "hospitable",
+   "hospitality",
+   "hypnotize"
+  ]
+ },
+ {
+  "word": "humdrum",
+  "pos": "形",
+  "meaning": "単調な、退屈な",
+  "ipa": "/ˈhʌmdrʌm/",
+  "example": "She wanted to escape her humdrum office life and travel the world.",
+  "form": "humdrum",
+  "example_ja": "彼女は単調な会社員生活から逃れ、世界を旅したいと思った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "刺激的な",
+   "危険な",
+   "豪華な"
+  ],
+  "de": [
+   "humble",
+   "humid",
+   "handsome"
+  ]
+ },
+ {
+  "word": "hut",
+  "pos": "名",
+  "meaning": "小屋",
+  "ipa": "/hʌt/",
+  "example": "We spent the night in a mountain hut near the summit.",
+  "form": "hut",
+  "example_ja": "私たちは山頂近くの山小屋で一夜を過ごした。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "宮殿",
+   "倉庫",
+   "塔"
+  ],
+  "de": [
+   "hat",
+   "hot",
+   "cut"
+  ]
+ },
+ {
+  "word": "hypocrite",
+  "pos": "名",
+  "meaning": "偽善者",
+  "ipa": "/ˈhɪpəkrɪt/",
+  "example": "He is a hypocrite because he tells others to recycle but never does it himself.",
+  "form": "hypocrite",
+  "example_ja": "彼は他人にリサイクルを勧めながら自分では決してしないので偽善者だ。",
+  "level": 3,
+  "derived": [
+   "hypocrisy 名 偽善"
+  ],
+  "dj": [
+   "愛国者",
+   "批評家",
+   "楽観主義者"
+  ],
+  "de": [
+   "hypnotist",
+   "hypothesis",
+   "heretic"
+  ]
+ },
+ {
+  "word": "hearing",
+  "pos": "名",
+  "meaning": "聴力、公聴会",
+  "ipa": "/ˈhɪrɪŋ/",
+  "example": "My grandfather's hearing has become worse in recent years.",
+  "form": "hearing",
+  "example_ja": "祖父の聴力は近年悪くなってきている。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "視力",
+   "記憶力",
+   "嗅覚"
+  ],
+  "de": [
+   "healing",
+   "herring",
+   "hunting"
+  ]
+ },
+ {
+  "word": "height",
+  "pos": "名",
+  "meaning": "高さ、身長",
+  "ipa": "/haɪt/",
+  "example": "The height of the tower is about three hundred meters.",
+  "form": "height",
+  "example_ja": "その塔の高さは約300メートルである。",
+  "level": 1,
+  "derived": [
+   "high 形 高い"
+  ],
+  "dj": [
+   "幅",
+   "重さ",
+   "速さ"
+  ],
+  "de": [
+   "weight",
+   "width",
+   "heat"
+  ]
+ },
+ {
+  "word": "harbinger",
+  "pos": "名",
+  "meaning": "前触れ、先駆け",
+  "ipa": "/ˈhɑːrbɪndʒər/",
+  "example": "The first robin is a harbinger of spring in many countries.",
+  "form": "harbinger",
+  "example_ja": "最初のコマドリは多くの国で春の前触れである。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "名残",
+   "証人",
+   "案内人"
+  ],
+  "de": [
+   "messenger",
+   "passenger",
+   "harvester"
+  ]
+ },
+ {
+  "word": "harmonize",
+  "pos": "動",
+  "meaning": "調和する、〜を調和させる",
+  "ipa": "/ˈhɑːrmənaɪz/",
+  "example": "The singers harmonized beautifully during the school concert.",
+  "form": "harmonized",
+  "example_ja": "歌い手たちは学校の演奏会で見事に調和して歌った。",
+  "level": 3,
+  "derived": [
+   "harmony 名 調和"
+  ],
+  "dj": [
+   "対立する",
+   "沈黙する",
+   "混乱する"
+  ],
+  "de": [
+   "organize",
+   "harmonica",
+   "humanize"
+  ]
+ },
+ {
+  "word": "harmonious",
+  "pos": "形",
+  "meaning": "調和のとれた、仲の良い",
+  "ipa": "/hɑːrˈmoʊniəs/",
+  "example": "They lived in a harmonious community where everyone helped each other.",
+  "form": "harmonious",
+  "example_ja": "彼らは皆が助け合う和やかな共同体で暮らしていた。",
+  "level": 3,
+  "derived": [
+   "harmony 名 調和"
+  ],
+  "dj": [
+   "騒々しい",
+   "孤立した",
+   "敵対的な"
+  ],
+  "de": [
+   "harmful",
+   "harmless",
+   "ceremonious"
+  ]
+ },
+ {
+  "word": "hectic",
+  "pos": "形",
+  "meaning": "非常に忙しい、慌ただしい",
+  "ipa": "/ˈhektɪk/",
+  "example": "It was a hectic week because of the school festival and two exams.",
+  "form": "hectic",
+  "example_ja": "文化祭と2つの試験があって、慌ただしい1週間だった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "のどかな",
+   "退屈な",
+   "短い"
+  ],
+  "de": [
+   "hesitant",
+   "electric",
+   "heroic"
+  ]
+ },
+ {
+  "word": "hiccup",
+  "pos": "名",
+  "meaning": "しゃっくり、小さな問題",
+  "ipa": "/ˈhɪkʌp/",
+  "example": "A small hiccup in the schedule delayed the opening by an hour.",
+  "form": "hiccup",
+  "example_ja": "予定の小さな支障で、開会が1時間遅れた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "くしゃみ",
+   "あくび",
+   "いびき"
+  ],
+  "de": [
+   "hiccough",
+   "backup",
+   "pickup"
+  ]
+ },
+ {
+  "word": "hierarchical",
+  "pos": "形",
+  "meaning": "階層的な、階級制の",
+  "ipa": "/ˌhaɪəˈrɑːrkɪkl/",
+  "example": "The company has a strict hierarchical structure with many levels of managers.",
+  "form": "hierarchical",
+  "example_ja": "その会社は管理職が何段階もある厳格な階層構造を持っている。",
+  "level": 3,
+  "derived": [
+   "hierarchy 名 階層"
+  ],
+  "dj": [
+   "平等な",
+   "偶然の",
+   "一時的な"
+  ],
+  "de": [
+   "historical",
+   "hypothetical",
+   "hysterical"
+  ]
+ },
+ {
+  "word": "hitherto",
+  "pos": "副",
+  "meaning": "今までのところ",
+  "ipa": "/ˌhɪðərˈtuː/",
+  "example": "The scientists discovered a species hitherto unknown to science.",
+  "form": "hitherto",
+  "example_ja": "科学者たちは今まで科学に知られていなかった種を発見した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "これから",
+   "しばしば",
+   "まれに"
+  ],
+  "de": [
+   "thereto",
+   "hereto",
+   "henceforth"
+  ]
+ },
+ {
+  "word": "hoist",
+  "pos": "動",
+  "meaning": "〜を引き上げる、〜を掲げる",
+  "ipa": "/hɔɪst/",
+  "example": "The sailors hoisted the flag to the top of the mast.",
+  "form": "hoisted",
+  "example_ja": "船員たちは旗をマストの先端まで掲げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を降ろす",
+   "〜をたたむ",
+   "〜を燃やす"
+  ],
+  "de": [
+   "moist",
+   "joist",
+   "heist"
+  ]
+ },
+ {
+  "word": "holder",
+  "pos": "名",
+  "meaning": "保持者、所有者",
+  "ipa": "/ˈhoʊldər/",
+  "example": "The holder of this ticket can enter the museum free of charge.",
+  "form": "holder",
+  "example_ja": "このチケットの所持者は無料で博物館に入場できる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "発行者",
+   "製造者",
+   "販売者"
+  ],
+  "de": [
+   "folder",
+   "older",
+   "hold"
+  ]
+ },
+ {
+  "word": "homely",
+  "pos": "形",
+  "meaning": "家庭的な、素朴な",
+  "ipa": "/ˈhoʊmli/",
+  "example": "The little inn had a homely atmosphere that made us feel welcome.",
+  "form": "homely",
+  "example_ja": "その小さな宿は家庭的な雰囲気で、私たちはくつろげた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "豪華な",
+   "不気味な",
+   "近代的な"
+  ],
+  "de": [
+   "lonely",
+   "homeless",
+   "holy"
+  ]
+ },
+ {
+  "word": "hourly",
+  "pos": "形",
+  "meaning": "1時間ごとの、時給の",
+  "ipa": "/ˈaʊərli/",
+  "example": "Buses run on an hourly schedule between the station and the airport.",
+  "form": "hourly",
+  "example_ja": "駅と空港の間をバスが1時間おきに運行している。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "毎日の",
+   "毎週の",
+   "毎年の"
+  ],
+  "de": [
+   "daily",
+   "hourglass",
+   "early"
+  ]
+ },
+ {
+  "word": "humiliating",
+  "pos": "形",
+  "meaning": "屈辱的な",
+  "ipa": "/hjuːˈmɪlieɪtɪŋ/",
+  "example": "Losing the game by fifty points was a humiliating experience for the team.",
+  "form": "humiliating",
+  "example_ja": "50点差で試合に負けたことはチームにとって屈辱的な経験だった。",
+  "level": 3,
+  "derived": [
+   "humiliate 動 〜に恥をかかせる"
+  ],
+  "dj": [
+   "名誉ある",
+   "楽しい",
+   "驚くべき"
+  ],
+  "de": [
+   "humorous",
+   "hilarious",
+   "humble"
+  ]
+ },
+ {
+  "word": "hurtle",
+  "pos": "動",
+  "meaning": "猛スピードで進む",
+  "ipa": "/ˈhɜːrtl/",
+  "example": "The car hurtled down the narrow road at a terrifying speed.",
+  "form": "hurtled",
+  "example_ja": "その車は恐ろしい速度で狭い道を突進していった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "のろのろ進む",
+   "停止する",
+   "後退する"
+  ],
+  "de": [
+   "hurdle",
+   "hustle",
+   "turtle"
+  ]
+ },
+ {
+  "word": "husk",
+  "pos": "名",
+  "meaning": "殻、皮",
+  "ipa": "/hʌsk/",
+  "example": "Remove the husk from the corn before cooking it.",
+  "form": "husk",
+  "example_ja": "調理する前にトウモロコシの皮を取り除きなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "種",
+   "根",
+   "茎"
+  ],
+  "de": [
+   "hush",
+   "tusk",
+   "hunk"
+  ]
+ },
+ {
+  "word": "hydrate",
+  "pos": "動",
+  "meaning": "〜に水分を与える",
+  "ipa": "/ˈhaɪdreɪt/",
+  "example": "Athletes need to hydrate well before running a marathon.",
+  "form": "hydrate",
+  "example_ja": "運動選手はマラソンの前に十分に水分を取る必要がある。",
+  "level": 3,
+  "derived": [
+   "dehydrate 動 〜を脱水させる"
+  ],
+  "dj": [
+   "〜を乾燥させる",
+   "〜を凍らせる",
+   "〜を汚す"
+  ],
+  "de": [
+   "hydrogen",
+   "dehydrate",
+   "migrate"
+  ]
+ },
+ {
+  "word": "hyphen",
+  "pos": "名",
+  "meaning": "ハイフン",
+  "ipa": "/ˈhaɪfn/",
+  "example": "Use a hyphen to join the two words into a single expression.",
+  "form": "hyphen",
+  "example_ja": "2つの語を1つの表現につなぐにはハイフンを使いなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "句読点",
+   "括弧",
+   "省略記号"
+  ],
+  "de": [
+   "hyphenate",
+   "hypnosis",
+   "siphon"
+  ]
+ },
+ {
+  "word": "hypocritical",
+  "pos": "形",
+  "meaning": "偽善的な",
+  "ipa": "/ˌhɪpəˈkrɪtɪkl/",
+  "example": "It is hypocritical to criticize others for mistakes you make yourself.",
+  "form": "hypocritical",
+  "example_ja": "自分でも犯す過ちで他人を批判するのは偽善的だ。",
+  "level": 3,
+  "derived": [
+   "hypocrisy 名 偽善"
+  ],
+  "dj": [
+   "謙虚な",
+   "正直な",
+   "寛大な"
+  ],
+  "de": [
+   "critical",
+   "hypothetical",
+   "hysterical"
+  ]
+ },
+ {
+  "word": "halo",
+  "pos": "名",
+  "meaning": "光輪、後光",
+  "ipa": "/ˈheɪloʊ/",
+  "example": "In the painting, a golden halo shines above the saint's head.",
+  "form": "halo",
+  "example_ja": "その絵では、聖人の頭上に金色の光輪が輝いている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "影",
+   "冠",
+   "翼"
+  ],
+  "de": [
+   "hello",
+   "hollow",
+   "halt"
+  ]
+ },
+ {
+  "word": "haughty",
+  "pos": "形",
+  "meaning": "傲慢な、横柄な",
+  "ipa": "/ˈhɔːti/",
+  "example": "The haughty manager never listened to the opinions of his staff.",
+  "form": "haughty",
+  "example_ja": "その傲慢な部長は部下の意見に決して耳を貸さなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "謙虚な",
+   "陽気な",
+   "臆病な"
+  ],
+  "de": [
+   "naughty",
+   "hasty",
+   "faulty"
+  ]
+ },
+ {
+  "word": "hazy",
+  "pos": "形",
+  "meaning": "かすんだ、漠然とした",
+  "ipa": "/ˈheɪzi/",
+  "example": "The mountains looked hazy in the summer heat.",
+  "form": "hazy",
+  "example_ja": "夏の暑さの中で山々はかすんで見えた。",
+  "level": 3,
+  "derived": [
+   "haze 名 かすみ"
+  ],
+  "dj": [
+   "鮮明な",
+   "険しい",
+   "凍った"
+  ],
+  "de": [
+   "lazy",
+   "hasty",
+   "crazy"
+  ]
+ },
+ {
+  "word": "heedless",
+  "pos": "形",
+  "meaning": "無頓着な、不注意な",
+  "ipa": "/ˈhiːdləs/",
+  "example": "Heedless of the danger, the boy ran across the busy street.",
+  "form": "Heedless",
+  "example_ja": "危険を顧みず、少年は交通量の多い通りを走って渡った。",
+  "level": 3,
+  "derived": [
+   "heed 動 〜に注意を払う"
+  ],
+  "dj": [
+   "用心深い",
+   "丁寧な",
+   "勇敢な"
+  ],
+  "de": [
+   "helpless",
+   "careless",
+   "hopeless"
+  ]
+ },
+ {
+  "word": "helmet",
+  "pos": "名",
+  "meaning": "ヘルメット",
+  "ipa": "/ˈhelmɪt/",
+  "example": "Cyclists should always wear a helmet to protect their heads.",
+  "form": "helmet",
+  "example_ja": "自転車に乗る人は頭を守るために常にヘルメットをかぶるべきだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "手袋",
+   "眼鏡",
+   "マスク"
+  ],
+  "de": [
+   "hamlet",
+   "helm",
+   "hermit"
+  ]
+ },
+ {
+  "word": "helpless",
+  "pos": "形",
+  "meaning": "無力な、助けのない",
+  "ipa": "/ˈhelpləs/",
+  "example": "The kitten looked small and helpless in the heavy rain.",
+  "form": "helpless",
+  "example_ja": "子猫は大雨の中で小さく無力に見えた。",
+  "level": 2,
+  "derived": [
+   "help 名 助け"
+  ],
+  "dj": [
+   "強力な",
+   "危険な",
+   "自立した"
+  ],
+  "de": [
+   "heedless",
+   "hopeless",
+   "careless"
+  ]
+ },
+ {
+  "word": "henceforth",
+  "pos": "副",
+  "meaning": "今後は",
+  "ipa": "/ˌhensˈfɔːrθ/",
+  "example": "Henceforth, all students must submit their reports online.",
+  "form": "Henceforth",
+  "example_ja": "今後、生徒は全員レポートをオンラインで提出しなければならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "以前は",
+   "時々",
+   "まもなく"
+  ],
+  "de": [
+   "hitherto",
+   "therefore",
+   "afterward"
+  ]
+ },
+ {
+  "word": "herald",
+  "pos": "動",
+  "meaning": "〜の到来を告げる",
+  "ipa": "/ˈherəld/",
+  "example": "The new law heralded a major change in how companies hire workers.",
+  "form": "heralded",
+  "example_ja": "その新法は企業の雇用方法の大きな変化の到来を告げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を妨げる",
+   "〜を撤回する",
+   "〜を隠す"
+  ],
+  "de": [
+   "harvest",
+   "heroic",
+   "herbal"
+  ]
+ },
+ {
+  "word": "hoarse",
+  "pos": "形",
+  "meaning": "声がかれた",
+  "ipa": "/hɔːrs/",
+  "example": "After cheering all afternoon, my voice was hoarse by evening.",
+  "form": "hoarse",
+  "example_ja": "午後ずっと応援したので、夕方には声がかれていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "高い",
+   "澄んだ",
+   "小さい"
+  ],
+  "de": [
+   "horse",
+   "coarse",
+   "hearse"
+  ]
+ }
+]

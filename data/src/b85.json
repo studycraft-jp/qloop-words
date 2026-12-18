@@ -1,0 +1,1752 @@
+[
+{
+"word": "unify",
+"pos": "動",
+"meaning": "〜を統一する、統合する",
+"ipa": "/ˈjuːnɪfaɪ/",
+"example": "The new leader tried to unify the divided country after the long war.",
+"form": "unify",
+"example_ja": "新しい指導者は長い戦争の後、分裂した国を統一しようとした。",
+"level": 3,
+"derived": [
+"unification 名 統一",
+"unified 形 統一された"
+],
+"dj": [
+"〜を分割する",
+"〜を証明する",
+"〜を単純化する"
+],
+"de": [
+"unite",
+"unlock",
+"unfold"
+]
+},
+{
+"word": "unique",
+"pos": "形",
+"meaning": "唯一の、独特の",
+"ipa": "/juˈniːk/",
+"example": "Every snowflake has a unique shape that no other snowflake shares.",
+"form": "unique",
+"example_ja": "どの雪の結晶にも、他と共通しない独特の形がある。",
+"level": 1,
+"derived": [
+"uniquely 副 独特に",
+"uniqueness 名 独自性"
+],
+"dj": [
+"ありふれた",
+"高価な",
+"古風な"
+],
+"de": [
+"unite",
+"antique",
+"unify"
+]
+},
+{
+"word": "unwilling",
+"pos": "形",
+"meaning": "〜したがらない、不本意な",
+"ipa": "/ʌnˈwɪlɪŋ/",
+"example": "Many students are unwilling to speak in front of a large audience.",
+"form": "unwilling",
+"example_ja": "多くの生徒は大勢の聴衆の前で話したがらない。",
+"level": 2,
+"derived": [
+"willing 形 喜んで〜する",
+"unwillingly 副 しぶしぶ"
+],
+"dj": [
+"〜できる",
+"〜に慣れた",
+"〜しそうな"
+],
+"de": [
+"unwise",
+"unwilled",
+"unwinding"
+]
+},
+{
+"word": "unusual",
+"pos": "形",
+"meaning": "普通でない、珍しい",
+"ipa": "/ʌnˈjuːʒuəl/",
+"example": "It is unusual for the train to arrive this late in the evening.",
+"form": "unusual",
+"example_ja": "夕方のこんな遅い時間に電車が着くのは珍しい。",
+"level": 1,
+"derived": [
+"unusually 副 異常に",
+"usual 形 いつもの"
+],
+"dj": [
+"典型的な",
+"価値のある",
+"役に立つ"
+],
+"de": [
+"unusable",
+"unequal",
+"unnatural"
+]
+},
+{
+"word": "unfair",
+"pos": "形",
+"meaning": "不公平な、不当な",
+"ipa": "/ʌnˈfer/",
+"example": "Many people felt that the new rule was unfair to younger workers.",
+"form": "unfair",
+"example_ja": "多くの人が新しい規則は若い労働者に不公平だと感じた。",
+"level": 1,
+"derived": [
+"unfairly 副 不公平に",
+"unfairness 名 不公平"
+],
+"dj": [
+"不親切な",
+"不確かな",
+"不潔な"
+],
+"de": [
+"unfit",
+"unfaithful",
+"unfold"
+]
+},
+{
+"word": "unfamiliar",
+"pos": "形",
+"meaning": "よく知らない、不慣れな",
+"ipa": "/ˌʌnfəˈmɪljər/",
+"example": "She felt nervous walking alone through the unfamiliar streets of the city.",
+"form": "unfamiliar",
+"example_ja": "彼女は見知らぬ街の通りを一人で歩いて不安になった。",
+"level": 2,
+"derived": [
+"familiar 形 よく知っている",
+"unfamiliarity 名 不慣れ"
+],
+"dj": [
+"家族的な",
+"親切な",
+"有名な"
+],
+"de": [
+"unfavorable",
+"familiar",
+"unfamous"
+]
+},
+{
+"word": "unaware",
+"pos": "形",
+"meaning": "気づいていない",
+"ipa": "/ˌʌnəˈwer/",
+"example": "Many drivers are unaware of the danger of using phones on the road.",
+"form": "unaware",
+"example_ja": "多くの運転者は道路で携帯電話を使う危険に気づいていない。",
+"level": 2,
+"derived": [
+"aware 形 気づいている",
+"unawares 副 不意に"
+],
+"dj": [
+"〜を恐れている",
+"〜に賛成の",
+"〜に無関心な"
+],
+"de": [
+"aware",
+"unwary",
+"unbearable"
+]
+},
+{
+"word": "uncomfortable",
+"pos": "形",
+"meaning": "心地よくない、気まずい",
+"ipa": "/ʌnˈkʌmfərtəbl/",
+"example": "The hard wooden chair was so uncomfortable that I could not sit long.",
+"form": "uncomfortable",
+"example_ja": "その固い木の椅子は座り心地が悪く、長く座れなかった。",
+"level": 1,
+"derived": [
+"comfortable 形 快適な",
+"uncomfortably 副 不快に"
+],
+"dj": [
+"退屈な",
+"危険な",
+"高価な"
+],
+"de": [
+"unfavorable",
+"uncommon",
+"unconventional"
+]
+},
+{
+"word": "uncommon",
+"pos": "形",
+"meaning": "まれな、珍しい",
+"ipa": "/ʌnˈkɑːmən/",
+"example": "Snow is uncommon in this part of the country, even in winter.",
+"form": "uncommon",
+"example_ja": "この地方では冬でも雪はめったに降らない。",
+"level": 2,
+"derived": [
+"common 形 ありふれた",
+"uncommonly 副 非常に"
+],
+"dj": [
+"共同の",
+"一般的な",
+"不適切な"
+],
+"de": [
+"unusual",
+"uncomfortable",
+"community"
+]
+},
+{
+"word": "underline",
+"pos": "動",
+"meaning": "〜に下線を引く、〜を強調する",
+"ipa": "/ˌʌndərˈlaɪn/",
+"example": "Please underline the key words in the passage before you answer.",
+"form": "underline",
+"example_ja": "答える前に、文章中の重要語に下線を引いてください。",
+"level": 2,
+"derived": [
+"underlying 形 根底にある"
+],
+"dj": [
+"〜を消す",
+"〜を要約する",
+"〜を引用する"
+],
+"de": [
+"underlie",
+"undermine",
+"outline"
+]
+},
+{
+"word": "underlying",
+"pos": "形",
+"meaning": "根底にある、潜在的な",
+"ipa": "/ˌʌndərˈlaɪɪŋ/",
+"example": "We need to find the underlying cause of the problem, not just its symptoms.",
+"form": "underlying",
+"example_ja": "症状だけでなく、問題の根本的な原因を見つける必要がある。",
+"level": 3,
+"derived": [
+"underlie 動 〜の根底にある"
+],
+"dj": [
+"表面的な",
+"明白な",
+"一時的な"
+],
+"de": [
+"underline",
+"outlying",
+"undying"
+]
+},
+{
+"word": "underrate",
+"pos": "動",
+"meaning": "〜を過小評価する",
+"ipa": "/ˌʌndərˈreɪt/",
+"example": "Never underrate your opponent, even if he looks weaker than you.",
+"form": "underrate",
+"example_ja": "相手があなたより弱そうでも、決して過小評価してはいけない。",
+"level": 3,
+"derived": [
+"overrate 動 〜を過大評価する"
+],
+"dj": [
+"〜を過大評価する",
+"〜を批判する",
+"〜を無視する"
+],
+"de": [
+"overrate",
+"undertake",
+"underline"
+]
+},
+{
+"word": "understate",
+"pos": "動",
+"meaning": "〜を控えめに言う、軽く見せる",
+"ipa": "/ˌʌndərˈsteɪt/",
+"example": "Some critics understate the risks of the new plan to avoid worrying people.",
+"form": "understate",
+"example_ja": "一部の批評家は、人々を心配させないよう新計画のリスクを控えめに言う。",
+"level": 3,
+"derived": [
+"understatement 名 控えめな表現",
+"overstate 動 〜を誇張する"
+],
+"dj": [
+"〜を誇張する",
+"〜を理解する",
+"〜を宣言する"
+],
+"de": [
+"overstate",
+"understand",
+"underrate"
+]
+},
+{
+"word": "undertaking",
+"pos": "名",
+"meaning": "事業、企て",
+"ipa": "/ˈʌndərteɪkɪŋ/",
+"example": "Building a bridge across the bay was a huge undertaking for the city.",
+"form": "undertaking",
+"example_ja": "湾に橋を架けることは、その市にとって大事業だった。",
+"level": 3,
+"derived": [
+"undertake 動 〜を引き受ける"
+],
+"dj": [
+"保証",
+"失敗",
+"休暇"
+],
+"de": [
+"undertaker",
+"underwriting",
+"upbringing"
+]
+},
+{
+"word": "unexpected",
+"pos": "形",
+"meaning": "予期しない、思いがけない",
+"ipa": "/ˌʌnɪkˈspektɪd/",
+"example": "The team's unexpected victory surprised everyone in the stadium.",
+"form": "unexpected",
+"example_ja": "チームの思いがけない勝利に、スタジアムの全員が驚いた。",
+"level": 1,
+"derived": [
+"unexpectedly 副 不意に",
+"expect 動 〜を予期する"
+],
+"dj": [
+"予定された",
+"待ち望まれた",
+"当然の"
+],
+"de": [
+"unexplained",
+"unexceptional",
+"unexpired"
+]
+},
+{
+"word": "unfavorable",
+"pos": "形",
+"meaning": "不利な、好意的でない",
+"ipa": "/ʌnˈfeɪvərəbl/",
+"example": "Unfavorable weather forced the club to cancel the picnic.",
+"form": "Unfavorable",
+"example_ja": "悪天候のため、クラブはピクニックを中止せざるを得なかった。",
+"level": 3,
+"derived": [
+"favorable 形 好都合な",
+"unfavorably 副 不利に"
+],
+"dj": [
+"お気に入りの",
+"有名な",
+"不必要な"
+],
+"de": [
+"unfamiliar",
+"unfaithful",
+"unfashionable"
+]
+},
+{
+"word": "unfit",
+"pos": "形",
+"meaning": "不適格な、健康でない",
+"ipa": "/ʌnˈfɪt/",
+"example": "The water was unfit to drink after the flood damaged the pipes.",
+"form": "unfit",
+"example_ja": "洪水で水道管が壊れた後、その水は飲用に適さなかった。",
+"level": 3,
+"derived": [
+"fit 形 適した"
+],
+"dj": [
+"きつい",
+"清潔な",
+"不運な"
+],
+"de": [
+"unfair",
+"unfold",
+"unwilling"
+]
+},
+{
+"word": "unharmed",
+"pos": "形",
+"meaning": "無傷の",
+"ipa": "/ʌnˈhɑːrmd/",
+"example": "The driver was shocked but unharmed after the car hit the wall.",
+"form": "unharmed",
+"example_ja": "運転手は車が壁にぶつかった後、動揺したが無傷だった。",
+"level": 3,
+"derived": [
+"harm 名 害",
+"harmless 形 無害な"
+],
+"dj": [
+"武装した",
+"重傷の",
+"恐ろしい"
+],
+"de": [
+"unarmed",
+"harmful",
+"unhappy"
+]
+},
+{
+"word": "unintended",
+"pos": "形",
+"meaning": "意図しない",
+"ipa": "/ˌʌnɪnˈtendɪd/",
+"example": "The new law had an unintended effect on small shops in the town.",
+"form": "unintended",
+"example_ja": "その新しい法律は、町の小さな店に意図しない影響を与えた。",
+"level": 3,
+"derived": [
+"intend 動 〜を意図する",
+"unintentional 形 故意でない"
+],
+"dj": [
+"計画的な",
+"予想通りの",
+"有益な"
+],
+"de": [
+"unintentional",
+"unattended",
+"uninterested"
+]
+},
+{
+"word": "unlock",
+"pos": "動",
+"meaning": "〜の鍵を開ける、〜を解き明かす",
+"ipa": "/ʌnˈlɑːk/",
+"example": "She used a small key to unlock the door of the old house.",
+"form": "unlock",
+"example_ja": "彼女は小さな鍵で古い家のドアを開けた。",
+"level": 2,
+"derived": [
+"lock 動 〜に鍵をかける"
+],
+"dj": [
+"〜を閉じ込める",
+"〜を破壊する",
+"〜を点検する"
+],
+"de": [
+"unload",
+"unpack",
+"unleash"
+]
+},
+{
+"word": "unnatural",
+"pos": "形",
+"meaning": "不自然な",
+"ipa": "/ʌnˈnætʃrəl/",
+"example": "The actor's smile looked unnatural, as if he were forcing it.",
+"form": "unnatural",
+"example_ja": "その俳優の笑顔は無理をしているようで不自然に見えた。",
+"level": 2,
+"derived": [
+"natural 形 自然な",
+"unnaturally 副 不自然に"
+],
+"dj": [
+"自然豊かな",
+"国家の",
+"身体的な"
+],
+"de": [
+"unusual",
+"unnecessary",
+"supernatural"
+]
+},
+{
+"word": "unnecessary",
+"pos": "形",
+"meaning": "不必要な、無用の",
+"ipa": "/ʌnˈnesəseri/",
+"example": "It is unnecessary to bring a dictionary because the test provides one.",
+"form": "unnecessary",
+"example_ja": "試験で辞書が提供されるので、辞書を持参する必要はない。",
+"level": 1,
+"derived": [
+"necessary 形 必要な",
+"unnecessarily 副 不必要に"
+],
+"dj": [
+"不可欠な",
+"不運な",
+"非公式の"
+],
+"de": [
+"unnatural",
+"necessary",
+"unofficial"
+]
+},
+{
+"word": "unofficial",
+"pos": "形",
+"meaning": "非公式の",
+"ipa": "/ˌʌnəˈfɪʃl/",
+"example": "The two leaders held an unofficial meeting before the summit began.",
+"form": "unofficial",
+"example_ja": "両首脳は首脳会談が始まる前に非公式の会合を持った。",
+"level": 2,
+"derived": [
+"official 形 公式の",
+"unofficially 副 非公式に"
+],
+"dj": [
+"公的な",
+"秘密でない",
+"重要な"
+],
+"de": [
+"unofficious",
+"artificial",
+"unusual"
+]
+},
+{
+"word": "unpack",
+"pos": "動",
+"meaning": "(荷物)を解く、〜を分析する",
+"ipa": "/ʌnˈpæk/",
+"example": "After arriving at the hotel, we unpacked our bags and went out for dinner.",
+"form": "unpacked",
+"example_ja": "ホテルに着いた後、私たちは荷物を解いて夕食に出かけた。",
+"level": 2,
+"derived": [
+"pack 動 〜を詰める"
+],
+"dj": [
+"(荷物)を詰める",
+"〜を発送する",
+"〜を預ける"
+],
+"de": [
+"unlock",
+"unload",
+"unwrap"
+]
+},
+{
+"word": "unpleasant",
+"pos": "形",
+"meaning": "不愉快な",
+"ipa": "/ʌnˈpleznt/",
+"example": "The smell from the kitchen was so unpleasant that we opened the windows.",
+"form": "unpleasant",
+"example_ja": "台所からの臭いが非常に不快だったので、私たちは窓を開けた。",
+"level": 2,
+"derived": [
+"pleasant 形 愉快な",
+"unpleasantly 副 不愉快に"
+],
+"dj": [
+"退屈な",
+"危険な",
+"新鮮な"
+],
+"de": [
+"unpleased",
+"unpleasing",
+"pleasant"
+]
+},
+{
+"word": "unreasonable",
+"pos": "形",
+"meaning": "不合理な、法外な",
+"ipa": "/ʌnˈriːznəbl/",
+"example": "The shop charged an unreasonable price for a simple cup of coffee.",
+"form": "unreasonable",
+"example_ja": "その店は普通のコーヒー1杯に法外な値段を請求した。",
+"level": 3,
+"derived": [
+"reasonable 形 道理にかなった",
+"unreasonably 副 不当に"
+],
+"dj": [
+"安価な",
+"慎重な",
+"現実的な"
+],
+"de": [
+"unreliable",
+"unrealistic",
+"unreasoning"
+]
+},
+{
+"word": "unreliable",
+"pos": "形",
+"meaning": "当てにならない",
+"ipa": "/ˌʌnrɪˈlaɪəbl/",
+"example": "The old bus was so unreliable that we often arrived late for school.",
+"form": "unreliable",
+"example_ja": "その古いバスは当てにならず、私たちはよく学校に遅刻した。",
+"level": 3,
+"derived": [
+"reliable 形 頼りになる",
+"rely 動 頼る"
+],
+"dj": [
+"非常に高価な",
+"古くて安全な",
+"便利な"
+],
+"de": [
+"unreasonable",
+"unrealistic",
+"unreleased"
+]
+},
+{
+"word": "unseen",
+"pos": "形",
+"meaning": "目に見えない、未知の",
+"ipa": "/ʌnˈsiːn/",
+"example": "The thief entered the building unseen and left with the painting.",
+"form": "unseen",
+"example_ja": "泥棒は人目につかずに建物に入り、絵を持って立ち去った。",
+"level": 3,
+"derived": [
+"seen 形 見られた"
+],
+"dj": [
+"目立つ",
+"見飽きた",
+"見事な"
+],
+"de": [
+"unseemly",
+"unsure",
+"unscene"
+]
+},
+{
+"word": "unstable",
+"pos": "形",
+"meaning": "不安定な",
+"ipa": "/ʌnˈsteɪbl/",
+"example": "The unstable ground made it dangerous to build houses on the hill.",
+"form": "unstable",
+"example_ja": "地盤が不安定なため、その丘に家を建てるのは危険だった。",
+"level": 2,
+"derived": [
+"stable 形 安定した",
+"instability 名 不安定"
+],
+"dj": [
+"肥沃な",
+"固い",
+"平らな"
+],
+"de": [
+"unstoppable",
+"unsuitable",
+"unsettled"
+]
+},
+{
+"word": "unsuccessful",
+"pos": "形",
+"meaning": "失敗した、不成功の",
+"ipa": "/ˌʌnsəkˈsesfl/",
+"example": "After several unsuccessful attempts, he finally passed the driving test.",
+"form": "unsuccessful",
+"example_ja": "何度か失敗した後、彼はついに運転免許試験に合格した。",
+"level": 2,
+"derived": [
+"successful 形 成功した",
+"unsuccessfully 副 失敗して"
+],
+"dj": [
+"成功しやすい",
+"無関係な",
+"無責任な"
+],
+"de": [
+"unsuccessive",
+"unsatisfactory",
+"unsuitable"
+]
+},
+{
+"word": "untouched",
+"pos": "形",
+"meaning": "手つかずの、影響を受けていない",
+"ipa": "/ʌnˈtʌtʃt/",
+"example": "The island remains untouched by modern tourism and its beaches are clean.",
+"form": "untouched",
+"example_ja": "その島は現代の観光の影響を受けておらず、浜辺はきれいなままだ。",
+"level": 3,
+"derived": [
+"touch 動 〜に触れる"
+],
+"dj": [
+"荒れ果てた",
+"人気のある",
+"有名な"
+],
+"de": [
+"untouchable",
+"untamed",
+"unmatched"
+]
+},
+{
+"word": "unwanted",
+"pos": "形",
+"meaning": "望まれない、不要な",
+"ipa": "/ʌnˈwɑːntɪd/",
+"example": "She gave her unwanted clothes to a local charity.",
+"form": "unwanted",
+"example_ja": "彼女は不要な服を地元の慈善団体に寄付した。",
+"level": 2,
+"derived": [
+"want 動 〜を望む"
+],
+"dj": [
+"流行の",
+"高価な",
+"汚れた"
+],
+"de": [
+"unwanting",
+"unwarranted",
+"unwonted"
+]
+},
+{
+"word": "unwise",
+"pos": "形",
+"meaning": "賢明でない、愚かな",
+"ipa": "/ʌnˈwaɪz/",
+"example": "It would be unwise to ignore the doctor's advice about your health.",
+"form": "unwise",
+"example_ja": "健康に関する医者の助言を無視するのは賢明ではないだろう。",
+"level": 2,
+"derived": [
+"wise 形 賢明な",
+"unwisely 副 愚かにも"
+],
+"dj": [
+"勇敢な",
+"慎重な",
+"親切な"
+],
+"de": [
+"unwilling",
+"unwind",
+"unfair"
+]
+},
+{
+"word": "upcoming",
+"pos": "形",
+"meaning": "今度の、まもなく来る",
+"ipa": "/ˈʌpkʌmɪŋ/",
+"example": "Students are busy preparing for the upcoming school festival.",
+"form": "upcoming",
+"example_ja": "生徒たちは今度の学園祭の準備で忙しい。",
+"level": 2,
+"derived": [
+"come 動 来る"
+],
+"dj": [
+"過去の",
+"毎年恒例の",
+"中止になった"
+],
+"de": [
+"incoming",
+"outgoing",
+"upbringing"
+]
+},
+{
+"word": "update",
+"pos": "動",
+"meaning": "〜を最新のものにする、更新する",
+"ipa": "/ʌpˈdeɪt/",
+"example": "You should update your phone's software to fix the security problem.",
+"form": "update",
+"example_ja": "セキュリティ上の問題を直すために、携帯のソフトを更新すべきだ。",
+"level": 1,
+"derived": [
+"update 名 最新情報"
+],
+"dj": [
+"〜を削除する",
+"〜を複製する",
+"〜を無効にする"
+],
+"de": [
+"upgrade",
+"upload",
+"undo"
+]
+},
+{
+"word": "uphill",
+"pos": "形",
+"meaning": "上り坂の、骨の折れる",
+"ipa": "/ˌʌpˈhɪl/",
+"example": "Cycling along the uphill road took us almost an hour.",
+"form": "uphill",
+"example_ja": "上り坂の道を自転車で走るのに、私たちはほぼ1時間かかった。",
+"level": 3,
+"derived": [
+"downhill 形 下り坂の"
+],
+"dj": [
+"下り坂の",
+"平坦な",
+"曲がりくねった"
+],
+"de": [
+"upstream",
+"upright",
+"uphold"
+]
+},
+{
+"word": "uplift",
+"pos": "動",
+"meaning": "〜を持ち上げる、〜の気分を高める",
+"ipa": "/ʌpˈlɪft/",
+"example": "The beautiful music seemed to uplift everyone's spirits in the hall.",
+"form": "uplift",
+"example_ja": "美しい音楽がホールにいる全員の気持ちを高めたようだった。",
+"level": 3,
+"derived": [
+"uplifting 形 気分を高揚させる"
+],
+"dj": [
+"〜を落ち込ませる",
+"〜を運ぶ",
+"〜を隠す"
+],
+"de": [
+"upset",
+"upgrade",
+"uphold"
+]
+},
+{
+"word": "upright",
+"pos": "形",
+"meaning": "直立した、正直な",
+"ipa": "/ˈʌpraɪt/",
+"example": "Please keep your seat upright during takeoff and landing.",
+"form": "upright",
+"example_ja": "離着陸の間は座席を元の位置に立てておいてください。",
+"level": 3,
+"derived": [
+"uprightly 副 誠実に"
+],
+"dj": [
+"横になった",
+"斜めの",
+"逆さまの"
+],
+"de": [
+"upset",
+"uphill",
+"upward"
+]
+},
+{
+"word": "upward",
+"pos": "副",
+"meaning": "上方へ、上向きに",
+"ipa": "/ˈʌpwərd/",
+"example": "The balloon floated slowly upward until it disappeared into the clouds.",
+"form": "upward",
+"example_ja": "風船はゆっくり上へ漂い、やがて雲の中に消えた。",
+"level": 2,
+"derived": [
+"downward 副 下方へ",
+"upwards 副 上方へ"
+],
+"dj": [
+"下方へ",
+"後方へ",
+"横向きに"
+],
+"de": [
+"onward",
+"upstairs",
+"outward"
+]
+},
+{
+"word": "urgency",
+"pos": "名",
+"meaning": "緊急、切迫",
+"ipa": "/ˈɜːrdʒənsi/",
+"example": "Scientists stress the urgency of reducing carbon emissions.",
+"form": "urgency",
+"example_ja": "科学者たちは炭素排出削減の緊急性を強調している。",
+"level": 3,
+"derived": [
+"urgent 形 緊急の",
+"urge 動 〜を促す"
+],
+"dj": [
+"余裕",
+"価値",
+"独立"
+],
+"de": [
+"agency",
+"urge",
+"emergency"
+]
+},
+{
+"word": "urgent",
+"pos": "形",
+"meaning": "緊急の、切迫した",
+"ipa": "/ˈɜːrdʒənt/",
+"example": "The patient needs urgent medical care, so call an ambulance now.",
+"form": "urgent",
+"example_ja": "患者は緊急の医療を必要としているので、今すぐ救急車を呼んで。",
+"level": 2,
+"derived": [
+"urgently 副 緊急に",
+"urgency 名 緊急"
+],
+"dj": [
+"重要でない",
+"一時的な",
+"定期的な"
+],
+"de": [
+"urban",
+"urge",
+"agent"
+]
+},
+{
+"word": "usage",
+"pos": "名",
+"meaning": "使用(法)、語法",
+"ipa": "/ˈjuːsɪdʒ/",
+"example": "The dictionary explains the correct usage of difficult words.",
+"form": "usage",
+"example_ja": "その辞書は難しい語の正しい用法を説明している。",
+"level": 2,
+"derived": [
+"use 動 使う",
+"misuse 名 誤用"
+],
+"dj": [
+"利益",
+"廃棄",
+"発音"
+],
+"de": [
+"usher",
+"useful",
+"message"
+]
+},
+{
+"word": "utensil",
+"pos": "名",
+"meaning": "(台所の)器具、用具",
+"ipa": "/juˈtensl/",
+"example": "A wooden spoon is a useful kitchen utensil for cooking soup.",
+"form": "utensil",
+"example_ja": "木のスプーンはスープを作る際に便利な台所用具だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"調味料",
+"家具",
+"電化製品"
+],
+"de": [
+"utility",
+"tension",
+"stencil"
+]
+},
+{
+"word": "utmost",
+"pos": "形",
+"meaning": "最大限の、極度の",
+"ipa": "/ˈʌtmoʊst/",
+"example": "Doctors treat this disease with the utmost care to avoid mistakes.",
+"form": "utmost",
+"example_ja": "医師たちは間違いを避けるため、この病気を細心の注意で治療する。",
+"level": 3,
+"derived": [],
+"dj": [
+"最小限の",
+"ありふれた",
+"最新の"
+],
+"de": [
+"upmost",
+"outmost",
+"almost"
+]
+},
+{
+"word": "unearth",
+"pos": "動",
+"meaning": "〜を発掘する、暴く",
+"ipa": "/ʌnˈɜːrθ/",
+"example": "Workers unearthed an ancient coin while digging near the old castle.",
+"form": "unearthed",
+"example_ja": "作業員たちは古い城の近くを掘っていて、古代の硬貨を掘り出した。",
+"level": 3,
+"derived": [
+"earth 名 地面"
+],
+"dj": [
+"〜を埋める",
+"〜を修理する",
+"〜を輸送する"
+],
+"de": [
+"unload",
+"unveil",
+"unwrap"
+]
+},
+{
+"word": "unequal",
+"pos": "形",
+"meaning": "不平等な、等しくない",
+"ipa": "/ʌnˈiːkwəl/",
+"example": "Unequal access to education widens the gap between rich and poor.",
+"form": "Unequal",
+"example_ja": "教育機会の不平等は貧富の差を広げる。",
+"level": 3,
+"derived": [
+"equal 形 平等な",
+"inequality 名 不平等"
+],
+"dj": [
+"同一の",
+"公式の",
+"安定した"
+],
+"de": [
+"unique",
+"unlikely",
+"unusual"
+]
+},
+{
+"word": "uneven",
+"pos": "形",
+"meaning": "平らでない、不均一な",
+"ipa": "/ʌnˈiːvn/",
+"example": "The uneven road made the long bus ride very uncomfortable.",
+"form": "uneven",
+"example_ja": "道がでこぼこしていて、長いバスの旅はとても不快だった。",
+"level": 3,
+"derived": [
+"even 形 平らな",
+"unevenly 副 不均等に"
+],
+"dj": [
+"滑らかな",
+"狭い",
+"急な"
+],
+"de": [
+"unequal",
+"unseen",
+"unfair"
+]
+},
+{
+"word": "unrealistic",
+"pos": "形",
+"meaning": "非現実的な",
+"ipa": "/ˌʌnriːəˈlɪstɪk/",
+"example": "Finishing all the work in one day is an unrealistic goal.",
+"form": "unrealistic",
+"example_ja": "すべての仕事を1日で終えるのは非現実的な目標だ。",
+"level": 3,
+"derived": [
+"realistic 形 現実的な"
+],
+"dj": [
+"理想的な",
+"具体的な",
+"野心的な"
+],
+"de": [
+"unreasonable",
+"unreliable",
+"unrealized"
+]
+},
+{
+"word": "unravel",
+"pos": "動",
+"meaning": "〜を解明する、ほどける",
+"ipa": "/ʌnˈrævl/",
+"example": "The detective worked for weeks to unravel the mystery of the stolen jewels.",
+"form": "unravel",
+"example_ja": "探偵は盗まれた宝石の謎を解くため、数週間働いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を複雑にする",
+"〜を隠す",
+"〜を作り出す"
+],
+"de": [
+"unwrap",
+"uncover",
+"travel"
+]
+},
+{
+"word": "unsettle",
+"pos": "動",
+"meaning": "〜を動揺させる、不安にさせる",
+"ipa": "/ʌnˈsetl/",
+"example": "The sudden noise at night began to unsettle the little children.",
+"form": "unsettle",
+"example_ja": "夜の突然の物音が幼い子どもたちを不安にさせ始めた。",
+"level": 3,
+"derived": [
+"unsettled 形 不安定な"
+],
+"dj": [
+"〜を落ち着かせる",
+"〜を解決する",
+"〜を定住させる"
+],
+"de": [
+"upset",
+"unleash",
+"unsealed"
+]
+},
+{
+"word": "upheaval",
+"pos": "名",
+"meaning": "激変、大混乱",
+"ipa": "/ʌpˈhiːvl/",
+"example": "The country went through a period of political upheaval in the 1990s.",
+"form": "upheaval",
+"example_ja": "その国は1990年代に政治的な大変動の時期を経験した。",
+"level": 3,
+"derived": [
+"heave 動 〜を持ち上げる"
+],
+"dj": [
+"安定",
+"進歩",
+"伝統"
+],
+"de": [
+"upgrade",
+"uprising",
+"upbringing"
+]
+},
+{
+"word": "uproar",
+"pos": "名",
+"meaning": "騒動、大騒ぎ",
+"ipa": "/ˈʌprɔːr/",
+"example": "The mayor's decision caused an uproar among the residents of the town.",
+"form": "uproar",
+"example_ja": "市長の決定は町の住民の間に大騒動を引き起こした。",
+"level": 3,
+"derived": [
+"uproarious 形 騒々しい"
+],
+"dj": [
+"静寂",
+"賞賛",
+"沈黙"
+],
+"de": [
+"uprising",
+"outcry",
+"upset"
+]
+},
+{
+"word": "upside",
+"pos": "名",
+"meaning": "よい面、上側",
+"ipa": "/ˈʌpsaɪd/",
+"example": "The upside of living in a small town is the quiet and clean air.",
+"form": "upside",
+"example_ja": "小さな町に住むことの利点は、静けさときれいな空気だ。",
+"level": 3,
+"derived": [
+"downside 名 不利な面"
+],
+"dj": [
+"欠点",
+"裏側",
+"危険"
+],
+"de": [
+"inside",
+"outside",
+"upstairs"
+]
+},
+{
+"word": "usher",
+"pos": "動",
+"meaning": "〜を案内する、〜の先駆けとなる",
+"ipa": "/ˈʌʃər/",
+"example": "A young man ushered us to our seats in the crowded theater.",
+"form": "ushered",
+"example_ja": "若い男性が混み合った劇場で私たちを席まで案内してくれた。",
+"level": 3,
+"derived": [
+"usher 名 案内係"
+],
+"dj": [
+"〜を追い払う",
+"〜を紹介する",
+"〜を拒む"
+],
+"de": [
+"usage",
+"rush",
+"upset"
+]
+},
+{
+"word": "utopia",
+"pos": "名",
+"meaning": "理想郷、ユートピア",
+"ipa": "/juˈtoʊpiə/",
+"example": "No society has ever become a perfect utopia where everyone is happy.",
+"form": "utopia",
+"example_ja": "誰もが幸せな完全な理想郷になった社会はこれまで存在しない。",
+"level": 3,
+"derived": [
+"utopian 形 理想郷の"
+],
+"dj": [
+"廃墟",
+"独裁国家",
+"植民地"
+],
+"de": [
+"dystopia",
+"utility",
+"Europe"
+]
+},
+{
+"word": "ulcer",
+"pos": "名",
+"meaning": "潰瘍",
+"ipa": "/ˈʌlsər/",
+"example": "Heavy stress and poor eating habits can lead to a stomach ulcer.",
+"form": "ulcer",
+"example_ja": "強いストレスと悪い食習慣は胃潰瘍につながることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"腫瘍",
+"発疹",
+"骨折"
+],
+"de": [
+"cancer",
+"ulna",
+"tumor"
+]
+},
+{
+"word": "umbrella",
+"pos": "名",
+"meaning": "傘、保護、包括",
+"ipa": "/ʌmˈbrelə/",
+"example": "Take an umbrella with you because it may rain this afternoon.",
+"form": "umbrella",
+"example_ja": "午後は雨が降るかもしれないから傘を持って行きなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"帽子",
+"財布",
+"地図"
+],
+"de": [
+"umpire",
+"brella",
+"unbrella"
+]
+},
+{
+"word": "unbiased",
+"pos": "形",
+"meaning": "偏見のない、公平な",
+"ipa": "/ʌnˈbaɪəst/",
+"example": "A good judge must give an unbiased opinion based only on the facts.",
+"form": "unbiased",
+"example_ja": "よい裁判官は事実のみに基づいた偏りのない意見を述べなければならない。",
+"level": 3,
+"derived": [
+"bias 名 偏見"
+],
+"dj": [
+"偏った",
+"強制的な",
+"感情的な"
+],
+"de": [
+"biased",
+"unbalanced",
+"unbiassed"
+]
+},
+{
+"word": "uncertain",
+"pos": "形",
+"meaning": "不確かな、不透明な",
+"ipa": "/ʌnˈsɜːrtn/",
+"example": "The future of the company remains uncertain after the sudden change.",
+"form": "uncertain",
+"example_ja": "突然の変化の後、その会社の将来は不透明なままだ。",
+"level": 2,
+"derived": [
+"certain 形 確かな",
+"uncertainty 名 不確実性"
+],
+"dj": [
+"明白な",
+"安全な",
+"有望な"
+],
+"de": [
+"unclear",
+"uncommon",
+"unsure"
+]
+},
+{
+"word": "unclear",
+"pos": "形",
+"meaning": "不明確な、はっきりしない",
+"ipa": "/ʌnˈklɪr/",
+"example": "The reason for the delay is still unclear to most of the passengers.",
+"form": "unclear",
+"example_ja": "遅延の理由は、ほとんどの乗客にとってまだはっきりしない。",
+"level": 2,
+"derived": [
+"clear 形 明確な",
+"unclearly 副 不明瞭に"
+],
+"dj": [
+"透明な",
+"清潔な",
+"単純な"
+],
+"de": [
+"uncertain",
+"nuclear",
+"unseen"
+]
+},
+{
+"word": "undeniable",
+"pos": "形",
+"meaning": "否定できない、明白な",
+"ipa": "/ˌʌndɪˈnaɪəbl/",
+"example": "The scientist presented undeniable evidence that the climate is changing.",
+"form": "undeniable",
+"example_ja": "その科学者は気候が変化している動かぬ証拠を示した。",
+"level": 3,
+"derived": [
+"deny 動 〜を否定する",
+"undeniably 副 明らかに"
+],
+"dj": [
+"疑わしい",
+"利用可能な",
+"信頼できる"
+],
+"de": [
+"unreliable",
+"undecided",
+"unbelievable"
+]
+},
+{
+"word": "underlie",
+"pos": "動",
+"meaning": "〜の根底にある、〜の基礎となる",
+"ipa": "/ˌʌndərˈlaɪ/",
+"example": "Simple ideas often underlie even the most complex scientific theories.",
+"form": "underlie",
+"example_ja": "最も複雑な科学理論でさえ、単純な考えがその根底にあることが多い。",
+"level": 3,
+"derived": [
+"underlying 形 根底にある"
+],
+"dj": [
+"〜を隠す",
+"〜を妨げる",
+"〜を覆う"
+],
+"de": [
+"underline",
+"undermine",
+"overlie"
+]
+},
+{
+"word": "undue",
+"pos": "形",
+"meaning": "過度の、不当な",
+"ipa": "/ʌnˈduː/",
+"example": "The teacher put undue pressure on students to achieve high scores.",
+"form": "undue",
+"example_ja": "その教師は生徒に高得点を取るよう過度の圧力をかけた。",
+"level": 3,
+"derived": [
+"unduly 副 過度に"
+],
+"dj": [
+"適度な",
+"当然の",
+"期限の来た"
+],
+"de": [
+"undo",
+"unique",
+"unwise"
+]
+},
+{
+"word": "uncanny",
+"pos": "形",
+"meaning": "不気味な、異常なほどの",
+"ipa": "/ʌnˈkæni/",
+"example": "There was an uncanny silence in the old house at midnight.",
+"form": "uncanny",
+"example_ja": "真夜中の古い家には不気味な静けさがあった。",
+"level": 3,
+"derived": [
+"uncannily 副 不気味に"
+],
+"dj": [
+"賑やかな",
+"穏やかな",
+"楽しい"
+],
+"de": [
+"unclear",
+"uncommon",
+"canny"
+]
+},
+{
+"word": "unconventional",
+"pos": "形",
+"meaning": "型にはまらない、独創的な",
+"ipa": "/ˌʌnkənˈvenʃənl/",
+"example": "The artist is famous for her unconventional ways of using color.",
+"form": "unconventional",
+"example_ja": "その画家は型にはまらない色の使い方で有名だ。",
+"level": 3,
+"derived": [
+"conventional 形 従来の",
+"convention 名 慣習"
+],
+"dj": [
+"伝統的な",
+"一般的な",
+"保守的な"
+],
+"de": [
+"unconditional",
+"unconscious",
+"unconvinced"
+]
+},
+{
+"word": "unfounded",
+"pos": "形",
+"meaning": "根拠のない",
+"ipa": "/ʌnˈfaʊndɪd/",
+"example": "The company said the rumors about its closing were completely unfounded.",
+"form": "unfounded",
+"example_ja": "会社は閉鎖するという噂はまったく根拠がないと述べた。",
+"level": 3,
+"derived": [
+"found 動 〜を設立する"
+],
+"dj": [
+"創設された",
+"広まった",
+"確認された"
+],
+"de": [
+"unfunded",
+"unbounded",
+"unfolded"
+]
+},
+{
+"word": "ungrateful",
+"pos": "形",
+"meaning": "恩知らずの、感謝しない",
+"ipa": "/ʌnˈɡreɪtfl/",
+"example": "He felt ashamed of being ungrateful after all the help his friends had given.",
+"form": "ungrateful",
+"example_ja": "友人たちの助けがあったのに感謝しなかったことを、彼は恥じた。",
+"level": 3,
+"derived": [
+"grateful 形 感謝している"
+],
+"dj": [
+"気前のよい",
+"無礼な",
+"臆病な"
+],
+"de": [
+"unfaithful",
+"regretful",
+"graceful"
+]
+},
+{
+"word": "uninterrupted",
+"pos": "形",
+"meaning": "中断されない、連続した",
+"ipa": "/ˌʌnɪntəˈrʌptɪd/",
+"example": "I need two hours of uninterrupted time to finish the report.",
+"form": "uninterrupted",
+"example_ja": "報告書を仕上げるには、邪魔されない2時間が必要だ。",
+"level": 3,
+"derived": [
+"interrupt 動 〜を遮る"
+],
+"dj": [
+"断続的な",
+"一時的な",
+"急いだ"
+],
+"de": [
+"uninterested",
+"unrestricted",
+"unexpected"
+]
+},
+{
+"word": "unmistakable",
+"pos": "形",
+"meaning": "間違えようのない、明白な",
+"ipa": "/ˌʌnmɪˈsteɪkəbl/",
+"example": "The singer's voice is so unmistakable that fans know it at once.",
+"form": "unmistakable",
+"example_ja": "その歌手の声は紛れもないので、ファンはすぐにそれと分かる。",
+"level": 3,
+"derived": [
+"mistake 名 間違い"
+],
+"dj": [
+"あいまいな",
+"聞き取りにくい",
+"平凡な"
+],
+"de": [
+"unbreakable",
+"unmistaken",
+"unavoidable"
+]
+},
+{
+"word": "unnoticed",
+"pos": "形",
+"meaning": "気づかれない",
+"ipa": "/ʌnˈnoʊtɪst/",
+"example": "The small mistake went unnoticed until the book was printed.",
+"form": "unnoticed",
+"example_ja": "その小さな誤りは本が印刷されるまで気づかれなかった。",
+"level": 3,
+"derived": [
+"notice 動 〜に気づく"
+],
+"dj": [
+"予告された",
+"称賛された",
+"記録された"
+],
+"de": [
+"unnoticeable",
+"unseen",
+"unnamed"
+]
+},
+{
+"word": "unquestionable",
+"pos": "形",
+"meaning": "疑う余地のない",
+"ipa": "/ʌnˈkwestʃənəbl/",
+"example": "Her skill as a pianist is unquestionable, and everyone admires her.",
+"form": "unquestionable",
+"example_ja": "ピアニストとしての彼女の腕は疑いようがなく、誰もが称賛している。",
+"level": 3,
+"derived": [
+"question 名 疑問",
+"unquestionably 副 疑いなく"
+],
+"dj": [
+"議論の的となる",
+"答えにくい",
+"不愉快な"
+],
+"de": [
+"questionable",
+"unthinkable",
+"unbelievable"
+]
+},
+{
+"word": "unspoken",
+"pos": "形",
+"meaning": "口に出さない、暗黙の",
+"ipa": "/ʌnˈspoʊkən/",
+"example": "There was an unspoken rule that nobody talked during the long meal.",
+"form": "unspoken",
+"example_ja": "長い食事の間は誰も話さないという暗黙のルールがあった。",
+"level": 3,
+"derived": [
+"speak 動 話す"
+],
+"dj": [
+"公式の",
+"文書化された",
+"大声の"
+],
+"de": [
+"unbroken",
+"unspeakable",
+"unwoken"
+]
+},
+{
+"word": "unsustainable",
+"pos": "形",
+"meaning": "持続不可能な",
+"ipa": "/ˌʌnsəˈsteɪnəbl/",
+"example": "Experts warn that the current use of water is unsustainable in dry regions.",
+"form": "unsustainable",
+"example_ja": "専門家は、乾燥地域での現在の水の使い方は持続不可能だと警告している。",
+"level": 3,
+"derived": [
+"sustain 動 〜を維持する",
+"sustainable 形 持続可能な"
+],
+"dj": [
+"再利用できる",
+"有益な",
+"不可避の"
+],
+"de": [
+"unsuitable",
+"unavoidable",
+"unstable"
+]
+},
+{
+"word": "untold",
+"pos": "形",
+"meaning": "計り知れない、語られていない",
+"ipa": "/ʌnˈtoʊld/",
+"example": "The flood caused untold damage to farms and homes along the river.",
+"form": "untold",
+"example_ja": "洪水は川沿いの農場や家々に計り知れない被害をもたらした。",
+"level": 3,
+"derived": [
+"tell 動 語る"
+],
+"dj": [
+"わずかな",
+"一時的な",
+"予想された"
+],
+"de": [
+"unfold",
+"untouched",
+"unrolled"
+]
+},
+{
+"word": "unwind",
+"pos": "動",
+"meaning": "くつろぐ、〜をほどく",
+"ipa": "/ʌnˈwaɪnd/",
+"example": "After a busy week, I like to unwind by reading a book at home.",
+"form": "unwind",
+"example_ja": "忙しい1週間の後は、家で本を読んでくつろぐのが好きだ。",
+"level": 3,
+"derived": [
+"wind 動 〜を巻く"
+],
+"dj": [
+"緊張する",
+"〜を巻く",
+"働く"
+],
+"de": [
+"unwise",
+"unfold",
+"unwrap"
+]
+}
+]

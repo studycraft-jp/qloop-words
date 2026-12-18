@@ -1,0 +1,1705 @@
+[
+ {
+  "word": "earnest",
+  "pos": "形",
+  "meaning": "真剣な、熱心な",
+  "ipa": "/ˈɝːnɪst/",
+  "example": "She made an earnest effort to learn the piano before the competition.",
+  "form": "earnest",
+  "example_ja": "彼女はコンクールの前にピアノを習得しようと真剣に努力した。",
+  "level": 3,
+  "derived": [
+   "earnestly 副 真剣に"
+  ],
+  "dj": [
+   "のんきな",
+   "不誠実な",
+   "怒りっぽい"
+  ],
+  "de": [
+   "eager",
+   "honest",
+   "ernest"
+  ]
+ },
+ {
+  "word": "eccentric",
+  "pos": "形",
+  "meaning": "風変わりな、奇抜な",
+  "ipa": "/ɪkˈsentrɪk/",
+  "example": "My uncle is an eccentric man who keeps ten cats and a parrot.",
+  "form": "eccentric",
+  "example_ja": "私のおじは猫10匹とオウムを飼っている風変わりな人だ。",
+  "level": 3,
+  "derived": [
+   "eccentricity 名 奇行"
+  ],
+  "dj": [
+   "平凡な",
+   "親切な",
+   "裕福な"
+  ],
+  "de": [
+   "concentric",
+   "egocentric",
+   "electric"
+  ]
+ },
+ {
+  "word": "echo",
+  "pos": "動",
+  "meaning": "反響する、〜を繰り返す",
+  "ipa": "/ˈekoʊ/",
+  "example": "Her voice echoed through the empty hall as she sang.",
+  "form": "echoed",
+  "example_ja": "彼女が歌うと、その声は誰もいないホールに響き渡った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "消える",
+   "〜を隠す",
+   "〜を叫ぶ"
+  ],
+  "de": [
+   "ego",
+   "eco",
+   "echoic"
+  ]
+ },
+ {
+  "word": "edge",
+  "pos": "名",
+  "meaning": "端、縁、優位",
+  "ipa": "/edʒ/",
+  "example": "The child stood at the edge of the pool and hesitated.",
+  "form": "edge",
+  "example_ja": "その子はプールの縁に立ってためらった。",
+  "level": 2,
+  "derived": [
+   "edgy 形 とがった"
+  ],
+  "dj": [
+   "中心",
+   "底",
+   "表面"
+  ],
+  "de": [
+   "ledge",
+   "hedge",
+   "wedge"
+  ]
+ },
+ {
+  "word": "edition",
+  "pos": "名",
+  "meaning": "(出版物の)版",
+  "ipa": "/ɪˈdɪʃən/",
+  "example": "The new edition of the dictionary includes many modern words.",
+  "form": "edition",
+  "example_ja": "その辞書の新版には多くの現代語が収録されている。",
+  "level": 2,
+  "derived": [
+   "edit 動 編集する"
+  ],
+  "dj": [
+   "作品",
+   "原稿",
+   "出版社"
+  ],
+  "de": [
+   "addition",
+   "audition",
+   "tradition"
+  ]
+ },
+ {
+  "word": "elapse",
+  "pos": "動",
+  "meaning": "(時が)経過する",
+  "ipa": "/ɪˈlæps/",
+  "example": "Several long years elapsed before the two old friends met again.",
+  "form": "elapsed",
+  "example_ja": "二人の旧友が再会するまでに長い年月が過ぎた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を無駄にする",
+   "〜を延ばす",
+   "〜を数える"
+  ],
+  "de": [
+   "collapse",
+   "relapse",
+   "eclipse"
+  ]
+ },
+ {
+  "word": "elated",
+  "pos": "形",
+  "meaning": "大喜びの、意気揚々とした",
+  "ipa": "/ɪˈleɪtɪd/",
+  "example": "The team was elated after winning the national championship.",
+  "form": "elated",
+  "example_ja": "チームは全国大会で優勝して大喜びした。",
+  "level": 3,
+  "derived": [
+   "elation 名 大得意"
+  ],
+  "dj": [
+   "落胆した",
+   "退屈な",
+   "緊張した"
+  ],
+  "de": [
+   "isolated",
+   "related",
+   "educated"
+  ]
+ },
+ {
+  "word": "elegance",
+  "pos": "名",
+  "meaning": "優雅さ、上品さ",
+  "ipa": "/ˈelɪɡəns/",
+  "example": "She moved across the stage with grace and elegance.",
+  "form": "elegance",
+  "example_ja": "彼女は気品と優雅さをもって舞台を横切った。",
+  "level": 2,
+  "derived": [
+   "elegant 形 優雅な"
+  ],
+  "dj": [
+   "簡素",
+   "迅速",
+   "威厳"
+  ],
+  "de": [
+   "eloquence",
+   "elegy",
+   "element"
+  ]
+ },
+ {
+  "word": "elevate",
+  "pos": "動",
+  "meaning": "〜を上げる、高める",
+  "ipa": "/ˈelɪveɪt/",
+  "example": "Good teaching can elevate students' interest in science.",
+  "form": "elevate",
+  "example_ja": "優れた指導は生徒の科学への関心を高めることができる。",
+  "level": 3,
+  "derived": [
+   "elevation 名 高さ"
+  ],
+  "dj": [
+   "〜を下げる",
+   "〜を隠す",
+   "〜を集める"
+  ],
+  "de": [
+   "evaluate",
+   "escalate",
+   "eliminate"
+  ]
+ },
+ {
+  "word": "embark",
+  "pos": "動",
+  "meaning": "乗り出す、乗船する",
+  "ipa": "/ɪmˈbɑːrk/",
+  "example": "He decided to embark on a new career as a teacher.",
+  "form": "embark",
+  "example_ja": "彼は教師という新しい職業に乗り出すことにした。",
+  "level": 3,
+  "derived": [
+   "embarkation 名 乗船"
+  ],
+  "dj": [
+   "〜を終える",
+   "〜を避ける",
+   "下船する"
+  ],
+  "de": [
+   "embrace",
+   "disembark",
+   "embargo"
+  ]
+ },
+ {
+  "word": "embed",
+  "pos": "動",
+  "meaning": "〜を埋め込む",
+  "ipa": "/ɪmˈbed/",
+  "example": "Engineers embed small sensors in the bridge to detect cracks.",
+  "form": "embed",
+  "example_ja": "技術者は亀裂を検知するため橋に小さなセンサーを埋め込む。",
+  "level": 3,
+  "derived": [
+   "embedded 形 埋め込まれた"
+  ],
+  "dj": [
+   "〜を取り除く",
+   "〜を拡大する",
+   "〜を保護する"
+  ],
+  "de": [
+   "embody",
+   "imbed",
+   "embezzle"
+  ]
+ },
+ {
+  "word": "emblem",
+  "pos": "名",
+  "meaning": "象徴、紋章",
+  "ipa": "/ˈembləm/",
+  "example": "The olive branch is an emblem of peace in many cultures.",
+  "form": "emblem",
+  "example_ja": "オリーブの枝は多くの文化で平和の象徴である。",
+  "level": 3,
+  "derived": [
+   "emblematic 形 象徴的な"
+  ],
+  "dj": [
+   "旗",
+   "硬貨",
+   "標語"
+  ],
+  "de": [
+   "problem",
+   "ember",
+   "embalm"
+  ]
+ },
+ {
+  "word": "emphatic",
+  "pos": "形",
+  "meaning": "強調した、きっぱりした",
+  "ipa": "/ɪmˈfætɪk/",
+  "example": "When I asked her to join us, her answer was an emphatic no.",
+  "form": "emphatic",
+  "example_ja": "私たちに加わるよう頼むと、彼女の答えはきっぱりとした「ノー」だった。",
+  "level": 3,
+  "derived": [
+   "emphatically 副 強い調子で"
+  ],
+  "dj": [
+   "あいまいな",
+   "控えめな",
+   "丁寧な"
+  ],
+  "de": [
+   "empathic",
+   "pragmatic",
+   "enigmatic"
+  ]
+ },
+ {
+  "word": "empty",
+  "pos": "形",
+  "meaning": "空の、空虚な",
+  "ipa": "/ˈempti/",
+  "example": "The refrigerator was empty, so we ordered pizza.",
+  "form": "empty",
+  "example_ja": "冷蔵庫が空だったので、私たちはピザを注文した。",
+  "level": 1,
+  "derived": [
+   "emptiness 名 空虚"
+  ],
+  "dj": [
+   "満杯の",
+   "新鮮な",
+   "冷たい"
+  ],
+  "de": [
+   "empire",
+   "employ",
+   "tempt"
+  ]
+ },
+ {
+  "word": "emulate",
+  "pos": "動",
+  "meaning": "〜を見習う、張り合う",
+  "ipa": "/ˈemjuleɪt/",
+  "example": "Many young players try to emulate their sports heroes.",
+  "form": "emulate",
+  "example_ja": "多くの若い選手がスポーツのヒーローを見習おうとする。",
+  "level": 3,
+  "derived": [
+   "emulation 名 競争心"
+  ],
+  "dj": [
+   "〜を批判する",
+   "〜を無視する",
+   "〜を嫌う"
+  ],
+  "de": [
+   "simulate",
+   "stimulate",
+   "evaluate"
+  ]
+ },
+ {
+  "word": "enclose",
+  "pos": "動",
+  "meaning": "〜を同封する、囲む",
+  "ipa": "/ɪnˈkloʊz/",
+  "example": "Please enclose a photo with your application form.",
+  "form": "enclose",
+  "example_ja": "申込用紙に写真を同封してください。",
+  "level": 2,
+  "derived": [
+   "enclosure 名 同封物"
+  ],
+  "dj": [
+   "〜を開く",
+   "〜を送る",
+   "〜を破る"
+  ],
+  "de": [
+   "disclose",
+   "include",
+   "encase"
+  ]
+ },
+ {
+  "word": "encompass",
+  "pos": "動",
+  "meaning": "〜を取り囲む、包含する",
+  "ipa": "/ɪnˈkʌmpəs/",
+  "example": "The course encompasses history, art, politics, and many other subjects.",
+  "form": "encompasses",
+  "example_ja": "その講座は歴史、芸術、政治、その他多くの科目を包含している。",
+  "level": 3,
+  "derived": [
+   "encompassing 形 包括的な"
+  ],
+  "dj": [
+   "〜を除外する",
+   "〜を分ける",
+   "〜を避ける"
+  ],
+  "de": [
+   "compass",
+   "compose",
+   "encounter"
+  ]
+ },
+ {
+  "word": "encounter",
+  "pos": "動",
+  "meaning": "〜に遭遇する、直面する",
+  "ipa": "/ɪnˈkaʊntər/",
+  "example": "Travelers may encounter heavy snow on the mountain road.",
+  "form": "encounter",
+  "example_ja": "旅行者は山道で大雪に遭遇するかもしれない。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を避ける",
+   "〜を数える",
+   "〜を追う"
+  ],
+  "de": [
+   "counter",
+   "encourage",
+   "uncover"
+  ]
+ },
+ {
+  "word": "endow",
+  "pos": "動",
+  "meaning": "〜に(才能などを)与える、寄付する",
+  "ipa": "/ɪnˈdaʊ/",
+  "example": "Nature endowed her with a remarkable singing voice.",
+  "form": "endowed",
+  "example_ja": "自然は彼女に素晴らしい歌声を授けた。",
+  "level": 3,
+  "derived": [
+   "endowment 名 寄付"
+  ],
+  "dj": [
+   "〜から奪う",
+   "〜を借りる",
+   "〜を試す"
+  ],
+  "de": [
+   "endure",
+   "endorse",
+   "indoor"
+  ]
+ },
+ {
+  "word": "engage",
+  "pos": "動",
+  "meaning": "〜に従事する、〜を引きつける",
+  "ipa": "/ɪnˈɡeɪdʒ/",
+  "example": "Many students engage in volunteer work during the summer.",
+  "form": "engage",
+  "example_ja": "多くの学生が夏にボランティア活動に従事する。",
+  "level": 2,
+  "derived": [
+   "engagement 名 婚約"
+  ],
+  "dj": [
+   "〜を避ける",
+   "〜を解雇する",
+   "〜を壊す"
+  ],
+  "de": [
+   "enrage",
+   "engross",
+   "gauge"
+  ]
+ },
+ {
+  "word": "engrave",
+  "pos": "動",
+  "meaning": "〜を彫る、刻み込む",
+  "ipa": "/ɪnˈɡreɪv/",
+  "example": "They engraved her name on the silver cup.",
+  "form": "engraved",
+  "example_ja": "彼らは銀の杯に彼女の名前を彫った。",
+  "level": 3,
+  "derived": [
+   "engraving 名 彫版"
+  ],
+  "dj": [
+   "〜を塗る",
+   "〜を消す",
+   "〜を包む"
+  ],
+  "de": [
+   "grave",
+   "enclave",
+   "enrage"
+  ]
+ },
+ {
+  "word": "enlist",
+  "pos": "動",
+  "meaning": "入隊する、〜の協力を得る",
+  "ipa": "/ɪnˈlɪst/",
+  "example": "He enlisted in the navy at the age of eighteen.",
+  "form": "enlisted",
+  "example_ja": "彼は18歳で海軍に入隊した。",
+  "level": 3,
+  "derived": [
+   "enlistment 名 入隊"
+  ],
+  "dj": [
+   "除隊する",
+   "〜を禁じる",
+   "〜を命じる"
+  ],
+  "de": [
+   "enlighten",
+   "list",
+   "insist"
+  ]
+ },
+ {
+  "word": "enrich",
+  "pos": "動",
+  "meaning": "〜を豊かにする",
+  "ipa": "/ɪnˈrɪtʃ/",
+  "example": "Travel can enrich your understanding of other cultures.",
+  "form": "enrich",
+  "example_ja": "旅行は他文化への理解を豊かにしてくれる。",
+  "level": 3,
+  "derived": [
+   "enrichment 名 充実"
+  ],
+  "dj": [
+   "〜を減らす",
+   "〜を汚す",
+   "〜を盗む"
+  ],
+  "de": [
+   "enroll",
+   "enrage",
+   "enrol"
+  ]
+ },
+ {
+  "word": "ensue",
+  "pos": "動",
+  "meaning": "(結果として)続いて起こる",
+  "ipa": "/ɪnˈsuː/",
+  "example": "A long argument ensued after the manager's announcement.",
+  "form": "ensued",
+  "example_ja": "部長の発表の後、長い議論が続いて起こった。",
+  "level": 3,
+  "derived": [
+   "ensuing 形 続いて起こる"
+  ],
+  "dj": [
+   "先行する",
+   "中断する",
+   "避ける"
+  ],
+  "de": [
+   "ensure",
+   "issue",
+   "pursue"
+  ]
+ },
+ {
+  "word": "entice",
+  "pos": "動",
+  "meaning": "〜を誘惑する、誘い込む",
+  "ipa": "/ɪnˈtaɪs/",
+  "example": "The smell of fresh bread enticed customers into the shop.",
+  "form": "enticed",
+  "example_ja": "焼きたてパンの香りが客を店に誘い込んだ。",
+  "level": 3,
+  "derived": [
+   "enticement 名 誘惑"
+  ],
+  "dj": [
+   "〜を追い払う",
+   "〜を脅す",
+   "〜を訓練する"
+  ],
+  "de": [
+   "entitle",
+   "entire",
+   "entail"
+  ]
+ },
+ {
+  "word": "entirety",
+  "pos": "名",
+  "meaning": "全体、全部",
+  "ipa": "/ɪnˈtaɪərti/",
+  "example": "The film was shown in its entirety without any cuts.",
+  "form": "entirety",
+  "example_ja": "その映画はカットなしで全編が上映された。",
+  "level": 3,
+  "derived": [
+   "entire 形 全体の"
+  ],
+  "dj": [
+   "一部",
+   "断片",
+   "要約"
+  ],
+  "de": [
+   "entity",
+   "eternity",
+   "enmity"
+  ]
+ },
+ {
+  "word": "envelop",
+  "pos": "動",
+  "meaning": "〜を包む、覆う",
+  "ipa": "/ɪnˈveləp/",
+  "example": "Thick fog enveloped the village by the evening.",
+  "form": "enveloped",
+  "example_ja": "夕方までに濃い霧が村を包み込んだ。",
+  "level": 3,
+  "derived": [
+   "envelope 名 封筒"
+  ],
+  "dj": [
+   "〜を照らす",
+   "〜を暴く",
+   "〜を吹き飛ばす"
+  ],
+  "de": [
+   "develop",
+   "envelope",
+   "enlarge"
+  ]
+ },
+ {
+  "word": "episode",
+  "pos": "名",
+  "meaning": "出来事、(連続番組の)1話",
+  "ipa": "/ˈepɪsoʊd/",
+  "example": "The last episode of the drama made many viewers cry.",
+  "form": "episode",
+  "example_ja": "そのドラマの最終話は多くの視聴者を泣かせた。",
+  "level": 2,
+  "derived": [
+   "episodic 形 挿話的な"
+  ],
+  "dj": [
+   "結末",
+   "序文",
+   "広告"
+  ],
+  "de": [
+   "epidemic",
+   "epilogue",
+   "epic"
+  ]
+ },
+ {
+  "word": "equate",
+  "pos": "動",
+  "meaning": "〜を同等とみなす",
+  "ipa": "/ɪˈkweɪt/",
+  "example": "Some people equate wealth with happiness, but others disagree.",
+  "form": "equate",
+  "example_ja": "富を幸福と同一視する人もいるが、そうでない人もいる。",
+  "level": 3,
+  "derived": [
+   "equation 名 方程式"
+  ],
+  "dj": [
+   "〜を無視する",
+   "〜を区別する",
+   "〜を測る"
+  ],
+  "de": [
+   "educate",
+   "equal",
+   "evaluate"
+  ]
+ },
+ {
+  "word": "equip",
+  "pos": "動",
+  "meaning": "〜に備え付ける、装備させる",
+  "ipa": "/ɪˈkwɪp/",
+  "example": "The school is equipped with modern computers and a large library.",
+  "form": "equipped",
+  "example_ja": "その学校は最新のコンピューターと大きな図書館を備えている。",
+  "level": 2,
+  "derived": [
+   "equipment 名 設備"
+  ],
+  "dj": [
+   "〜から取り去る",
+   "〜を要求する",
+   "〜を修理する"
+  ],
+  "de": [
+   "equal",
+   "acquire",
+   "require"
+  ]
+ },
+ {
+  "word": "eradicate",
+  "pos": "動",
+  "meaning": "〜を根絶する",
+  "ipa": "/ɪˈrædɪkeɪt/",
+  "example": "The government aims to eradicate poverty within ten years.",
+  "form": "eradicate",
+  "example_ja": "政府は10年以内に貧困を根絶することを目指している。",
+  "level": 3,
+  "derived": [
+   "eradication 名 根絶"
+  ],
+  "dj": [
+   "〜を広める",
+   "〜を管理する",
+   "〜を助長する"
+  ],
+  "de": [
+   "eradiate",
+   "educate",
+   "eliminate"
+  ]
+ },
+ {
+  "word": "erase",
+  "pos": "動",
+  "meaning": "〜を消す、削除する",
+  "ipa": "/ɪˈreɪs/",
+  "example": "He tried to erase the mistake from the whiteboard.",
+  "form": "erase",
+  "example_ja": "彼はホワイトボードから間違いを消そうとした。",
+  "level": 2,
+  "derived": [
+   "eraser 名 消しゴム"
+  ],
+  "dj": [
+   "〜を書く",
+   "〜を保存する",
+   "〜を写す"
+  ],
+  "de": [
+   "erode",
+   "raise",
+   "chase"
+  ]
+ },
+ {
+  "word": "erect",
+  "pos": "動",
+  "meaning": "〜を建てる、直立させる",
+  "ipa": "/ɪˈrekt/",
+  "example": "The town erected a statue in honor of the famous poet.",
+  "form": "erected",
+  "example_ja": "町は有名な詩人をたたえて像を建てた。",
+  "level": 3,
+  "derived": [
+   "erection 名 建設"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を売る",
+   "〜を塗る"
+  ],
+  "de": [
+   "elect",
+   "direct",
+   "expect"
+  ]
+ },
+ {
+  "word": "err",
+  "pos": "動",
+  "meaning": "誤る、間違える",
+  "ipa": "/ɝː/",
+  "example": "It is human to err, but it is wise to learn from mistakes.",
+  "form": "err",
+  "example_ja": "過ちを犯すのは人間だが、失敗から学ぶのは賢明だ。",
+  "level": 3,
+  "derived": [
+   "error 名 誤り"
+  ],
+  "dj": [
+   "正す",
+   "怠ける",
+   "急ぐ"
+  ],
+  "de": [
+   "earn",
+   "era",
+   "ear"
+  ]
+ },
+ {
+  "word": "errand",
+  "pos": "名",
+  "meaning": "使い、お使い",
+  "ipa": "/ˈerənd/",
+  "example": "I have to run an errand for my mother after school.",
+  "form": "errand",
+  "example_ja": "私は放課後、母の用事を足しに行かなければならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "宿題",
+   "趣味",
+   "日課"
+  ],
+  "de": [
+   "errant",
+   "grand",
+   "erratic"
+  ]
+ },
+ {
+  "word": "erupt",
+  "pos": "動",
+  "meaning": "噴火する、爆発する",
+  "ipa": "/ɪˈrʌpt/",
+  "example": "The volcano erupted without any warning last night.",
+  "form": "erupted",
+  "example_ja": "その火山は昨夜、何の前触れもなく噴火した。",
+  "level": 3,
+  "derived": [
+   "eruption 名 噴火"
+  ],
+  "dj": [
+   "沈静化する",
+   "崩れる",
+   "凍る"
+  ],
+  "de": [
+   "corrupt",
+   "interrupt",
+   "disrupt"
+  ]
+ },
+ {
+  "word": "escort",
+  "pos": "動",
+  "meaning": "〜に付き添う、護衛する",
+  "ipa": "/ɪˈskɔːrt/",
+  "example": "Police officers escorted the president to his car.",
+  "form": "escorted",
+  "example_ja": "警察官たちは大統領を車まで護衛した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を逮捕する",
+   "〜を追放する",
+   "〜を迎える"
+  ],
+  "de": [
+   "resort",
+   "consort",
+   "export"
+  ]
+ },
+ {
+  "word": "essential",
+  "pos": "形",
+  "meaning": "不可欠な、本質的な",
+  "ipa": "/ɪˈsenʃəl/",
+  "example": "Sleep is essential for both the body and the mind.",
+  "form": "essential",
+  "example_ja": "睡眠は心身ともに不可欠である。",
+  "level": 2,
+  "derived": [
+   "essentially 副 本質的に"
+  ],
+  "dj": [
+   "余分な",
+   "有害な",
+   "一時的な"
+  ],
+  "de": [
+   "potential",
+   "confidential",
+   "essence"
+  ]
+ },
+ {
+  "word": "establish",
+  "pos": "動",
+  "meaning": "〜を設立する、確立する",
+  "ipa": "/ɪˈstæblɪʃ/",
+  "example": "The university was established in 1868 by a group of local teachers.",
+  "form": "established",
+  "example_ja": "その大学は1868年に地元の教師たちによって設立された。",
+  "level": 2,
+  "derived": [
+   "establishment 名 設立"
+  ],
+  "dj": [
+   "〜を廃止する",
+   "〜を調査する",
+   "〜を改築する"
+  ],
+  "de": [
+   "estimate",
+   "stabilize",
+   "extinguish"
+  ]
+ },
+ {
+  "word": "esteem",
+  "pos": "名",
+  "meaning": "尊敬、敬意",
+  "ipa": "/ɪˈstiːm/",
+  "example": "The teacher is held in high esteem by her students.",
+  "form": "esteem",
+  "example_ja": "その先生は生徒から深く尊敬されている。",
+  "level": 3,
+  "derived": [
+   "esteemed 形 尊敬される"
+  ],
+  "dj": [
+   "軽蔑",
+   "同情",
+   "嫉妬"
+  ],
+  "de": [
+   "steam",
+   "estimate",
+   "redeem"
+  ]
+ },
+ {
+  "word": "eventual",
+  "pos": "形",
+  "meaning": "最終的な、結果としての",
+  "ipa": "/ɪˈventʃuəl/",
+  "example": "The eventual winner of the race was a young runner from Kenya.",
+  "form": "eventual",
+  "example_ja": "そのレースの最終的な勝者はケニア出身の若い走者だった。",
+  "level": 3,
+  "derived": [
+   "eventually 副 結局は"
+  ],
+  "dj": [
+   "突然の",
+   "偶然の",
+   "最初の"
+  ],
+  "de": [
+   "eventful",
+   "actual",
+   "virtual"
+  ]
+ },
+ {
+  "word": "evict",
+  "pos": "動",
+  "meaning": "〜を立ち退かせる",
+  "ipa": "/ɪˈvɪkt/",
+  "example": "The landlord evicted the family for not paying rent.",
+  "form": "evicted",
+  "example_ja": "家主は家賃を払わなかったとして、その家族を立ち退かせた。",
+  "level": 3,
+  "derived": [
+   "eviction 名 立ち退き"
+  ],
+  "dj": [
+   "〜を雇う",
+   "〜を招く",
+   "〜を守る"
+  ],
+  "de": [
+   "evoke",
+   "convict",
+   "evade"
+  ]
+ },
+ {
+  "word": "exam",
+  "pos": "名",
+  "meaning": "試験",
+  "ipa": "/ɪɡˈzæm/",
+  "example": "I studied until midnight to prepare for the history exam.",
+  "form": "exam",
+  "example_ja": "私は歴史の試験に備えて真夜中まで勉強した。",
+  "level": 1,
+  "derived": [
+   "examine 動 調べる"
+  ],
+  "dj": [
+   "宿題",
+   "授業",
+   "卒業式"
+  ],
+  "de": [
+   "example",
+   "exact",
+   "excuse"
+  ]
+ },
+ {
+  "word": "exceedingly",
+  "pos": "副",
+  "meaning": "非常に、極めて",
+  "ipa": "/ɪkˈsiːdɪŋli/",
+  "example": "The test was exceedingly difficult for most of the students.",
+  "form": "exceedingly",
+  "example_ja": "そのテストは大半の生徒にとって極めて難しかった。",
+  "level": 3,
+  "derived": [
+   "exceed 動 超える"
+  ],
+  "dj": [
+   "わずかに",
+   "めったに",
+   "ほとんど"
+  ],
+  "de": [
+   "exclusively",
+   "expensively",
+   "exactly"
+  ]
+ },
+ {
+  "word": "excel",
+  "pos": "動",
+  "meaning": "秀でる、勝る",
+  "ipa": "/ɪkˈsel/",
+  "example": "She excels at mathematics and science, and wants to become a doctor.",
+  "form": "excels",
+  "example_ja": "彼女は数学と理科が得意で、医者になりたいと思っている。",
+  "level": 3,
+  "derived": [
+   "excellent 形 優れた"
+  ],
+  "dj": [
+   "苦労する",
+   "失敗する",
+   "嫌がる"
+  ],
+  "de": [
+   "expel",
+   "excite",
+   "cancel"
+  ]
+ },
+ {
+  "word": "exceptional",
+  "pos": "形",
+  "meaning": "例外的な、並外れた",
+  "ipa": "/ɪkˈsepʃənl/",
+  "example": "He showed exceptional talent in music from an early age.",
+  "form": "exceptional",
+  "example_ja": "彼は幼い頃から並外れた音楽の才能を示した。",
+  "level": 3,
+  "derived": [
+   "exception 名 例外"
+  ],
+  "dj": [
+   "平凡な",
+   "一般的な",
+   "不十分な"
+  ],
+  "de": [
+   "exceptionable",
+   "conditional",
+   "traditional"
+  ]
+ },
+ {
+  "word": "exchange",
+  "pos": "動",
+  "meaning": "〜を交換する、両替する",
+  "ipa": "/ɪksˈtʃeɪndʒ/",
+  "example": "The students exchanged email addresses after the meeting.",
+  "form": "exchanged",
+  "example_ja": "生徒たちは会合の後でメールアドレスを交換した。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "〜を売る",
+   "〜を捨てる",
+   "〜を借りる"
+  ],
+  "de": [
+   "change",
+   "exhaust",
+   "exclaim"
+  ]
+ },
+ {
+  "word": "excitement",
+  "pos": "名",
+  "meaning": "興奮、わくわくすること",
+  "ipa": "/ɪkˈsaɪtmənt/",
+  "example": "The children screamed with excitement at the sight of the elephants.",
+  "form": "excitement",
+  "example_ja": "子どもたちは象を見て興奮して歓声を上げた。",
+  "level": 1,
+  "derived": [
+   "excite 動 興奮させる"
+  ],
+  "dj": [
+   "退屈",
+   "恐怖",
+   "失望"
+  ],
+  "de": [
+   "amusement",
+   "judgment",
+   "exciting"
+  ]
+ },
+ {
+  "word": "excuse",
+  "pos": "名",
+  "meaning": "言い訳、弁解",
+  "ipa": "/ɪkˈskjuːs/",
+  "example": "He gave a weak excuse for being late again.",
+  "form": "excuse",
+  "example_ja": "彼はまた遅刻した理由に苦しい言い訳をした。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "証拠",
+   "約束",
+   "謝罪"
+  ],
+  "de": [
+   "accuse",
+   "refuse",
+   "exclude"
+  ]
+ },
+ {
+  "word": "execute",
+  "pos": "動",
+  "meaning": "〜を実行する、処刑する",
+  "ipa": "/ˈeksɪkjuːt/",
+  "example": "The team executed the plan perfectly and won the game.",
+  "form": "executed",
+  "example_ja": "チームは計画を完璧に実行し、試合に勝った。",
+  "level": 3,
+  "derived": [
+   "execution 名 実行"
+  ],
+  "dj": [
+   "〜を中止する",
+   "〜を作成する",
+   "〜を延期する"
+  ],
+  "de": [
+   "exclude",
+   "exhibit",
+   "persecute"
+  ]
+ },
+ {
+  "word": "exemplary",
+  "pos": "形",
+  "meaning": "模範的な",
+  "ipa": "/ɪɡˈzempləri/",
+  "example": "Her exemplary behavior earned praise from every teacher.",
+  "form": "exemplary",
+  "example_ja": "彼女の模範的な態度は全ての教師から称賛された。",
+  "level": 3,
+  "derived": [
+   "exemplify 動 例証する"
+  ],
+  "dj": [
+   "不作法な",
+   "平均的な",
+   "異常な"
+  ],
+  "de": [
+   "example",
+   "elementary",
+   "temporary"
+  ]
+ },
+ {
+  "word": "exempt",
+  "pos": "形",
+  "meaning": "免除された",
+  "ipa": "/ɪɡˈzempt/",
+  "example": "Students from low-income families are exempt from the fee.",
+  "form": "exempt",
+  "example_ja": "低所得家庭の生徒は料金を免除される。",
+  "level": 3,
+  "derived": [
+   "exemption 名 免除"
+  ],
+  "dj": [
+   "対象の",
+   "不適格な",
+   "義務のある"
+  ],
+  "de": [
+   "except",
+   "attempt",
+   "exert"
+  ]
+ },
+ {
+  "word": "exhaustive",
+  "pos": "形",
+  "meaning": "徹底的な、網羅的な",
+  "ipa": "/ɪɡˈzɔːstɪv/",
+  "example": "The police conducted an exhaustive search of the area.",
+  "form": "exhaustive",
+  "example_ja": "警察はその地域を徹底的に捜索した。",
+  "level": 3,
+  "derived": [
+   "exhaust 動 使い果たす"
+  ],
+  "dj": [
+   "表面的な",
+   "短期の",
+   "偶然の"
+  ],
+  "de": [
+   "exclusive",
+   "extensive",
+   "exhaustion"
+  ]
+ },
+ {
+  "word": "exotic",
+  "pos": "形",
+  "meaning": "異国風の、外来の",
+  "ipa": "/ɪɡˈzɑːtɪk/",
+  "example": "The restaurant serves exotic dishes from many countries.",
+  "form": "exotic",
+  "example_ja": "そのレストランは多くの国のエキゾチックな料理を出す。",
+  "level": 2,
+  "derived": [
+   "exoticism 名 異国情緒"
+  ],
+  "dj": [
+   "ありふれた",
+   "伝統的な",
+   "人工の"
+  ],
+  "de": [
+   "erotic",
+   "chaotic",
+   "economic"
+  ]
+ },
+ {
+  "word": "expansion",
+  "pos": "名",
+  "meaning": "拡大、拡張",
+  "ipa": "/ɪkˈspænʃən/",
+  "example": "The company announced the expansion of its factory in Ohio.",
+  "form": "expansion",
+  "example_ja": "その会社はオハイオ州の工場の拡張を発表した。",
+  "level": 2,
+  "derived": [
+   "expand 動 拡大する"
+  ],
+  "dj": [
+   "縮小",
+   "廃止",
+   "移転"
+  ],
+  "de": [
+   "expensive",
+   "extension",
+   "explosion"
+  ]
+ },
+ {
+  "word": "expedition",
+  "pos": "名",
+  "meaning": "遠征、探検",
+  "ipa": "/ˌekspɪˈdɪʃən/",
+  "example": "The scientists joined an expedition to the South Pole.",
+  "form": "expedition",
+  "example_ja": "科学者たちは南極への探検隊に加わった。",
+  "level": 3,
+  "derived": [
+   "expeditious 形 迅速な"
+  ],
+  "dj": [
+   "休暇",
+   "会議",
+   "競争"
+  ],
+  "de": [
+   "exhibition",
+   "edition",
+   "exploration"
+  ]
+ },
+ {
+  "word": "experience",
+  "pos": "名",
+  "meaning": "経験、体験",
+  "ipa": "/ɪkˈspɪriəns/",
+  "example": "Working abroad was a valuable experience for me.",
+  "form": "experience",
+  "example_ja": "海外で働くことは私にとって貴重な経験だった。",
+  "level": 1,
+  "derived": [
+   "experienced 形 経験豊富な"
+  ],
+  "dj": [
+   "実験",
+   "期待",
+   "知識"
+  ],
+  "de": [
+   "experiment",
+   "expertise",
+   "expense"
+  ]
+ },
+ {
+  "word": "explanation",
+  "pos": "名",
+  "meaning": "説明、釈明",
+  "ipa": "/ˌekspləˈneɪʃən/",
+  "example": "The teacher gave a clear explanation of the new rule.",
+  "form": "explanation",
+  "example_ja": "先生は新しい規則について明確な説明をした。",
+  "level": 1,
+  "derived": [
+   "explain 動 説明する"
+  ],
+  "dj": [
+   "質問",
+   "計画",
+   "反対"
+  ],
+  "de": [
+   "exploration",
+   "expectation",
+   "explosion"
+  ]
+ },
+ {
+  "word": "exposure",
+  "pos": "名",
+  "meaning": "さらされること、暴露",
+  "ipa": "/ɪkˈspoʊʒər/",
+  "example": "Too much exposure to sunlight can damage your skin.",
+  "form": "exposure",
+  "example_ja": "日光にさらされすぎると肌を傷めることがある。",
+  "level": 3,
+  "derived": [
+   "expose 動 さらす"
+  ],
+  "dj": [
+   "保護",
+   "不足",
+   "反射"
+  ],
+  "de": [
+   "expression",
+   "exposition",
+   "enclosure"
+  ]
+ },
+ {
+  "word": "expose",
+  "pos": "動",
+  "meaning": "〜をさらす、暴露する",
+  "ipa": "/ɪkˈspoʊz/",
+  "example": "The reporter exposed the scandal to the public.",
+  "form": "exposed",
+  "example_ja": "その記者は不祥事を世間に暴露した。",
+  "level": 2,
+  "derived": [
+   "exposure 名 暴露"
+  ],
+  "dj": [
+   "〜を隠す",
+   "〜を許す",
+   "〜を提案する"
+  ],
+  "de": [
+   "expect",
+   "expel",
+   "impose"
+  ]
+ },
+ {
+  "word": "exterior",
+  "pos": "名",
+  "meaning": "外側、外観",
+  "ipa": "/ɪkˈstɪriər/",
+  "example": "The exterior of the old house was covered with ivy.",
+  "form": "exterior",
+  "example_ja": "その古い家の外観はツタに覆われていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "内部",
+   "屋根",
+   "基礎"
+  ],
+  "de": [
+   "interior",
+   "inferior",
+   "superior"
+  ]
+ },
+ {
+  "word": "external",
+  "pos": "形",
+  "meaning": "外部の、外面的な",
+  "ipa": "/ɪkˈstɜːrnl/",
+  "example": "This medicine is for external use only, so do not swallow it.",
+  "form": "external",
+  "example_ja": "この薬は外用に限るので、飲み込んではいけない。",
+  "level": 3,
+  "derived": [
+   "externally 副 外部的に"
+  ],
+  "dj": [
+   "内部の",
+   "永遠の",
+   "内向的な"
+  ],
+  "de": [
+   "eternal",
+   "internal",
+   "extreme"
+  ]
+ },
+ {
+  "word": "extinguish",
+  "pos": "動",
+  "meaning": "〜を消す、絶やす",
+  "ipa": "/ɪkˈstɪŋɡwɪʃ/",
+  "example": "Firefighters worked all night to extinguish the forest fire.",
+  "form": "extinguish",
+  "example_ja": "消防士たちは森林火災を消すため一晩中働いた。",
+  "level": 3,
+  "derived": [
+   "extinguisher 名 消火器"
+  ],
+  "dj": [
+   "〜に火をつける",
+   "〜を広げる",
+   "〜を見張る"
+  ],
+  "de": [
+   "distinguish",
+   "extinct",
+   "establish"
+  ]
+ },
+ {
+  "word": "extant",
+  "pos": "形",
+  "meaning": "現存する",
+  "ipa": "/ˈekstənt/",
+  "example": "Only three copies of the ancient manuscript are extant today.",
+  "form": "extant",
+  "example_ja": "その古代の写本は今日、3部しか現存していない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "失われた",
+   "複製の",
+   "未発表の"
+  ],
+  "de": [
+   "extent",
+   "extinct",
+   "distant"
+  ]
+ },
+ {
+  "word": "eyebrow",
+  "pos": "名",
+  "meaning": "まゆ毛",
+  "ipa": "/ˈaɪbraʊ/",
+  "example": "He raised an eyebrow when he heard the strange news.",
+  "form": "eyebrow",
+  "example_ja": "彼は奇妙な知らせを聞いて眉を上げた。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "まつ毛",
+   "まぶた",
+   "ひたい"
+  ],
+  "de": [
+   "eyelid",
+   "eyelash",
+   "eyesight"
+  ]
+ },
+ {
+  "word": "eyesight",
+  "pos": "名",
+  "meaning": "視力",
+  "ipa": "/ˈaɪsaɪt/",
+  "example": "Her eyesight became worse because she read in the dark.",
+  "form": "eyesight",
+  "example_ja": "彼女は暗い所で読書をして視力が落ちた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "聴力",
+   "記憶力",
+   "体力"
+  ],
+  "de": [
+   "eyebrow",
+   "insight",
+   "sightseeing"
+  ]
+ },
+ {
+  "word": "enthusiasm",
+  "pos": "名",
+  "meaning": "熱意、熱中",
+  "ipa": "/ɪnˈθuːziæzəm/",
+  "example": "The students showed great enthusiasm for the school festival.",
+  "form": "enthusiasm",
+  "example_ja": "生徒たちは文化祭に大きな熱意を示した。",
+  "level": 2,
+  "derived": [
+   "enthusiastic 形 熱心な"
+  ],
+  "dj": [
+   "無関心",
+   "疲労",
+   "不安"
+  ],
+  "de": [
+   "optimism",
+   "enthusiast",
+   "energy"
+  ]
+ },
+ {
+  "word": "entry",
+  "pos": "名",
+  "meaning": "入ること、参加、記載",
+  "ipa": "/ˈentri/",
+  "example": "Entry to the museum is free for children under twelve.",
+  "form": "Entry",
+  "example_ja": "12歳未満の子どもは博物館への入場が無料である。",
+  "level": 2,
+  "derived": [
+   "enter 動 入る"
+  ],
+  "dj": [
+   "出口",
+   "禁止",
+   "許可証"
+  ],
+  "de": [
+   "entity",
+   "envy",
+   "entree"
+  ]
+ },
+ {
+  "word": "envious",
+  "pos": "形",
+  "meaning": "うらやんで、ねたんで",
+  "ipa": "/ˈenviəs/",
+  "example": "She was secretly envious of her best friend's success.",
+  "form": "envious",
+  "example_ja": "彼女は親友の成功をひそかにうらやんだ。",
+  "level": 3,
+  "derived": [
+   "envy 名 嫉妬"
+  ],
+  "dj": [
+   "満足した",
+   "誇らしい",
+   "無関心な"
+  ],
+  "de": [
+   "obvious",
+   "anxious",
+   "previous"
+  ]
+ },
+ {
+  "word": "enrollment",
+  "pos": "名",
+  "meaning": "入学、登録",
+  "ipa": "/ɪnˈroʊlmənt/",
+  "example": "Enrollment in the course closes at the end of this week.",
+  "form": "Enrollment",
+  "example_ja": "その講座への登録は今週末で締め切られる。",
+  "level": 3,
+  "derived": [
+   "enroll 動 登録する"
+  ],
+  "dj": [
+   "卒業",
+   "欠席",
+   "退学"
+  ],
+  "de": [
+   "employment",
+   "engagement",
+   "enrichment"
+  ]
+ },
+ {
+  "word": "exasperate",
+  "pos": "動",
+  "meaning": "〜をひどく怒らせる",
+  "ipa": "/ɪɡˈzæspəreɪt/",
+  "example": "His constant excuses about being late exasperated the whole team.",
+  "form": "exasperated",
+  "example_ja": "彼の遅刻についてのたび重なる言い訳にチーム全員が激怒した。",
+  "level": 3,
+  "derived": [
+   "exasperation 名 憤激"
+  ],
+  "dj": [
+   "〜をなだめる",
+   "〜を励ます",
+   "〜を笑わせる"
+  ],
+  "de": [
+   "exaggerate",
+   "accelerate",
+   "exhilarate"
+  ]
+ },
+ {
+  "word": "exhilarate",
+  "pos": "動",
+  "meaning": "〜を陽気にする、わくわくさせる",
+  "ipa": "/ɪɡˈzɪləreɪt/",
+  "example": "The fast roller coaster ride exhilarated the children.",
+  "form": "exhilarated",
+  "example_ja": "速いジェットコースターは子どもたちをわくわくさせた。",
+  "level": 3,
+  "derived": [
+   "exhilarating 形 爽快な"
+  ],
+  "dj": [
+   "〜を退屈させる",
+   "〜を疲れさせる",
+   "〜を驚かせる"
+  ],
+  "de": [
+   "exasperate",
+   "accelerate",
+   "elaborate"
+  ]
+ },
+ {
+  "word": "exorbitant",
+  "pos": "形",
+  "meaning": "法外な、途方もない",
+  "ipa": "/ɪɡˈzɔːrbɪtənt/",
+  "example": "The hotel charged exorbitant prices during the festival.",
+  "form": "exorbitant",
+  "example_ja": "そのホテルは祭りの間、法外な料金を請求した。",
+  "level": 3,
+  "derived": [
+   "exorbitantly 副 法外に"
+  ],
+  "dj": [
+   "手頃な",
+   "控えめな",
+   "割引の"
+  ],
+  "de": [
+   "abundant",
+   "exuberant",
+   "arrogant"
+  ]
+ },
+ {
+  "word": "expedient",
+  "pos": "形",
+  "meaning": "好都合な、得策の",
+  "ipa": "/ɪkˈspiːdiənt/",
+  "example": "It was expedient to leave early to avoid the traffic.",
+  "form": "expedient",
+  "example_ja": "渋滞を避けるため早く出発するのが得策だった。",
+  "level": 3,
+  "derived": [
+   "expedite 動 促進する"
+  ],
+  "dj": [
+   "不都合な",
+   "不道徳な",
+   "不可能な"
+  ],
+  "de": [
+   "obedient",
+   "ingredient",
+   "efficient"
+  ]
+ },
+ {
+  "word": "expiration",
+  "pos": "名",
+  "meaning": "満了、終了",
+  "ipa": "/ˌekspəˈreɪʃən/",
+  "example": "Check the expiration date before you eat the yogurt.",
+  "form": "expiration",
+  "example_ja": "ヨーグルトを食べる前に賞味期限を確認しなさい。",
+  "level": 3,
+  "derived": [
+   "expire 動 期限が切れる"
+  ],
+  "dj": [
+   "開始",
+   "更新",
+   "延長"
+  ],
+  "de": [
+   "inspiration",
+   "exploration",
+   "expectation"
+  ]
+ }
+]

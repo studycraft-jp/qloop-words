@@ -1,0 +1,1655 @@
+[
+ {
+  "word": "label",
+  "pos": "名",
+  "meaning": "ラベル、表示、レッテル",
+  "ipa": "/ˈleɪbəl/",
+  "example": "Please read the label on the bottle before you take the medicine.",
+  "form": "label",
+  "example_ja": "薬を飲む前に、瓶のラベルをよく読んでください。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "予算",
+   "標本",
+   "合図"
+  ],
+  "de": [
+   "table",
+   "level",
+   "libel"
+  ]
+ },
+ {
+  "word": "lack",
+  "pos": "動",
+  "meaning": "〜を欠いている",
+  "ipa": "/læk/",
+  "example": "Many young players lack the experience needed to win a championship.",
+  "form": "lack",
+  "example_ja": "多くの若い選手には、優勝に必要な経験が欠けている。",
+  "level": 2,
+  "derived": [
+   "lack 名 不足"
+  ],
+  "dj": [
+   "〜を借りる",
+   "〜を放棄する",
+   "〜を保証する"
+  ],
+  "de": [
+   "lag",
+   "lock",
+   "lick"
+  ]
+ },
+ {
+  "word": "ladder",
+  "pos": "名",
+  "meaning": "はしご、(出世の)階段",
+  "ipa": "/ˈlædər/",
+  "example": "He climbed the ladder carefully to fix the roof of the house.",
+  "form": "ladder",
+  "example_ja": "彼は家の屋根を直すために慎重にはしごを登った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "柵",
+   "階段の手すり",
+   "屋根裏"
+  ],
+  "de": [
+   "latter",
+   "lather",
+   "leader"
+  ]
+ },
+ {
+  "word": "lag",
+  "pos": "動",
+  "meaning": "遅れる、ぐずぐずする",
+  "ipa": "/læɡ/",
+  "example": "Our country still lags behind others in digital education.",
+  "form": "lags",
+  "example_ja": "わが国はデジタル教育で他国にまだ遅れをとっている。",
+  "level": 3,
+  "derived": [
+   "lag 名 遅れ"
+  ],
+  "dj": [
+   "先導する",
+   "急ぐ",
+   "追い越す"
+  ],
+  "de": [
+   "leg",
+   "lack",
+   "log"
+  ]
+ },
+ {
+  "word": "lame",
+  "pos": "形",
+  "meaning": "足の不自由な、説得力のない",
+  "ipa": "/leɪm/",
+  "example": "His lame excuse for being late did not convince the teacher.",
+  "form": "lame",
+  "example_ja": "遅刻についての彼の説得力のない言い訳に、先生は納得しなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "有名な",
+   "静かな",
+   "勇敢な"
+  ],
+  "de": [
+   "lamb",
+   "tame",
+   "blame"
+  ]
+ },
+ {
+  "word": "lapse",
+  "pos": "名",
+  "meaning": "ちょっとした誤り、(時の)経過",
+  "ipa": "/læps/",
+  "example": "A brief lapse in concentration caused the driver to miss the exit.",
+  "form": "lapse",
+  "example_ja": "一瞬の集中力の途切れで、運転手は出口を見逃した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "完全な記憶",
+   "急な上昇",
+   "長い休暇"
+  ],
+  "de": [
+   "elapse",
+   "relapse",
+   "collapse"
+  ]
+ },
+ {
+  "word": "latent",
+  "pos": "形",
+  "meaning": "潜在的な、隠れている",
+  "ipa": "/ˈleɪtnt/",
+  "example": "Everyone has latent talents that may appear later in life.",
+  "form": "latent",
+  "example_ja": "誰にでも、人生の後半に現れるかもしれない潜在的な才能がある。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "明らかな",
+   "最新の",
+   "致命的な"
+  ],
+  "de": [
+   "patent",
+   "latest",
+   "blatant"
+  ]
+ },
+ {
+  "word": "latitude",
+  "pos": "名",
+  "meaning": "緯度、(行動の)自由",
+  "ipa": "/ˈlætɪtuːd/",
+  "example": "The island lies at a latitude of about thirty degrees north.",
+  "form": "latitude",
+  "example_ja": "その島は北緯約30度に位置している。",
+  "level": 3,
+  "derived": [
+   "longitude 名 経度"
+  ],
+  "dj": [
+   "高度",
+   "態度",
+   "気温"
+  ],
+  "de": [
+   "altitude",
+   "attitude",
+   "longitude"
+  ]
+ },
+ {
+  "word": "layer",
+  "pos": "名",
+  "meaning": "層、重なり",
+  "ipa": "/ˈleɪər/",
+  "example": "A thin layer of snow covered the whole village overnight.",
+  "form": "layer",
+  "example_ja": "一晩で薄い雪の層が村全体を覆った。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "作業員",
+   "弁護士",
+   "賭け金"
+  ],
+  "de": [
+   "player",
+   "lawyer",
+   "slayer"
+  ]
+ },
+ {
+  "word": "layout",
+  "pos": "名",
+  "meaning": "配置、レイアウト",
+  "ipa": "/ˈleɪaʊt/",
+  "example": "The layout of the new library makes it easy to find books.",
+  "form": "layout",
+  "example_ja": "新しい図書館の配置のおかげで、本を探しやすい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "外出",
+   "結果",
+   "遅延"
+  ],
+  "de": [
+   "output",
+   "outlay",
+   "lawsuit"
+  ]
+ },
+ {
+  "word": "lax",
+  "pos": "形",
+  "meaning": "ゆるい、いい加減な",
+  "ipa": "/læks/",
+  "example": "The school was criticized for its lax attitude toward safety rules.",
+  "form": "lax",
+  "example_ja": "その学校は安全規則に対するずさんな態度を批判された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "厳格な",
+   "公平な",
+   "熱心な"
+  ],
+  "de": [
+   "wax",
+   "tax",
+   "lac"
+  ]
+ },
+ {
+  "word": "leading",
+  "pos": "形",
+  "meaning": "主要な、一流の",
+  "ipa": "/ˈliːdɪŋ/",
+  "example": "She is one of the leading scientists in the field of genetics.",
+  "form": "leading",
+  "example_ja": "彼女は遺伝学の分野で一流の科学者の一人だ。",
+  "level": 2,
+  "derived": [
+   "lead 動 導く"
+  ],
+  "dj": [
+   "遅れた",
+   "新人の",
+   "匿名の"
+  ],
+  "de": [
+   "reading",
+   "leaving",
+   "leaking"
+  ]
+ },
+ {
+  "word": "legible",
+  "pos": "形",
+  "meaning": "読みやすい、判読できる",
+  "ipa": "/ˈledʒəbəl/",
+  "example": "Her handwriting is so small that it is barely legible.",
+  "form": "legible",
+  "example_ja": "彼女の字は小さすぎて、ほとんど読めない。",
+  "level": 3,
+  "derived": [
+   "legibility 名 読みやすさ"
+  ],
+  "dj": [
+   "合法の",
+   "資格のある",
+   "寛大な"
+  ],
+  "de": [
+   "eligible",
+   "legal",
+   "illegible"
+  ]
+ },
+ {
+  "word": "legislator",
+  "pos": "名",
+  "meaning": "立法者、議員",
+  "ipa": "/ˈledʒɪsleɪtər/",
+  "example": "The legislator proposed a bill to protect children online.",
+  "form": "legislator",
+  "example_ja": "その議員は、子どもをネット上で守る法案を提出した。",
+  "level": 3,
+  "derived": [
+   "legislation 名 立法"
+  ],
+  "dj": [
+   "裁判官",
+   "弁護士",
+   "警察官"
+  ],
+  "de": [
+   "legislature",
+   "educator",
+   "legator"
+  ]
+ },
+ {
+  "word": "leisurely",
+  "pos": "形",
+  "meaning": "ゆったりした、のんびりした",
+  "ipa": "/ˈliːʒərli/",
+  "example": "We took a leisurely walk along the river after dinner.",
+  "form": "leisurely",
+  "example_ja": "私たちは夕食後、川沿いをのんびり散歩した。",
+  "level": 3,
+  "derived": [
+   "leisure 名 余暇"
+  ],
+  "dj": [
+   "急ぎの",
+   "危険な",
+   "退屈な"
+  ],
+  "de": [
+   "lively",
+   "likely",
+   "orderly"
+  ]
+ },
+ {
+  "word": "liberate",
+  "pos": "動",
+  "meaning": "〜を解放する",
+  "ipa": "/ˈlɪbəreɪt/",
+  "example": "The army liberated the city after months of fighting.",
+  "form": "liberated",
+  "example_ja": "軍は数か月の戦闘の末、その都市を解放した。",
+  "level": 3,
+  "derived": [
+   "liberation 名 解放"
+  ],
+  "dj": [
+   "〜を征服する",
+   "〜を封鎖する",
+   "〜を破壊する"
+  ],
+  "de": [
+   "liberal",
+   "literate",
+   "alleviate"
+  ]
+ },
+ {
+  "word": "license",
+  "pos": "名",
+  "meaning": "免許、許可",
+  "ipa": "/ˈlaɪsns/",
+  "example": "You need a license to drive a car in this country.",
+  "form": "license",
+  "example_ja": "この国で車を運転するには免許が必要だ。",
+  "level": 2,
+  "derived": [
+   "license 動 〜に免許を与える"
+  ],
+  "dj": [
+   "保険",
+   "通行料",
+   "地図"
+  ],
+  "de": [
+   "licence",
+   "lesson",
+   "lens"
+  ]
+ },
+ {
+  "word": "likelihood",
+  "pos": "名",
+  "meaning": "可能性、見込み",
+  "ipa": "/ˈlaɪklihʊd/",
+  "example": "There is a strong likelihood that it will rain this afternoon.",
+  "form": "likelihood",
+  "example_ja": "今日の午後は雨が降る可能性が高い。",
+  "level": 3,
+  "derived": [
+   "likely 形 ありそうな"
+  ],
+  "dj": [
+   "不運",
+   "自由",
+   "孤独"
+  ],
+  "de": [
+   "livelihood",
+   "likeness",
+   "neighborhood"
+  ]
+ },
+ {
+  "word": "limitation",
+  "pos": "名",
+  "meaning": "制限、限界",
+  "ipa": "/ˌlɪmɪˈteɪʃən/",
+  "example": "Every scientific method has some limitations that researchers must admit.",
+  "form": "limitations",
+  "example_ja": "どんな科学的手法にも、研究者が認めるべき限界がある。",
+  "level": 3,
+  "derived": [
+   "limit 動 〜を制限する"
+  ],
+  "dj": [
+   "拡張",
+   "許可",
+   "選択"
+  ],
+  "de": [
+   "limit",
+   "imitation",
+   "limelight"
+  ]
+ },
+ {
+  "word": "linguist",
+  "pos": "名",
+  "meaning": "言語学者",
+  "ipa": "/ˈlɪŋɡwɪst/",
+  "example": "The linguist studied how children acquire their first language.",
+  "form": "linguist",
+  "example_ja": "その言語学者は、子どもが母語を習得する過程を研究した。",
+  "level": 3,
+  "derived": [
+   "linguistic 形 言語の"
+  ],
+  "dj": [
+   "図書館員",
+   "詩人",
+   "翻訳者"
+  ],
+  "de": [
+   "lyricist",
+   "lobbyist",
+   "guitarist"
+  ]
+ },
+ {
+  "word": "liquor",
+  "pos": "名",
+  "meaning": "酒、蒸留酒",
+  "ipa": "/ˈlɪkər/",
+  "example": "It is illegal to sell liquor to anyone under twenty in Japan.",
+  "form": "liquor",
+  "example_ja": "日本では20歳未満の人に酒を売るのは違法だ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "液体燃料",
+   "炭酸飲料",
+   "調味料"
+  ],
+  "de": [
+   "liquid",
+   "locker",
+   "lacquer"
+  ]
+ },
+ {
+  "word": "lodge",
+  "pos": "動",
+  "meaning": "宿泊する、(苦情を)申し立てる",
+  "ipa": "/lɑːdʒ/",
+  "example": "The students lodged at a small inn near the mountain.",
+  "form": "lodged",
+  "example_ja": "生徒たちは山の近くの小さな宿に泊まった。",
+  "level": 3,
+  "derived": [
+   "lodging 名 宿泊"
+  ],
+  "dj": [
+   "〜を投げる",
+   "〜を探す",
+   "〜を放棄する"
+  ],
+  "de": [
+   "lounge",
+   "ledge",
+   "loge"
+  ]
+ },
+ {
+  "word": "logistics",
+  "pos": "名",
+  "meaning": "物流、(複雑な)運営計画",
+  "ipa": "/ləˈdʒɪstɪks/",
+  "example": "The logistics of moving thousands of fans were extremely difficult.",
+  "form": "logistics",
+  "example_ja": "何千人ものファンを移動させる運営は非常に困難だった。",
+  "level": 3,
+  "derived": [
+   "logistic 形 物流の"
+  ],
+  "dj": [
+   "論理学",
+   "統計",
+   "心理"
+  ],
+  "de": [
+   "logic",
+   "linguistics",
+   "statistics"
+  ]
+ },
+ {
+  "word": "lone",
+  "pos": "形",
+  "meaning": "ただ一人の、孤立した",
+  "ipa": "/loʊn/",
+  "example": "A lone tree stood on the top of the hill.",
+  "form": "lone",
+  "example_ja": "丘の頂上には一本の木だけが立っていた。",
+  "level": 3,
+  "derived": [
+   "lonely 形 孤独な"
+  ],
+  "dj": [
+   "長い",
+   "古い",
+   "明るい"
+  ],
+  "de": [
+   "lane",
+   "loan",
+   "alone"
+  ]
+ },
+ {
+  "word": "longing",
+  "pos": "名",
+  "meaning": "切望、あこがれ",
+  "ipa": "/ˈlɔːŋɪŋ/",
+  "example": "She felt a deep longing for her hometown during the winter.",
+  "form": "longing",
+  "example_ja": "冬の間、彼女は故郷への強い思いを感じた。",
+  "level": 3,
+  "derived": [
+   "long 動 切望する"
+  ],
+  "dj": [
+   "後悔",
+   "恐怖",
+   "満足"
+  ],
+  "de": [
+   "belonging",
+   "lounging",
+   "lingering"
+  ]
+ },
+ {
+  "word": "longitude",
+  "pos": "名",
+  "meaning": "経度",
+  "ipa": "/ˈlɑːndʒɪtuːd/",
+  "example": "Sailors used the stars to find their latitude and longitude.",
+  "form": "longitude",
+  "example_ja": "船乗りたちは星を使って緯度と経度を割り出した。",
+  "level": 3,
+  "derived": [
+   "latitude 名 緯度"
+  ],
+  "dj": [
+   "長さ",
+   "寿命",
+   "高度"
+  ],
+  "de": [
+   "latitude",
+   "altitude",
+   "magnitude"
+  ]
+ },
+ {
+  "word": "loop",
+  "pos": "名",
+  "meaning": "輪、ループ",
+  "ipa": "/luːp/",
+  "example": "He tied a loop at the end of the rope.",
+  "form": "loop",
+  "example_ja": "彼はロープの端に輪を作って結んだ。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "結び目の端",
+   "穴",
+   "束"
+  ],
+  "de": [
+   "loot",
+   "hoop",
+   "lope"
+  ]
+ },
+ {
+  "word": "loose",
+  "pos": "形",
+  "meaning": "ゆるい、ほどけた",
+  "ipa": "/luːs/",
+  "example": "The screw on the chair was loose, so I tightened it.",
+  "form": "loose",
+  "example_ja": "いすのねじが緩んでいたので、私はそれを締めた。",
+  "level": 2,
+  "derived": [
+   "loosen 動 〜をゆるめる"
+  ],
+  "dj": [
+   "きつい",
+   "安全な",
+   "新しい"
+  ],
+  "de": [
+   "lose",
+   "loss",
+   "goose"
+  ]
+ },
+ {
+  "word": "loosen",
+  "pos": "動",
+  "meaning": "〜をゆるめる",
+  "ipa": "/ˈluːsn/",
+  "example": "He loosened his tie as soon as the meeting ended.",
+  "form": "loosened",
+  "example_ja": "会議が終わるとすぐ、彼はネクタイをゆるめた。",
+  "level": 3,
+  "derived": [
+   "loose 形 ゆるい"
+  ],
+  "dj": [
+   "〜を結ぶ",
+   "〜を失う",
+   "〜を磨く"
+  ],
+  "de": [
+   "lessen",
+   "listen",
+   "tighten"
+  ]
+ },
+ {
+  "word": "lottery",
+  "pos": "名",
+  "meaning": "宝くじ、くじ引き",
+  "ipa": "/ˈlɑːtəri/",
+  "example": "He won a small prize in the lottery last week.",
+  "form": "lottery",
+  "example_ja": "彼は先週、宝くじで小さな賞を当てた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "賭け事の場",
+   "懸賞論文",
+   "選挙"
+  ],
+  "de": [
+   "lavatory",
+   "laboratory",
+   "lobby"
+  ]
+ },
+ {
+  "word": "lounge",
+  "pos": "名",
+  "meaning": "休憩室、ラウンジ",
+  "ipa": "/laʊndʒ/",
+  "example": "Passengers waited in the airport lounge until their flight was called.",
+  "form": "lounge",
+  "example_ja": "乗客たちは便が案内されるまで空港のラウンジで待った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "搭乗口",
+   "売店",
+   "格納庫"
+  ],
+  "de": [
+   "lodge",
+   "lawn",
+   "launch"
+  ]
+ },
+ {
+  "word": "lure",
+  "pos": "動",
+  "meaning": "〜をおびき寄せる、誘惑する",
+  "ipa": "/lʊr/",
+  "example": "Bright lights lure insects toward the lamp at night.",
+  "form": "lure",
+  "example_ja": "夜になると、明るい光が虫を電灯の方へおびき寄せる。",
+  "level": 3,
+  "derived": [
+   "lure 名 魅力、おとり"
+  ],
+  "dj": [
+   "〜を追い払う",
+   "〜を捕らえる",
+   "〜を警告する"
+  ],
+  "de": [
+   "lore",
+   "lurk",
+   "allure"
+  ]
+ },
+ {
+  "word": "lush",
+  "pos": "形",
+  "meaning": "青々と茂った、豊かな",
+  "ipa": "/lʌʃ/",
+  "example": "The lush green fields stretched as far as we could see.",
+  "form": "lush",
+  "example_ja": "青々とした野原が見渡す限り広がっていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "乾燥した",
+   "荒れた",
+   "小さな"
+  ],
+  "de": [
+   "rush",
+   "lash",
+   "plush"
+  ]
+ },
+ {
+  "word": "luxury",
+  "pos": "名",
+  "meaning": "ぜいたく、ぜいたく品",
+  "ipa": "/ˈlʌkʃəri/",
+  "example": "A private jet is a luxury that few people can afford.",
+  "form": "luxury",
+  "example_ja": "自家用ジェット機は、ほとんどの人が買えないぜいたく品だ。",
+  "level": 2,
+  "derived": [
+   "luxurious 形 豪華な"
+  ],
+  "dj": [
+   "必需品",
+   "贈り物",
+   "投資"
+  ],
+  "de": [
+   "lucrative",
+   "laundry",
+   "lecture"
+  ]
+ },
+ {
+  "word": "lumber",
+  "pos": "名",
+  "meaning": "材木",
+  "ipa": "/ˈlʌmbər/",
+  "example": "The house was built with lumber from nearby forests.",
+  "form": "lumber",
+  "example_ja": "その家は近くの森の材木で建てられた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "石材",
+   "鉄鋼",
+   "粘土"
+  ],
+  "de": [
+   "number",
+   "slumber",
+   "timber"
+  ]
+ },
+ {
+  "word": "lump",
+  "pos": "名",
+  "meaning": "塊、こぶ",
+  "ipa": "/lʌmp/",
+  "example": "She dropped a lump of sugar into her tea.",
+  "form": "lump",
+  "example_ja": "彼女は紅茶に角砂糖を一つ落とした。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "粉",
+   "しずく",
+   "薄片"
+  ],
+  "de": [
+   "limp",
+   "lamp",
+   "bump"
+  ]
+ },
+ {
+  "word": "lurk",
+  "pos": "動",
+  "meaning": "潜む、待ち伏せする",
+  "ipa": "/lɜːrk/",
+  "example": "Danger may lurk behind the most peaceful scenes.",
+  "form": "lurk",
+  "example_ja": "最も穏やかな光景の陰にも危険が潜んでいるかもしれない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "輝く",
+   "逃げる",
+   "漂う"
+  ],
+  "de": [
+   "lure",
+   "lurch",
+   "lark"
+  ]
+ },
+ {
+  "word": "ludicrous",
+  "pos": "形",
+  "meaning": "ばかげた、こっけいな",
+  "ipa": "/ˈluːdɪkrəs/",
+  "example": "The idea of walking to Tokyo in one day is ludicrous.",
+  "form": "ludicrous",
+  "example_ja": "1日で東京まで歩くという考えはばかげている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "独創的な",
+   "賢明な",
+   "立派な"
+  ],
+  "de": [
+   "lucrative",
+   "luminous",
+   "literate"
+  ]
+ },
+ {
+  "word": "lukewarm",
+  "pos": "形",
+  "meaning": "なまぬるい、気乗りしない",
+  "ipa": "/ˌluːkˈwɔːrm/",
+  "example": "The soup was lukewarm by the time he finally sat down.",
+  "form": "lukewarm",
+  "example_ja": "彼がやっと席についたころには、スープはぬるくなっていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "熱々の",
+   "凍った",
+   "辛い"
+  ],
+  "de": [
+   "luminous",
+   "lethargic",
+   "lenient"
+  ]
+ },
+ {
+  "word": "lucky",
+  "pos": "形",
+  "meaning": "幸運な",
+  "ipa": "/ˈlʌki/",
+  "example": "We were lucky to catch the last train home.",
+  "form": "lucky",
+  "example_ja": "私たちは運よく家へ帰る最終電車に間に合った。",
+  "level": 2,
+  "derived": [
+   "luck 名 運"
+  ],
+  "dj": [
+   "不運な",
+   "貧しい",
+   "賢い"
+  ],
+  "de": [
+   "lucid",
+   "likely",
+   "lousy"
+  ]
+ },
+ {
+  "word": "laden",
+  "pos": "形",
+  "meaning": "(重荷を)積んだ、満載の",
+  "ipa": "/ˈleɪdn/",
+  "example": "The truck was laden with fresh vegetables from the farm.",
+  "form": "laden",
+  "example_ja": "そのトラックは農場の新鮮な野菜を満載していた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "空の",
+   "壊れた",
+   "古い"
+  ],
+  "de": [
+   "ladder",
+   "lazy",
+   "hidden"
+  ]
+ },
+ {
+  "word": "lasting",
+  "pos": "形",
+  "meaning": "永続的な、長続きする",
+  "ipa": "/ˈlæstɪŋ/",
+  "example": "The meeting led to a lasting friendship between the two leaders.",
+  "form": "lasting",
+  "example_ja": "その会談は、二人の指導者の間の長続きする友情につながった。",
+  "level": 3,
+  "derived": [
+   "last 動 続く"
+  ],
+  "dj": [
+   "一時的な",
+   "最後の",
+   "偽りの"
+  ],
+  "de": [
+   "listing",
+   "lusting",
+   "lastly"
+  ]
+ },
+ {
+  "word": "laugh",
+  "pos": "動",
+  "meaning": "笑う",
+  "ipa": "/læf/",
+  "example": "The children laughed loudly at the clown's funny tricks.",
+  "form": "laughed",
+  "example_ja": "子どもたちはピエロのおかしな芸に大声で笑った。",
+  "level": 2,
+  "derived": [
+   "laughter 名 笑い"
+  ],
+  "dj": [
+   "泣く",
+   "叫ぶ",
+   "ささやく"
+  ],
+  "de": [
+   "laud",
+   "cough",
+   "enough"
+  ]
+ },
+ {
+  "word": "lap",
+  "pos": "名",
+  "meaning": "ひざ、(競走の)1周",
+  "ipa": "/læp/",
+  "example": "The cat slept quietly on her lap all afternoon.",
+  "form": "lap",
+  "example_ja": "猫は午後ずっと彼女のひざの上で静かに眠っていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "肩",
+   "腕",
+   "背中"
+  ],
+  "de": [
+   "lip",
+   "lamp",
+   "leap"
+  ]
+ },
+ {
+  "word": "locale",
+  "pos": "名",
+  "meaning": "現場、場所、舞台",
+  "ipa": "/loʊˈkæl/",
+  "example": "The film's locale is a small fishing village in Spain.",
+  "form": "locale",
+  "example_ja": "その映画の舞台はスペインの小さな漁村だ。",
+  "level": 3,
+  "derived": [
+   "local 形 地元の"
+  ],
+  "dj": [
+   "言語",
+   "時代",
+   "出口"
+  ],
+  "de": [
+   "local",
+   "locate",
+   "locker"
+  ]
+ },
+ {
+  "word": "loath",
+  "pos": "形",
+  "meaning": "〜するのが嫌な",
+  "ipa": "/loʊθ/",
+  "example": "He was loath to admit that he had made a mistake.",
+  "form": "loath",
+  "example_ja": "彼は自分の間違いを認めるのが嫌だった。",
+  "level": 3,
+  "derived": [
+   "loathe 動 ひどく嫌う"
+  ],
+  "dj": [
+   "〜しがちな",
+   "〜に熱心な",
+   "〜に慣れた"
+  ],
+  "de": [
+   "loathe",
+   "load",
+   "both"
+  ]
+ },
+ {
+  "word": "lover",
+  "pos": "名",
+  "meaning": "愛好者、恋人",
+  "ipa": "/ˈlʌvər/",
+  "example": "As a music lover, she goes to many concerts every year.",
+  "form": "lover",
+  "example_ja": "音楽愛好家として、彼女は毎年多くのコンサートに行く。",
+  "level": 2,
+  "derived": [
+   "love 動 愛する"
+  ],
+  "dj": [
+   "作曲家",
+   "批評家",
+   "観客"
+  ],
+  "de": [
+   "lower",
+   "leader",
+   "loser"
+  ]
+ },
+ {
+  "word": "lunch",
+  "pos": "名",
+  "meaning": "昼食",
+  "ipa": "/lʌntʃ/",
+  "example": "We usually eat lunch together in the school cafeteria.",
+  "form": "lunch",
+  "example_ja": "私たちはたいてい学校の食堂でいっしょに昼食をとる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "朝食",
+   "夕食",
+   "間食"
+  ],
+  "de": [
+   "launch",
+   "lurch",
+   "bunch"
+  ]
+ },
+ {
+  "word": "lethargy",
+  "pos": "名",
+  "meaning": "無気力、けだるさ",
+  "ipa": "/ˈleθərdʒi/",
+  "example": "A strange lethargy came over him after the long flight.",
+  "form": "lethargy",
+  "example_ja": "長いフライトのあと、彼は妙なけだるさに襲われた。",
+  "level": 3,
+  "derived": [
+   "lethargic 形 無気力な"
+  ],
+  "dj": [
+   "興奮",
+   "食欲",
+   "記憶"
+  ],
+  "de": [
+   "allergy",
+   "energy",
+   "strategy"
+  ]
+ },
+ {
+  "word": "lick",
+  "pos": "動",
+  "meaning": "〜をなめる",
+  "ipa": "/lɪk/",
+  "example": "The dog licked the plate until it was completely clean.",
+  "form": "licked",
+  "example_ja": "犬は皿が完全にきれいになるまでなめた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を噛む",
+   "〜を拭く",
+   "〜を叩く"
+  ],
+  "de": [
+   "lock",
+   "lack",
+   "kick"
+  ]
+ },
+ {
+  "word": "lid",
+  "pos": "名",
+  "meaning": "ふた、まぶた",
+  "ipa": "/lɪd/",
+  "example": "Put the lid on the pot to keep the soup warm.",
+  "form": "lid",
+  "example_ja": "スープを温かく保つために、鍋にふたをしなさい。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "取っ手",
+   "底",
+   "縁"
+  ],
+  "de": [
+   "lad",
+   "lit",
+   "slid"
+  ]
+ },
+ {
+  "word": "lifetime",
+  "pos": "名",
+  "meaning": "一生、生涯",
+  "ipa": "/ˈlaɪftaɪm/",
+  "example": "Visiting Japan was the chance of a lifetime for her.",
+  "form": "lifetime",
+  "example_ja": "日本を訪れることは、彼女にとって一生に一度の機会だった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "年月",
+   "世代",
+   "休暇"
+  ],
+  "de": [
+   "lifespan",
+   "lifestyle",
+   "meantime"
+  ]
+ },
+ {
+  "word": "likeness",
+  "pos": "名",
+  "meaning": "似ていること、肖像",
+  "ipa": "/ˈlaɪknəs/",
+  "example": "There is a strong likeness between the brothers in their faces.",
+  "form": "likeness",
+  "example_ja": "その兄弟は顔がとてもよく似ている。",
+  "level": 3,
+  "derived": [
+   "like 形 似た"
+  ],
+  "dj": [
+   "違い",
+   "好み",
+   "距離"
+  ],
+  "de": [
+   "likelihood",
+   "liveliness",
+   "limitation"
+  ]
+ },
+ {
+  "word": "lion",
+  "pos": "名",
+  "meaning": "ライオン",
+  "ipa": "/ˈlaɪən/",
+  "example": "The lion is often called the king of the animals.",
+  "form": "lion",
+  "example_ja": "ライオンはしばしば百獣の王と呼ばれる。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "トラ",
+   "ヒョウ",
+   "クマ"
+  ],
+  "de": [
+   "lining",
+   "loin",
+   "lien"
+  ]
+ },
+ {
+  "word": "lip",
+  "pos": "名",
+  "meaning": "くちびる",
+  "ipa": "/lɪp/",
+  "example": "She bit her lip to stop herself from laughing.",
+  "form": "lip",
+  "example_ja": "彼女は笑いをこらえるためにくちびるをかんだ。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "あご",
+   "まゆ",
+   "歯"
+  ],
+  "de": [
+   "lap",
+   "lib",
+   "hip"
+  ]
+ },
+ {
+  "word": "lord",
+  "pos": "名",
+  "meaning": "君主、領主、主",
+  "ipa": "/lɔːrd/",
+  "example": "The lord of the castle welcomed the travelers to his table.",
+  "form": "lord",
+  "example_ja": "城主は旅人たちを食卓に迎え入れた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "召使い",
+   "騎士",
+   "農民"
+  ],
+  "de": [
+   "load",
+   "lard",
+   "ford"
+  ]
+ },
+ {
+  "word": "lull",
+  "pos": "名",
+  "meaning": "(嵐などの)小やみ、静けさ",
+  "ipa": "/lʌl/",
+  "example": "There was a brief lull in the storm before the wind returned.",
+  "form": "lull",
+  "example_ja": "風がまた吹き返す前に、嵐が一時的に静まった。",
+  "level": 3,
+  "derived": [
+   "lull 動 〜を静める"
+  ],
+  "dj": [
+   "激化",
+   "警告",
+   "余波"
+  ],
+  "de": [
+   "lump",
+   "hull",
+   "dull"
+  ]
+ },
+ {
+  "word": "legion",
+  "pos": "名",
+  "meaning": "軍団、大勢",
+  "ipa": "/ˈliːdʒən/",
+  "example": "A legion of fans waited outside the stadium for the band.",
+  "form": "legion",
+  "example_ja": "大勢のファンがバンドを待ってスタジアムの外にいた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "少数の友人",
+   "委員会",
+   "規則"
+  ],
+  "de": [
+   "region",
+   "legend",
+   "lesion"
+  ]
+ },
+ {
+  "word": "ledge",
+  "pos": "名",
+  "meaning": "(壁から突き出た)棚、岩棚",
+  "ipa": "/ledʒ/",
+  "example": "A small bird was sitting on the window ledge outside.",
+  "form": "ledge",
+  "example_ja": "小さな鳥が窓の外の出っ張りにとまっていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "屋根",
+   "柱",
+   "階段"
+  ],
+  "de": [
+   "lodge",
+   "edge",
+   "hedge"
+  ]
+ },
+ {
+  "word": "labyrinth",
+  "pos": "名",
+  "meaning": "迷路、複雑に入り組んだもの",
+  "ipa": "/ˈlæbərɪnθ/",
+  "example": "We got lost in the labyrinth of narrow streets in the old town.",
+  "form": "labyrinth",
+  "example_ja": "私たちは旧市街の細い路地の迷路で迷子になった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "広場",
+   "地下室",
+   "城壁"
+  ],
+  "de": [
+   "laboratory",
+   "labor",
+   "lavatory"
+  ]
+ },
+ {
+  "word": "laborious",
+  "pos": "形",
+  "meaning": "骨の折れる、面倒な",
+  "ipa": "/ləˈbɔːriəs/",
+  "example": "Copying the old documents by hand was a laborious task.",
+  "form": "laborious",
+  "example_ja": "古い書類を手で書き写すのは骨の折れる作業だった。",
+  "level": 3,
+  "derived": [
+   "labor 名 労働"
+  ],
+  "dj": [
+   "実り多い",
+   "簡単な",
+   "危険な"
+  ],
+  "de": [
+   "glorious",
+   "laboratory",
+   "luxurious"
+  ]
+ },
+ {
+  "word": "laudable",
+  "pos": "形",
+  "meaning": "称賛に値する",
+  "ipa": "/ˈlɔːdəbəl/",
+  "example": "Their efforts to clean the beach are truly laudable.",
+  "form": "laudable",
+  "example_ja": "ビーチを清掃する彼らの努力は、実に称賛に値する。",
+  "level": 3,
+  "derived": [
+   "laud 動 〜を称賛する"
+  ],
+  "dj": [
+   "不名誉な",
+   "無駄な",
+   "異常な"
+  ],
+  "de": [
+   "audible",
+   "laughable",
+   "lamentable"
+  ]
+ },
+ {
+  "word": "lethargic",
+  "pos": "形",
+  "meaning": "無気力な、ぼんやりした",
+  "ipa": "/ləˈθɑːrdʒɪk/",
+  "example": "The hot weather made everyone feel tired and lethargic.",
+  "form": "lethargic",
+  "example_ja": "暑い天気のせいで、みんなが疲れて無気力になった。",
+  "level": 3,
+  "derived": [
+   "lethargy 名 無気力"
+  ],
+  "dj": [
+   "敏感な",
+   "活発な",
+   "神経質な"
+  ],
+  "de": [
+   "allergic",
+   "energetic",
+   "strategic"
+  ]
+ },
+ {
+  "word": "liaison",
+  "pos": "名",
+  "meaning": "連絡、(男女の)関係",
+  "ipa": "/liˈeɪzɑːn/",
+  "example": "She works as a liaison between the school and parents.",
+  "form": "liaison",
+  "example_ja": "彼女は学校と保護者の連絡役として働いている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "競争",
+   "通訳",
+   "契約"
+  ],
+  "de": [
+   "lesion",
+   "legion",
+   "elation"
+  ]
+ },
+ {
+  "word": "leverage",
+  "pos": "名",
+  "meaning": "影響力、てこの力",
+  "ipa": "/ˈlevərɪdʒ/",
+  "example": "Having more experts gave the company greater leverage in talks.",
+  "form": "leverage",
+  "example_ja": "専門家が増えて、その会社は交渉でより大きな影響力を持った。",
+  "level": 3,
+  "derived": [
+   "lever 名 てこ"
+  ],
+  "dj": [
+   "経費",
+   "忠誠",
+   "利益"
+  ],
+  "de": [
+   "average",
+   "beverage",
+   "coverage"
+  ]
+ },
+ {
+  "word": "laughter",
+  "pos": "名",
+  "meaning": "笑い、笑い声",
+  "ipa": "/ˈlæftər/",
+  "example": "The classroom was full of laughter during the comedy show.",
+  "form": "laughter",
+  "example_ja": "お笑い番組のあいだ、教室は笑い声であふれていた。",
+  "level": 2,
+  "derived": [
+   "laugh 動 笑う"
+  ],
+  "dj": [
+   "涙",
+   "沈黙",
+   "拍手"
+  ],
+  "de": [
+   "slaughter",
+   "daughter",
+   "lather"
+  ]
+ },
+ {
+  "word": "layman",
+  "pos": "名",
+  "meaning": "素人、一般人",
+  "ipa": "/ˈleɪmən/",
+  "example": "The doctor explained the illness in terms a layman could understand.",
+  "form": "layman",
+  "example_ja": "医師は、素人にも分かる言葉でその病気を説明した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "専門家",
+   "聖職者",
+   "患者"
+  ],
+  "de": [
+   "lawyer",
+   "layer",
+   "lawmaker"
+  ]
+ },
+ {
+  "word": "launder",
+  "pos": "動",
+  "meaning": "〜を洗濯する、(不正資金を)洗浄する",
+  "ipa": "/ˈlɔːndər/",
+  "example": "The hotel will launder your shirts and return them tomorrow.",
+  "form": "launder",
+  "example_ja": "ホテルはあなたのシャツを洗濯して、明日お返しします。",
+  "level": 3,
+  "derived": [
+   "laundry 名 洗濯物"
+  ],
+  "dj": [
+   "〜を縫う",
+   "〜を乾かす",
+   "〜を破る"
+  ],
+  "de": [
+   "launch",
+   "lander",
+   "wander"
+  ]
+ },
+ {
+  "word": "lubricate",
+  "pos": "動",
+  "meaning": "〜に油をさす、滑らかにする",
+  "ipa": "/ˈluːbrɪkeɪt/",
+  "example": "Oil is used to lubricate the moving parts of the machine.",
+  "form": "lubricate",
+  "example_ja": "機械の可動部分に油をさすために油が使われる。",
+  "level": 3,
+  "derived": [
+   "lubricant 名 潤滑剤"
+  ],
+  "dj": [
+   "〜を冷やす",
+   "〜を清掃する",
+   "〜を修理する"
+  ],
+  "de": [
+   "fabricate",
+   "luxuriate",
+   "lacerate"
+  ]
+ },
+ {
+  "word": "lovable",
+  "pos": "形",
+  "meaning": "愛らしい、かわいい",
+  "ipa": "/ˈlʌvəbəl/",
+  "example": "The puppy was so lovable that everyone wanted to hold it.",
+  "form": "lovable",
+  "example_ja": "その子犬はとても愛らしく、みんなが抱きたがった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "憎らしい",
+   "おとなしい",
+   "危険な"
+  ],
+  "de": [
+   "lovely",
+   "laudable",
+   "lamentable"
+  ]
+ },
+ {
+  "word": "lore",
+  "pos": "名",
+  "meaning": "言い伝え、伝承",
+  "ipa": "/lɔːr/",
+  "example": "The old man knew much of the local lore about the forest.",
+  "form": "lore",
+  "example_ja": "その老人は森にまつわる土地の言い伝えをよく知っていた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "法律",
+   "地図",
+   "天気"
+  ],
+  "de": [
+   "lure",
+   "core",
+   "lord"
+  ]
+ },
+ {
+  "word": "locomotive",
+  "pos": "名",
+  "meaning": "機関車",
+  "ipa": "/ˌloʊkəˈmoʊtɪv/",
+  "example": "The old steam locomotive still runs on the mountain line.",
+  "form": "locomotive",
+  "example_ja": "その古い蒸気機関車は今も山岳路線を走っている。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "貨物船",
+   "自動車",
+   "路面電車の駅"
+  ],
+  "de": [
+   "motive",
+   "locator",
+   "emotive"
+  ]
+ },
+ {
+  "word": "liberation",
+  "pos": "名",
+  "meaning": "解放",
+  "ipa": "/ˌlɪbəˈreɪʃən/",
+  "example": "The liberation of the prisoners was celebrated across the country.",
+  "form": "liberation",
+  "example_ja": "囚人たちの解放は全国で祝われた。",
+  "level": 3,
+  "derived": [
+   "liberate 動 解放する"
+  ],
+  "dj": [
+   "逮捕",
+   "投票",
+   "処罰"
+  ],
+  "de": [
+   "liberty",
+   "alleviation",
+   "literature"
+  ]
+ },
+ {
+  "word": "leakage",
+  "pos": "名",
+  "meaning": "漏れ、漏出",
+  "ipa": "/ˈliːkɪdʒ/",
+  "example": "A gas leakage forced the factory to close for two days.",
+  "form": "leakage",
+  "example_ja": "ガス漏れのために、工場は2日間閉鎖を余儀なくされた。",
+  "level": 3,
+  "derived": [
+   "leak 動 漏れる"
+  ],
+  "dj": [
+   "爆発",
+   "不足",
+   "蓄積"
+  ],
+  "de": [
+   "package",
+   "luggage",
+   "linkage"
+  ]
+ },
+ {
+  "word": "lemon",
+  "pos": "名",
+  "meaning": "レモン",
+  "ipa": "/ˈlemən/",
+  "example": "She squeezed a lemon over the grilled fish.",
+  "form": "lemon",
+  "example_ja": "彼女は焼き魚にレモンを搾りかけた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "ライム",
+   "梨",
+   "桃"
+  ],
+  "de": [
+   "melon",
+   "lemming",
+   "demon"
+  ]
+ }
+]

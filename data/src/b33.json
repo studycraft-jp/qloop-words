@@ -1,0 +1,2474 @@
+[
+ {
+  "word": "crime",
+  "pos": "名",
+  "meaning": "犯罪、罪",
+  "ipa": "/kraɪm/",
+  "example": "Crime in the city has fallen sharply over the past five years.",
+  "form": "Crime",
+  "example_ja": "その市の犯罪はこの5年間で急激に減った。",
+  "level": 1,
+  "derived": [
+   "criminal 形 犯罪の"
+  ],
+  "dj": [
+   "発明",
+   "競争",
+   "危機"
+  ],
+  "de": [
+   "climb",
+   "crisp",
+   "prime"
+  ]
+ },
+ {
+  "word": "criminal",
+  "pos": "名",
+  "meaning": "犯人、犯罪者",
+  "ipa": "/ˈkrɪmɪnəl/",
+  "example": "The criminal was caught by police the day after the robbery.",
+  "form": "criminal",
+  "example_ja": "その犯人は強盗の翌日に警察に捕まった。",
+  "level": 2,
+  "derived": [
+   "crime 名 犯罪"
+  ],
+  "dj": [
+   "批評家",
+   "市民",
+   "医師"
+  ],
+  "de": [
+   "critic",
+   "cynical",
+   "minimal"
+  ]
+ },
+ {
+  "word": "theft",
+  "pos": "名",
+  "meaning": "窃盗、盗み",
+  "ipa": "/θeft/",
+  "example": "The theft of her bicycle made her late for school.",
+  "form": "theft",
+  "example_ja": "自転車を盗まれたせいで、彼女は学校に遅刻した。",
+  "level": 2,
+  "derived": [
+   "thief 名 泥棒"
+  ],
+  "dj": [
+   "贈り物",
+   "遺産",
+   "裏切り"
+  ],
+  "de": [
+   "thrift",
+   "thief",
+   "heft"
+  ]
+ },
+ {
+  "word": "thief",
+  "pos": "名",
+  "meaning": "泥棒",
+  "ipa": "/θiːf/",
+  "example": "A thief broke into the shop through the back window.",
+  "form": "thief",
+  "example_ja": "泥棒が裏の窓から店に押し入った。",
+  "level": 1,
+  "derived": [
+   "theft 名 窃盗"
+  ],
+  "dj": [
+   "友人",
+   "首長",
+   "警官"
+  ],
+  "de": [
+   "chief",
+   "thieve",
+   "belief"
+  ]
+ },
+ {
+  "word": "burglar",
+  "pos": "名",
+  "meaning": "強盗、押し込み犯",
+  "ipa": "/ˈbɝːɡlɚ/",
+  "example": "A burglar entered the house while the family was on vacation.",
+  "form": "burglar",
+  "example_ja": "家族が休暇中に、押し込み犯が家に侵入した。",
+  "level": 2,
+  "derived": [
+   "burglary 名 住居侵入"
+  ],
+  "dj": [
+   "消防士",
+   "弁護士",
+   "配達人"
+  ],
+  "de": [
+   "bugler",
+   "burger",
+   "burrow"
+  ]
+ },
+ {
+  "word": "robbery",
+  "pos": "名",
+  "meaning": "強盗（事件）",
+  "ipa": "/ˈrɑːbəri/",
+  "example": "The bank robbery was over in less than three minutes.",
+  "form": "robbery",
+  "example_ja": "その銀行強盗事件は3分足らずで終わった。",
+  "level": 2,
+  "derived": [
+   "rob 動 〜を奪う"
+  ],
+  "dj": [
+   "革命",
+   "反乱",
+   "回復"
+  ],
+  "de": [
+   "robbing",
+   "bribery",
+   "rubbery"
+  ]
+ },
+ {
+  "word": "steal",
+  "pos": "動",
+  "meaning": "〜を盗む",
+  "ipa": "/stiːl/",
+  "example": "Someone tried to steal my bag at the station.",
+  "form": "steal",
+  "example_ja": "誰かが駅で私のかばんを盗もうとした。",
+  "level": 1,
+  "derived": [
+   "stealth 名 こっそり"
+  ],
+  "dj": [
+   "〜を買う",
+   "〜を隠す",
+   "〜を貸す"
+  ],
+  "de": [
+   "steel",
+   "steam",
+   "stale"
+  ]
+ },
+ {
+  "word": "rob",
+  "pos": "動",
+  "meaning": "〜から奪う、〜を襲う",
+  "ipa": "/rɑːb/",
+  "example": "Two men tried to rob the small store late at night.",
+  "form": "rob",
+  "example_ja": "2人の男が深夜にその小さな店を襲おうとした。",
+  "level": 2,
+  "derived": [
+   "robber 名 強盗"
+  ],
+  "dj": [
+   "〜を数える",
+   "〜を修理する",
+   "〜を売る"
+  ],
+  "de": [
+   "rub",
+   "rib",
+   "robe"
+  ]
+ },
+ {
+  "word": "murder",
+  "pos": "名",
+  "meaning": "殺人",
+  "ipa": "/ˈmɝːdɚ/",
+  "example": "The detective worked for months to solve the murder.",
+  "form": "murder",
+  "example_ja": "刑事は殺人事件を解決するため何か月も働いた。",
+  "level": 2,
+  "derived": [
+   "murderer 名 殺人犯"
+  ],
+  "dj": [
+   "事故",
+   "自殺",
+   "誘拐"
+  ],
+  "de": [
+   "mother",
+   "border",
+   "murmur"
+  ]
+ },
+ {
+  "word": "victim",
+  "pos": "名",
+  "meaning": "被害者、犠牲者",
+  "ipa": "/ˈvɪktɪm/",
+  "example": "The victim of the accident was taken to the hospital at once.",
+  "form": "victim",
+  "example_ja": "事故の被害者はすぐに病院へ運ばれた。",
+  "level": 2,
+  "derived": [
+   "victimize 動 〜を犠牲にする"
+  ],
+  "dj": [
+   "目撃者",
+   "容疑者",
+   "勝者"
+  ],
+  "de": [
+   "vision",
+   "victory",
+   "virtue"
+  ]
+ },
+ {
+  "word": "suspect",
+  "pos": "動",
+  "meaning": "〜を疑う、〜ではないかと思う",
+  "ipa": "/səˈspekt/",
+  "example": "I suspect that he knows more than he is saying.",
+  "form": "suspect",
+  "example_ja": "彼は話している以上のことを知っているのではないかと思う。",
+  "level": 2,
+  "derived": [
+   "suspicion 名 疑い"
+  ],
+  "dj": [
+   "〜を信じる",
+   "〜を驚かせる",
+   "〜を調査する"
+  ],
+  "de": [
+   "inspect",
+   "respect",
+   "expect"
+  ]
+ },
+ {
+  "word": "arrest",
+  "pos": "動",
+  "meaning": "〜を逮捕する",
+  "ipa": "/əˈrest/",
+  "example": "The police arrested a man for breaking into the museum.",
+  "form": "arrested",
+  "example_ja": "警察は博物館に侵入した男を逮捕した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を解放する",
+   "〜を訴える",
+   "〜を尋問する"
+  ],
+  "de": [
+   "resist",
+   "attest",
+   "wrest"
+  ]
+ },
+ {
+  "word": "police",
+  "pos": "名",
+  "meaning": "警察",
+  "ipa": "/pəˈliːs/",
+  "example": "The police asked everyone nearby to stay calm.",
+  "form": "police",
+  "example_ja": "警察は近くにいる全員に落ち着くよう求めた。",
+  "level": 1,
+  "derived": [
+   "policy 名 政策"
+  ],
+  "dj": [
+   "消防署",
+   "軍隊",
+   "裁判所"
+  ],
+  "de": [
+   "polish",
+   "polite",
+   "policy"
+  ]
+ },
+ {
+  "word": "detective",
+  "pos": "名",
+  "meaning": "刑事、探偵",
+  "ipa": "/dɪˈtektɪv/",
+  "example": "The detective found a small clue under the sofa.",
+  "form": "detective",
+  "example_ja": "刑事はソファの下で小さな手がかりを見つけた。",
+  "level": 2,
+  "derived": [
+   "detect 動 〜を見抜く"
+  ],
+  "dj": [
+   "裁判官",
+   "医者",
+   "記者"
+  ],
+  "de": [
+   "defective",
+   "detector",
+   "protective"
+  ]
+ },
+ {
+  "word": "prison",
+  "pos": "名",
+  "meaning": "刑務所",
+  "ipa": "/ˈprɪzən/",
+  "example": "He spent ten years in prison for his crime.",
+  "form": "prison",
+  "example_ja": "彼は罪のために10年間刑務所で過ごした。",
+  "level": 2,
+  "derived": [
+   "prisoner 名 囚人"
+  ],
+  "dj": [
+   "裁判所",
+   "病院",
+   "収容所"
+  ],
+  "de": [
+   "poison",
+   "prism",
+   "person"
+  ]
+ },
+ {
+  "word": "jail",
+  "pos": "名",
+  "meaning": "刑務所、留置場",
+  "ipa": "/dʒeɪl/",
+  "example": "The driver was kept in jail overnight.",
+  "form": "jail",
+  "example_ja": "その運転手は一晩留置場に入れられた。",
+  "level": 2,
+  "derived": [
+   "jailer 名 看守"
+  ],
+  "dj": [
+   "法廷",
+   "警察署",
+   "裁判官"
+  ],
+  "de": [
+   "nail",
+   "mail",
+   "gale"
+  ]
+ },
+ {
+  "word": "sentence",
+  "pos": "名",
+  "meaning": "判決、刑",
+  "ipa": "/ˈsentəns/",
+  "example": "The judge gave him a three-year prison sentence.",
+  "form": "sentence",
+  "example_ja": "裁判官は彼に懲役3年の判決を言い渡した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "証拠",
+   "告発",
+   "釈放"
+  ],
+  "de": [
+   "sentiment",
+   "presence",
+   "sequence"
+  ]
+ },
+ {
+  "word": "trial",
+  "pos": "名",
+  "meaning": "裁判、試み",
+  "ipa": "/ˈtraɪəl/",
+  "example": "The trial lasted for nearly two weeks.",
+  "form": "trial",
+  "example_ja": "その裁判は2週間近く続いた。",
+  "level": 2,
+  "derived": [
+   "try 動 試みる"
+  ],
+  "dj": [
+   "判決",
+   "逮捕",
+   "証言"
+  ],
+  "de": [
+   "trail",
+   "trivial",
+   "tribal"
+  ]
+ },
+ {
+  "word": "court",
+  "pos": "名",
+  "meaning": "裁判所、法廷",
+  "ipa": "/kɔːrt/",
+  "example": "The case will be heard in the highest court in the country.",
+  "form": "court",
+  "example_ja": "その事件は国内最高の裁判所で審理される。",
+  "level": 1,
+  "derived": [
+   "courtroom 名 法廷"
+  ],
+  "dj": [
+   "刑務所",
+   "議会",
+   "警察署"
+  ],
+  "de": [
+   "coast",
+   "count",
+   "cord"
+  ]
+ },
+ {
+  "word": "jury",
+  "pos": "名",
+  "meaning": "陪審（員団）",
+  "ipa": "/ˈdʒʊri/",
+  "example": "The jury found the man not guilty after two days.",
+  "form": "jury",
+  "example_ja": "陪審は2日後、その男を無罪と評決した。",
+  "level": 3,
+  "derived": [
+   "juror 名 陪審員"
+  ],
+  "dj": [
+   "弁護団",
+   "検察",
+   "傍聴人"
+  ],
+  "de": [
+   "jewelry",
+   "injury",
+   "fury"
+  ]
+ },
+ {
+  "word": "lawyer",
+  "pos": "名",
+  "meaning": "弁護士",
+  "ipa": "/ˈlɔɪjɚ/",
+  "example": "She hired a lawyer to help her with the contract.",
+  "form": "lawyer",
+  "example_ja": "彼女は契約について助けてもらうため弁護士を雇った。",
+  "level": 1,
+  "derived": [
+   "law 名 法律"
+  ],
+  "dj": [
+   "会計士",
+   "裁判官",
+   "記者"
+  ],
+  "de": [
+   "layer",
+   "player",
+   "loyal"
+  ]
+ },
+ {
+  "word": "fraud",
+  "pos": "名",
+  "meaning": "詐欺、不正",
+  "ipa": "/frɔːd/",
+  "example": "He was arrested for credit card fraud.",
+  "form": "fraud",
+  "example_ja": "彼はクレジットカード詐欺で逮捕された。",
+  "level": 3,
+  "derived": [
+   "fraudulent 形 詐欺の"
+  ],
+  "dj": [
+   "盗難",
+   "喧嘩",
+   "自由"
+  ],
+  "de": [
+   "fraught",
+   "frost",
+   "freud"
+  ]
+ },
+ {
+  "word": "forge",
+  "pos": "動",
+  "meaning": "〜を偽造する",
+  "ipa": "/fɔːrdʒ/",
+  "example": "He tried to forge his father's signature on the letter.",
+  "form": "forge",
+  "example_ja": "彼は手紙に父親の署名を偽造しようとした。",
+  "level": 3,
+  "derived": [
+   "forgery 名 偽造"
+  ],
+  "dj": [
+   "〜を忘れる",
+   "〜を許す",
+   "〜を守る"
+  ],
+  "de": [
+   "forget",
+   "force",
+   "forgive"
+  ]
+ },
+ {
+  "word": "bribe",
+  "pos": "名",
+  "meaning": "賄賂",
+  "ipa": "/braɪb/",
+  "example": "The official was fired for accepting a bribe.",
+  "form": "bribe",
+  "example_ja": "その役人は賄賂を受け取って解雇された。",
+  "level": 3,
+  "derived": [
+   "bribery 名 贈収賄"
+  ],
+  "dj": [
+   "報酬",
+   "罰金",
+   "寄付"
+  ],
+  "de": [
+   "tribe",
+   "bride",
+   "brave"
+  ]
+ },
+ {
+  "word": "kidnap",
+  "pos": "動",
+  "meaning": "〜を誘拐する",
+  "ipa": "/ˈkɪdnæp/",
+  "example": "Two men tried to kidnap the rich man's daughter.",
+  "form": "kidnap",
+  "example_ja": "2人の男が資産家の娘を誘拐しようとした。",
+  "level": 3,
+  "derived": [
+   "kidnapper 名 誘拐犯"
+  ],
+  "dj": [
+   "〜を救出する",
+   "〜を脅す",
+   "〜を解放する"
+  ],
+  "de": [
+   "kidney",
+   "kindle",
+   "napkin"
+  ]
+ },
+ {
+  "word": "smuggle",
+  "pos": "動",
+  "meaning": "〜を密輸する",
+  "ipa": "/ˈsmʌɡəl/",
+  "example": "They were caught trying to smuggle drugs across the border.",
+  "form": "smuggle",
+  "example_ja": "彼らは国境越しに麻薬を密輸しようとして捕まった。",
+  "level": 3,
+  "derived": [
+   "smuggler 名 密輸業者"
+  ],
+  "dj": [
+   "〜を輸出する",
+   "〜を隠す",
+   "〜を検査する"
+  ],
+  "de": [
+   "snuggle",
+   "struggle",
+   "smudge"
+  ]
+ },
+ {
+  "word": "violate",
+  "pos": "動",
+  "meaning": "〜に違反する、〜を侵害する",
+  "ipa": "/ˈvaɪəleɪt/",
+  "example": "The company violated the law by dumping waste into the river.",
+  "form": "violated",
+  "example_ja": "その会社は川に廃棄物を捨てて法律に違反した。",
+  "level": 3,
+  "derived": [
+   "violation 名 違反"
+  ],
+  "dj": [
+   "〜を守る",
+   "〜を制定する",
+   "〜を改正する"
+  ],
+  "de": [
+   "violent",
+   "isolate",
+   "validate"
+  ]
+ },
+ {
+  "word": "violation",
+  "pos": "名",
+  "meaning": "違反、侵害",
+  "ipa": "/ˌvaɪəˈleɪʃən/",
+  "example": "Parking here is a violation of city rules.",
+  "form": "violation",
+  "example_ja": "ここに駐車することは市の規則違反だ。",
+  "level": 3,
+  "derived": [
+   "violate 動 違反する"
+  ],
+  "dj": [
+   "適用",
+   "遵守",
+   "廃止"
+  ],
+  "de": [
+   "relation",
+   "vacation",
+   "variation"
+  ]
+ },
+ {
+  "word": "offense",
+  "pos": "名",
+  "meaning": "犯罪、違反、攻撃",
+  "ipa": "/əˈfens/",
+  "example": "Driving without a license is a serious offense.",
+  "form": "offense",
+  "example_ja": "無免許運転は重大な違反である。",
+  "level": 3,
+  "derived": [
+   "offend 動 罪を犯す"
+  ],
+  "dj": [
+   "防御",
+   "免除",
+   "許可"
+  ],
+  "de": [
+   "defense",
+   "offence",
+   "expense"
+  ]
+ },
+ {
+  "word": "offender",
+  "pos": "名",
+  "meaning": "違反者、犯罪者",
+  "ipa": "/əˈfendɚ/",
+  "example": "Young offenders are often sent to special schools.",
+  "form": "offenders",
+  "example_ja": "若い犯罪者はしばしば特別な学校に送られる。",
+  "level": 3,
+  "derived": [
+   "offend 動 罪を犯す"
+  ],
+  "dj": [
+   "被害者",
+   "目撃者",
+   "保護者"
+  ],
+  "de": [
+   "defender",
+   "vendor",
+   "fender"
+  ]
+ },
+ {
+  "word": "illegal",
+  "pos": "形",
+  "meaning": "違法の",
+  "ipa": "/ɪˈliːɡəl/",
+  "example": "It is illegal to drive without wearing a seat belt.",
+  "form": "illegal",
+  "example_ja": "シートベルトなしで運転するのは違法だ。",
+  "level": 2,
+  "derived": [
+   "illegally 副 違法に"
+  ],
+  "dj": [
+   "合法の",
+   "危険な",
+   "公正な"
+  ],
+  "de": [
+   "illogical",
+   "illegible",
+   "legal"
+  ]
+ },
+ {
+  "word": "unlawful",
+  "pos": "形",
+  "meaning": "不法の、違法な",
+  "ipa": "/ʌnˈlɔːfəl/",
+  "example": "The court ruled that the arrest was unlawful.",
+  "form": "unlawful",
+  "example_ja": "裁判所はその逮捕は不法だったと判断した。",
+  "level": 3,
+  "derived": [
+   "unlawfully 副 不法に"
+  ],
+  "dj": [
+   "無害な",
+   "不運な",
+   "不必要な"
+  ],
+  "de": [
+   "awful",
+   "lawless",
+   "unlikely"
+  ]
+ },
+ {
+  "word": "legal",
+  "pos": "形",
+  "meaning": "法律の、合法の",
+  "ipa": "/ˈliːɡəl/",
+  "example": "You need legal advice before signing the agreement.",
+  "form": "legal",
+  "example_ja": "契約に署名する前に法律上の助言が必要だ。",
+  "level": 2,
+  "derived": [
+   "legally 副 法的に"
+  ],
+  "dj": [
+   "道徳的な",
+   "論理的な",
+   "地域の"
+  ],
+  "de": [
+   "regal",
+   "illegal",
+   "local"
+  ]
+ },
+ {
+  "word": "law",
+  "pos": "名",
+  "meaning": "法律、法則",
+  "ipa": "/lɔː/",
+  "example": "The new law bans smoking in all restaurants.",
+  "form": "law",
+  "example_ja": "新しい法律はすべてのレストランでの喫煙を禁じている。",
+  "level": 1,
+  "derived": [
+   "lawyer 名 弁護士"
+  ],
+  "dj": [
+   "規則",
+   "習慣",
+   "命令"
+  ],
+  "de": [
+   "low",
+   "raw",
+   "lawn"
+  ]
+ },
+ {
+  "word": "regulation",
+  "pos": "名",
+  "meaning": "規制、規則",
+  "ipa": "/ˌreɡjəˈleɪʃən/",
+  "example": "Strict safety regulations apply to all new buildings.",
+  "form": "regulations",
+  "example_ja": "厳しい安全規制がすべての新築建物に適用される。",
+  "level": 3,
+  "derived": [
+   "regulate 動 〜を規制する"
+  ],
+  "dj": [
+   "規制緩和",
+   "革命",
+   "調整案"
+  ],
+  "de": [
+   "relation",
+   "legislation",
+   "regeneration"
+  ]
+ },
+ {
+  "word": "fine",
+  "pos": "名",
+  "meaning": "罰金",
+  "ipa": "/faɪn/",
+  "example": "She had to pay a heavy fine for parking illegally.",
+  "form": "fine",
+  "example_ja": "彼女は違法駐車で高額の罰金を払わねばならなかった。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "運賃",
+   "税金",
+   "報酬"
+  ],
+  "de": [
+   "fire",
+   "find",
+   "fin"
+  ]
+ },
+ {
+  "word": "crash",
+  "pos": "名",
+  "meaning": "衝突（事故）、墜落",
+  "ipa": "/kræʃ/",
+  "example": "A plane crash was reported in the mountains early this morning.",
+  "form": "crash",
+  "example_ja": "今朝早く、山中での飛行機の墜落が報じられた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "修理",
+   "渋滞",
+   "迂回"
+  ],
+  "de": [
+   "crush",
+   "brash",
+   "cash"
+  ]
+ },
+ {
+  "word": "accident",
+  "pos": "名",
+  "meaning": "事故、偶然",
+  "ipa": "/ˈæksɪdənt/",
+  "example": "The accident happened at a busy crossing near the school.",
+  "form": "accident",
+  "example_ja": "その事故は学校近くの交通量の多い交差点で起きた。",
+  "level": 1,
+  "derived": [
+   "accidental 形 偶然の"
+  ],
+  "dj": [
+   "事件",
+   "目的",
+   "事実"
+  ],
+  "de": [
+   "incident",
+   "accent",
+   "occident"
+  ]
+ },
+ {
+  "word": "casualty",
+  "pos": "名",
+  "meaning": "死傷者、被害者",
+  "ipa": "/ˈkæʒuəlti/",
+  "example": "There were no casualties in the fire.",
+  "form": "casualties",
+  "example_ja": "その火事で死傷者は出なかった。",
+  "level": 3,
+  "derived": [
+   "casual 形 気軽な"
+  ],
+  "dj": [
+   "損害",
+   "責任",
+   "保険"
+  ],
+  "de": [
+   "causality",
+   "royalty",
+   "faculty"
+  ]
+ },
+ {
+  "word": "rescue",
+  "pos": "動",
+  "meaning": "〜を救助する",
+  "ipa": "/ˈreskjuː/",
+  "example": "Firefighters rescued three children from the burning house.",
+  "form": "rescued",
+  "example_ja": "消防士たちは燃える家から子ども3人を救助した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "〜を発見する",
+   "〜を観察する",
+   "〜を予防する"
+  ],
+  "de": [
+   "rescind",
+   "research",
+   "resume"
+  ]
+ },
+ {
+  "word": "emergency",
+  "pos": "名",
+  "meaning": "緊急事態",
+  "ipa": "/ɪˈmɝːdʒənsi/",
+  "example": "Call this number in an emergency.",
+  "form": "emergency",
+  "example_ja": "緊急の場合はこの番号に電話してください。",
+  "level": 2,
+  "derived": [
+   "emerge 動 現れる"
+  ],
+  "dj": [
+   "緊急会議",
+   "日常",
+   "事件"
+  ],
+  "de": [
+   "emergence",
+   "urgency",
+   "emergent"
+  ]
+ },
+ {
+  "word": "danger",
+  "pos": "名",
+  "meaning": "危険",
+  "ipa": "/ˈdeɪndʒɚ/",
+  "example": "The hikers were in danger when the storm suddenly arrived.",
+  "form": "danger",
+  "example_ja": "嵐が突然来て、登山者たちは危険な状態にあった。",
+  "level": 1,
+  "derived": [
+   "dangerous 形 危険な"
+  ],
+  "dj": [
+   "安全",
+   "機会",
+   "距離"
+  ],
+  "de": [
+   "dancer",
+   "anger",
+   "ranger"
+  ]
+ },
+ {
+  "word": "dangerous",
+  "pos": "形",
+  "meaning": "危険な",
+  "ipa": "/ˈdeɪndʒərəs/",
+  "example": "Swimming in this river is dangerous after heavy rain.",
+  "form": "dangerous",
+  "example_ja": "大雨のあとのこの川での水泳は危険だ。",
+  "level": 1,
+  "derived": [
+   "danger 名 危険"
+  ],
+  "dj": [
+   "有名な",
+   "神経質な",
+   "親切な"
+  ],
+  "de": [
+   "generous",
+   "famous",
+   "nervous"
+  ]
+ },
+ {
+  "word": "risk",
+  "pos": "名",
+  "meaning": "危険（性）、リスク",
+  "ipa": "/rɪsk/",
+  "example": "Smoking increases the risk of heart disease.",
+  "form": "risk",
+  "example_ja": "喫煙は心臓病の危険性を高める。",
+  "level": 2,
+  "derived": [
+   "risky 形 危険な"
+  ],
+  "dj": [
+   "利益",
+   "価値",
+   "機会"
+  ],
+  "de": [
+   "disk",
+   "rusk",
+   "brisk"
+  ]
+ },
+ {
+  "word": "threat",
+  "pos": "名",
+  "meaning": "脅し、脅威",
+  "ipa": "/θret/",
+  "example": "Climate change is a serious threat to coastal cities.",
+  "form": "threat",
+  "example_ja": "気候変動は沿岸の都市にとって深刻な脅威だ。",
+  "level": 2,
+  "derived": [
+   "threaten 動 脅す"
+  ],
+  "dj": [
+   "約束",
+   "保護",
+   "挑戦"
+  ],
+  "de": [
+   "thread",
+   "treat",
+   "great"
+  ]
+ },
+ {
+  "word": "threaten",
+  "pos": "動",
+  "meaning": "〜を脅す、〜の恐れがある",
+  "ipa": "/ˈθretən/",
+  "example": "The drought threatens the farmers' harvest this year.",
+  "form": "threatens",
+  "example_ja": "干ばつが今年の農家の収穫を脅かしている。",
+  "level": 2,
+  "derived": [
+   "threat 名 脅威"
+  ],
+  "dj": [
+   "〜を励ます",
+   "〜を守る",
+   "〜を許す"
+  ],
+  "de": [
+   "threaded",
+   "lighten",
+   "strengthen"
+  ]
+ },
+ {
+  "word": "harm",
+  "pos": "名",
+  "meaning": "害、損害",
+  "ipa": "/hɑːrm/",
+  "example": "Too much sugar can do serious harm to your teeth.",
+  "form": "harm",
+  "example_ja": "砂糖のとりすぎは歯に深刻な害を与えかねない。",
+  "level": 2,
+  "derived": [
+   "harmful 形 有害な"
+  ],
+  "dj": [
+   "利益",
+   "恩恵",
+   "助け"
+  ],
+  "de": [
+   "farm",
+   "arm",
+   "charm"
+  ]
+ },
+ {
+  "word": "harmful",
+  "pos": "形",
+  "meaning": "有害な",
+  "ipa": "/ˈhɑːrmfəl/",
+  "example": "Some chemicals in the water are harmful to fish.",
+  "form": "harmful",
+  "example_ja": "水中の一部の化学物質は魚にとって有害だ。",
+  "level": 2,
+  "derived": [
+   "harmless 形 無害な"
+  ],
+  "dj": [
+   "有益な",
+   "必要な",
+   "貴重な"
+  ],
+  "de": [
+   "careful",
+   "helpful",
+   "hateful"
+  ]
+ },
+ {
+  "word": "safety",
+  "pos": "名",
+  "meaning": "安全（性）",
+  "ipa": "/ˈseɪfti/",
+  "example": "Please put on helmets for your own safety.",
+  "form": "safety",
+  "example_ja": "ご自身の安全のためヘルメットをかぶってください。",
+  "level": 1,
+  "derived": [
+   "safe 形 安全な"
+  ],
+  "dj": [
+   "自由",
+   "危険",
+   "健康"
+  ],
+  "de": [
+   "safari",
+   "sanity",
+   "safely"
+  ]
+ },
+ {
+  "word": "secure",
+  "pos": "形",
+  "meaning": "安全な、安心した",
+  "ipa": "/sɪˈkjʊr/",
+  "example": "She felt secure in her new home.",
+  "form": "secure",
+  "example_ja": "彼女は新しい家で安心を感じた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "不安な",
+   "孤独な",
+   "危険な"
+  ],
+  "de": [
+   "sure",
+   "cure",
+   "obscure"
+  ]
+ },
+ {
+  "word": "security",
+  "pos": "名",
+  "meaning": "安全、警備、防犯",
+  "ipa": "/sɪˈkjʊrəti/",
+  "example": "Airport security was tightened after the warning.",
+  "form": "security",
+  "example_ja": "警告のあと空港の警備が強化された。",
+  "level": 2,
+  "derived": [
+   "secure 形 安全な"
+  ],
+  "dj": [
+   "自由",
+   "正確",
+   "確実性"
+  ],
+  "de": [
+   "severity",
+   "obscurity",
+   "sanity"
+  ]
+ },
+ {
+  "word": "alarm",
+  "pos": "名",
+  "meaning": "警報、不安",
+  "ipa": "/əˈlɑːrm/",
+  "example": "The fire alarm went off in the middle of the night.",
+  "form": "alarm",
+  "example_ja": "夜中に火災報知器が鳴り出した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "目覚まし時計",
+   "合図",
+   "照明"
+  ],
+  "de": [
+   "alarmed",
+   "arm",
+   "charm"
+  ]
+ },
+ {
+  "word": "guard",
+  "pos": "名",
+  "meaning": "警備員、見張り",
+  "ipa": "/ɡɑːrd/",
+  "example": "A security guard stood at the entrance of the building.",
+  "form": "guard",
+  "example_ja": "警備員が建物の入口に立っていた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "医者",
+   "受付係",
+   "店員"
+  ],
+  "de": [
+   "guide",
+   "yard",
+   "guess"
+  ]
+ },
+ {
+  "word": "patrol",
+  "pos": "動",
+  "meaning": "〜を巡回する",
+  "ipa": "/pəˈtroʊl/",
+  "example": "Police officers patrol the streets every night.",
+  "form": "patrol",
+  "example_ja": "警察官は毎晩通りを巡回する。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を逮捕する",
+   "〜を調査する",
+   "〜を追跡する"
+  ],
+  "de": [
+   "petrol",
+   "control",
+   "patron"
+  ]
+ },
+ {
+  "word": "lock",
+  "pos": "動",
+  "meaning": "〜に鍵をかける",
+  "ipa": "/lɑːk/",
+  "example": "Don't forget to lock the door before you leave.",
+  "form": "lock",
+  "example_ja": "出かける前にドアの鍵をかけるのを忘れないで。",
+  "level": 1,
+  "derived": [
+   "unlock 動 鍵を開ける"
+  ],
+  "dj": [
+   "〜を開ける",
+   "〜を壊す",
+   "〜を隠す"
+  ],
+  "de": [
+   "luck",
+   "look",
+   "rock"
+  ]
+ },
+ {
+  "word": "shelter",
+  "pos": "名",
+  "meaning": "避難所、保護",
+  "ipa": "/ˈʃeltɚ/",
+  "example": "The villagers took shelter from the storm in the school.",
+  "form": "shelter",
+  "example_ja": "村人たちは学校で嵐から避難した。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "食料",
+   "医療",
+   "情報"
+  ],
+  "de": [
+   "helter",
+   "welter",
+   "shutter"
+  ]
+ },
+ {
+  "word": "evacuate",
+  "pos": "動",
+  "meaning": "〜を避難させる、避難する",
+  "ipa": "/ɪˈvækjueɪt/",
+  "example": "Residents were told to evacuate before the flood arrived.",
+  "form": "evacuate",
+  "example_ja": "住民は洪水が来る前に避難するよう言われた。",
+  "level": 3,
+  "derived": [
+   "evacuation 名 避難"
+  ],
+  "dj": [
+   "〜を救助する",
+   "〜を見捨てる",
+   "〜を調査する"
+  ],
+  "de": [
+   "evaluate",
+   "vacate",
+   "evade"
+  ]
+ },
+ {
+  "word": "survive",
+  "pos": "動",
+  "meaning": "生き残る、〜より長生きする",
+  "ipa": "/sɚˈvaɪv/",
+  "example": "Only two people survived the crash.",
+  "form": "survived",
+  "example_ja": "その事故で生き残ったのは2人だけだった。",
+  "level": 2,
+  "derived": [
+   "survival 名 生存"
+  ],
+  "dj": [
+   "〜を目撃する",
+   "〜を回避する",
+   "〜を犠牲にする"
+  ],
+  "de": [
+   "revive",
+   "arrive",
+   "derive"
+  ]
+ },
+ {
+  "word": "survivor",
+  "pos": "名",
+  "meaning": "生存者",
+  "ipa": "/sɚˈvaɪvɚ/",
+  "example": "The only survivor was taken to a nearby hospital.",
+  "form": "survivor",
+  "example_ja": "唯一の生存者は近くの病院へ運ばれた。",
+  "level": 2,
+  "derived": [
+   "survive 動 生き残る"
+  ],
+  "dj": [
+   "被害者",
+   "救助隊員",
+   "目撃者"
+  ],
+  "de": [
+   "supervisor",
+   "survey",
+   "survival"
+  ]
+ },
+ {
+  "word": "wound",
+  "pos": "名",
+  "meaning": "傷、負傷",
+  "ipa": "/wuːnd/",
+  "example": "The doctor cleaned the wound and wrapped it carefully.",
+  "form": "wound",
+  "example_ja": "医者は傷口を洗って丁寧に包帯を巻いた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "病気",
+   "痛み",
+   "骨折"
+  ],
+  "de": [
+   "round",
+   "wand",
+   "wind"
+  ]
+ },
+ {
+  "word": "collision",
+  "pos": "名",
+  "meaning": "衝突",
+  "ipa": "/kəˈlɪʒən/",
+  "example": "A collision between two trains caused long delays.",
+  "form": "collision",
+  "example_ja": "2本の電車の衝突で大幅な遅れが出た。",
+  "level": 3,
+  "derived": [
+   "collide 動 衝突する"
+  ],
+  "dj": [
+   "混雑",
+   "追越し",
+   "故障"
+  ],
+  "de": [
+   "collusion",
+   "collection",
+   "decision"
+  ]
+ },
+ {
+  "word": "wreck",
+  "pos": "名",
+  "meaning": "残骸、難破船",
+  "ipa": "/rek/",
+  "example": "The wreck of the ship was found at the bottom of the sea.",
+  "form": "wreck",
+  "example_ja": "その船の残骸は海底で発見された。",
+  "level": 3,
+  "derived": [
+   "wreckage 名 残骸"
+  ],
+  "dj": [
+   "宝物",
+   "地図",
+   "灯台"
+  ],
+  "de": [
+   "wrack",
+   "check",
+   "wreak"
+  ]
+ },
+ {
+  "word": "explode",
+  "pos": "動",
+  "meaning": "爆発する、〜を爆発させる",
+  "ipa": "/ɪkˈsploʊd/",
+  "example": "The gas tank exploded and set the garage on fire.",
+  "form": "exploded",
+  "example_ja": "ガソリンタンクが爆発して車庫が燃え出した。",
+  "level": 2,
+  "derived": [
+   "explosion 名 爆発"
+  ],
+  "dj": [
+   "燃える",
+   "崩れる",
+   "溶ける"
+  ],
+  "de": [
+   "explore",
+   "implode",
+   "exploit"
+  ]
+ },
+ {
+  "word": "explosion",
+  "pos": "名",
+  "meaning": "爆発",
+  "ipa": "/ɪkˈsploʊʒən/",
+  "example": "A loud explosion shook the whole neighborhood.",
+  "form": "explosion",
+  "example_ja": "大きな爆発が近所一帯を揺らした。",
+  "level": 2,
+  "derived": [
+   "explode 動 爆発する"
+  ],
+  "dj": [
+   "地震",
+   "噴火",
+   "衝撃"
+  ],
+  "de": [
+   "exploration",
+   "explosive",
+   "expansion"
+  ]
+ },
+ {
+  "word": "arson",
+  "pos": "名",
+  "meaning": "放火（罪）",
+  "ipa": "/ˈɑːrsən/",
+  "example": "The police believe the fire was a case of arson.",
+  "form": "arson",
+  "example_ja": "警察はその火事が放火だったと考えている。",
+  "level": 3,
+  "derived": [
+   "arsonist 名 放火犯"
+  ],
+  "dj": [
+   "窃盗",
+   "暴行",
+   "詐欺"
+  ],
+  "de": [
+   "reason",
+   "person",
+   "season"
+  ]
+ },
+ {
+  "word": "vandalism",
+  "pos": "名",
+  "meaning": "器物損壊、公共物破壊",
+  "ipa": "/ˈvændəlɪzəm/",
+  "example": "Vandalism in the park has increased this summer.",
+  "form": "Vandalism",
+  "example_ja": "公園での器物損壊が今夏増えている。",
+  "level": 3,
+  "derived": [
+   "vandal 名 破壊者"
+  ],
+  "dj": [
+   "殺人",
+   "環境保護",
+   "騒音"
+  ],
+  "de": [
+   "vandal",
+   "vanity",
+   "mandalism"
+  ]
+ },
+ {
+  "word": "trespass",
+  "pos": "動",
+  "meaning": "不法侵入する",
+  "ipa": "/ˈtrespæs/",
+  "example": "Signs warned people not to trespass on the farm.",
+  "form": "trespass",
+  "example_ja": "看板は農場に不法侵入しないよう人々に警告していた。",
+  "level": 3,
+  "derived": [
+   "trespasser 名 侵入者"
+  ],
+  "dj": [
+   "〜を通り抜ける",
+   "〜を超える",
+   "〜に参加する"
+  ],
+  "de": [
+   "surpass",
+   "compass",
+   "transfer"
+  ]
+ },
+ {
+  "word": "assault",
+  "pos": "名",
+  "meaning": "暴行、襲撃",
+  "ipa": "/əˈsɔːlt/",
+  "example": "He was charged with assault after the fight outside the bar.",
+  "form": "assault",
+  "example_ja": "彼はバーの外での喧嘩のあと暴行罪で起訴された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "窃盗",
+   "脅迫",
+   "詐欺"
+  ],
+  "de": [
+   "asphalt",
+   "salt",
+   "assume"
+  ]
+ },
+ {
+  "word": "attack",
+  "pos": "動",
+  "meaning": "〜を攻撃する、〜を襲う",
+  "ipa": "/əˈtæk/",
+  "example": "A dog suddenly attacked the boy in the park.",
+  "form": "attacked",
+  "example_ja": "犬が公園で突然少年を襲った。",
+  "level": 1,
+  "derived": [],
+  "dj": [
+   "〜を守る",
+   "〜を追う",
+   "〜を避ける"
+  ],
+  "de": [
+   "attach",
+   "attain",
+   "tackle"
+  ]
+ },
+ {
+  "word": "weapon",
+  "pos": "名",
+  "meaning": "武器",
+  "ipa": "/ˈwepən/",
+  "example": "Carrying a weapon in public is not allowed here.",
+  "form": "weapon",
+  "example_ja": "ここでは公共の場で武器を持ち歩くことは許されない。",
+  "level": 2,
+  "derived": [
+   "weaponry 名 兵器類"
+  ],
+  "dj": [
+   "道具",
+   "機械",
+   "制服"
+  ],
+  "de": [
+   "weather",
+   "wheaten",
+   "weapons"
+  ]
+ },
+ {
+  "word": "bullet",
+  "pos": "名",
+  "meaning": "銃弾",
+  "ipa": "/ˈbʊlɪt/",
+  "example": "The police officer's vest stopped the bullet.",
+  "form": "bullet",
+  "example_ja": "警察官のベストが銃弾を止めた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "爆弾",
+   "矢",
+   "刃物"
+  ],
+  "de": [
+   "bulletin",
+   "pellet",
+   "bullock"
+  ]
+ },
+ {
+  "word": "hostage",
+  "pos": "名",
+  "meaning": "人質",
+  "ipa": "/ˈhɑːstɪdʒ/",
+  "example": "The robbers held three people hostage for six hours.",
+  "form": "hostage",
+  "example_ja": "強盗たちは3人を6時間人質にとった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "目撃者",
+   "捕虜の弁護人",
+   "誘拐犯"
+  ],
+  "de": [
+   "hostile",
+   "postage",
+   "hostel"
+  ]
+ },
+ {
+  "word": "ransom",
+  "pos": "名",
+  "meaning": "身代金",
+  "ipa": "/ˈrænsəm/",
+  "example": "The family paid a large ransom for his safe return.",
+  "form": "ransom",
+  "example_ja": "家族は彼の無事な帰還のために多額の身代金を払った。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "賄賂",
+   "罰金",
+   "保険金"
+  ],
+  "de": [
+   "random",
+   "ransack",
+   "handsome"
+  ]
+ },
+ {
+  "word": "fugitive",
+  "pos": "名",
+  "meaning": "逃亡者",
+  "ipa": "/ˈfjuːdʒətɪv/",
+  "example": "The fugitive was finally caught after two years.",
+  "form": "fugitive",
+  "example_ja": "その逃亡者は2年後ついに捕まった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "被害者",
+   "指導者",
+   "移民"
+  ],
+  "de": [
+   "festive",
+   "fruitful",
+   "futile"
+  ]
+ },
+ {
+  "word": "inmate",
+  "pos": "名",
+  "meaning": "受刑者、収容者",
+  "ipa": "/ˈɪnmeɪt/",
+  "example": "An inmate escaped from the prison last night.",
+  "form": "inmate",
+  "example_ja": "昨夜、受刑者が1人刑務所から脱走した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "看守",
+   "弁護人",
+   "訪問者"
+  ],
+  "de": [
+   "intimate",
+   "innate",
+   "inmost"
+  ]
+ },
+ {
+  "word": "bail",
+  "pos": "名",
+  "meaning": "保釈（金）",
+  "ipa": "/beɪl/",
+  "example": "He was released on bail until the trial.",
+  "form": "bail",
+  "example_ja": "彼は裁判まで保釈された。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "懲役",
+   "罰金",
+   "判決"
+  ],
+  "de": [
+   "bale",
+   "mail",
+   "bay"
+  ]
+ },
+ {
+  "word": "alibi",
+  "pos": "名",
+  "meaning": "アリバイ、言い訳",
+  "ipa": "/ˈæləbaɪ/",
+  "example": "He had a perfect alibi because he was abroad that night.",
+  "form": "alibi",
+  "example_ja": "彼はその夜海外にいたため、完璧なアリバイがあった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "動機",
+   "証言",
+   "凶器"
+  ],
+  "de": [
+   "alley",
+   "alike",
+   "alibis"
+  ]
+ },
+ {
+  "word": "clue",
+  "pos": "名",
+  "meaning": "手がかり、ヒント",
+  "ipa": "/kluː/",
+  "example": "The police have no clue about who started the fire.",
+  "form": "clue",
+  "example_ja": "警察は誰が火をつけたのか手がかりがない。",
+  "level": 2,
+  "derived": [
+   "clueless 形 手がかりのない"
+  ],
+  "dj": [
+   "証拠",
+   "犯人",
+   "動機"
+  ],
+  "de": [
+   "glue",
+   "blue",
+   "club"
+  ]
+ },
+ {
+  "word": "culprit",
+  "pos": "名",
+  "meaning": "犯人、原因",
+  "ipa": "/ˈkʌlprɪt/",
+  "example": "The real culprit was never found.",
+  "form": "culprit",
+  "example_ja": "真犯人は結局見つからなかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "被害者",
+   "目撃者",
+   "警官"
+  ],
+  "de": [
+   "culture",
+   "corrupt",
+   "carpet"
+  ]
+ },
+ {
+  "word": "accomplice",
+  "pos": "名",
+  "meaning": "共犯者",
+  "ipa": "/əˈkɑːmplɪs/",
+  "example": "The thief and his accomplice ran away in a stolen car.",
+  "form": "accomplice",
+  "example_ja": "泥棒とその共犯者は盗んだ車で逃げた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "被害者",
+   "目撃者",
+   "協力者の友人"
+  ],
+  "de": [
+   "accomplish",
+   "complice",
+   "companion"
+  ]
+ },
+ {
+  "word": "liable",
+  "pos": "形",
+  "meaning": "責任がある、〜しがちな",
+  "ipa": "/ˈlaɪəbəl/",
+  "example": "The owner is liable for any damage caused by his dog.",
+  "form": "liable",
+  "example_ja": "飼い主は犬が引き起こす損害すべてに責任がある。",
+  "level": 3,
+  "derived": [
+   "liability 名 責任"
+  ],
+  "dj": [
+   "無実の",
+   "有罪の",
+   "免除された"
+  ],
+  "de": [
+   "reliable",
+   "viable",
+   "likeable"
+  ]
+ },
+ {
+  "word": "liability",
+  "pos": "名",
+  "meaning": "法的責任、負債",
+  "ipa": "/ˌlaɪəˈbɪləti/",
+  "example": "The company denied liability for the accident.",
+  "form": "liability",
+  "example_ja": "その会社は事故に対する責任を否定した。",
+  "level": 3,
+  "derived": [
+   "liable 形 責任がある"
+  ],
+  "dj": [
+   "能力",
+   "可能性",
+   "信頼性"
+  ],
+  "de": [
+   "reliability",
+   "ability",
+   "viability"
+  ]
+ },
+ {
+  "word": "negligence",
+  "pos": "名",
+  "meaning": "過失、怠慢",
+  "ipa": "/ˈneɡlɪdʒəns/",
+  "example": "The accident was caused by the driver's negligence.",
+  "form": "negligence",
+  "example_ja": "その事故は運転手の過失によって起きた。",
+  "level": 3,
+  "derived": [
+   "negligent 形 怠慢な"
+  ],
+  "dj": [
+   "勤勉",
+   "注意",
+   "故意"
+  ],
+  "de": [
+   "negotiation",
+   "intelligence",
+   "diligence"
+  ]
+ },
+ {
+  "word": "insurance",
+  "pos": "名",
+  "meaning": "保険",
+  "ipa": "/ɪnˈʃʊrəns/",
+  "example": "Car insurance covers the cost of repairs after an accident.",
+  "form": "insurance",
+  "example_ja": "自動車保険は事故後の修理費用を補償する。",
+  "level": 2,
+  "derived": [
+   "insure 動 保険をかける"
+  ],
+  "dj": [
+   "預金",
+   "融資",
+   "年金"
+  ],
+  "de": [
+   "endurance",
+   "assurance",
+   "insistence"
+  ]
+ },
+ {
+  "word": "warrant",
+  "pos": "名",
+  "meaning": "令状、正当な理由",
+  "ipa": "/ˈwɔːrənt/",
+  "example": "The police had a warrant to search the house.",
+  "form": "warrant",
+  "example_ja": "警察にはその家を捜索する令状があった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "許可証",
+   "保証金",
+   "免許"
+  ],
+  "de": [
+   "warranty",
+   "warden",
+   "wrench"
+  ]
+ },
+ {
+  "word": "plead",
+  "pos": "動",
+  "meaning": "嘆願する、答弁する",
+  "ipa": "/pliːd/",
+  "example": "He pleaded guilty to the charge in court.",
+  "form": "pleaded",
+  "example_ja": "彼は法廷でその容疑について有罪の答弁をした。",
+  "level": 3,
+  "derived": [
+   "plea 名 嘆願"
+  ],
+  "dj": [
+   "〜を否認する",
+   "〜を主張する",
+   "〜を見逃す"
+  ],
+  "de": [
+   "please",
+   "pledge",
+   "plea"
+  ]
+ },
+ {
+  "word": "oath",
+  "pos": "名",
+  "meaning": "宣誓、誓い",
+  "ipa": "/oʊθ/",
+  "example": "The witness took an oath to tell the truth.",
+  "form": "oath",
+  "example_ja": "証人は真実を述べると宣誓した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "証言",
+   "契約",
+   "署名"
+  ],
+  "de": [
+   "both",
+   "oats",
+   "earth"
+  ]
+ },
+ {
+  "word": "acquit",
+  "pos": "動",
+  "meaning": "〜に無罪を言い渡す",
+  "ipa": "/əˈkwɪt/",
+  "example": "The jury acquitted him of all charges.",
+  "form": "acquitted",
+  "example_ja": "陪審は全ての容疑について彼に無罪を言い渡した。",
+  "level": 3,
+  "derived": [
+   "acquittal 名 無罪判決"
+  ],
+  "dj": [
+   "〜を有罪とする",
+   "〜を告発する",
+   "〜を逮捕する"
+  ],
+  "de": [
+   "acquire",
+   "quit",
+   "require"
+  ]
+ },
+ {
+  "word": "sue",
+  "pos": "動",
+  "meaning": "〜を訴える",
+  "ipa": "/suː/",
+  "example": "She decided to sue the company for unfair treatment.",
+  "form": "sue",
+  "example_ja": "彼女は不当な扱いを理由にその会社を訴えることにした。",
+  "level": 3,
+  "derived": [
+   "suit 名 訴訟"
+  ],
+  "dj": [
+   "〜に勝つ",
+   "〜を雇う",
+   "〜を許す"
+  ],
+  "de": [
+   "sew",
+   "suit",
+   "soon"
+  ]
+ },
+ {
+  "word": "lawful",
+  "pos": "形",
+  "meaning": "合法の、法律で認められた",
+  "ipa": "/ˈlɔːfəl/",
+  "example": "Protest is a lawful way to express your opinion.",
+  "form": "lawful",
+  "example_ja": "抗議は意見を表明する合法的な手段だ。",
+  "level": 3,
+  "derived": [
+   "lawfully 副 合法的に"
+  ],
+  "dj": [
+   "恐ろしい",
+   "有害な",
+   "不公平な"
+  ],
+  "de": [
+   "awful",
+   "lawn",
+   "lawless"
+  ]
+ },
+ {
+  "word": "curfew",
+  "pos": "名",
+  "meaning": "夜間外出禁止（時刻）",
+  "ipa": "/ˈkɝːfjuː/",
+  "example": "Teenagers in the town must obey a ten o'clock curfew.",
+  "form": "curfew",
+  "example_ja": "その町の10代は午後10時の門限を守らねばならない。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "休日",
+   "日課",
+   "締め切り"
+  ],
+  "de": [
+   "cure",
+   "furlough",
+   "curtain"
+  ]
+ },
+ {
+  "word": "caution",
+  "pos": "名",
+  "meaning": "用心、注意",
+  "ipa": "/ˈkɔːʃən/",
+  "example": "Use caution when you walk on the icy road.",
+  "form": "caution",
+  "example_ja": "凍った道を歩くときは注意してください。",
+  "level": 2,
+  "derived": [
+   "cautious 形 用心深い"
+  ],
+  "dj": [
+   "自信",
+   "恐怖",
+   "好奇心"
+  ],
+  "de": [
+   "nation",
+   "auction",
+   "portion"
+  ]
+ },
+ {
+  "word": "cautious",
+  "pos": "形",
+  "meaning": "用心深い、慎重な",
+  "ipa": "/ˈkɔːʃəs/",
+  "example": "Be cautious when you share personal information online.",
+  "form": "cautious",
+  "example_ja": "ネットで個人情報を共有するときは慎重になりなさい。",
+  "level": 2,
+  "derived": [
+   "caution 名 用心"
+  ],
+  "dj": [
+   "大胆な",
+   "好奇心の強い",
+   "親切な"
+  ],
+  "de": [
+   "conscious",
+   "cautionary",
+   "anxious"
+  ]
+ },
+ {
+  "word": "reckless",
+  "pos": "形",
+  "meaning": "無謀な、向こう見ずな",
+  "ipa": "/ˈrekləs/",
+  "example": "Reckless driving causes many accidents every year.",
+  "form": "Reckless",
+  "example_ja": "無謀な運転が毎年多くの事故を引き起こす。",
+  "level": 3,
+  "derived": [
+   "recklessly 副 無謀に"
+  ],
+  "dj": [
+   "疲れ果てた",
+   "無関心な",
+   "慎重な"
+  ],
+  "de": [
+   "reckon",
+   "restless",
+   "careless"
+  ]
+ },
+ {
+  "word": "precaution",
+  "pos": "名",
+  "meaning": "予防措置、用心",
+  "ipa": "/prɪˈkɔːʃən/",
+  "example": "Take every precaution to avoid an accident.",
+  "form": "precaution",
+  "example_ja": "事故を避けるためあらゆる予防措置をとりなさい。",
+  "level": 3,
+  "derived": [
+   "precautionary 形 予防の"
+  ],
+  "dj": [
+   "犠牲",
+   "結果",
+   "手続き"
+  ],
+  "de": [
+   "prevention",
+   "caution",
+   "precision"
+  ]
+ },
+ {
+  "word": "vigilant",
+  "pos": "形",
+  "meaning": "警戒している、油断のない",
+  "ipa": "/ˈvɪdʒɪlənt/",
+  "example": "Parents should stay vigilant when children use the internet.",
+  "form": "vigilant",
+  "example_ja": "子どもがインターネットを使うとき、親は警戒を怠らないべきだ。",
+  "level": 3,
+  "derived": [
+   "vigilance 名 警戒"
+  ],
+  "dj": [
+   "無関心な",
+   "疲れた",
+   "親切な"
+  ],
+  "de": [
+   "violent",
+   "brilliant",
+   "diligent"
+  ]
+ },
+ {
+  "word": "peril",
+  "pos": "名",
+  "meaning": "（重大な）危険",
+  "ipa": "/ˈperəl/",
+  "example": "The climbers were in great peril on the steep cliff.",
+  "form": "peril",
+  "example_ja": "登山者たちは急な崖で大きな危険にさらされていた。",
+  "level": 3,
+  "derived": [
+   "perilous 形 危険な"
+  ],
+  "dj": [
+   "冒険",
+   "保護",
+   "勇気"
+  ],
+  "de": [
+   "pearl",
+   "parcel",
+   "petrol"
+  ]
+ },
+ {
+  "word": "fatal",
+  "pos": "形",
+  "meaning": "致命的な",
+  "ipa": "/ˈfeɪtəl/",
+  "example": "The disease can be fatal if left untreated.",
+  "form": "fatal",
+  "example_ja": "その病気は放置すれば命にかかわることがある。",
+  "level": 2,
+  "derived": [
+   "fatality 名 死者"
+  ],
+  "dj": [
+   "慢性の",
+   "軽い",
+   "伝染性の"
+  ],
+  "de": [
+   "fetal",
+   "total",
+   "faithful"
+  ]
+ },
+ {
+  "word": "lethal",
+  "pos": "形",
+  "meaning": "致死の、命にかかわる",
+  "ipa": "/ˈliːθəl/",
+  "example": "A lethal dose of the drug was found in his blood.",
+  "form": "lethal",
+  "example_ja": "彼の血液から致死量のその薬物が見つかった。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "有益な",
+   "中毒性の",
+   "軽度の"
+  ],
+  "de": [
+   "legal",
+   "lethargic",
+   "leather"
+  ]
+ },
+ {
+  "word": "deadly",
+  "pos": "形",
+  "meaning": "致命的な、命取りの",
+  "ipa": "/ˈdedli/",
+  "example": "The snake's bite is deadly to humans.",
+  "form": "deadly",
+  "example_ja": "そのヘビにかまれると人間は命を落とす。",
+  "level": 2,
+  "derived": [
+   "dead 形 死んだ"
+  ],
+  "dj": [
+   "無害な",
+   "攻撃的な",
+   "貴重な"
+  ],
+  "de": [
+   "deadline",
+   "friendly",
+   "heavily"
+  ]
+ },
+ {
+  "word": "poison",
+  "pos": "名",
+  "meaning": "毒",
+  "ipa": "/ˈpɔɪzən/",
+  "example": "The mushroom contains a strong poison.",
+  "form": "poison",
+  "example_ja": "そのキノコは強い毒を含んでいる。",
+  "level": 2,
+  "derived": [
+   "poisonous 形 有毒な"
+  ],
+  "dj": [
+   "薬",
+   "栄養",
+   "洗剤"
+  ],
+  "de": [
+   "prison",
+   "poise",
+   "potion"
+  ]
+ },
+ {
+  "word": "drown",
+  "pos": "動",
+  "meaning": "溺れる、溺死する",
+  "ipa": "/draʊn/",
+  "example": "A boy nearly drowned in the pool last summer.",
+  "form": "drowned",
+  "example_ja": "昨夏、少年がプールで溺れかけた。",
+  "level": 2,
+  "derived": [],
+  "dj": [
+   "沈む",
+   "凍る",
+   "泳ぐ"
+  ],
+  "de": [
+   "drawn",
+   "crown",
+   "frown"
+  ]
+ },
+ {
+  "word": "suffocate",
+  "pos": "動",
+  "meaning": "窒息する、〜を窒息させる",
+  "ipa": "/ˈsʌfəkeɪt/",
+  "example": "Several people suffocated in the smoke before help arrived.",
+  "form": "suffocated",
+  "example_ja": "助けが来る前に、数人が煙で窒息した。",
+  "level": 3,
+  "derived": [
+   "suffocation 名 窒息"
+  ],
+  "dj": [
+   "〜を燃やす",
+   "〜を凍らせる",
+   "〜を溺れさせる"
+  ],
+  "de": [
+   "suffer",
+   "sacrifice",
+   "vacate"
+  ]
+ },
+ {
+  "word": "injure",
+  "pos": "動",
+  "meaning": "〜を傷つける、〜に怪我をさせる",
+  "ipa": "/ˈɪndʒɚ/",
+  "example": "He injured his leg while playing soccer.",
+  "form": "injured",
+  "example_ja": "彼はサッカー中に足を怪我した。",
+  "level": 2,
+  "derived": [
+   "injury 名 怪我"
+  ],
+  "dj": [
+   "〜を治す",
+   "〜を診察する",
+   "〜を悩ます"
+  ],
+  "de": [
+   "insure",
+   "endure",
+   "inure"
+  ]
+ },
+ {
+  "word": "hijack",
+  "pos": "動",
+  "meaning": "〜を乗っ取る",
+  "ipa": "/ˈhaɪdʒæk/",
+  "example": "Armed men tried to hijack the plane.",
+  "form": "hijack",
+  "example_ja": "武装した男たちが飛行機を乗っ取ろうとした。",
+  "level": 3,
+  "derived": [
+   "hijacker 名 乗っ取り犯"
+  ],
+  "dj": [
+   "〜を撃つ",
+   "〜を爆破する",
+   "〜を誘拐する"
+  ],
+  "de": [
+   "highjump",
+   "hijab",
+   "attack"
+  ]
+ },
+ {
+  "word": "intruder",
+  "pos": "名",
+  "meaning": "侵入者",
+  "ipa": "/ɪnˈtruːdɚ/",
+  "example": "The dog barked loudly at the intruder.",
+  "form": "intruder",
+  "example_ja": "犬が侵入者に向かって大声でほえた。",
+  "level": 3,
+  "derived": [
+   "intrude 動 侵入する"
+  ],
+  "dj": [
+   "訪問者",
+   "隣人",
+   "配達人"
+  ],
+  "de": [
+   "intrude",
+   "introducer",
+   "instructor"
+  ]
+ },
+ {
+  "word": "loot",
+  "pos": "動",
+  "meaning": "〜を略奪する",
+  "ipa": "/luːt/",
+  "example": "Crowds looted shops during the blackout.",
+  "form": "looted",
+  "example_ja": "停電中に群衆が店を略奪した。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を破壊する",
+   "〜を放火する",
+   "〜を封鎖する"
+  ],
+  "de": [
+   "look",
+   "lute",
+   "boot"
+  ]
+ },
+ {
+  "word": "bleed",
+  "pos": "動",
+  "meaning": "出血する",
+  "ipa": "/bliːd/",
+  "example": "The cut on his finger began to bleed heavily.",
+  "form": "bleed",
+  "example_ja": "彼の指の切り傷がひどく出血し始めた。",
+  "level": 2,
+  "derived": [
+   "blood 名 血"
+  ],
+  "dj": [
+   "痛む",
+   "腫れる",
+   "治る"
+  ],
+  "de": [
+   "breed",
+   "bleach",
+   "blend"
+  ]
+ },
+ {
+  "word": "ambush",
+  "pos": "動",
+  "meaning": "〜を待ち伏せして襲う",
+  "ipa": "/ˈæmbʊʃ/",
+  "example": "Soldiers were ambushed on the narrow mountain road.",
+  "form": "ambushed",
+  "example_ja": "兵士たちは狭い山道で待ち伏せ攻撃を受けた。",
+  "level": 3,
+  "derived": [],
+  "dj": [
+   "〜を包囲する",
+   "〜を追い払う",
+   "〜を降伏させる"
+  ],
+  "de": [
+   "ambition",
+   "bush",
+   "amuse"
+  ]
+ },
+ {
+  "word": "assassinate",
+  "pos": "動",
+  "meaning": "〜を暗殺する",
+  "ipa": "/əˈsæsɪneɪt/",
+  "example": "The president was assassinated while giving a speech.",
+  "form": "assassinated",
+  "example_ja": "大統領は演説中に暗殺された。",
+  "level": 3,
+  "derived": [
+   "assassination 名 暗殺"
+  ],
+  "dj": [
+   "〜を選出する",
+   "〜を追放する",
+   "〜を逮捕する"
+  ],
+  "de": [
+   "associate",
+   "assassin",
+   "assimilate"
+  ]
+ }
+]

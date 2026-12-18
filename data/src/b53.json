@@ -1,0 +1,2428 @@
+[
+{
+"word": "browse",
+"pos": "動",
+"meaning": "〜を閲覧する、ざっと見る",
+"ipa": "/braʊz/",
+"example": "I like to browse the internet for news before breakfast.",
+"form": "browse",
+"example_ja": "私は朝食前にインターネットでニュースを見て回るのが好きだ。",
+"level": 2,
+"derived": [
+"browser 名 閲覧ソフト"
+],
+"dj": [
+"〜を放送する",
+"〜を削除する",
+"〜を保存する"
+],
+"de": [
+"brew",
+"bruise",
+"bounce"
+]
+},
+{
+"word": "download",
+"pos": "動",
+"meaning": "〜をダウンロードする",
+"ipa": "/ˈdaʊnˌloʊd/",
+"example": "Students can download the study materials from the school website.",
+"form": "download",
+"example_ja": "生徒は学校のウェブサイトから学習資料をダウンロードできる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を印刷する",
+"〜を転送する",
+"〜を暗号化する"
+],
+"de": [
+"overload",
+"unload",
+"upload"
+]
+},
+{
+"word": "upload",
+"pos": "動",
+"meaning": "〜をアップロードする",
+"ipa": "/ˈʌpˌloʊd/",
+"example": "She decided to upload the video to her channel last night.",
+"form": "upload",
+"example_ja": "彼女は昨夜その動画を自分のチャンネルにアップロードすることにした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を修理する",
+"〜を編集する",
+"〜を購読する"
+],
+"de": [
+"uphold",
+"unload",
+"upgrade"
+]
+},
+{
+"word": "install",
+"pos": "動",
+"meaning": "〜を設置する、導入する",
+"ipa": "/ɪnˈstɔːl/",
+"example": "The company will install new security cameras in every classroom.",
+"form": "install",
+"example_ja": "会社はすべての教室に新しい防犯カメラを設置する予定だ。",
+"level": 2,
+"derived": [
+"installation 名 設置"
+],
+"dj": [
+"〜を撤去する",
+"〜を点検する",
+"〜を寄付する"
+],
+"de": [
+"instill",
+"insist",
+"inspire"
+]
+},
+{
+"word": "database",
+"pos": "名",
+"meaning": "データベース",
+"ipa": "/ˈdeɪtəˌbeɪs/",
+"example": "The library keeps a large database of all its books.",
+"form": "database",
+"example_ja": "図書館はすべての蔵書の大規模なデータベースを保持している。",
+"level": 2,
+"derived": [],
+"dj": [
+"図書目録",
+"住所録",
+"記録用紙"
+],
+"de": [
+"datebook",
+"databank",
+"dashboard"
+]
+},
+{
+"word": "hardware",
+"pos": "名",
+"meaning": "ハードウェア、機器",
+"ipa": "/ˈhɑːrdˌwer/",
+"example": "The store sells both computer hardware and useful software.",
+"form": "hardware",
+"example_ja": "その店はコンピューターの機器と便利なソフトを両方売っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"金属の硬度",
+"硬い素材",
+"家庭用品"
+],
+"de": [
+"software",
+"warfare",
+"hardship"
+]
+},
+{
+"word": "wireless",
+"pos": "形",
+"meaning": "無線の、ワイヤレスの",
+"ipa": "/ˈwaɪərləs/",
+"example": "Most cafes now offer wireless internet access to their customers.",
+"form": "wireless",
+"example_ja": "今ではほとんどのカフェが客に無線インターネットを提供している。",
+"level": 2,
+"derived": [],
+"dj": [
+"有線の",
+"無料の",
+"無限の"
+],
+"de": [
+"worthless",
+"restless",
+"careless"
+]
+},
+{
+"word": "portable",
+"pos": "形",
+"meaning": "持ち運びできる、携帯用の",
+"ipa": "/ˈpɔːrtəbl/",
+"example": "This portable speaker is small enough to fit in my bag.",
+"form": "portable",
+"example_ja": "この携帯スピーカーは私のかばんに入るほど小さい。",
+"level": 2,
+"derived": [
+"portability 名 携帯性"
+],
+"dj": [
+"耐久性のある",
+"高価な",
+"時代遅れの"
+],
+"de": [
+"potable",
+"portly",
+"reliable"
+]
+},
+{
+"word": "code",
+"pos": "名",
+"meaning": "コード、暗号、規則",
+"ipa": "/koʊd/",
+"example": "The programmer spent hours checking the code for mistakes.",
+"form": "code",
+"example_ja": "そのプログラマーは間違いがないか何時間もコードを確認した。",
+"level": 2,
+"derived": [
+"decode 動 〜を解読する"
+],
+"dj": [
+"通貨",
+"地図",
+"署名"
+],
+"de": [
+"mode",
+"core",
+"cord"
+]
+},
+{
+"word": "hack",
+"pos": "動",
+"meaning": "〜に不正侵入する、ハッキングする",
+"ipa": "/hæk/",
+"example": "Someone tried to hack into the school's computer system last week.",
+"form": "hack",
+"example_ja": "先週、何者かが学校のコンピューターシステムに不正侵入しようとした。",
+"level": 3,
+"derived": [
+"hacker 名 ハッカー"
+],
+"dj": [
+"〜を修理する",
+"〜を保護する",
+"〜を複製する"
+],
+"de": [
+"hook",
+"hawk",
+"hike"
+]
+},
+{
+"word": "password",
+"pos": "名",
+"meaning": "パスワード、合言葉",
+"ipa": "/ˈpæsˌwɜːrd/",
+"example": "You should change your password regularly to protect your account.",
+"form": "password",
+"example_ja": "アカウントを守るため、パスワードは定期的に変えるべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"利用者名",
+"通行許可証",
+"住所"
+],
+"de": [
+"passage",
+"passport",
+"keyword"
+]
+},
+{
+"word": "keyboard",
+"pos": "名",
+"meaning": "キーボード、鍵盤",
+"ipa": "/ˈkiːˌbɔːrd/",
+"example": "He learned to type quickly on the keyboard in just a month.",
+"form": "keyboard",
+"example_ja": "彼はたった1か月でキーボードを速く打てるようになった。",
+"level": 1,
+"derived": [],
+"dj": [
+"画面",
+"マウス",
+"画像"
+],
+"de": [
+"clipboard",
+"dashboard",
+"keynote"
+]
+},
+{
+"word": "cable",
+"pos": "名",
+"meaning": "ケーブル、電線",
+"ipa": "/ˈkeɪbl/",
+"example": "A long cable connects the camera to the main computer.",
+"form": "cable",
+"example_ja": "長いケーブルがカメラをメインのコンピューターにつないでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"電池",
+"棚",
+"梯子"
+],
+"de": [
+"table",
+"cabin",
+"capable"
+]
+},
+{
+"word": "signal",
+"pos": "名",
+"meaning": "信号、合図",
+"ipa": "/ˈsɪɡnəl/",
+"example": "I could not make a call because the signal was too weak.",
+"form": "signal",
+"example_ja": "電波が弱すぎて電話をかけられなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"署名",
+"記号",
+"警告文"
+],
+"de": [
+"single",
+"signet",
+"sinful"
+]
+},
+{
+"word": "satellite",
+"pos": "名",
+"meaning": "人工衛星、衛星",
+"ipa": "/ˈsætəlaɪt/",
+"example": "The weather satellite sends pictures of the clouds every hour.",
+"form": "satellite",
+"example_ja": "その気象衛星は1時間ごとに雲の画像を送ってくる。",
+"level": 2,
+"derived": [],
+"dj": [
+"望遠鏡",
+"宇宙飛行士",
+"惑星"
+],
+"de": [
+"saturate",
+"sapphire",
+"satire"
+]
+},
+{
+"word": "sensor",
+"pos": "名",
+"meaning": "センサー、感知器",
+"ipa": "/ˈsensər/",
+"example": "A motion sensor turns on the light when someone enters the room.",
+"form": "sensor",
+"example_ja": "人が部屋に入ると、人感センサーが明かりをつける。",
+"level": 3,
+"derived": [],
+"dj": [
+"スイッチ",
+"検閲官",
+"電球"
+],
+"de": [
+"censor",
+"censure",
+"sensory"
+]
+},
+{
+"word": "robot",
+"pos": "名",
+"meaning": "ロボット",
+"ipa": "/ˈroʊbɑːt/",
+"example": "The factory uses a robot to move heavy boxes safely.",
+"form": "robot",
+"example_ja": "その工場は重い箱を安全に運ぶためにロボットを使っている。",
+"level": 1,
+"derived": [
+"robotics 名 ロボット工学"
+],
+"dj": [
+"作業員",
+"機関車",
+"巨人"
+],
+"de": [
+"rebate",
+"rocket",
+"robust"
+]
+},
+{
+"word": "machinery",
+"pos": "名",
+"meaning": "機械類、機構",
+"ipa": "/məˈʃiːnəri/",
+"example": "Heavy machinery is required to build the new bridge.",
+"form": "machinery",
+"example_ja": "新しい橋を建設するには重機が必要だ。",
+"level": 3,
+"derived": [
+"machine 名 機械"
+],
+"dj": [
+"工具箱",
+"化学薬品",
+"農作物"
+],
+"de": [
+"mastery",
+"machine",
+"misery"
+]
+},
+{
+"word": "engineer",
+"pos": "名",
+"meaning": "技術者、エンジニア",
+"ipa": "/ˌendʒɪˈnɪr/",
+"example": "My uncle works as an engineer at a large car company.",
+"form": "engineer",
+"example_ja": "私のおじは大手自動車会社で技術者として働いている。",
+"level": 2,
+"derived": [
+"engineering 名 工学"
+],
+"dj": [
+"建築家",
+"会計士",
+"運転手"
+],
+"de": [
+"engine",
+"pioneer",
+"volunteer"
+]
+},
+{
+"word": "technician",
+"pos": "名",
+"meaning": "技術者、技師",
+"ipa": "/tekˈnɪʃən/",
+"example": "A technician came to fix the broken printer this morning.",
+"form": "technician",
+"example_ja": "今朝、技師が壊れたプリンターを直しに来た。",
+"level": 3,
+"derived": [],
+"dj": [
+"政治家",
+"科学者",
+"音楽家"
+],
+"de": [
+"physician",
+"magician",
+"technique"
+]
+},
+{
+"word": "technical",
+"pos": "形",
+"meaning": "技術の、専門的な",
+"ipa": "/ˈteknɪkl/",
+"example": "The manual was full of technical terms that I could not understand.",
+"form": "technical",
+"example_ja": "その説明書は私には理解できない専門用語だらけだった。",
+"level": 2,
+"derived": [
+"technique 名 技術"
+],
+"dj": [
+"伝統的な",
+"理論的な",
+"基本的な"
+],
+"de": [
+"technological",
+"typical",
+"tactical"
+]
+},
+{
+"word": "mechanical",
+"pos": "形",
+"meaning": "機械の、機械的な",
+"ipa": "/məˈkænɪkl/",
+"example": "A mechanical problem delayed the train for almost an hour.",
+"form": "mechanical",
+"example_ja": "機械の故障で電車は1時間近く遅れた。",
+"level": 3,
+"derived": [
+"mechanic 名 整備士"
+],
+"dj": [
+"電子の",
+"化学の",
+"生物の"
+],
+"de": [
+"medical",
+"mechanism",
+"chemical"
+]
+},
+{
+"word": "electronic",
+"pos": "形",
+"meaning": "電子の、電子機器の",
+"ipa": "/ɪˌlekˈtrɑːnɪk/",
+"example": "Electronic devices are not allowed during the examination.",
+"form": "Electronic",
+"example_ja": "試験中、電子機器の使用は認められていない。",
+"level": 2,
+"derived": [
+"electronics 名 電子工学"
+],
+"dj": [
+"電気の",
+"磁気の",
+"原子の"
+],
+"de": [
+"electric",
+"economic",
+"eclectic"
+]
+},
+{
+"word": "electricity",
+"pos": "名",
+"meaning": "電気、電力",
+"ipa": "/ɪˌlekˈtrɪsəti/",
+"example": "The storm cut off the electricity in our town for two days.",
+"form": "electricity",
+"example_ja": "嵐のせいで私たちの町は2日間停電した。",
+"level": 1,
+"derived": [
+"electric 形 電気の"
+],
+"dj": [
+"石油",
+"水道",
+"ガス"
+],
+"de": [
+"elasticity",
+"electrician",
+"simplicity"
+]
+},
+{
+"word": "battery",
+"pos": "名",
+"meaning": "電池、バッテリー",
+"ipa": "/ˈbætəri/",
+"example": "The battery of my phone runs out quickly these days.",
+"form": "battery",
+"example_ja": "最近、私の携帯電話は電池がすぐ切れる。",
+"level": 1,
+"derived": [],
+"dj": [
+"充電器",
+"電球",
+"配線"
+],
+"de": [
+"bakery",
+"buttery",
+"batter"
+]
+},
+{
+"word": "circuit",
+"pos": "名",
+"meaning": "回路、一周",
+"ipa": "/ˈsɜːrkɪt/",
+"example": "A tiny fault in the circuit stopped the whole machine.",
+"form": "circuit",
+"example_ja": "回路のわずかな不具合で機械全体が止まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"画面",
+"電源",
+"装置"
+],
+"de": [
+"circus",
+"biscuit",
+"circle"
+]
+},
+{
+"word": "processor",
+"pos": "名",
+"meaning": "処理装置、プロセッサー",
+"ipa": "/ˈprɑːsesər/",
+"example": "A faster processor lets the computer run complex programs smoothly.",
+"form": "processor",
+"example_ja": "より速い処理装置のおかげで、コンピューターは複雑なプログラムを円滑に動かせる。",
+"level": 3,
+"derived": [
+"process 動 〜を処理する"
+],
+"dj": [
+"製造者",
+"教授",
+"生産者"
+],
+"de": [
+"professor",
+"producer",
+"possessor"
+]
+},
+{
+"word": "memory",
+"pos": "名",
+"meaning": "記憶、記憶装置",
+"ipa": "/ˈmeməri/",
+"example": "This tablet has enough memory to store thousands of photos.",
+"form": "memory",
+"example_ja": "このタブレットには何千枚もの写真を保存できるだけの記憶容量がある。",
+"level": 1,
+"derived": [
+"memorize 動 〜を暗記する"
+],
+"dj": [
+"想像",
+"予測",
+"忘却"
+],
+"de": [
+"mammary",
+"memoir",
+"melody"
+]
+},
+{
+"word": "storage",
+"pos": "名",
+"meaning": "保管、記憶容量",
+"ipa": "/ˈstɔːrɪdʒ/",
+"example": "I ran out of storage space and had to delete some apps.",
+"form": "storage",
+"example_ja": "保存容量が足りなくなり、いくつかのアプリを削除しなければならなかった。",
+"level": 2,
+"derived": [
+"store 動 〜を保存する"
+],
+"dj": [
+"輸送",
+"配達",
+"製造"
+],
+"de": [
+"shortage",
+"stoppage",
+"storey"
+]
+},
+{
+"word": "format",
+"pos": "名",
+"meaning": "形式、書式",
+"ipa": "/ˈfɔːrmæt/",
+"example": "The video was saved in a format that few players can open.",
+"form": "format",
+"example_ja": "その動画は、開けるプレーヤーが少ない形式で保存されていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"大きさ",
+"題名",
+"順序"
+],
+"de": [
+"formal",
+"former",
+"formula"
+]
+},
+{
+"word": "online",
+"pos": "形",
+"meaning": "オンラインの、ネット上の",
+"ipa": "/ˌɑːnˈlaɪn/",
+"example": "Many students take online classes when they cannot attend school.",
+"form": "online",
+"example_ja": "多くの生徒は登校できないときにオンライン授業を受ける。",
+"level": 1,
+"derived": [
+"offline 形 オフラインの"
+],
+"dj": [
+"対面の",
+"無料の",
+"録画の"
+],
+"de": [
+"inline",
+"offline",
+"outline"
+]
+},
+{
+"word": "platform",
+"pos": "名",
+"meaning": "プラットフォーム、演壇、駅のホーム",
+"ipa": "/ˈplætfɔːrm/",
+"example": "The new platform lets artists share their music with fans worldwide.",
+"form": "platform",
+"example_ja": "その新しいプラットフォームでは、芸術家が世界中のファンに音楽を届けられる。",
+"level": 3,
+"derived": [],
+"dj": [
+"観客席",
+"舞台装置",
+"入場券"
+],
+"de": [
+"plateau",
+"pattern",
+"platter"
+]
+},
+{
+"word": "application",
+"pos": "名",
+"meaning": "応用、申請、アプリ",
+"ipa": "/ˌæplɪˈkeɪʃən/",
+"example": "The application of new technology has changed how we study.",
+"form": "application",
+"example_ja": "新しい技術の応用は私たちの勉強の仕方を変えた。",
+"level": 2,
+"derived": [
+"apply 動 申し込む、応用する"
+],
+"dj": [
+"辞退",
+"拒絶",
+"承認"
+],
+"de": [
+"appreciation",
+"implication",
+"replication"
+]
+},
+{
+"word": "backup",
+"pos": "名",
+"meaning": "バックアップ、支援",
+"ipa": "/ˈbækˌʌp/",
+"example": "Always make a backup of your files before updating the system.",
+"form": "backup",
+"example_ja": "システムを更新する前に、必ずファイルのバックアップを取りなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"削除",
+"整理",
+"印刷"
+],
+"de": [
+"backpack",
+"backlash",
+"blackout"
+]
+},
+{
+"word": "malfunction",
+"pos": "名",
+"meaning": "誤作動、不具合",
+"ipa": "/mælˈfʌŋkʃən/",
+"example": "A sudden malfunction in the engine forced the plane to land.",
+"form": "malfunction",
+"example_ja": "エンジンの突然の不具合で飛行機は着陸を余儀なくされた。",
+"level": 3,
+"derived": [],
+"dj": [
+"改良",
+"点検",
+"製造"
+],
+"de": [
+"malnutrition",
+"malice",
+"dysfunction"
+]
+},
+{
+"word": "glitch",
+"pos": "名",
+"meaning": "小さな不具合、故障",
+"ipa": "/ɡlɪtʃ/",
+"example": "A small glitch in the software caused the website to freeze.",
+"form": "glitch",
+"example_ja": "ソフトの小さな不具合でウェブサイトが固まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"更新",
+"機能",
+"広告"
+],
+"de": [
+"glimpse",
+"clutch",
+"switch"
+]
+},
+{
+"word": "crash",
+"pos": "動",
+"meaning": "墜落する、衝突する、突然停止する",
+"ipa": "/kræʃ/",
+"example": "My computer crashed while I was writing the final report.",
+"form": "crashed",
+"example_ja": "最終レポートを書いている最中にコンピューターが突然止まった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を起動する",
+"〜を保存する",
+"〜を複製する"
+],
+"de": [
+"crush",
+"crave",
+"crawl"
+]
+},
+{
+"word": "configure",
+"pos": "動",
+"meaning": "〜を設定する、構成する",
+"ipa": "/kənˈfɪɡjər/",
+"example": "You need to configure the settings before using the new printer.",
+"form": "configure",
+"example_ja": "新しいプリンターを使う前に設定を行う必要がある。",
+"level": 3,
+"derived": [
+"configuration 名 設定"
+],
+"dj": [
+"〜を禁止する",
+"〜を破壊する",
+"〜を回収する"
+],
+"de": [
+"confirm",
+"confine",
+"conjure"
+]
+},
+{
+"word": "customize",
+"pos": "動",
+"meaning": "〜を好みに合わせて変更する",
+"ipa": "/ˈkʌstəmaɪz/",
+"example": "Users can customize the screen to suit their own taste.",
+"form": "customize",
+"example_ja": "利用者は自分の好みに合わせて画面を設定し直せる。",
+"level": 3,
+"derived": [
+"custom 名 習慣"
+],
+"dj": [
+"〜を標準化する",
+"〜を廃止する",
+"〜を輸入する"
+],
+"de": [
+"customer",
+"costume",
+"summarize"
+]
+},
+{
+"word": "optimize",
+"pos": "動",
+"meaning": "〜を最適化する",
+"ipa": "/ˈɑːptɪmaɪz/",
+"example": "Engineers worked hard to optimize the app for older phones.",
+"form": "optimize",
+"example_ja": "技術者たちは古い携帯電話向けにアプリを最適化しようと懸命に働いた。",
+"level": 3,
+"derived": [
+"optimal 形 最適の"
+],
+"dj": [
+"〜を最小化する",
+"〜を複雑にする",
+"〜を延期する"
+],
+"de": [
+"optimism",
+"organize",
+"authorize"
+]
+},
+{
+"word": "navigate",
+"pos": "動",
+"meaning": "〜を操縦する、進む、操作して進む",
+"ipa": "/ˈnævɪɡeɪt/",
+"example": "It is easy to navigate this website even for beginners.",
+"form": "navigate",
+"example_ja": "このウェブサイトは初心者でも簡単に操作して進める。",
+"level": 3,
+"derived": [
+"navigation 名 航行、ナビ"
+],
+"dj": [
+"〜を宣伝する",
+"〜を禁止する",
+"〜を妨げる"
+],
+"de": [
+"negotiate",
+"novelty",
+"investigate"
+]
+},
+{
+"word": "scan",
+"pos": "動",
+"meaning": "〜をスキャンする、ざっと見る",
+"ipa": "/skæn/",
+"example": "Please scan the document and send it to me by email.",
+"form": "scan",
+"example_ja": "その書類をスキャンしてメールで私に送ってください。",
+"level": 2,
+"derived": [
+"scanner 名 スキャナー"
+],
+"dj": [
+"〜を翻訳する",
+"〜を破棄する",
+"〜を暗記する"
+],
+"de": [
+"scar",
+"span",
+"skim"
+]
+},
+{
+"word": "capture",
+"pos": "動",
+"meaning": "〜をとらえる、記録する、捕らえる",
+"ipa": "/ˈkæptʃər/",
+"example": "The camera can capture clear images even in the dark.",
+"form": "capture",
+"example_ja": "そのカメラは暗闇でも鮮明な画像をとらえられる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を解放する",
+"〜を消去する",
+"〜を拡大する"
+],
+"de": [
+"capsule",
+"culture",
+"rapture"
+]
+},
+{
+"word": "stream",
+"pos": "動",
+"meaning": "〜をストリーミング再生する、流れる",
+"ipa": "/striːm/",
+"example": "Many people stream music instead of buying CDs these days.",
+"form": "stream",
+"example_ja": "最近は多くの人がCDを買わずに音楽をストリーミングで聴く。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を録音する",
+"〜を作曲する",
+"〜を禁止する"
+],
+"de": [
+"scream",
+"steam",
+"strain"
+]
+},
+{
+"word": "pixel",
+"pos": "名",
+"meaning": "画素、ピクセル",
+"ipa": "/ˈpɪksl/",
+"example": "Each pixel on the screen shows one tiny point of color.",
+"form": "pixel",
+"example_ja": "画面上の各画素は色の小さな点を一つ表示する。",
+"level": 3,
+"derived": [],
+"dj": [
+"額縁",
+"輪郭",
+"影"
+],
+"de": [
+"pistol",
+"pivot",
+"pickle"
+]
+},
+{
+"word": "resolution",
+"pos": "名",
+"meaning": "解像度、決意、解決",
+"ipa": "/ˌrezəˈluːʃən/",
+"example": "The new monitor has a much higher resolution than my old one.",
+"form": "resolution",
+"example_ja": "新しいモニターは私の古いものよりずっと解像度が高い。",
+"level": 3,
+"derived": [
+"resolve 動 〜を解決する"
+],
+"dj": [
+"革命",
+"反射",
+"明るさ"
+],
+"de": [
+"revolution",
+"solution",
+"dissolution"
+]
+},
+{
+"word": "display",
+"pos": "名",
+"meaning": "表示、展示、ディスプレイ",
+"ipa": "/dɪˈspleɪ/",
+"example": "The phone has a bright display that is easy to read outdoors.",
+"form": "display",
+"example_ja": "その携帯電話は明るい表示画面で屋外でも読みやすい。",
+"level": 2,
+"derived": [],
+"dj": [
+"隠蔽",
+"廃棄",
+"保管"
+],
+"de": [
+"disgrace",
+"dispatch",
+"disease"
+]
+},
+{
+"word": "monitor",
+"pos": "動",
+"meaning": "〜を監視する、観察する",
+"ipa": "/ˈmɑːnɪtər/",
+"example": "Doctors monitor the patient's heart rate throughout the night.",
+"form": "monitor",
+"example_ja": "医師たちは一晩中、患者の心拍数を監視する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無視する",
+"〜を治療する",
+"〜を輸出する"
+],
+"de": [
+"mention",
+"mourn",
+"motor"
+]
+},
+{
+"word": "camera",
+"pos": "名",
+"meaning": "カメラ",
+"ipa": "/ˈkæmərə/",
+"example": "She bought a new camera for her trip to Europe.",
+"form": "camera",
+"example_ja": "彼女はヨーロッパ旅行のために新しいカメラを買った。",
+"level": 1,
+"derived": [],
+"dj": [
+"望遠鏡",
+"双眼鏡",
+"三脚"
+],
+"de": [
+"camel",
+"cameo",
+"campus"
+]
+},
+{
+"word": "footage",
+"pos": "名",
+"meaning": "映像、撮影された場面",
+"ipa": "/ˈfʊtɪdʒ/",
+"example": "The news program showed footage of the flood from a helicopter.",
+"form": "footage",
+"example_ja": "ニュース番組はヘリコプターから撮影した洪水の映像を流した。",
+"level": 3,
+"derived": [],
+"dj": [
+"足跡",
+"全長",
+"広告"
+],
+"de": [
+"foothold",
+"postage",
+"footnote"
+]
+},
+{
+"word": "animation",
+"pos": "名",
+"meaning": "アニメーション、活気",
+"ipa": "/ˌænɪˈmeɪʃən/",
+"example": "He dreams of making animation films for children someday.",
+"form": "animation",
+"example_ja": "彼はいつか子ども向けのアニメ映画を作ることを夢見ている。",
+"level": 2,
+"derived": [
+"animate 動 〜を動かす"
+],
+"dj": [
+"写真",
+"彫刻",
+"朗読"
+],
+"de": [
+"animosity",
+"imagination",
+"automation"
+]
+},
+{
+"word": "graphic",
+"pos": "形",
+"meaning": "図表の、生々しい、画像の",
+"ipa": "/ˈɡræfɪk/",
+"example": "The report used graphic designs to explain the difficult data.",
+"form": "graphic",
+"example_ja": "その報告書は難しいデータを説明するために図案を用いた。",
+"level": 3,
+"derived": [
+"graph 名 グラフ"
+],
+"dj": [
+"文字の",
+"音声の",
+"数値の"
+],
+"de": [
+"geographic",
+"grammatic",
+"grateful"
+]
+},
+{
+"word": "cinema",
+"pos": "名",
+"meaning": "映画館、映画",
+"ipa": "/ˈsɪnəmə/",
+"example": "We went to the cinema to see the latest science fiction film.",
+"form": "cinema",
+"example_ja": "私たちは最新のSF映画を見に映画館へ行った。",
+"level": 2,
+"derived": [],
+"dj": [
+"劇場",
+"美術館",
+"遊園地"
+],
+"de": [
+"cinnamon",
+"enema",
+"cider"
+]
+},
+{
+"word": "media",
+"pos": "名",
+"meaning": "メディア、報道機関",
+"ipa": "/ˈmiːdiə/",
+"example": "The media paid close attention to the election results.",
+"form": "media",
+"example_ja": "メディアは選挙結果に大きな注目を払った。",
+"level": 2,
+"derived": [
+"medium 名 媒体"
+],
+"dj": [
+"医療",
+"教育",
+"政府"
+],
+"de": [
+"median",
+"medal",
+"mediate"
+]
+},
+{
+"word": "reporter",
+"pos": "名",
+"meaning": "記者、レポーター",
+"ipa": "/rɪˈpɔːrtər/",
+"example": "The reporter asked the mayor several difficult questions.",
+"form": "reporter",
+"example_ja": "記者は市長にいくつかの難しい質問をした。",
+"level": 1,
+"derived": [
+"report 名 報告"
+],
+"dj": [
+"編集者",
+"広告主",
+"解説者"
+],
+"de": [
+"porter",
+"importer",
+"repeater"
+]
+},
+{
+"word": "correspondent",
+"pos": "名",
+"meaning": "特派員、通信員",
+"ipa": "/ˌkɔːrəˈspɑːndənt/",
+"example": "The foreign correspondent sent reports from the war zone every day.",
+"form": "correspondent",
+"example_ja": "その海外特派員は毎日、戦闘地域から記事を送った。",
+"level": 3,
+"derived": [
+"correspond 動 一致する"
+],
+"dj": [
+"通訳",
+"外交官",
+"投資家"
+],
+"de": [
+"respondent",
+"correlation",
+"component"
+]
+},
+{
+"word": "journalist",
+"pos": "名",
+"meaning": "ジャーナリスト、報道記者",
+"ipa": "/ˈdʒɜːrnəlɪst/",
+"example": "The journalist spent years investigating the corruption case.",
+"form": "journalist",
+"example_ja": "そのジャーナリストは汚職事件を何年も調査した。",
+"level": 2,
+"derived": [],
+"dj": [
+"弁護士",
+"作家",
+"評論家"
+],
+"de": [
+"journey",
+"journal",
+"jurist"
+]
+},
+{
+"word": "newspaper",
+"pos": "名",
+"meaning": "新聞",
+"ipa": "/ˈnuːzˌpeɪpər/",
+"example": "My grandfather reads the newspaper at the kitchen table every morning.",
+"form": "newspaper",
+"example_ja": "祖父は毎朝キッチンのテーブルで新聞を読む。",
+"level": 1,
+"derived": [],
+"dj": [
+"雑誌",
+"手紙",
+"辞書"
+],
+"de": [
+"wallpaper",
+"newsstand",
+"notepaper"
+]
+},
+{
+"word": "magazine",
+"pos": "名",
+"meaning": "雑誌",
+"ipa": "/ˈmæɡəziːn/",
+"example": "She found an interesting article about robots in a science magazine.",
+"form": "magazine",
+"example_ja": "彼女は科学雑誌でロボットに関する興味深い記事を見つけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"新聞",
+"漫画",
+"教科書"
+],
+"de": [
+"machine",
+"margin",
+"maritime"
+]
+},
+{
+"word": "commercial",
+"pos": "名",
+"meaning": "(テレビ・ラジオの)広告放送、CM",
+"ipa": "/kəˈmɜːrʃl/",
+"example": "The singer appeared in a commercial for a famous soft drink.",
+"form": "commercial",
+"example_ja": "その歌手は有名な清涼飲料水のコマーシャルに出演した。",
+"level": 2,
+"derived": [
+"commerce 名 商業"
+],
+"dj": [
+"予告編",
+"天気予報",
+"討論番組"
+],
+"de": [
+"comical",
+"communal",
+"crucial"
+]
+},
+{
+"word": "sponsor",
+"pos": "名",
+"meaning": "スポンサー、後援者",
+"ipa": "/ˈspɑːnsər/",
+"example": "A local company became the main sponsor of the school festival.",
+"form": "sponsor",
+"example_ja": "地元の会社が学園祭の主要スポンサーになった。",
+"level": 3,
+"derived": [],
+"dj": [
+"出演者",
+"審査員",
+"主催者の客"
+],
+"de": [
+"sponge",
+"spinster",
+"spouse"
+]
+},
+{
+"word": "celebrity",
+"pos": "名",
+"meaning": "有名人、名声",
+"ipa": "/səˈlebrəti/",
+"example": "The young actor quickly became a celebrity after his first movie.",
+"form": "celebrity",
+"example_ja": "その若い俳優は初主演映画の後すぐに有名人になった。",
+"level": 2,
+"derived": [
+"celebrate 動 〜を祝う"
+],
+"dj": [
+"専門家",
+"天才",
+"犯罪者"
+],
+"de": [
+"celebration",
+"brevity",
+"calamity"
+]
+},
+{
+"word": "blog",
+"pos": "名",
+"meaning": "ブログ",
+"ipa": "/blɔːɡ/",
+"example": "She writes a blog about her life as an exchange student.",
+"form": "blog",
+"example_ja": "彼女は交換留学生としての生活についてブログを書いている。",
+"level": 1,
+"derived": [
+"blogger 名 ブロガー"
+],
+"dj": [
+"日記帳",
+"新聞",
+"掲示板"
+],
+"de": [
+"blot",
+"block",
+"bloom"
+]
+},
+{
+"word": "misinformation",
+"pos": "名",
+"meaning": "誤情報",
+"ipa": "/ˌmɪsɪnfərˈmeɪʃən/",
+"example": "Misinformation spreads quickly on social media during a disaster.",
+"form": "Misinformation",
+"example_ja": "災害時にはソーシャルメディアで誤情報が素早く広まる。",
+"level": 3,
+"derived": [
+"inform 動 〜に知らせる"
+],
+"dj": [
+"宣伝",
+"暗号",
+"統計"
+],
+"de": [
+"misunderstanding",
+"information",
+"misconduct"
+]
+},
+{
+"word": "hoax",
+"pos": "名",
+"meaning": "でっち上げ、デマ",
+"ipa": "/hoʊks/",
+"example": "The story about the lost island turned out to be a hoax.",
+"form": "hoax",
+"example_ja": "失われた島の話はでっち上げだと判明した。",
+"level": 3,
+"derived": [],
+"dj": [
+"伝説",
+"事故",
+"予言"
+],
+"de": [
+"hawk",
+"hook",
+"coax"
+]
+},
+{
+"word": "manipulate",
+"pos": "動",
+"meaning": "〜を巧みに操る、操作する",
+"ipa": "/məˈnɪpjəleɪt/",
+"example": "Some advertisements try to manipulate how people feel about products.",
+"form": "manipulate",
+"example_ja": "広告の中には、人々の商品に対する感じ方を巧みに操ろうとするものがある。",
+"level": 3,
+"derived": [
+"manipulation 名 操作"
+],
+"dj": [
+"〜を製造する",
+"〜を管理する",
+"〜を模倣する"
+],
+"de": [
+"manufacture",
+"populate",
+"stipulate"
+]
+},
+{
+"word": "authentic",
+"pos": "形",
+"meaning": "本物の、信頼できる",
+"ipa": "/ɔːˈθentɪk/",
+"example": "Experts checked whether the painting was an authentic work of the artist.",
+"form": "authentic",
+"example_ja": "専門家はその絵が画家の本物の作品かどうかを調べた。",
+"level": 3,
+"derived": [
+"authenticity 名 真正性"
+],
+"dj": [
+"偽造の",
+"古代の",
+"高価な"
+],
+"de": [
+"authoritative",
+"aesthetic",
+"enthusiastic"
+]
+},
+{
+"word": "plagiarism",
+"pos": "名",
+"meaning": "盗作、剽窃",
+"ipa": "/ˈpleɪdʒərɪzəm/",
+"example": "The university takes plagiarism very seriously and may expel students for it.",
+"form": "plagiarism",
+"example_ja": "大学は盗作を非常に深刻に受け止め、学生を退学させることもある。",
+"level": 3,
+"derived": [
+"plagiarize 動 〜を盗用する"
+],
+"dj": [
+"寄付",
+"競争",
+"批評"
+],
+"de": [
+"pluralism",
+"pilgrimage",
+"paralysis"
+]
+},
+{
+"word": "copyright",
+"pos": "名",
+"meaning": "著作権",
+"ipa": "/ˈkɑːpiˌraɪt/",
+"example": "Copying the whole song without permission may break copyright law.",
+"form": "copyright",
+"example_ja": "許可なく曲全体をコピーすると著作権法に違反するかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"商標",
+"特許",
+"署名"
+],
+"de": [
+"copyist",
+"birthright",
+"copywriter"
+]
+},
+{
+"word": "patent",
+"pos": "名",
+"meaning": "特許",
+"ipa": "/ˈpætnt/",
+"example": "The inventor applied for a patent to protect his new device.",
+"form": "patent",
+"example_ja": "発明家は新しい装置を守るために特許を申請した。",
+"level": 3,
+"derived": [],
+"dj": [
+"免許",
+"許可証",
+"賞状"
+],
+"de": [
+"patient",
+"parent",
+"pattern"
+]
+},
+{
+"word": "privacy",
+"pos": "名",
+"meaning": "プライバシー、私生活",
+"ipa": "/ˈpraɪvəsi/",
+"example": "Many people worry about their privacy when they use social media.",
+"form": "privacy",
+"example_ja": "多くの人はソーシャルメディアを使うときにプライバシーを心配する。",
+"level": 2,
+"derived": [
+"private 形 私的な"
+],
+"dj": [
+"優先",
+"特権",
+"秘書"
+],
+"de": [
+"piracy",
+"privilege",
+"primacy"
+]
+},
+{
+"word": "firewall",
+"pos": "名",
+"meaning": "ファイアウォール、防火壁",
+"ipa": "/ˈfaɪərwɔːl/",
+"example": "The firewall blocked the suspicious message before it reached the network.",
+"form": "firewall",
+"example_ja": "ファイアウォールは怪しいメッセージがネットワークに届く前に遮断した。",
+"level": 3,
+"derived": [],
+"dj": [
+"警報器",
+"消火器",
+"避難口"
+],
+"de": [
+"fireplace",
+"firework",
+"wildfire"
+]
+},
+{
+"word": "malware",
+"pos": "名",
+"meaning": "悪意のあるソフトウェア",
+"ipa": "/ˈmælwer/",
+"example": "Clicking on the strange link may install malware on your computer.",
+"form": "malware",
+"example_ja": "変なリンクをクリックすると、コンピューターにマルウェアが入るかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"無料ソフト",
+"更新プログラム",
+"広告画面"
+],
+"de": [
+"software",
+"warfare",
+"malice"
+]
+},
+{
+"word": "spam",
+"pos": "名",
+"meaning": "迷惑メール",
+"ipa": "/spæm/",
+"example": "My inbox is full of spam that I never asked for.",
+"form": "spam",
+"example_ja": "私の受信箱には頼んでもいない迷惑メールがあふれている。",
+"level": 2,
+"derived": [],
+"dj": [
+"招待状",
+"請求書",
+"懸賞"
+],
+"de": [
+"span",
+"spa",
+"spark"
+]
+},
+{
+"word": "biometric",
+"pos": "形",
+"meaning": "生体認証の",
+"ipa": "/ˌbaɪoʊˈmetrɪk/",
+"example": "Biometric data such as fingerprints is used to unlock many phones.",
+"form": "Biometric",
+"example_ja": "指紋などの生体認証データは多くの携帯電話のロック解除に使われる。",
+"level": 3,
+"derived": [],
+"dj": [
+"統計の",
+"医学の",
+"遺伝の"
+],
+"de": [
+"geometric",
+"symmetric",
+"barometric"
+]
+},
+{
+"word": "authenticate",
+"pos": "動",
+"meaning": "〜を認証する、本物と証明する",
+"ipa": "/ɔːˈθentɪkeɪt/",
+"example": "The system will authenticate your identity before you can log in.",
+"form": "authenticate",
+"example_ja": "ログインする前に、システムがあなたの本人確認を行う。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を偽造する",
+"〜を削除する",
+"〜を勧誘する"
+],
+"de": [
+"authorize",
+"anticipate",
+"authenticity"
+]
+},
+{
+"word": "decode",
+"pos": "動",
+"meaning": "〜を解読する",
+"ipa": "/diːˈkoʊd/",
+"example": "Scientists tried to decode the secret message found in the old letter.",
+"form": "decode",
+"example_ja": "科学者たちは古い手紙で見つかった秘密のメッセージを解読しようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を暗号化する",
+"〜を印刷する",
+"〜を保存する"
+],
+"de": [
+"decay",
+"decorate",
+"deduce"
+]
+},
+{
+"word": "compress",
+"pos": "動",
+"meaning": "〜を圧縮する",
+"ipa": "/kəmˈpres/",
+"example": "You can compress large files to send them by email.",
+"form": "compress",
+"example_ja": "大きなファイルは圧縮すればメールで送れる。",
+"level": 3,
+"derived": [
+"compression 名 圧縮"
+],
+"dj": [
+"〜を拡大する",
+"〜を分類する",
+"〜を公開する"
+],
+"de": [
+"compose",
+"compel",
+"express"
+]
+},
+{
+"word": "transmit",
+"pos": "動",
+"meaning": "〜を送信する、伝える",
+"ipa": "/trænzˈmɪt/",
+"example": "The station will transmit the live game to millions of homes.",
+"form": "transmit",
+"example_ja": "その放送局は生中継の試合を何百万もの家庭に送る。",
+"level": 3,
+"derived": [
+"transmitter 名 送信機"
+],
+"dj": [
+"〜を受信する",
+"〜を遮る",
+"〜を保管する"
+],
+"de": [
+"transfer",
+"submit",
+"transform"
+]
+},
+{
+"word": "transmission",
+"pos": "名",
+"meaning": "送信、伝達、変速機",
+"ipa": "/trænzˈmɪʃən/",
+"example": "A storm interrupted the transmission of the television program.",
+"form": "transmission",
+"example_ja": "嵐がテレビ番組の送信を中断させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"翻訳",
+"出版",
+"編集"
+],
+"de": [
+"permission",
+"submission",
+"transition"
+]
+},
+{
+"word": "broadband",
+"pos": "名",
+"meaning": "ブロードバンド、高速通信回線",
+"ipa": "/ˈbrɔːdbænd/",
+"example": "Fast broadband has finally reached the small village in the mountains.",
+"form": "broadband",
+"example_ja": "高速のブロードバンドがついに山あいの小さな村にも届いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"電話線",
+"衛星放送",
+"電波塔"
+],
+"de": [
+"broadcast",
+"bandage",
+"headband"
+]
+},
+{
+"word": "automation",
+"pos": "名",
+"meaning": "自動化",
+"ipa": "/ˌɔːtəˈmeɪʃən/",
+"example": "Automation has reduced the number of workers needed in factories.",
+"form": "Automation",
+"example_ja": "自動化により、工場で必要な労働者の数は減った。",
+"level": 3,
+"derived": [
+"automatic 形 自動の"
+],
+"dj": [
+"民営化",
+"国際化",
+"専門化"
+],
+"de": [
+"animation",
+"automobile",
+"augmentation"
+]
+},
+{
+"word": "drone",
+"pos": "名",
+"meaning": "ドローン、無人機",
+"ipa": "/droʊn/",
+"example": "A drone carried the medicine to the remote island.",
+"form": "drone",
+"example_ja": "ドローンが薬を離れた島へ運んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"気球",
+"潜水艦",
+"救急車"
+],
+"de": [
+"drown",
+"prone",
+"drain"
+]
+},
+{
+"word": "prototype",
+"pos": "名",
+"meaning": "試作品、原型",
+"ipa": "/ˈproʊtətaɪp/",
+"example": "The team built a prototype of the car before mass production.",
+"form": "prototype",
+"example_ja": "チームは量産の前に車の試作品を作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"広告",
+"部品",
+"保証書"
+],
+"de": [
+"protocol",
+"stereotype",
+"prospect"
+]
+},
+{
+"word": "blueprint",
+"pos": "名",
+"meaning": "設計図、青写真",
+"ipa": "/ˈbluːˌprɪnt/",
+"example": "The architect showed us the blueprint of the new library.",
+"form": "blueprint",
+"example_ja": "建築家は私たちに新しい図書館の設計図を見せた。",
+"level": 3,
+"derived": [],
+"dj": [
+"模型",
+"見積書",
+"契約書"
+],
+"de": [
+"footprint",
+"fingerprint",
+"blueberry"
+]
+},
+{
+"word": "compute",
+"pos": "動",
+"meaning": "〜を計算する",
+"ipa": "/kəmˈpjuːt/",
+"example": "The program can compute the result in less than a second.",
+"form": "compute",
+"example_ja": "そのプログラムは1秒かからずに結果を計算できる。",
+"level": 3,
+"derived": [
+"computation 名 計算"
+],
+"dj": [
+"〜を比較する",
+"〜を推測する",
+"〜を翻訳する"
+],
+"de": [
+"compete",
+"commute",
+"dispute"
+]
+},
+{
+"word": "calculate",
+"pos": "動",
+"meaning": "〜を計算する、見積もる",
+"ipa": "/ˈkælkjəleɪt/",
+"example": "Use a calculator to calculate the total cost of the trip.",
+"form": "calculate",
+"example_ja": "電卓を使って旅行の総費用を計算しなさい。",
+"level": 2,
+"derived": [
+"calculation 名 計算"
+],
+"dj": [
+"〜を節約する",
+"〜を請求する",
+"〜を予約する"
+],
+"de": [
+"calibrate",
+"circulate",
+"celebrate"
+]
+},
+{
+"word": "input",
+"pos": "名",
+"meaning": "入力、意見",
+"ipa": "/ˈɪnˌpʊt/",
+"example": "The program needs your input before it can start the test.",
+"form": "input",
+"example_ja": "そのプログラムはテストを始める前にあなたの入力を必要とする。",
+"level": 2,
+"derived": [],
+"dj": [
+"出力",
+"結果",
+"保存"
+],
+"de": [
+"output",
+"upset",
+"intake"
+]
+},
+{
+"word": "output",
+"pos": "名",
+"meaning": "出力、生産高",
+"ipa": "/ˈaʊtˌpʊt/",
+"example": "The factory doubled its output after buying new machines.",
+"form": "output",
+"example_ja": "その工場は新しい機械を買って生産高を2倍にした。",
+"level": 2,
+"derived": [],
+"dj": [
+"入力",
+"在庫",
+"従業員数"
+],
+"de": [
+"outset",
+"outlet",
+"outlook"
+]
+},
+{
+"word": "command",
+"pos": "名",
+"meaning": "命令、指揮、使いこなす力",
+"ipa": "/kəˈmænd/",
+"example": "Type the command and press the enter key to run the program.",
+"form": "command",
+"example_ja": "命令を入力してエンターキーを押すとプログラムが動く。",
+"level": 2,
+"derived": [
+"commander 名 指揮官"
+],
+"dj": [
+"要求",
+"提案",
+"質問"
+],
+"de": [
+"commend",
+"demand",
+"comment"
+]
+},
+{
+"word": "immersive",
+"pos": "形",
+"meaning": "没入型の",
+"ipa": "/ɪˈmɜːrsɪv/",
+"example": "Virtual reality games offer an immersive experience for players.",
+"form": "immersive",
+"example_ja": "仮想現実のゲームは、プレーヤーに没入型の体験を提供する。",
+"level": 3,
+"derived": [
+"immerse 動 〜を没頭させる"
+],
+"dj": [
+"退屈な",
+"受け身の",
+"限定的な"
+],
+"de": [
+"impressive",
+"intensive",
+"inclusive"
+]
+},
+{
+"word": "augment",
+"pos": "動",
+"meaning": "〜を増やす、拡張する",
+"ipa": "/ɔːɡˈment/",
+"example": "The app can augment real scenes with extra digital information.",
+"form": "augment",
+"example_ja": "そのアプリは現実の景色に追加のデジタル情報を加えることができる。",
+"level": 3,
+"derived": [
+"augmentation 名 増大"
+],
+"dj": [
+"〜を減らす",
+"〜を隠す",
+"〜を分割する"
+],
+"de": [
+"argument",
+"adjourn",
+"assent"
+]
+},
+{
+"word": "server",
+"pos": "名",
+"meaning": "サーバー、給仕する人",
+"ipa": "/ˈsɜːrvər/",
+"example": "The server was down, so no one could open the website.",
+"form": "server",
+"example_ja": "サーバーが止まっていて、誰もそのウェブサイトを開けなかった。",
+"level": 2,
+"derived": [
+"serve 動 仕える"
+],
+"dj": [
+"顧客",
+"運営者",
+"端末"
+],
+"de": [
+"sever",
+"survey",
+"servant"
+]
+},
+{
+"word": "technological",
+"pos": "形",
+"meaning": "科学技術の、技術的な",
+"ipa": "/ˌteknəˈlɑːdʒɪkl/",
+"example": "Rapid technological progress has changed the way we communicate.",
+"form": "technological",
+"example_ja": "急速な科学技術の進歩は私たちの意思疎通の方法を変えた。",
+"level": 2,
+"derived": [
+"technology 名 科学技術"
+],
+"dj": [
+"生物学的な",
+"心理学的な",
+"地理学的な"
+],
+"de": [
+"technical",
+"theological",
+"topological"
+]
+},
+{
+"word": "mechanic",
+"pos": "名",
+"meaning": "機械工、整備士",
+"ipa": "/məˈkænɪk/",
+"example": "The mechanic found the problem with my bicycle in a few minutes.",
+"form": "mechanic",
+"example_ja": "整備士は数分で私の自転車の不具合を見つけた。",
+"level": 2,
+"derived": [
+"mechanism 名 仕組み"
+],
+"dj": [
+"理容師",
+"配管工",
+"電気技師"
+],
+"de": [
+"mechanism",
+"melancholic",
+"mechanics"
+]
+},
+{
+"word": "electrical",
+"pos": "形",
+"meaning": "電気に関する、電気の",
+"ipa": "/ɪˈlektrɪkl/",
+"example": "An electrical fault caused the fire in the old building.",
+"form": "electrical",
+"example_ja": "電気系統の不具合が古い建物の火事を引き起こした。",
+"level": 2,
+"derived": [
+"electric 形 電気の"
+],
+"dj": [
+"化学の",
+"物理の",
+"天文の"
+],
+"de": [
+"electronic",
+"eclectic",
+"electoral"
+]
+},
+{
+"word": "inventor",
+"pos": "名",
+"meaning": "発明家",
+"ipa": "/ɪnˈventər/",
+"example": "The inventor of the telephone was born in Scotland.",
+"form": "inventor",
+"example_ja": "電話の発明者はスコットランドで生まれた。",
+"level": 2,
+"derived": [
+"invention 名 発明"
+],
+"dj": [
+"探検家",
+"建築家",
+"投資家"
+],
+"de": [
+"inventory",
+"investor",
+"innovator"
+]
+},
+{
+"word": "invention",
+"pos": "名",
+"meaning": "発明、発明品",
+"ipa": "/ɪnˈvenʃən/",
+"example": "The invention of the printing press changed the world.",
+"form": "invention",
+"example_ja": "印刷機の発明は世界を変えた。",
+"level": 2,
+"derived": [
+"invent 動 〜を発明する"
+],
+"dj": [
+"発見",
+"改善",
+"輸入"
+],
+"de": [
+"intention",
+"invasion",
+"inversion"
+]
+},
+{
+"word": "innovative",
+"pos": "形",
+"meaning": "革新的な",
+"ipa": "/ˈɪnəveɪtɪv/",
+"example": "The company is famous for its innovative approach to design.",
+"form": "innovative",
+"example_ja": "その会社は設計への革新的な取り組みで有名だ。",
+"level": 3,
+"derived": [
+"innovate 動 革新する"
+],
+"dj": [
+"伝統的な",
+"保守的な",
+"平凡な"
+],
+"de": [
+"imaginative",
+"informative",
+"initiative"
+]
+},
+{
+"word": "automatic",
+"pos": "形",
+"meaning": "自動の、無意識的な",
+"ipa": "/ˌɔːtəˈmætɪk/",
+"example": "The door has an automatic sensor that opens it for visitors.",
+"form": "automatic",
+"example_ja": "そのドアには訪問者のために開く自動センサーがついている。",
+"level": 2,
+"derived": [
+"automatically 副 自動的に"
+],
+"dj": [
+"手動の",
+"臨時の",
+"不規則な"
+],
+"de": [
+"automated",
+"aromatic",
+"dramatic"
+]
+},
+{
+"word": "appliance",
+"pos": "名",
+"meaning": "(家庭用)電気器具",
+"ipa": "/əˈplaɪəns/",
+"example": "The washing machine is the most useful appliance in our house.",
+"form": "appliance",
+"example_ja": "洗濯機は我が家で最も役に立つ電気器具だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"家具",
+"食器",
+"調味料"
+],
+"de": [
+"alliance",
+"reliance",
+"compliance"
+]
+},
+{
+"word": "wearable",
+"pos": "形",
+"meaning": "身につけられる、着用できる",
+"ipa": "/ˈwerəbl/",
+"example": "Wearable devices such as smart watches can measure your heart rate.",
+"form": "Wearable",
+"example_ja": "スマートウォッチなどの身につける機器は心拍数を測れる。",
+"level": 3,
+"derived": [],
+"dj": [
+"使い捨ての",
+"防水の",
+"折りたたみ式の"
+],
+"de": [
+"bearable",
+"washable",
+"wearisome"
+]
+},
+{
+"word": "interactive",
+"pos": "形",
+"meaning": "双方向の、対話式の",
+"ipa": "/ˌɪntərˈæktɪv/",
+"example": "The museum has an interactive display that children love to use.",
+"form": "interactive",
+"example_ja": "その博物館には、子どもたちが使いたがる双方向型の展示がある。",
+"level": 3,
+"derived": [
+"interact 動 交流する"
+],
+"dj": [
+"一方通行の",
+"静止した",
+"受け身の"
+],
+"de": [
+"attractive",
+"intensive",
+"inactive"
+]
+},
+{
+"word": "podcast",
+"pos": "名",
+"meaning": "ポッドキャスト、音声配信番組",
+"ipa": "/ˈpɑːdkæst/",
+"example": "I listen to an English podcast on my way to school.",
+"form": "podcast",
+"example_ja": "私は通学途中に英語のポッドキャストを聞いている。",
+"level": 2,
+"derived": [],
+"dj": [
+"電子書籍",
+"生放送の討論",
+"録画映像"
+],
+"de": [
+"forecast",
+"outcast",
+"broadcast"
+]
+},
+{
+"word": "bandwidth",
+"pos": "名",
+"meaning": "帯域幅、通信容量",
+"ipa": "/ˈbændwɪdθ/",
+"example": "Online classes need enough bandwidth to avoid sudden interruptions.",
+"form": "bandwidth",
+"example_ja": "オンライン授業には、突然途切れないだけの通信容量が必要だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"電力量",
+"画面の幅",
+"記憶容量の単位"
+],
+"de": [
+"broadband",
+"wavelength",
+"breadth"
+]
+},
+{
+"word": "fraud",
+"pos": "名",
+"meaning": "詐欺、不正",
+"ipa": "/frɔːd/",
+"example": "Online fraud is increasing, so you should be careful with emails.",
+"form": "fraud",
+"example_ja": "ネット詐欺が増えているので、メールには注意すべきだ。",
+"level": 3,
+"derived": [
+"fraudulent 形 詐欺の"
+],
+"dj": [
+"窃盗",
+"誘拐",
+"暴行"
+],
+"de": [
+"fraught",
+"fray",
+"fraction"
+]
+},
+{
+"word": "forgery",
+"pos": "名",
+"meaning": "偽造、偽造品",
+"ipa": "/ˈfɔːrdʒəri/",
+"example": "Police discovered that the signature on the document was a forgery.",
+"form": "forgery",
+"example_ja": "警察は書類の署名が偽造だったことを突き止めた。",
+"level": 3,
+"derived": [
+"forge 動 〜を偽造する"
+],
+"dj": [
+"複製の許可",
+"原本",
+"保証"
+],
+"de": [
+"forestry",
+"surgery",
+"gallery"
+]
+},
+{
+"word": "anonymous",
+"pos": "形",
+"meaning": "匿名の",
+"ipa": "/əˈnɑːnɪməs/",
+"example": "The writer of the online comment wished to remain anonymous.",
+"form": "anonymous",
+"example_ja": "そのネット上のコメントの書き手は匿名のままでいたいと望んだ。",
+"level": 3,
+"derived": [
+"anonymity 名 匿名"
+],
+"dj": [
+"有名な",
+"公式の",
+"著名な"
+],
+"de": [
+"enormous",
+"unanimous",
+"synonymous"
+]
+},
+{
+"word": "transparency",
+"pos": "名",
+"meaning": "透明性、公開性",
+"ipa": "/trænsˈpærənsi/",
+"example": "Citizens demand more transparency from companies that collect personal data.",
+"form": "transparency",
+"example_ja": "市民は個人データを集める企業にもっと透明性を求めている。",
+"level": 3,
+"derived": [
+"transparent 形 透明な"
+],
+"dj": [
+"優位性",
+"独立性",
+"利益"
+],
+"de": [
+"transition",
+"translation",
+"transaction"
+]
+},
+{
+"word": "synthetic",
+"pos": "形",
+"meaning": "合成の、人工の",
+"ipa": "/sɪnˈθetɪk/",
+"example": "The film used synthetic voices created by a computer program.",
+"form": "synthetic",
+"example_ja": "その映画はコンピュータープログラムが作った合成音声を使った。",
+"level": 3,
+"derived": [
+"synthesis 名 合成"
+],
+"dj": [
+"自然の",
+"古典的な",
+"本物の"
+],
+"de": [
+"sympathetic",
+"symptomatic",
+"systematic"
+]
+}
+]
