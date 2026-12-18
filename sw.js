@@ -1,5 +1,5 @@
 // Q Loop Words のオフライン用 Service Worker。js/css/html/アイコンを変えたら VERSION を上げる。
-const VERSION = 'v4';
+const VERSION = 'v8';
 const CACHE = `qloop-words-${VERSION}`;
 const FILES = [
   './', 'index.html', 'privacy.html', 'terms.html', 'manifest.webmanifest',
