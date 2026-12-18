@@ -28,6 +28,7 @@ async function boot() {
     main.innerHTML = `<div class="empty"><p>単語データを読み込めませんでした。</p><p class="hint">通信を確認して、もう一度開いてください。</p><button class="btn" onclick="location.reload()">再読み込み</button></div>`;
     return;
   }
+  WORDS = WORDS.concat(S.getCustom());
   WORDS.forEach(w => { BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w); });
   for (let i = 0; i < WORDS.length; i += BLOCK_SIZE) BLOCKS.push(WORDS.slice(i, i + BLOCK_SIZE));
   SESS = S.getSession();
@@ -156,7 +157,7 @@ function renderList() {
   <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="ブロック"><option value="all">全ブロック</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
   <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
-  <div id="rows"></div>`;
+  <div class="card" style="margin-top:10px"><b>単語を追加</b><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><button class="btn main" data-act="addcustom">追加する</button></div></div><div id="rows"></div>`;
   document.getElementById('q').addEventListener('input', e => { listState.q = e.target.value; listState.limit = 50; renderRows(); });
   document.getElementById('blk').addEventListener('change', e => { listState.blk = e.target.value; listState.limit = 50; renderRows(); });
   renderRows();
@@ -418,6 +419,13 @@ const ACT = {
   speak: el => speakWord(BY[el.dataset.id].word),
   detail: el => openDetail(el.dataset.id),
   more: () => { listState.limit += 50; renderRows(); },
+  addcustom: () => {
+    const word = document.getElementById('cw').value.trim(), meaning = document.getElementById('cm').value.trim();
+    if (!word || !meaning) { alert('英単語と意味を入れてください。'); return; }
+    const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
+    S.addCustom(w); WORDS.push(w); BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w);
+    listState.q = word; renderList();
+  },
   filter: el => { listState.f = el.dataset.f; listState.limit = 50; document.querySelectorAll('[data-act=filter]').forEach(b => b.setAttribute('aria-pressed', b === el)); renderRows(); },
   toggle: el => { const k = el.dataset.k; listState[k] = !listState[k]; el.setAttribute('aria-pressed', listState[k]); renderRows(); },
   mark: el => {
