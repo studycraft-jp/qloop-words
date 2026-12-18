@@ -14,6 +14,7 @@ let view = { v: 'home' };
 let SESS = null;           // 進行中のセッション
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
+let blockLv = 0;
 let listState = { q: '', f: 'all', blk: 'all', hideMeaning: false, hideKnown: false, limit: 50 };
 
 /* ---------- 起動 ---------- */
@@ -92,8 +93,9 @@ const modeName = m => MODES.find(x => x.k === m)?.name || m;
 
 /* ---------- ブロック一覧・モード選択 ---------- */
 function renderBlocks() {
-  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ。バーは「覚えた」の割合です。</p><div class="stack" style="margin-top:10px">` +
-    BLOCKS.map((b, i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
+  const chip = (v, t) => `<button class="chip" data-act="blocklv" data-lv="${v}" aria-pressed="${blockLv === v}">${t}</button>`;
+  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。難易度で絞れます。バーは「覚えた」の割合です。</p><div class="chips" style="margin-top:8px">${chip(0, 'すべて')}${chip(1, '高1')}${chip(2, '高2')}${chip(3, '高3')}</div><div class="stack" style="margin-top:10px">` +
+    BLOCKS.map((b, i) => i).filter(i => !blockLv || blockLevel(i) === blockLv).map(i => { const b = BLOCKS[i]; const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
       return `<button class="blk" data-act="block" data-n="${i}"><div class="t"><b>${blockTitle(i)} <span class="tag">${LV[blockLevel(i)]}</span></b><span class="pc">${pct}%</span></div>
       ${bar(pct, 'k')}<span class="hint">No.${blockRange(i)}　覚えた ${c.k}・チェック ${c.c}・未 ${c.n + c.l}</span></button>`; }).join('') + `</div>`;
 }
@@ -113,7 +115,7 @@ function renderModes() {
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた ${c.k}・チェック ${c.c}・学習中 ${c.l}・未学習 ${c.n}</p>`;
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
-    h += `<p class="hint">1回 ${n}語ずつ出題します（設定で10／20語に変更）。途中で閉じても続きから再開できます。</p><div class="modes">` +
+    h += `<p class="hint">1回 ${n}語ずつ出題します（設定で変更できます）。途中で閉じても続きから再開できます。</p><div class="modes">` +
       MODES.map(m => `<button class="cta" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span><i>›</i></button>`).join('') + `</div>`;
   }
   if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このブロックの単語一覧</button></div>`;
@@ -385,7 +387,7 @@ function renderSettings() {
   <div class="set"><span>音声の自動再生<small>単語が出たとき自動で流す（電車内などはOFF）</small></span>${seg('autoPlay', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '遅い'], [0.9, '標準'], [1.1, '速い']])}</div>
   <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
-  <div class="set"><span>1回の語数</span>${seg('chunk', [[10, '10語'], [20, '20語']])}</div>
+  <div class="set"><span>1回の語数</span>${seg('chunk', [[5, '5語'], [10, '10語'], [20, '20語'], [30, '30語']])}</div>
   <div class="set"><span>制限時間<small>4択で1問10秒</small></span>${seg('timer', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>外観</span>${seg('theme', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']])}</div></div>
   <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">学習記録はこの端末のブラウザにだけ保存されます。機種変更やブラウザのデータ削除に備えて書き出せます。バックアップには学習記録が含まれるので、他人に渡さないでください。</p>
@@ -404,6 +406,7 @@ const sc0 = () => (view.v === 'check' ? { type: 'check' } : { type: 'block', n: 
 const ACT = {
   home: () => go('home'), blocks: () => go('blocks'),
   block: el => go('block', { n: +el.dataset.n }),
+  blocklv: el => { blockLv = +el.dataset.lv; renderBlocks(); },
   check: () => go('check'),
   listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; go('list'); },
   resume: () => go('drill'),
