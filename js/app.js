@@ -109,7 +109,7 @@ function renderModes() {
   const sc = view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n };
   const ids = scopeIds(sc); const c = counts(ids);
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
-  let h = `<div class="pagehead"><button class="back" data-act="${sc.type === 'check' ? 'home' : 'blocks'}">← 戻る</button><h1>${scopeLabel(sc)}</h1></div>`;
+  let h = `<div class="pagehead"><button class="back" data-act="${sc.type === 'check' ? 'home' : 'blocks'}" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた ${c.k}・チェック ${c.c}・学習中 ${c.l}・未学習 ${c.n}</p>`;
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
@@ -227,7 +227,7 @@ function renderDrill() {
   if (ss.idx >= ss.queue.length) return finishSession();
   if (ss.mode.startsWith('flash')) renderFlash(); else renderQuiz();
 }
-const drillTop = () => `<div class="drill-top"><button class="back" data-act="quit" style="min-height:36px">× 中断</button>${bar(SESS.idx / SESS.queue.length * 100)}<span class="cnt">${SESS.idx + 1} / ${SESS.queue.length}</span></div>`;
+const drillTop = () => `<div class="drill-top"><button class="back" data-act="quit" style="min-height:36px" aria-label="中断">×</button>${bar(SESS.idx / SESS.queue.length * 100)}<span class="cnt">${SESS.idx + 1} / ${SESS.queue.length}</span></div>`;
 
 function distractors(w, kind) {
   const key = kind === 'ja' ? 'dj' : 'de', val = x => (kind === 'ja' ? x.meaning : x.word);
@@ -318,7 +318,7 @@ function renderListen() {
   const { sc, ids } = view.listen;
   let order = [...ids], i = 0, playing = false, token = 0, gap = 3;
   const draw = () => {
-    main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten">← 戻る</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
+    main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten" aria-label="戻る">←</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
     <div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div></div>
     <div class="btnrow"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay">${playing ? '⏸ 一時停止' : '▶ 再生'}</button><button class="btn" data-act="lnext">次へ ⏭</button></div>
     <div class="set"><span>間隔</span><div class="seg">${[2, 3, 4].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
