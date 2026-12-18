@@ -6,7 +6,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const fmtTime = ms => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}分${String(s % 60).padStart(2, '0')}秒`; };
 const POS = { 動: '動詞', 名: '名詞', 形: '形容詞', 副: '副詞', 前: '前置詞', 接: '接続詞', 代: '代名詞' };
-const LV = ['', '高1', '高2', '高3'];
+const LV = ['', '基礎', '標準', '発展'];
 const BLOCK_SIZE = 100;
 
 let WORDS = [], BY = {}, BLOCKS = [], BYPOS = {};
@@ -95,7 +95,7 @@ const modeName = m => MODES.find(x => x.k === m)?.name || m;
 /* ---------- ブロック一覧・モード選択 ---------- */
 function renderBlocks() {
   const chip = (v, t) => `<button class="chip" data-act="blocklv" data-lv="${v}" aria-pressed="${blockLv === v}">${t}</button>`;
-  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。難易度で絞れます。バーは「覚えた」の割合です。</p><div class="chips" style="margin-top:8px">${chip(0, 'すべて')}${chip(1, '高1')}${chip(2, '高2')}${chip(3, '高3')}</div><div class="stack" style="margin-top:10px">` +
+  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。難易度で絞れます。バーは「覚えた」の割合です。</p><div class="chips" style="margin-top:8px">${chip(0, 'すべて')}${chip(1, '基礎')}${chip(2, '標準')}${chip(3, '発展')}</div><div class="stack" style="margin-top:10px">` +
     BLOCKS.map((b, i) => i).filter(i => !blockLv || blockLevel(i) === blockLv).map(i => { const b = BLOCKS[i]; const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
       return `<button class="blk" data-act="block" data-n="${i}"><div class="t"><b>${blockTitle(i)} <span class="tag">${LV[blockLevel(i)]}</span></b><span class="pc">${pct}%</span></div>
       ${bar(pct, 'k')}<span class="hint">No.${blockRange(i)}　覚えた ${c.k}・チェック ${c.c}・未 ${c.n + c.l}</span></button>`; }).join('') + `</div>`;
@@ -117,7 +117,7 @@ function renderModes() {
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
     h += `<p class="hint">1回 ${n}語ずつ出題します（設定で変更できます）。途中で閉じても続きから再開できます。</p><div class="modes">` +
-      MODES.map(m => `<button class="cta" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span><i>›</i></button>`).join('') + `</div>`;
+      MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
   }
   if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このブロックの単語一覧</button></div>`;
   main.innerHTML = h;
@@ -395,7 +395,7 @@ function renderSettings() {
   <div class="btnrow" style="margin-top:10px"><button class="btn" data-act="export">書き出す</button><label class="btn" style="text-align:center">読み込む<input type="file" id="imp" accept="application/json" hidden></label></div>
   <div class="btnrow" style="margin-top:8px"><button class="btn danger" data-act="reset">学習記録をすべて削除</button></div>
   <p class="hint" style="margin-top:8px">共用の端末では記録が次の利用者にも見えます。使い終わったら削除してください。</p></div>
-  <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>高校生・大学受験向けの英単語アプリ。登録なし、今は無料。<br>単語データは本アプリ用のオリジナルです（${WORDS.length}語）。<br><a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a></div>`;
+  <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>英単語を覚えるためのアプリ。登録なし、今は無料。<br>単語データは本アプリ用のオリジナルです（${WORDS.length}語）。<br><a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a></div>`;
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
     try { S.importAll(await f.text()); SESS = S.getSession(); alert('読み込みました。'); go('home'); } catch (err) { alert('読み込めませんでした：' + err.message); }
