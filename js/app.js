@@ -77,7 +77,7 @@ const allIds = () => WORDS.map(w => w.id);
 const checkIds = () => allIds().filter(id => S.stateOf(id) === 'c');
 const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
-const blockTitle = n => `ブロック ${n + 1}`;
+const blockTitle = n => `セクション ${n + 1}`;
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
 const scopeLabel = sc => sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全単語' : blockTitle(sc.n);
 const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
@@ -108,7 +108,7 @@ function renderHome() {
     <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
   Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(s.label)}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
   if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>${blockTitle(next)}を学習</b><span>未振り分け ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
-  h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語→日本語。ブロック・チェックで選べる</span><i>♪</i></button></div>`;
+  h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語→日本語。セクション・チェックで選べる</span><i>♪</i></button></div>`;
   h += ``;
   main.innerHTML = h;
 }
@@ -123,15 +123,15 @@ function renderListenHome() {
   <div class="stack" style="margin-top:10px">
   <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語</span><i>›</i></button>
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語</span><i>⚑</i></button>
-  </div><h2 class="sec">ブロックごと</h2><div class="chips">${[1,11,21,31,41,51].map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
+  </div><h2 class="sec">セクションごと</h2><div class="chips">${[1,11,21,31,41,51].map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
   ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}"><b>${i+1}</b><span>${pct}%</span><i style="width:${pct}%"></i></button>`; }).join('')}
   </div>`;
 }
 
-/* ---------- ブロック一覧・モード選択 ---------- */
+/* ---------- セクション一覧・モード選択 ---------- */
 function renderBlocks() {
   const jump = [1, 11, 21, 31, 41, 51].map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
-  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。数字は覚えた割合です。</p><div class="chips" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
+  main.innerHTML = `<div class="pagehead"><h1>セクション</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。数字は覚えた割合です。</p><div class="chips" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
     BLOCKS.map((b, i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
       return `<button class="blkcell" id="blk-${i}" data-act="block" data-n="${i}"><b>${i + 1}</b><span>${pct}%</span><i style="width:${pct}%"></i></button>`; }).join('') + `</div>`;
 }
@@ -148,12 +148,12 @@ function renderModes() {
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
   let h = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた ${c.k}・チェック ${c.c}・学習中 ${c.l}・未学習 ${c.n}</p>`;
-  if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
+  if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
     h += `<p class="hint">1回 ${n}語・${n * 2}問ずつ出題します（設定で変更できます）。途中で閉じても続きから再開できます。</p><div class="modes">` +
       MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
   }
-  if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このブロックの単語一覧</button></div>`;
+  if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このセクションの単語一覧</button></div>`;
   main.innerHTML = h;
 }
 
@@ -190,7 +190,7 @@ function renderList() {
   main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
   <input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none">
   <div class="chips" style="margin-top:8px">${chip('all', 'すべて')}${chip('c', 'チェック')}${chip('k', '覚えた')}${chip('custom', '自分で追加')}</div>
-  <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="ブロック"><option value="all">全ブロック</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
+  <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="セクション"><option value="all">全セクション</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
   <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
   <details class="card" style="margin-top:10px"><summary><b>単語を追加</b></summary><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><button class="btn main" data-act="addcustom">追加する</button></div></details><div id="rows"></div>`;
@@ -277,9 +277,9 @@ function distractors(w, kind) {
   const correct = val(w);
   let d = [...new Set(w[key].filter(x => x && x !== correct && x.toLowerCase() !== w.word))];
   d = shuffle(d).slice(0, 3);
-  const norm = s => String(s).replace(/[〜～をにがはへとで、・（）()]/g, '');
-  const mine = norm(w.meaning);
-  const overlaps = r => { const theirs = norm(r.meaning); return mine.split('、').some(a => a && theirs.includes(a)) || theirs.split('、').some(a => a && mine.includes(a)); };
+  const parts = s => String(s).split(/[、・]/).map(x => x.replace(/[〜～をにがはへとで（）()]/g, '').trim()).filter(Boolean);
+  const mine = parts(w.meaning);
+  const overlaps = r => parts(r.meaning).some(a => mine.some(b => a.includes(b) || b.includes(a)));
   d = d.filter(x => { const r = WORDS.find(y => val(y) === x); return !r || !overlaps(r); });
   const pool = shuffle(BYPOS[w.pos] || WORDS);
   for (const r of pool) { if (d.length >= 3) break; if (r.id !== w.id && val(r) !== correct && !d.includes(val(r)) && !overlaps(r)) d.push(val(r)); }
