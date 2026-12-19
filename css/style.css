@@ -109,7 +109,9 @@ a{color:var(--navy)}
 .swipehint{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);margin-bottom:4px}
 /* シート */
 .sheetbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}
-.sheet{background:var(--paper);width:100%;max-width:640px;max-height:86vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
+.sheet{background:var(--paper);width:100%;max-width:640px;max-height:86vh;overflow:auto;overscroll-behavior:contain;touch-action:none;border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
+.sheet button{touch-action:none}
+.q,.choices,.choice,.fb,.actionbar,.actionbar button{touch-action:pan-y}
 .sheet h2{font-size:30px;font-weight:800}.sheet .dl{display:grid;gap:10px;margin-top:10px}
 .sheet .lab{font-size:12px;color:var(--ink-soft);letter-spacing:.08em}
 /* リザルト */
