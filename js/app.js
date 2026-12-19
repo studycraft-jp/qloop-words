@@ -450,6 +450,8 @@ const ACT = {
   addcustom: () => {
     const word = document.getElementById('cw').value.trim(), meaning = document.getElementById('cm').value.trim();
     if (!word || !meaning) { alert('英単語と意味を入れてください。'); return; }
+    if (!/^[A-Za-z][A-Za-z' -]*$/.test(word)) { alert('英単語の欄には英語を入れてください。'); return; }
+    if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { alert('意味の欄には日本語を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
     S.addCustom(w); WORDS.push(w); BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w);
     listState.q = ''; listState.f = 'custom'; renderList();
