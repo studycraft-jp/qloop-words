@@ -185,7 +185,7 @@ function renderRows() {
   document.getElementById('listCount').textContent = `${ws.length}語`;
 }
 function renderList() {
-  const saved = S.load('liststate', null); if (saved && !view.keepList) listState = { ...listState, ...saved };
+  if (!renderList._loaded) { const saved = S.load('liststate', null); if (saved) listState = { ...listState, ...saved }; renderList._loaded = true; }
   const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
   main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
   <input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none">
@@ -193,7 +193,7 @@ function renderList() {
   <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="ブロック"><option value="all">全ブロック</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
   <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
-  <div class="card" style="margin-top:10px"><b>単語を追加</b><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><button class="btn main" data-act="addcustom">追加する</button></div></div><div id="rows"></div>`;
+  <details class="card" style="margin-top:10px"><summary><b>単語を追加</b></summary><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><button class="btn main" data-act="addcustom">追加する</button></div></details><div id="rows"></div>`;
   document.getElementById('q').addEventListener('input', e => { listState.q = e.target.value; listState.limit = 50; renderRows(); });
   document.getElementById('blk').addEventListener('change', e => { listState.blk = e.target.value; listState.limit = 50; renderRows(); });
   renderRows();
@@ -368,7 +368,7 @@ function renderListen() {
     main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten" aria-label="戻る">←</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
     <div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div></div>
     <div class="btnrow"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay">${playing ? '⏸ 一時停止' : '▶ 再生'}</button><button class="btn" data-act="lnext">次へ ⏭</button></div>
-    <details style="margin-top:10px"><summary class="hint" style="cursor:pointer">聞き流し設定</summary><div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
+    <details style="margin-top:10px" ${view.listenOpen ? 'open' : ''}><summary class="hint" style="cursor:pointer">聞き流し設定</summary><div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
     <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5, 2].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
     <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div></details>
     <h2 class="sec">この範囲の単語（${order.length}語）</h2><ul class="rows">${order.map((id, idx) => { const w = BY[id]; return `<li class="row"><button class="main" data-act="ljump" data-i="${idx}"><span class="w">${idx === i ? '▶ ' : ''}${esc(w.word)}</span><span class="m">${esc(w.meaning)}</span></button></li>`; }).join('')}</ul>`;
@@ -389,9 +389,9 @@ function renderListen() {
     lplay: () => { playing = !playing; if (playing) loop(); else { token++; stop(); } draw(); },
     lnext: () => { token++; stop(); i = (i + 1) % order.length; if (playing) loop(); upd(); },
     lprev: () => { token++; stop(); i = (i - 1 + order.length) % order.length; if (playing) loop(); upd(); },
-    lgap: el => { gap = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
-    lspeed: el => { speed = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
-    lord: el => { order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; S.save('listenpref', { gap, speed, random: el.dataset.r === '1' }); i = 0; token++; stop(); if (playing) loop(); draw(); },
+    lgap: el => { view.listenOpen = true; gap = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
+    lspeed: el => { view.listenOpen = true; speed = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
+    lord: el => { view.listenOpen = true; order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; S.save('listenpref', { gap, speed, random: el.dataset.r === '1' }); i = 0; token++; stop(); if (playing) loop(); draw(); },
     ljump: el => { token++; stop(); i = +el.dataset.i; if (playing) loop(); draw(); window.scrollTo(0, 0); },
     stoplisten: () => goBack(),
   };
@@ -437,7 +437,7 @@ function renderSettings() {
   <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '遅い'], [0.9, '標準'], [1.1, '速い']])}</div>
   <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
   <div class="set"><span>1回の語数</span>${seg('chunk', [[5, '5語'], [10, '10語'], [20, '20語'], [30, '30語']])}</div>
-  <div class="set"><span>語数を指定<small>1〜100語</small></span><span style="display:flex;gap:6px;align-items:center;flex:none"><input class="search" id="chunkin" type="number" min="1" max="100" value="${s.chunk}" style="width:64px"><button class="btn" data-act="chunkset">決定</button></span></div>
+  <div class="set"><span>語数を指定<small>1〜100語</small></span><span style="display:flex;gap:6px;align-items:center;flex:none"><input class="search" id="chunkin" type="number" onchange="document.querySelector('[data-act=chunkset]').click()" min="1" max="100" value="${s.chunk}" style="width:64px"><button class="btn" data-act="chunkset">決定</button></span></div>
   <div class="set"><span>制限時間<small>4択で1問10秒</small></span>${seg('timer', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>外観</span>${seg('theme', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']])}</div></div>
   <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">記録はこの端末だけに保存されます。機種変更に備えて書き出せます。他人に渡さないでください。</p>
@@ -464,7 +464,7 @@ const ACT = {
   listencheck: () => startSession({ type: 'check' }, 'listen'),
   listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv }, 'listen'),
   listenblock: el => startSession({ type: 'block', n: +el.dataset.n }, 'listen'),
-  listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; go('list'); },
+  listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
   resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
   start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
   quit: () => goBack(),
