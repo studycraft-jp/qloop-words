@@ -123,6 +123,7 @@ function renderHome() {
 const modeName = m => MODES.find(x => x.k === m)?.name || m;
 
 
+const segBar = (c,total) => `<span class="segbar"><i class="k" style="width:${total?c.k/total*100:0}%"></i><i class="c" style="width:${total?c.c/total*100:0}%"></i></span>`;
 function renderListenHome() {
   const c = counts(allIds());
   const lvCount = lv => WORDS.filter(w => w.level === lv).length;
@@ -132,7 +133,7 @@ function renderListenHome() {
   <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語・目安 約${Math.round(WORDS.length*3.5/60)}分</span><i>›</i></button>
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語${c.c?'':'（チェックがまだありません）'}</span><i>⚑</i></button>
   </div><h2 class="sec">セクションごと</h2><div class="chips">${jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
-  ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}"><b>§${i+1}</b><span>${b.length}語</span></button>`; }).join('')}
+  ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}" aria-label="§${i+1}"><b>§${i+1}</b>${segBar(c,b.length)}</button>`; }).join('')}
   </div>`;
 }
 
@@ -140,9 +141,9 @@ function renderListenHome() {
 function renderBlocks() {
   const jump = jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
   const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
-  main.innerHTML = `<div class="pagehead"><h1>セクション</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。各セクションの数字は「覚えた」の割合（%）です。</p><div class="chips stickybar" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
-    BLOCKS.map((b, i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
-      return `<button class="blkcell${i===next?' next':''}" id="blk-${i}" data-act="block" data-n="${i}"><b>§${i + 1}</b><span>覚えた ${pct}%</span><span>${c.c?'チェック '+c.c+'語':'未学習 '+(c.n+c.l)+'語'}</span>${i===next?'<span class="tag k">続き</span>':''}<i style="width:${pct}%"></i></button>`; }).join('') + `</div>`;
+  main.innerHTML = `<div class="pagehead"><h1>セクション</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。バーは<span class="lg k">緑＝覚えた</span>・<span class="lg c">赤＝チェック</span>・薄い色＝未学習です。</p><div class="chips stickybar" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
+    BLOCKS.map((b, i) => { const c = counts(blockIds(i));
+      return `<button class="blkcell${i===next?' next':''}" id="blk-${i}" data-act="block" data-n="${i}" aria-label="§${i+1}${i===next?'（続き）':''}"><b>§${i + 1}</b>${segBar(c,b.length)}</button>`; }).join('') + `</div>`;
 }
 const MODES = [
   { k: 'quiz', name: '4択クイズ', desc: '日→英・英→日の両方。両方できたら「覚えた」' },
