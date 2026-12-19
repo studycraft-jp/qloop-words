@@ -85,6 +85,7 @@ const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
 const blockTitle = n => `§${n + 1}`;
 const sectionLabel = s => String(s ?? '').replace(/セクション\s*(\d+)/g, '§$1');
+const jumpNs = () => Array.from({ length: Math.ceil(BLOCKS.length / 10) }, (_, i) => i * 10 + 1);
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
 const scopeLabel = sc => sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全単語' : blockTitle(sc.n);
 const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
@@ -130,14 +131,14 @@ function renderListenHome() {
   <div class="stack" style="margin-top:10px">
   <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語・目安 約${Math.round(WORDS.length*3.5/60)}分</span><i>›</i></button>
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語${c.c?'':'（チェックがまだありません）'}</span><i>⚑</i></button>
-  </div><h2 class="sec">セクションごと</h2><div class="chips">${[1,11,21,31,41,51].map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
+  </div><h2 class="sec">セクションごと</h2><div class="chips">${jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
   ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}"><b>§${i+1}</b><span>${b.length}語</span></button>`; }).join('')}
   </div>`;
 }
 
 /* ---------- セクション一覧・モード選択 ---------- */
 function renderBlocks() {
-  const jump = [1, 11, 21, 31, 41, 51].map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
+  const jump = jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
   const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
   main.innerHTML = `<div class="pagehead"><h1>セクション</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。各セクションの数字は「覚えた」の割合（%）です。</p><div class="chips stickybar" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
     BLOCKS.map((b, i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);

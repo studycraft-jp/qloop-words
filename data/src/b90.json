@@ -1,0 +1,5398 @@
+[
+{
+"word": "commentator",
+"pos": "名",
+"meaning": "解説者、評論家",
+"ipa": "/ˈkɑːmənteɪtər/",
+"example": "The sports commentator predicted that the home team would win easily.",
+"form": "commentator",
+"example_ja": "そのスポーツ解説者は、地元チームが楽勝すると予想した。",
+"level": 2,
+"derived": [],
+"dj": [
+"審判",
+"弁護士",
+"技術者"
+],
+"de": [
+"commutator",
+"dictator",
+"spectator"
+]
+},
+{
+"word": "amble",
+"pos": "動",
+"meaning": "ぶらぶら歩く、ゆっくり歩く",
+"ipa": "/ˈæmbl/",
+"example": "We ambled along the river and enjoyed the warm evening breeze.",
+"form": "ambled",
+"example_ja": "私たちは川沿いをぶらぶら歩いて、夕方の暖かい風を楽しんだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"走り回る",
+"這い進む",
+"跳びはねる"
+],
+"de": [
+"gamble",
+"ramble",
+"ample"
+]
+},
+{
+"word": "vocation",
+"pos": "名",
+"meaning": "天職、職業",
+"ipa": "/voʊˈkeɪʃn/",
+"example": "She felt that teaching was her true vocation in life.",
+"form": "vocation",
+"example_ja": "彼女は教職こそが自分の人生の天職だと感じていた。",
+"level": 3,
+"derived": [
+"vocational 形 職業の"
+],
+"dj": [
+"休暇",
+"趣味",
+"義務"
+],
+"de": [
+"vacation",
+"location",
+"education"
+]
+},
+{
+"word": "lampoon",
+"pos": "動",
+"meaning": "〜を風刺する、〜をからかう",
+"ipa": "/læmˈpuːn/",
+"example": "The comedian lampooned the president in his weekly TV show.",
+"form": "lampooned",
+"example_ja": "そのコメディアンは毎週のテレビ番組で大統領を風刺した。",
+"level": 3,
+"derived": [
+"lampoon 名 風刺文"
+],
+"dj": [
+"〜を尊敬する",
+"〜を紹介する",
+"〜を撮影する"
+],
+"de": [
+"lagoon",
+"balloon",
+"harpoon"
+]
+},
+{
+"word": "preoccupy",
+"pos": "動",
+"meaning": "〜の心を奪う、〜を夢中にさせる",
+"ipa": "/priˈɑːkjupaɪ/",
+"example": "Money worries preoccupied him all through the summer.",
+"form": "preoccupied",
+"example_ja": "お金の心配が夏の間ずっと彼の心を占めていた。",
+"level": 3,
+"derived": [
+"preoccupation 名 没頭"
+],
+"dj": [
+"〜を楽しませる",
+"〜を解放する",
+"〜を忘れさせる"
+],
+"de": [
+"occupy",
+"prepay",
+"preside"
+]
+},
+{
+"word": "overhaul",
+"pos": "動",
+"meaning": "〜を徹底的に点検する、〜を抜本的に見直す",
+"ipa": "/ˌoʊvərˈhɔːl/",
+"example": "The government plans to overhaul the tax system next year.",
+"form": "overhaul",
+"example_ja": "政府は来年、税制を抜本的に見直す計画だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を維持する",
+"〜を延期する",
+"〜を放置する"
+],
+"de": [
+"overhear",
+"overhead",
+"overall"
+]
+},
+{
+"word": "fleece",
+"pos": "名",
+"meaning": "羊毛、フリース",
+"ipa": "/fliːs/",
+"example": "The farmer sheared the fleece from each sheep in the spring.",
+"form": "fleece",
+"example_ja": "その農夫は春に羊一頭一頭から羊毛を刈り取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"皮革",
+"絹糸",
+"麻布"
+],
+"de": [
+"fleet",
+"fleas",
+"flee"
+]
+},
+{
+"word": "regretful",
+"pos": "形",
+"meaning": "後悔している、残念そうな",
+"ipa": "/rɪˈɡretfl/",
+"example": "He gave a regretful smile as he said goodbye to his old friends.",
+"form": "regretful",
+"example_ja": "彼は旧友に別れを告げるとき、名残惜しそうに微笑んだ。",
+"level": 3,
+"derived": [
+"regret 名 後悔"
+],
+"dj": [
+"得意げな",
+"無関心な",
+"感謝した"
+],
+"de": [
+"regrettable",
+"forgetful",
+"resentful"
+]
+},
+{
+"word": "fort",
+"pos": "名",
+"meaning": "砦、要塞",
+"ipa": "/fɔːrt/",
+"example": "The soldiers defended the old fort against the enemy for a week.",
+"form": "fort",
+"example_ja": "兵士たちは一週間敵からその古い砦を守った。",
+"level": 2,
+"derived": [],
+"dj": [
+"港",
+"橋",
+"塔"
+],
+"de": [
+"forth",
+"fork",
+"port"
+]
+},
+{
+"word": "incite",
+"pos": "動",
+"meaning": "〜をあおる、〜をそそのかす",
+"ipa": "/ɪnˈsaɪt/",
+"example": "The leader was accused of inciting the crowd to violence.",
+"form": "inciting",
+"example_ja": "その指導者は群衆を暴力へとあおったとして非難された。",
+"level": 3,
+"derived": [
+"incitement 名 扇動"
+],
+"dj": [
+"〜を鎮める",
+"〜を守る",
+"〜を表彰する"
+],
+"de": [
+"insight",
+"invite",
+"excite"
+]
+},
+{
+"word": "chide",
+"pos": "動",
+"meaning": "〜をとがめる、〜を叱る",
+"ipa": "/tʃaɪd/",
+"example": "She gently chided her son for leaving his shoes in the hallway.",
+"form": "chided",
+"example_ja": "彼女は息子が靴を廊下に置きっぱなしにしたことを、やんわりとたしなめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を表彰する",
+"〜を招待する",
+"〜を紹介する"
+],
+"de": [
+"child",
+"guide",
+"slide"
+]
+},
+{
+"word": "workload",
+"pos": "名",
+"meaning": "仕事量、作業負担",
+"ipa": "/ˈwɜːrkloʊd/",
+"example": "The teacher's heavy workload leaves little time for her family.",
+"form": "workload",
+"example_ja": "その教師は仕事量が多く、家族のための時間がほとんどない。",
+"level": 2,
+"derived": [],
+"dj": [
+"給料",
+"休憩",
+"昇進"
+],
+"de": [
+"overload",
+"download",
+"workshop"
+]
+},
+{
+"word": "ordain",
+"pos": "動",
+"meaning": "〜を任命する、〜を定める",
+"ipa": "/ɔːrˈdeɪn/",
+"example": "The bishop ordained three new priests at the ceremony.",
+"form": "ordained",
+"example_ja": "司教はその儀式で3人の新しい司祭を任命した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を解任する",
+"〜を非難する",
+"〜を忘れる"
+],
+"de": [
+"obtain",
+"retain",
+"orchard"
+]
+},
+{
+"word": "net",
+"pos": "動",
+"meaning": "〜を正味で得る、〜を網で捕らえる",
+"ipa": "/net/",
+"example": "The company netted a profit of two million dollars last year.",
+"form": "netted",
+"example_ja": "その会社は昨年、200万ドルの純利益を得た。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を失う",
+"〜を借りる",
+"〜を支払う"
+],
+"de": [
+"nut",
+"nest",
+"nip"
+]
+},
+{
+"word": "urn",
+"pos": "名",
+"meaning": "壷、骨壷",
+"ipa": "/ɜːrn/",
+"example": "The ashes were kept in a small urn on the shelf.",
+"form": "urn",
+"example_ja": "遺灰は棚の上の小さな骨壷に納められていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"皿",
+"樽",
+"籠"
+],
+"de": [
+"burn",
+"turn",
+"earn"
+]
+},
+{
+"word": "ambience",
+"pos": "名",
+"meaning": "雰囲気、環境",
+"ipa": "/ˈæmbiəns/",
+"example": "The soft lighting gave the restaurant a warm and relaxing ambience.",
+"form": "ambience",
+"example_ja": "やわらかな照明がそのレストランに温かくくつろげる雰囲気を与えていた。",
+"level": 3,
+"derived": [
+"ambient 形 周囲の"
+],
+"dj": [
+"騒音",
+"値段",
+"評判"
+],
+"de": [
+"ambulance",
+"ambition",
+"absence"
+]
+},
+{
+"word": "leach",
+"pos": "動",
+"meaning": "〜を浸出させる、流れ出る",
+"ipa": "/liːtʃ/",
+"example": "Heavy rain can leach nutrients out of the soil.",
+"form": "leach",
+"example_ja": "大雨は土壌から栄養分を流出させることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を蓄える",
+"〜を肥やす",
+"〜を固める"
+],
+"de": [
+"leech",
+"beach",
+"teach"
+]
+},
+{
+"word": "stalk",
+"pos": "名",
+"meaning": "茎、軸",
+"ipa": "/stɔːk/",
+"example": "The farmer cut each stalk of corn by hand.",
+"form": "stalk",
+"example_ja": "農夫はトウモロコシの茎を1本ずつ手で刈り取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"根",
+"花びら",
+"種"
+],
+"de": [
+"stock",
+"talk",
+"stalls"
+]
+},
+{
+"word": "munch",
+"pos": "動",
+"meaning": "むしゃむしゃ食べる",
+"ipa": "/mʌntʃ/",
+"example": "The rabbit munched on a carrot in the corner of the cage.",
+"form": "munched",
+"example_ja": "ウサギはケージの隅でニンジンをむしゃむしゃ食べていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を吐き出す",
+"〜をかき混ぜる",
+"〜を飲み干す"
+],
+"de": [
+"lunch",
+"punch",
+"crunch"
+]
+},
+{
+"word": "vitality",
+"pos": "名",
+"meaning": "活力、生命力",
+"ipa": "/vaɪˈtæləti/",
+"example": "The old man still has the vitality of someone half his age.",
+"form": "vitality",
+"example_ja": "その老人は今も、半分の年齢の人のような活力を持っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"倦怠",
+"疲労",
+"老衰"
+],
+"de": [
+"vitamin",
+"vanity",
+"fertility"
+]
+},
+{
+"word": "disprove",
+"pos": "動",
+"meaning": "〜の誤りを証明する、〜に反証する",
+"ipa": "/dɪsˈpruːv/",
+"example": "New evidence helped scientists disprove the old theory.",
+"form": "disprove",
+"example_ja": "新しい証拠は、科学者たちが古い理論の誤りを証明する助けとなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を裏付ける",
+"〜を発表する",
+"〜を提案する"
+],
+"de": [
+"improve",
+"disapprove",
+"approve"
+]
+},
+{
+"word": "medium",
+"pos": "形",
+"meaning": "中くらいの、中間の",
+"ipa": "/ˈmiːdiəm/",
+"example": "I ordered a medium coffee and a small piece of cake.",
+"form": "medium",
+"example_ja": "私は中サイズのコーヒーと小さなケーキを一切れ注文した。",
+"level": 1,
+"derived": [
+"medium 名 媒体"
+],
+"dj": [
+"大きな",
+"小さな",
+"特大の"
+],
+"de": [
+"median",
+"media",
+"mediate"
+]
+},
+{
+"word": "flagrant",
+"pos": "形",
+"meaning": "あからさまな、目に余る",
+"ipa": "/ˈfleɪɡrənt/",
+"example": "Cheating on the exam was a flagrant violation of the school rules.",
+"form": "flagrant",
+"example_ja": "試験でのカンニングは校則のあからさまな違反だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"軽微な",
+"偶発的な",
+"形式的な"
+],
+"de": [
+"fragrant",
+"vagrant",
+"flamboyant"
+]
+},
+{
+"word": "inundate",
+"pos": "動",
+"meaning": "〜に殺到する、〜を水浸しにする",
+"ipa": "/ˈɪnʌndeɪt/",
+"example": "The office was inundated with calls after the announcement.",
+"form": "inundated",
+"example_ja": "発表の後、事務所には電話が殺到した。",
+"level": 3,
+"derived": [
+"inundation 名 氾濫"
+],
+"dj": [
+"〜を乾燥させる",
+"〜を避ける",
+"〜を和らげる"
+],
+"de": [
+"inoculate",
+"innovate",
+"undulate"
+]
+},
+{
+"word": "connoisseur",
+"pos": "名",
+"meaning": "鑑定家、通",
+"ipa": "/ˌkɑːnəˈsɜːr/",
+"example": "The wine connoisseur could tell the year of the bottle by its taste.",
+"form": "connoisseur",
+"example_ja": "そのワイン通は、味だけで瓶の製造年を言い当てることができた。",
+"level": 3,
+"derived": [],
+"dj": [
+"初心者",
+"販売員",
+"運搬人"
+],
+"de": [
+"connection",
+"masseur",
+"concierge"
+]
+},
+{
+"word": "deceased",
+"pos": "形",
+"meaning": "亡くなった、故〜",
+"ipa": "/dɪˈsiːst/",
+"example": "The land once belonged to her deceased grandfather.",
+"form": "deceased",
+"example_ja": "その土地はかつて、亡くなった彼女の祖父のものだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"生まれたばかりの",
+"結婚した",
+"引退した"
+],
+"de": [
+"decreased",
+"diseased",
+"deceived"
+]
+},
+{
+"word": "permission",
+"pos": "名",
+"meaning": "許可、承諾",
+"ipa": "/pərˈmɪʃn/",
+"example": "You need your parents' permission to join the school trip abroad.",
+"form": "permission",
+"example_ja": "海外への修学旅行に参加するには親の許可が必要だ。",
+"level": 2,
+"derived": [
+"permit 動 〜を許可する"
+],
+"dj": [
+"命令",
+"禁止",
+"約束"
+],
+"de": [
+"permit",
+"admission",
+"submission"
+]
+},
+{
+"word": "infallible",
+"pos": "形",
+"meaning": "間違いのない、絶対確実な",
+"ipa": "/ɪnˈfæləbl/",
+"example": "No one is infallible, and everyone makes mistakes sometimes.",
+"form": "infallible",
+"example_ja": "誰も絶対に間違えないということはなく、誰でも時には間違える。",
+"level": 3,
+"derived": [],
+"dj": [
+"間違いやすい",
+"無能な",
+"弱い"
+],
+"de": [
+"inflatable",
+"fallible",
+"infallibly"
+]
+},
+{
+"word": "flaunt",
+"pos": "動",
+"meaning": "〜をひけらかす、〜を見せびらかす",
+"ipa": "/flɔːnt/",
+"example": "She likes to flaunt her wealth by wearing expensive jewelry.",
+"form": "flaunt",
+"example_ja": "彼女は高価な宝石を身につけて富をひけらかすのが好きだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を隠す",
+"〜を寄付する",
+"〜を数える"
+],
+"de": [
+"haunt",
+"taunt",
+"gaunt"
+]
+},
+{
+"word": "studious",
+"pos": "形",
+"meaning": "勉強熱心な、勤勉な",
+"ipa": "/ˈstuːdiəs/",
+"example": "She was a studious girl who spent every evening in the library.",
+"form": "studious",
+"example_ja": "彼女は勉強熱心な少女で、毎晩を図書館で過ごした。",
+"level": 3,
+"derived": [],
+"dj": [
+"怠惰な",
+"陽気な",
+"社交的な"
+],
+"de": [
+"studio",
+"curious",
+"serious"
+]
+},
+{
+"word": "fritter",
+"pos": "動",
+"meaning": "〜をだらだらと浪費する",
+"ipa": "/ˈfrɪtər/",
+"example": "Do not fritter away your time on useless games.",
+"form": "fritter",
+"example_ja": "くだらないゲームで時間を浪費してはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を貯蓄する",
+"〜を投資する",
+"〜を活用する"
+],
+"de": [
+"flitter",
+"glitter",
+"litter"
+]
+},
+{
+"word": "wintry",
+"pos": "形",
+"meaning": "冬のような、冷たい",
+"ipa": "/ˈwɪntri/",
+"example": "The wintry weather in April surprised everyone in the village.",
+"form": "wintry",
+"example_ja": "4月の冬のような天気が村の誰もを驚かせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"蒸し暑い",
+"穏やかな",
+"乾燥した"
+],
+"de": [
+"windy",
+"wistful",
+"pantry"
+]
+},
+{
+"word": "recluse",
+"pos": "名",
+"meaning": "隠遁者、世捨て人",
+"ipa": "/ˈrekluːs/",
+"example": "The old writer lived as a recluse in a cabin deep in the woods.",
+"form": "recluse",
+"example_ja": "その老作家は森の奥の小屋で世捨て人として暮らしていた。",
+"level": 3,
+"derived": [
+"reclusive 形 隠遁した"
+],
+"dj": [
+"旅行者",
+"社交家",
+"観衆"
+],
+"de": [
+"recipe",
+"excuse",
+"reclaim"
+]
+},
+{
+"word": "hallucination",
+"pos": "名",
+"meaning": "幻覚",
+"ipa": "/həˌluːsɪˈneɪʃn/",
+"example": "High fever sometimes causes hallucinations in small children.",
+"form": "hallucinations",
+"example_ja": "高熱は幼い子どもに幻覚を引き起こすことがある。",
+"level": 3,
+"derived": [
+"hallucinate 動 幻覚を見る"
+],
+"dj": [
+"記憶",
+"予感",
+"睡眠"
+],
+"de": [
+"hallucinate",
+"illumination",
+"hesitation"
+]
+},
+{
+"word": "monstrous",
+"pos": "形",
+"meaning": "巨大な、ぞっとするほどひどい",
+"ipa": "/ˈmɑːnstrəs/",
+"example": "The tyrant committed monstrous crimes against his own people.",
+"form": "monstrous",
+"example_ja": "その暴君は自国民に対してぞっとするほどひどい罪を犯した。",
+"level": 3,
+"derived": [
+"monster 名 怪物"
+],
+"dj": [
+"立派な",
+"小さな",
+"穏やかな"
+],
+"de": [
+"monstrosity",
+"monotonous",
+"mountainous"
+]
+},
+{
+"word": "apartheid",
+"pos": "名",
+"meaning": "アパルトヘイト(人種隔離政策)",
+"ipa": "/əˈpɑːrtaɪt/",
+"example": "The system of apartheid forced people of different races to live in separate areas.",
+"form": "apartheid",
+"example_ja": "アパルトヘイトという制度は、異なる人種の人々を別々の地域に住まわせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"植民地主義",
+"共産主義",
+"民主主義"
+],
+"de": [
+"apartment",
+"apathy",
+"departed"
+]
+},
+{
+"word": "philosopher",
+"pos": "名",
+"meaning": "哲学者、思想家",
+"ipa": "/fəˈlɑːsəfər/",
+"example": "The ancient philosopher believed that knowing yourself was the first step to wisdom.",
+"form": "philosopher",
+"example_ja": "その古代の哲学者は、自分を知ることが知恵への第一歩だと信じていた。",
+"level": 2,
+"derived": [
+"philosophy 名 哲学"
+],
+"dj": [
+"数学者",
+"詩人",
+"探検家"
+],
+"de": [
+"philanthropist",
+"photographer",
+"physician"
+]
+},
+{
+"word": "delicious",
+"pos": "形",
+"meaning": "とてもおいしい、美味な",
+"ipa": "/dɪˈlɪʃəs/",
+"example": "The soup smelled so delicious that everyone asked for a second bowl.",
+"form": "delicious",
+"example_ja": "スープはとてもおいしそうな匂いで、全員がおかわりを頼んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"苦い",
+"冷たい",
+"熱い"
+],
+"de": [
+"delirious",
+"malicious",
+"delicate"
+]
+},
+{
+"word": "inexplicable",
+"pos": "形",
+"meaning": "説明のつかない",
+"ipa": "/ˌɪnɪkˈsplɪkəbl/",
+"example": "The sudden disappearance of the ship remains inexplicable.",
+"form": "inexplicable",
+"example_ja": "その船が突然姿を消したことは今も説明がつかない。",
+"level": 3,
+"derived": [
+"explicable 形 説明できる"
+],
+"dj": [
+"当然の",
+"明白な",
+"一般的な"
+],
+"de": [
+"inexplicit",
+"inextricable",
+"explicable"
+]
+},
+{
+"word": "grenade",
+"pos": "名",
+"meaning": "手榴弾",
+"ipa": "/ɡrəˈneɪd/",
+"example": "The soldier threw a grenade toward the enemy position.",
+"form": "grenade",
+"example_ja": "兵士は敵陣に向けて手榴弾を投げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地雷",
+"戦車",
+"大砲"
+],
+"de": [
+"grenadier",
+"grenadine",
+"cascade"
+]
+},
+{
+"word": "brash",
+"pos": "形",
+"meaning": "生意気な、軽率な",
+"ipa": "/bræʃ/",
+"example": "The brash young manager ignored advice from his experienced colleagues.",
+"form": "brash",
+"example_ja": "生意気な若い部長は、経験豊富な同僚の助言を無視した。",
+"level": 3,
+"derived": [],
+"dj": [
+"慎重な",
+"謙虚な",
+"親切な"
+],
+"de": [
+"brush",
+"crash",
+"flash"
+]
+},
+{
+"word": "slot",
+"pos": "名",
+"meaning": "細長い溝、投入口、枠",
+"ipa": "/slɑːt/",
+"example": "Insert a coin into the slot and press the green button.",
+"form": "slot",
+"example_ja": "投入口にコインを入れて、緑のボタンを押してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"画面",
+"把手",
+"鍵"
+],
+"de": [
+"slow",
+"slit",
+"lot"
+]
+},
+{
+"word": "mummy",
+"pos": "名",
+"meaning": "ミイラ",
+"ipa": "/ˈmʌmi/",
+"example": "Scientists examined the ancient mummy with a modern scanner.",
+"form": "mummy",
+"example_ja": "科学者たちは最新のスキャナーで古代のミイラを調べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"石像",
+"化石",
+"墓石"
+],
+"de": [
+"dummy",
+"money",
+"mommy"
+]
+},
+{
+"word": "rebellious",
+"pos": "形",
+"meaning": "反抗的な、反乱を起こした",
+"ipa": "/rɪˈbeljəs/",
+"example": "Many teenagers go through a rebellious stage at some point.",
+"form": "rebellious",
+"example_ja": "多くの十代の若者はどこかの時期に反抗期を経験する。",
+"level": 2,
+"derived": [
+"rebel 名 反逆者"
+],
+"dj": [
+"従順な",
+"勤勉な",
+"寛大な"
+],
+"de": [
+"tedious",
+"rebellion",
+"religious"
+]
+},
+{
+"word": "orchid",
+"pos": "名",
+"meaning": "ラン、蘭の花",
+"ipa": "/ˈɔːrkɪd/",
+"example": "She keeps a white orchid on the table by the window.",
+"form": "orchid",
+"example_ja": "彼女は窓際のテーブルに白いランを飾っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"チューリップ",
+"ひまわり",
+"あじさい"
+],
+"de": [
+"orchard",
+"orchestra",
+"orbit"
+]
+},
+{
+"word": "specialty",
+"pos": "名",
+"meaning": "専門、名物",
+"ipa": "/ˈspeʃəlti/",
+"example": "Grilled eel is the specialty of this small restaurant.",
+"form": "specialty",
+"example_ja": "ウナギの蒲焼きはこの小さなレストランの名物だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"欠点",
+"偶然",
+"習慣"
+],
+"de": [
+"specialist",
+"specially",
+"royalty"
+]
+},
+{
+"word": "problem",
+"pos": "名",
+"meaning": "問題、難問",
+"ipa": "/ˈprɑːbləm/",
+"example": "The mayor promised to solve the traffic problem in the city center.",
+"form": "problem",
+"example_ja": "市長は市の中心部の交通問題を解決すると約束した。",
+"level": 1,
+"derived": [
+"problematic 形 問題のある"
+],
+"dj": [
+"贈り物",
+"約束",
+"習慣"
+],
+"de": [
+"probable",
+"pebble",
+"proper"
+]
+},
+{
+"word": "blister",
+"pos": "名",
+"meaning": "水ぶくれ、まめ",
+"ipa": "/ˈblɪstər/",
+"example": "New shoes gave me a painful blister on my left heel.",
+"form": "blister",
+"example_ja": "新しい靴のせいで左のかかとに痛い水ぶくれができた。",
+"level": 2,
+"derived": [],
+"dj": [
+"あざ",
+"ほくろ",
+"骨折"
+],
+"de": [
+"bluster",
+"blizzard",
+"sister"
+]
+},
+{
+"word": "belated",
+"pos": "形",
+"meaning": "遅ればせの、遅れた",
+"ipa": "/bɪˈleɪtɪd/",
+"example": "Please accept my belated congratulations on your graduation.",
+"form": "belated",
+"example_ja": "卒業を遅ればせながらお祝い申し上げます。",
+"level": 3,
+"derived": [],
+"dj": [
+"早めの",
+"心のこもらない",
+"形式的な"
+],
+"de": [
+"related",
+"elated",
+"belted"
+]
+},
+{
+"word": "upholstery",
+"pos": "名",
+"meaning": "布張り、室内装飾用の布地",
+"ipa": "/ʌpˈhoʊlstəri/",
+"example": "The cat scratched the leather upholstery of the new sofa.",
+"form": "upholstery",
+"example_ja": "ネコが新しいソファの革張りをひっかいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"塗装",
+"配管",
+"照明"
+],
+"de": [
+"upholster",
+"upholding",
+"holster"
+]
+},
+{
+"word": "billboard",
+"pos": "名",
+"meaning": "屋外広告板",
+"ipa": "/ˈbɪlbɔːrd/",
+"example": "A huge billboard for a new movie stood beside the highway.",
+"form": "billboard",
+"example_ja": "新作映画の巨大な屋外広告板が幹線道路沿いに立っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"時計台",
+"改札口",
+"自動販売機"
+],
+"de": [
+"blackboard",
+"dashboard",
+"cardboard"
+]
+},
+{
+"word": "pompous",
+"pos": "形",
+"meaning": "尊大な、もったいぶった",
+"ipa": "/ˈpɑːmpəs/",
+"example": "The pompous official spoke as if he were the most important man in town.",
+"form": "pompous",
+"example_ja": "その尊大な役人は、町で一番重要な人物であるかのように話した。",
+"level": 3,
+"derived": [
+"pomp 名 華やかさ"
+],
+"dj": [
+"謙虚な",
+"愉快な",
+"冷静な"
+],
+"de": [
+"populous",
+"porous",
+"pompon"
+]
+},
+{
+"word": "senate",
+"pos": "名",
+"meaning": "上院、評議会",
+"ipa": "/ˈsenət/",
+"example": "The Senate voted to approve the new law yesterday.",
+"form": "Senate",
+"example_ja": "上院は昨日、新しい法律を承認する採決を行った。",
+"level": 3,
+"derived": [],
+"dj": [
+"内閣",
+"裁判所",
+"市役所"
+],
+"de": [
+"senator",
+"sentence",
+"sedate"
+]
+},
+{
+"word": "soak",
+"pos": "動",
+"meaning": "〜を浸す、びしょ濡れにする",
+"ipa": "/soʊk/",
+"example": "Soak the beans in water overnight before cooking them.",
+"form": "Soak",
+"example_ja": "調理する前に、豆を一晩水に浸しておきなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を乾かす",
+"〜を砕く",
+"〜を焼く"
+],
+"de": [
+"soap",
+"soar",
+"sock"
+]
+},
+{
+"word": "locker",
+"pos": "名",
+"meaning": "ロッカー、物入れ",
+"ipa": "/ˈlɑːkər/",
+"example": "He put his gym clothes in the locker before class.",
+"form": "locker",
+"example_ja": "彼は授業の前に体操着をロッカーに入れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"引き出し",
+"棚",
+"金庫"
+],
+"de": [
+"lacquer",
+"rocker",
+"lock"
+]
+},
+{
+"word": "continent",
+"pos": "名",
+"meaning": "大陸",
+"ipa": "/ˈkɑːntɪnənt/",
+"example": "Africa is the second largest continent in the world.",
+"form": "continent",
+"example_ja": "アフリカは世界で2番目に大きな大陸である。",
+"level": 1,
+"derived": [
+"continental 形 大陸の"
+],
+"dj": [
+"海峡",
+"半島",
+"盆地"
+],
+"de": [
+"content",
+"contingent",
+"continual"
+]
+},
+{
+"word": "collude",
+"pos": "動",
+"meaning": "共謀する、結託する",
+"ipa": "/kəˈluːd/",
+"example": "The two companies were accused of colluding to fix the price of rice.",
+"form": "colluding",
+"example_ja": "その2社は米の価格を操作するため共謀したとして告発された。",
+"level": 3,
+"derived": [
+"collusion 名 共謀"
+],
+"dj": [
+"競争する",
+"対決する",
+"和解する"
+],
+"de": [
+"allude",
+"delude",
+"elude"
+]
+},
+{
+"word": "formality",
+"pos": "名",
+"meaning": "形式的な手続き、堅苦しさ",
+"ipa": "/fɔːrˈmæləti/",
+"example": "Signing the form is just a formality, so please do not worry.",
+"form": "formality",
+"example_ja": "その用紙に署名するのは単なる形式的な手続きなので、心配しないでください。",
+"level": 3,
+"derived": [
+"formal 形 正式な"
+],
+"dj": [
+"権利",
+"義務",
+"特権"
+],
+"de": [
+"fatality",
+"normality",
+"morality"
+]
+},
+{
+"word": "vex",
+"pos": "動",
+"meaning": "〜をいらだたせる、〜を悩ませる",
+"ipa": "/veks/",
+"example": "The constant noise from the street began to vex the old man.",
+"form": "vex",
+"example_ja": "通りからの絶え間ない騒音が老人をいらだたせ始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をなだめる",
+"〜を喜ばせる",
+"〜を眠らせる"
+],
+"de": [
+"vet",
+"hex",
+"six"
+]
+},
+{
+"word": "agonize",
+"pos": "動",
+"meaning": "苦悩する、悩み抜く",
+"ipa": "/ˈæɡənaɪz/",
+"example": "She agonized for days over whether to accept the job offer.",
+"form": "agonized",
+"example_ja": "彼女はその仕事の誘いを受けるか何日も悩み抜いた。",
+"level": 3,
+"derived": [
+"agony 名 苦悩"
+],
+"dj": [
+"はしゃぐ",
+"くつろぐ",
+"居眠りする"
+],
+"de": [
+"organize",
+"economize",
+"apologize"
+]
+},
+{
+"word": "alarmed",
+"pos": "形",
+"meaning": "不安になった、おびえた",
+"ipa": "/əˈlɑːrmd/",
+"example": "My mother was alarmed when she saw the smoke from the kitchen.",
+"form": "alarmed",
+"example_ja": "台所から出る煙を見て母は不安になった。",
+"level": 2,
+"derived": [],
+"dj": [
+"退屈した",
+"誇らしい",
+"眠い"
+],
+"de": [
+"armed",
+"charmed",
+"warmed"
+]
+},
+{
+"word": "eulogy",
+"pos": "名",
+"meaning": "追悼の辞、賛辞",
+"ipa": "/ˈjuːlədʒi/",
+"example": "His son gave a moving eulogy at the funeral.",
+"form": "eulogy",
+"example_ja": "彼の息子は葬儀で心を打つ追悼の辞を述べた。",
+"level": 3,
+"derived": [],
+"dj": [
+"非難",
+"判決",
+"就任演説"
+],
+"de": [
+"ecology",
+"elegy",
+"apology"
+]
+},
+{
+"word": "nonsensical",
+"pos": "形",
+"meaning": "ばかげた、意味をなさない",
+"ipa": "/nɑːnˈsensɪkl/",
+"example": "The manager rejected the nonsensical proposal without reading it twice.",
+"form": "nonsensical",
+"example_ja": "部長はそのばかげた提案を、読み直しもせずに却下した。",
+"level": 3,
+"derived": [],
+"dj": [
+"論理的な",
+"革新的な",
+"魅力的な"
+],
+"de": [
+"sensible",
+"nonsense",
+"sensational"
+]
+},
+{
+"word": "ooze",
+"pos": "動",
+"meaning": "にじみ出る、〜をにじみ出させる",
+"ipa": "/uːz/",
+"example": "Thick sap began to ooze from the cut in the tree trunk.",
+"form": "ooze",
+"example_ja": "木の幹の切り口から濃い樹液がにじみ出し始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"凍りつく",
+"飛び散る",
+"消える"
+],
+"de": [
+"booze",
+"snooze",
+"ounce"
+]
+},
+{
+"word": "termite",
+"pos": "名",
+"meaning": "シロアリ",
+"ipa": "/ˈtɜːrmaɪt/",
+"example": "Termites had eaten away the wooden beams of the old house.",
+"form": "Termites",
+"example_ja": "シロアリが古い家の木の梁を食い荒らしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"アリ",
+"ハチ",
+"ゴキブリ"
+],
+"de": [
+"terminate",
+"permit",
+"thermite"
+]
+},
+{
+"word": "abject",
+"pos": "形",
+"meaning": "惨めな、みじめな",
+"ipa": "/ˈæbdʒekt/",
+"example": "Thousands of families lived in abject poverty in the region.",
+"form": "abject",
+"example_ja": "その地域では何千もの家族が極度に惨めな貧困の中で暮らしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"豪華な",
+"陽気な",
+"退屈な"
+],
+"de": [
+"object",
+"subject",
+"abstract"
+]
+},
+{
+"word": "grisly",
+"pos": "形",
+"meaning": "身の毛もよだつ、ぞっとする",
+"ipa": "/ˈɡrɪzli/",
+"example": "Police discovered a grisly scene in the abandoned house.",
+"form": "grisly",
+"example_ja": "警察はその廃屋で身の毛もよだつ光景を発見した。",
+"level": 3,
+"derived": [],
+"dj": [
+"楽しい",
+"穏やかな",
+"華やかな"
+],
+"de": [
+"grizzly",
+"gristly",
+"grimly"
+]
+},
+{
+"word": "amazing",
+"pos": "形",
+"meaning": "驚くべき、すばらしい",
+"ipa": "/əˈmeɪzɪŋ/",
+"example": "The view from the top of the mountain was amazing.",
+"form": "amazing",
+"example_ja": "山頂からの眺めは驚くほどすばらしかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"ありふれた",
+"不快な",
+"危険な"
+],
+"de": [
+"amusing",
+"amazed",
+"arising"
+]
+},
+{
+"word": "atrocious",
+"pos": "形",
+"meaning": "残虐な、ひどい",
+"ipa": "/əˈtroʊʃəs/",
+"example": "The food at the hotel was atrocious, so we ate out every night.",
+"form": "atrocious",
+"example_ja": "そのホテルの食事はひどかったので、私たちは毎晩外食した。",
+"level": 3,
+"derived": [],
+"dj": [
+"素晴らしい",
+"控えめな",
+"健康的な"
+],
+"de": [
+"ferocious",
+"precious",
+"vicious"
+]
+},
+{
+"word": "irritable",
+"pos": "形",
+"meaning": "怒りっぽい、いらいらした",
+"ipa": "/ˈɪrɪtəbl/",
+"example": "He gets irritable when he doesn't get enough sleep.",
+"form": "irritable",
+"example_ja": "彼は睡眠が足りないと怒りっぽくなる。",
+"level": 2,
+"derived": [
+"irritate 動 〜をいらだたせる"
+],
+"dj": [
+"穏やかな",
+"陽気な",
+"鈍感な"
+],
+"de": [
+"irritant",
+"irrigable",
+"inhabitable"
+]
+},
+{
+"word": "glum",
+"pos": "形",
+"meaning": "陰気な、むっつりした",
+"ipa": "/ɡlʌm/",
+"example": "The players looked glum after losing the final match.",
+"form": "glum",
+"example_ja": "選手たちは決勝戦に負けた後、うちしおれて見えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"得意げな",
+"穏やかな",
+"退屈な"
+],
+"de": [
+"plum",
+"slum",
+"gloom"
+]
+},
+{
+"word": "asymmetrical",
+"pos": "形",
+"meaning": "非対称の、不均衡な",
+"ipa": "/ˌeɪsɪˈmetrɪkl/",
+"example": "The building has an asymmetrical shape that looks bold and modern.",
+"form": "asymmetrical",
+"example_ja": "その建物は大胆で現代的に見える非対称の形をしている。",
+"level": 3,
+"derived": [
+"symmetry 名 対称"
+],
+"dj": [
+"左右対称の",
+"三角形の",
+"細長い"
+],
+"de": [
+"symmetrical",
+"geometrical",
+"metrical"
+]
+},
+{
+"word": "snail",
+"pos": "名",
+"meaning": "カタツムリ",
+"ipa": "/sneɪl/",
+"example": "A snail was slowly crawling across the wet leaf.",
+"form": "snail",
+"example_ja": "カタツムリが濡れた葉の上をゆっくりと這っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ミミズ",
+"ハチ",
+"クモ"
+],
+"de": [
+"nail",
+"snake",
+"sail"
+]
+},
+{
+"word": "courteous",
+"pos": "形",
+"meaning": "礼儀正しい、丁重な",
+"ipa": "/ˈkɜːrtiəs/",
+"example": "The hotel staff were courteous and answered every question patiently.",
+"form": "courteous",
+"example_ja": "ホテルの従業員は礼儀正しく、あらゆる質問に辛抱強く答えてくれた。",
+"level": 2,
+"derived": [
+"courtesy 名 礼儀"
+],
+"dj": [
+"無礼な",
+"怠惰な",
+"貧欲な"
+],
+"de": [
+"courageous",
+"curious",
+"outrageous"
+]
+},
+{
+"word": "linkage",
+"pos": "名",
+"meaning": "つながり、連結",
+"ipa": "/ˈlɪŋkɪdʒ/",
+"example": "Scientists found a strong linkage between sleep and memory.",
+"form": "linkage",
+"example_ja": "科学者たちは睡眠と記憶の間に強いつながりがあることを発見した。",
+"level": 3,
+"derived": [
+"link 名 つながり"
+],
+"dj": [
+"分離",
+"対立",
+"中断"
+],
+"de": [
+"language",
+"leakage",
+"package"
+]
+},
+{
+"word": "wellness",
+"pos": "名",
+"meaning": "健康(であること)、健康増進",
+"ipa": "/ˈwelnəs/",
+"example": "The company offers a wellness program to help employees stay active.",
+"form": "wellness",
+"example_ja": "その会社は従業員が活動的でいられるよう、健康増進プログラムを提供している。",
+"level": 3,
+"derived": [],
+"dj": [
+"病気",
+"事故",
+"出費"
+],
+"de": [
+"wetness",
+"welfare",
+"witness"
+]
+},
+{
+"word": "crouch",
+"pos": "動",
+"meaning": "しゃがむ、身をかがめる",
+"ipa": "/kraʊtʃ/",
+"example": "The cat crouched low in the grass and waited for the bird.",
+"form": "crouched",
+"example_ja": "猫は草むらで身を低くかがめ、鳥を待ち構えた。",
+"level": 2,
+"derived": [],
+"dj": [
+"跳ね上がる",
+"よじ登る",
+"立ちすくむ"
+],
+"de": [
+"couch",
+"grouch",
+"touch"
+]
+},
+{
+"word": "comb",
+"pos": "名",
+"meaning": "くし",
+"ipa": "/koʊm/",
+"example": "She ran a wooden comb through her long hair before leaving.",
+"form": "comb",
+"example_ja": "彼女は出かける前に、長い髪に木製のくしを通した。",
+"level": 1,
+"derived": [],
+"dj": [
+"はさみ",
+"鏡",
+"ブラシ"
+],
+"de": [
+"tomb",
+"bomb",
+"come"
+]
+},
+{
+"word": "ponderous",
+"pos": "形",
+"meaning": "重苦しい、のろのろした",
+"ipa": "/ˈpɑːndərəs/",
+"example": "The ponderous speech bored the audience and many began to yawn.",
+"form": "ponderous",
+"example_ja": "その重苦しい演説は聴衆を退屈させ、多くの人があくびをし始めた。",
+"level": 3,
+"derived": [
+"ponder 動 〜を熟考する"
+],
+"dj": [
+"軽快な",
+"簡潔な",
+"感動的な"
+],
+"de": [
+"prosperous",
+"porous",
+"pompous"
+]
+},
+{
+"word": "flint",
+"pos": "名",
+"meaning": "火打ち石、燧石",
+"ipa": "/flɪnt/",
+"example": "Early humans used flint to make sharp tools and start fires.",
+"form": "flint",
+"example_ja": "初期の人類は火打ち石を使って鋭い道具を作り、火をおこした。",
+"level": 3,
+"derived": [],
+"dj": [
+"大理石",
+"真珠",
+"琥珀"
+],
+"de": [
+"print",
+"glint",
+"lint"
+]
+},
+{
+"word": "noisily",
+"pos": "副",
+"meaning": "騒々しく、やかましく",
+"ipa": "/ˈnɔɪzɪli/",
+"example": "The students noisily ran down the stairs after the bell rang.",
+"form": "noisily",
+"example_ja": "ベルが鳴ると、生徒たちは騒々しく階段を駆け下りた。",
+"level": 2,
+"derived": [],
+"dj": [
+"静かに",
+"ゆっくりと",
+"上品に"
+],
+"de": [
+"noisy",
+"noise",
+"easily"
+]
+},
+{
+"word": "majestic",
+"pos": "形",
+"meaning": "威厳のある、壮大な",
+"ipa": "/məˈdʒestɪk/",
+"example": "We were amazed by the majestic view of the snow-covered mountains.",
+"form": "majestic",
+"example_ja": "私たちは雪をいただく山々の壮大な眺めに驚嘆した。",
+"level": 2,
+"derived": [
+"majesty 名 威厳"
+],
+"dj": [
+"平凡な",
+"貧弱な",
+"不気味な"
+],
+"de": [
+"magistrate",
+"mystic",
+"maestro"
+]
+},
+{
+"word": "tragic",
+"pos": "形",
+"meaning": "悲劇的な、痛ましい",
+"ipa": "/ˈtrædʒɪk/",
+"example": "The tragic news of the accident shocked the whole town.",
+"form": "tragic",
+"example_ja": "事故の痛ましい知らせに町中が衝撃を受けた。",
+"level": 2,
+"derived": [
+"tragedy 名 悲劇"
+],
+"dj": [
+"喜劇的な",
+"幸運な",
+"平凡な"
+],
+"de": [
+"magic",
+"logic",
+"tragedy"
+]
+},
+{
+"word": "controller",
+"pos": "名",
+"meaning": "管制官、管理者",
+"ipa": "/kənˈtroʊlər/",
+"example": "The air traffic controller guided the plane safely to the runway.",
+"form": "controller",
+"example_ja": "航空管制官は飛行機を滑走路まで安全に誘導した。",
+"level": 2,
+"derived": [],
+"dj": [
+"操縦士",
+"整備士",
+"乗客"
+],
+"de": [
+"control",
+"enroller",
+"patroller"
+]
+},
+{
+"word": "stride",
+"pos": "動",
+"meaning": "大またで歩く",
+"ipa": "/straɪd/",
+"example": "The tall man strode across the room and shook my hand.",
+"form": "strode",
+"example_ja": "背の高いその男は部屋を大またで横切り、私と握手した。",
+"level": 3,
+"derived": [],
+"dj": [
+"よろめく",
+"忍び足で歩く",
+"はいはいする"
+],
+"de": [
+"stripe",
+"strife",
+"strive"
+]
+},
+{
+"word": "larceny",
+"pos": "名",
+"meaning": "窃盗(罪)",
+"ipa": "/ˈlɑːrsni/",
+"example": "He was arrested on a charge of larceny after the shop robbery.",
+"form": "larceny",
+"example_ja": "彼は店の盗難事件の後、窃盗の容疑で逮捕された。",
+"level": 3,
+"derived": [],
+"dj": [
+"詐欺",
+"殺人",
+"放火"
+],
+"de": [
+"lacy",
+"lunacy",
+"legacy"
+]
+},
+{
+"word": "casually",
+"pos": "副",
+"meaning": "何気なく、気軽に",
+"ipa": "/ˈkæʒuəli/",
+"example": "He casually mentioned that he was planning to quit his job.",
+"form": "casually",
+"example_ja": "彼は仕事を辞めるつもりだと、何気なく口にした。",
+"level": 2,
+"derived": [],
+"dj": [
+"厳粛に",
+"慎重に",
+"猛烈に"
+],
+"de": [
+"causally",
+"casual",
+"visually"
+]
+},
+{
+"word": "redress",
+"pos": "名",
+"meaning": "救済、是正、賠償",
+"ipa": "/rɪˈdres/",
+"example": "The victims sought redress through the courts for the unfair treatment.",
+"form": "redress",
+"example_ja": "被害者たちはその不当な扱いに対し、裁判を通じて救済を求めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"処罰",
+"弁解",
+"沈黙"
+],
+"de": [
+"address",
+"regress",
+"distress"
+]
+},
+{
+"word": "extol",
+"pos": "動",
+"meaning": "〜を激賞する、〜を褒めたたえる",
+"ipa": "/ɪkˈstoʊl/",
+"example": "Reviewers extolled the film as a masterpiece of modern cinema.",
+"form": "extolled",
+"example_ja": "批評家たちはその映画を現代映画の傑作だと絶賛した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を酷評する",
+"〜を見逃す",
+"〜を上映する"
+],
+"de": [
+"extoll",
+"extort",
+"extend"
+]
+},
+{
+"word": "millennium",
+"pos": "名",
+"meaning": "千年間、千年紀",
+"ipa": "/mɪˈleniəm/",
+"example": "The city celebrated the start of a new millennium with fireworks.",
+"form": "millennium",
+"example_ja": "その市は新しい千年紀の始まりを花火で祝った。",
+"level": 2,
+"derived": [],
+"dj": [
+"十年間",
+"百年間",
+"百万年"
+],
+"de": [
+"millionaire",
+"millennia",
+"millimeter"
+]
+},
+{
+"word": "prosaic",
+"pos": "形",
+"meaning": "散文的な、味気ない",
+"ipa": "/proʊˈzeɪɪk/",
+"example": "The report described the exciting discovery in prosaic language.",
+"form": "prosaic",
+"example_ja": "その報告書は刺激的な発見を味気ない言葉で述べていた。",
+"level": 3,
+"derived": [
+"prose 名 散文"
+],
+"dj": [
+"詩的な",
+"専門的な",
+"挑発的な"
+],
+"de": [
+"mosaic",
+"prosper",
+"pragmatic"
+]
+},
+{
+"word": "enclave",
+"pos": "名",
+"meaning": "飛び地、孤立した地域",
+"ipa": "/ˈenkleɪv/",
+"example": "The small enclave is surrounded entirely by the territory of another country.",
+"form": "enclave",
+"example_ja": "その小さな飛び地は、完全に別の国の領土に囲まれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"首都",
+"海峡",
+"国境"
+],
+"de": [
+"conclave",
+"enclose",
+"enslave"
+]
+},
+{
+"word": "hallowed",
+"pos": "形",
+"meaning": "神聖な、尊ばれる",
+"ipa": "/ˈhæloʊd/",
+"example": "Tourists were asked to be quiet on the hallowed ground of the temple.",
+"form": "hallowed",
+"example_ja": "観光客は寺の神聖な土地では静かにするよう求められた。",
+"level": 3,
+"derived": [],
+"dj": [
+"汚れた",
+"ありふれた",
+"新しい"
+],
+"de": [
+"hollowed",
+"hallway",
+"hallmark"
+]
+},
+{
+"word": "rotation",
+"pos": "名",
+"meaning": "回転、交代、輪作",
+"ipa": "/roʊˈteɪʃn/",
+"example": "The rotation of the earth causes day and night.",
+"form": "rotation",
+"example_ja": "地球の自転が昼と夜を生み出す。",
+"level": 2,
+"derived": [
+"rotate 動 回転する"
+],
+"dj": [
+"静止",
+"衝突",
+"上昇"
+],
+"de": [
+"relation",
+"notation",
+"ration"
+]
+},
+{
+"word": "fervently",
+"pos": "副",
+"meaning": "熱心に、熱烈に",
+"ipa": "/ˈfɜːrvəntli/",
+"example": "The young activist fervently believed in the cause she fought for.",
+"form": "fervently",
+"example_ja": "その若い活動家は自らが戦う大義を熱烈に信じていた。",
+"level": 3,
+"derived": [
+"fervent 形 熱烈な"
+],
+"dj": [
+"冷淡に",
+"気まぐれに",
+"偶然に"
+],
+"de": [
+"frequently",
+"fluently",
+"currently"
+]
+},
+{
+"word": "mistreat",
+"pos": "動",
+"meaning": "〜を虐待する、〜を粗末に扱う",
+"ipa": "/ˌmɪsˈtriːt/",
+"example": "Anyone who mistreats animals should be punished.",
+"form": "mistreats",
+"example_ja": "動物を虐待する者は罰せられるべきだ。",
+"level": 3,
+"derived": [
+"mistreatment 名 虐待"
+],
+"dj": [
+"〜を可愛がる",
+"〜を治療する",
+"〜を飼育する"
+],
+"de": [
+"mistrust",
+"retreat",
+"mistook"
+]
+},
+{
+"word": "concoct",
+"pos": "動",
+"meaning": "〜を調合する、〜をでっち上げる",
+"ipa": "/kənˈkɑːkt/",
+"example": "He concocted an excuse to avoid going to the dull party.",
+"form": "concocted",
+"example_ja": "彼はそのつまらないパーティーに行かずに済むよう、言い訳をでっち上げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を暴く",
+"〜を忘れる",
+"〜を認める"
+],
+"de": [
+"concert",
+"contact",
+"concept"
+]
+},
+{
+"word": "bowel",
+"pos": "名",
+"meaning": "腸",
+"ipa": "/ˈbaʊəl/",
+"example": "The doctor said the pain was caused by a problem in her bowel.",
+"form": "bowel",
+"example_ja": "医者は、その痛みは彼女の腸の問題が原因だと言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"肺",
+"肝臓",
+"骨"
+],
+"de": [
+"towel",
+"vowel",
+"bowl"
+]
+},
+{
+"word": "meander",
+"pos": "動",
+"meaning": "曲がりくねって流れる、さまよう",
+"ipa": "/miˈændər/",
+"example": "The river meanders through the valley before reaching the sea.",
+"form": "meanders",
+"example_ja": "川は谷間を曲がりくねって流れてから海に達する。",
+"level": 3,
+"derived": [],
+"dj": [
+"まっすぐ進む",
+"激しく落ちる",
+"凍る"
+],
+"de": [
+"commander",
+"meadow",
+"mender"
+]
+},
+{
+"word": "drawing",
+"pos": "名",
+"meaning": "絵、素描、製図",
+"ipa": "/ˈdrɔːɪŋ/",
+"example": "The child hung her drawing of the family on the refrigerator door.",
+"form": "drawing",
+"example_ja": "その子は家族を描いた絵を冷蔵庫のドアに貼った。",
+"level": 1,
+"derived": [],
+"dj": [
+"写真",
+"彫刻",
+"楽譜"
+],
+"de": [
+"drowning",
+"growing",
+"drawling"
+]
+},
+{
+"word": "cursory",
+"pos": "形",
+"meaning": "ざっとした、おざなりの",
+"ipa": "/ˈkɜːrsəri/",
+"example": "He gave the report only a cursory glance before the meeting.",
+"form": "cursory",
+"example_ja": "彼は会議の前に、その報告書をざっと見ただけだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"綿密な",
+"批判的な",
+"最終的な"
+],
+"de": [
+"cursor",
+"cursive",
+"curry"
+]
+},
+{
+"word": "explorer",
+"pos": "名",
+"meaning": "探検家",
+"ipa": "/ɪkˈsplɔːrər/",
+"example": "The explorer spent two years traveling through the Amazon jungle.",
+"form": "explorer",
+"example_ja": "その探検家は2年間アマゾンの密林を旅して過ごした。",
+"level": 2,
+"derived": [
+"explore 動 〜を探検する"
+],
+"dj": [
+"観光客",
+"研究者",
+"難民"
+],
+"de": [
+"exploder",
+"explosive",
+"exporter"
+]
+},
+{
+"word": "enclosure",
+"pos": "名",
+"meaning": "囲い地、同封物",
+"ipa": "/ɪnˈkloʊʒər/",
+"example": "The zoo built a new enclosure for the young elephants.",
+"form": "enclosure",
+"example_ja": "動物園は子どものゾウのために新しい囲い地を造った。",
+"level": 3,
+"derived": [
+"enclose 動 〜を囲む"
+],
+"dj": [
+"出入口",
+"展望台",
+"倉庫"
+],
+"de": [
+"closure",
+"disclosure",
+"exposure"
+]
+},
+{
+"word": "giddy",
+"pos": "形",
+"meaning": "目まいがする、浮かれた",
+"ipa": "/ˈɡɪdi/",
+"example": "The tall building made her feel giddy when she looked down.",
+"form": "giddy",
+"example_ja": "その高い建物から下を見て、彼女は目まいがした。",
+"level": 3,
+"derived": [],
+"dj": [
+"冷静な",
+"頑丈な",
+"眠い"
+],
+"de": [
+"gaudy",
+"gifted",
+"gritty"
+]
+},
+{
+"word": "veer",
+"pos": "動",
+"meaning": "急に向きを変える、それる",
+"ipa": "/vɪr/",
+"example": "The car suddenly veered to the left and hit the fence.",
+"form": "veered",
+"example_ja": "車は急に左にそれ、柵にぶつかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"まっすぐ進む",
+"止まる",
+"下がる"
+],
+"de": [
+"beer",
+"deer",
+"steer"
+]
+},
+{
+"word": "publicize",
+"pos": "動",
+"meaning": "〜を宣伝する、〜を公表する",
+"ipa": "/ˈpʌblɪsaɪz/",
+"example": "The band used social media to publicize their new album.",
+"form": "publicize",
+"example_ja": "そのバンドは新しいアルバムを宣伝するためにSNSを使った。",
+"level": 3,
+"derived": [
+"publicity 名 宣伝"
+],
+"dj": [
+"〜を禁止する",
+"〜を隠す",
+"〜を批判する"
+],
+"de": [
+"publicly",
+"publicist",
+"publish"
+]
+},
+{
+"word": "vociferous",
+"pos": "形",
+"meaning": "声高な、騒々しい",
+"ipa": "/voʊˈsɪfərəs/",
+"example": "A vociferous minority opposed the plan at the public meeting.",
+"form": "vociferous",
+"example_ja": "少数の声高な人々が公開集会でその計画に反対した。",
+"level": 3,
+"derived": [],
+"dj": [
+"無口な",
+"協力的な",
+"穏やかな"
+],
+"de": [
+"ferocious",
+"voracious",
+"viscous"
+]
+},
+{
+"word": "fume",
+"pos": "動",
+"meaning": "激怒する、煙を出す",
+"ipa": "/fjuːm/",
+"example": "He was fuming when he found out his bike had been stolen.",
+"form": "fuming",
+"example_ja": "彼は自転車が盗まれたと知って激怒していた。",
+"level": 3,
+"derived": [
+"fumes 名 (有毒な)煙"
+],
+"dj": [
+"喜ぶ",
+"感謝する",
+"あきらめる"
+],
+"de": [
+"fuse",
+"flume",
+"plume"
+]
+},
+{
+"word": "perplexed",
+"pos": "形",
+"meaning": "当惑した、困惑した",
+"ipa": "/pərˈplekst/",
+"example": "The tourists looked perplexed as they studied the complicated subway map.",
+"form": "perplexed",
+"example_ja": "観光客たちは複雑な地下鉄の路線図を見て当惑した様子だった。",
+"level": 3,
+"derived": [
+"perplex 動 〜を当惑させる"
+],
+"dj": [
+"確信した",
+"うんざりした",
+"落ち着いた"
+],
+"de": [
+"perplexing",
+"complex",
+"prolix"
+]
+},
+{
+"word": "strand",
+"pos": "名",
+"meaning": "より糸、1本の糸、浜辺",
+"ipa": "/strænd/",
+"example": "A single strand of hair was found on the jacket.",
+"form": "strand",
+"example_ja": "その上着から髪の毛が1本見つかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"ボタン",
+"刺繍",
+"ポケット"
+],
+"de": [
+"stand",
+"strain",
+"brand"
+]
+},
+{
+"word": "repertoire",
+"pos": "名",
+"meaning": "持ち曲、演目、レパートリー",
+"ipa": "/ˈrepərtwɑːr/",
+"example": "The pianist has a large repertoire of both classical and modern pieces.",
+"form": "repertoire",
+"example_ja": "そのピアニストはクラシックと現代の両方の曲目を数多く持っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"楽器",
+"楽譜",
+"聴衆"
+],
+"de": [
+"repository",
+"reporter",
+"repertory"
+]
+},
+{
+"word": "outlandish",
+"pos": "形",
+"meaning": "奇抜な、風変わりな",
+"ipa": "/aʊtˈlændɪʃ/",
+"example": "She wore an outlandish hat covered with feathers and flowers.",
+"form": "outlandish",
+"example_ja": "彼女は羽と花で覆われた奇抜な帽子をかぶっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"地味な",
+"実用的な",
+"伝統的な"
+],
+"de": [
+"outlaw",
+"outlined",
+"outdated"
+]
+},
+{
+"word": "feud",
+"pos": "名",
+"meaning": "(長期にわたる)不和、確執",
+"ipa": "/fjuːd/",
+"example": "The two families have been locked in a bitter feud for three generations.",
+"form": "feud",
+"example_ja": "その二つの家族は三世代にわたって激しい確執を続けている。",
+"level": 3,
+"derived": [],
+"dj": [
+"友情",
+"契約",
+"結婚"
+],
+"de": [
+"food",
+"fuel",
+"feed"
+]
+},
+{
+"word": "fastidious",
+"pos": "形",
+"meaning": "気難しい、細部にこだわる",
+"ipa": "/fæˈstɪdiəs/",
+"example": "She is fastidious about keeping her desk clean and tidy.",
+"form": "fastidious",
+"example_ja": "彼女は机をきれいに整頓しておくことにとても細かい。",
+"level": 3,
+"derived": [],
+"dj": [
+"大雑把な",
+"寛大な",
+"無関心な"
+],
+"de": [
+"insidious",
+"hideous",
+"fabulous"
+]
+},
+{
+"word": "cavalry",
+"pos": "名",
+"meaning": "騎兵隊",
+"ipa": "/ˈkævlri/",
+"example": "The cavalry charged across the field and scattered the enemy soldiers.",
+"form": "cavalry",
+"example_ja": "騎兵隊は野原を突進し、敵兵を散り散りにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"海軍",
+"空軍",
+"看護団"
+],
+"de": [
+"calvary",
+"cavity",
+"chivalry"
+]
+},
+{
+"word": "cloudy",
+"pos": "形",
+"meaning": "曇った、濁った",
+"ipa": "/ˈklaʊdi/",
+"example": "It was cloudy all day, so we could not see the stars.",
+"form": "cloudy",
+"example_ja": "一日中曇っていたので、星は見えなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"晴れた",
+"凍った",
+"蒸し暑い"
+],
+"de": [
+"loudly",
+"cloudless",
+"crowded"
+]
+},
+{
+"word": "cardigan",
+"pos": "名",
+"meaning": "カーディガン",
+"ipa": "/ˈkɑːrdɪɡən/",
+"example": "She wore a thick cardigan over her blouse because the room was cold.",
+"form": "cardigan",
+"example_ja": "部屋が寒かったので、彼女はブラウスの上に厚手のカーディガンを着ていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"手袋",
+"帽子",
+"靴下"
+],
+"de": [
+"cardinal",
+"cartoon",
+"carton"
+]
+},
+{
+"word": "medicinal",
+"pos": "形",
+"meaning": "薬効のある、薬用の",
+"ipa": "/məˈdɪsnəl/",
+"example": "The leaves of this plant have medicinal properties.",
+"form": "medicinal",
+"example_ja": "この植物の葉には薬効がある。",
+"level": 3,
+"derived": [
+"medicine 名 薬"
+],
+"dj": [
+"有毒な",
+"観賞用の",
+"食用の"
+],
+"de": [
+"medical",
+"medieval",
+"medicine"
+]
+},
+{
+"word": "practice",
+"pos": "名",
+"meaning": "練習、慣習、実践",
+"ipa": "/ˈpræktɪs/",
+"example": "With enough practice, anyone can learn to play the piano well.",
+"form": "practice",
+"example_ja": "十分に練習すれば、誰でもピアノを上手に弾けるようになる。",
+"level": 1,
+"derived": [
+"practical 形 実用的な"
+],
+"dj": [
+"休憩",
+"宿題",
+"観察"
+],
+"de": [
+"practical",
+"prejudice",
+"premise"
+]
+},
+{
+"word": "banish",
+"pos": "動",
+"meaning": "〜を追放する、〜を追い払う",
+"ipa": "/ˈbænɪʃ/",
+"example": "The king decided to banish the traitor from the country forever.",
+"form": "banish",
+"example_ja": "王はその裏切り者を永久に国外へ追放することにした。",
+"level": 3,
+"derived": [
+"banishment 名 追放"
+],
+"dj": [
+"〜を迎える",
+"〜を招待する",
+"〜を昇進させる"
+],
+"de": [
+"vanish",
+"punish",
+"finish"
+]
+},
+{
+"word": "preceding",
+"pos": "形",
+"meaning": "前の、先行する",
+"ipa": "/prɪˈsiːdɪŋ/",
+"example": "The preceding chapter describes the causes of the war.",
+"form": "preceding",
+"example_ja": "前の章では戦争の原因が述べられている。",
+"level": 2,
+"derived": [
+"precede 動 〜に先立つ"
+],
+"dj": [
+"次の",
+"最終の",
+"別の"
+],
+"de": [
+"proceeding",
+"receding",
+"presiding"
+]
+},
+{
+"word": "crate",
+"pos": "名",
+"meaning": "木枠、運搬用の箱",
+"ipa": "/kreɪt/",
+"example": "The farmer loaded a crate of apples onto the truck.",
+"form": "crate",
+"example_ja": "農家の人はリンゴの入った木箱をトラックに積み込んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"封筒",
+"財布",
+"皿"
+],
+"de": [
+"create",
+"grate",
+"crater"
+]
+},
+{
+"word": "axle",
+"pos": "名",
+"meaning": "車軸",
+"ipa": "/ˈæksl/",
+"example": "The cart stopped when its axle suddenly cracked.",
+"form": "axle",
+"example_ja": "その荷車は車軸が突然割れて止まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"ハンドル",
+"窓",
+"座席"
+],
+"de": [
+"ankle",
+"axis",
+"uncle"
+]
+},
+{
+"word": "decidedly",
+"pos": "副",
+"meaning": "明らかに、断固として",
+"ipa": "/dɪˈsaɪdɪdli/",
+"example": "The weather this summer has been decidedly cooler than usual.",
+"form": "decidedly",
+"example_ja": "今年の夏の天気は例年より明らかに涼しい。",
+"level": 3,
+"derived": [],
+"dj": [
+"おそらく",
+"ほとんど",
+"わずかに"
+],
+"de": [
+"decimal",
+"decently",
+"deciding"
+]
+},
+{
+"word": "skip",
+"pos": "動",
+"meaning": "〜を飛ばす、〜を抜かす、軽く跳ねる",
+"ipa": "/skɪp/",
+"example": "Don't skip breakfast if you want to concentrate in class.",
+"form": "skip",
+"example_ja": "授業に集中したいなら、朝食を抜いてはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を暗記する",
+"〜を作る",
+"〜を捨てる"
+],
+"de": [
+"ship",
+"slip",
+"skid"
+]
+},
+{
+"word": "aqueduct",
+"pos": "名",
+"meaning": "水道橋、導水路",
+"ipa": "/ˈækwədʌkt/",
+"example": "The Romans built a long aqueduct to carry water to the city.",
+"form": "aqueduct",
+"example_ja": "ローマ人は都市に水を運ぶために長い水道橋を築いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"城壁",
+"灯台",
+"闘技場"
+],
+"de": [
+"viaduct",
+"conduct",
+"aquatic"
+]
+},
+{
+"word": "ecstasy",
+"pos": "名",
+"meaning": "恍惚、有頂天",
+"ipa": "/ˈekstəsi/",
+"example": "The fans screamed in ecstasy when the singer appeared on stage.",
+"form": "ecstasy",
+"example_ja": "歌手がステージに現れると、ファンは有頂天になって叫んだ。",
+"level": 3,
+"derived": [
+"ecstatic 形 有頂天の"
+],
+"dj": [
+"絶望",
+"退屈",
+"嫌悪"
+],
+"de": [
+"ecstatic",
+"extra",
+"ecology"
+]
+},
+{
+"word": "knotty",
+"pos": "形",
+"meaning": "込み入った、厄介な",
+"ipa": "/ˈnɑːti/",
+"example": "The committee struggled to solve the knotty problem of funding.",
+"form": "knotty",
+"example_ja": "委員会は資金調達という厄介な問題を解決しようと苦労した。",
+"level": 3,
+"derived": [],
+"dj": [
+"単純な",
+"些細な",
+"愉快な"
+],
+"de": [
+"naughty",
+"notify",
+"nasty"
+]
+},
+{
+"word": "missionary",
+"pos": "名",
+"meaning": "宣教師",
+"ipa": "/ˈmɪʃəneri/",
+"example": "The missionary spent forty years teaching in remote villages.",
+"form": "missionary",
+"example_ja": "その宣教師は人里離れた村で40年間教え続けた。",
+"level": 3,
+"derived": [
+"mission 名 使命"
+],
+"dj": [
+"科学者",
+"兵士",
+"商人"
+],
+"de": [
+"millionaire",
+"militarism",
+"secretary"
+]
+},
+{
+"word": "sheriff",
+"pos": "名",
+"meaning": "保安官",
+"ipa": "/ˈʃerɪf/",
+"example": "The sheriff arrested the thief outside the small town bank.",
+"form": "sheriff",
+"example_ja": "保安官は小さな町の銀行の外でその泥棒を逮捕した。",
+"level": 2,
+"derived": [],
+"dj": [
+"消防士",
+"市長",
+"裁判官"
+],
+"de": [
+"shelf",
+"sheriffs",
+"sherry"
+]
+},
+{
+"word": "ribbon",
+"pos": "名",
+"meaning": "リボン、帯状のもの",
+"ipa": "/ˈrɪbən/",
+"example": "She tied a red ribbon around the gift box.",
+"form": "ribbon",
+"example_ja": "彼女は贈り物の箱に赤いリボンを結んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"ボタン",
+"針",
+"レース編みの針"
+],
+"de": [
+"bribe",
+"rabbit",
+"rubbing"
+]
+},
+{
+"word": "hopelessly",
+"pos": "副",
+"meaning": "絶望的に、どうしようもなく",
+"ipa": "/ˈhoʊpləsli/",
+"example": "He was hopelessly lost in the maze of narrow streets.",
+"form": "hopelessly",
+"example_ja": "彼は狭い路地の迷路で完全に道に迷っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"楽しそうに",
+"用心深く",
+"無事に"
+],
+"de": [
+"helplessly",
+"hopefully",
+"carelessly"
+]
+},
+{
+"word": "rewrite",
+"pos": "動",
+"meaning": "〜を書き直す",
+"ipa": "/riːˈraɪt/",
+"example": "The teacher asked him to rewrite the essay with fewer mistakes.",
+"form": "rewrite",
+"example_ja": "先生は彼に、間違いを減らして小論文を書き直すよう言った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を暗唱する",
+"〜を消す",
+"〜を発送する"
+],
+"de": [
+"rewind",
+"rewire",
+"reside"
+]
+},
+{
+"word": "reassess",
+"pos": "動",
+"meaning": "〜を再評価する、〜を見直す",
+"ipa": "/ˌriːəˈses/",
+"example": "The committee agreed to reassess the risks before starting the project.",
+"form": "reassess",
+"example_ja": "委員会は計画を始める前にリスクを再評価することで合意した。",
+"level": 3,
+"derived": [
+"reassessment 名 再評価"
+],
+"dj": [
+"〜を無視する",
+"〜を受け入れる",
+"〜を延期する"
+],
+"de": [
+"reassert",
+"assess",
+"reassure"
+]
+},
+{
+"word": "indelible",
+"pos": "形",
+"meaning": "消えない、忘れられない",
+"ipa": "/ɪnˈdeləbl/",
+"example": "The trip left an indelible impression on the young traveler.",
+"form": "indelible",
+"example_ja": "その旅は若い旅行者に消えない印象を残した。",
+"level": 3,
+"derived": [],
+"dj": [
+"はかない",
+"弱い",
+"一時的な"
+],
+"de": [
+"indelicate",
+"indecisive",
+"incredible"
+]
+},
+{
+"word": "religious",
+"pos": "形",
+"meaning": "宗教の、信心深い",
+"ipa": "/rɪˈlɪdʒəs/",
+"example": "Many religious festivals are held in the town throughout the year.",
+"form": "religious",
+"example_ja": "その町では一年を通して多くの宗教的な祭りが開かれる。",
+"level": 1,
+"derived": [
+"religion 名 宗教"
+],
+"dj": [
+"世俗の",
+"科学の",
+"軍事の"
+],
+"de": [
+"prestigious",
+"precious",
+"religion"
+]
+},
+{
+"word": "backfire",
+"pos": "動",
+"meaning": "裏目に出る、逆効果になる",
+"ipa": "/ˌbækˈfaɪər/",
+"example": "His plan to surprise her backfired and she became very upset.",
+"form": "backfired",
+"example_ja": "彼女を驚かせようという彼の計画は裏目に出て、彼女はひどく腹を立てた。",
+"level": 3,
+"derived": [],
+"dj": [
+"成功する",
+"延期される",
+"気づかれる"
+],
+"de": [
+"backup",
+"backward",
+"wildfire"
+]
+},
+{
+"word": "flop",
+"pos": "動",
+"meaning": "どさっと倒れ込む、大失敗する",
+"ipa": "/flɑːp/",
+"example": "After the long hike, he flopped onto the sofa and fell asleep.",
+"form": "flopped",
+"example_ja": "長いハイキングの後、彼はソファにどさっと倒れ込んで眠ってしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"ぴょんと跳ぶ",
+"すっと立つ",
+"駆け抜ける"
+],
+"de": [
+"flip",
+"slop",
+"flap"
+]
+},
+{
+"word": "interim",
+"pos": "形",
+"meaning": "暫定的な、中間の",
+"ipa": "/ˈɪntərɪm/",
+"example": "An interim manager was chosen until a permanent director was found.",
+"form": "interim",
+"example_ja": "正式な責任者が見つかるまで暫定の管理者が選ばれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"永続的な",
+"最終的な",
+"名誉の"
+],
+"de": [
+"interior",
+"intern",
+"interval"
+]
+},
+{
+"word": "ameliorate",
+"pos": "動",
+"meaning": "〜を改善する、〜を向上させる",
+"ipa": "/əˈmiːliəreɪt/",
+"example": "New policies were introduced to ameliorate the living conditions of workers.",
+"form": "ameliorate",
+"example_ja": "労働者の生活環境を改善するために新しい政策が導入された。",
+"level": 3,
+"derived": [
+"amelioration 名 改善"
+],
+"dj": [
+"〜を悪化させる",
+"〜を禁止する",
+"〜を延期する"
+],
+"de": [
+"accelerate",
+"deliberate",
+"elaborate"
+]
+},
+{
+"word": "preacher",
+"pos": "名",
+"meaning": "説教師、牧師",
+"ipa": "/ˈpriːtʃər/",
+"example": "The preacher spoke about kindness to a full church on Sunday.",
+"form": "preacher",
+"example_ja": "牧師は日曜日、満員の教会で親切について語った。",
+"level": 3,
+"derived": [
+"preach 動 〜を説く"
+],
+"dj": [
+"看護師",
+"弁護士",
+"裁判官"
+],
+"de": [
+"teacher",
+"reach",
+"creature"
+]
+},
+{
+"word": "crayon",
+"pos": "名",
+"meaning": "クレヨン",
+"ipa": "/ˈkreɪɑːn/",
+"example": "The little girl drew a house with a red crayon.",
+"form": "crayon",
+"example_ja": "その女の子は赤いクレヨンで家の絵を描いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"絵筆",
+"消しゴム",
+"定規"
+],
+"de": [
+"crayfish",
+"cray",
+"crane"
+]
+},
+{
+"word": "plumage",
+"pos": "名",
+"meaning": "羽毛",
+"ipa": "/ˈpluːmɪdʒ/",
+"example": "The male peacock displays its bright plumage to attract a mate.",
+"form": "plumage",
+"example_ja": "雄のクジャクは相手を引きつけるために鮮やかな羽毛を広げる。",
+"level": 3,
+"derived": [],
+"dj": [
+"くちばし",
+"卵の殻",
+"巣"
+],
+"de": [
+"plumber",
+"package",
+"passage"
+]
+},
+{
+"word": "wobbly",
+"pos": "形",
+"meaning": "ぐらぐらする、不安定な",
+"ipa": "/ˈwɑːbli/",
+"example": "I sat down on a wobbly chair and nearly fell over.",
+"form": "wobbly",
+"example_ja": "私はぐらぐらする椅子に座って、転びそうになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"頑丈な",
+"新しい",
+"重い"
+],
+"de": [
+"wobble",
+"bubbly",
+"wooden"
+]
+},
+{
+"word": "surname",
+"pos": "名",
+"meaning": "姓、名字",
+"ipa": "/ˈsɜːrneɪm/",
+"example": "Please write your surname in capital letters on the form.",
+"form": "surname",
+"example_ja": "用紙に姓を大文字で書いてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"住所",
+"年齢",
+"職業"
+],
+"de": [
+"surplus",
+"nickname",
+"surface"
+]
+},
+{
+"word": "sometime",
+"pos": "副",
+"meaning": "いつか、そのうち",
+"ipa": "/ˈsʌmtaɪm/",
+"example": "Let's have lunch together sometime next week.",
+"form": "sometime",
+"example_ja": "来週のいつか、一緒に昼食を食べましょう。",
+"level": 2,
+"derived": [],
+"dj": [
+"決して",
+"たちまち",
+"いつも"
+],
+"de": [
+"sometimes",
+"something",
+"sunshine"
+]
+},
+{
+"word": "clockwork",
+"pos": "名",
+"meaning": "時計仕掛け、規則正しいこと",
+"ipa": "/ˈklɑːkwɜːrk/",
+"example": "The new system ran like clockwork from the very first day of the project.",
+"form": "clockwork",
+"example_ja": "その新システムはプロジェクト初日から時計仕掛けのように正確に動いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"混乱",
+"故障",
+"偶然"
+],
+"de": [
+"clockwise",
+"framework",
+"network"
+]
+},
+{
+"word": "aura",
+"pos": "名",
+"meaning": "オーラ、独特の気配",
+"ipa": "/ˈɔːrə/",
+"example": "The old house had a strange aura that made visitors uneasy.",
+"form": "aura",
+"example_ja": "その古い家には、訪れる人を不安にさせる奇妙な気配があった。",
+"level": 3,
+"derived": [],
+"dj": [
+"外観",
+"値段",
+"騒音"
+],
+"de": [
+"aural",
+"arena",
+"area"
+]
+},
+{
+"word": "carefully",
+"pos": "副",
+"meaning": "注意深く、慎重に",
+"ipa": "/ˈkerfəli/",
+"example": "Please read the instructions carefully before you start the experiment.",
+"form": "carefully",
+"example_ja": "実験を始める前に、説明書を注意深く読んでください。",
+"level": 1,
+"derived": [],
+"dj": [
+"大胆に",
+"不注意に",
+"急いで"
+],
+"de": [
+"carelessly",
+"fearfully",
+"gracefully"
+]
+},
+{
+"word": "duel",
+"pos": "名",
+"meaning": "決闘、一騎打ち",
+"ipa": "/ˈduːəl/",
+"example": "The two men settled their quarrel with a duel at dawn.",
+"form": "duel",
+"example_ja": "二人の男は夜明けの決闘でけんかに決着をつけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"協定",
+"結婚式",
+"乾杯"
+],
+"de": [
+"dual",
+"fuel",
+"jewel"
+]
+},
+{
+"word": "painfully",
+"pos": "副",
+"meaning": "痛々しく、ひどく",
+"ipa": "/ˈpeɪnfəli/",
+"example": "The little boy was painfully shy and rarely spoke to strangers.",
+"form": "painfully",
+"example_ja": "その男の子はひどく内気で、知らない人にはほとんど話しかけなかった。",
+"level": 2,
+"derived": [
+"painful 形 痛い"
+],
+"dj": [
+"軽やかに",
+"堂々と",
+"偶然に"
+],
+"de": [
+"faithfully",
+"peacefully",
+"carefully"
+]
+},
+{
+"word": "booklet",
+"pos": "名",
+"meaning": "小冊子、パンフレット",
+"ipa": "/ˈbʊklət/",
+"example": "Please read the safety booklet before you start using the machine.",
+"form": "booklet",
+"example_ja": "機械を使い始める前に、安全に関する小冊子を読んでください。",
+"level": 1,
+"derived": [],
+"dj": [
+"時刻表",
+"切手",
+"封筒"
+],
+"de": [
+"bracelet",
+"bullet",
+"outlet"
+]
+},
+{
+"word": "nicely",
+"pos": "副",
+"meaning": "うまく、親切に、見事に",
+"ipa": "/ˈnaɪsli/",
+"example": "The new software works nicely on both old and new computers.",
+"form": "nicely",
+"example_ja": "その新しいソフトは、古いパソコンでも新しいパソコンでもうまく動く。",
+"level": 1,
+"derived": [],
+"dj": [
+"ひどく",
+"まれに",
+"激しく"
+],
+"de": [
+"nice",
+"nicety",
+"precisely"
+]
+},
+{
+"word": "engulf",
+"pos": "動",
+"meaning": "〜を飲み込む、〜を巻き込む",
+"ipa": "/ɪnˈɡʌlf/",
+"example": "Flames quickly engulfed the old wooden house.",
+"form": "engulfed",
+"example_ja": "炎はまたたく間に古い木造家屋を飲み込んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を守る",
+"〜を避ける",
+"〜を解放する"
+],
+"de": [
+"gulf",
+"indulge",
+"enroll"
+]
+},
+{
+"word": "seagull",
+"pos": "名",
+"meaning": "カモメ",
+"ipa": "/ˈsiːɡʌl/",
+"example": "A seagull landed on the railing and stared at our sandwiches.",
+"form": "seagull",
+"example_ja": "カモメが手すりにとまり、私たちのサンドイッチをじっと見つめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ツバメ",
+"ハト",
+"カラス"
+],
+"de": [
+"seashell",
+"eagle",
+"seal"
+]
+},
+{
+"word": "gladly",
+"pos": "副",
+"meaning": "喜んで、快く",
+"ipa": "/ˈɡlædli/",
+"example": "I would gladly help you with your homework this evening.",
+"form": "gladly",
+"example_ja": "今晩なら喜んで宿題を手伝ってあげるよ。",
+"level": 1,
+"derived": [
+"glad 形 うれしい"
+],
+"dj": [
+"しぶしぶ",
+"めったに",
+"偶然に"
+],
+"de": [
+"badly",
+"madly",
+"sadly"
+]
+},
+{
+"word": "gable",
+"pos": "名",
+"meaning": "切妻、破風",
+"ipa": "/ˈɡeɪbl/",
+"example": "A small window was set high in the gable of the old barn.",
+"form": "gable",
+"example_ja": "古い納屋の切妻の高い位置に小さな窓がついていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"土台",
+"床",
+"煙突"
+],
+"de": [
+"table",
+"cable",
+"fable"
+]
+},
+{
+"word": "wrangle",
+"pos": "動",
+"meaning": "言い争う、口論する",
+"ipa": "/ˈræŋɡl/",
+"example": "The two parties continued to wrangle over the budget for weeks.",
+"form": "wrangle",
+"example_ja": "二つの政党は何週間も予算をめぐって言い争い続けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"同意する",
+"投票する",
+"休戦する"
+],
+"de": [
+"angle",
+"wrestle",
+"tangle"
+]
+},
+{
+"word": "budge",
+"pos": "動",
+"meaning": "少し動く、意見を変える",
+"ipa": "/bʌdʒ/",
+"example": "The heavy door would not budge no matter how hard we pushed.",
+"form": "budge",
+"example_ja": "どんなに強く押しても、その重いドアはびくともしなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"くるくる回る",
+"崩れ落ちる",
+"開く"
+],
+"de": [
+"badge",
+"bulge",
+"fudge"
+]
+},
+{
+"word": "sunlight",
+"pos": "名",
+"meaning": "日光",
+"ipa": "/ˈsʌnlaɪt/",
+"example": "Plants need plenty of sunlight and water to grow well.",
+"form": "sunlight",
+"example_ja": "植物がよく育つには、十分な日光と水が必要だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"月光",
+"電灯",
+"暗闇"
+],
+"de": [
+"sunrise",
+"moonlight",
+"sunshine"
+]
+},
+{
+"word": "avatar",
+"pos": "名",
+"meaning": "分身、アバター",
+"ipa": "/ˈævətɑːr/",
+"example": "Players choose an avatar to represent them in the online game.",
+"form": "avatar",
+"example_ja": "プレーヤーはオンラインゲームで自分を表すアバターを選ぶ。",
+"level": 3,
+"derived": [],
+"dj": [
+"敵",
+"景品",
+"背景"
+],
+"de": [
+"aviator",
+"guitar",
+"avenue"
+]
+},
+{
+"word": "sneak",
+"pos": "動",
+"meaning": "こっそり行く、〜をこっそり持ち込む",
+"ipa": "/sniːk/",
+"example": "The boy sneaked out of the house after his parents fell asleep.",
+"form": "sneaked",
+"example_ja": "少年は両親が寝入った後、こっそり家を抜け出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"堂々と入る",
+"大声で叫ぶ",
+"走り回る"
+],
+"de": [
+"speak",
+"snack",
+"sneeze"
+]
+},
+{
+"word": "congenial",
+"pos": "形",
+"meaning": "気心の合う、快適な",
+"ipa": "/kənˈdʒiːniəl/",
+"example": "The hotel offers a congenial atmosphere for travelers who want to relax.",
+"form": "congenial",
+"example_ja": "そのホテルはくつろぎたい旅行者に快適な雰囲気を提供している。",
+"level": 3,
+"derived": [],
+"dj": [
+"険悪な",
+"厳格な",
+"不便な"
+],
+"de": [
+"congenital",
+"genial",
+"general"
+]
+},
+{
+"word": "jackpot",
+"pos": "名",
+"meaning": "大当たり、大賞金",
+"ipa": "/ˈdʒækpɑːt/",
+"example": "A young farmer won the jackpot in the national lottery last week.",
+"form": "jackpot",
+"example_ja": "先週、ある若い農夫が全国宝くじで大当たりを引いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"罰金",
+"損失",
+"会費"
+],
+"de": [
+"jacket",
+"pot",
+"teapot"
+]
+},
+{
+"word": "balk",
+"pos": "動",
+"meaning": "ためらう、尻込みする",
+"ipa": "/bɔːk/",
+"example": "Many investors balk at the idea of putting money into such a risky project.",
+"form": "balk",
+"example_ja": "多くの投資家はそんな危険な事業に資金を投じることをためらう。",
+"level": 3,
+"derived": [],
+"dj": [
+"賛成する",
+"殺到する",
+"微笑む"
+],
+"de": [
+"walk",
+"bark",
+"talk"
+]
+},
+{
+"word": "quadruple",
+"pos": "動",
+"meaning": "4倍になる、〜を4倍にする",
+"ipa": "/kwɑːˈdruːpl/",
+"example": "The company's profits quadrupled within five years.",
+"form": "quadrupled",
+"example_ja": "その会社の利益は5年以内に4倍になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"半分になる",
+"安定する",
+"消滅する"
+],
+"de": [
+"quadrant",
+"quadruped",
+"quarrel"
+]
+},
+{
+"word": "queasy",
+"pos": "形",
+"meaning": "吐き気がする、不安な",
+"ipa": "/ˈkwiːzi/",
+"example": "The rough sea made several passengers feel queasy.",
+"form": "queasy",
+"example_ja": "荒れた海のせいで、気分が悪くなった乗客が何人かいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"元気な",
+"眠い",
+"誇らしい"
+],
+"de": [
+"easy",
+"cheesy",
+"breezy"
+]
+},
+{
+"word": "wean",
+"pos": "動",
+"meaning": "〜を乳離れさせる、〜を(悪習から)徐々に引き離す",
+"ipa": "/wiːn/",
+"example": "He tried to wean himself off sugary drinks and drink more water.",
+"form": "wean",
+"example_ja": "彼は甘い飲み物をやめて、もっと水を飲むようにしようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に執着させる",
+"〜を甘やかす",
+"〜を養子にする"
+],
+"de": [
+"mean",
+"weed",
+"wane"
+]
+},
+{
+"word": "irreplaceable",
+"pos": "形",
+"meaning": "かけがえのない",
+"ipa": "/ˌɪrɪˈpleɪsəbl/",
+"example": "Her grandmother's letters are irreplaceable to her.",
+"form": "irreplaceable",
+"example_ja": "祖母の手紙は彼女にとってかけがえのないものだ。",
+"level": 3,
+"derived": [
+"replace 動 〜に取って代わる"
+],
+"dj": [
+"ありふれた",
+"安価な",
+"一時的な"
+],
+"de": [
+"replaceable",
+"irreparable",
+"irresistible"
+]
+},
+{
+"word": "woeful",
+"pos": "形",
+"meaning": "悲惨な、嘆かわしい",
+"ipa": "/ˈwoʊfl/",
+"example": "The team gave a woeful performance and lost by thirty points.",
+"form": "woeful",
+"example_ja": "そのチームは嘆かわしい出来で、30点差で負けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"見事な",
+"平凡な",
+"感動的な"
+],
+"de": [
+"doleful",
+"wasteful",
+"wonderful"
+]
+},
+{
+"word": "genteel",
+"pos": "形",
+"meaning": "上品ぶった、育ちのよい",
+"ipa": "/dʒenˈtiːl/",
+"example": "The old lady lived in a genteel neighborhood by the sea.",
+"form": "genteel",
+"example_ja": "その老婦人は海辺の上品な地区に住んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"粗野な",
+"貧しい",
+"騒がしい"
+],
+"de": [
+"gentle",
+"gentile",
+"gentry"
+]
+},
+{
+"word": "nominally",
+"pos": "副",
+"meaning": "名目上、名ばかり",
+"ipa": "/ˈnɑːmɪnəli/",
+"example": "The company is nominally independent but is controlled by its parent firm.",
+"form": "nominally",
+"example_ja": "その会社は名目上は独立しているが、親会社に支配されている。",
+"level": 3,
+"derived": [],
+"dj": [
+"実質的に",
+"偶然に",
+"完全に"
+],
+"de": [
+"nominal",
+"optionally",
+"normally"
+]
+},
+{
+"word": "rustic",
+"pos": "形",
+"meaning": "素朴な、田舎風の",
+"ipa": "/ˈrʌstɪk/",
+"example": "We stayed in a rustic cabin with a wooden table and a stove.",
+"form": "rustic",
+"example_ja": "私たちは木のテーブルとストーブのある素朴な小屋に泊まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"都会的な",
+"近代的な",
+"豪奢な"
+],
+"de": [
+"rust",
+"rusty",
+"frantic"
+]
+},
+{
+"word": "prairie",
+"pos": "名",
+"meaning": "大草原、プレーリー",
+"ipa": "/ˈpreri/",
+"example": "Herds of buffalo once roamed freely across the vast prairie.",
+"form": "prairie",
+"example_ja": "かつてはバッファローの群れが広大な大草原を自由に歩き回っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"砂漠",
+"火山",
+"湿原"
+],
+"de": [
+"pastry",
+"parry",
+"prairies"
+]
+},
+{
+"word": "abrogate",
+"pos": "動",
+"meaning": "〜を廃止する、〜を破棄する",
+"ipa": "/ˈæbrəɡeɪt/",
+"example": "The new government abrogated the old trade treaty last spring.",
+"form": "abrogated",
+"example_ja": "新政府は昨春、古い貿易条約を破棄した。",
+"level": 3,
+"derived": [
+"abrogation 名 廃止"
+],
+"dj": [
+"〜を制定する",
+"〜を署名する",
+"〜を拡大する"
+],
+"de": [
+"arrogate",
+"interrogate",
+"abdicate"
+]
+},
+{
+"word": "livid",
+"pos": "形",
+"meaning": "激怒した、青黒い",
+"ipa": "/ˈlɪvɪd/",
+"example": "She was livid when she saw the damage to her car.",
+"form": "livid",
+"example_ja": "彼女は自分の車の損傷を見て激怒した。",
+"level": 3,
+"derived": [],
+"dj": [
+"上機嫌の",
+"落ち着いた",
+"感謝した"
+],
+"de": [
+"vivid",
+"lived",
+"timid"
+]
+},
+{
+"word": "extension",
+"pos": "名",
+"meaning": "延長、拡張、内線",
+"ipa": "/ɪkˈstenʃn/",
+"example": "The teacher gave me a two-day extension for the report.",
+"form": "extension",
+"example_ja": "先生はレポートの提出期限を2日間延ばしてくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"削減",
+"中断",
+"撤回"
+],
+"de": [
+"extinction",
+"extensive",
+"tension"
+]
+},
+{
+"word": "pungent",
+"pos": "形",
+"meaning": "ツンとする、刺激的な",
+"ipa": "/ˈpʌndʒənt/",
+"example": "A pungent smell of garlic filled the small kitchen.",
+"form": "pungent",
+"example_ja": "ツンとするニンニクの匂いが小さな台所に充満していた。",
+"level": 3,
+"derived": [],
+"dj": [
+"無臭の",
+"甘美な",
+"芳醇な"
+],
+"de": [
+"pigment",
+"pendant",
+"plangent"
+]
+},
+{
+"word": "botch",
+"pos": "動",
+"meaning": "〜をやりそこなう、〜を台無しにする",
+"ipa": "/bɑːtʃ/",
+"example": "The mechanic botched the repair and the engine stopped again.",
+"form": "botched",
+"example_ja": "整備士は修理をやりそこない、エンジンはまた止まってしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を完成させる",
+"〜を点検する",
+"〜を発明する"
+],
+"de": [
+"batch",
+"notch",
+"watch"
+]
+},
+{
+"word": "nebula",
+"pos": "名",
+"meaning": "星雲",
+"ipa": "/ˈnebjələ/",
+"example": "Astronomers photographed a bright nebula far beyond our solar system.",
+"form": "nebula",
+"example_ja": "天文学者たちは、太陽系のはるか彼方にある明るい星雲を撮影した。",
+"level": 3,
+"derived": [],
+"dj": [
+"彗星",
+"小惑星",
+"銀河系"
+],
+"de": [
+"nebulous",
+"nubile",
+"tabloid"
+]
+},
+{
+"word": "procedure",
+"pos": "名",
+"meaning": "手続き、手順",
+"ipa": "/prəˈsiːdʒər/",
+"example": "The hospital follows a strict procedure before every operation.",
+"form": "procedure",
+"example_ja": "その病院はすべての手術の前に厳格な手順に従う。",
+"level": 2,
+"derived": [
+"procedural 形 手続き上の"
+],
+"dj": [
+"結論",
+"傾向",
+"賠償"
+],
+"de": [
+"proceed",
+"precedent",
+"producer"
+]
+},
+{
+"word": "jobless",
+"pos": "形",
+"meaning": "失業した、仕事のない",
+"ipa": "/ˈdʒɑːbləs/",
+"example": "The number of jobless young people rose sharply during the recession.",
+"form": "jobless",
+"example_ja": "不況の間、仕事のない若者の数が急増した。",
+"level": 2,
+"derived": [],
+"dj": [
+"多忙な",
+"裕福な",
+"退職した"
+],
+"de": [
+"joyless",
+"jawless",
+"hopeless"
+]
+},
+{
+"word": "ask",
+"pos": "動",
+"meaning": "〜に尋ねる、〜を頼む",
+"ipa": "/æsk/",
+"example": "Do not be afraid to ask questions when you do not understand something.",
+"form": "ask",
+"example_ja": "分からないことがあるときは、質問することを恐れてはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に答える",
+"〜を拒む",
+"〜を忘れる"
+],
+"de": [
+"task",
+"mask",
+"risk"
+]
+},
+{
+"word": "predispose",
+"pos": "動",
+"meaning": "〜を傾向づける、〜を受けやすくする",
+"ipa": "/ˌpriːdɪˈspoʊz/",
+"example": "Some genes may predispose people to heart disease.",
+"form": "predispose",
+"example_ja": "ある種の遺伝子は人を心臓病にかかりやすくするかもしれない。",
+"level": 3,
+"derived": [
+"predisposition 名 素因"
+],
+"dj": [
+"〜を守る",
+"〜を免れさせる",
+"〜を治す"
+],
+"de": [
+"dispose",
+"propose",
+"predict"
+]
+},
+{
+"word": "admissible",
+"pos": "形",
+"meaning": "認められる、許容される",
+"ipa": "/ədˈmɪsəbl/",
+"example": "The judge ruled that the video was admissible as evidence.",
+"form": "admissible",
+"example_ja": "判事はそのビデオを証拠として認められると判断した。",
+"level": 3,
+"derived": [
+"admission 名 入場、承認"
+],
+"dj": [
+"禁止された",
+"不完全な",
+"不確かな"
+],
+"de": [
+"admirable",
+"audible",
+"possible"
+]
+},
+{
+"word": "template",
+"pos": "名",
+"meaning": "ひな形、テンプレート",
+"ipa": "/ˈtemplət/",
+"example": "You can use this template to write a formal business letter.",
+"form": "template",
+"example_ja": "このひな形を使えば正式なビジネスレターが書ける。",
+"level": 3,
+"derived": [],
+"dj": [
+"見出し",
+"注釈",
+"辞書"
+],
+"de": [
+"temple",
+"tempter",
+"tempest"
+]
+},
+{
+"word": "rosy",
+"pos": "形",
+"meaning": "バラ色の、明るい",
+"ipa": "/ˈroʊzi/",
+"example": "The future looked rosy for the young couple after they bought a house.",
+"form": "rosy",
+"example_ja": "家を買ってから、若い夫婦の未来は明るく見えた。",
+"level": 3,
+"derived": [
+"rose 名 バラ"
+],
+"dj": [
+"暗い",
+"険しい",
+"不確かな"
+],
+"de": [
+"cozy",
+"nosy",
+"rowdy"
+]
+},
+{
+"word": "pittance",
+"pos": "名",
+"meaning": "わずかな金額、薄給",
+"ipa": "/ˈpɪtns/",
+"example": "Many workers in the mine were paid only a pittance.",
+"form": "pittance",
+"example_ja": "その鉱山の多くの労働者はわずかな賃金しか支払われなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"大金",
+"遺産",
+"多額の年金"
+],
+"de": [
+"distance",
+"pillar",
+"penance"
+]
+},
+{
+"word": "singular",
+"pos": "形",
+"meaning": "単数の、並外れた",
+"ipa": "/ˈsɪŋɡjələr/",
+"example": "The verb must be singular because the subject is one person.",
+"form": "singular",
+"example_ja": "主語が1人なので、動詞は単数形でなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"複数の",
+"不規則な",
+"過去の"
+],
+"de": [
+"sinister",
+"circular",
+"regular"
+]
+},
+{
+"word": "mystify",
+"pos": "動",
+"meaning": "〜を煙に巻く、〜を当惑させる",
+"ipa": "/ˈmɪstɪfaɪ/",
+"example": "His strange behavior continued to mystify his friends.",
+"form": "mystify",
+"example_ja": "彼の奇妙な行動は友人たちを当惑させ続けた。",
+"level": 3,
+"derived": [
+"mystifying 形 不可解な"
+],
+"dj": [
+"〜を納得させる",
+"〜を楽しませる",
+"〜を安心させる"
+],
+"de": [
+"justify",
+"modify",
+"mystery"
+]
+},
+{
+"word": "despondent",
+"pos": "形",
+"meaning": "落胆した、意気消沈した",
+"ipa": "/dɪˈspɑːndənt/",
+"example": "He felt despondent after failing the entrance exam for the third time.",
+"form": "despondent",
+"example_ja": "3度目の入試に落ちた後、彼は意気消沈した。",
+"level": 3,
+"derived": [],
+"dj": [
+"得意げな",
+"落ち着いた",
+"怒りっぽい"
+],
+"de": [
+"respondent",
+"desperate",
+"dependent"
+]
+},
+{
+"word": "burnout",
+"pos": "名",
+"meaning": "燃え尽き症候群、極度の疲労",
+"ipa": "/ˈbɜːrnaʊt/",
+"example": "Long working hours can lead to burnout among young nurses.",
+"form": "burnout",
+"example_ja": "長時間労働は若い看護師の燃え尽き症候群につながりかねない。",
+"level": 3,
+"derived": [],
+"dj": [
+"昇進",
+"転職",
+"休暇"
+],
+"de": [
+"blackout",
+"burn",
+"breakout"
+]
+},
+{
+"word": "versatility",
+"pos": "名",
+"meaning": "多才、融通のきくこと",
+"ipa": "/ˌvɜːrsəˈtɪləti/",
+"example": "Her versatility as an actress allowed her to play any role.",
+"form": "versatility",
+"example_ja": "女優としての彼女の多才さは、どんな役も演じることを可能にした。",
+"level": 3,
+"derived": [
+"versatile 形 多才な"
+],
+"dj": [
+"頑固さ",
+"単調さ",
+"退屈さ"
+],
+"de": [
+"stability",
+"variety",
+"futility"
+]
+},
+{
+"word": "cinnamon",
+"pos": "名",
+"meaning": "シナモン",
+"ipa": "/ˈsɪnəmən/",
+"example": "She sprinkled a little cinnamon on the apple pie before baking it.",
+"form": "cinnamon",
+"example_ja": "彼女は焼く前にアップルパイにシナモンを少しふりかけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"塩",
+"醤油",
+"酢"
+],
+"de": [
+"cinema",
+"cinder",
+"salmon"
+]
+},
+{
+"word": "lurch",
+"pos": "動",
+"meaning": "よろめく、ぐらりと揺れる",
+"ipa": "/lɜːrtʃ/",
+"example": "The bus lurched forward and several passengers fell over.",
+"form": "lurched",
+"example_ja": "バスががくんと前に揺れ、何人かの乗客が転んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"滑らかに進む",
+"静止する",
+"加速する"
+],
+"de": [
+"church",
+"lurk",
+"search"
+]
+},
+{
+"word": "civility",
+"pos": "名",
+"meaning": "礼儀正しさ、丁重さ",
+"ipa": "/səˈvɪləti/",
+"example": "The two leaders treated each other with civility despite their disagreements.",
+"form": "civility",
+"example_ja": "2人の指導者は意見の相違にもかかわらず、互いに礼儀正しく接した。",
+"level": 3,
+"derived": [],
+"dj": [
+"無礼",
+"貧困",
+"孤独"
+],
+"de": [
+"facility",
+"hostility",
+"civic"
+]
+},
+{
+"word": "devotee",
+"pos": "名",
+"meaning": "熱烈な愛好者、信者",
+"ipa": "/ˌdevoʊˈtiː/",
+"example": "She is a devotee of classical music and attends every concert in town.",
+"form": "devotee",
+"example_ja": "彼女はクラシック音楽の熱烈な愛好者で、町のコンサートにすべて行く。",
+"level": 3,
+"derived": [],
+"dj": [
+"批評家",
+"作曲家",
+"初心者"
+],
+"de": [
+"devote",
+"referee",
+"trustee"
+]
+},
+{
+"word": "exertion",
+"pos": "名",
+"meaning": "努力、骨折り",
+"ipa": "/ɪɡˈzɜːrʃn/",
+"example": "After hours of exertion, the climbers finally reached the top.",
+"form": "exertion",
+"example_ja": "何時間も骨を折った末、登山者たちはついに頂上に着いた。",
+"level": 3,
+"derived": [
+"exert 動 〜を行使する"
+],
+"dj": [
+"休息",
+"失敗",
+"退屈"
+],
+"de": [
+"insertion",
+"assertion",
+"desertion"
+]
+},
+{
+"word": "friar",
+"pos": "名",
+"meaning": "托鉢修道士",
+"ipa": "/ˈfraɪər/",
+"example": "The friar walked through the village asking for food and offering prayers.",
+"form": "friar",
+"example_ja": "その修道士は食べ物を乞い祈りをささげながら村を歩いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"騎士",
+"商人",
+"農奴"
+],
+"de": [
+"fryer",
+"briar",
+"liar"
+]
+},
+{
+"word": "nonfiction",
+"pos": "名",
+"meaning": "ノンフィクション、実話もの",
+"ipa": "/ˌnɑːnˈfɪkʃn/",
+"example": "He prefers nonfiction books about history to fantasy novels.",
+"form": "nonfiction",
+"example_ja": "彼はファンタジー小説より、歴史のノンフィクションの本のほうが好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"詩",
+"童話",
+"脚本"
+],
+"de": [
+"fiction",
+"friction",
+"function"
+]
+},
+{
+"word": "snowfall",
+"pos": "名",
+"meaning": "降雪、降雪量",
+"ipa": "/ˈsnoʊfɔːl/",
+"example": "Heavy snowfall closed the mountain road for two days.",
+"form": "snowfall",
+"example_ja": "大雪のため、山道は2日間閉鎖された。",
+"level": 2,
+"derived": [],
+"dj": [
+"降雨",
+"干ばつ",
+"洪水"
+],
+"de": [
+"rainfall",
+"snowflake",
+"snowball"
+]
+},
+{
+"word": "retrospect",
+"pos": "名",
+"meaning": "回顧、振り返ること",
+"ipa": "/ˈretrəspekt/",
+"example": "In retrospect, I should have studied harder for the first exam.",
+"form": "retrospect",
+"example_ja": "振り返ってみれば、最初の試験にもっと熱心に勉強しておくべきだった。",
+"level": 3,
+"derived": [
+"retrospective 形 回顧的な"
+],
+"dj": [
+"予測",
+"展望",
+"実験"
+],
+"de": [
+"perspective",
+"prospect",
+"respect"
+]
+},
+{
+"word": "real",
+"pos": "形",
+"meaning": "本物の、現実の",
+"ipa": "/ˈriːəl/",
+"example": "The jewelry in the shop window looked real, but it was only glass.",
+"form": "real",
+"example_ja": "ショーウィンドウの宝石は本物に見えたが、ただのガラスだった。",
+"level": 1,
+"derived": [
+"really 副 本当に"
+],
+"dj": [
+"偽の",
+"小さな",
+"古い"
+],
+"de": [
+"reel",
+"rail",
+"seal"
+]
+},
+{
+"word": "lighthouse",
+"pos": "名",
+"meaning": "灯台",
+"ipa": "/ˈlaɪthaʊs/",
+"example": "The lighthouse on the cliff warns ships of dangerous rocks.",
+"form": "lighthouse",
+"example_ja": "崖の上の灯台は船に危険な岩を知らせている。",
+"level": 2,
+"derived": [],
+"dj": [
+"波止場",
+"港",
+"岬"
+],
+"de": [
+"lighten",
+"greenhouse",
+"lighter"
+]
+},
+{
+"word": "hometown",
+"pos": "名",
+"meaning": "故郷の町",
+"ipa": "/ˈhoʊmtaʊn/",
+"example": "He goes back to his hometown every summer to see his grandparents.",
+"form": "hometown",
+"example_ja": "彼は毎年夏に祖父母に会いに故郷の町へ帰る。",
+"level": 1,
+"derived": [],
+"dj": [
+"留学先",
+"外国",
+"首都"
+],
+"de": [
+"homestead",
+"downtown",
+"homeland"
+]
+},
+{
+"word": "lever",
+"pos": "名",
+"meaning": "てこ、レバー",
+"ipa": "/ˈlevər/",
+"example": "He pulled the lever to start the old machine.",
+"form": "lever",
+"example_ja": "彼はレバーを引いてその古い機械を動かし始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ハンドル",
+"ボタン",
+"ねじ"
+],
+"de": [
+"level",
+"liver",
+"clever"
+]
+},
+{
+"word": "heartfelt",
+"pos": "形",
+"meaning": "心からの",
+"ipa": "/ˈhɑːrtfelt/",
+"example": "Please accept our heartfelt thanks for your kind support.",
+"form": "heartfelt",
+"example_ja": "温かいご支援に対する心からの感謝をお受け取りください。",
+"level": 2,
+"derived": [],
+"dj": [
+"皮肉な",
+"形式的な",
+"一時的な"
+],
+"de": [
+"heartless",
+"heartland",
+"heartily"
+]
+},
+{
+"word": "migrant",
+"pos": "名",
+"meaning": "移住者、渡り鳥",
+"ipa": "/ˈmaɪɡrənt/",
+"example": "Many migrants travel across the border looking for work.",
+"form": "migrants",
+"example_ja": "多くの移民が仕事を求めて国境を越えて移動する。",
+"level": 2,
+"derived": [
+"migration 名 移住"
+],
+"dj": [
+"観光客",
+"先住民",
+"兵士"
+],
+"de": [
+"migrate",
+"immigrant",
+"emigrant"
+]
+},
+{
+"word": "duck",
+"pos": "名",
+"meaning": "アヒル、カモ",
+"ipa": "/dʌk/",
+"example": "A mother duck led her babies across the pond in a line.",
+"form": "duck",
+"example_ja": "母ガモは子ガモたちを一列に連れて池を渡った。",
+"level": 1,
+"derived": [],
+"dj": [
+"ハト",
+"ニワトリ",
+"ツバメ"
+],
+"de": [
+"dock",
+"deck",
+"dusk"
+]
+},
+{
+"word": "attune",
+"pos": "動",
+"meaning": "〜を慣らす、〜を調和させる",
+"ipa": "/əˈtuːn/",
+"example": "It took a few weeks for his ears to attune to the loud city.",
+"form": "attune",
+"example_ja": "彼の耳がうるさい都会に慣れるまでに数週間かかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を乱す",
+"〜を遅らせる",
+"〜を決める"
+],
+"de": [
+"attain",
+"attend",
+"tune"
+]
+},
+{
+"word": "inflexible",
+"pos": "形",
+"meaning": "柔軟性のない、頑固な",
+"ipa": "/ɪnˈfleksəbl/",
+"example": "The company's inflexible rules made it hard to adapt to change.",
+"form": "inflexible",
+"example_ja": "会社の柔軟性のない規則のせいで、変化に対応するのが難しかった。",
+"level": 3,
+"derived": [
+"flexible 形 柔軟な"
+],
+"dj": [
+"柔軟な",
+"寛大な",
+"新鮮な"
+],
+"de": [
+"flexible",
+"inflection",
+"inedible"
+]
+},
+{
+"word": "tighten",
+"pos": "動",
+"meaning": "〜を締める、〜を厳しくする",
+"ipa": "/ˈtaɪtn/",
+"example": "The government decided to tighten the rules on plastic waste.",
+"form": "tighten",
+"example_ja": "政府はプラスチックごみに関する規則を厳しくすることに決めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を緩める",
+"〜を広げる",
+"〜を取り消す"
+],
+"de": [
+"lighten",
+"tightly",
+"frighten"
+]
+},
+{
+"word": "outlying",
+"pos": "形",
+"meaning": "(中心から)離れた、辺境の",
+"ipa": "/ˈaʊtlaɪɪŋ/",
+"example": "Buses connect the city center with the outlying villages.",
+"form": "outlying",
+"example_ja": "バスが市の中心部と離れた村々を結んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"中心の",
+"近隣の",
+"有名な"
+],
+"de": [
+"outlaw",
+"outsourcing",
+"overlying"
+]
+},
+{
+"word": "tweak",
+"pos": "動",
+"meaning": "〜を微調整する、〜をつねる",
+"ipa": "/twiːk/",
+"example": "She tweaked the design slightly before sending it to the client.",
+"form": "tweaked",
+"example_ja": "彼女は顧客に送る前にデザインを少し微調整した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を全面的に作り直す",
+"〜を削除する",
+"〜を破棄する"
+],
+"de": [
+"tweet",
+"tweed",
+"wreak"
+]
+},
+{
+"word": "mournful",
+"pos": "形",
+"meaning": "悲しげな、哀悼の",
+"ipa": "/ˈmɔːrnfl/",
+"example": "A mournful song played as the procession passed.",
+"form": "mournful",
+"example_ja": "行列が通り過ぎるとき、悲しげな歌が流れた。",
+"level": 3,
+"derived": [
+"mourn 動 〜を悼む"
+],
+"dj": [
+"陽気な",
+"勇ましい",
+"穏やかな"
+],
+"de": [
+"scornful",
+"mouthful",
+"morning"
+]
+},
+{
+"word": "adroit",
+"pos": "形",
+"meaning": "器用な、巧みな",
+"ipa": "/əˈdrɔɪt/",
+"example": "She is adroit at handling difficult questions from reporters.",
+"form": "adroit",
+"example_ja": "彼女は記者からの難しい質問をさばくのが巧みだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"不器用な",
+"内気な",
+"頑固な"
+],
+"de": [
+"adrift",
+"android",
+"avoid"
+]
+},
+{
+"word": "dome",
+"pos": "名",
+"meaning": "丸屋根、ドーム",
+"ipa": "/doʊm/",
+"example": "The dome of the old church can be seen from miles away.",
+"form": "dome",
+"example_ja": "その古い教会の丸屋根は何マイルも離れた所から見える。",
+"level": 2,
+"derived": [],
+"dj": [
+"尖塔",
+"地下室",
+"煙突"
+],
+"de": [
+"dime",
+"doom",
+"home"
+]
+},
+{
+"word": "simplicity",
+"pos": "名",
+"meaning": "簡単さ、簡素",
+"ipa": "/sɪmˈplɪsəti/",
+"example": "The beauty of the design lies in its simplicity.",
+"form": "simplicity",
+"example_ja": "そのデザインの美しさは簡素さにある。",
+"level": 2,
+"derived": [],
+"dj": [
+"複雑さ",
+"豪華さ",
+"正確さ"
+],
+"de": [
+"complicity",
+"simulation",
+"duplicity"
+]
+},
+{
+"word": "statesman",
+"pos": "名",
+"meaning": "政治家、国家的指導者",
+"ipa": "/ˈsteɪtsmən/",
+"example": "The old statesman was respected by leaders around the world.",
+"form": "statesman",
+"example_ja": "その老政治家は世界中の指導者から尊敬されていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"兵士",
+"学者",
+"商人"
+],
+"de": [
+"statement",
+"salesman",
+"statistician"
+]
+},
+{
+"word": "attendee",
+"pos": "名",
+"meaning": "出席者、参加者",
+"ipa": "/əˌtenˈdiː/",
+"example": "Each attendee received a name badge at the conference entrance.",
+"form": "attendee",
+"example_ja": "出席者全員が会議の入口で名札を受け取った。",
+"level": 3,
+"derived": [],
+"dj": [
+"主催者",
+"講演者",
+"通訳"
+],
+"de": [
+"attendant",
+"attention",
+"attendance"
+]
+},
+{
+"word": "ephemeral",
+"pos": "形",
+"meaning": "はかない、つかの間の",
+"ipa": "/ɪˈfemərəl/",
+"example": "The beauty of cherry blossoms is ephemeral, lasting only a week or so.",
+"form": "ephemeral",
+"example_ja": "桜の美しさは、1週間ほどしか続かないはかないものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"永遠の",
+"壮大な",
+"有毒な"
+],
+"de": [
+"ethereal",
+"eternal",
+"external"
+]
+},
+{
+"word": "bouquet",
+"pos": "名",
+"meaning": "花束、芳香",
+"ipa": "/boʊˈkeɪ/",
+"example": "He gave his mother a bouquet of roses on her birthday.",
+"form": "bouquet",
+"example_ja": "彼は母親の誕生日にバラの花束を贈った。",
+"level": 2,
+"derived": [],
+"dj": [
+"花瓶",
+"種",
+"花壇"
+],
+"de": [
+"bucket",
+"banquet",
+"boutique"
+]
+},
+{
+"word": "wheelchair",
+"pos": "名",
+"meaning": "車いす",
+"ipa": "/ˈwiːltʃer/",
+"example": "The new station has elevators so that wheelchair users can get around easily.",
+"form": "wheelchair",
+"example_ja": "その新しい駅は車いす利用者が楽に移動できるようエレベーターがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"松葉づえ",
+"担架",
+"乳母車"
+],
+"de": [
+"wheelbarrow",
+"chair",
+"whitewash"
+]
+},
+{
+"word": "fussy",
+"pos": "形",
+"meaning": "気難しい、細かいことにうるさい",
+"ipa": "/ˈfʌsi/",
+"example": "The baby was fussy all evening and would not stop crying.",
+"form": "fussy",
+"example_ja": "赤ちゃんは夜通しぐずって、泣きやまなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"おとなしい",
+"眠い",
+"穏やかな"
+],
+"de": [
+"fuzzy",
+"bossy",
+"fusty"
+]
+},
+{
+"word": "referral",
+"pos": "名",
+"meaning": "紹介、照会",
+"ipa": "/rɪˈfɜːrəl/",
+"example": "You need a referral from your doctor to see a specialist.",
+"form": "referral",
+"example_ja": "専門医にかかるには主治医の紹介状が必要だ。",
+"level": 3,
+"derived": [
+"refer 動 〜を差し向ける"
+],
+"dj": [
+"診断",
+"処方",
+"退院"
+],
+"de": [
+"referee",
+"reversal",
+"reveal"
+]
+},
+{
+"word": "delete",
+"pos": "動",
+"meaning": "〜を削除する、〜を消す",
+"ipa": "/dɪˈliːt/",
+"example": "Please delete the old files before you save the new ones.",
+"form": "delete",
+"example_ja": "新しいファイルを保存する前に、古いファイルを削除してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を複製する",
+"〜を印刷する",
+"〜を送信する"
+],
+"de": [
+"deplete",
+"delight",
+"compete"
+]
+},
+{
+"word": "uranium",
+"pos": "名",
+"meaning": "ウラン",
+"ipa": "/jʊˈreɪniəm/",
+"example": "Nuclear power plants use uranium as fuel.",
+"form": "uranium",
+"example_ja": "原子力発電所はウランを燃料として使う。",
+"level": 3,
+"derived": [],
+"dj": [
+"水銀",
+"ヘリウム",
+"カルシウム"
+],
+"de": [
+"urban",
+"urbane",
+"ruinous"
+]
+},
+{
+"word": "philanthropic",
+"pos": "形",
+"meaning": "慈善の、博愛の",
+"ipa": "/ˌfɪlənˈθrɑːpɪk/",
+"example": "The philanthropic foundation gave money to schools in poor areas.",
+"form": "philanthropic",
+"example_ja": "その慈善財団は貧しい地域の学校に資金を寄付した。",
+"level": 3,
+"derived": [
+"philanthropy 名 慈善"
+],
+"dj": [
+"利己的な",
+"営利目的の",
+"国家的な"
+],
+"de": [
+"anthropic",
+"philosophic",
+"atrophic"
+]
+},
+{
+"word": "blissful",
+"pos": "形",
+"meaning": "至福の、幸せいっぱいの",
+"ipa": "/ˈblɪsfl/",
+"example": "They spent a blissful week on a quiet island in the south.",
+"form": "blissful",
+"example_ja": "彼らは南の静かな島で幸せいっぱいの1週間を過ごした。",
+"level": 3,
+"derived": [
+"bliss 名 至福"
+],
+"dj": [
+"みじめな",
+"退屈な",
+"不安な"
+],
+"de": [
+"blissfully",
+"blithe",
+"wistful"
+]
+},
+{
+"word": "forum",
+"pos": "名",
+"meaning": "公開討論会、フォーラム",
+"ipa": "/ˈfɔːrəm/",
+"example": "The city held a public forum to discuss the new transport plan.",
+"form": "forum",
+"example_ja": "市は新しい交通計画を話し合うために公開討論会を開いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"博覧会",
+"試験",
+"裁判"
+],
+"de": [
+"fortune",
+"format",
+"foreman"
+]
+},
+{
+"word": "gritty",
+"pos": "形",
+"meaning": "砂まじりの、根性のある",
+"ipa": "/ˈɡrɪti/",
+"example": "The boxer won the match with a gritty performance in the final round.",
+"form": "gritty",
+"example_ja": "そのボクサーは最終ラウンドの根性ある戦いで試合に勝った。",
+"level": 3,
+"derived": [
+"grit 名 砂粒、根性"
+],
+"dj": [
+"臆病な",
+"怠惰な",
+"柔軟な"
+],
+"de": [
+"pretty",
+"gritted",
+"witty"
+]
+},
+{
+"word": "touchy",
+"pos": "形",
+"meaning": "怒りっぽい、扱いにくい",
+"ipa": "/ˈtʌtʃi/",
+"example": "He is touchy about his height and hates being teased.",
+"form": "touchy",
+"example_ja": "彼は身長のことになると怒りっぽく、からかわれるのを嫌う。",
+"level": 3,
+"derived": [],
+"dj": [
+"鈍感な",
+"寛大な",
+"陽気な"
+],
+"de": [
+"tough",
+"catchy",
+"tetchy"
+]
+},
+{
+"word": "exclamation",
+"pos": "名",
+"meaning": "叫び、感嘆",
+"ipa": "/ˌekskləˈmeɪʃn/",
+"example": "She let out an exclamation of joy when she saw the gift.",
+"form": "exclamation",
+"example_ja": "贈り物を見て、彼女は喜びの声を上げた。",
+"level": 3,
+"derived": [
+"exclaim 動 叫ぶ"
+],
+"dj": [
+"ため息",
+"質問",
+"沈黙"
+],
+"de": [
+"exclamatory",
+"declaration",
+"reclamation"
+]
+},
+{
+"word": "lantern",
+"pos": "名",
+"meaning": "ランタン、手提げ灯",
+"ipa": "/ˈlæntərn/",
+"example": "The campers hung a lantern from the branch of a tree.",
+"form": "lantern",
+"example_ja": "キャンプをする人たちは木の枝にランタンをつるした。",
+"level": 2,
+"derived": [],
+"dj": [
+"天幕",
+"旗",
+"鐘"
+],
+"de": [
+"pattern",
+"lectern",
+"latent"
+]
+},
+{
+"word": "disorganized",
+"pos": "形",
+"meaning": "まとまりのない、乱雑な",
+"ipa": "/dɪsˈɔːrɡənaɪzd/",
+"example": "The meeting was so disorganized that nothing was decided.",
+"form": "disorganized",
+"example_ja": "会議はあまりにまとまりがなく、何も決まらなかった。",
+"level": 3,
+"derived": [
+"organize 動 〜を組織する"
+],
+"dj": [
+"効率的な",
+"秘密の",
+"長引いた"
+],
+"de": [
+"organized",
+"disoriented",
+"disorderly"
+]
+},
+{
+"word": "compensation",
+"pos": "名",
+"meaning": "補償、報酬",
+"ipa": "/ˌkɑːmpenˈseɪʃn/",
+"example": "The workers demanded compensation for the injuries they suffered at the plant.",
+"form": "compensation",
+"example_ja": "労働者たちは工場で負った負傷に対する補償を求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"請求書",
+"罰金",
+"契約"
+],
+"de": [
+"compassion",
+"composition",
+"conversation"
+]
+},
+{
+"word": "separately",
+"pos": "副",
+"meaning": "別々に、個別に",
+"ipa": "/ˈseprətli/",
+"example": "Please pay separately because we are not in the same group.",
+"form": "separately",
+"example_ja": "私たちは同じグループではないので、別々に支払ってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"一緒に",
+"同時に",
+"順番に"
+],
+"de": [
+"separate",
+"desperately",
+"temperately"
+]
+},
+{
+"word": "burgeon",
+"pos": "動",
+"meaning": "急速に成長する、芽を出す",
+"ipa": "/ˈbɜːrdʒən/",
+"example": "The tourism industry began to burgeon after the new airport opened.",
+"form": "burgeon",
+"example_ja": "新空港の開港後、観光産業は急速に成長し始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"衰退する",
+"停滞する",
+"崩壊する"
+],
+"de": [
+"surgeon",
+"burglar",
+"burden"
+]
+},
+{
+"word": "lopsided",
+"pos": "形",
+"meaning": "一方に傾いた、偏った",
+"ipa": "/ˈlɑːpˈsaɪdɪd/",
+"example": "The lopsided cake leaned to one side after it came out of the oven.",
+"form": "lopsided",
+"example_ja": "そのいびつなケーキはオーブンから出すと片側に傾いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"左右対称の",
+"平らな",
+"巨大な"
+],
+"de": [
+"outsider",
+"lipstick",
+"loaded"
+]
+},
+{
+"word": "laptop",
+"pos": "名",
+"meaning": "ノート型パソコン",
+"ipa": "/ˈlæptɑːp/",
+"example": "I carry my laptop to the library almost every day.",
+"form": "laptop",
+"example_ja": "私はほとんど毎日ノートパソコンを図書館に持っていく。",
+"level": 1,
+"derived": [],
+"dj": [
+"印刷機",
+"掃除機",
+"電卓"
+],
+"de": [
+"desktop",
+"lamp",
+"lapse"
+]
+},
+{
+"word": "confound",
+"pos": "動",
+"meaning": "〜を当惑させる、〜を混乱させる",
+"ipa": "/kənˈfaʊnd/",
+"example": "The sudden change in the weather confounded the forecasters.",
+"form": "confounded",
+"example_ja": "天候の突然の変化は、予報官たちを当惑させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を納得させる",
+"〜を励ます",
+"〜を歓迎する"
+],
+"de": [
+"compound",
+"profound",
+"confront"
+]
+},
+{
+"word": "rummage",
+"pos": "動",
+"meaning": "〜をかき回して探す",
+"ipa": "/ˈrʌmɪdʒ/",
+"example": "She rummaged through her bag looking for the house key.",
+"form": "rummaged",
+"example_ja": "彼女は家の鍵を探してバッグの中をかき回した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を整理する",
+"〜を捨てる",
+"〜を包む"
+],
+"de": [
+"rubbish",
+"damage",
+"manage"
+]
+},
+{
+"word": "enchanting",
+"pos": "形",
+"meaning": "魅惑的な、うっとりさせる",
+"ipa": "/ɪnˈtʃæntɪŋ/",
+"example": "The village looked enchanting under a blanket of fresh snow.",
+"form": "enchanting",
+"example_ja": "村は降ったばかりの雪に覆われて、うっとりするほど美しく見えた。",
+"level": 3,
+"derived": [
+"enchant 動 〜を魅了する"
+],
+"dj": [
+"ぞっとする",
+"平凡な",
+"騒がしい"
+],
+"de": [
+"enchanted",
+"chanting",
+"enhancing"
+]
+},
+{
+"word": "amalgamate",
+"pos": "動",
+"meaning": "〜を合併させる、合併する",
+"ipa": "/əˈmælɡəmeɪt/",
+"example": "The two small banks amalgamated to form a larger company.",
+"form": "amalgamated",
+"example_ja": "二つの小さな銀行が合併して、より大きな会社になった。",
+"level": 3,
+"derived": [
+"amalgamation 名 合併"
+],
+"dj": [
+"〜を分割する",
+"〜を輸出する",
+"〜を調査する"
+],
+"de": [
+"accumulate",
+"ameliorate",
+"animate"
+]
+},
+{
+"word": "ensemble",
+"pos": "名",
+"meaning": "合奏団、アンサンブル、全体",
+"ipa": "/ɑːnˈsɑːmbl/",
+"example": "A string ensemble played softly during the wedding dinner.",
+"form": "ensemble",
+"example_ja": "結婚式の晩餐の間、弦楽アンサンブルが静かに演奏した。",
+"level": 3,
+"derived": [],
+"dj": [
+"独唱者",
+"指揮者",
+"作曲家"
+],
+"de": [
+"resemble",
+"assemble",
+"ensure"
+]
+},
+{
+"word": "olive",
+"pos": "名",
+"meaning": "オリーブ",
+"ipa": "/ˈɑːlɪv/",
+"example": "Olive oil is an important part of the Mediterranean diet.",
+"form": "Olive",
+"example_ja": "オリーブ油は地中海式の食事の重要な要素である。",
+"level": 2,
+"derived": [],
+"dj": [
+"柑橘類",
+"胡椒",
+"唐辛子"
+],
+"de": [
+"alive",
+"live",
+"glove"
+]
+},
+{
+"word": "moderator",
+"pos": "名",
+"meaning": "司会者、調停者",
+"ipa": "/ˈmɑːdəreɪtər/",
+"example": "The moderator asked each speaker to keep to three minutes.",
+"form": "moderator",
+"example_ja": "司会者は各発言者に3分以内でまとめるよう求めた。",
+"level": 3,
+"derived": [
+"moderate 動 〜を司会する"
+],
+"dj": [
+"観客",
+"出演者",
+"参加者"
+],
+"de": [
+"mediator",
+"moderation",
+"modulator"
+]
+},
+{
+"word": "drudgery",
+"pos": "名",
+"meaning": "単調でつらい仕事、骨折り仕事",
+"ipa": "/ˈdrʌdʒəri/",
+"example": "For many workers, the daily drudgery of the factory was exhausting.",
+"form": "drudgery",
+"example_ja": "多くの労働者にとって、工場での毎日の単調な重労働は消耗するものだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"娯楽",
+"名誉",
+"報酬"
+],
+"de": [
+"drudge",
+"surgery",
+"drugstore"
+]
+},
+{
+"word": "proprietor",
+"pos": "名",
+"meaning": "所有者、経営者",
+"ipa": "/prəˈpraɪətər/",
+"example": "The proprietor of the small hotel greeted every guest personally.",
+"form": "proprietor",
+"example_ja": "その小さなホテルの経営者は宿泊客一人ひとりに直接あいさつをした。",
+"level": 3,
+"derived": [
+"proprietary 形 所有者の"
+],
+"dj": [
+"従業員",
+"顧客",
+"借り手の保証人"
+],
+"de": [
+"proprietary",
+"pioneer",
+"prosecutor"
+]
+},
+{
+"word": "overshadow",
+"pos": "動",
+"meaning": "〜を見劣りさせる、〜に影を落とす",
+"ipa": "/ˌoʊvərˈʃædoʊ/",
+"example": "The scandal overshadowed the good results of the company.",
+"form": "overshadowed",
+"example_ja": "そのスキャンダルは会社の好結果を見劣りさせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を引き立てる",
+"〜を明るくする",
+"〜を称賛する"
+],
+"de": [
+"overhead",
+"shadow",
+"overshoot"
+]
+}
+]
