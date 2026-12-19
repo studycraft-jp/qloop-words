@@ -46,6 +46,16 @@ export function speakWord(w, speed = 1) {
 }
 export const speakAuto = w => { if (getSettings().autoPlay) speakWord(w); };
 
+// 読み上げ用テキスト（scripts/generate_meaning_mp3.py の clean() と同じ規則）
+export function meaningForSpeech(t) {
+  return String(t ?? '').split(/[、／/;；]/).map(p => p.trim()
+    .replace(/^（〜[^）]*）/, '')
+    .replace(/^〜(について|に対して|にとって|によって)(?=.)/, '')
+    .replace(/^〜(を|に|が|は|へ|と|で|から|まで|より|の)/, '')
+    .replace(/[〜～]/g, '')
+    .replace(/[（）()]/g, '')).filter(Boolean).join('、');
+}
+
 export function speakMeaning(w, speed = 1) {
   // VOICEVOX固定MP3（audio/meanings/<単語ID>.mp3）を優先し、無ければ音声合成
   return new Promise(resolve => {
@@ -54,7 +64,7 @@ export function speakMeaning(w, speed = 1) {
     curAudio = a;
     a.playbackRate = speed;
     a.onended = () => resolve();
-    a.onerror = () => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); };
-    a.play().catch(() => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); });
+    a.onerror = () => { speak(meaningForSpeech(w.meaning), 'ja-JP', { rate: speed }).then(resolve); };
+    a.play().catch(() => { speak(meaningForSpeech(w.meaning), 'ja-JP', { rate: speed }).then(resolve); });
   });
 }

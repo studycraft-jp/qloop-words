@@ -19,15 +19,24 @@ def ffmpeg():
 
 
 def clean(t):
-    s = re.sub(r"[〜~～]", "", str(t or ""))
-    s = re.sub(r"[／/;；]", "、", s)
-    return s.strip()
+    """読み上げ用テキスト。各意味（、／/;；区切り）の冒頭の「〜」と直後の助詞を読まない。"""
+    out = []
+    for p in re.split(r"[、／/;；]", str(t or "")):
+        p = p.strip()
+        p = re.sub(r"^（〜[^）]*）", "", p)
+        p = re.sub(r"^〜(について|に対して|にとって|によって)(?=.)", "", p)
+        p = re.sub(r"^〜(を|に|が|は|へ|と|で|から|まで|より|の)", "", p)
+        p = p.replace("〜", "").replace("～", "")
+        p = re.sub(r"[（）()]", "", p)
+        if p:
+            out.append(p)
+    return "、".join(out)
 
 
 def post(path, body=None):
     req = urllib.request.Request(URL + path, data=body, method="POST",
                                  headers={"Content-Type": "application/json"} if body else {})
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=300) as r:
         return r.read()
 
 
@@ -39,7 +48,10 @@ def synth(text):
 def main():
     force = "--force" in sys.argv
     global SHARD, SHARDS  # 並列実行用: 第1引数 "i/n" で n 分割の i 番目だけ処理
+    since = 0.0
     for a in sys.argv[1:]:
+        if a.startswith("--since="):
+            since = float(a.split("=", 1)[1])  # epoch秒
         if re.fullmatch(r"\d+/\d+", a):
             SHARD, SHARDS = map(int, a.split("/"))
     words = json.loads((ROOT / "data" / "vocab.json").read_text(encoding="utf-8"))
@@ -52,6 +64,8 @@ def main():
             mp3 = OUT / f"{w['id']}.mp3"
             if mp3.exists() and not force:
                 continue
+            if mp3.exists() and since and mp3.stat().st_mtime > since:
+                continue  # --since 以降に作り直し済み（中断再開用）
             text = clean(w.get("meaning"))
             if not text:
                 continue
