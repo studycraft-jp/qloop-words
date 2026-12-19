@@ -101,8 +101,8 @@ function renderListenHome() {
   <div class="stack" style="margin-top:10px">
   <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語</span><i>›</i></button>
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語</span><i>⚑</i></button>
-  </div><h2 class="sec">ブロックごと</h2><div class="stack">
-  ${BLOCKS.map((b,i) => `<button class="blk" data-act="listenblock" data-n="${i}"><div class="t"><b>${blockTitle(i)} <span class="tag">${LV[blockLevel(i)]}</span></b></div><span class="hint">No.${blockRange(i)}</span></button>`).join('')}
+  </div><h2 class="sec">ブロックごと</h2><div class="chips">${[1,11,21,31,41,51].map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
+  ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}"><b>${i+1}</b><span>${pct}%</span><i style="width:${pct}%"></i></button>`; }).join('')}
   </div>`;
 }
 
@@ -167,7 +167,7 @@ function renderList() {
   const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
   main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
   <input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none">
-  <div class="chips" style="margin-top:8px">${chip('all', 'すべて')}${chip('n', '未学習')}${chip('c', 'チェック')}${chip('k', '覚えた')}${chip('custom', '自分で追加')}</div>
+  <div class="chips" style="margin-top:8px">${chip('all', 'すべて')}${chip('c', 'チェック')}${chip('k', '覚えた')}${chip('custom', '自分で追加')}</div>
   <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="ブロック"><option value="all">全ブロック</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
   <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
@@ -189,6 +189,8 @@ function openDetail(id) {
     ${w.derived?.length ? `<div><div class="lab">派生語・関連語</div>${w.derived.map(d => `<div>${esc(d)}</div>`).join('')}</div>` : ''}
     <div><div class="lab">状態：<span id="stlbl">${S.STATE_LABEL[s]}</span></div><div class="btnrow" style="margin-top:6px">
       <button class="btn ok" data-s="k">覚えた</button><button class="btn ng" data-s="c">チェック</button><button class="btn" data-s="">未学習に戻す</button></div></div>
+    <div class="btnrow"><button class="btn" data-s="prev">← 前の単語</button><button class="btn" data-s="next">次の単語 →</button></div>
+    ${w.custom ? '<button class="btn danger" data-s="delcustom">この単語を削除</button>' : ''}
     <button class="btn main" data-s="close">閉じる</button></div></div>`;
   document.body.appendChild(bg);
   const close = () => { bg.remove(); if (view.v === 'list') renderRows(); else if (view.v === 'result') renderResult(); };
@@ -197,6 +199,8 @@ function openDetail(id) {
     const b = e.target.closest('[data-s]'); if (!b) return;
     const v = b.dataset.s;
     if (v === 'close') close();
+    else if (v === 'prev' || v === 'next') { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + (v === 'next' ? 1 : -1)]; if (nx) { bg.remove(); openDetail(nx.id); } }
+    else if (v === 'delcustom') { if (confirm('この単語を削除しますか？')) { S.removeCustom(id); WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); } }
     else if (v === 'speak') speakWord(w.word);
     else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; }
   });
@@ -339,7 +343,7 @@ function renderListen() {
     <div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div></div>
     <div class="btnrow"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay">${playing ? '⏸ 一時停止' : '▶ 再生'}</button><button class="btn" data-act="lnext">次へ ⏭</button></div>
     <div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
-    <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
+    <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5, 2].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
     <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div>
     <h2 class="sec">この範囲の単語（${order.length}語）</h2><ul class="rows">${order.map((id, idx) => { const w = BY[id]; return `<li class="row"><button class="main" data-act="ljump" data-i="${idx}"><span class="w">${idx === i ? '▶ ' : ''}${esc(w.word)}</span><span class="m">${esc(w.meaning)}</span></button></li>`; }).join('')}</ul>`;
   };
@@ -407,6 +411,7 @@ function renderSettings() {
   <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '遅い'], [0.9, '標準'], [1.1, '速い']])}</div>
   <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
   <div class="set"><span>1回の語数</span>${seg('chunk', [[5, '5語'], [10, '10語'], [20, '20語'], [30, '30語']])}</div>
+  <div class="set"><span>語数を指定<small>1〜100語で入力</small></span><span style="display:flex;gap:6px;align-items:center"><input class="search" id="chunkin" type="number" min="1" max="100" value="${s.chunk}" style="width:80px"><button class="btn" data-act="chunkset">決定</button></span></div>
   <div class="set"><span>制限時間<small>4択で1問10秒</small></span>${seg('timer', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>外観</span>${seg('theme', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']])}</div></div>
   <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">学習記録はこの端末のブラウザにだけ保存されます。機種変更やブラウザのデータ削除に備えて書き出せます。バックアップには学習記録が含まれるので、他人に渡さないでください。</p>
@@ -447,7 +452,7 @@ const ACT = {
     if (!word || !meaning) { alert('英単語と意味を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
     S.addCustom(w); WORDS.push(w); BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w);
-    listState.q = word; renderList();
+    listState.q = ''; listState.f = 'custom'; renderList();
   },
   filter: el => { listState.f = el.dataset.f; listState.limit = 50; document.querySelectorAll('[data-act=filter]').forEach(b => b.setAttribute('aria-pressed', b === el)); renderRows(); },
   toggle: el => { const k = el.dataset.k; listState[k] = !listState[k]; el.setAttribute('aria-pressed', listState[k]); renderRows(); },
@@ -474,6 +479,7 @@ const ACT = {
     if (k === 'theme') applyTheme();
     renderSettings();
   },
+  chunkset: () => { const v = Math.max(1, Math.min(100, +document.getElementById('chunkin').value || 10)); S.setSettings({ chunk: v }); renderSettings(); },
   export: () => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([S.exportAll()], { type: 'application/json' }));
