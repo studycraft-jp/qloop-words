@@ -11,11 +11,24 @@ const BLOCK_SIZE = 100;
 
 let WORDS = [], BY = {}, BLOCKS = [], BYPOS = {};
 let view = { v: 'home' };
-let SESS = null;           // 進行中のセッション
+let SESS = null;
+let SESSIONS = {};
+const sessKey = (sc, mode) => mode + ':' + sc.type + ':' + (sc.n ?? '');
+const saveSessions = () => S.save('sessions', SESSIONS);
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
 let blockLv = 0;
 let listState = { q: '', f: 'all', blk: 'all', hideMeaning: false, hideKnown: false, limit: 50 };
+
+
+function showDialog(msg, buttons) {
+  const bg = document.createElement('div'); bg.className = 'sheetbg';
+  bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true"><p style="font-size:17px;line-height:1.7">${esc(msg)}</p><div class="btnrow" style="margin-top:14px">${buttons.map((b,i) => `<button class="btn ${b.cls||''}" data-i="${i}">${esc(b.label)}</button>`).join('')}</div></div>`;
+  document.body.appendChild(bg);
+  bg.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (e.target === bg && buttons.length === 1) { bg.remove(); buttons[0].fn?.(); } if (!b) return; bg.remove(); buttons[+b.dataset.i].fn?.(); });
+}
+const showAlert = msg => showDialog(msg, [{ label: 'OK', cls: 'main' }]);
+const showConfirm = (msg, okLabel, fn) => showDialog(msg, [{ label: 'キャンセル' }, { label: okLabel, cls: 'main', fn }]);
 
 /* ---------- 起動 ---------- */
 async function boot() {
@@ -31,8 +44,11 @@ async function boot() {
   WORDS = WORDS.concat(S.getCustom());
   WORDS.forEach(w => { BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w); });
   for (let i = 0; i < WORDS.length; i += BLOCK_SIZE) BLOCKS.push(WORDS.slice(i, i + BLOCK_SIZE));
-  SESS = S.getSession();
-  if (SESS && !(SESS.queue?.length && SESS.idx < SESS.queue.length && SESS.queue.every(q => BY[q.id]))) { S.clearSession(); SESS = null; }
+  SESSIONS = S.load('sessions', {});
+  const old = S.getSession();
+  if (old?.queue?.length) SESSIONS[sessKey(old.scope, old.mode)] = old;
+  for (const k of Object.keys(SESSIONS)) { const s = SESSIONS[k]; if (!(s.queue?.length && s.idx < s.queue.length && s.queue.every(q => BY[q.id]))) delete SESSIONS[k]; }
+  saveSessions();
   go('home');
   registerSW();
 }
@@ -84,8 +100,8 @@ function renderHome() {
     <div class="stat"><div class="num">${c.c}<small>語</small></div><div class="lbl">チェック</div></div>
     <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>
     <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
-  if (SESS) h += `<button class="cta primary" data-act="resume"><b>続きから再開</b><span>${esc(SESS.label)}・${modeName(SESS.mode)}（${SESS.idx}/${SESS.queue.length}）</span><i>▶</i></button>`;
-  if (next >= 0) h += `<button class="cta${SESS ? '' : ' primary'}" data-act="block" data-n="${next}"><b>${blockTitle(next)}を学習</b><span>未振り分け ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
+  Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(s.label)}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
+  if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>${blockTitle(next)}を学習</b><span>未振り分け ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
   h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語→日本語。ブロック・チェックで選べる</span><i>♪</i></button></div>`;
   h += `<h2 class="sec">使い方</h2><div class="card hint" style="line-height:1.8">単語は<b>100語ずつのブロック</b>。どのモードでも、単語が出たら音が流れます。できた単語は<b>覚えた</b>、あやしい単語は<b>チェック</b>に振り分けて、チェックだけ繰り返し復習できます。</div>`;
   main.innerHTML = h;
@@ -200,7 +216,7 @@ function openDetail(id) {
     const v = b.dataset.s;
     if (v === 'close') close();
     else if (v === 'prev' || v === 'next') { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + (v === 'next' ? 1 : -1)]; if (nx) { bg.remove(); openDetail(nx.id); } }
-    else if (v === 'delcustom') { if (confirm('この単語を削除しますか？')) { S.removeCustom(id); WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); } }
+    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { S.removeCustom(id); WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); });
     else if (v === 'speak') speakWord(w.word);
     else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; }
   });
@@ -218,7 +234,7 @@ function startSession(sc, mode, ids) {
     queue = [...shuffle([...A.map(id => ({ id, d: 'ej' })), ...B.map(id => ({ id, d: 'je' }))]), ...shuffle([...A.map(id => ({ id, d: 'je' })), ...B.map(id => ({ id, d: 'ej' }))])];
   } else queue = ids.map(id => ({ id, d: mode }));
   SESS = { v: 1, mode, scope: sc, label: scopeLabel(sc), ids, queue, idx: 0, ans: [], ms: 0 };
-  S.saveSession(SESS);
+  SESSIONS[sessKey(sc, mode)] = SESS; saveSessions();
   go('drill');
 }
 
@@ -236,7 +252,7 @@ function finishSession() {
   S.bumpSeen(ss.ids);
   S.addLog(ss.mode.startsWith('flash') ? 0 : ss.ans.length, ss.ans.filter(a => a.ok).length, ss.ids.length);
   RESULT = { mode: ss.mode, scope: ss.scope, label: ss.label, ids: ss.ids, ans: ss.ans, ms: ss.ms };
-  S.clearSession(); SESS = null;
+  delete SESSIONS[sessKey(ss.scope, ss.mode)]; saveSessions(); SESS = null;
   go('result');
 }
 
@@ -281,10 +297,10 @@ function renderQuiz() {
     if (done) return; done = true; clearInterval(tm);
     const ok = i >= 0 && choices[i] === correct;
     const ms = Math.min(Date.now() - t0, 60000);
-    ss.ans.push({ id: w.id, d: mode, ok, ms }); ss.ms += ms;
+    ss.ans.push({ id: w.id, d: mode, ok, ms }); ss.ms += ms; if (!ok) S.setState(w.id, 'c');
     main.querySelectorAll('.choice').forEach((b, j) => { b.disabled = true; if (choices[j] === correct) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); });
     document.getElementById('fb').innerHTML = `<div class="fb"><div class="v ${ok ? 'ok' : 'ng'}">${ok ? '正解' : i < 0 ? '時間切れ' : '不正解'}</div><div><b>${esc(w.word)}</b> <span class="hint">${esc(w.ipa)}</span>　${esc(w.meaning)}</div><div class="ex">${esc(w.example)}</div><div class="exj">${esc(w.example_ja)}</div></div>`;
-    ss.idx++; S.saveSession(ss);
+    ss.idx++; saveSessions();
     const ab = document.getElementById('ab'); ab.hidden = false;
     document.getElementById('nextBtn').textContent = ss.idx >= ss.queue.length ? '結果を見る' : '次へ';
     document.getElementById('nextBtn').focus({ preventScroll: true });
@@ -321,7 +337,7 @@ function renderFlash() {
     ss.ans.push({ id: w.id, d: ss.mode, ok, ms }); ss.ms += ms;
     S.setState(w.id, ok ? 'k' : 'c');
     fc.classList.add(ok ? 'tok' : 'tng'); fc.style.transform = `translateX(${ok ? 120 : -120}%)`;
-    ss.idx++; S.saveSession(ss);
+    ss.idx++; saveSessions();
     setTimeout(renderDrill, 160);
   };
   view.rate = rate;
@@ -421,7 +437,7 @@ function renderSettings() {
   <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>英単語を覚えるためのアプリ。登録なし、今は無料。<br>単語データは本アプリ用のオリジナルです（${WORDS.length}語）。<br><a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a></div>`;
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
-    try { S.importAll(await f.text()); SESS = S.getSession(); alert('読み込みました。'); go('home'); } catch (err) { alert('読み込めませんでした：' + err.message); }
+    try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
   });
 }
 
@@ -438,9 +454,9 @@ const ACT = {
   listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv }, 'listen'),
   listenblock: el => startSession({ type: 'block', n: +el.dataset.n }, 'listen'),
   listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; go('list'); },
-  resume: () => go('drill'),
-  start: el => { if (SESS && !confirm('途中のセッションがあります。破棄して新しく始めますか？')) return; startSession(sc0(), el.dataset.mode); },
-  quit: () => { if (confirm('中断しますか？ 途中まで保存され、ホームから再開できます。')) go('home'); },
+  resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
+  start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
+  quit: () => go('home'),
   pick: el => view.answer?.(+el.dataset.i),
   next: () => renderDrill(),
   rate: el => view.rate?.(el.dataset.ok === '1'),
@@ -449,9 +465,9 @@ const ACT = {
   more: () => { listState.limit += 50; renderRows(); },
   addcustom: () => {
     const word = document.getElementById('cw').value.trim(), meaning = document.getElementById('cm').value.trim();
-    if (!word || !meaning) { alert('英単語と意味を入れてください。'); return; }
-    if (!/^[A-Za-z][A-Za-z' -]*$/.test(word)) { alert('英単語の欄には英語を入れてください。'); return; }
-    if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { alert('意味の欄には日本語を入れてください。'); return; }
+    if (!word || !meaning) { showAlert('英単語と意味を入れてください。'); return; }
+    if (!/^[A-Za-z][A-Za-z' -]*$/.test(word)) { showAlert('英単語の欄には英語を入れてください。'); return; }
+    if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { showAlert('意味の欄には日本語を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
     S.addCustom(w); WORDS.push(w); BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w);
     listState.q = ''; listState.f = 'custom'; renderList();
@@ -487,7 +503,7 @@ const ACT = {
     a.href = URL.createObjectURL(new Blob([S.exportAll()], { type: 'application/json' }));
     a.download = `qloop-words-backup-${S.today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   },
-  reset: () => { if (confirm('学習記録をすべて削除します。元に戻せません。よろしいですか？') && confirm('本当に削除しますか？（先にバックアップを書き出せます）')) { S.resetAll(); SESS = null; RESULT = null; go('home'); } },
+  reset: () => showConfirm('学習記録をすべて削除します。元に戻せません。よろしいですか？', '削除する', () => { S.resetAll(); SESS = null; SESSIONS = {}; RESULT = null; go('home'); }),
 };
 main.addEventListener('click', e => {
   const el = e.target.closest('[data-act]'); if (!el || el.disabled) return;
