@@ -55,7 +55,7 @@ export function speakMeaning(w, speed = 1) {
     curAudio = a;
     a.playbackRate = speed;
     a.onended = () => resolve();
-    a.onerror = () => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); };
-    a.play().catch(() => { speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); });
+    a.onerror = () => { speak(String(w.meaning).replace(/[〜～]/g, '').replace(/^(を|に|が|は|へ|と|で|から|まで|より)/, '').replace(/[（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); };
+    a.play().catch(() => { speak(String(w.meaning).replace(/[〜～]/g, '').replace(/^(を|に|が|は|へ|と|で|から|まで|より)/, '').replace(/[（）()]/g, ''), 'ja-JP', { rate: speed }).then(resolve); });
   });
 }
