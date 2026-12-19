@@ -5,22 +5,40 @@ const main = document.getElementById('main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const fmtTime = ms => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}分${String(s % 60).padStart(2, '0')}秒`; };
-const POS = { 動: '動詞', 名: '名詞', 形: '形容詞', 副: '副詞', 前: '前置詞', 接: '接続詞', 代: '代名詞' };
+const POS = { 熟: '熟語', 動: '動詞', 名: '名詞', 形: '形容詞', 副: '副詞', 前: '前置詞', 接: '接続詞', 代: '代名詞' };
 const LV = ['', '基礎', '標準', '発展'];
 const BLOCK_SIZE = 100;
 
 let WORDS = [], BY = {}, BLOCKS = [], BYPOS = {};
+// 単語(w)と熟語(i)は別データ。WORDS/BLOCKS/BYPOS は「いま表示中の種類」を指す（setKind で切り替え）。BY は両方のIDを引ける。
+const DS = { w: { items: [], blocks: [], bypos: {} }, i: { items: [], blocks: [], bypos: {} } };
+let K = 'w';
+const KN = { w: '単語', i: '熟語' };
+function buildDS(k) {
+  const d = DS[k]; d.blocks = []; d.bypos = {};
+  d.items.forEach(w => { BY[w.id] = w; (d.bypos[w.pos] ||= []).push(w); });
+  for (let i = 0; i < d.items.length; i += BLOCK_SIZE) d.blocks.push(d.items.slice(i, i + BLOCK_SIZE));
+}
+function setKind(k) { K = k === 'i' ? 'i' : 'w'; WORDS = DS[K].items; BLOCKS = DS[K].blocks; BYPOS = DS[K].bypos; }
+function both(fn) { const cur = K; const r = {}; for (const k of ['w', 'i']) { setKind(k); r[k] = fn(); } setKind(cur); return r; }
+function kindFor(v, p) {
+  if (v === 'drill') return (p.listen ? p.listen.sc.k : SESS?.scope.k) || 'w';
+  if (v === 'result') return RESULT?.scope.k || 'w';
+  if (v === 'list') return listState.k || 'w';
+  if (v === 'home' || v === 'settings') return K;
+  return p.k || 'w';
+}
 let view = { v: 'home' };
 let HIST = [];
 let SCROLL = {};
 let SESS = null;
 let SESSIONS = {};
-const sessKey = (sc, mode) => mode + ':' + sc.type + ':' + (sc.n ?? '');
+const sessKey = (sc, mode) => (sc.k === 'i' ? 'i:' : '') + mode + ':' + sc.type + ':' + (sc.n ?? '');
 const saveSessions = () => S.save('sessions', SESSIONS);
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
 let blockLv = 0;
-let listState = { q: '', f: 'all', blk: 'all', hideMeaning: false, hideKnown: false, limit: 50 };
+let listState = { k: 'w', q: '', f: 'all', blk: 'all', hideMeaning: false, hideKnown: false, limit: 50 };
 
 
 function showDialog(msg, buttons) {
@@ -44,16 +62,17 @@ async function boot() {
     main.innerHTML = `<div class="empty"><p>単語データを読み込めませんでした。</p><p class="hint">通信を確認して、もう一度開いてください。</p><button class="btn" onclick="location.reload()">再読み込み</button></div>`;
     return;
   }
-  WORDS = WORDS.concat(S.getCustom());
-  WORDS.forEach(w => { BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w); });
-  for (let i = 0; i < WORDS.length; i += BLOCK_SIZE) BLOCKS.push(WORDS.slice(i, i + BLOCK_SIZE));
+  DS.w.items = WORDS.concat(S.getCustom());
+  try { const r2 = await fetch('data/idioms.json'); if (r2.ok) DS.i.items = await r2.json(); } catch {}
+  buildDS('w'); buildDS('i'); setKind('w');
+  { const sv = S.load('liststate', null); if (sv) listState = { ...listState, ...sv }; if (listState.k !== 'i') listState.k = 'w'; renderList._loaded = true; }
   SESSIONS = S.load('sessions', {});
   const old = S.getSession();
   if (old?.queue?.length) SESSIONS[sessKey(old.scope, old.mode)] = old;
   for (const k of Object.keys(SESSIONS)) { const s = SESSIONS[k]; if (!(s.queue?.length && s.idx < s.queue.length && s.queue.every(q => BY[q.id]))) delete SESSIONS[k]; }
   saveSessions();
   let restored=false;
-  try{const sv=JSON.parse(sessionStorage.getItem('qlw.view')||'null'); if(sv&&['blocks','list','settings','listenhome'].includes(sv.v)){go(sv.v);restored=true;} else if(sv&&sv.v==='block'&&BLOCKS[sv.n]){go('block',{n:sv.n});restored=true;}}catch{}
+  try{const sv=JSON.parse(sessionStorage.getItem('qlw.view')||'null'); const sk=sv?.k==='i'?'i':'w'; if(sv&&['blocks','list','settings','listenhome'].includes(sv.v)){go(sv.v,{k:sk});restored=true;} else if(sv&&sv.v==='block'&&DS[sk].blocks[sv.n]){go('block',{n:sv.n,k:sk});restored=true;}}catch{}
   if(!restored) go('home');
   registerSW();
 }
@@ -64,16 +83,17 @@ function go(v, p = {}) {
   if (cleanup) { cleanup(); cleanup = null; }
   SCROLL[view.v + ':' + (view.n ?? '')] = window.scrollY;
   if (!p.noHist && view.v !== v) HIST.push(view);
-  view = { v, ...p };
-  try{sessionStorage.setItem('qlw.view',JSON.stringify({v,n:p.n}));}catch{}
-  if(!p.fromPop && !p.noHist) history.pushState({v,n:p.n},'',location.pathname+location.search);
+  setKind(kindFor(v, p));
+  view = { v, ...p, k: K };
+  try{sessionStorage.setItem('qlw.view',JSON.stringify({v,n:p.n,k:K}));}catch{}
+  if(!p.fromPop && !p.noHist) history.pushState({v,n:p.n,k:K},'',location.pathname+location.search);
   document.body.classList.toggle('drilling', v === 'drill');
-  const tab = { home: 'home', result: 'home', blocks: 'blocks', block: 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
+  const tab = { home: 'home', result: 'home', blocks: K === 'i' ? 'idioms' : 'blocks', block: K === 'i' ? 'idioms' : 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
   window.scrollTo(0, p.noHist ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0);
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; go(b.dataset.tab); }));
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
 window.addEventListener('popstate',()=>{const prev=HIST.pop(); if(prev) go(prev.v,{...prev,noHist:true,fromPop:true}); else go('home',{noHist:true,fromPop:true});});
 
@@ -87,7 +107,7 @@ const blockTitle = n => `§${n + 1}`;
 const sectionLabel = s => String(s ?? '').replace(/セクション\s*(\d+)/g, '§$1');
 const jumpNs = () => Array.from({ length: Math.ceil(BLOCKS.length / 10) }, (_, i) => i * 10 + 1);
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
-const scopeLabel = sc => sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全単語' : blockTitle(sc.n);
+const scopeLabel = sc => (sc.k === 'i' ? '熟語 ' : '') + (sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全' + KN[sc.k || 'w'] : blockTitle(sc.n));
 const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
 const bar = (pct, cls = '') => `<div class="bar ${cls}" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>`;
 
@@ -105,19 +125,27 @@ function pickChunk(sc, mode) {
 /* ---------- ホーム ---------- */
 function renderHome() {
   const showAdd = !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
-  const c = counts(allIds());
   const log = S.getLog()[S.today()] || { q: 0, ok: 0, w: 0 };
   const acc = log.q ? Math.round(log.ok / log.q * 100) : null;
-  const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
+  const I = both(() => { const c = counts(allIds()); const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0); return { c, n: WORDS.length, next, left: next >= 0 ? counts(blockIds(next)).n + counts(blockIds(next)).l : 0 }; });
+  const hasI = I.i.n > 0;
   let h = (showAdd ? `<div class="card" style="margin-bottom:12px;padding:10px 14px"><b>ホーム画面に追加できます</b> <span class="hint">ブラウザの共有／メニューから</span> <button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '') + `<div class="summary">
-    <button class="stat" data-act="statlist" data-f="k"><div class="num">${c.k}<small>/${WORDS.length}</small></div><div class="lbl">覚えた ›</div></button>
-    <button class="stat" data-act="statlist" data-f="c"><div class="num">${c.c}<small>語</small></div><div class="lbl">チェック ›</div></button>
-    <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>
+    <button class="stat" data-act="statlist" data-f="k" data-k="w"><div class="num">${I.w.c.k}<small>/${I.w.n}</small></div><div class="lbl">単語 覚えた ›</div></button>
+    <button class="stat" data-act="statlist" data-f="c" data-k="w"><div class="num">${I.w.c.c}<small>語</small></div><div class="lbl">単語 チェック ›</div></button>
+    <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>` + (hasI ? `<div class="summary" style="margin-top:8px">
+    <button class="stat" data-act="statlist" data-f="k" data-k="i"><div class="num">${I.i.c.k}<small>/${I.i.n}</small></div><div class="lbl">熟語 覚えた ›</div></button>
+    <button class="stat" data-act="statlist" data-f="c" data-k="i"><div class="num">${I.i.c.c}<small>語</small></div><div class="lbl">熟語 チェック ›</div></button>
+    <div class="stat"><div class="num">${log.q}<small>問</small></div><div class="lbl">今日の問題数</div></div></div>` : '') + `
     <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
   Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(sectionLabel(s.label))}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
-  if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>§${next+1}を学習</b><span>続きの§${next+1}・まだ覚えていない ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
-  h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックがまだありません。間違えた単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語のあとに日本語を自動で読み上げ。範囲を選べます</span><i>♪</i></button></div>`;
-  h += ``;
+  const hasSess = Object.keys(SESSIONS).length;
+  ['w', 'i'].forEach((k, j) => { const x = I[k]; if (!x.n || x.next < 0) return;
+    h += `<button class="cta${hasSess || j ? '' : ' primary'}" data-act="block" data-k="${k}" data-n="${x.next}"><b>${k === 'i' ? '熟語 ' : ''}§${x.next+1}を学習</b><span>続きの§${x.next+1}・まだ覚えていない ${x.left} ${k === 'i' ? '熟語' : '語'}</span><i>›</i></button>`; });
+  ['w', 'i'].forEach(k => { const x = I[k]; if (!x.n || (k === 'i' && !x.c.c)) return;
+    h += `<button class="cta" data-act="check" data-k="${k}" ${x.c.c ? '' : 'disabled'}><b>${k === 'i' ? '熟語 ' : ''}チェックだけ復習</b><span>${x.c.c ? `${x.c.c}語を集めて解く` : `チェックがまだありません。間違えた${KN[k]}がここに集まります`}</span><i>⚑</i></button>`; });
+  ['w', 'i'].forEach(k => { if (!I[k].n) return;
+    h += `<button class="cta" data-act="listenhome" data-k="${k}"><b>${k === 'i' ? '熟語の' : ''}聞き流し</b><span>英語のあとに日本語を自動で読み上げ。範囲を選べます</span><i>♪</i></button>`; });
+  h += `</div>`;
   main.innerHTML = h;
 }
 const modeName = m => MODES.find(x => x.k === m)?.name || m;
@@ -127,10 +155,10 @@ const segBar = (c,total) => `<span class="segbar"><i class="k" style="width:${to
 function renderListenHome() {
   const c = counts(allIds());
   const lvCount = lv => WORDS.filter(w => w.level === lv).length;
-  main.innerHTML = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>聞き流し</h1></div>
+  main.innerHTML = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${K === 'i' ? '熟語の' : ''}聞き流し</h1></div>
   <p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
   <div class="stack" style="margin-top:10px">
-  <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語・目安 約${Math.round(WORDS.length*3.5/60)}分</span><i>›</i></button>
+  <button class="cta" data-act="listenall"><b>全${KN[K]}</b><span>${WORDS.length}語・目安 約${Math.round(WORDS.length*3.5/60)}分</span><i>›</i></button>
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語${c.c?'':'（チェックがまだありません）'}</span><i>⚑</i></button>
   </div><h2 class="sec">セクションごと</h2><div class="chips">${jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
   ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}" aria-label="§${i+1}"><b>§${i+1}</b>${segBar(c,b.length)}</button>`; }).join('')}
@@ -141,7 +169,7 @@ function renderListenHome() {
 function renderBlocks() {
   const jump = jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
   const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
-  main.innerHTML = `<div class="pagehead"><h1>セクション</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。バーは<span class="lg k">緑＝覚えた</span>・<span class="lg c">赤＝チェック</span>・薄い色＝未学習です。</p><div class="chips stickybar" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
+  main.innerHTML = `<div class="pagehead"><h1>${KN[K]}</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。バーは<span class="lg k">緑＝覚えた</span>・<span class="lg c">赤＝チェック</span>・薄い色＝未学習です。</p><div class="chips stickybar" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
     BLOCKS.map((b, i) => { const c = counts(blockIds(i));
       return `<button class="blkcell${i===next?' next':''}" id="blk-${i}" data-act="block" data-n="${i}" aria-label="§${i+1}${i===next?'（続き）':''}"><b>§${i + 1}</b>${segBar(c,b.length)}</button>`; }).join('') + `</div>`;
 }
@@ -153,12 +181,12 @@ const MODES = [
   { k: 'listen', name: '聞き流し', desc: '英語→日本語を自動で流し続ける' },
 ];
 function renderModes() {
-  const sc = view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n };
+  const sc = view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K };
   const ids = scopeIds(sc); const c = counts(ids);
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
   let h = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた率 ${Math.round(c.k/ids.length*100)}%（覚えた ${c.k}・チェック ${c.c}・未学習 ${c.n+c.l}）</p>`;
-  if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
+  if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした${KN[K]}はありません。' : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
     h += `<p class="hint">1回 ${n}語（4択は日→英・英→日の${n * 2}問）。聞き流しはこの範囲の全語を流します。語数は設定で変更できます。途中で閉じても続きから再開できます。</p><div class="modes">` +
       MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
@@ -192,19 +220,22 @@ function renderRows() {
   const ws = filtered();
   const box = document.getElementById('rows');
   box.className = listState.hideMeaning ? 'hidem' : '';
-  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : '<div class="empty">該当する単語がありません。<br>原形で検索してみてください。<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="clearsearch">検索をクリア</button></div></div>';
+  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : '<div class="empty">該当する${KN[K]}がありません。<br>原形で検索してみてください。<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="clearsearch">検索をクリア</button></div></div>';
   document.getElementById('listCount').textContent = `${ws.length}語`;
 }
 function renderList() {
   if (!renderList._loaded) { const saved = S.load('liststate', null); if (saved) listState = { ...listState, ...saved }; renderList._loaded = true; }
-  const cc = counts(allIds()); const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
-  main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
-  <div class="stickybar"><input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none"></div>
-  <div class="chips" style="margin-top:8px">${chip('all', 'すべて '+WORDS.length)}${chip('c', 'チェック '+cc.c)}${chip('k', '覚えた '+cc.k)}${chip('custom', '自分で追加 '+WORDS.filter(w=>w.custom).length)}</div>
+  if (K !== listState.k) setKind(listState.k);
+  setKind(listState.k);
+  const cc = counts(allIds()); const kchip = k => `<button class="chip" data-act="kind" data-k="${k}" aria-pressed="${listState.k === k}">${KN[k]} ${DS[k].items.length}</button>`; const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
+  main.innerHTML = `<div class="pagehead"><h1>英語一覧</h1><span class="hint" id="listCount"></span></div>
+  <div class="chips">${kchip('w')}${kchip('i')}</div>
+  <div class="stickybar" style="margin-top:8px"><input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none"></div>
+  <div class="chips" style="margin-top:8px">${chip('all', 'すべて '+WORDS.length)}${chip('c', 'チェック '+cc.c)}${chip('k', '覚えた '+cc.k)}${K === 'w' ? chip('custom', '自分で追加 '+WORDS.filter(w=>w.custom).length) : ''}</div>
   <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="セクション"><option value="all">全セクション</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
-  <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
+  <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた${KN[K]}を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
-  <details class="card" style="margin-top:10px"><summary><b>単語を追加</b></summary><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><p class="hint" id="adderr" style="color:var(--ng)"></p><button class="btn main" data-act="addcustom">追加する</button></div></details><div id="rows"></div>`;
+  ${K === 'w' ? '<details class="card" style="margin-top:10px"><summary><b>単語を追加</b></summary><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><p class="hint" id="adderr" style="color:var(--ng)"></p><button class="btn main" data-act="addcustom">追加する</button></div></details>' : ''}<div id="rows"></div>`;
   document.getElementById('q').addEventListener('input', e => { listState.q = e.target.value; listState.limit = 50; renderRows(); });
   document.getElementById('blk').addEventListener('change', e => { listState.blk = e.target.value; listState.limit = 50; renderRows(); });
   renderRows();
@@ -272,11 +303,11 @@ function openDetail(id) {
     const v = b.dataset.s;
     if (v === 'close') close();
     else if (v === 'prev' || v === 'next') nav(v === 'next' ? 1 : -1);
-    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { S.removeCustom(id); WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); });
-    else if (v === 'speak') speakWord(w.word);
+    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { S.removeCustom(id); DS.w.items = WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); });
+    else if (v === 'speak') speakWord(w);
     else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; const un=bg.querySelector('[data-s=""]'); if(un) un.disabled=!v; toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
   });
-  speakAuto(w.word);
+  speakAuto(w);
 }
 
 /* ---------- セッション ---------- */
@@ -366,7 +397,7 @@ function renderQuiz() {
     const ab = document.getElementById('ab'); ab.hidden = false;
     document.getElementById('nextBtn').textContent = ss.idx >= ss.queue.length ? '結果を見る' : '次へ';
     document.getElementById('nextBtn').focus({ preventScroll: true });
-    if (mode === 'je' || mode === 'cloze') speakAuto(w.word);
+    if (mode === 'je' || mode === 'cloze') speakAuto(w);
   };
   main.onkeydown = null;
   view.answer = answer;
@@ -415,7 +446,7 @@ function renderQuiz() {
     const total=S.getSettings().timerSec||10; let left = total; tm = setInterval(() => { left -= .1; const b = document.getElementById('tbar'); if (b) b.style.width = `${Math.max(left, 0) / total * 100}%`; if (left <= 0) answer(-1); }, 100);
   }
   cleanup = () => { clearInterval(tm); view.answer = null; view.quizSwipeCleanup?.(); view.quizSwipeCleanup = null; };
-  if (mode === 'ej' || mode === 'audio') setTimeout(() => speakAuto(w.word), 150);
+  if (mode === 'ej' || mode === 'audio') setTimeout(() => speakAuto(w), 150);
 }
 
 function renderFlash() {
@@ -432,7 +463,7 @@ function renderFlash() {
   const flip = () => {
     if (flipped) return; flipped = true;
     body.innerHTML = `${back}<div class="more"><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div>${je ? `<div class="hint">${esc(w.meaning)}</div>` : ''}</div>`;
-    if (je) speakAuto(w.word);
+    if (je) speakAuto(w);
   };
   const rate = ok => {
     if (finished) return; finished = true;
@@ -450,13 +481,13 @@ function renderFlash() {
     if (dx > 90) rate(true); else if (dx < -90) rate(false); else { fc.style.transform = ''; fc.classList.remove('tok', 'tng'); if (Math.abs(dx) < 8) flip(); } };
   fc.addEventListener('pointerup', up); fc.addEventListener('pointercancel', () => { x0 = null; fc.style.transform = ''; fc.classList.remove('drag', 'tok', 'tng'); });
   cleanup = () => { view.rate = null; };
-  if (!je) setTimeout(() => speakAuto(w.word), 150);
+  if (!je) setTimeout(() => speakAuto(w), 150);
 }
 
 /* ---------- 聞き流し ---------- */
 function renderListen() {
   const { sc, ids } = view.listen;
-  let order = [...ids], playing = false, token = 0, hideM = false, status = ''; const posKey = 'listenpos:' + sc.type + ':' + (sc.n ?? ''); let i = Math.min(S.load(posKey, 0), ids.length - 1); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
+  let order = [...ids], playing = false, token = 0, hideM = false, status = ''; const posKey = 'listenpos:' + (sc.k === 'i' ? 'i:' : '') + sc.type + ':' + (sc.n ?? ''); let i = Math.min(S.load(posKey, 0), ids.length - 1); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
   const draw = () => {
     main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten" aria-label="戻る">←</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
     <div class="listenctl"><div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${hideM?'（意味を隠しています）':esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div><div class="hint" id="lstatus">${esc(status)}</div></div>
@@ -474,7 +505,7 @@ function renderListen() {
     const my = ++token;
     while (playing && my === token) {
       const w = BY[order[i]]; draw(); S.touchLearning(w.id);
-      try{ await Promise.race([speakWord(w.word, speed), sleep(15000).then(()=>{throw new Error('timeout')})]); }catch{ status='音声を再生できませんでした。再生ボタンを押し直してください。'; playing=false; draw(); return; }
+      try{ await Promise.race([speakWord(w, speed), sleep(15000).then(()=>{throw new Error('timeout')})]); }catch{ status='音声を再生できませんでした。再生ボタンを押し直してください。'; playing=false; draw(); return; }
       if (my !== token) return; await sleep(150);
       try{ await speakMeaning(w, speed); }catch{}
       if (my !== token) return;
@@ -553,22 +584,23 @@ function renderSettings() {
 }
 
 /* ---------- イベント ---------- */
-const sc0 = () => (view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n });
+const sc0 = () => (view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K });
 const ACT = {
-  statlist: el => { listState={...listState,f:el.dataset.f,blk:'all',q:'',limit:50}; go('list'); },
+  statlist: el => { listState={...listState,k:el.dataset.k==='i'?'i':'w',f:el.dataset.f,blk:'all',q:'',limit:50}; go('list'); },
+  kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
   clearsearch: () => { listState.q=''; renderList(); },
   ratetest: () => speakWord('example'),
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
-  block: el => go('block', { n: +el.dataset.n }),
+  block: el => go('block', { n: +el.dataset.n, k: el.dataset.k || K }),
   blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
-  check: () => go('check'),
-  listenhome: () => go('listenhome'),
-  listenall: () => startSession({ type: 'all' }, 'listen'),
-  listencheck: () => startSession({ type: 'check' }, 'listen'),
-  listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv }, 'listen'),
-  listenblock: el => startSession({ type: 'block', n: +el.dataset.n }, 'listen'),
-  listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
+  check: el => go('check', { k: el.dataset.k || K }),
+  listenhome: el => go('listenhome', { k: el.dataset.k || K }),
+  listenall: () => startSession({ type: 'all', k: K }, 'listen'),
+  listencheck: () => startSession({ type: 'check', k: K }, 'listen'),
+  listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv, k: K }, 'listen'),
+  listenblock: el => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen'),
+  listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
   resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
   start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
   quit: () => goBack(),
@@ -576,7 +608,7 @@ const ACT = {
   unknown: () => view.answer?.(-1, true),
   next: () => renderDrill(),
   rate: el => view.rate?.(el.dataset.ok === '1'),
-  speak: el => speakWord(BY[el.dataset.id].word),
+  speak: el => speakWord(BY[el.dataset.id]),
   detail: el => openDetail(el.dataset.id),
   more: () => { listState.limit += 200; renderRows(); },
   addcustom: () => {
@@ -585,7 +617,7 @@ const ACT = {
     if (!/^[A-Za-z][A-Za-z' -]*$/.test(word)) { err('英単語の欄には英語を入れてください。'); return; }
     if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { err('意味の欄には日本語を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
-    S.addCustom(w); WORDS.push(w); BY[w.id] = w; (BYPOS[w.pos] ||= []).push(w);
+    S.addCustom(w); DS.w.items.push(w); BY[w.id] = w; (DS.w.bypos[w.pos] ||= []).push(w);
     listState.q = ''; listState.f = 'custom'; renderList();
   },
   filter: el => { listState.f = el.dataset.f; listState.limit = 50; document.querySelectorAll('[data-act=filter]').forEach(b => b.setAttribute('aria-pressed', b === el)); renderRows(); },

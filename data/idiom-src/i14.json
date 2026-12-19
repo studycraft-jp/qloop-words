@@ -1,0 +1,2417 @@
+[
+{
+"word": "pay attention to",
+"pos": "熟",
+"meaning": "〜に注意を払う",
+"ipa": "",
+"example": "The students should pay attention to the teacher's instructions during the experiment.",
+"form": "pay attention to",
+"example_ja": "生徒たちは実験中、先生の指示に注意を払うべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に料金を支払う",
+"〜に敬意を表する",
+"〜に気づかない"
+],
+"de": [
+"pay a visit to",
+"pay tribute to",
+"pay respect to"
+]
+},
+{
+"word": "take part in",
+"pos": "熟",
+"meaning": "〜に参加する",
+"ipa": "",
+"example": "Many local residents will take part in the beach cleanup this Sunday.",
+"form": "take part in",
+"example_ja": "今度の日曜日、多くの地元住民が海岸清掃に参加する。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の一部を取る",
+"〜の代わりをする",
+"〜を引き受ける"
+],
+"de": [
+"take care of",
+"take pride in",
+"take in"
+]
+},
+{
+"word": "catch sight of",
+"pos": "熟",
+"meaning": "〜を見つける、〜が目に入る",
+"ipa": "",
+"example": "We caught sight of a rare bird near the lake this morning.",
+"form": "caught sight of",
+"example_ja": "今朝、私たちは湖の近くで珍しい鳥を見かけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見失う",
+"〜を視野に入れる",
+"〜を見物する"
+],
+"de": [
+"lose sight of",
+"catch up with",
+"catch a glimpse of"
+]
+},
+{
+"word": "make sense",
+"pos": "熟",
+"meaning": "意味をなす、道理にかなう",
+"ipa": "",
+"example": "Your explanation does not make sense to me at all.",
+"form": "make sense",
+"example_ja": "あなたの説明は私にはまったく筋が通らない。",
+"level": 1,
+"derived": [],
+"dj": [
+"感覚を研ぎ澄ます",
+"理解を拒む",
+"お金を稼ぐ"
+],
+"de": [
+"make sure",
+"make money",
+"make progress"
+]
+},
+{
+"word": "lose track of",
+"pos": "熟",
+"meaning": "〜の経過や行方を見失う",
+"ipa": "",
+"example": "I often lose track of time when I read mystery novels.",
+"form": "lose track of",
+"example_ja": "私はミステリー小説を読むと、よく時間が経つのを忘れる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を追跡する",
+"〜を記録に残す",
+"〜に追いつく"
+],
+"de": [
+"lose touch with",
+"lose one's temper",
+"lose one's voice"
+]
+},
+{
+"word": "keep in mind",
+"pos": "熟",
+"meaning": "〜を心に留めておく",
+"ipa": "",
+"example": "Please keep in mind that the library closes at five today.",
+"form": "keep in mind",
+"example_ja": "今日は図書館が5時に閉まることを覚えておいてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を気にかける",
+"〜を心配する",
+"〜を思い出す"
+],
+"de": [
+"keep pace with",
+"keep away from",
+"keep from doing"
+]
+},
+{
+"word": "take advantage of",
+"pos": "熟",
+"meaning": "〜を利用する、〜につけ込む",
+"ipa": "",
+"example": "She took advantage of the sale to buy a new coat.",
+"form": "took advantage of",
+"example_ja": "彼女はセールを利用して新しいコートを買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を有利に導く",
+"〜の利点を説明する",
+"〜に感謝する"
+],
+"de": [
+"take care of",
+"take charge of",
+"take control of"
+]
+},
+{
+"word": "make use of",
+"pos": "熟",
+"meaning": "〜を利用する、〜を活用する",
+"ipa": "",
+"example": "You should make use of the school library for your research.",
+"form": "make use of",
+"example_ja": "研究には学校の図書館を活用するべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜に慣れる",
+"〜を使い捨てる"
+],
+"de": [
+"make fun of",
+"make sense of",
+"make much of"
+]
+},
+{
+"word": "play a role in",
+"pos": "熟",
+"meaning": "〜で役割を果たす",
+"ipa": "",
+"example": "Sleep plays a role in keeping our memory sharp.",
+"form": "plays a role in",
+"example_ja": "睡眠は記憶力を保つうえで役割を果たしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜で劇を演じる",
+"〜の主役を奪う",
+"〜に役を割り当てる"
+],
+"de": [
+"play a trick on",
+"play it by ear",
+"take a course in"
+]
+},
+{
+"word": "have an effect on",
+"pos": "熟",
+"meaning": "〜に影響を及ぼす",
+"ipa": "",
+"example": "Too much sugar can have an effect on your health.",
+"form": "have an effect on",
+"example_ja": "砂糖のとりすぎは健康に影響を及ぼすことがある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の効果を打ち消す",
+"〜に効き目がない",
+"〜を結果として得る"
+],
+"de": [
+"have a talent for",
+"have an appointment with",
+"have a word with"
+]
+},
+{
+"word": "take place",
+"pos": "熟",
+"meaning": "行われる、起こる",
+"ipa": "",
+"example": "The next meeting will take place in the main hall.",
+"form": "take place",
+"example_ja": "次の会議は大ホールで行われる。",
+"level": 1,
+"derived": [],
+"dj": [
+"場所を取る",
+"席を譲る",
+"代わりになる"
+],
+"de": [
+"take the place of",
+"take shape",
+"take in"
+]
+},
+{
+"word": "take care of",
+"pos": "熟",
+"meaning": "〜の世話をする、〜を引き受ける",
+"ipa": "",
+"example": "My brother takes care of our dog every morning.",
+"form": "takes care of",
+"example_ja": "兄は毎朝、うちの犬の世話をしている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を気にかけない",
+"〜に注意しなさい",
+"〜を連れていく"
+],
+"de": [
+"look for",
+"take advantage of",
+"take notice of"
+]
+},
+{
+"word": "make up one's mind",
+"pos": "熟",
+"meaning": "決心する",
+"ipa": "",
+"example": "He finally made up his mind to study abroad.",
+"form": "made up his mind",
+"example_ja": "彼はついに留学する決心をした。",
+"level": 1,
+"derived": [],
+"dj": [
+"気が変わる",
+"心をなだめる",
+"化粧をして気分を上げる"
+],
+"de": [
+"change one's mind",
+"keep in mind",
+"make a list of"
+]
+},
+{
+"word": "make a decision",
+"pos": "熟",
+"meaning": "決定を下す",
+"ipa": "",
+"example": "It is hard to make a decision when you lack information.",
+"form": "make a decision",
+"example_ja": "情報が足りないと、決断を下すのは難しい。",
+"level": 1,
+"derived": [],
+"dj": [
+"議論を避ける",
+"決定に反対する",
+"決まりを作る"
+],
+"de": [
+"make a scene",
+"make amends for",
+"make a payment"
+]
+},
+{
+"word": "make progress",
+"pos": "熟",
+"meaning": "進歩する、前進する",
+"ipa": "",
+"example": "Tom has made great progress in his English this year.",
+"form": "made great progress",
+"example_ja": "トムは今年、英語が大きく上達した。",
+"level": 1,
+"derived": [],
+"dj": [
+"行列を作る",
+"過程を省く",
+"後退する"
+],
+"de": [
+"make out",
+"make for",
+"make up"
+]
+},
+{
+"word": "make an effort",
+"pos": "熟",
+"meaning": "努力する",
+"ipa": "",
+"example": "You must make an effort to speak more clearly.",
+"form": "make an effort",
+"example_ja": "もっとはっきり話すよう努力しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"効果をあげる",
+"労力を節約する",
+"努力を無駄にする"
+],
+"de": [
+"make oneself heard",
+"make a profit",
+"make a face"
+]
+},
+{
+"word": "make a difference",
+"pos": "熟",
+"meaning": "違いを生む、重要である",
+"ipa": "",
+"example": "Even small kindness can make a difference to someone's day.",
+"form": "make a difference",
+"example_ja": "ささいな親切でも、誰かの一日に違いをもたらすことがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"違いを見分ける",
+"差額を払う",
+"争いを起こす"
+],
+"de": [
+"make a speech",
+"make a complaint",
+"make amends for"
+]
+},
+{
+"word": "make a mistake",
+"pos": "熟",
+"meaning": "間違いをする",
+"ipa": "",
+"example": "Everyone makes a mistake sometimes, so do not be afraid.",
+"form": "makes a mistake",
+"example_ja": "誰でもときには間違えるので、恐れることはない。",
+"level": 1,
+"derived": [],
+"dj": [
+"間違いを正す",
+"誤解を招く",
+"失敗を隠す"
+],
+"de": [
+"make a complaint",
+"make a choice",
+"make a comeback"
+]
+},
+{
+"word": "make friends with",
+"pos": "熟",
+"meaning": "〜と友達になる",
+"ipa": "",
+"example": "She easily made friends with the new students in her class.",
+"form": "made friends with",
+"example_ja": "彼女はクラスの新入生とすぐに友達になった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と仲直りする",
+"〜を友人に紹介する",
+"〜と絶交する"
+],
+"de": [
+"make up with",
+"make do with",
+"make a deal with"
+]
+},
+{
+"word": "make money",
+"pos": "熟",
+"meaning": "お金を稼ぐ",
+"ipa": "",
+"example": "He wants to make money by selling handmade bags online.",
+"form": "make money",
+"example_ja": "彼は手作りのバッグをネットで売ってお金を稼ぎたいと思っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"お金を貯める",
+"お金を貸す",
+"お金を浪費する"
+],
+"de": [
+"make up",
+"make sense",
+"make for"
+]
+},
+{
+"word": "make a living",
+"pos": "熟",
+"meaning": "生計を立てる",
+"ipa": "",
+"example": "Many artists find it hard to make a living from painting.",
+"form": "make a living",
+"example_ja": "多くの芸術家にとって、絵で生計を立てるのは難しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"居間を作る",
+"生き物を育てる",
+"命を救う"
+],
+"de": [
+"make a payment",
+"make light of",
+"make an exception"
+]
+},
+{
+"word": "make a speech",
+"pos": "熟",
+"meaning": "スピーチをする、演説する",
+"ipa": "",
+"example": "The principal will make a speech at the opening ceremony.",
+"form": "make a speech",
+"example_ja": "校長は始業式でスピーチをする。",
+"level": 1,
+"derived": [],
+"dj": [
+"話し方を直す",
+"発音を練習する",
+"言葉を省略する"
+],
+"de": [
+"make a face",
+"make room for",
+"make a difference"
+]
+},
+{
+"word": "make a plan",
+"pos": "熟",
+"meaning": "計画を立てる",
+"ipa": "",
+"example": "Let's make a plan for our trip before we buy tickets.",
+"form": "make a plan",
+"example_ja": "切符を買う前に旅行の計画を立てよう。",
+"level": 1,
+"derived": [],
+"dj": [
+"計画を変更する",
+"計画を中止する",
+"設計図を描く"
+],
+"de": [
+"make one's way",
+"make light of",
+"make a choice"
+]
+},
+{
+"word": "make a promise",
+"pos": "熟",
+"meaning": "約束をする",
+"ipa": "",
+"example": "He made a promise to call his mother every weekend.",
+"form": "made a promise",
+"example_ja": "彼は毎週末、母親に電話すると約束した。",
+"level": 1,
+"derived": [],
+"dj": [
+"約束を破る",
+"約束を果たす",
+"約束を忘れる"
+],
+"de": [
+"make a bet",
+"make a difference",
+"make a face"
+]
+},
+{
+"word": "make an appointment",
+"pos": "熟",
+"meaning": "(会う)約束を取る、予約する",
+"ipa": "",
+"example": "I need to make an appointment with the dentist tomorrow.",
+"form": "make an appointment",
+"example_ja": "私は明日、歯医者の予約を取る必要がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"任命を取り消す",
+"〜を指名する",
+"約束を延期する"
+],
+"de": [
+"make a point of",
+"make sense of",
+"make a face"
+]
+},
+{
+"word": "make a reservation",
+"pos": "熟",
+"meaning": "予約をする",
+"ipa": "",
+"example": "We made a reservation at the restaurant for seven o'clock.",
+"form": "made a reservation",
+"example_ja": "私たちはそのレストランを7時で予約した。",
+"level": 2,
+"derived": [],
+"dj": [
+"不安を抱く",
+"予約を取り消す",
+"保護区を作る"
+],
+"de": [
+"make a scene",
+"make a difference",
+"make an exception"
+]
+},
+{
+"word": "make fun of",
+"pos": "熟",
+"meaning": "〜をからかう",
+"ipa": "",
+"example": "It is not kind to make fun of other people's accents.",
+"form": "make fun of",
+"example_ja": "他人のなまりをからかうのは親切ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を楽しませる",
+"〜を面白がって見守る",
+"〜で遊ぶ"
+],
+"de": [
+"make use of",
+"make sense of",
+"make much of"
+]
+},
+{
+"word": "make room for",
+"pos": "熟",
+"meaning": "〜のために場所を空ける",
+"ipa": "",
+"example": "We moved the sofa to make room for a new bookshelf.",
+"form": "make room for",
+"example_ja": "私たちは新しい本棚を置く場所を作るためにソファを動かした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に部屋を貸す",
+"〜の部屋を掃除する",
+"〜を部屋に閉じ込める"
+],
+"de": [
+"make way for",
+"make allowances for",
+"make amends for"
+]
+},
+{
+"word": "make way for",
+"pos": "熟",
+"meaning": "〜に道を譲る",
+"ipa": "",
+"example": "The old building was torn down to make way for a park.",
+"form": "make way for",
+"example_ja": "その古い建物は公園のために場所を空けて取り壊された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜への道を調べる",
+"〜に道案内をする",
+"〜に向かって進む"
+],
+"de": [
+"make up for",
+"make allowances for",
+"make room for"
+]
+},
+{
+"word": "take notice of",
+"pos": "熟",
+"meaning": "〜に注意を払う、〜に気づく",
+"ipa": "",
+"example": "Few people took notice of the small sign on the wall.",
+"form": "took notice of",
+"example_ja": "壁の小さな標識に気づいた人はほとんどいなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通知する",
+"〜を無視する",
+"〜に警告を出す"
+],
+"de": [
+"take advantage of",
+"take care of",
+"take hold of"
+]
+},
+{
+"word": "take into account",
+"pos": "熟",
+"meaning": "〜を考慮に入れる",
+"ipa": "",
+"example": "The committee must take into account the opinions of all members.",
+"form": "take into account",
+"example_ja": "委員会は全員の意見を考慮に入れなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を口座に入れる",
+"〜を説明する",
+"〜を数に入れない"
+],
+"de": [
+"take pride in",
+"take the cake",
+"take part in"
+]
+},
+{
+"word": "take responsibility for",
+"pos": "熟",
+"meaning": "〜の責任を負う",
+"ipa": "",
+"example": "The captain took responsibility for the team's loss.",
+"form": "took responsibility for",
+"example_ja": "キャプテンはチームの敗北の責任を取った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の責任を逃れる",
+"〜に責任を押しつける",
+"〜に返答する"
+],
+"de": [
+"take credit for",
+"take the blame for",
+"take the lead"
+]
+},
+{
+"word": "take it easy",
+"pos": "熟",
+"meaning": "気楽にやる、のんびりする",
+"ipa": "",
+"example": "You work too hard, so take it easy this weekend.",
+"form": "take it easy",
+"example_ja": "君は働きすぎだから、今週末はのんびりしなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"簡単に手に入れる",
+"容易に信じる",
+"それを簡単に諦める"
+],
+"de": [
+"take a seat",
+"take a trip",
+"take advantage of"
+]
+},
+{
+"word": "take a look at",
+"pos": "熟",
+"meaning": "〜を見る",
+"ipa": "",
+"example": "Could you take a look at my essay before I hand it in?",
+"form": "take a look at",
+"example_ja": "提出する前に私の作文を見てもらえますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見逃す",
+"〜を見張る",
+"〜に似ている"
+],
+"de": [
+"look up to",
+"take offense at",
+"take a picture of"
+]
+},
+{
+"word": "take a break",
+"pos": "熟",
+"meaning": "休憩する",
+"ipa": "",
+"example": "Let's take a break and have some tea.",
+"form": "take a break",
+"example_ja": "休憩してお茶を飲もう。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を壊す",
+"運を試す",
+"〜を中断して立ち去る"
+],
+"de": [
+"take control of",
+"take a stand",
+"take for granted"
+]
+},
+{
+"word": "take a chance",
+"pos": "熟",
+"meaning": "一か八かやってみる",
+"ipa": "",
+"example": "I decided to take a chance and apply for the scholarship.",
+"form": "take a chance",
+"example_ja": "私は思い切って奨学金に応募してみることにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"機会を逃す",
+"偶然に出会う",
+"チャンスを与える"
+],
+"de": [
+"take a rest",
+"take revenge on",
+"take for granted"
+]
+},
+{
+"word": "take a risk",
+"pos": "熟",
+"meaning": "危険を冒す",
+"ipa": "",
+"example": "You have to take a risk if you want to grow.",
+"form": "take a risk",
+"example_ja": "成長したいなら、危険を冒さなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"危険を避ける",
+"危険を警告する",
+"危険を保険に入れる"
+],
+"de": [
+"take a trip",
+"take pride in",
+"take a seat"
+]
+},
+{
+"word": "take a seat",
+"pos": "熟",
+"meaning": "席に着く",
+"ipa": "",
+"example": "Please take a seat and wait until your name is called.",
+"form": "take a seat",
+"example_ja": "お掛けになって、名前が呼ばれるまでお待ちください。",
+"level": 1,
+"derived": [],
+"dj": [
+"席を予約する",
+"席を譲る",
+"席を立つ"
+],
+"de": [
+"take a chance",
+"take part in",
+"take revenge on"
+]
+},
+{
+"word": "take turns",
+"pos": "熟",
+"meaning": "交代で行う",
+"ipa": "",
+"example": "The children took turns using the new swing.",
+"form": "took turns",
+"example_ja": "子どもたちは交代で新しいブランコを使った。",
+"level": 2,
+"derived": [],
+"dj": [
+"向きを変える",
+"〜に曲がる",
+"順番を飛ばす"
+],
+"de": [
+"turn into",
+"take in",
+"take advice"
+]
+},
+{
+"word": "take the place of",
+"pos": "熟",
+"meaning": "〜に取って代わる、〜の代わりをする",
+"ipa": "",
+"example": "Machines may take the place of workers in many jobs.",
+"form": "take the place of",
+"example_ja": "多くの仕事で、機械が労働者に取って代わるかもしれない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の場所を取る",
+"〜を開催する",
+"〜の場所を教える"
+],
+"de": [
+"take a picture of",
+"take hold of",
+"take control of"
+]
+},
+{
+"word": "take charge of",
+"pos": "熟",
+"meaning": "〜を担当する、〜を引き受ける",
+"ipa": "",
+"example": "Ms. Sato will take charge of the new project.",
+"form": "take charge of",
+"example_ja": "佐藤さんが新しいプロジェクトを担当する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に料金を請求する",
+"〜を告発する",
+"〜を充電する"
+],
+"de": [
+"take notice of",
+"take advantage of",
+"take control of"
+]
+},
+{
+"word": "take pride in",
+"pos": "熟",
+"meaning": "〜を誇りに思う",
+"ipa": "",
+"example": "He takes pride in his work as a carpenter.",
+"form": "takes pride in",
+"example_ja": "彼は大工としての仕事に誇りを持っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を自慢して嫌われる",
+"〜の価格を下げる",
+"〜を恥じる"
+],
+"de": [
+"take part in",
+"take in",
+"take an interest in"
+]
+},
+{
+"word": "take control of",
+"pos": "熟",
+"meaning": "〜を支配する、〜を掌握する",
+"ipa": "",
+"example": "The new manager quickly took control of the situation.",
+"form": "took control of",
+"example_ja": "新しい支配人はすぐに状況を掌握した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を点検する",
+"〜の制御を失う",
+"〜を手放す"
+],
+"de": [
+"take charge of",
+"take notice of",
+"take care of"
+]
+},
+{
+"word": "give rise to",
+"pos": "熟",
+"meaning": "〜を引き起こす、〜を生じさせる",
+"ipa": "",
+"example": "Poor communication often gives rise to misunderstandings.",
+"form": "gives rise to",
+"example_ja": "コミュニケーション不足はしばしば誤解を生む。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を昇進させる",
+"〜に起床を促す",
+"〜をあきらめる"
+],
+"de": [
+"give way to",
+"give credit to",
+"give priority to"
+]
+},
+{
+"word": "give way to",
+"pos": "熟",
+"meaning": "〜に道を譲る、〜に屈する",
+"ipa": "",
+"example": "Drivers must give way to buses at this crossing.",
+"form": "give way to",
+"example_ja": "運転手はこの交差点ではバスに道を譲らなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の方向を示す",
+"〜に道を教える",
+"〜に抵抗する"
+],
+"de": [
+"give rise to",
+"give priority to",
+"give birth to"
+]
+},
+{
+"word": "give a hand",
+"pos": "熟",
+"meaning": "手を貸す、手伝う",
+"ipa": "",
+"example": "Could you give a hand with these heavy boxes?",
+"form": "give a hand",
+"example_ja": "この重い箱を運ぶのを手伝ってくれませんか。",
+"level": 1,
+"derived": [],
+"dj": [
+"拍手を送る",
+"手を握る",
+"手渡しする"
+],
+"de": [
+"give a performance",
+"give one's word",
+"give credit to"
+]
+},
+{
+"word": "give birth to",
+"pos": "熟",
+"meaning": "〜を産む",
+"ipa": "",
+"example": "The panda gave birth to a healthy cub last week.",
+"form": "gave birth to",
+"example_ja": "そのパンダは先週、元気な赤ちゃんを産んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の誕生日を祝う",
+"〜を育てる",
+"〜を妊娠する"
+],
+"de": [
+"give in to",
+"give way to",
+"give rise to"
+]
+},
+{
+"word": "give priority to",
+"pos": "熟",
+"meaning": "〜を優先する",
+"ipa": "",
+"example": "Hospitals give priority to patients in serious condition.",
+"form": "give priority to",
+"example_ja": "病院は重症の患者を優先する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に優先権を要求する",
+"〜を後回しにする",
+"〜に先んじる"
+],
+"de": [
+"give way to",
+"give rise to",
+"give in to"
+]
+},
+{
+"word": "pay a visit to",
+"pos": "熟",
+"meaning": "〜を訪問する",
+"ipa": "",
+"example": "We paid a visit to our grandparents during the holidays.",
+"form": "paid a visit to",
+"example_ja": "私たちは休暇中に祖父母を訪ねた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の訪問料を払う",
+"〜を見学しない",
+"〜を訪問する約束を破る"
+],
+"de": [
+"pay respect to",
+"pay heed to",
+"pay attention to"
+]
+},
+{
+"word": "pay respect to",
+"pos": "熟",
+"meaning": "〜に敬意を表する",
+"ipa": "",
+"example": "People gathered to pay respect to the fallen soldiers.",
+"form": "pay respect to",
+"example_ja": "人々は戦没者に敬意を表するために集まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を尊重しないふりをする",
+"〜に注意を払う",
+"〜に返事をする"
+],
+"de": [
+"look down on",
+"pay attention to",
+"pay heed to"
+]
+},
+{
+"word": "have a look at",
+"pos": "熟",
+"meaning": "〜を見る、〜を調べる",
+"ipa": "",
+"example": "Would you like to have a look at the menu?",
+"form": "have a look at",
+"example_ja": "メニューをご覧になりますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を捜索する",
+"〜を見落とす",
+"〜に似ている"
+],
+"de": [
+"have a sweet tooth",
+"have an influence on",
+"have a talent for"
+]
+},
+{
+"word": "have a good time",
+"pos": "熟",
+"meaning": "楽しい時を過ごす",
+"ipa": "",
+"example": "The children had a good time at the amusement park.",
+"form": "had a good time",
+"example_ja": "子どもたちは遊園地で楽しい時を過ごした。",
+"level": 1,
+"derived": [],
+"dj": [
+"良い天気に恵まれる",
+"時間を節約する",
+"時間をつぶす"
+],
+"de": [
+"have a hard time",
+"have a say in",
+"have a runny nose"
+]
+},
+{
+"word": "have an influence on",
+"pos": "熟",
+"meaning": "〜に影響を与える",
+"ipa": "",
+"example": "Parents have a strong influence on their children's habits.",
+"form": "have a strong influence on",
+"example_ja": "親は子どもの習慣に強い影響を与える。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に勢力を広げる",
+"〜に流行を伝える",
+"〜に反対する"
+],
+"de": [
+"have a sweet tooth",
+"have a habit of",
+"have a grudge against"
+]
+},
+{
+"word": "have nothing to do with",
+"pos": "熟",
+"meaning": "〜とは何の関係もない",
+"ipa": "",
+"example": "This problem has nothing to do with money.",
+"form": "has nothing to do with",
+"example_ja": "この問題はお金とは何の関係もない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に何もすることがない",
+"〜と親しくしている",
+"〜の役には立たない"
+],
+"de": [
+"have a talk with",
+"have a word with",
+"have an appointment with"
+]
+},
+{
+"word": "have difficulty in doing",
+"pos": "熟",
+"meaning": "〜するのに苦労する",
+"ipa": "",
+"example": "Many beginners have difficulty in pronouncing this word.",
+"form": "have difficulty in pronouncing",
+"example_ja": "多くの初心者がこの単語の発音に苦労する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜するのを避ける",
+"〜するのが上手だ",
+"〜するのを嫌がる"
+],
+"de": [
+"have a runny nose",
+"have a hunch that",
+"have an appointment with"
+]
+},
+{
+"word": "have trouble doing",
+"pos": "熟",
+"meaning": "〜するのに苦労する",
+"ipa": "",
+"example": "I had trouble finding the station in the dark.",
+"form": "had trouble finding",
+"example_ja": "私は暗い中で駅を見つけるのに苦労した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜して面倒を起こす",
+"〜するのを心配する",
+"〜して困らせる"
+],
+"de": [
+"have no idea",
+"have access to",
+"have in common"
+]
+},
+{
+"word": "have access to",
+"pos": "熟",
+"meaning": "〜を利用できる、〜に近づける",
+"ipa": "",
+"example": "Every student has access to the school's computers.",
+"form": "has access to",
+"example_ja": "すべての生徒が学校のコンピューターを利用できる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に入場を禁じられる",
+"〜を所有している",
+"〜に追いつく"
+],
+"de": [
+"have no choice but to",
+"have no idea",
+"have in common"
+]
+},
+{
+"word": "have confidence in",
+"pos": "熟",
+"meaning": "〜を信頼する、〜に自信がある",
+"ipa": "",
+"example": "I have confidence in your ability to win the contest.",
+"form": "have confidence in",
+"example_ja": "私はあなたがコンテストに勝てると信じている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を疑う",
+"〜に秘密を打ち明ける",
+"〜を自慢する"
+],
+"de": [
+"have a say in",
+"have an accident",
+"have a headache"
+]
+},
+{
+"word": "have in common",
+"pos": "熟",
+"meaning": "共通点がある",
+"ipa": "",
+"example": "The two brothers have little in common except their looks.",
+"form": "have little in common",
+"example_ja": "その兄弟は外見以外にほとんど共通点がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"共同で所有する",
+"仲が悪い",
+"普通に過ごす"
+],
+"de": [
+"have access to",
+"have difficulty doing",
+"have a nightmare"
+]
+},
+{
+"word": "keep an eye on",
+"pos": "熟",
+"meaning": "〜を見張る、〜から目を離さない",
+"ipa": "",
+"example": "Please keep an eye on my bag for a moment.",
+"form": "keep an eye on",
+"example_ja": "ちょっとの間、私のかばんを見ていてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に目をつぶる",
+"〜を片目で見る",
+"〜に目をつけて狙う"
+],
+"de": [
+"have an eye for",
+"keep one's mouth shut",
+"keep something to oneself"
+]
+},
+{
+"word": "keep a secret",
+"pos": "熟",
+"meaning": "秘密を守る",
+"ipa": "",
+"example": "Can you keep a secret if I tell you something?",
+"form": "keep a secret",
+"example_ja": "あることを話したら、秘密にしてくれる？",
+"level": 1,
+"derived": [],
+"dj": [
+"秘密を暴く",
+"秘密を探る",
+"秘密を打ち明ける"
+],
+"de": [
+"keep one's temper",
+"keep up with",
+"keep out of"
+]
+},
+{
+"word": "keep a promise",
+"pos": "熟",
+"meaning": "約束を守る",
+"ipa": "",
+"example": "A good friend always keeps a promise.",
+"form": "keeps a promise",
+"example_ja": "よい友人はいつも約束を守る。",
+"level": 1,
+"derived": [],
+"dj": [
+"約束を破る",
+"約束を取りつける",
+"約束を求める"
+],
+"de": [
+"keep up with",
+"keep company with",
+"keep in mind"
+]
+},
+{
+"word": "keep pace with",
+"pos": "熟",
+"meaning": "〜に遅れずについていく",
+"ipa": "",
+"example": "Wages have not kept pace with rising prices.",
+"form": "kept pace with",
+"example_ja": "賃金は物価の上昇に追いついていない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と歩調を乱す",
+"〜の速度を落とす",
+"〜と競走する"
+],
+"de": [
+"keep company with",
+"keep in touch with",
+"keep an appointment"
+]
+},
+{
+"word": "keep up with",
+"pos": "熟",
+"meaning": "〜に遅れずついていく",
+"ipa": "",
+"example": "It is hard to keep up with the latest technology.",
+"form": "keep up with",
+"example_ja": "最新技術に遅れずついていくのは難しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を維持しておく",
+"〜と連絡を絶やす",
+"〜をやめる"
+],
+"de": [
+"keep away from",
+"put up with",
+"keep company with"
+]
+},
+{
+"word": "keep in touch with",
+"pos": "熟",
+"meaning": "〜と連絡を取り続ける",
+"ipa": "",
+"example": "I still keep in touch with my old classmates.",
+"form": "keep in touch with",
+"example_ja": "私は今でも昔のクラスメートと連絡を取り合っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に触れずにおく",
+"〜と接触を避ける",
+"〜に感動する"
+],
+"de": [
+"keep pace with",
+"keep company with",
+"keep up with"
+]
+},
+{
+"word": "keep a diary",
+"pos": "熟",
+"meaning": "日記をつける",
+"ipa": "",
+"example": "She has kept a diary since she was ten.",
+"form": "kept a diary",
+"example_ja": "彼女は10歳のころから日記をつけている。",
+"level": 1,
+"derived": [],
+"dj": [
+"日記を読む",
+"日記を捨てる",
+"予定を管理する"
+],
+"de": [
+"keep in mind",
+"keep a promise",
+"keep an appointment"
+]
+},
+{
+"word": "keep one's word",
+"pos": "熟",
+"meaning": "約束を守る",
+"ipa": "",
+"example": "He is a man who always keeps his word.",
+"form": "keeps his word",
+"example_ja": "彼はいつも約束を守る人だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"言葉を慎む",
+"言葉を話さない",
+"言葉を引用する"
+],
+"de": [
+"keep up with",
+"keep away from",
+"keep one's cool"
+]
+},
+{
+"word": "keep one's temper",
+"pos": "熟",
+"meaning": "冷静さを保つ、怒りを抑える",
+"ipa": "",
+"example": "It is not easy to keep your temper in traffic jams.",
+"form": "keep your temper",
+"example_ja": "渋滞の中で怒りを抑えるのは簡単ではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"気温を一定に保つ",
+"短気になる",
+"気分を変える"
+],
+"de": [
+"lose one's temper",
+"keep out of",
+"keep a secret"
+]
+},
+{
+"word": "lose one's temper",
+"pos": "熟",
+"meaning": "かっとなる、腹を立てる",
+"ipa": "",
+"example": "The coach lost his temper when the team made the same error.",
+"form": "lost his temper",
+"example_ja": "チームが同じミスをして、コーチはかっとなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"体温を失う",
+"落ち着きを取り戻す",
+"機嫌を取る"
+],
+"de": [
+"keep one's temper",
+"lose one's way",
+"lose touch with"
+]
+},
+{
+"word": "lose sight of",
+"pos": "熟",
+"meaning": "〜を見失う、〜を忘れる",
+"ipa": "",
+"example": "Don't lose sight of your goal when things get hard.",
+"form": "lose sight of",
+"example_ja": "困難なときも目標を見失ってはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を視野に入れる",
+"〜を見学する",
+"〜を見直す"
+],
+"de": [
+"catch sight of",
+"lose one's voice",
+"lose one's balance"
+]
+},
+{
+"word": "lose heart",
+"pos": "熟",
+"meaning": "落胆する、がっかりする",
+"ipa": "",
+"example": "Don't lose heart even if you fail the first time.",
+"form": "lose heart",
+"example_ja": "最初に失敗しても落胆してはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"恋に落ちる",
+"心臓を悪くする",
+"勇気を出す"
+],
+"de": [
+"take heart",
+"lose weight",
+"lose out"
+]
+},
+{
+"word": "lose one's way",
+"pos": "熟",
+"meaning": "道に迷う",
+"ipa": "",
+"example": "We lost our way in the forest after the sun went down.",
+"form": "lost our way",
+"example_ja": "日が沈んだ後、私たちは森で道に迷った。",
+"level": 2,
+"derived": [],
+"dj": [
+"進むべき道を示す",
+"〜への道を見つける",
+"道を引き返す"
+],
+"de": [
+"make one's way",
+"lose sight of",
+"lose one's balance"
+]
+},
+{
+"word": "lose weight",
+"pos": "熟",
+"meaning": "体重が減る、やせる",
+"ipa": "",
+"example": "He ran every morning to lose weight.",
+"form": "lose weight",
+"example_ja": "彼は体重を減らすために毎朝走った。",
+"level": 1,
+"derived": [],
+"dj": [
+"体重が増える",
+"重い物を落とす",
+"体重を測る"
+],
+"de": [
+"lose heart",
+"lose out",
+"lose one's life"
+]
+},
+{
+"word": "get in touch with",
+"pos": "熟",
+"meaning": "〜と連絡を取る",
+"ipa": "",
+"example": "Please get in touch with me as soon as you arrive.",
+"form": "get in touch with",
+"example_ja": "着いたらすぐに私に連絡してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に触れる",
+"〜と親しくなる",
+"〜を感じ取る"
+],
+"de": [
+"get along well with",
+"get away with",
+"get angry with"
+]
+},
+{
+"word": "get rid of",
+"pos": "熟",
+"meaning": "〜を取り除く、〜を処分する",
+"ipa": "",
+"example": "We need to get rid of these old magazines.",
+"form": "get rid of",
+"example_ja": "この古い雑誌を処分する必要がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を手に入れる",
+"〜に乗る",
+"〜を取り戻す"
+],
+"de": [
+"get out of",
+"get tired of",
+"get hold of"
+]
+},
+{
+"word": "get used to",
+"pos": "熟",
+"meaning": "〜に慣れる",
+"ipa": "",
+"example": "It took me a month to get used to the new schedule.",
+"form": "get used to",
+"example_ja": "私が新しい日程に慣れるのに1か月かかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を使い慣れた物にする",
+"〜に使われる",
+"〜を使い果たす"
+],
+"de": [
+"get down to",
+"get around to",
+"get back to"
+]
+},
+{
+"word": "catch a cold",
+"pos": "熟",
+"meaning": "風邪をひく",
+"ipa": "",
+"example": "Wear a coat, or you will catch a cold.",
+"form": "catch a cold",
+"example_ja": "コートを着なさい、さもないと風邪をひくよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"風邪を治す",
+"寒さを感じる",
+"風邪を予防する"
+],
+"de": [
+"catch someone's eye",
+"catch sight of",
+"catch one's breath"
+]
+},
+{
+"word": "catch up with",
+"pos": "熟",
+"meaning": "〜に追いつく",
+"ipa": "",
+"example": "He ran fast, but I soon caught up with him.",
+"form": "caught up with",
+"example_ja": "彼は速く走ったが、私はすぐに追いついた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を追い抜く",
+"〜を見失う",
+"〜から逃れる"
+],
+"de": [
+"catch sight of",
+"catch someone's eye",
+"catch a cold"
+]
+},
+{
+"word": "catch fire",
+"pos": "熟",
+"meaning": "火がつく、燃え出す",
+"ipa": "",
+"example": "The old barn caught fire during the storm.",
+"form": "caught fire",
+"example_ja": "その古い納屋は嵐の間に火がついた。",
+"level": 2,
+"derived": [],
+"dj": [
+"火を消す",
+"火事を目撃する",
+"火を起こす"
+],
+"de": [
+"set fire to",
+"catch a cold",
+"catch the flu"
+]
+},
+{
+"word": "catch one's breath",
+"pos": "熟",
+"meaning": "息を整える、一息つく",
+"ipa": "",
+"example": "She stopped at the top of the hill to catch her breath.",
+"form": "catch her breath",
+"example_ja": "彼女は息を整えるために丘の頂上で立ち止まった。",
+"level": 3,
+"derived": [],
+"dj": [
+"息を止める",
+"息を吹きかける",
+"息が詰まる"
+],
+"de": [
+"hold one's breath",
+"catch sight of",
+"catch someone's eye"
+]
+},
+{
+"word": "run a risk",
+"pos": "熟",
+"meaning": "危険を冒す",
+"ipa": "",
+"example": "If you drive too fast, you run a risk of an accident.",
+"form": "run a risk",
+"example_ja": "スピードを出しすぎると、事故の危険を冒すことになる。",
+"level": 3,
+"derived": [],
+"dj": [
+"危険を避ける",
+"危険を取り除く",
+"危険を知らせる"
+],
+"de": [
+"run short of",
+"run into debt",
+"run an errand"
+]
+},
+{
+"word": "run out of",
+"pos": "熟",
+"meaning": "〜を使い果たす、〜が尽きる",
+"ipa": "",
+"example": "We ran out of milk, so I went to the store.",
+"form": "ran out of",
+"example_ja": "牛乳が切れたので、私は店へ行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から逃げ出す",
+"〜を走って越える",
+"〜に出会う"
+],
+"de": [
+"run into",
+"run over",
+"run short of"
+]
+},
+{
+"word": "set an example",
+"pos": "熟",
+"meaning": "手本を示す",
+"ipa": "",
+"example": "Older students should set an example for the younger ones.",
+"form": "set an example",
+"example_ja": "上級生は下級生に手本を示すべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"例を挙げる",
+"例外を認める",
+"問題を作る"
+],
+"de": [
+"set the table",
+"set in motion",
+"set a standard"
+]
+},
+{
+"word": "set the table",
+"pos": "熟",
+"meaning": "食卓の用意をする",
+"ipa": "",
+"example": "Could you set the table while I finish cooking?",
+"form": "set the table",
+"example_ja": "私が料理を仕上げる間、食卓の用意をしてくれる？",
+"level": 1,
+"derived": [],
+"dj": [
+"机を片づける",
+"テーブルを予約する",
+"机を動かす"
+],
+"de": [
+"set an example",
+"set a date",
+"set foot in"
+]
+},
+{
+"word": "set free",
+"pos": "熟",
+"meaning": "〜を自由にする、〜を解放する",
+"ipa": "",
+"example": "The boy set the little bird free from the cage.",
+"form": "set the little bird free",
+"example_ja": "男の子は小鳥をかごから放してやった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無料にする",
+"〜を縛りつける",
+"〜を捕まえる"
+],
+"de": [
+"set aside",
+"set apart",
+"set in"
+]
+},
+{
+"word": "do one's best",
+"pos": "熟",
+"meaning": "最善を尽くす",
+"ipa": "",
+"example": "I will do my best to pass the entrance exam.",
+"form": "do my best",
+"example_ja": "入試に合格するよう最善を尽くすつもりだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を一番得意にする",
+"〜を最もよく理解する",
+"最高の結果を得る"
+],
+"de": [
+"do wonders for",
+"do a favor",
+"do the housework"
+]
+},
+{
+"word": "do harm to",
+"pos": "熟",
+"meaning": "〜に害を与える",
+"ipa": "",
+"example": "Smoking can do harm to your lungs.",
+"form": "do harm to",
+"example_ja": "喫煙は肺に害を与えることがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に利益をもたらす",
+"〜を守る",
+"〜に調和する"
+],
+"de": [
+"do good to",
+"do justice to",
+"do one's best"
+]
+},
+{
+"word": "do good to",
+"pos": "熟",
+"meaning": "〜のためになる、〜に役立つ",
+"ipa": "",
+"example": "A short walk will do you good after lunch.",
+"form": "do you good",
+"example_ja": "昼食後の短い散歩は体のためになる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に害を与える",
+"〜に善行を命じる",
+"〜を上手に行う"
+],
+"de": [
+"do harm to",
+"do damage to",
+"do justice to"
+]
+},
+{
+"word": "do a favor",
+"pos": "熟",
+"meaning": "親切な行為をする、頼みを聞く",
+"ipa": "",
+"example": "Could you do me a favor and close the window?",
+"form": "do me a favor",
+"example_ja": "お願いがあるのですが、窓を閉めてもらえますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"好意を断る",
+"好きなことをする",
+"味方になる"
+],
+"de": [
+"do research on",
+"do the housework",
+"do one's homework"
+]
+},
+{
+"word": "do the dishes",
+"pos": "熟",
+"meaning": "皿洗いをする",
+"ipa": "",
+"example": "I do the dishes after dinner every night.",
+"form": "do the dishes",
+"example_ja": "私は毎晩夕食後に皿洗いをする。",
+"level": 1,
+"derived": [],
+"dj": [
+"料理を作る",
+"皿を割る",
+"皿を並べる"
+],
+"de": [
+"do a favor",
+"do the cooking",
+"do one's duty"
+]
+},
+{
+"word": "draw attention to",
+"pos": "熟",
+"meaning": "〜に注意を引く",
+"ipa": "",
+"example": "The poster was designed to draw attention to the festival.",
+"form": "draw attention to",
+"example_ja": "そのポスターは祭りに注意を引くように作られた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に注意を払う",
+"〜から注意をそらす",
+"〜に注意を促す文を書く"
+],
+"de": [
+"draw a conclusion",
+"be up to",
+"be slow to"
+]
+},
+{
+"word": "draw a conclusion",
+"pos": "熟",
+"meaning": "結論を導く",
+"ipa": "",
+"example": "Do not draw a conclusion before you see all the data.",
+"form": "draw a conclusion",
+"example_ja": "すべてのデータを見る前に結論を出してはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"議論を終える",
+"結論を覆す",
+"絵を完成させる"
+],
+"de": [
+"draw a line",
+"draw attention to",
+"draw a comparison between"
+]
+},
+{
+"word": "come to a conclusion",
+"pos": "熟",
+"meaning": "結論に達する",
+"ipa": "",
+"example": "After a long discussion, we came to a conclusion.",
+"form": "came to a conclusion",
+"example_ja": "長い議論の末、私たちは結論に達した。",
+"level": 2,
+"derived": [],
+"dj": [
+"議論を始める",
+"結論を先延ばしにする",
+"終わりを迎える"
+],
+"de": [
+"come to terms with",
+"come rain or shine",
+"come to an end"
+]
+},
+{
+"word": "raise a question",
+"pos": "熟",
+"meaning": "疑問を提起する",
+"ipa": "",
+"example": "His comment raised a question about the plan's cost.",
+"form": "raised a question",
+"example_ja": "彼の発言は計画の費用について疑問を投げかけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"質問に答える",
+"質問をはぐらかす",
+"問題を解決する"
+],
+"de": [
+"beyond question",
+"out of the question",
+"be out of the question"
+]
+},
+{
+"word": "answer the phone",
+"pos": "熟",
+"meaning": "電話に出る",
+"ipa": "",
+"example": "Could you answer the phone while I'm in the shower?",
+"form": "answer the phone",
+"example_ja": "シャワー中なので、電話に出てもらえる？",
+"level": 1,
+"derived": [],
+"dj": [
+"電話をかける",
+"電話を切る",
+"電話を修理する"
+],
+"de": [
+"put in order",
+"let off steam",
+"burst out laughing"
+]
+},
+{
+"word": "break a promise",
+"pos": "熟",
+"meaning": "約束を破る",
+"ipa": "",
+"example": "You should never break a promise to a child.",
+"form": "break a promise",
+"example_ja": "子どもとの約束を破ってはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"約束を守る",
+"約束を交わす",
+"約束を思い出す"
+],
+"de": [
+"break a leg",
+"break one's heart",
+"break the news"
+]
+},
+{
+"word": "break the law",
+"pos": "熟",
+"meaning": "法律を破る",
+"ipa": "",
+"example": "Anyone who breaks the law must face the consequences.",
+"form": "breaks the law",
+"example_ja": "法律を破る者は誰でも結果に直面しなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"法律を制定する",
+"法律を学ぶ",
+"法律に従う"
+],
+"de": [
+"break the ice",
+"break into tears",
+"break up with"
+]
+},
+{
+"word": "break the ice",
+"pos": "熟",
+"meaning": "打ち解けさせる、緊張をほぐす",
+"ipa": "",
+"example": "He told a joke to break the ice at the party.",
+"form": "break the ice",
+"example_ja": "彼はパーティーで場を和ませるために冗談を言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"氷を砕く",
+"寒さをしのぐ",
+"関係を壊す"
+],
+"de": [
+"break the news",
+"break a leg",
+"break a promise"
+]
+},
+{
+"word": "cast doubt on",
+"pos": "熟",
+"meaning": "〜に疑いを投げかける",
+"ipa": "",
+"example": "The new evidence cast doubt on his story.",
+"form": "cast doubt on",
+"example_ja": "新しい証拠が彼の話に疑問を投げかけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を疑いなく信じる",
+"〜に影を落とす",
+"〜を投げ捨てる"
+],
+"de": [
+"cast a shadow on",
+"cast a vote",
+"be dependent on"
+]
+},
+{
+"word": "shed light on",
+"pos": "熟",
+"meaning": "〜を解明する、〜に光を当てる",
+"ipa": "",
+"example": "The research sheds light on the cause of the disease.",
+"form": "sheds light on",
+"example_ja": "その研究はその病気の原因を明らかにしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を明るく照らして隠す",
+"〜の電気を消す",
+"〜を軽く扱う"
+],
+"de": [
+"crack down on",
+"lay emphasis on",
+"give up on"
+]
+},
+{
+"word": "pull one's weight",
+"pos": "熟",
+"meaning": "自分の役割をきちんと果たす",
+"ipa": "",
+"example": "Everyone in the team must pull their weight.",
+"form": "pull their weight",
+"example_ja": "チームの全員が自分の役割をきちんと果たさなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"体重を落とす",
+"重い物を引っぱる",
+"他人に重荷を負わせる"
+],
+"de": [
+"pull someone's leg",
+"pull oneself together",
+"pull strings"
+]
+},
+{
+"word": "hold one's breath",
+"pos": "熟",
+"meaning": "息を止める",
+"ipa": "",
+"example": "I held my breath while the diver went underwater.",
+"form": "held my breath",
+"example_ja": "ダイバーが水中に潜る間、私は息を止めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"息を吹き返す",
+"息を切らす",
+"呼吸を整える"
+],
+"de": [
+"catch one's breath",
+"hold on to",
+"hold a position"
+]
+},
+{
+"word": "hold a meeting",
+"pos": "熟",
+"meaning": "会議を開く",
+"ipa": "",
+"example": "The club will hold a meeting after school on Friday.",
+"form": "hold a meeting",
+"example_ja": "クラブは金曜日の放課後に会議を開く。",
+"level": 1,
+"derived": [],
+"dj": [
+"会議を欠席する",
+"会議を中止する",
+"会議に出席する"
+],
+"de": [
+"hold one's own",
+"hold a position",
+"hold one's tongue"
+]
+},
+{
+"word": "bear in mind",
+"pos": "熟",
+"meaning": "〜を心に留めておく",
+"ipa": "",
+"example": "Bear in mind that prices may change without notice.",
+"form": "Bear in mind",
+"example_ja": "価格は予告なく変わることがあるのを念頭に置いてください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を我慢する",
+"〜を産んで育てる",
+"〜を忘れる"
+],
+"de": [
+"bear responsibility for",
+"change one's mind",
+"come to mind"
+]
+},
+{
+"word": "save time",
+"pos": "熟",
+"meaning": "時間を節約する",
+"ipa": "",
+"example": "Using a dictionary app can save time when you study.",
+"form": "save time",
+"example_ja": "辞書アプリを使えば、勉強で時間が節約できる。",
+"level": 1,
+"derived": [],
+"dj": [
+"時間を無駄にする",
+"時間を守る",
+"時間を巻き戻す"
+],
+"de": [
+"save face",
+"each time",
+"save one's bacon"
+]
+},
+{
+"word": "waste time",
+"pos": "熟",
+"meaning": "時間を無駄にする",
+"ipa": "",
+"example": "Don't waste time worrying about things you can't change.",
+"form": "waste time",
+"example_ja": "変えられないことを心配して時間を無駄にするな。",
+"level": 1,
+"derived": [],
+"dj": [
+"時間を節約する",
+"時間を測る",
+"時間を延ばす"
+],
+"de": [
+"in time",
+"every time",
+"each time"
+]
+},
+{
+"word": "spend time doing",
+"pos": "熟",
+"meaning": "〜して時間を過ごす",
+"ipa": "",
+"example": "She spends a lot of time practicing the piano.",
+"form": "spends a lot of time practicing",
+"example_ja": "彼女はピアノの練習にたくさんの時間を費やしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜する時間を節約する",
+"〜する時間を忘れる",
+"〜する時間を貸す"
+],
+"de": [
+"keep on doing",
+"insist on doing",
+"have trouble doing"
+]
+},
+{
+"word": "tell a lie",
+"pos": "熟",
+"meaning": "嘘をつく",
+"ipa": "",
+"example": "It is wrong to tell a lie to your friends.",
+"form": "tell a lie",
+"example_ja": "友達に嘘をつくのはよくない。",
+"level": 1,
+"derived": [],
+"dj": [
+"嘘を見抜く",
+"嘘を信じる",
+"寝転がる"
+],
+"de": [
+"tell a joke",
+"tell a story",
+"tell the difference"
+]
+},
+{
+"word": "take the lead",
+"pos": "熟",
+"meaning": "先頭に立つ、主導権を握る",
+"ipa": "",
+"example": "Our team took the lead in the second half.",
+"form": "took the lead",
+"example_ja": "わがチームは後半にリードを奪った。",
+"level": 3,
+"derived": [],
+"dj": [
+"鉛を取り除く",
+"導線を引く",
+"指導を受ける"
+],
+"de": [
+"take part in",
+"take one's time",
+"take into account"
+]
+},
+{
+"word": "go on a diet",
+"pos": "熟",
+"meaning": "ダイエットをする",
+"ipa": "",
+"example": "She went on a diet before the wedding.",
+"form": "went on a diet",
+"example_ja": "彼女は結婚式の前にダイエットを始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"食事を楽しむ",
+"食事を抜く",
+"食堂に行く"
+],
+"de": [
+"go for a drive",
+"go for a walk",
+"go out of control"
+]
+},
+{
+"word": "make a noise",
+"pos": "熟",
+"meaning": "音を立てる、騒ぐ",
+"ipa": "",
+"example": "Please do not make a noise in the library.",
+"form": "make a noise",
+"example_ja": "図書館では音を立てないでください。",
+"level": 1,
+"derived": [],
+"dj": [
+"音を消す",
+"音楽を演奏する",
+"耳をふさぐ"
+],
+"de": [
+"make a bet",
+"make much of",
+"make amends for"
+]
+},
+{
+"word": "pay a compliment",
+"pos": "熟",
+"meaning": "お世辞を言う、賛辞を送る",
+"ipa": "",
+"example": "He paid a compliment to the chef on the meal.",
+"form": "paid a compliment",
+"example_ja": "彼はその食事について料理人に賛辞を送った。",
+"level": 3,
+"derived": [],
+"dj": [
+"苦情を言う",
+"文句に返事をする",
+"補完する"
+],
+"de": [
+"pay a fine",
+"pay respect to",
+"pay the bill"
+]
+},
+{
+"word": "take advice",
+"pos": "熟",
+"meaning": "忠告に従う",
+"ipa": "",
+"example": "You should take advice from people with experience.",
+"form": "take advice",
+"example_ja": "経験のある人の忠告に従うべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"忠告を拒む",
+"〜に忠告を与える",
+"〜の忠告を無視する"
+],
+"de": [
+"give advice",
+"take shape",
+"take sides"
+]
+},
+{
+"word": "make a face",
+"pos": "熟",
+"meaning": "顔をしかめる",
+"ipa": "",
+"example": "The boy made a face when he tasted the medicine.",
+"form": "made a face",
+"example_ja": "男の子はその薬を飲んで顔をしかめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"顔を洗う",
+"化粧をする",
+"顔を覚える"
+],
+"de": [
+"face the music",
+"make room for",
+"make a scene"
+]
+},
+{
+"word": "lose one's life",
+"pos": "熟",
+"meaning": "命を落とす",
+"ipa": "",
+"example": "Many sailors lost their lives in the storm.",
+"form": "lost their lives",
+"example_ja": "その嵐で多くの船員が命を落とした。",
+"level": 3,
+"derived": [],
+"dj": [
+"人生を楽しむ",
+"生計を立てる",
+"命を救う"
+],
+"de": [
+"lose one's temper",
+"lose sight of",
+"lose one's job"
+]
+}
+]

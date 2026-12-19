@@ -1,0 +1,2417 @@
+[
+{
+"word": "keep up with",
+"pos": "熟",
+"meaning": "〜に遅れずについていく",
+"ipa": "",
+"example": "The students worked hard to keep up with the fast lessons.",
+"form": "keep up with",
+"example_ja": "生徒たちは速い授業についていこうと一生懸命勉強した。",
+"level": 1,
+"derived": [],
+"dj": [
+"秘密を守る",
+"冷静さを保つ、怒りを抑える",
+"〜し続ける"
+],
+"de": [
+"put up with",
+"come up with",
+"keep company with"
+]
+},
+{
+"word": "keep in touch with",
+"pos": "熟",
+"meaning": "〜と連絡を取り合う",
+"ipa": "",
+"example": "I still keep in touch with my friends from junior high school.",
+"form": "keep in touch with",
+"example_ja": "私は今も中学校の友達と連絡を取り合っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜しないでいる、〜するのを控える",
+"静かにしている、黙っている",
+"日記をつける"
+],
+"de": [
+"keep an eye on",
+"stay away from",
+"keep company with"
+]
+},
+{
+"word": "keep an eye on",
+"pos": "熟",
+"meaning": "〜から目を離さない、〜を見張る",
+"ipa": "",
+"example": "Could you keep an eye on my bag while I buy tickets?",
+"form": "keep an eye on",
+"example_ja": "チケットを買う間、私のかばんを見ていてもらえますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の経過を把握しておく、〜を見失わない",
+"〜に近づかない",
+"〜に遅れずについていく"
+],
+"de": [
+"catch sight of",
+"turn a blind eye to",
+"keep something to oneself"
+]
+},
+{
+"word": "keep away from",
+"pos": "熟",
+"meaning": "〜に近づかない",
+"ipa": "",
+"example": "You should keep away from that dog because it bites.",
+"form": "keep away from",
+"example_ja": "あの犬はかむので近づかないほうがいい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と付き合う、〜と一緒にいる",
+"健康を保つ",
+"冷静さを保つ、怒りを抑える"
+],
+"de": [
+"keep up with",
+"keep in touch with",
+"keep from"
+]
+},
+{
+"word": "keep on doing",
+"pos": "熟",
+"meaning": "〜し続ける",
+"ipa": "",
+"example": "She kept on talking even though nobody was listening to her.",
+"form": "kept on talking",
+"example_ja": "誰も聞いていなくても、彼女は話し続けた。",
+"level": 1,
+"derived": [],
+"dj": [
+"注意を怠らない、目を光らせる",
+"その調子で頑張る",
+"〜と連絡を取り合う"
+],
+"de": [
+"keep from doing",
+"keep one's promise",
+"keep in mind"
+]
+},
+{
+"word": "keep track of",
+"pos": "熟",
+"meaning": "〜の経過を把握しておく、〜を見失わない",
+"ipa": "",
+"example": "It is hard to keep track of all my homework deadlines.",
+"form": "keep track of",
+"example_ja": "宿題の締め切りをすべて把握しておくのは難しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"秘密を守る",
+"約束の時間に会う",
+"距離を置く、近づかない"
+],
+"de": [
+"keep pace with",
+"take care of",
+"keep one's temper"
+]
+},
+{
+"word": "keep in mind",
+"pos": "熟",
+"meaning": "〜を心に留めておく",
+"ipa": "",
+"example": "Please keep in mind that the museum closes at five.",
+"form": "keep in mind",
+"example_ja": "博物館は5時に閉まることを覚えておいてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"落ち着いている",
+"〜と歩調を合わせる、〜に遅れずについていく",
+"その調子で頑張る"
+],
+"de": [
+"make up one's mind",
+"change one's mind",
+"keep one's balance"
+]
+},
+{
+"word": "keep one's promise",
+"pos": "熟",
+"meaning": "約束を守る",
+"ipa": "",
+"example": "He always keeps his promise, so everyone trusts him completely.",
+"form": "keeps his promise",
+"example_ja": "彼はいつも約束を守るので、誰もが彼を信頼している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の経過を把握しておく、〜を見失わない",
+"〜を続ける、〜を維持する",
+"〜に近づかない"
+],
+"de": [
+"keep one's temper",
+"keep away from",
+"keep up with"
+]
+},
+{
+"word": "keep a secret",
+"pos": "熟",
+"meaning": "秘密を守る",
+"ipa": "",
+"example": "Can you keep a secret if I tell you something important?",
+"form": "keep a secret",
+"example_ja": "大事なことを話したら、秘密を守ってくれますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と歩調を合わせる、〜に遅れずについていく",
+"〜を心に留めておく",
+"〜に遅れずについていく"
+],
+"de": [
+"keep a diary",
+"keep track of",
+"keep one's temper"
+]
+},
+{
+"word": "keep pace with",
+"pos": "熟",
+"meaning": "〜と歩調を合わせる、〜に遅れずについていく",
+"ipa": "",
+"example": "Wages have not kept pace with the rising cost of living.",
+"form": "kept pace with",
+"example_ja": "賃金は上昇する生活費に追いついていない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を続ける、〜を維持する",
+"〜を抑える、〜を隠しておく",
+"冷静さを保つ"
+],
+"de": [
+"keep company with",
+"keep in touch with",
+"keep a secret"
+]
+},
+{
+"word": "keep out of",
+"pos": "熟",
+"meaning": "〜に入らない、〜に関わらない",
+"ipa": "",
+"example": "Keep out of this argument; it has nothing to do with you.",
+"form": "Keep out of",
+"example_ja": "この議論には関わるな。君には関係ない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と歩調を合わせる、〜に遅れずについていく",
+"〜を続ける、〜を維持する",
+"約束を守る"
+],
+"de": [
+"keep up with",
+"run out of",
+"keep a record of"
+]
+},
+{
+"word": "keep one's temper",
+"pos": "熟",
+"meaning": "冷静さを保つ、怒りを抑える",
+"ipa": "",
+"example": "It was difficult to keep my temper when he lied to me.",
+"form": "keep my temper",
+"example_ja": "彼にうそをつかれて、怒りを抑えるのは難しかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の経過を把握しておく、〜を見失わない",
+"〜と歩調を合わせる、〜に遅れずについていく",
+"〜を抑える、〜を隠しておく"
+],
+"de": [
+"lose one's temper",
+"keep one's promise",
+"keep on doing"
+]
+},
+{
+"word": "keep calm",
+"pos": "熟",
+"meaning": "落ち着いている",
+"ipa": "",
+"example": "Everyone should keep calm and leave the building through the exit.",
+"form": "keep calm",
+"example_ja": "全員落ち着いて、出口から建物を出てください。",
+"level": 1,
+"derived": [],
+"dj": [
+"中に入れない、締め出す",
+"その調子で頑張る",
+"静かにしている、黙っている"
+],
+"de": [
+"keep out",
+"keep fit",
+"keep back"
+]
+},
+{
+"word": "keep quiet",
+"pos": "熟",
+"meaning": "静かにしている、黙っている",
+"ipa": "",
+"example": "The teacher told the noisy children to keep quiet during the test.",
+"form": "keep quiet",
+"example_ja": "先生は騒がしい子どもたちにテスト中は静かにするよう言った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から目を離さない、〜を見張る",
+"〜を続ける、〜を維持する",
+"家事を切り盛りする"
+],
+"de": [
+"keep in",
+"keep from",
+"keep off"
+]
+},
+{
+"word": "keep company with",
+"pos": "熟",
+"meaning": "〜と付き合う、〜と一緒にいる",
+"ipa": "",
+"example": "His parents did not like the people he kept company with.",
+"form": "kept company with",
+"example_ja": "彼の両親は、彼が付き合っている人たちを好まなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に入らない、〜に関わらない",
+"〜を抑える、〜を隠しておく",
+"落ち着いている"
+],
+"de": [
+"keep pace with",
+"keep in touch with",
+"keep up with"
+]
+},
+{
+"word": "keep one's word",
+"pos": "熟",
+"meaning": "約束を守る、言ったことを守る",
+"ipa": "",
+"example": "A person who keeps his word is respected by others.",
+"form": "keeps his word",
+"example_ja": "約束を守る人は他の人から尊敬される。",
+"level": 2,
+"derived": [],
+"dj": [
+"距離を置く、近づかない",
+"秘密を守る",
+"〜の経過を把握しておく、〜を見失わない"
+],
+"de": [
+"break one's heart",
+"keep one's distance",
+"keep away from"
+]
+},
+{
+"word": "keep a diary",
+"pos": "熟",
+"meaning": "日記をつける",
+"ipa": "",
+"example": "She has kept a diary in English since she was twelve.",
+"form": "kept a diary",
+"example_ja": "彼女は12歳のときから英語で日記をつけている。",
+"level": 1,
+"derived": [],
+"dj": [
+"約束を守る",
+"約束を守る、言ったことを守る",
+"秘密を守る"
+],
+"de": [
+"keep a promise",
+"keep pace with",
+"keep up with"
+]
+},
+{
+"word": "keep an appointment",
+"pos": "熟",
+"meaning": "約束の時間に会う",
+"ipa": "",
+"example": "The doctor was late and could not keep the appointment.",
+"form": "keep the appointment",
+"example_ja": "医者は遅れて、約束の時間に会えなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から目を離さない、〜を見張る",
+"中に入れない、締め出す",
+"冷静さを保つ"
+],
+"de": [
+"keep a secret",
+"keep pace with",
+"keep one's temper"
+]
+},
+{
+"word": "keep one's distance",
+"pos": "熟",
+"meaning": "距離を置く、近づかない",
+"ipa": "",
+"example": "After the fight, she kept her distance from her old friend.",
+"form": "kept her distance",
+"example_ja": "けんかのあと、彼女は昔の友人と距離を置いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を続ける、〜を維持する",
+"約束の時間に会う",
+"冷静さを保つ"
+],
+"de": [
+"keep one's temper",
+"keep company with",
+"keep on doing"
+]
+},
+{
+"word": "keep fit",
+"pos": "熟",
+"meaning": "健康を保つ",
+"ipa": "",
+"example": "My grandfather walks every morning to keep fit.",
+"form": "keep fit",
+"example_ja": "祖父は健康を保つために毎朝歩いている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と歩調を合わせる、〜に遅れずについていく",
+"〜に遅れずについていく",
+"距離を置く、近づかない"
+],
+"de": [
+"keep up with",
+"keep in",
+"keep from"
+]
+},
+{
+"word": "keep house",
+"pos": "熟",
+"meaning": "家事を切り盛りする",
+"ipa": "",
+"example": "She worked full time and still managed to keep house.",
+"form": "keep house",
+"example_ja": "彼女はフルタイムで働きながら、家事もこなしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を自分の胸にしまっておく",
+"〜を中にとどめておく、〜を居残りさせる",
+"〜と歩調を合わせる、〜に遅れずについていく"
+],
+"de": [
+"keep watch",
+"keep from",
+"keep up"
+]
+},
+{
+"word": "keep off",
+"pos": "熟",
+"meaning": "〜に近づかない、〜に立ち入らない",
+"ipa": "",
+"example": "Please keep off the grass in the park.",
+"form": "keep off",
+"example_ja": "公園では芝生に立ち入らないでください。",
+"level": 2,
+"derived": [],
+"dj": [
+"冷静さを保つ",
+"距離を置く、近づかない",
+"約束を守る"
+],
+"de": [
+"turn off",
+"keep watch",
+"keep house"
+]
+},
+{
+"word": "keep back",
+"pos": "熟",
+"meaning": "〜を抑える、〜を隠しておく",
+"ipa": "",
+"example": "He tried to keep back his tears at the funeral.",
+"form": "keep back",
+"example_ja": "彼は葬儀で涙をこらえようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"静かにしている、黙っている",
+"健康を保つ",
+"〜と歩調を合わせる、〜に遅れずについていく"
+],
+"de": [
+"hold up",
+"back up",
+"keep up"
+]
+},
+{
+"word": "keep something to oneself",
+"pos": "熟",
+"meaning": "〜を自分の胸にしまっておく",
+"ipa": "",
+"example": "I will keep this news to myself until you decide.",
+"form": "keep this news to myself",
+"example_ja": "あなたが決めるまで、このことは私の胸にしまっておきます。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と付き合う、〜と一緒にいる",
+"約束を守る、言ったことを守る",
+"〜の経過を把握しておく、〜を見失わない"
+],
+"de": [
+"keep one's eyes open",
+"keep a low profile",
+"keep a straight face"
+]
+},
+{
+"word": "keep from doing",
+"pos": "熟",
+"meaning": "〜しないでいる、〜するのを控える",
+"ipa": "",
+"example": "I could not keep from laughing at his silly joke.",
+"form": "keep from laughing",
+"example_ja": "彼のばかげた冗談に笑わずにはいられなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"約束を守る",
+"〜と歩調を合わせる、〜に遅れずについていく",
+"秘密を守る"
+],
+"de": [
+"keep on doing",
+"keep one's head",
+"keep pace with"
+]
+},
+{
+"word": "keep up the good work",
+"pos": "熟",
+"meaning": "その調子で頑張る",
+"ipa": "",
+"example": "You are doing very well, so keep up the good work.",
+"form": "keep up the good work",
+"example_ja": "とてもよくできているので、その調子で頑張ってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を続ける、〜を維持する",
+"冷静さを保つ",
+"〜と連絡を取り合う"
+],
+"de": [
+"keep in touch with",
+"keep a record of",
+"keep out of"
+]
+},
+{
+"word": "keep one's eyes open",
+"pos": "熟",
+"meaning": "注意を怠らない、目を光らせる",
+"ipa": "",
+"example": "Keep your eyes open for a cheap hotel near the station.",
+"form": "Keep your eyes open",
+"example_ja": "駅の近くの安いホテルがないか注意して探してください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に近づかない",
+"〜と連絡を取り合う",
+"約束を守る、言ったことを守る"
+],
+"de": [
+"keep a straight face",
+"keep one's mouth shut",
+"keep one's fingers crossed"
+]
+},
+{
+"word": "keep one's cool",
+"pos": "熟",
+"meaning": "冷静さを保つ",
+"ipa": "",
+"example": "The pilot kept his cool even when the engine stopped.",
+"form": "kept his cool",
+"example_ja": "エンジンが止まっても、パイロットは冷静さを保った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を抑える、〜を隠しておく",
+"秘密を守る",
+"距離を置く、近づかない"
+],
+"de": [
+"cool down",
+"keep up with",
+"keep track of"
+]
+},
+{
+"word": "keep up",
+"pos": "熟",
+"meaning": "〜を続ける、〜を維持する",
+"ipa": "",
+"example": "It was hard to keep up such a pace for a whole year.",
+"form": "keep up",
+"example_ja": "1年中そのペースを維持するのは難しかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"距離を置く、近づかない",
+"〜に近づかない、〜に立ち入らない",
+"日記をつける"
+],
+"de": [
+"give up",
+"keep in",
+"stay up"
+]
+},
+{
+"word": "keep in",
+"pos": "熟",
+"meaning": "〜を中にとどめておく、〜を居残りさせる",
+"ipa": "",
+"example": "The teacher kept the boys in after school for cheating.",
+"form": "kept the boys in",
+"example_ja": "先生は不正をした少年たちを放課後に居残りさせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を抑える、〜を隠しておく",
+"〜に入らない、〜に関わらない",
+"〜し続ける"
+],
+"de": [
+"keep out",
+"let in",
+"keep up"
+]
+},
+{
+"word": "keep out",
+"pos": "熟",
+"meaning": "中に入れない、締め出す",
+"ipa": "",
+"example": "Wear a thick coat to keep out the cold wind.",
+"form": "keep out",
+"example_ja": "冷たい風を防ぐため、厚いコートを着なさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜しないでいる、〜するのを控える",
+"約束を守る",
+"〜から目を離さない、〜を見張る"
+],
+"de": [
+"keep in",
+"keep up",
+"stay in"
+]
+},
+{
+"word": "hold on",
+"pos": "熟",
+"meaning": "(電話を切らずに)待つ、しっかりつかまる",
+"ipa": "",
+"example": "Hold on a moment, and I will get him for you.",
+"form": "Hold on",
+"example_ja": "少々お待ちください、彼を呼んできます。",
+"level": 1,
+"derived": [],
+"dj": [
+"(理論などが)筋が通っている",
+"〜を抑える、(職を)保つ",
+"(雨などが)降らずにもつ、〜を遅らせる"
+],
+"de": [
+"hold up",
+"hold out",
+"turn on"
+]
+},
+{
+"word": "hold on to",
+"pos": "熟",
+"meaning": "〜にしがみつく、〜を手放さない",
+"ipa": "",
+"example": "Hold on to the rail because the bus shakes a lot.",
+"form": "Hold on to",
+"example_ja": "バスはよく揺れるので手すりにつかまってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を抑える、(職を)保つ",
+"息を止める",
+"持ちこたえる、〜を差し出す"
+],
+"de": [
+"hold the line",
+"hold a party",
+"hold a position"
+]
+},
+{
+"word": "hold back",
+"pos": "熟",
+"meaning": "〜を抑える、〜を引き止める",
+"ipa": "",
+"example": "She could not hold back her tears when the song ended.",
+"form": "hold back",
+"example_ja": "曲が終わると彼女は涙をこらえられなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"自分の立場を譲らない",
+"まとまっている、結束する",
+"有効である、当てはまる"
+],
+"de": [
+"hold on",
+"hold up",
+"hold hands"
+]
+},
+{
+"word": "hold up",
+"pos": "熟",
+"meaning": "〜を遅らせる、〜を強盗する",
+"ipa": "",
+"example": "A traffic accident held up all the trains this morning.",
+"form": "held up",
+"example_ja": "交通事故のため、今朝はすべての電車が遅れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"電話を切らずに待つ",
+"黙っている",
+"有効である、当てはまる"
+],
+"de": [
+"hold down",
+"hold out",
+"hang up"
+]
+},
+{
+"word": "hold out",
+"pos": "熟",
+"meaning": "持ちこたえる、〜を差し出す",
+"ipa": "",
+"example": "The town held out for a week without any food.",
+"form": "held out",
+"example_ja": "その町は食料なしで1週間持ちこたえた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を遅らせる、〜を強盗する",
+"〜にしがみつく、〜を手放さない",
+"当てはまる、成り立つ"
+],
+"de": [
+"hold off",
+"hold up",
+"give out"
+]
+},
+{
+"word": "hold off",
+"pos": "熟",
+"meaning": "(雨などが)降らずにもつ、〜を遅らせる",
+"ipa": "",
+"example": "I hope the rain holds off until after the picnic.",
+"form": "holds off",
+"example_ja": "ピクニックが終わるまで雨がもってくれるといいな。",
+"level": 3,
+"derived": [],
+"dj": [
+"会議を開く",
+"当てはまる、成り立つ",
+"〜を遅らせる、〜を強盗する"
+],
+"de": [
+"take off",
+"hold back",
+"hold together"
+]
+},
+{
+"word": "hold one's breath",
+"pos": "熟",
+"meaning": "息を止める",
+"ipa": "",
+"example": "We held our breath as the singer walked on stage.",
+"form": "held our breath",
+"example_ja": "歌手がステージに歩み出ると、私たちは息をのんだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"電話を切らずに待つ",
+"(雨などが)降らずにもつ、〜を遅らせる",
+"手をつなぐ"
+],
+"de": [
+"catch one's breath",
+"out of breath",
+"hold a party"
+]
+},
+{
+"word": "hold one's tongue",
+"pos": "熟",
+"meaning": "黙っている",
+"ipa": "",
+"example": "I wanted to complain, but I held my tongue.",
+"form": "held my tongue",
+"example_ja": "文句を言いたかったが、私は黙っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"恨みを抱く",
+"(電話を切らずに)待つ、しっかりつかまる",
+"〜にしがみつく、〜を手放さない"
+],
+"de": [
+"hold on to",
+"hold one's breath",
+"hold one's own"
+]
+},
+{
+"word": "hold true",
+"pos": "熟",
+"meaning": "当てはまる、成り立つ",
+"ipa": "",
+"example": "The same rule holds true for every student in this school.",
+"form": "holds true",
+"example_ja": "同じ規則がこの学校のすべての生徒に当てはまる。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分の立場を譲らない",
+"〜を抑える、〜を引き止める",
+"恨みを抱く"
+],
+"de": [
+"come true",
+"hold up",
+"hold together"
+]
+},
+{
+"word": "hold a meeting",
+"pos": "熟",
+"meaning": "会議を開く",
+"ipa": "",
+"example": "The committee will hold a meeting to discuss the budget.",
+"form": "hold a meeting",
+"example_ja": "委員会は予算を話し合うために会議を開く予定だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"手をつなぐ",
+"電話を切らずに待つ",
+"(電話を切らずに)待つ、しっかりつかまる"
+],
+"de": [
+"hold one's ground",
+"hold on to",
+"hold the line"
+]
+},
+{
+"word": "hold hands",
+"pos": "熟",
+"meaning": "手をつなぐ",
+"ipa": "",
+"example": "The little girl held hands with her mother in the crowd.",
+"form": "held hands",
+"example_ja": "幼い女の子は人混みの中で母親と手をつないでいた。",
+"level": 1,
+"derived": [],
+"dj": [
+"電話を切らずに待つ",
+"会議を開く",
+"有効である、当てはまる"
+],
+"de": [
+"hold down",
+"hold on",
+"hold off"
+]
+},
+{
+"word": "hold the line",
+"pos": "熟",
+"meaning": "電話を切らずに待つ",
+"ipa": "",
+"example": "Please hold the line while I transfer your call.",
+"form": "hold the line",
+"example_ja": "電話をおつなぎする間、切らずにお待ちください。",
+"level": 2,
+"derived": [],
+"dj": [
+"息を止める",
+"恨みを抱く",
+"〜に責任があるとみなす"
+],
+"de": [
+"hold one's tongue",
+"hold an election",
+"hold a meeting"
+]
+},
+{
+"word": "hold one's ground",
+"pos": "熟",
+"meaning": "自分の立場を譲らない",
+"ipa": "",
+"example": "The mayor held her ground despite strong public criticism.",
+"form": "held her ground",
+"example_ja": "市長は激しい世間の批判にも立場を譲らなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"まとまっている、結束する",
+"〜を抑える、〜を引き止める",
+"会議を開く"
+],
+"de": [
+"hold a position",
+"hold a party",
+"hold a grudge"
+]
+},
+{
+"word": "hold responsible",
+"pos": "熟",
+"meaning": "〜に責任があるとみなす",
+"ipa": "",
+"example": "Nobody can hold you responsible for the bad weather.",
+"form": "hold you responsible",
+"example_ja": "悪天候の責任をあなたに負わせることは誰にもできない。",
+"level": 3,
+"derived": [],
+"dj": [
+"息を止める",
+"恨みを抱く",
+"会議を開く"
+],
+"de": [
+"hold down",
+"hold together",
+"hold off"
+]
+},
+{
+"word": "hold together",
+"pos": "熟",
+"meaning": "まとまっている、結束する",
+"ipa": "",
+"example": "The old chair barely held together after so many years.",
+"form": "held together",
+"example_ja": "その古い椅子は長年使われてほとんど形を保っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"持ちこたえる、〜を差し出す",
+"当てはまる、成り立つ",
+"自分の立場を譲らない"
+],
+"de": [
+"hold up",
+"get together",
+"hold back"
+]
+},
+{
+"word": "hold a grudge",
+"pos": "熟",
+"meaning": "恨みを抱く",
+"ipa": "",
+"example": "He still holds a grudge against his old teammate.",
+"form": "holds a grudge",
+"example_ja": "彼は今も昔のチームメイトに恨みを抱いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"(雨などが)降らずにもつ、〜を遅らせる",
+"手をつなぐ",
+"(電話を切らずに)待つ、しっかりつかまる"
+],
+"de": [
+"hold a meeting",
+"hold the line",
+"hold one's tongue"
+]
+},
+{
+"word": "hold water",
+"pos": "熟",
+"meaning": "(理論などが)筋が通っている",
+"ipa": "",
+"example": "Your argument does not hold water when we check the facts.",
+"form": "hold water",
+"example_ja": "事実を確かめると、あなたの主張は筋が通らない。",
+"level": 3,
+"derived": [],
+"dj": [
+"電話を切らずに待つ",
+"〜にしがみつく、〜を手放さない",
+"まとまっている、結束する"
+],
+"de": [
+"hold one's breath",
+"hold responsible",
+"hold out"
+]
+},
+{
+"word": "hold down",
+"pos": "熟",
+"meaning": "〜を抑える、(職を)保つ",
+"ipa": "",
+"example": "He holds down two jobs to support his family.",
+"form": "holds down",
+"example_ja": "彼は家族を養うために二つの仕事をかけもちしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"息を止める",
+"自分の立場を譲らない",
+"〜に責任があるとみなす"
+],
+"de": [
+"hold up",
+"let down",
+"hold on to"
+]
+},
+{
+"word": "hold good",
+"pos": "熟",
+"meaning": "有効である、当てはまる",
+"ipa": "",
+"example": "The offer will hold good until the end of this month.",
+"form": "hold good",
+"example_ja": "その申し出は今月末まで有効である。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分の立場を譲らない",
+"手をつなぐ",
+"(理論などが)筋が通っている"
+],
+"de": [
+"do good",
+"hold water",
+"hold off"
+]
+},
+{
+"word": "stand for",
+"pos": "熟",
+"meaning": "〜を表す、〜を支持する",
+"ipa": "",
+"example": "The letters UN stand for the United Nations.",
+"form": "stand for",
+"example_ja": "UNという文字は国際連合を表している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に立ち向かう、〜に耐える",
+"脇へ寄る、傍観する",
+"立ち上がる"
+],
+"de": [
+"stand by",
+"stand out",
+"stand up for"
+]
+},
+{
+"word": "stand by",
+"pos": "熟",
+"meaning": "〜を支持する、待機する",
+"ipa": "",
+"example": "A true friend will stand by you in hard times.",
+"form": "stand by",
+"example_ja": "本当の友人は困難なときにあなたを支えてくれる。",
+"level": 2,
+"derived": [],
+"dj": [
+"脇へ寄る、傍観する",
+"〜の代役を務める",
+"目立つ"
+],
+"de": [
+"stand for",
+"stand out",
+"drop by"
+]
+},
+{
+"word": "stand out",
+"pos": "熟",
+"meaning": "目立つ",
+"ipa": "",
+"example": "Her red coat made her stand out in the gray crowd.",
+"form": "stand out",
+"example_ja": "赤いコートのせいで、彼女は灰色の人混みの中で目立った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を支持する、待機する",
+"〜を表す、〜を支持する",
+"後ろに下がる"
+],
+"de": [
+"stand up",
+"stand for",
+"go out"
+]
+},
+{
+"word": "stand up for",
+"pos": "熟",
+"meaning": "〜を擁護する、〜のために立ち上がる",
+"ipa": "",
+"example": "You must stand up for your rights when others ignore them.",
+"form": "stand up for",
+"example_ja": "他人が無視するなら、自分の権利を守らなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"断固とした態度をとる",
+"〜に立ち向かう、〜に耐える",
+"〜の邪魔をする"
+],
+"de": [
+"stand for",
+"look up to",
+"stand in for"
+]
+},
+{
+"word": "stand up to",
+"pos": "熟",
+"meaning": "〜に立ち向かう、〜に耐える",
+"ipa": "",
+"example": "The little boy stood up to the bully at last.",
+"form": "stood up to",
+"example_ja": "その小さな男の子はついにいじめっ子に立ち向かった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の代役を務める",
+"列に並ぶ",
+"〜を表す、〜を支持する"
+],
+"de": [
+"stand by",
+"look up to",
+"stand to reason"
+]
+},
+{
+"word": "stand in for",
+"pos": "熟",
+"meaning": "〜の代役を務める",
+"ipa": "",
+"example": "A young actor will stand in for the sick star tonight.",
+"form": "stand in for",
+"example_ja": "今夜は若い俳優が病気のスターの代役を務める。",
+"level": 3,
+"derived": [],
+"dj": [
+"立ち上がる",
+"列に並ぶ",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand up for",
+"stand for",
+"stand up to"
+]
+},
+{
+"word": "stand a chance",
+"pos": "熟",
+"meaning": "見込みがある",
+"ipa": "",
+"example": "Our team does not stand a chance against such strong players.",
+"form": "stand a chance",
+"example_ja": "私たちのチームはそんなに強い選手たち相手に勝ち目がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の邪魔をする",
+"〜を表す、〜を支持する",
+"〜を支持する、待機する"
+],
+"de": [
+"take a chance",
+"stand in for",
+"stand up to"
+]
+},
+{
+"word": "stand still",
+"pos": "熟",
+"meaning": "じっと立っている",
+"ipa": "",
+"example": "Stand still while I take your picture.",
+"form": "Stand still",
+"example_ja": "写真を撮る間、じっと立っていてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"列に並ぶ",
+"断固とした態度をとる",
+"見込みがある"
+],
+"de": [
+"stand up",
+"stand by",
+"stand aside"
+]
+},
+{
+"word": "stand aside",
+"pos": "熟",
+"meaning": "脇へ寄る、傍観する",
+"ipa": "",
+"example": "Please stand aside and let the ambulance pass.",
+"form": "stand aside",
+"example_ja": "脇へ寄って、救急車を通してください。",
+"level": 3,
+"derived": [],
+"dj": [
+"見込みがある",
+"じっと立っている",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand by",
+"stand out",
+"set aside"
+]
+},
+{
+"word": "stand on one's own feet",
+"pos": "熟",
+"meaning": "自立する",
+"ipa": "",
+"example": "Parents want their children to stand on their own feet.",
+"form": "stand on their own feet",
+"example_ja": "親は子どもに自立してほしいと願っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"じっと立っている",
+"立ち上がる",
+"見込みがある"
+],
+"de": [
+"get cold feet",
+"put one's foot down",
+"stand in the way of"
+]
+},
+{
+"word": "stand in line",
+"pos": "熟",
+"meaning": "列に並ぶ",
+"ipa": "",
+"example": "We had to stand in line for an hour to enter.",
+"form": "stand in line",
+"example_ja": "入場するのに1時間列に並ばなければならなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"立ち上がる",
+"〜を表す、〜を支持する",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand a chance",
+"stand to reason",
+"stand in for"
+]
+},
+{
+"word": "stand in the way of",
+"pos": "熟",
+"meaning": "〜の邪魔をする",
+"ipa": "",
+"example": "Nothing should stand in the way of your dream.",
+"form": "stand in the way of",
+"example_ja": "何ものもあなたの夢の邪魔をしてはならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"ぶらぶらと立っている",
+"じっと立っている",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand for",
+"stand by",
+"stand on one's own feet"
+]
+},
+{
+"word": "stand to reason",
+"pos": "熟",
+"meaning": "当然である、理にかなっている",
+"ipa": "",
+"example": "It stands to reason that tired players make more mistakes.",
+"form": "stands to reason",
+"example_ja": "疲れた選手がより多くミスをするのは当然だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"ぶらぶらと立っている",
+"立ち上がる",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand for",
+"stand up to",
+"stand in line"
+]
+},
+{
+"word": "stand firm",
+"pos": "熟",
+"meaning": "断固とした態度をとる",
+"ipa": "",
+"example": "The workers stood firm and refused to accept the offer.",
+"form": "stood firm",
+"example_ja": "労働者たちは断固として申し出を受け入れなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"立ち上がる",
+"〜を擁護する、〜のために立ち上がる",
+"〜を表す、〜を支持する"
+],
+"de": [
+"stand still",
+"stand up",
+"stand for"
+]
+},
+{
+"word": "stand around",
+"pos": "熟",
+"meaning": "ぶらぶらと立っている",
+"ipa": "",
+"example": "Don't just stand around; come and help us carry these boxes.",
+"form": "stand around",
+"example_ja": "ただ突っ立っていないで、この箱を運ぶのを手伝いなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を支持する、待機する",
+"〜に立ち向かう、〜に耐える",
+"後ろに下がる"
+],
+"de": [
+"stand by",
+"go around",
+"stand back"
+]
+},
+{
+"word": "stand back",
+"pos": "熟",
+"meaning": "後ろに下がる",
+"ipa": "",
+"example": "Please stand back from the edge of the platform.",
+"form": "stand back",
+"example_ja": "ホームの端から下がってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"じっと立っている",
+"脇へ寄る、傍観する",
+"〜を擁護する、〜のために立ち上がる"
+],
+"de": [
+"stand by",
+"step in",
+"stand up"
+]
+},
+{
+"word": "stand up",
+"pos": "熟",
+"meaning": "立ち上がる",
+"ipa": "",
+"example": "Everyone stood up when the teacher walked into the room.",
+"form": "stood up",
+"example_ja": "先生が教室に入ってくると、全員が立ち上がった。",
+"level": 1,
+"derived": [],
+"dj": [
+"じっと立っている",
+"見込みがある",
+"断固とした態度をとる"
+],
+"de": [
+"sit down",
+"stand by",
+"stand out"
+]
+},
+{
+"word": "stay up",
+"pos": "熟",
+"meaning": "夜更かしする",
+"ipa": "",
+"example": "I stayed up all night to finish my report.",
+"form": "stayed up",
+"example_ja": "私はレポートを仕上げるために徹夜した。",
+"level": 1,
+"derived": [],
+"dj": [
+"(同じ場所・職に)とどまる",
+"外出している、外にいる",
+"家にいる"
+],
+"de": [
+"stay in",
+"keep up",
+"stay out"
+]
+},
+{
+"word": "stay away from",
+"pos": "熟",
+"meaning": "〜に近づかない",
+"ipa": "",
+"example": "Doctors tell people to stay away from sugary drinks.",
+"form": "stay away from",
+"example_ja": "医者は甘い飲み物を避けるよう人々に言う。",
+"level": 1,
+"derived": [],
+"dj": [
+"夜更かしする",
+"家にいる",
+"泊まる"
+],
+"de": [
+"keep up with",
+"stay in bed",
+"stay in touch"
+]
+},
+{
+"word": "stay in",
+"pos": "熟",
+"meaning": "家にいる、屋内にいる",
+"ipa": "",
+"example": "It rained heavily, so we stayed in and played cards.",
+"form": "stayed in",
+"example_ja": "大雨だったので、私たちは家にいてトランプをした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に近づかない",
+"〜に関わらない",
+"動かずにいる"
+],
+"de": [
+"stay out",
+"stay up",
+"stay on"
+]
+},
+{
+"word": "stay out",
+"pos": "熟",
+"meaning": "外出している、外にいる",
+"ipa": "",
+"example": "My mother does not let me stay out after ten.",
+"form": "stay out",
+"example_ja": "母は私が10時過ぎまで外にいるのを許さない。",
+"level": 2,
+"derived": [],
+"dj": [
+"生き延びる",
+"〜に関わらない",
+"寝たままでいる"
+],
+"de": [
+"stay in",
+"keep out",
+"stay with"
+]
+},
+{
+"word": "stay behind",
+"pos": "熟",
+"meaning": "居残る",
+"ipa": "",
+"example": "Some students stayed behind to clean the classroom.",
+"form": "stayed behind",
+"example_ja": "何人かの生徒は教室を掃除するために残った。",
+"level": 2,
+"derived": [],
+"dj": [
+"寝たままでいる",
+"遅くまで起きている",
+"〜のところに泊まる、〜を続ける"
+],
+"de": [
+"stay up",
+"fall behind",
+"stay out"
+]
+},
+{
+"word": "stay on",
+"pos": "熟",
+"meaning": "(同じ場所・職に)とどまる",
+"ipa": "",
+"example": "She decided to stay on at the company for another year.",
+"form": "stay on",
+"example_ja": "彼女はもう1年その会社にとどまることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"寝たままでいる",
+"夜更かしする",
+"動かずにいる"
+],
+"de": [
+"stay up",
+"carry on",
+"stay behind"
+]
+},
+{
+"word": "stay at home",
+"pos": "熟",
+"meaning": "家にいる",
+"ipa": "",
+"example": "I usually stay at home on rainy weekends.",
+"form": "stay at home",
+"example_ja": "雨の週末はたいてい家にいる。",
+"level": 1,
+"derived": [],
+"dj": [
+"動かずにいる",
+"〜に近づかない",
+"生き延びる"
+],
+"de": [
+"stay up late",
+"stay in bed",
+"stay away from"
+]
+},
+{
+"word": "stay in touch",
+"pos": "熟",
+"meaning": "連絡を取り続ける",
+"ipa": "",
+"example": "Let's stay in touch even after we graduate.",
+"form": "stay in touch",
+"example_ja": "卒業してからも連絡を取り合おう。",
+"level": 1,
+"derived": [],
+"dj": [
+"外出している、外にいる",
+"寝たままでいる",
+"泊まる"
+],
+"de": [
+"keep an eye on",
+"stay away from",
+"stay in bed"
+]
+},
+{
+"word": "stay put",
+"pos": "熟",
+"meaning": "動かずにいる",
+"ipa": "",
+"example": "The police told everyone to stay put until help arrived.",
+"form": "stay put",
+"example_ja": "警察は、助けが来るまで全員にその場を動かないよう言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"生き延びる",
+"家にいる、屋内にいる",
+"(同じ場所・職に)とどまる"
+],
+"de": [
+"stay up",
+"put up",
+"put on"
+]
+},
+{
+"word": "stay tuned",
+"pos": "熟",
+"meaning": "チャンネルをそのままにする、続報を待つ",
+"ipa": "",
+"example": "Stay tuned for more news after the break.",
+"form": "Stay tuned",
+"example_ja": "このあとのニュースもそのままお聞きください。",
+"level": 3,
+"derived": [],
+"dj": [
+"居残る",
+"〜に関わらない",
+"連絡を取り続ける"
+],
+"de": [
+"tune in",
+"stay in touch",
+"stay in"
+]
+},
+{
+"word": "stay over",
+"pos": "熟",
+"meaning": "泊まる",
+"ipa": "",
+"example": "You can stay over tonight because it is already so late.",
+"form": "stay over",
+"example_ja": "もうとても遅いので、今夜は泊まっていっていいですよ。",
+"level": 3,
+"derived": [],
+"dj": [
+"生き延びる",
+"遅くまで起きている",
+"家にいる"
+],
+"de": [
+"stay up",
+"stay out of",
+"stay put"
+]
+},
+{
+"word": "stay out of",
+"pos": "熟",
+"meaning": "〜に関わらない",
+"ipa": "",
+"example": "Please stay out of my business from now on.",
+"form": "stay out of",
+"example_ja": "これからは私のことに口を出さないでください。",
+"level": 2,
+"derived": [],
+"dj": [
+"生き延びる",
+"連絡を取り続ける",
+"チャンネルをそのままにする、続報を待つ"
+],
+"de": [
+"stay in bed",
+"stay up late",
+"stay at home"
+]
+},
+{
+"word": "stay with",
+"pos": "熟",
+"meaning": "〜のところに泊まる、〜を続ける",
+"ipa": "",
+"example": "I stayed with my uncle in Osaka during summer vacation.",
+"form": "stayed with",
+"example_ja": "夏休みの間、私は大阪のおじの家に泊まった。",
+"level": 2,
+"derived": [],
+"dj": [
+"外出している、外にいる",
+"遅くまで起きている",
+"寝たままでいる"
+],
+"de": [
+"keep up with",
+"stay up",
+"stay in"
+]
+},
+{
+"word": "stay up late",
+"pos": "熟",
+"meaning": "遅くまで起きている",
+"ipa": "",
+"example": "Students often stay up late before an important exam.",
+"form": "stay up late",
+"example_ja": "学生は大事な試験の前によく遅くまで起きている。",
+"level": 1,
+"derived": [],
+"dj": [
+"寝たままでいる",
+"(同じ場所・職に)とどまる",
+"家にいる"
+],
+"de": [
+"stay out of",
+"stay at home",
+"stay away from"
+]
+},
+{
+"word": "stay in bed",
+"pos": "熟",
+"meaning": "寝たままでいる",
+"ipa": "",
+"example": "The doctor told her to stay in bed for three days.",
+"form": "stay in bed",
+"example_ja": "医者は彼女に3日間寝ているように言った。",
+"level": 1,
+"derived": [],
+"dj": [
+"動かずにいる",
+"チャンネルをそのままにする、続報を待つ",
+"〜に近づかない"
+],
+"de": [
+"go to bed",
+"stay up late",
+"stay away from"
+]
+},
+{
+"word": "stay alive",
+"pos": "熟",
+"meaning": "生き延びる",
+"ipa": "",
+"example": "The climbers ate snow to stay alive on the mountain.",
+"form": "stay alive",
+"example_ja": "登山者たちは山で生き延びるために雪を食べた。",
+"level": 3,
+"derived": [],
+"dj": [
+"遅くまで起きている",
+"居残る",
+"泊まる"
+],
+"de": [
+"keep up with",
+"stay over",
+"stay out"
+]
+},
+{
+"word": "let down",
+"pos": "熟",
+"meaning": "〜をがっかりさせる、〜を失望させる",
+"ipa": "",
+"example": "I don't want to let down my parents.",
+"form": "let down",
+"example_ja": "私は両親をがっかりさせたくない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に知らせる",
+"〜から手を放す",
+"過去のことは水に流す"
+],
+"de": [
+"let in",
+"let go of",
+"put down"
+]
+},
+{
+"word": "let go of",
+"pos": "熟",
+"meaning": "〜から手を放す",
+"ipa": "",
+"example": "Don't let go of the rope, or you will fall.",
+"form": "let go of",
+"example_ja": "ロープから手を放すと落ちてしまうよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"過去のことは水に流す",
+"〜を通す",
+"〜を外に出す、〜を漏らす"
+],
+"de": [
+"hold on to",
+"let off",
+"let off steam"
+]
+},
+{
+"word": "let in",
+"pos": "熟",
+"meaning": "〜を中に入れる",
+"ipa": "",
+"example": "The guard would not let us in without tickets.",
+"form": "let us in",
+"example_ja": "守衛はチケットなしでは私たちを中に入れてくれなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"羽目を外す、身だしなみに構わなくなる",
+"〜を通す",
+"くつろぐ、羽目を外す"
+],
+"de": [
+"let out",
+"let down",
+"let up"
+]
+},
+{
+"word": "let out",
+"pos": "熟",
+"meaning": "〜を外に出す、〜を漏らす",
+"ipa": "",
+"example": "She let out a loud scream when she saw the spider.",
+"form": "let out",
+"example_ja": "彼女はクモを見て大きな叫び声をあげた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から手を放す",
+"くつろぐ、羽目を外す",
+"〜を中に入れる"
+],
+"de": [
+"let in",
+"give in",
+"let through"
+]
+},
+{
+"word": "let off",
+"pos": "熟",
+"meaning": "〜を許す、〜を降ろす",
+"ipa": "",
+"example": "The judge let him off with a small fine.",
+"form": "let him off",
+"example_ja": "裁判官は少額の罰金で彼を許した。",
+"level": 3,
+"derived": [],
+"dj": [
+"寝た子を起こさない",
+"(雨・痛みなどが)弱まる",
+"(気にせず)水に流す"
+],
+"de": [
+"let in",
+"take off",
+"let down"
+]
+},
+{
+"word": "let on",
+"pos": "熟",
+"meaning": "(秘密などを)漏らす",
+"ipa": "",
+"example": "He never let on that he already knew the truth.",
+"form": "let on",
+"example_ja": "彼はすでに真実を知っていることを決して漏らさなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"うっかり秘密を漏らす",
+"(気にせず)水に流す",
+"寝た子を起こさない"
+],
+"de": [
+"let off",
+"turn on",
+"let in"
+]
+},
+{
+"word": "let alone",
+"pos": "熟",
+"meaning": "まして〜は言うまでもなく",
+"ipa": "",
+"example": "He cannot speak English, let alone write it.",
+"form": "let alone",
+"example_ja": "彼は英語を話せないし、まして書くことなどできない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に知らせる",
+"うっかり秘密を漏らす",
+"〜をがっかりさせる、〜を失望させる"
+],
+"de": [
+"let up",
+"let in",
+"let out"
+]
+},
+{
+"word": "let someone know",
+"pos": "熟",
+"meaning": "〜に知らせる",
+"ipa": "",
+"example": "Please let me know if you cannot come to the party.",
+"form": "let me know",
+"example_ja": "パーティーに来られない場合は知らせてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を外に出す、〜を漏らす",
+"〜を中に入れる",
+"〜をがっかりさせる、〜を失望させる"
+],
+"de": [
+"get to know",
+"let it go",
+"let off steam"
+]
+},
+{
+"word": "let it go",
+"pos": "熟",
+"meaning": "(気にせず)水に流す",
+"ipa": "",
+"example": "It is time to forget the argument and let it go.",
+"form": "let it go",
+"example_ja": "そのけんかは忘れて水に流すときだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を通す",
+"(秘密などを)漏らす",
+"〜を中に入れる"
+],
+"de": [
+"let go of",
+"let oneself go",
+"let off steam"
+]
+},
+{
+"word": "let oneself go",
+"pos": "熟",
+"meaning": "羽目を外す、身だしなみに構わなくなる",
+"ipa": "",
+"example": "After the exam, she finally let herself go and danced.",
+"form": "let herself go",
+"example_ja": "試験のあと、彼女はようやく羽目を外して踊った。",
+"level": 3,
+"derived": [],
+"dj": [
+"うっかり秘密を漏らす",
+"過去のことは水に流す",
+"寝た子を起こさない"
+],
+"de": [
+"let it go",
+"let someone know",
+"let off steam"
+]
+},
+{
+"word": "let up",
+"pos": "熟",
+"meaning": "(雨・痛みなどが)弱まる",
+"ipa": "",
+"example": "We waited inside until the heavy rain let up.",
+"form": "let up",
+"example_ja": "私たちは大雨が弱まるまで中で待った。",
+"level": 3,
+"derived": [],
+"dj": [
+"うっかり秘密を漏らす",
+"寝た子を起こさない",
+"〜を外に出す、〜を漏らす"
+],
+"de": [
+"let down",
+"let off",
+"get up"
+]
+},
+{
+"word": "let through",
+"pos": "熟",
+"meaning": "〜を通す",
+"ipa": "",
+"example": "The police did not let the reporters through.",
+"form": "let the reporters through",
+"example_ja": "警察は記者たちを通さなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から手を放す",
+"寝た子を起こさない",
+"〜を外に出す、〜を漏らす"
+],
+"de": [
+"let off",
+"get through",
+"let down"
+]
+},
+{
+"word": "let someone in on",
+"pos": "熟",
+"meaning": "〜に(秘密などを)打ち明ける",
+"ipa": "",
+"example": "He finally let me in on the secret plan.",
+"form": "let me in on",
+"example_ja": "彼はついに私に秘密の計画を打ち明けてくれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"(秘密などを)漏らす",
+"(雨・痛みなどが)弱まる",
+"羽目を外す、身だしなみに構わなくなる"
+],
+"de": [
+"let sleeping dogs lie",
+"let one's hair down",
+"let bygones be bygones"
+]
+},
+{
+"word": "let the cat out of the bag",
+"pos": "熟",
+"meaning": "うっかり秘密を漏らす",
+"ipa": "",
+"example": "Tom let the cat out of the bag about the surprise party.",
+"form": "let the cat out of the bag",
+"example_ja": "トムはサプライズパーティーのことをうっかり漏らしてしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"(雨・痛みなどが)弱まる",
+"くつろぐ、羽目を外す",
+"(気にせず)水に流す"
+],
+"de": [
+"rain cats and dogs",
+"let sleeping dogs lie",
+"let up"
+]
+},
+{
+"word": "let one's hair down",
+"pos": "熟",
+"meaning": "くつろぐ、羽目を外す",
+"ipa": "",
+"example": "On holiday, even the strict boss let his hair down.",
+"form": "let his hair down",
+"example_ja": "休暇中は、厳しい上司でさえくつろいだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"過去のことは水に流す",
+"寝た子を起こさない",
+"(気にせず)水に流す"
+],
+"de": [
+"let down",
+"let someone in on",
+"let bygones be bygones"
+]
+},
+{
+"word": "let sleeping dogs lie",
+"pos": "熟",
+"meaning": "寝た子を起こさない",
+"ipa": "",
+"example": "You should let sleeping dogs lie and forget that old problem.",
+"form": "let sleeping dogs lie",
+"example_ja": "寝た子を起こさず、その古い問題は忘れたほうがいい。",
+"level": 3,
+"derived": [],
+"dj": [
+"くつろぐ、羽目を外す",
+"〜をがっかりさせる、〜を失望させる",
+"〜から手を放す"
+],
+"de": [
+"let the cat out of the bag",
+"let it go",
+"let one's hair down"
+]
+},
+{
+"word": "let bygones be bygones",
+"pos": "熟",
+"meaning": "過去のことは水に流す",
+"ipa": "",
+"example": "They agreed to let bygones be bygones and become friends.",
+"form": "let bygones be bygones",
+"example_ja": "彼らは過去を水に流して友達になることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から手を放す",
+"〜を通す",
+"羽目を外す、身だしなみに構わなくなる"
+],
+"de": [
+"let sleeping dogs lie",
+"let one's hair down",
+"let someone in on"
+]
+},
+{
+"word": "lay out",
+"pos": "熟",
+"meaning": "〜を配置する、〜を計画する",
+"ipa": "",
+"example": "The architect laid out the new park in a week.",
+"form": "laid out",
+"example_ja": "建築家は新しい公園を1週間で設計した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を置く、(規則を)定める",
+"〜のせいにする",
+"〜を重視する"
+],
+"de": [
+"lay off",
+"lay down",
+"lay aside"
+]
+},
+{
+"word": "lay off",
+"pos": "熟",
+"meaning": "〜を一時解雇する",
+"ipa": "",
+"example": "The factory had to lay off fifty workers last year.",
+"form": "lay off",
+"example_ja": "その工場は昨年50人の従業員を解雇せざるを得なかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を蓄える、〜を寝込ませる",
+"食卓の準備をする",
+"〜を荒廃させる"
+],
+"de": [
+"lay out",
+"lay in",
+"take off"
+]
+},
+{
+"word": "lay down",
+"pos": "熟",
+"meaning": "〜を置く、(規則を)定める",
+"ipa": "",
+"example": "The school laid down strict rules about phones.",
+"form": "laid down",
+"example_ja": "学校は携帯電話について厳しい規則を定めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を蓄える、〜を寝込ませる",
+"〜の所有権を主張する",
+"〜を配置する、〜を計画する"
+],
+"de": [
+"lie down",
+"lay out",
+"put up"
+]
+},
+{
+"word": "lay aside",
+"pos": "熟",
+"meaning": "〜を脇に置く、〜を蓄えておく",
+"ipa": "",
+"example": "He laid aside some money for his daughter's education.",
+"form": "laid aside",
+"example_ja": "彼は娘の教育のためにいくらかお金を蓄えておいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を強調する",
+"〜を一時解雇する",
+"〜を荒廃させる"
+],
+"de": [
+"set up",
+"lay off",
+"put on"
+]
+},
+{
+"word": "lay claim to",
+"pos": "熟",
+"meaning": "〜の所有権を主張する",
+"ipa": "",
+"example": "Both countries lay claim to the small island.",
+"form": "lay claim to",
+"example_ja": "両国はその小さな島の領有権を主張している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を配置する、〜を計画する",
+"食卓の準備をする",
+"卵を産む"
+],
+"de": [
+"lay emphasis on",
+"lay waste to",
+"lay a foundation"
+]
+},
+{
+"word": "lay the table",
+"pos": "熟",
+"meaning": "食卓の準備をする",
+"ipa": "",
+"example": "Could you lay the table while I cook dinner?",
+"form": "lay the table",
+"example_ja": "私が夕食を作る間に、食卓の準備をしてくれる？",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を蓄える、〜を寝込ませる",
+"〜を一時解雇する",
+"〜をさらけ出す、〜を暴く"
+],
+"de": [
+"lay stress on",
+"lay a foundation",
+"lay waste to"
+]
+},
+{
+"word": "lay eggs",
+"pos": "熟",
+"meaning": "卵を産む",
+"ipa": "",
+"example": "Sea turtles come onto the beach to lay eggs at night.",
+"form": "lay eggs",
+"example_ja": "ウミガメは夜、卵を産むために浜辺にやって来る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を重視する",
+"〜のせいにする",
+"〜を強調する"
+],
+"de": [
+"lay in",
+"lay bare",
+"lay down"
+]
+},
+{
+"word": "lay emphasis on",
+"pos": "熟",
+"meaning": "〜を強調する",
+"ipa": "",
+"example": "Our school lays emphasis on speaking English every day.",
+"form": "lays emphasis on",
+"example_ja": "私たちの学校は毎日英語を話すことに重点を置いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を脇に置く、〜を蓄えておく",
+"〜の所有権を主張する",
+"卵を産む"
+],
+"de": [
+"lay claim to",
+"lay waste to",
+"lay stress on"
+]
+},
+{
+"word": "lay the blame on",
+"pos": "熟",
+"meaning": "〜のせいにする",
+"ipa": "",
+"example": "Don't lay the blame on others for your own mistakes.",
+"form": "lay the blame on",
+"example_ja": "自分の過ちを他人のせいにしてはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を脇に置く、〜を蓄えておく",
+"〜をさらけ出す、〜を暴く",
+"〜を強調する"
+],
+"de": [
+"take the blame for",
+"lay claim to",
+"lay stress on"
+]
+},
+{
+"word": "lay stress on",
+"pos": "熟",
+"meaning": "〜を重視する",
+"ipa": "",
+"example": "The teacher laid stress on the importance of reading.",
+"form": "laid stress on",
+"example_ja": "先生は読書の重要性を強調した。",
+"level": 3,
+"derived": [],
+"dj": [
+"卵を産む",
+"〜を一時解雇する",
+"〜をさらけ出す、〜を暴く"
+],
+"de": [
+"lay the blame on",
+"lay emphasis on",
+"lay a foundation"
+]
+},
+{
+"word": "lay waste to",
+"pos": "熟",
+"meaning": "〜を荒廃させる",
+"ipa": "",
+"example": "The huge storm laid waste to the entire village.",
+"form": "laid waste to",
+"example_ja": "大きな嵐が村全体を荒廃させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を一時解雇する",
+"〜を重視する",
+"食卓の準備をする"
+],
+"de": [
+"lay emphasis on",
+"lay out",
+"lay claim to"
+]
+},
+{
+"word": "lay in",
+"pos": "熟",
+"meaning": "〜を蓄える",
+"ipa": "",
+"example": "We laid in enough food before the typhoon arrived.",
+"form": "laid in",
+"example_ja": "台風が来る前に私たちは十分な食料を蓄えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を重視する",
+"〜を強調する",
+"土台を築く"
+],
+"de": [
+"lay off",
+"lay out",
+"lay down"
+]
+},
+{
+"word": "lay a foundation",
+"pos": "熟",
+"meaning": "土台を築く",
+"ipa": "",
+"example": "Good habits lay a foundation for success in later life.",
+"form": "lay a foundation",
+"example_ja": "良い習慣は後の人生での成功の土台を築く。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を蓄える、〜を寝込ませる",
+"〜を蓄える",
+"〜を強調する"
+],
+"de": [
+"lay aside",
+"lay emphasis on",
+"lay stress on"
+]
+},
+{
+"word": "lay bare",
+"pos": "熟",
+"meaning": "〜をさらけ出す、〜を暴く",
+"ipa": "",
+"example": "The report laid bare the truth about the scandal.",
+"form": "laid bare",
+"example_ja": "その報告書は不祥事の真相を暴いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を一時解雇する",
+"〜を荒廃させる",
+"〜を脇に置く、〜を蓄えておく"
+],
+"de": [
+"lay off",
+"lay in",
+"lay aside"
+]
+},
+{
+"word": "lay up",
+"pos": "熟",
+"meaning": "〜を蓄える、〜を寝込ませる",
+"ipa": "",
+"example": "A bad cold laid me up for a whole week.",
+"form": "laid me up",
+"example_ja": "ひどい風邪で私は丸1週間寝込んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"土台を築く",
+"食卓の準備をする",
+"〜のせいにする"
+],
+"de": [
+"lay off",
+"set up",
+"lay down"
+]
+}
+]

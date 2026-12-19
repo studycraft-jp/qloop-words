@@ -1,0 +1,542 @@
+{
+ "i1401": {
+  "de": [
+   "be accustomed to",
+   "be reluctant to",
+   "be next to"
+  ],
+  "dj": [
+   "〜して残念だ",
+   "〜するのを嫌がる",
+   "〜するのに慣れている"
+  ]
+ },
+ "i1402": {
+  "de": [
+   "take hold of",
+   "shake a leg",
+   "do business with"
+  ],
+  "dj": [
+   "〜と抱き合う",
+   "〜に手を振る",
+   "〜の手を借りる"
+  ]
+ },
+ "i1403": {
+  "de": [
+   "speak ill of",
+   "have to do with",
+   "have an appointment with"
+  ],
+  "dj": [
+   "〜と口論する",
+   "〜に手紙を書く",
+   "〜のうわさをする"
+  ]
+ },
+ "i1405": {
+  "de": [
+   "once upon a time",
+   "once and for all",
+   "once bitten twice shy"
+  ],
+  "dj": [
+   "毎月決まって",
+   "夜遅くに",
+   "突然"
+  ]
+ },
+ "i1409": {
+  "de": [
+   "cut corners",
+   "shake a leg",
+   "pull someone's leg"
+  ],
+  "dj": [
+   "体の一部を失う",
+   "少し値段が下がる",
+   "買い手がつかない"
+  ]
+ },
+ "i1431": {
+  "de": [
+   "out of this world",
+   "tell the time",
+   "a green thumb"
+  ],
+  "dj": [
+   "落ち込んで元気がない",
+   "地面に倒れた",
+   "夢のような"
+  ]
+ },
+ "i1432": {
+  "de": [
+   "go crazy",
+   "set in motion",
+   "to a degree"
+  ],
+  "dj": [
+   "〜を遠くまで車で送る",
+   "〜を安心させる",
+   "〜を怖がらせて追い払う"
+  ]
+ },
+ "i1445": {
+  "de": [
+   "break a leg",
+   "pull someone's leg",
+   "shake hands with"
+  ],
+  "dj": [
+   "足を休める",
+   "足を引きずって歩く",
+   "運動して体をほぐす"
+  ]
+ },
+ "i1483": {
+  "de": [
+   "stick out",
+   "stick around",
+   "in the process of"
+  ],
+  "dj": [
+   "銃を手放さずに持つ",
+   "攻撃的に反撃する",
+   "規則に従う"
+  ]
+ },
+ "i1491": {
+  "de": [
+   "bring up",
+   "bring about",
+   "save one's bacon"
+  ],
+  "dj": [
+   "食料品を買って帰る",
+   "家に客を招く",
+   "家で料理をする"
+  ]
+ },
+ "i1492": {
+  "de": [
+   "a piece of",
+   "a kind of",
+   "a bit of"
+  ],
+  "dj": [
+   "〜の番号",
+   "〜の総数",
+   "〜の大部分"
+  ]
+ },
+ "i1493": {
+  "de": [
+   "a wide range of",
+   "a couple of",
+   "a kind of"
+  ],
+  "dj": [
+   "ほんの少しの",
+   "〜の大部分",
+   "〜と同じ量の"
+  ]
+ },
+ "i1495": {
+  "de": [
+   "as soon as",
+   "as well as",
+   "as far as"
+  ],
+  "dj": [
+   "少なくとも〜",
+   "〜と同様に",
+   "〜するとすぐに"
+  ]
+ },
+ "i1500": {
+  "de": [
+   "as much as",
+   "as well as",
+   "as many as"
+  ],
+  "dj": [
+   "〜するとすぐに",
+   "〜と同じくらい長く",
+   "〜と同様に"
+  ]
+ },
+ "i1503": {
+  "de": [
+   "behind the times",
+   "at any time",
+   "take one's time"
+  ],
+  "dj": [
+   "時間をかけて",
+   "時間通りに",
+   "時間がたつにつれて"
+  ]
+ },
+ "i1504": {
+  "de": [
+   "day by day",
+   "every other day",
+   "by day"
+  ],
+  "dj": [
+   "昼間だけ",
+   "一日おきに",
+   "その日のうちに"
+  ]
+ },
+ "i1508": {
+  "de": [
+   "a series of",
+   "a piece of",
+   "a variety of"
+  ],
+  "dj": [
+   "多数の",
+   "一組の夫婦の",
+   "〜の半分の"
+  ]
+ },
+ "i1512": {
+  "de": [
+   "a sense of",
+   "a wide range of",
+   "a series of"
+  ],
+  "dj": [
+   "〜の一部",
+   "ほんの少しの",
+   "平均的な量の"
+  ]
+ },
+ "i1515": {
+  "de": [
+   "a sort of",
+   "a piece of",
+   "a lot of"
+  ],
+  "dj": [
+   "数組の",
+   "2、3の",
+   "ある種の"
+  ]
+ },
+ "i1516": {
+  "de": [
+   "a pair of",
+   "a series of",
+   "a kind of"
+  ],
+  "dj": [
+   "1組の",
+   "大量の",
+   "さまざまな"
+  ]
+ },
+ "i1517": {
+  "de": [
+   "a series of",
+   "a number of",
+   "a variety of"
+  ],
+  "dj": [
+   "たくさんの",
+   "大量の",
+   "一連の"
+  ]
+ },
+ "i1519": {
+  "de": [
+   "die of",
+   "because of",
+   "approve of"
+  ],
+  "dj": [
+   "数千もの",
+   "百分の一の",
+   "何百番目の"
+  ]
+ },
+ "i1521": {
+  "de": [
+   "not to mention",
+   "not less than",
+   "not more than"
+  ],
+  "dj": [
+   "いつもそうだ",
+   "決して〜ない",
+   "いつまでも〜ない"
+  ]
+ },
+ "i1522": {
+  "de": [
+   "clear up",
+   "go over",
+   "save time"
+  ],
+  "dj": [
+   "いつも",
+   "ほとんど毎日",
+   "ときどき"
+  ]
+ },
+ "i1523": {
+  "de": [
+   "as long as",
+   "as far as",
+   "as soon as"
+  ],
+  "dj": [
+   "〜と同数の",
+   "〜より多く",
+   "ほとんど〜ない"
+  ]
+ },
+ "i1524": {
+  "de": [
+   "as well as",
+   "as far as",
+   "as soon as"
+  ],
+  "dj": [
+   "〜するとすぐに",
+   "〜に等しいほど高価な",
+   "〜よりずっと良い"
+  ]
+ },
+ "i1527": {
+  "de": [
+   "more than",
+   "not less than",
+   "not at all"
+  ],
+  "dj": [
+   "〜も",
+   "少なくとも〜",
+   "〜以外に"
+  ]
+ },
+ "i1528": {
+  "de": [
+   "not later than",
+   "not more than",
+   "no more than"
+  ],
+  "dj": [
+   "多くても〜",
+   "〜以下で",
+   "わずか〜しか"
+  ]
+ },
+ "i1531": {
+  "de": [
+   "the next time",
+   "the rest of",
+   "the lion's share"
+  ],
+  "dj": [
+   "〜と似ていない",
+   "〜と同時に",
+   "〜の代わりに"
+  ]
+ },
+ "i1533": {
+  "de": [
+   "to a certain extent",
+   "to some extent",
+   "to make matters worse"
+  ],
+  "dj": [
+   "ほんの少し",
+   "時折",
+   "まったく〜ない"
+  ]
+ },
+ "i1540": {
+  "de": [
+   "up in the air",
+   "up to you",
+   "make a bet"
+  ],
+  "dj": [
+   "今から先は",
+   "今すぐ",
+   "今までと違って"
+  ]
+ },
+ "i1541": {
+  "de": [
+   "until then",
+   "right now",
+   "frankly speaking"
+  ],
+  "dj": [
+   "今から先は",
+   "今になってやっと",
+   "今すぐに"
+  ]
+ },
+ "i1546": {
+  "de": [
+   "at last",
+   "all in all",
+   "all things considered"
+  ],
+  "dj": [
+   "何度も繰り返し",
+   "ついに",
+   "きっぱりと"
+  ]
+ },
+ "i1554": {
+  "de": [
+   "be full of",
+   "be envious of",
+   "be in the habit of"
+  ],
+  "dj": [
+   "〜をでっち上げた",
+   "〜で化粧をしている",
+   "〜を埋め合わせている"
+  ]
+ },
+ "i1558": {
+  "de": [
+   "chip in",
+   "pour in",
+   "engage in"
+  ],
+  "dj": [
+   "〜を重んじる",
+   "〜に出席する",
+   "〜を成績で上回る"
+  ]
+ },
+ "i1574": {
+  "de": [
+   "give up",
+   "open up",
+   "hurry up"
+  ],
+  "dj": [
+   "〜を更新する",
+   "〜を解約する",
+   "〜を延期する"
+  ]
+ },
+ "i1575": {
+  "de": [
+   "hang out",
+   "run up",
+   "tear up"
+  ],
+  "dj": [
+   "電話をかけ直す",
+   "電話を借りる",
+   "電話に出る"
+  ]
+ },
+ "i1576": {
+  "de": [
+   "hang up",
+   "stay in",
+   "pick out"
+  ],
+  "dj": [
+   "〜に電話をかける",
+   "〜に耐える",
+   "〜を延期する"
+  ]
+ },
+ "i1578": {
+  "de": [
+   "drop in",
+   "fill in",
+   "bring in"
+  ],
+  "dj": [
+   "〜を結びつける",
+   "〜を妨害する",
+   "〜をまとめる"
+  ]
+ },
+ "i1582": {
+  "de": [
+   "stand out",
+   "show up",
+   "shape up"
+  ],
+  "dj": [
+   "〜を追い越す",
+   "〜に割り込む",
+   "〜を見送る"
+  ]
+ },
+ "i1583": {
+  "de": [
+   "make up",
+   "tell apart",
+   "build up"
+  ],
+  "dj": [
+   "〜を混ぜて作る",
+   "〜を整理する",
+   "〜を忘れる"
+  ]
+ },
+ "i1584": {
+  "de": [
+   "move in",
+   "move out",
+   "carry out"
+  ],
+  "dj": [
+   "引っ越す",
+   "〜を動かして片付ける",
+   "〜に従う"
+  ]
+ },
+ "i1586": {
+  "de": [
+   "move on",
+   "wear out",
+   "pick out"
+  ],
+  "dj": [
+   "引っ越してくる",
+   "〜を動かして整理する",
+   "〜を売りに出す"
+  ]
+ },
+ "i1594": {
+  "de": [
+   "stay up",
+   "wake up",
+   "tune in"
+  ],
+  "dj": [
+   "〜を寝かしつける",
+   "早く寝る",
+   "徹夜する"
+  ]
+ },
+ "i1600": {
+  "de": [
+   "tie up",
+   "mess up",
+   "screw up"
+  ],
+  "dj": [
+   "〜を散らかす",
+   "〜を模様替えする",
+   "〜を取り壊す"
+  ]
+ }
+}

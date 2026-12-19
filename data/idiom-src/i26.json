@@ -1,0 +1,2102 @@
+[
+{
+"word": "as far as someone is concerned",
+"pos": "熟",
+"meaning": "〜に関する限り、〜にとっては",
+"ipa": "",
+"example": "I think, as far as I am concerned, the plan is perfectly reasonable.",
+"form": "as far as I am concerned",
+"example_ja": "私に関する限り、その計画は十分に妥当だと思う。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が心配である限り",
+"〜と同じくらい遠くまで",
+"〜に関わりたくない"
+],
+"de": [
+"as a consequence",
+"as yet",
+"as soon as"
+]
+},
+{
+"word": "for fear that",
+"pos": "熟",
+"meaning": "〜しないように、〜を恐れて",
+"ipa": "",
+"example": "She spoke quietly for fear that the baby might wake up.",
+"form": "for fear that",
+"example_ja": "彼女は赤ちゃんが起きるといけないので静かに話した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を恐れずに",
+"〜以来ずっと",
+"〜という恐怖のおかげで"
+],
+"de": [
+"for one thing",
+"for a change",
+"for the better"
+]
+},
+{
+"word": "in proportion to",
+"pos": "熟",
+"meaning": "〜に比例して、〜に釣り合って",
+"ipa": "",
+"example": "Your reward will increase in proportion to the effort you make.",
+"form": "in proportion to",
+"example_ja": "あなたの報酬は努力に比例して増えるだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜とは正反対に",
+"〜の割合を無視して",
+"〜を犠牲にして"
+],
+"de": [
+"in order to",
+"in contrast to",
+"in addition to"
+]
+},
+{
+"word": "all the more",
+"pos": "熟",
+"meaning": "なおさら、いっそう",
+"ipa": "",
+"example": "I like him all the more because he never boasts about himself.",
+"form": "all the more",
+"example_ja": "彼は決して自慢しないので、私はなおさら彼が好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"すべてがさらに多く",
+"もうこれ以上〜ない",
+"それでもやはり"
+],
+"de": [
+"all the time",
+"all the same",
+"all day long"
+]
+},
+{
+"word": "nothing but",
+"pos": "熟",
+"meaning": "〜だけ、〜にすぎない",
+"ipa": "",
+"example": "The desert was nothing but sand and rocks as far as we could see.",
+"form": "nothing but",
+"example_ja": "その砂漠は見渡す限り砂と岩だけだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜以外何でもない",
+"〜に関係のない",
+"〜よりも悪い"
+],
+"de": [
+"pull down",
+"ask out",
+"in turn"
+]
+},
+{
+"word": "anything but",
+"pos": "熟",
+"meaning": "決して〜ではない",
+"ipa": "",
+"example": "His explanation was anything but clear, so we asked him again.",
+"form": "anything but",
+"example_ja": "彼の説明は決して明快ではなかったので、私たちはもう一度尋ねた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜以外なら何でも",
+"〜に他ならない",
+"何よりも〜である"
+],
+"de": [
+"by turns",
+"rush into",
+"break into"
+]
+},
+{
+"word": "no sooner said than done",
+"pos": "熟",
+"meaning": "言うが早いか実行される",
+"ipa": "",
+"example": "It was no sooner said than done, and the tickets were booked.",
+"form": "no sooner said than done",
+"example_ja": "それは言うが早いか実行され、チケットが予約された。",
+"level": 3,
+"derived": [],
+"dj": [
+"言うは易し行うは難し",
+"口先だけで終わる",
+"言った以上は守る"
+],
+"de": [
+"sooner or later",
+"no less than",
+"no matter what"
+]
+},
+{
+"word": "what if",
+"pos": "熟",
+"meaning": "もし〜だったらどうなるか",
+"ipa": "",
+"example": "What if nobody comes to the party we are planning tonight?",
+"form": "What if",
+"example_ja": "今夜計画しているパーティーに誰も来なかったらどうなるだろう。",
+"level": 1,
+"derived": [],
+"dj": [
+"何が〜なのか",
+"たとえ〜でも",
+"〜かどうか"
+],
+"de": [
+"what is called",
+"even if",
+"what is more"
+]
+},
+{
+"word": "to the extent that",
+"pos": "熟",
+"meaning": "〜する程度まで、〜という点で",
+"ipa": "",
+"example": "The two plans are similar to the extent that both need funding.",
+"form": "to the extent that",
+"example_ja": "両方とも資金が必要だという点で、二つの計画は似ている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を広げるために",
+"〜の範囲外で",
+"〜するとすぐに"
+],
+"de": [
+"to a large extent",
+"to a great extent",
+"to say nothing of"
+]
+},
+{
+"word": "insofar as",
+"pos": "熟",
+"meaning": "〜する限りにおいて",
+"ipa": "",
+"example": "The law is useful insofar as people actually follow it.",
+"form": "insofar as",
+"example_ja": "人々が実際にそれに従う限りにおいて、その法律は役に立つ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜以来ずっと",
+"〜と同じくらい遠くに",
+"〜の代わりに"
+],
+"de": [
+"such as",
+"as good as",
+"as soon as"
+]
+},
+{
+"word": "as a consequence of",
+"pos": "熟",
+"meaning": "〜の結果として",
+"ipa": "",
+"example": "Many fish died as a consequence of the river pollution.",
+"form": "as a consequence of",
+"example_ja": "川の汚染の結果、多くの魚が死んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を重要視して",
+"〜と一致して",
+"〜を無視して"
+],
+"de": [
+"as of",
+"as thick as thieves",
+"as right as rain"
+]
+},
+{
+"word": "with a view to",
+"pos": "熟",
+"meaning": "〜を目的として、〜を見据えて",
+"ipa": "",
+"example": "They are saving money with a view to buying a house.",
+"form": "with a view to",
+"example_ja": "彼らは家を買うことを目指して貯金している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見渡せる位置で",
+"〜の意見に反して",
+"〜を見たところ"
+],
+"de": [
+"with the help of",
+"with the exception of",
+"when it comes to"
+]
+},
+{
+"word": "in the interest of",
+"pos": "熟",
+"meaning": "〜のために、〜の利益を考えて",
+"ipa": "",
+"example": "The rules were changed in the interest of public safety.",
+"form": "in the interest of",
+"example_ja": "公共の安全のために規則が変更された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に興味を持って",
+"〜の利子として",
+"〜に興味がなくて"
+],
+"de": [
+"in the field of",
+"in the course of",
+"in the hope of"
+]
+},
+{
+"word": "under the circumstances",
+"pos": "熟",
+"meaning": "そういう状況では、事情を考えると",
+"ipa": "",
+"example": "Under the circumstances, we think it is better to wait.",
+"form": "Under the circumstances",
+"example_ja": "そういう状況では、待つ方がよいと私たちは考える。",
+"level": 3,
+"derived": [],
+"dj": [
+"周囲を取り囲まれて",
+"円周の下で",
+"状況に関係なく"
+],
+"de": [
+"under the weather",
+"under pressure",
+"under the influence of"
+]
+},
+{
+"word": "under no circumstances",
+"pos": "熟",
+"meaning": "どんな場合でも〜ない",
+"ipa": "",
+"example": "Under no circumstances should you open this door during the test.",
+"form": "Under no circumstances",
+"example_ja": "テスト中はどんな場合でもこのドアを開けてはならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"状況によっては必ず",
+"状況を知らなくても",
+"いつでも自由に"
+],
+"de": [
+"under investigation",
+"under pressure",
+"under the influence of"
+]
+},
+{
+"word": "in no way",
+"pos": "熟",
+"meaning": "決して〜ない",
+"ipa": "",
+"example": "This result is in no way surprising to the researchers.",
+"form": "in no way",
+"example_ja": "この結果は研究者たちにとって決して驚くべきものではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"どんな方法でも",
+"道を間違えて",
+"ある意味では"
+],
+"de": [
+"in a way",
+"in the same way",
+"in spite of"
+]
+},
+{
+"word": "not necessarily",
+"pos": "熟",
+"meaning": "必ずしも〜ない",
+"ipa": "",
+"example": "Expensive products are not necessarily better than cheap ones.",
+"form": "not necessarily",
+"example_ja": "高価な製品が必ずしも安価なものよりよいとは限らない。",
+"level": 1,
+"derived": [],
+"dj": [
+"必要がなければ",
+"もちろん〜ではない",
+"絶対に〜ない"
+],
+"de": [
+"not less than",
+"not to mention",
+"not more than"
+]
+},
+{
+"word": "not in the least",
+"pos": "熟",
+"meaning": "少しも〜ない",
+"ipa": "",
+"example": "I am not in the least worried about tomorrow's exam.",
+"form": "not in the least",
+"example_ja": "私は明日の試験が少しも心配ではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"最も〜ではない",
+"最後に〜する",
+"少なくとも〜ない"
+],
+"de": [
+"not to mention",
+"not less than",
+"not more than"
+]
+},
+{
+"word": "as it were",
+"pos": "熟",
+"meaning": "いわば",
+"ipa": "",
+"example": "She is, as it were, the heart of our team.",
+"form": "as it were",
+"example_ja": "彼女はいわば私たちのチームの心臓だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"それがそうであるように",
+"それが過去であったので",
+"実際にはそうだが"
+],
+"de": [
+"as far as",
+"as a consequence",
+"as soon as"
+]
+},
+{
+"word": "at first glance",
+"pos": "熟",
+"meaning": "一見したところ",
+"ipa": "",
+"example": "At first glance, the problem seems very simple.",
+"form": "At first glance",
+"example_ja": "一見したところ、その問題はとても簡単そうに見える。",
+"level": 2,
+"derived": [],
+"dj": [
+"最初に見つめ合って",
+"一瞬の間だけ",
+"初めて会ったときに"
+],
+"de": [
+"at a glance",
+"at any rate",
+"at full speed"
+]
+},
+{
+"word": "on second thought",
+"pos": "熟",
+"meaning": "考え直してみると",
+"ipa": "",
+"example": "On second thought, I think I'll take the train instead.",
+"form": "On second thought",
+"example_ja": "考え直してみると、代わりに電車に乗ることにしよう。",
+"level": 2,
+"derived": [],
+"dj": [
+"二番目の考えとして",
+"二度考えずに",
+"急いで考えた結果"
+],
+"de": [
+"on the go",
+"on thin ice",
+"on account of"
+]
+},
+{
+"word": "all things considered",
+"pos": "熟",
+"meaning": "あらゆることを考慮すると",
+"ipa": "",
+"example": "All things considered, it was a successful trip.",
+"form": "All things considered",
+"example_ja": "あらゆることを考えると、それは成功した旅行だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"全部の物を数えると",
+"考えるまでもなく",
+"すべての物を無視して"
+],
+"de": [
+"all the time",
+"all in all",
+"all day long"
+]
+},
+{
+"word": "when it comes to",
+"pos": "熟",
+"meaning": "〜のこととなると",
+"ipa": "",
+"example": "When it comes to cooking, my mother is the best.",
+"form": "When it comes to",
+"example_ja": "料理のこととなると、母が一番だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が到着したとき",
+"〜に来るときには",
+"〜に至るまで"
+],
+"de": [
+"put a stop to",
+"pose a threat to",
+"make a contribution to"
+]
+},
+{
+"word": "as compared with",
+"pos": "熟",
+"meaning": "〜と比べると",
+"ipa": "",
+"example": "Prices are higher this year as compared with last year.",
+"form": "as compared with",
+"example_ja": "今年の物価は昨年と比べると高い。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と競争して",
+"〜と共に計算して",
+"〜に比べて全く同じ"
+],
+"de": [
+"as many as",
+"as a rule",
+"as opposed to"
+]
+},
+{
+"word": "as of",
+"pos": "熟",
+"meaning": "〜現在で、〜の時点で",
+"ipa": "",
+"example": "As of today, the museum is open until seven.",
+"form": "As of",
+"example_ja": "今日から、その博物館は7時まで開いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の中の一つとして",
+"〜のうちで",
+"〜についてだが"
+],
+"de": [
+"as for",
+"as a consequence of",
+"as a result of"
+]
+},
+{
+"word": "as yet",
+"pos": "熟",
+"meaning": "今のところまだ",
+"ipa": "",
+"example": "No one has found a solution as yet.",
+"form": "as yet",
+"example_ja": "今のところまだ誰も解決策を見つけていない。",
+"level": 3,
+"derived": [],
+"dj": [
+"まだこれからだが",
+"すでに",
+"それにもかかわらず"
+],
+"de": [
+"as though",
+"as such",
+"as to"
+]
+},
+{
+"word": "over the years",
+"pos": "熟",
+"meaning": "長年にわたって",
+"ipa": "",
+"example": "The village has changed a lot over the years.",
+"form": "over the years",
+"example_ja": "その村は長年にわたって大きく変わった。",
+"level": 2,
+"derived": [],
+"dj": [
+"年を超えて",
+"年老いてから",
+"毎年必ず"
+],
+"de": [
+"over time",
+"over and over again",
+"could do with"
+]
+},
+{
+"word": "in the wake of",
+"pos": "熟",
+"meaning": "〜の結果として、〜に続いて",
+"ipa": "",
+"example": "Prices rose sharply in the wake of the typhoon.",
+"form": "in the wake of",
+"example_ja": "台風の後を受けて物価が急騰した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に目覚めて",
+"〜を悼んで",
+"〜の前触れとして"
+],
+"de": [
+"in the absence of",
+"in the presence of",
+"in the field of"
+]
+},
+{
+"word": "in the aftermath of",
+"pos": "熟",
+"meaning": "〜の余波で、〜の直後に",
+"ipa": "",
+"example": "The city was rebuilt in the aftermath of the great fire.",
+"form": "in the aftermath of",
+"example_ja": "大火事の余波を受けて、その都市は再建された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の予想に反して",
+"〜の後に生まれて",
+"〜の前に準備して"
+],
+"de": [
+"in the habit of",
+"in the course of",
+"in the middle of"
+]
+},
+{
+"word": "in the midst of",
+"pos": "熟",
+"meaning": "〜の最中に",
+"ipa": "",
+"example": "We were in the midst of dinner when the lights went out.",
+"form": "in the midst of",
+"example_ja": "夕食の最中に電気が消えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の真ん中を避けて",
+"〜のあとで",
+"〜の外側で"
+],
+"de": [
+"in the face of",
+"in the habit of",
+"in the event of"
+]
+},
+{
+"word": "on the grounds that",
+"pos": "熟",
+"meaning": "〜という理由で",
+"ipa": "",
+"example": "He refused to join on the grounds that he was too busy.",
+"form": "on the grounds that",
+"example_ja": "彼は忙しすぎるという理由で参加を断った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という地面の上で",
+"〜という根拠がなくても",
+"〜という仮定を捨てて"
+],
+"de": [
+"on top of that",
+"on the edge of",
+"on the part of"
+]
+},
+{
+"word": "on the part of",
+"pos": "熟",
+"meaning": "〜の側の、〜による",
+"ipa": "",
+"example": "There was a clear lack of effort on the part of the staff.",
+"form": "on the part of",
+"example_ja": "職員側に明らかな努力不足があった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の一部分として",
+"〜の役を演じて",
+"〜と別れて"
+],
+"de": [
+"on the edge of",
+"on the basis of",
+"on the point of"
+]
+},
+{
+"word": "with the aim of",
+"pos": "熟",
+"meaning": "〜を目的として",
+"ipa": "",
+"example": "She went to London with the aim of studying art.",
+"form": "with the aim of",
+"example_ja": "彼女は美術を学ぶ目的でロンドンへ行った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を狙わずに",
+"〜の助けを借りて",
+"〜を撃つために"
+],
+"de": [
+"with the exception of",
+"with the help of",
+"on the edge of"
+]
+},
+{
+"word": "in the hope of",
+"pos": "熟",
+"meaning": "〜を期待して",
+"ipa": "",
+"example": "He worked overtime in the hope of getting a promotion.",
+"form": "in the hope of",
+"example_ja": "彼は昇進を期待して残業した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をあきらめて",
+"〜の望みを失って",
+"〜の願いを叶えて"
+],
+"de": [
+"in the interest of",
+"in the course of",
+"in the aftermath of"
+]
+},
+{
+"word": "at large",
+"pos": "熟",
+"meaning": "一般に、逃走中で",
+"ipa": "",
+"example": "The public at large supports the new law.",
+"form": "at large",
+"example_ja": "一般の人々はその新しい法律を支持している。",
+"level": 3,
+"derived": [],
+"dj": [
+"大きな規模で",
+"大変な量の",
+"最大限に"
+],
+"de": [
+"at heart",
+"at least",
+"at once"
+]
+},
+{
+"word": "to date",
+"pos": "熟",
+"meaning": "今までのところ",
+"ipa": "",
+"example": "To date, no one has solved this problem.",
+"form": "To date",
+"example_ja": "今までのところ、誰もこの問題を解決していない。",
+"level": 2,
+"derived": [],
+"dj": [
+"日付に合わせて",
+"デートに向かって",
+"今日から先は"
+],
+"de": [
+"to the point",
+"to the extent that",
+"to begin with"
+]
+},
+{
+"word": "a wide range of",
+"pos": "熟",
+"meaning": "幅広い〜",
+"ipa": "",
+"example": "The shop sells a wide range of goods for students.",
+"form": "a wide range of",
+"example_ja": "その店は学生向けの幅広い商品を売っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"広い牧場の",
+"限られた種類の",
+"幅の狭い道の"
+],
+"de": [
+"a great deal of",
+"a large amount of",
+"a pair of"
+]
+},
+{
+"word": "the vast majority of",
+"pos": "熟",
+"meaning": "〜の大多数",
+"ipa": "",
+"example": "The vast majority of people support the plan.",
+"form": "The vast majority of",
+"example_ja": "大多数の人々がその計画を支持している。",
+"level": 3,
+"derived": [],
+"dj": [
+"広大な土地の",
+"少数の",
+"過半数に満たない"
+],
+"de": [
+"the rest of",
+"the whole nine yards",
+"the buck stops here"
+]
+},
+{
+"word": "be prone to",
+"pos": "熟",
+"meaning": "〜しがちである",
+"ipa": "",
+"example": "Old computers are prone to break down without warning.",
+"form": "are prone to",
+"example_ja": "古いコンピューターは予告なく故障しがちだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に賛成している",
+"〜から守られている",
+"〜を避けようとする"
+],
+"de": [
+"be equal to",
+"be used to",
+"be quick to"
+]
+},
+{
+"word": "be liable to",
+"pos": "熟",
+"meaning": "〜しがちである、〜の責任がある",
+"ipa": "",
+"example": "Glass is liable to crack if it is heated too quickly.",
+"form": "is liable to",
+"example_ja": "ガラスは急に熱するとひびが入りやすい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を信頼できる",
+"〜に嘘をつく",
+"〜を許可されている"
+],
+"de": [
+"be exposed to",
+"be glad to",
+"be addicted to"
+]
+},
+{
+"word": "be inclined to",
+"pos": "熟",
+"meaning": "〜する傾向がある、〜したい気がする",
+"ipa": "",
+"example": "I am inclined to agree with your opinion.",
+"form": "am inclined to",
+"example_ja": "私はあなたの意見に賛成したい気持ちだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に傾いて倒れる",
+"〜を斜めに見る",
+"〜に反対する"
+],
+"de": [
+"be equal to",
+"be willing to",
+"be subject to"
+]
+},
+{
+"word": "be apt to",
+"pos": "熟",
+"meaning": "〜しがちである",
+"ipa": "",
+"example": "Young children are apt to catch colds in winter.",
+"form": "are apt to",
+"example_ja": "幼い子どもは冬に風邪をひきやすい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に適している",
+"〜をうまくできる",
+"〜を避けられる"
+],
+"de": [
+"be related to",
+"be forced to",
+"be equal to"
+]
+},
+{
+"word": "be meant to",
+"pos": "熟",
+"meaning": "〜するつもりである、〜することになっている",
+"ipa": "",
+"example": "This room is meant to be used for meetings only.",
+"form": "is meant to",
+"example_ja": "この部屋は会議専用に使われることになっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を意味している",
+"〜を意地悪く言う",
+"〜に平均している"
+],
+"de": [
+"be willing to",
+"be equal to",
+"be obliged to"
+]
+},
+{
+"word": "be obliged to",
+"pos": "熟",
+"meaning": "〜せざるを得ない、〜に感謝する",
+"ipa": "",
+"example": "We were obliged to cancel the event because of the storm.",
+"form": "were obliged to",
+"example_ja": "嵐のため、私たちはイベントを中止せざるを得なかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避けることができる",
+"〜に反対する",
+"〜に満足する"
+],
+"de": [
+"be exposed to",
+"be quick to",
+"be about to"
+]
+},
+{
+"word": "be entitled to",
+"pos": "熟",
+"meaning": "〜する権利がある",
+"ipa": "",
+"example": "Every citizen is entitled to vote at the age of eighteen.",
+"form": "is entitled to",
+"example_ja": "市民は誰でも18歳で投票する権利がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という題名がついている",
+"〜を義務づけられる",
+"〜を禁止される"
+],
+"de": [
+"be sure to",
+"be committed to",
+"be inclined to"
+]
+},
+{
+"word": "be consistent with",
+"pos": "熟",
+"meaning": "〜と一致している",
+"ipa": "",
+"example": "The results are consistent with our earlier findings.",
+"form": "are consistent with",
+"example_ja": "その結果は私たちの以前の発見と一致している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と対立している",
+"〜に固執している",
+"〜を一貫して批判している"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be characterized by",
+"pos": "熟",
+"meaning": "〜によって特徴づけられる",
+"ipa": "",
+"example": "The region is characterized by long, cold winters.",
+"form": "is characterized by",
+"example_ja": "その地域は長く寒い冬が特徴だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の登場人物である",
+"〜に変えられる",
+"〜に隠されている"
+],
+"de": [
+"be senior to",
+"be inclined to",
+"be free from"
+]
+},
+{
+"word": "derive from",
+"pos": "熟",
+"meaning": "〜に由来する",
+"ipa": "",
+"example": "Many English words derive from Latin.",
+"form": "derive from",
+"example_ja": "多くの英単語はラテン語に由来する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を引き出して使う",
+"〜を運転する",
+"〜から離れる"
+],
+"de": [
+"protect from",
+"graduate from",
+"emerge from"
+]
+},
+{
+"word": "stem from",
+"pos": "熟",
+"meaning": "〜に由来する、〜から生じる",
+"ipa": "",
+"example": "His anger stems from a deep sense of unfairness.",
+"form": "stems from",
+"example_ja": "彼の怒りは深い不公平感から生じている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をせき止める",
+"〜を茎にたとえる",
+"〜から逃れる"
+],
+"de": [
+"protect from",
+"suffer from",
+"benefit from"
+]
+},
+{
+"word": "tend to",
+"pos": "熟",
+"meaning": "〜する傾向がある",
+"ipa": "",
+"example": "Students tend to study harder just before exams.",
+"form": "tend to",
+"example_ja": "生徒は試験直前により熱心に勉強する傾向がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の世話をしがちである",
+"〜に向かって伸びる",
+"〜を張り切って行う"
+],
+"de": [
+"talk to",
+"apply to",
+"amount to"
+]
+},
+{
+"word": "amount to",
+"pos": "熟",
+"meaning": "〜に達する、結局〜になる",
+"ipa": "",
+"example": "The repair costs amounted to nearly five thousand dollars.",
+"form": "amounted to",
+"example_ja": "修理費は5000ドル近くに達した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を軽く見る",
+"〜を積み上げる",
+"〜に反対する"
+],
+"de": [
+"apply to",
+"listen to",
+"next to"
+]
+},
+{
+"word": "object of",
+"pos": "熟",
+"meaning": "〜の対象",
+"ipa": "",
+"example": "The new teacher became an object of curiosity for everyone.",
+"form": "an object of",
+"example_ja": "新任の先生はみんなの好奇心の的になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜への反対",
+"〜の目的語を取る",
+"〜の持ち物"
+],
+"de": [
+"object to",
+"dream of",
+"instead of"
+]
+},
+{
+"word": "in light of the fact that",
+"pos": "熟",
+"meaning": "〜という事実を考えると",
+"ipa": "",
+"example": "In light of the fact that prices are rising, we must save more.",
+"form": "In light of the fact that",
+"example_ja": "物価が上がっている事実を考えると、もっと貯金しなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という事実に反して",
+"〜という事実を隠して",
+"〜の光を浴びて"
+],
+"de": [
+"in the event that",
+"in the black",
+"in the habit of"
+]
+},
+{
+"word": "in the short run",
+"pos": "熟",
+"meaning": "短期的には",
+"ipa": "",
+"example": "In the short run, the new rule will cause some confusion.",
+"form": "In the short run",
+"example_ja": "短期的には、その新しい規則はいくらか混乱を招くだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"短距離走で",
+"すぐに走って",
+"長期的には"
+],
+"de": [
+"in the long run",
+"in the face of",
+"in the field of"
+]
+},
+{
+"word": "to some degree",
+"pos": "熟",
+"meaning": "ある程度まで",
+"ipa": "",
+"example": "The story is true to some degree, but it is exaggerated.",
+"form": "to some degree",
+"example_ja": "その話はある程度は本当だが、誇張されている。",
+"level": 2,
+"derived": [],
+"dj": [
+"いくらかの学位を得て",
+"いくらかの温度まで",
+"全く〜ない"
+],
+"de": [
+"to the contrary",
+"to the point",
+"to be sure"
+]
+},
+{
+"word": "in a sense",
+"pos": "熟",
+"meaning": "ある意味では",
+"ipa": "",
+"example": "In a sense, failure is a necessary step toward success.",
+"form": "In a sense",
+"example_ja": "ある意味では、失敗は成功への必要な一歩だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"感覚の中で",
+"意味をなして",
+"常識に従って"
+],
+"de": [
+"in memory of",
+"in relation to",
+"in tune with"
+]
+},
+{
+"word": "for certain",
+"pos": "熟",
+"meaning": "確かに",
+"ipa": "",
+"example": "I can't say for certain when the package will arrive.",
+"form": "for certain",
+"example_ja": "荷物がいつ届くか確かなことは言えない。",
+"level": 2,
+"derived": [],
+"dj": [
+"ある人のために",
+"特定の場合に限り",
+"おそらく"
+],
+"de": [
+"for example",
+"for good",
+"for rent"
+]
+},
+{
+"word": "in the long term",
+"pos": "熟",
+"meaning": "長期的には",
+"ipa": "",
+"example": "Cheaper energy will benefit the economy in the long term.",
+"form": "in the long term",
+"example_ja": "安いエネルギーは長期的には経済に利益をもたらす。",
+"level": 3,
+"derived": [],
+"dj": [
+"長い言葉で",
+"長い学期に",
+"短期的には"
+],
+"de": [
+"in the same way",
+"in the hope of",
+"in the face of"
+]
+},
+{
+"word": "beyond doubt",
+"pos": "熟",
+"meaning": "疑いなく",
+"ipa": "",
+"example": "It is beyond doubt that exercise improves health.",
+"form": "beyond doubt",
+"example_ja": "運動が健康を改善することは疑いない。",
+"level": 3,
+"derived": [],
+"dj": [
+"疑いを越えて旅して",
+"疑問が多い",
+"信じにくい"
+],
+"de": [
+"beyond repair",
+"beyond belief",
+"beyond description"
+]
+},
+{
+"word": "in doubt",
+"pos": "熟",
+"meaning": "疑わしくて、迷って",
+"ipa": "",
+"example": "If in doubt, ask your teacher before you begin.",
+"form": "in doubt",
+"example_ja": "迷ったら、始める前に先生に聞きなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"疑いを晴らして",
+"疑問がなく",
+"疑いをかけて"
+],
+"de": [
+"in fashion",
+"in surprise",
+"in secret"
+]
+},
+{
+"word": "in the meanwhile",
+"pos": "熟",
+"meaning": "その間に",
+"ipa": "",
+"example": "In the meanwhile, the children played in the garden.",
+"form": "In the meanwhile",
+"example_ja": "その間、子どもたちは庭で遊んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"平均的には",
+"それにもかかわらず",
+"意地悪にも"
+],
+"de": [
+"in the black",
+"in a sense",
+"in regard to"
+]
+},
+{
+"word": "once and again",
+"pos": "熟",
+"meaning": "何度も、繰り返し",
+"ipa": "",
+"example": "He told me once and again to be careful.",
+"form": "once and again",
+"example_ja": "彼は気をつけるようにと何度も言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"一度で完全に",
+"二度と〜ない",
+"ときどき"
+],
+"de": [
+"once in a blue moon",
+"once bitten twice shy",
+"once in a while"
+]
+},
+{
+"word": "here and there",
+"pos": "熟",
+"meaning": "あちこちに",
+"ipa": "",
+"example": "Small flowers were growing here and there along the path.",
+"form": "here and there",
+"example_ja": "小さな花が道沿いのあちこちに咲いていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ここで少しそこで少し",
+"いずれ",
+"ここにもそこにも無い"
+],
+"de": [
+"hang in there",
+"check up on",
+"be related to"
+]
+},
+{
+"word": "more often than not",
+"pos": "熟",
+"meaning": "たいてい",
+"ipa": "",
+"example": "More often than not, he forgets his umbrella.",
+"form": "More often than not",
+"example_ja": "たいてい彼は傘を忘れる。",
+"level": 3,
+"derived": [],
+"dj": [
+"めったに〜ない",
+"たまには",
+"しばしば〜でない"
+],
+"de": [
+"more than",
+"more and more",
+"more or less"
+]
+},
+{
+"word": "few and far between",
+"pos": "熟",
+"meaning": "ごくまれな",
+"ipa": "",
+"example": "Good chances like this are few and far between.",
+"form": "few and far between",
+"example_ja": "このようなよい機会はごくまれだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"少数で遠くまで届く",
+"多くて近い",
+"遠くの数人の間"
+],
+"de": [
+"draw a comparison between",
+"strike a balance between",
+"draw a distinction between"
+]
+},
+{
+"word": "as such",
+"pos": "熟",
+"meaning": "それ自体は、そういうものとして",
+"ipa": "",
+"example": "The job is not difficult as such, but it takes time.",
+"form": "as such",
+"example_ja": "その仕事はそれ自体は難しくないが、時間がかかる。",
+"level": 3,
+"derived": [],
+"dj": [
+"そのような場合には",
+"そのように見えるので",
+"例えば"
+],
+"de": [
+"such as",
+"as yet",
+"as of"
+]
+},
+{
+"word": "so much so that",
+"pos": "熟",
+"meaning": "非常に〜なので",
+"ipa": "",
+"example": "He was tired, so much so that he fell asleep standing.",
+"form": "so much so that",
+"example_ja": "彼は立ったまま眠るほど疲れていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"そんなに多くのことを",
+"それほどでもなく",
+"多すぎて困る"
+],
+"de": [
+"so that",
+"so as to",
+"in the event that"
+]
+},
+{
+"word": "roughly speaking",
+"pos": "熟",
+"meaning": "大ざっぱに言えば",
+"ipa": "",
+"example": "Roughly speaking, the trip will cost about fifty thousand yen.",
+"form": "Roughly speaking",
+"example_ja": "大ざっぱに言えば、その旅行は約5万円かかる。",
+"level": 2,
+"derived": [],
+"dj": [
+"乱暴に話すと",
+"正確に言えば",
+"荒々しく叫んで"
+],
+"de": [
+"stay on",
+"break even",
+"turn on"
+]
+},
+{
+"word": "frankly speaking",
+"pos": "熟",
+"meaning": "率直に言えば",
+"ipa": "",
+"example": "Frankly speaking, I did not like the movie.",
+"form": "Frankly speaking",
+"example_ja": "率直に言えば、私はその映画が好きではなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"フランス語で話すと",
+"遠回しに言えば",
+"よく話す人は"
+],
+"de": [
+"hand down",
+"pass by",
+"trip over"
+]
+},
+{
+"word": "judging from",
+"pos": "熟",
+"meaning": "〜から判断すると",
+"ipa": "",
+"example": "Judging from the clouds, it will rain soon.",
+"form": "Judging from",
+"example_ja": "雲から判断すると、もうすぐ雨が降りそうだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を裁判にかけて",
+"〜を判断せずに",
+"〜から逃げて"
+],
+"de": [
+"apart from",
+"differ from",
+"stem from"
+]
+},
+{
+"word": "taking everything into account",
+"pos": "熟",
+"meaning": "すべてを考慮すると",
+"ipa": "",
+"example": "Taking everything into account, we chose the cheaper plan.",
+"form": "Taking everything into account",
+"example_ja": "すべてを考慮して、私たちは安い方のプランを選んだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"すべてを数えずに",
+"すべてを取り込んで",
+"全部無視して"
+],
+"de": [
+"once bitten twice shy",
+"be out of luck",
+"put up one's hand"
+]
+},
+{
+"word": "be on the rise",
+"pos": "熟",
+"meaning": "増加中である",
+"ipa": "",
+"example": "Crime is on the rise in many big cities.",
+"form": "is on the rise",
+"example_ja": "多くの大都市で犯罪が増加している。",
+"level": 2,
+"derived": [],
+"dj": [
+"上昇を止めている",
+"立ち上がっている",
+"夜明けである"
+],
+"de": [
+"be in a hurry",
+"be out of luck",
+"be out of date"
+]
+},
+{
+"word": "be on the decline",
+"pos": "熟",
+"meaning": "減少中である",
+"ipa": "",
+"example": "The number of young people is on the decline.",
+"form": "is on the decline",
+"example_ja": "若者の数は減少している。",
+"level": 3,
+"derived": [],
+"dj": [
+"傾いている",
+"断っている",
+"上昇中である"
+],
+"de": [
+"be in debt to",
+"be out of luck",
+"be in a hurry"
+]
+},
+{
+"word": "at one's disposal",
+"pos": "熟",
+"meaning": "〜の自由に使える",
+"ipa": "",
+"example": "We have a large library at our disposal.",
+"form": "at our disposal",
+"example_ja": "私たちは大きな図書館を自由に使える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の処分を受けて",
+"〜の廃棄物として",
+"〜に捨てられて"
+],
+"de": [
+"at full speed",
+"at first sight",
+"at a time"
+]
+},
+{
+"word": "to a large extent",
+"pos": "熟",
+"meaning": "大部分は",
+"ipa": "",
+"example": "The project's success depended to a large extent on teamwork.",
+"form": "to a large extent",
+"example_ja": "そのプロジェクトの成功は大部分チームワークにかかっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"広い範囲まで伸ばして",
+"大きな規模で行って",
+"ほとんど〜ない"
+],
+"de": [
+"to a certain extent",
+"to some extent",
+"to the extent that"
+]
+},
+{
+"word": "to a degree",
+"pos": "熟",
+"meaning": "ある程度",
+"ipa": "",
+"example": "He is right to a degree, but not completely.",
+"form": "to a degree",
+"example_ja": "彼はある程度は正しいが、完全にではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"学位まで",
+"温度まで",
+"全く"
+],
+"de": [
+"to be sure",
+"to the point",
+"to the contrary"
+]
+},
+{
+"word": "over time",
+"pos": "熟",
+"meaning": "時間とともに",
+"ipa": "",
+"example": "Languages change over time.",
+"form": "over time",
+"example_ja": "言語は時間とともに変化する。",
+"level": 2,
+"derived": [],
+"dj": [
+"時間を超えて遅れて",
+"余分な時間に",
+"時間通りに"
+],
+"de": [
+"over and over again",
+"in time",
+"each time"
+]
+},
+{
+"word": "in practice",
+"pos": "熟",
+"meaning": "実際には",
+"ipa": "",
+"example": "The rule seems fair, but in practice it causes problems.",
+"form": "in practice",
+"example_ja": "その規則は公平に見えるが、実際には問題を起こしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"練習中で",
+"習慣的に",
+"理論上は"
+],
+"de": [
+"in common",
+"in brief",
+"in conclusion"
+]
+},
+{
+"word": "in theory",
+"pos": "熟",
+"meaning": "理論上は",
+"ipa": "",
+"example": "In theory, the machine should work without any trouble.",
+"form": "In theory",
+"example_ja": "理論上、その機械は問題なく動くはずだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"理論を無視して",
+"実際には",
+"説を唱えて"
+],
+"de": [
+"in place",
+"in addition",
+"in charge"
+]
+},
+{
+"word": "in the light of",
+"pos": "熟",
+"meaning": "〜に照らして",
+"ipa": "",
+"example": "The plan was revised in the light of new information.",
+"form": "in the light of",
+"example_ja": "新しい情報に照らして、計画は修正された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の光の中で",
+"〜を軽視して",
+"〜を明るくして"
+],
+"de": [
+"in the event of",
+"in the aftermath of",
+"in the process of"
+]
+},
+{
+"word": "in the interest of safety",
+"pos": "熟",
+"meaning": "安全のために",
+"ipa": "",
+"example": "The gate stays locked in the interest of safety.",
+"form": "in the interest of safety",
+"example_ja": "安全のため、その門は施錠されたままだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"安全に興味があって",
+"安全を損なって",
+"安全な利子で"
+],
+"de": [
+"in disguise",
+"in full swing",
+"in secret"
+]
+},
+{
+"word": "at the same time as",
+"pos": "熟",
+"meaning": "〜と同時に",
+"ipa": "",
+"example": "She arrived at the same time as the rest of the team.",
+"form": "at the same time as",
+"example_ja": "彼女はチームの他の人たちと同時に到着した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と同じ時代に",
+"〜に遅れて",
+"〜と一緒でなく"
+],
+"de": [
+"at a standstill",
+"at random",
+"at the expense of"
+]
+},
+{
+"word": "to the best of one's knowledge",
+"pos": "熟",
+"meaning": "〜の知る限り",
+"ipa": "",
+"example": "To the best of my knowledge, the shop closes at nine.",
+"form": "To the best of my knowledge",
+"example_ja": "私の知る限り、その店は9時に閉まる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の最高の知識を使って",
+"〜の知識を最大限に疑って",
+"〜が知らないままで"
+],
+"de": [
+"to a great extent",
+"to tell the truth",
+"to say the least"
+]
+},
+{
+"word": "with the help of",
+"pos": "熟",
+"meaning": "〜の助けを借りて",
+"ipa": "",
+"example": "He finished the report with the help of his friends.",
+"form": "with the help of",
+"example_ja": "彼は友人たちの助けを借りてレポートを仕上げた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の助けなしに",
+"〜を助けるために",
+"〜に助けられず"
+],
+"de": [
+"with the aim of",
+"with the exception of",
+"with a view to"
+]
+},
+{
+"word": "in the presence of",
+"pos": "熟",
+"meaning": "〜の面前で",
+"ipa": "",
+"example": "The contract was signed in the presence of two witnesses.",
+"form": "in the presence of",
+"example_ja": "その契約は2人の証人の面前で署名された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の不在中に",
+"〜への贈り物として",
+"〜を恐れて"
+],
+"de": [
+"in the wake of",
+"in the midst of",
+"in the light of"
+]
+},
+{
+"word": "in the event that",
+"pos": "熟",
+"meaning": "もし〜の場合には",
+"ipa": "",
+"example": "Call me in the event that the train is late.",
+"form": "in the event that",
+"example_ja": "電車が遅れた場合は私に電話して。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という行事の中で",
+"〜でない限り",
+"〜にもかかわらず"
+],
+"de": [
+"in light of the fact that",
+"in the first place",
+"in the name of"
+]
+},
+{
+"word": "to the point",
+"pos": "熟",
+"meaning": "要領を得た、的を射た",
+"ipa": "",
+"example": "His answer was short and to the point.",
+"form": "to the point",
+"example_ja": "彼の答えは短く要点を押さえていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の先端まで",
+"〜で終わりにして",
+"的外れな"
+],
+"de": [
+"to a degree",
+"to some degree",
+"to sum up"
+]
+},
+{
+"word": "beside the point",
+"pos": "熟",
+"meaning": "的外れで",
+"ipa": "",
+"example": "Your complaint is beside the point of this meeting.",
+"form": "beside the point",
+"example_ja": "あなたの不満はこの会議の論点から外れている。",
+"level": 3,
+"derived": [],
+"dj": [
+"要点の隣に座って",
+"要点をついて",
+"論点を整理して"
+],
+"de": [
+"get the point",
+"have a point",
+"to the point"
+]
+},
+{
+"word": "a matter of course",
+"pos": "熟",
+"meaning": "当然のこと",
+"ipa": "",
+"example": "Honesty is a matter of course in our family.",
+"form": "a matter of course",
+"example_ja": "正直であることは私たちの家では当たり前のことだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"授業の問題",
+"コースの話題",
+"選択の自由"
+],
+"de": [
+"a wide range of",
+"a piece of cake",
+"a bird's eye view"
+]
+},
+{
+"word": "a matter of time",
+"pos": "熟",
+"meaning": "時間の問題",
+"ipa": "",
+"example": "It is only a matter of time before the bridge opens.",
+"form": "a matter of time",
+"example_ja": "橋が開通するのは時間の問題だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"時間がかかりすぎること",
+"時間の無駄",
+"急ぎの用件"
+],
+"de": [
+"a bird's eye view",
+"a great deal of",
+"a matter of course"
+]
+},
+{
+"word": "the other way around",
+"pos": "熟",
+"meaning": "逆に",
+"ipa": "",
+"example": "I thought he was older, but it is the other way around.",
+"form": "the other way around",
+"example_ja": "彼が年上だと思っていたが、実は逆だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"別の道を回って",
+"周りの人に尋ねて",
+"他の方法で"
+],
+"de": [
+"the vast majority of",
+"the whole nine yards",
+"the buck stops here"
+]
+},
+{
+"word": "the rest of",
+"pos": "熟",
+"meaning": "〜の残り",
+"ipa": "",
+"example": "Please keep the rest of the money for yourself.",
+"form": "the rest of",
+"example_ja": "残りのお金はあなたが持っていてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の休憩",
+"〜の安らぎ",
+"〜の続き"
+],
+"de": [
+"the vast majority of",
+"the same as",
+"the last straw"
+]
+},
+{
+"word": "as follows",
+"pos": "熟",
+"meaning": "次の通り",
+"ipa": "",
+"example": "The rules are as follows.",
+"form": "as follows",
+"example_ja": "規則は次の通りだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に従って",
+"〜に続いて",
+"〜についていって"
+],
+"de": [
+"as yet",
+"as usual",
+"as to"
+]
+},
+{
+"word": "to the effect that",
+"pos": "熟",
+"meaning": "〜という趣旨の",
+"ipa": "",
+"example": "He sent a note to the effect that he would be late.",
+"form": "to the effect that",
+"example_ja": "彼は遅れるという趣旨の書き置きを送った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という効果を狙って",
+"〜に影響を与えて",
+"〜に反して"
+],
+"de": [
+"to say nothing of",
+"to a certain extent",
+"to say the least"
+]
+},
+{
+"word": "in line with",
+"pos": "熟",
+"meaning": "〜に沿って、〜と一致して",
+"ipa": "",
+"example": "The results are in line with what experts expected.",
+"form": "in line with",
+"example_ja": "その結果は専門家の予想に沿っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と並んで待って",
+"〜との連絡線上で",
+"〜に反して"
+],
+"de": [
+"in comparison with",
+"in case of",
+"in return for"
+]
+},
+{
+"word": "on behalf of everyone",
+"pos": "熟",
+"meaning": "みんなを代表して",
+"ipa": "",
+"example": "On behalf of everyone here, I would like to say thank you.",
+"form": "On behalf of everyone",
+"example_ja": "ここにいる皆を代表して、お礼を申し上げたい。",
+"level": 3,
+"derived": [],
+"dj": [
+"みんなのために隠れて",
+"みんなに反対して",
+"みんなの代わりに休んで"
+],
+"de": [
+"on the verge of",
+"on the grounds that",
+"on the basis of"
+]
+},
+{
+"word": "to the contrary",
+"pos": "熟",
+"meaning": "それとは反対の",
+"ipa": "",
+"example": "Despite rumors to the contrary, the shop is still open.",
+"form": "to the contrary",
+"example_ja": "反対のうわさにもかかわらず、その店はまだ開いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"契約に従って",
+"反対の側へ",
+"対照的に比べて"
+],
+"de": [
+"to a degree",
+"to the point",
+"to begin with"
+]
+},
+{
+"word": "for what it's worth",
+"pos": "熟",
+"meaning": "参考までに",
+"ipa": "",
+"example": "For what it's worth, I think your idea is a good one.",
+"form": "For what it's worth",
+"example_ja": "参考までに言うと、あなたの案はよいと思う。",
+"level": 3,
+"derived": [],
+"dj": [
+"価値があるからこそ",
+"それに値段をつけて",
+"無駄だと思うが"
+],
+"de": [
+"for the benefit of",
+"for the purpose of",
+"for the most part"
+]
+},
+{
+"word": "all in all",
+"pos": "熟",
+"meaning": "全体として",
+"ipa": "",
+"example": "All in all, the festival was a great success.",
+"form": "All in all",
+"example_ja": "全体として、その祭りは大成功だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"すべての中に入って",
+"みんな一緒に",
+"全部で"
+],
+"de": [
+"all day long",
+"all things considered",
+"all the time"
+]
+},
+{
+"word": "at the thought of",
+"pos": "熟",
+"meaning": "〜を考えただけで",
+"ipa": "",
+"example": "She felt sick at the thought of speaking on stage.",
+"form": "at the thought of",
+"example_ja": "彼女は舞台で話すことを考えただけで気分が悪くなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の考えに反対して",
+"〜を思い出せずに",
+"〜の考えを借りて"
+],
+"de": [
+"at the risk of",
+"at the cost of",
+"at the expense of"
+]
+}
+]

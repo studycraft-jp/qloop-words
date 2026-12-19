@@ -1,0 +1,2417 @@
+[
+{
+"word": "look forward to",
+"pos": "熟",
+"meaning": "〜を楽しみに待つ",
+"ipa": "",
+"example": "I'm looking forward to the summer festival this year.",
+"form": "looking forward to",
+"example_ja": "私は今年の夏祭りを楽しみにしている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜にちょっと立ち寄る",
+"〜を調査する",
+"物事の明るい面を見る"
+],
+"de": [
+"look in on",
+"look into",
+"look on the bright side"
+]
+},
+{
+"word": "look after",
+"pos": "熟",
+"meaning": "〜の世話をする",
+"ipa": "",
+"example": "My sister looks after our dog every single weekend.",
+"form": "looks after",
+"example_ja": "姉は毎週末、うちの犬の世話をしている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜にざっと目を通す",
+"〜を探す",
+"〜を楽しみに待つ"
+],
+"de": [
+"look over",
+"look for",
+"look forward to"
+]
+},
+{
+"word": "look for",
+"pos": "熟",
+"meaning": "〜を探す",
+"ipa": "",
+"example": "I have been looking for my keys all morning long.",
+"form": "looking for",
+"example_ja": "私は朝からずっと鍵を探している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を尊敬する",
+"目をそらす",
+"〜に似ている"
+],
+"de": [
+"look up to",
+"look away",
+"look like"
+]
+},
+{
+"word": "look into",
+"pos": "熟",
+"meaning": "〜を調査する",
+"ipa": "",
+"example": "The police promised to look into the case very carefully.",
+"form": "look into",
+"example_ja": "警察はその事件を慎重に調べると約束した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見る",
+"〜を楽しみに待つ",
+"見て回る"
+],
+"de": [
+"look at",
+"look forward to",
+"look around"
+]
+},
+{
+"word": "look up",
+"pos": "熟",
+"meaning": "〜を調べる",
+"ipa": "",
+"example": "You should look up unfamiliar words in a dictionary while reading.",
+"form": "look up",
+"example_ja": "読書中は知らない単語を辞書で調べるべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜にちょっと立ち寄る",
+"気をつける",
+"目をそらす"
+],
+"de": [
+"look in on",
+"look out",
+"look away"
+]
+},
+{
+"word": "look up to",
+"pos": "熟",
+"meaning": "〜を尊敬する",
+"ipa": "",
+"example": "Many young players look up to him as a true hero.",
+"form": "look up to",
+"example_ja": "多くの若い選手が彼を英雄として尊敬している。",
+"level": 1,
+"derived": [],
+"dj": [
+"見て見ぬふりをする",
+"将来に目を向ける",
+"〜を調査する"
+],
+"de": [
+"look the other way",
+"look ahead",
+"look into"
+]
+},
+{
+"word": "look down on",
+"pos": "熟",
+"meaning": "〜を見下す",
+"ipa": "",
+"example": "You should never look down on people who work hard.",
+"form": "look down on",
+"example_ja": "一生懸命働く人を見下してはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に気をつける",
+"〜にちょっと立ち寄る",
+"見て見ぬふりをする"
+],
+"de": [
+"look out for",
+"look in on",
+"look the other way"
+]
+},
+{
+"word": "look out for",
+"pos": "熟",
+"meaning": "〜に気をつける",
+"ipa": "",
+"example": "You should look out for pickpockets when travelling in big cities.",
+"form": "look out for",
+"example_ja": "大都市を旅行するときはスリに気をつけるべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜にひと通り目を通す",
+"〜を探す",
+"自分の面倒を見る"
+],
+"de": [
+"look through",
+"look for",
+"look after oneself"
+]
+},
+{
+"word": "look out",
+"pos": "熟",
+"meaning": "気をつける、用心する",
+"ipa": "",
+"example": "If you don't look out, you may slip on the icy road.",
+"form": "look out",
+"example_ja": "気をつけないと、凍った道で滑るかもしれない。",
+"level": 1,
+"derived": [],
+"dj": [
+"見て回る",
+"〜を探す",
+"〜に似ている"
+],
+"de": [
+"look around",
+"look for",
+"look like"
+]
+},
+{
+"word": "look over",
+"pos": "熟",
+"meaning": "〜にざっと目を通す",
+"ipa": "",
+"example": "Could you look over my essay before I hand it in?",
+"form": "look over",
+"example_ja": "提出する前に私の作文にざっと目を通してくれますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"目をそらす",
+"見て回る",
+"見て見ぬふりをする"
+],
+"de": [
+"look away",
+"look around",
+"look the other way"
+]
+},
+{
+"word": "look through",
+"pos": "熟",
+"meaning": "〜にひと通り目を通す",
+"ipa": "",
+"example": "She looked through the documents before the meeting began today.",
+"form": "looked through",
+"example_ja": "彼女は今日、会議が始まる前に書類に目を通した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を尊敬する",
+"気をつける",
+"物事の明るい面を見る"
+],
+"de": [
+"look up to",
+"look out",
+"look on the bright side"
+]
+},
+{
+"word": "look back on",
+"pos": "熟",
+"meaning": "〜を振り返る",
+"ipa": "",
+"example": "He often looks back on his school days with a smile.",
+"form": "looks back on",
+"example_ja": "彼はよく笑顔で学生時代を振り返る。",
+"level": 1,
+"derived": [],
+"dj": [
+"将来に目を向ける",
+"〜にざっと目を通す",
+"〜を調査する"
+],
+"de": [
+"look ahead",
+"look over",
+"look into"
+]
+},
+{
+"word": "look around",
+"pos": "熟",
+"meaning": "見て回る",
+"ipa": "",
+"example": "We looked around the old town for a couple of hours.",
+"form": "looked around",
+"example_ja": "私たちは旧市街を2時間ほど見て回った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の世話をする",
+"〜に気をつける",
+"〜に似ている"
+],
+"de": [
+"look after",
+"look out for",
+"look like"
+]
+},
+{
+"word": "look like",
+"pos": "熟",
+"meaning": "〜に似ている、〜のように見える",
+"ipa": "",
+"example": "Your brother looks like a famous actor in that photo.",
+"form": "looks like",
+"example_ja": "その写真ではあなたのお兄さんは有名な俳優みたいに見える。",
+"level": 1,
+"derived": [],
+"dj": [
+"物事の明るい面を見る",
+"〜を見下す",
+"目をそらす"
+],
+"de": [
+"look on the bright side",
+"look down on",
+"look away"
+]
+},
+{
+"word": "look at",
+"pos": "熟",
+"meaning": "〜を見る",
+"ipa": "",
+"example": "Everyone looked at the screen when the lights suddenly went out.",
+"form": "looked at",
+"example_ja": "突然明かりが消えると、みんなが画面を見た。",
+"level": 1,
+"derived": [],
+"dj": [
+"あちこち探し回る",
+"見て見ぬふりをする",
+"〜を楽しみに待つ"
+],
+"de": [
+"look high and low",
+"look the other way",
+"look forward to"
+]
+},
+{
+"word": "look after oneself",
+"pos": "熟",
+"meaning": "自分の面倒を見る",
+"ipa": "",
+"example": "You are old enough to look after yourself now, aren't you?",
+"form": "look after yourself",
+"example_ja": "あなたはもう自分の面倒を見られる年齢でしょう。",
+"level": 2,
+"derived": [],
+"dj": [
+"見て回る",
+"気をつける",
+"〜を見る"
+],
+"de": [
+"look around",
+"look out",
+"look up to"
+]
+},
+{
+"word": "look on the bright side",
+"pos": "熟",
+"meaning": "物事の明るい面を見る",
+"ipa": "",
+"example": "Try to look on the bright side even when things go wrong.",
+"form": "look on the bright side",
+"example_ja": "うまくいかない時でも明るい面を見るようにしなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜にざっと目を通す",
+"〜を振り返る",
+"〜にちょっと立ち寄る"
+],
+"de": [
+"look over",
+"look back on",
+"look in on"
+]
+},
+{
+"word": "look away",
+"pos": "熟",
+"meaning": "目をそらす",
+"ipa": "",
+"example": "She looked away when the teacher asked her a difficult question.",
+"form": "looked away",
+"example_ja": "先生に難しい質問をされて、彼女は目をそらした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を調査する",
+"〜を探す",
+"物事の明るい面を見る"
+],
+"de": [
+"look into",
+"look for",
+"look on the bright side"
+]
+},
+{
+"word": "look the other way",
+"pos": "熟",
+"meaning": "見て見ぬふりをする",
+"ipa": "",
+"example": "The manager chose to look the other way when staff arrived late.",
+"form": "look the other way",
+"example_ja": "店長は従業員の遅刻を見て見ぬふりをすることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"物事の明るい面を見る",
+"〜を見下す",
+"〜を調査する"
+],
+"de": [
+"look on the bright side",
+"look down on",
+"look into"
+]
+},
+{
+"word": "look in on",
+"pos": "熟",
+"meaning": "〜にちょっと立ち寄る",
+"ipa": "",
+"example": "I will look in on my grandmother on my way home.",
+"form": "look in on",
+"example_ja": "帰り道に祖母の様子をちょっと見に寄るつもりだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜にざっと目を通す",
+"〜にひと通り目を通す",
+"〜に気をつける"
+],
+"de": [
+"look over",
+"look through",
+"look out for"
+]
+},
+{
+"word": "look high and low",
+"pos": "熟",
+"meaning": "あちこち探し回る",
+"ipa": "",
+"example": "I looked high and low for my phone but could not find it.",
+"form": "looked high and low",
+"example_ja": "携帯電話をあちこち探したが見つからなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見る",
+"目をそらす",
+"気をつける"
+],
+"de": [
+"look at",
+"look away",
+"look out"
+]
+},
+{
+"word": "look ahead",
+"pos": "熟",
+"meaning": "将来に目を向ける",
+"ipa": "",
+"example": "It is important to look ahead and plan for the future.",
+"form": "look ahead",
+"example_ja": "将来に目を向けて計画を立てることが大切だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を調べる",
+"〜にちょっと立ち寄る",
+"〜を見下す"
+],
+"de": [
+"look up",
+"look in on",
+"look down on"
+]
+},
+{
+"word": "see off",
+"pos": "熟",
+"meaning": "〜を見送る",
+"ipa": "",
+"example": "We went to the station to see him off yesterday.",
+"form": "see him off",
+"example_ja": "私たちは昨日、彼を見送りに駅へ行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜かどうか確かめる",
+"要点を理解する",
+"〜の面倒を見る"
+],
+"de": [
+"see if",
+"see the point",
+"see to"
+]
+},
+{
+"word": "see to",
+"pos": "熟",
+"meaning": "〜の面倒を見る、〜を引き受ける",
+"ipa": "",
+"example": "Don't worry, I will see to the dinner arrangements myself.",
+"form": "see to",
+"example_ja": "心配しないで、夕食の手配は私が引き受けます。",
+"level": 1,
+"derived": [],
+"dj": [
+"適切だと判断する",
+"意見が一致する",
+"〜を見送る"
+],
+"de": [
+"see fit",
+"see eye to eye",
+"see off"
+]
+},
+{
+"word": "see about",
+"pos": "熟",
+"meaning": "〜について手配する",
+"ipa": "",
+"example": "I need to see about renting a car for the trip.",
+"form": "see about",
+"example_ja": "旅行用に車を借りる手配をしなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"かっとなる",
+"自分の目で確かめる",
+"道理を理解する"
+],
+"de": [
+"see red",
+"see for oneself",
+"see reason"
+]
+},
+{
+"word": "see through",
+"pos": "熟",
+"meaning": "〜を見抜く",
+"ipa": "",
+"example": "She could see through his weak excuse right away.",
+"form": "see through",
+"example_ja": "彼女は彼の下手な言い訳をすぐに見抜いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"かっとなる",
+"適切だと判断する",
+"必ず〜するよう取り計らう"
+],
+"de": [
+"see red",
+"see fit",
+"see to it that"
+]
+},
+{
+"word": "see eye to eye",
+"pos": "熟",
+"meaning": "意見が一致する",
+"ipa": "",
+"example": "My parents and I don't always see eye to eye on money.",
+"form": "see eye to eye",
+"example_ja": "お金のことでは両親と私の意見はいつも一致するわけではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"名所を見物する",
+"要点を理解する",
+"かっとなる"
+],
+"de": [
+"see the sights",
+"see the point",
+"see red"
+]
+},
+{
+"word": "see fit",
+"pos": "熟",
+"meaning": "適切だと判断する",
+"ipa": "",
+"example": "The committee did not see fit to change the old rule.",
+"form": "see fit",
+"example_ja": "委員会は古い規則を変更するのが適切だとは考えなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"意見が一致する",
+"〜について手配する",
+"道理を理解する"
+],
+"de": [
+"see eye to eye",
+"see about",
+"see reason"
+]
+},
+{
+"word": "see to it that",
+"pos": "熟",
+"meaning": "必ず〜するよう取り計らう",
+"ipa": "",
+"example": "Please see to it that all the windows are closed tonight.",
+"form": "see to it that",
+"example_ja": "今夜は必ず全部の窓を閉めるようにしてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"ようやく理解する",
+"〜を見送る",
+"意見が一致する"
+],
+"de": [
+"see off",
+"see eye to eye",
+"see fit"
+]
+},
+{
+"word": "see the sights",
+"pos": "熟",
+"meaning": "名所を見物する",
+"ipa": "",
+"example": "We spent two full days seeing the sights of Kyoto.",
+"form": "seeing the sights",
+"example_ja": "私たちは丸2日かけて京都の名所を見物した。",
+"level": 2,
+"derived": [],
+"dj": [
+"必ず〜するよう取り計らう",
+"ようやく理解する",
+"かっとなる"
+],
+"de": [
+"see to it that",
+"see the light",
+"see red"
+]
+},
+{
+"word": "see for oneself",
+"pos": "熟",
+"meaning": "自分の目で確かめる",
+"ipa": "",
+"example": "You should go and see for yourself how beautiful it is.",
+"form": "see for yourself",
+"example_ja": "それがどれほど美しいか、自分の目で確かめに行くべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の面倒を見る",
+"名所を見物する",
+"〜を見抜く"
+],
+"de": [
+"see to",
+"see the sights",
+"see through"
+]
+},
+{
+"word": "see the point",
+"pos": "熟",
+"meaning": "要点を理解する",
+"ipa": "",
+"example": "I don't see the point in arguing about such a small thing.",
+"form": "see the point",
+"example_ja": "そんな小さなことで言い争う意味が私には分からない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の面倒を見る",
+"自分の目で確かめる",
+"〜かどうか確かめる"
+],
+"de": [
+"see to",
+"see for oneself",
+"see if"
+]
+},
+{
+"word": "see the light",
+"pos": "熟",
+"meaning": "ようやく理解する",
+"ipa": "",
+"example": "After years of failure, he finally saw the light and changed.",
+"form": "saw the light",
+"example_ja": "何年も失敗を重ねて、彼はようやく悟り、変わった。",
+"level": 3,
+"derived": [],
+"dj": [
+"名所を見物する",
+"〜の面倒を見る",
+"かっとなる"
+],
+"de": [
+"see the sights",
+"see to",
+"see red"
+]
+},
+{
+"word": "see reason",
+"pos": "熟",
+"meaning": "道理を理解する",
+"ipa": "",
+"example": "Maybe he will see reason once he hears all the facts.",
+"form": "see reason",
+"example_ja": "事実をすべて聞けば、彼も道理が分かるかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分の目で確かめる",
+"適切だと判断する",
+"名所を見物する"
+],
+"de": [
+"see for oneself",
+"see fit",
+"see the sights"
+]
+},
+{
+"word": "see if",
+"pos": "熟",
+"meaning": "〜かどうか確かめる",
+"ipa": "",
+"example": "Let's see if the train is running on time today.",
+"form": "see if",
+"example_ja": "今日は電車が時間通りに走っているか確かめてみよう。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の面倒を見る",
+"〜を見抜く",
+"意見が一致する"
+],
+"de": [
+"see to",
+"see through",
+"see eye to eye"
+]
+},
+{
+"word": "see red",
+"pos": "熟",
+"meaning": "かっとなる",
+"ipa": "",
+"example": "He saw red when he found out about the lie.",
+"form": "saw red",
+"example_ja": "うそを知って、彼はかっとなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"名所を見物する",
+"〜かどうか確かめる",
+"〜について手配する"
+],
+"de": [
+"see the sights",
+"see if",
+"see about"
+]
+},
+{
+"word": "watch out",
+"pos": "熟",
+"meaning": "気をつける",
+"ipa": "",
+"example": "You must watch out when crossing this very busy road.",
+"form": "watch out",
+"example_ja": "この交通量の多い道を渡るときは気をつけなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見守る",
+"見張りをする",
+"時計ばかり気にする"
+],
+"de": [
+"watch over",
+"keep watch",
+"watch the clock"
+]
+},
+{
+"word": "watch out for",
+"pos": "熟",
+"meaning": "〜に注意する",
+"ipa": "",
+"example": "Please watch out for bikes on the narrow path.",
+"form": "watch out for",
+"example_ja": "その狭い道では自転車に注意してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"時計ばかり気にする",
+"見張りをする",
+"〜を見守る"
+],
+"de": [
+"watch the clock",
+"keep watch",
+"watch over"
+]
+},
+{
+"word": "watch over",
+"pos": "熟",
+"meaning": "〜を見守る",
+"ipa": "",
+"example": "A nurse watched over the sleeping baby all night.",
+"form": "watched over",
+"example_ja": "看護師は一晩中、眠っている赤ちゃんを見守った。",
+"level": 2,
+"derived": [],
+"dj": [
+"慎重に行動する",
+"体重に気をつける",
+"言葉遣いに気をつける"
+],
+"de": [
+"watch one's step",
+"watch one's weight",
+"watch one's language"
+]
+},
+{
+"word": "watch one's step",
+"pos": "熟",
+"meaning": "慎重に行動する",
+"ipa": "",
+"example": "You had better watch your step when talking to the boss.",
+"form": "watch your step",
+"example_ja": "上司と話すときは慎重に行動したほうがいい。",
+"level": 2,
+"derived": [],
+"dj": [
+"時計ばかり気にする",
+"見張りをする",
+"〜を見守る"
+],
+"de": [
+"watch the clock",
+"keep watch",
+"watch over"
+]
+},
+{
+"word": "watch one's language",
+"pos": "熟",
+"meaning": "言葉遣いに気をつける",
+"ipa": "",
+"example": "You should watch your language in front of small children.",
+"form": "watch your language",
+"example_ja": "小さな子供の前では言葉遣いに気をつけるべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"時計ばかり気にする",
+"見張りをする",
+"〜を見守る"
+],
+"de": [
+"watch the clock",
+"keep watch",
+"watch over"
+]
+},
+{
+"word": "watch one's weight",
+"pos": "熟",
+"meaning": "体重に気をつける",
+"ipa": "",
+"example": "He has to watch his weight before the boxing match.",
+"form": "watch his weight",
+"example_ja": "彼はボクシングの試合前に体重に気をつけなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"見張りをする",
+"時計ばかり気にする",
+"〜を見守る"
+],
+"de": [
+"keep watch",
+"watch the clock",
+"watch over"
+]
+},
+{
+"word": "watch the clock",
+"pos": "熟",
+"meaning": "時計ばかり気にする",
+"ipa": "",
+"example": "She kept watching the clock until class finally ended.",
+"form": "watching the clock",
+"example_ja": "授業がやっと終わるまで、彼女は時計ばかり気にしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"見張りをする",
+"〜に注意する",
+"体重に気をつける"
+],
+"de": [
+"keep watch",
+"watch out for",
+"watch one's weight"
+]
+},
+{
+"word": "watch one's back",
+"pos": "熟",
+"meaning": "身辺に用心する",
+"ipa": "",
+"example": "If I were you, I would watch my back around him.",
+"form": "watch my back",
+"example_ja": "私があなたなら、彼の周りでは身辺に用心するだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"時計ばかり気にする",
+"見張りをする",
+"〜を見守る"
+],
+"de": [
+"watch the clock",
+"keep watch",
+"watch over"
+]
+},
+{
+"word": "keep watch",
+"pos": "熟",
+"meaning": "見張りをする",
+"ipa": "",
+"example": "One of the guards kept watch through the whole night.",
+"form": "kept watch",
+"example_ja": "警備員の一人が一晩中見張りをした。",
+"level": 2,
+"derived": [],
+"dj": [
+"時計ばかり気にする",
+"言葉遣いに気をつける",
+"慎重に行動する"
+],
+"de": [
+"watch the clock",
+"watch one's language",
+"watch one's step"
+]
+},
+{
+"word": "hear from",
+"pos": "熟",
+"meaning": "〜から連絡をもらう",
+"ipa": "",
+"example": "I haven't heard from my cousin since last spring.",
+"form": "heard from",
+"example_ja": "去年の春からいとこの連絡がない。",
+"level": 1,
+"derived": [],
+"dj": [
+"自分の声を届かせる",
+"しんと静まり返っている",
+"耳が遠い"
+],
+"de": [
+"make oneself heard",
+"hear a pin drop",
+"be hard of hearing"
+]
+},
+{
+"word": "hear of",
+"pos": "熟",
+"meaning": "〜のことを聞く",
+"ipa": "",
+"example": "Have you ever heard of this small shrine in the mountains?",
+"form": "heard of",
+"example_ja": "山の中にあるこの小さな神社のことを聞いたことがありますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"いつまでも言われ続ける",
+"うるさくて考えられない",
+"自分の声を届かせる"
+],
+"de": [
+"hear the end of it",
+"can't hear oneself think",
+"make oneself heard"
+]
+},
+{
+"word": "hear about",
+"pos": "熟",
+"meaning": "〜について聞く",
+"ipa": "",
+"example": "I heard about the accident on the evening news.",
+"form": "heard about",
+"example_ja": "私はその事故のことを夕方のニュースで知った。",
+"level": 1,
+"derived": [],
+"dj": [
+"自分の声を届かせる",
+"耳が遠い",
+"うるさくて考えられない"
+],
+"de": [
+"make oneself heard",
+"be hard of hearing",
+"can't hear oneself think"
+]
+},
+{
+"word": "hear someone out",
+"pos": "熟",
+"meaning": "〜の話を最後まで聞く",
+"ipa": "",
+"example": "Please hear me out before you make your final decision.",
+"form": "hear me out",
+"example_ja": "最終決定をする前に、私の話を最後まで聞いてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜について聞く",
+"自分の声を届かせる",
+"うるさくて考えられない"
+],
+"de": [
+"make oneself heard",
+"can't hear oneself think",
+"hear the end of it"
+]
+},
+{
+"word": "hear a pin drop",
+"pos": "熟",
+"meaning": "しんと静まり返っている",
+"ipa": "",
+"example": "The room was so quiet that you could hear a pin drop.",
+"form": "hear a pin drop",
+"example_ja": "部屋はしんと静まり返っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から連絡をもらう",
+"自分の声を届かせる",
+"〜の話を最後まで聞く"
+],
+"de": [
+"hear from",
+"make oneself heard",
+"hear someone out"
+]
+},
+{
+"word": "make oneself heard",
+"pos": "熟",
+"meaning": "自分の声を届かせる",
+"ipa": "",
+"example": "It was hard to make myself heard over the loud music.",
+"form": "make myself heard",
+"example_ja": "大音量の音楽の中で自分の声を届かせるのは難しかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から連絡をもらう",
+"〜について聞く",
+"いつまでも言われ続ける"
+],
+"de": [
+"hear from",
+"hear about",
+"hear the end of it"
+]
+},
+{
+"word": "hear it on the grapevine",
+"pos": "熟",
+"meaning": "噂で聞く",
+"ipa": "",
+"example": "I heard it on the grapevine that she is moving abroad.",
+"form": "heard it on the grapevine",
+"example_ja": "彼女が海外に引っ越すという噂を耳にした。",
+"level": 3,
+"derived": [],
+"dj": [
+"うるさくて考えられない",
+"いつまでも言われ続ける",
+"〜の話を最後まで聞く"
+],
+"de": [
+"can't hear oneself think",
+"hear the end of it",
+"hear from"
+]
+},
+{
+"word": "be hard of hearing",
+"pos": "熟",
+"meaning": "耳が遠い",
+"ipa": "",
+"example": "My grandfather is hard of hearing, so please speak loudly.",
+"form": "is hard of hearing",
+"example_ja": "祖父は耳が遠いので、大きな声で話してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"自分の声を届かせる",
+"いつまでも言われ続ける",
+"〜の話を最後まで聞く"
+],
+"de": [
+"make oneself heard",
+"hear the end of it",
+"hear someone out"
+]
+},
+{
+"word": "can't hear oneself think",
+"pos": "熟",
+"meaning": "うるさくて考えられない",
+"ipa": "",
+"example": "It was so noisy that I couldn't hear myself think.",
+"form": "couldn't hear myself think",
+"example_ja": "あまりにうるさくて、考えることもできなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から連絡をもらう",
+"〜のことを聞く",
+"耳が遠い"
+],
+"de": [
+"hear from",
+"hear of",
+"be hard of hearing"
+]
+},
+{
+"word": "hear the end of it",
+"pos": "熟",
+"meaning": "いつまでも言われ続ける",
+"ipa": "",
+"example": "If I forget her birthday, I will never hear the end of it.",
+"form": "hear the end of it",
+"example_ja": "彼女の誕生日を忘れたら、いつまでも言われ続けるだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"しんと静まり返っている",
+"〜から連絡をもらう",
+"〜の話を最後まで聞く"
+],
+"de": [
+"hear a pin drop",
+"hear from",
+"hear someone out"
+]
+},
+{
+"word": "listen to",
+"pos": "熟",
+"meaning": "〜に耳を傾ける",
+"ipa": "",
+"example": "I like listening to music on the train every morning.",
+"form": "listening to",
+"example_ja": "私は毎朝、電車で音楽を聴くのが好きだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が聞こえないか注意して待つ",
+"よく聞く",
+"〜に耳を澄ます"
+],
+"de": [
+"listen out for",
+"listen up",
+"listen for"
+]
+},
+{
+"word": "listen in",
+"pos": "熟",
+"meaning": "盗み聞きする、傍聴する",
+"ipa": "",
+"example": "He was listening in on our private conversation all along.",
+"form": "listening in",
+"example_ja": "彼はずっと私たちの私的な会話を盗み聞きしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に耳を澄ます",
+"よく聞く",
+"〜が聞こえないか注意して待つ"
+],
+"de": [
+"listen for",
+"listen up",
+"listen out for"
+]
+},
+{
+"word": "listen up",
+"pos": "熟",
+"meaning": "よく聞く",
+"ipa": "",
+"example": "Okay everyone, listen up because the schedule has just changed.",
+"form": "listen up",
+"example_ja": "さあみんな、予定が変わったからよく聞いて。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に耳を澄ます",
+"盗み聞きする",
+"〜が聞こえないか注意して待つ"
+],
+"de": [
+"listen for",
+"listen in",
+"listen out for"
+]
+},
+{
+"word": "listen for",
+"pos": "熟",
+"meaning": "〜に耳を澄ます",
+"ipa": "",
+"example": "I listened for footsteps in the dark hallway outside.",
+"form": "listened for",
+"example_ja": "私は暗い廊下の外の足音に耳を澄ました。",
+"level": 2,
+"derived": [],
+"dj": [
+"盗み聞きする",
+"よく聞く",
+"道理に耳を貸す"
+],
+"de": [
+"listen in",
+"listen up",
+"listen to reason"
+]
+},
+{
+"word": "listen to reason",
+"pos": "熟",
+"meaning": "道理に耳を貸す",
+"ipa": "",
+"example": "He is so stubborn that he will not listen to reason.",
+"form": "listen to reason",
+"example_ja": "彼はとても頑固で、道理に耳を貸そうとしない。",
+"level": 3,
+"derived": [],
+"dj": [
+"盗み聞きする",
+"〜に耳を傾ける",
+"よく聞く"
+],
+"de": [
+"listen in",
+"listen to",
+"listen up"
+]
+},
+{
+"word": "listen out for",
+"pos": "熟",
+"meaning": "〜が聞こえないか注意して待つ",
+"ipa": "",
+"example": "You should listen out for the announcement at the gate.",
+"form": "listen out for",
+"example_ja": "ゲートで放送が流れないか注意して聞いていなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に耳を傾ける",
+"よく聞く",
+"道理に耳を貸す"
+],
+"de": [
+"listen to",
+"listen up",
+"listen to reason"
+]
+},
+{
+"word": "speak up",
+"pos": "熟",
+"meaning": "もっと大きな声で話す、遠慮なく意見を言う",
+"ipa": "",
+"example": "Could you speak up a little? I can't hear you.",
+"form": "speak up",
+"example_ja": "少し大きな声で話してもらえますか。聞こえません。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜について話す",
+"多くを物語る",
+"いわば"
+],
+"de": [
+"speak volumes",
+"so to speak",
+"speak to"
+]
+},
+{
+"word": "speak out",
+"pos": "熟",
+"meaning": "はっきり意見を述べる",
+"ipa": "",
+"example": "Many students spoke out against the new school rule.",
+"form": "spoke out",
+"example_ja": "多くの生徒が新しい校則に反対だとはっきり意見を述べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"いわば",
+"〜に話しかける",
+"〜について話す"
+],
+"de": [
+"so to speak",
+"speak to",
+"speak of"
+]
+},
+{
+"word": "speak up for",
+"pos": "熟",
+"meaning": "〜を擁護する",
+"ipa": "",
+"example": "She always speaks up for her weaker classmates in class.",
+"form": "speaks up for",
+"example_ja": "彼女は教室でいつも弱い立場の同級生をかばう。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と言えば",
+"一般的に言えば",
+"〜を代弁する"
+],
+"de": [
+"speaking of",
+"generally speaking",
+"speak for"
+]
+},
+{
+"word": "speak of",
+"pos": "熟",
+"meaning": "〜について話す",
+"ipa": "",
+"example": "He never speaks of his time in the army.",
+"form": "speaks of",
+"example_ja": "彼は軍隊時代のことを決して話さない。",
+"level": 1,
+"derived": [],
+"dj": [
+"一般的に言えば",
+"はっきり意見を述べる",
+"〜を擁護する"
+],
+"de": [
+"generally speaking",
+"speak out",
+"speak up for"
+]
+},
+{
+"word": "speak to",
+"pos": "熟",
+"meaning": "〜に話しかける",
+"ipa": "",
+"example": "May I speak to Mr. Tanaka for a moment, please?",
+"form": "speak to",
+"example_ja": "少しの間、田中さんとお話しできますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"一般的に言えば",
+"厳密に言えば",
+"〜の悪口を言う"
+],
+"de": [
+"generally speaking",
+"strictly speaking",
+"speak ill of"
+]
+},
+{
+"word": "speak for",
+"pos": "熟",
+"meaning": "〜を代弁する",
+"ipa": "",
+"example": "I can't speak for everyone, but I enjoyed the trip.",
+"form": "speak for",
+"example_ja": "みんなの代弁はできないが、私は旅行を楽しんだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"厳密に言えば",
+"噂をすれば影",
+"多くを物語る"
+],
+"de": [
+"strictly speaking",
+"speak of the devil",
+"speak volumes"
+]
+},
+{
+"word": "speak well of",
+"pos": "熟",
+"meaning": "〜を褒める",
+"ipa": "",
+"example": "Everyone in town speaks well of our new doctor.",
+"form": "speaks well of",
+"example_ja": "町の誰もが新しい医者をよく言っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"厳密に言えば",
+"もっと大きな声で話す",
+"一般的に言えば"
+],
+"de": [
+"strictly speaking",
+"speak up",
+"generally speaking"
+]
+},
+{
+"word": "speak ill of",
+"pos": "熟",
+"meaning": "〜の悪口を言う",
+"ipa": "",
+"example": "It is wrong to speak ill of the dead.",
+"form": "speak ill of",
+"example_ja": "死者を悪く言うのは間違っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を擁護する",
+"多くを物語る",
+"〜について話す"
+],
+"de": [
+"speak up for",
+"speak volumes",
+"speak of"
+]
+},
+{
+"word": "speak highly of",
+"pos": "熟",
+"meaning": "〜を高く評価する",
+"ipa": "",
+"example": "My boss speaks highly of your work in the project.",
+"form": "speaks highly of",
+"example_ja": "上司はそのプロジェクトでのあなたの仕事を高く評価している。",
+"level": 2,
+"derived": [],
+"dj": [
+"思ったことを率直に言う",
+"〜と言えば",
+"多くを物語る"
+],
+"de": [
+"speak one's mind",
+"speaking of",
+"speak volumes"
+]
+},
+{
+"word": "speak one's mind",
+"pos": "熟",
+"meaning": "思ったことを率直に言う",
+"ipa": "",
+"example": "She is not afraid to speak her mind in meetings.",
+"form": "speak her mind",
+"example_ja": "彼女は会議で思ったことを率直に言うことを恐れない。",
+"level": 2,
+"derived": [],
+"dj": [
+"いわば",
+"一般的に言えば",
+"〜の悪口を言う"
+],
+"de": [
+"so to speak",
+"generally speaking",
+"speak up for"
+]
+},
+{
+"word": "speak of the devil",
+"pos": "熟",
+"meaning": "噂をすれば影",
+"ipa": "",
+"example": "Well, speak of the devil, here comes Ken now.",
+"form": "speak of the devil",
+"example_ja": "おや、噂をすれば、ケンが来たよ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の悪口を言う",
+"一般的に言えば",
+"思ったことを率直に言う"
+],
+"de": [
+"speak ill of",
+"generally speaking",
+"speak one's mind"
+]
+},
+{
+"word": "so to speak",
+"pos": "熟",
+"meaning": "いわば",
+"ipa": "",
+"example": "He is, so to speak, a walking dictionary.",
+"form": "so to speak",
+"example_ja": "彼はいわば歩く辞書だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"はっきり意見を述べる",
+"〜に話しかける",
+"〜を代弁する"
+],
+"de": [
+"speak out",
+"speak to",
+"speak for"
+]
+},
+{
+"word": "generally speaking",
+"pos": "熟",
+"meaning": "一般的に言えば",
+"ipa": "",
+"example": "It is generally speaking colder in the north of Japan.",
+"form": "generally speaking",
+"example_ja": "一般的に言えば、日本の北部のほうが寒い。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に話しかける",
+"〜を代弁する",
+"もっと大きな声で話す"
+],
+"de": [
+"speak to",
+"speak for",
+"speak up"
+]
+},
+{
+"word": "strictly speaking",
+"pos": "熟",
+"meaning": "厳密に言えば",
+"ipa": "",
+"example": "This is not, strictly speaking, a correct answer to the question.",
+"form": "strictly speaking",
+"example_ja": "厳密に言えば、これはその問いへの正しい答えではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"はっきり意見を述べる",
+"〜を高く評価する",
+"〜に話しかける"
+],
+"de": [
+"speak out",
+"speak highly of",
+"speak to"
+]
+},
+{
+"word": "speak volumes",
+"pos": "熟",
+"meaning": "多くを物語る",
+"ipa": "",
+"example": "Her calm reaction speaks volumes about her strong character.",
+"form": "speaks volumes",
+"example_ja": "彼女の落ち着いた反応は、その強い性格を雄弁に物語っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に話しかける",
+"〜と言えば",
+"〜の悪口を言う"
+],
+"de": [
+"speak to",
+"speaking of",
+"speak ill of"
+]
+},
+{
+"word": "speaking of",
+"pos": "熟",
+"meaning": "〜と言えば",
+"ipa": "",
+"example": "By the way, speaking of movies, have you seen the new one?",
+"form": "speaking of",
+"example_ja": "ところで、映画と言えば、新作はもう見ましたか。",
+"level": 2,
+"derived": [],
+"dj": [
+"思ったことを率直に言う",
+"噂をすれば影",
+"〜を高く評価する"
+],
+"de": [
+"speak one's mind",
+"speak of the devil",
+"speak highly of"
+]
+},
+{
+"word": "talk over",
+"pos": "熟",
+"meaning": "〜について話し合う",
+"ipa": "",
+"example": "Let's talk over the plan carefully before we decide anything.",
+"form": "talk over",
+"example_ja": "何かを決める前に、その計画をじっくり話し合おう。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を説得して…させる",
+"〜を説得して…をやめさせる",
+"陰口を言う"
+],
+"de": [
+"talk someone into doing",
+"talk someone out of doing",
+"talk behind someone's back"
+]
+},
+{
+"word": "talk about",
+"pos": "熟",
+"meaning": "〜について話す",
+"ipa": "",
+"example": "We talked about our future plans all night long.",
+"form": "talked about",
+"example_ja": "私たちは一晩中、将来の計画について話した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見下した話し方をする",
+"仕事の話をする",
+"ばかなことを言う"
+],
+"de": [
+"talk down to",
+"talk shop",
+"talk nonsense"
+]
+},
+{
+"word": "talk someone into doing",
+"pos": "熟",
+"meaning": "〜を説得して…させる",
+"ipa": "",
+"example": "My friends talked me into joining the tennis club.",
+"form": "talked me into joining",
+"example_ja": "友達に説得されて、私はテニス部に入った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜について話し合う",
+"〜を説得して…をやめさせる",
+"〜と話す"
+],
+"de": [
+"talk over",
+"talk to",
+"talk behind someone's back"
+]
+},
+{
+"word": "talk someone out of doing",
+"pos": "熟",
+"meaning": "〜を説得して…をやめさせる",
+"ipa": "",
+"example": "I tried to talk him out of quitting school.",
+"form": "talk him out of",
+"example_ja": "私は彼を説得して退学をやめさせようとした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と話す",
+"〜について話し合う",
+"陰口を言う"
+],
+"de": [
+"talk to",
+"talk over",
+"talk behind someone's back"
+]
+},
+{
+"word": "talk back",
+"pos": "熟",
+"meaning": "口答えする",
+"ipa": "",
+"example": "Children should not talk back to their parents.",
+"form": "talk back",
+"example_ja": "子供は親に口答えしてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を説得して…をやめさせる",
+"仕事の話をする",
+"〜と話す"
+],
+"de": [
+"talk someone out of doing",
+"talk shop",
+"talk to"
+]
+},
+{
+"word": "talk down to",
+"pos": "熟",
+"meaning": "〜を見下した話し方をする",
+"ipa": "",
+"example": "I hate it when teachers talk down to their students.",
+"form": "talk down to",
+"example_ja": "先生が生徒を見下した話し方をするのは嫌いだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜について話す",
+"〜を説得して…させる",
+"町の話題の的"
+],
+"de": [
+"talk about",
+"talk someone into doing",
+"the talk of the town"
+]
+},
+{
+"word": "talk to",
+"pos": "熟",
+"meaning": "〜と話す",
+"ipa": "",
+"example": "I need to talk to my teacher after class today.",
+"form": "talk to",
+"example_ja": "私は今日の放課後、先生と話す必要がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"ばかなことを言う",
+"〜を説得して…をやめさせる",
+"口答えする"
+],
+"de": [
+"talk nonsense",
+"talk someone out of doing",
+"talk back"
+]
+},
+{
+"word": "talk shop",
+"pos": "熟",
+"meaning": "仕事の話をする",
+"ipa": "",
+"example": "Those two doctors talk shop even at the dinner table.",
+"form": "talk shop",
+"example_ja": "あの二人の医者は夕食の席でも仕事の話をする。",
+"level": 3,
+"derived": [],
+"dj": [
+"ばかなことを言う",
+"〜について話す",
+"〜を説得して…させる"
+],
+"de": [
+"talk nonsense",
+"talk about",
+"talk someone into doing"
+]
+},
+{
+"word": "talk nonsense",
+"pos": "熟",
+"meaning": "ばかなことを言う",
+"ipa": "",
+"example": "You are talking nonsense if you believe that story.",
+"form": "talking nonsense",
+"example_ja": "その話を信じるなら、君はばかなことを言っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜について話す",
+"〜と話す",
+"〜について話し合う"
+],
+"de": [
+"talk about",
+"talk to",
+"talk over"
+]
+},
+{
+"word": "talk someone through",
+"pos": "熟",
+"meaning": "〜に順を追って説明する",
+"ipa": "",
+"example": "The coach talked us through the new strategy step by step.",
+"form": "talked us through",
+"example_ja": "コーチは新しい戦略を一歩ずつ私たちに説明した。",
+"level": 2,
+"derived": [],
+"dj": [
+"口答えする",
+"仕事の話をする",
+"ばかなことを言う"
+],
+"de": [
+"talk back",
+"talk shop",
+"talk nonsense"
+]
+},
+{
+"word": "talk behind someone's back",
+"pos": "熟",
+"meaning": "陰口を言う",
+"ipa": "",
+"example": "He was upset to learn they had talked behind his back.",
+"form": "talked behind his back",
+"example_ja": "彼は皆が陰口を言っていたと知って腹を立てた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を説得して…させる",
+"町の話題の的",
+"口答えする"
+],
+"de": [
+"talk someone into doing",
+"the talk of the town",
+"talk back"
+]
+},
+{
+"word": "the talk of the town",
+"pos": "熟",
+"meaning": "町の話題の的",
+"ipa": "",
+"example": "The new bakery quickly became the talk of the town.",
+"form": "the talk of the town",
+"example_ja": "その新しいパン屋はたちまち町の話題の的になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を説得して…させる",
+"ばかなことを言う",
+"〜と話す"
+],
+"de": [
+"talk someone into doing",
+"talk nonsense",
+"talk to"
+]
+},
+{
+"word": "tell someone apart",
+"pos": "熟",
+"meaning": "〜を見分ける",
+"ipa": "",
+"example": "The twins look so alike that I can't tell them apart.",
+"form": "tell them apart",
+"example_ja": "その双子はとても似ていて、私には見分けがつかない。",
+"level": 2,
+"derived": [],
+"dj": [
+"本当のことを言う",
+"物語を語る",
+"占いをする"
+],
+"de": [
+"tell the truth",
+"tell a story",
+"tell fortunes"
+]
+},
+{
+"word": "tell the difference",
+"pos": "熟",
+"meaning": "違いが分かる",
+"ipa": "",
+"example": "Can you tell the difference between these two kinds of wine?",
+"form": "tell the difference",
+"example_ja": "この2種類のワインの違いが分かりますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"うそをつく",
+"全部で",
+"占いをする"
+],
+"de": [
+"tell a lie",
+"all told",
+"tell fortunes"
+]
+},
+{
+"word": "tell on",
+"pos": "熟",
+"meaning": "〜を告げ口する",
+"ipa": "",
+"example": "Please don't tell on me to the teacher.",
+"form": "tell on",
+"example_ja": "先生に私のことを告げ口しないでください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を叱る",
+"時計で時刻を読む",
+"うそをつく"
+],
+"de": [
+"tell off",
+"tell the time",
+"tell a lie"
+]
+},
+{
+"word": "tell off",
+"pos": "熟",
+"meaning": "〜を叱る",
+"ipa": "",
+"example": "Her mother told her off for coming home so late.",
+"form": "told her off",
+"example_ja": "母親は帰りが遅いと彼女を叱った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜かは分からない",
+"〜を見分ける",
+"占いをする"
+],
+"de": [
+"there is no telling",
+"tell someone apart",
+"tell fortunes"
+]
+},
+{
+"word": "tell a lie",
+"pos": "熟",
+"meaning": "うそをつく",
+"ipa": "",
+"example": "It is wrong to tell a lie, even a small one.",
+"form": "tell a lie",
+"example_ja": "たとえ小さなものでも、うそをつくのは悪いことだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を叱る",
+"全部で",
+"〜を告げ口する"
+],
+"de": [
+"tell off",
+"all told",
+"tell on"
+]
+},
+{
+"word": "tell the truth",
+"pos": "熟",
+"meaning": "本当のことを言う",
+"ipa": "",
+"example": "You should tell the truth to your parents about the test.",
+"form": "tell the truth",
+"example_ja": "テストのことは両親に本当のことを言うべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"全部で",
+"時計で時刻を読む",
+"〜を叱る"
+],
+"de": [
+"all told",
+"tell the time",
+"tell off"
+]
+},
+{
+"word": "tell the time",
+"pos": "熟",
+"meaning": "時計で時刻を読む",
+"ipa": "",
+"example": "My little son is learning to tell the time this year.",
+"form": "tell the time",
+"example_ja": "うちの幼い息子は今年、時計の読み方を習っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見分ける",
+"占いをする",
+"〜を告げ口する"
+],
+"de": [
+"tell someone apart",
+"tell fortunes",
+"tell on"
+]
+},
+{
+"word": "tell fortunes",
+"pos": "熟",
+"meaning": "占いをする",
+"ipa": "",
+"example": "An old woman told fortunes at the summer festival.",
+"form": "told fortunes",
+"example_ja": "夏祭りで老婆が占いをしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を叱る",
+"〜かは分からない",
+"本当のことを言う"
+],
+"de": [
+"tell off",
+"there is no telling",
+"tell the truth"
+]
+},
+{
+"word": "all told",
+"pos": "熟",
+"meaning": "全部で",
+"ipa": "",
+"example": "The trip cost us, all told, about two thousand dollars.",
+"form": "all told",
+"example_ja": "その旅行は全部で約2000ドルかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"うそをつく",
+"〜を告げ口する",
+"〜かは分からない"
+],
+"de": [
+"tell a lie",
+"tell on",
+"there is no telling"
+]
+},
+{
+"word": "there is no telling",
+"pos": "熟",
+"meaning": "〜かは分からない",
+"ipa": "",
+"example": "Honestly, there is no telling when the rain will stop.",
+"form": "there is no telling",
+"example_ja": "正直、雨がいつ止むかは分からない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を告げ口する",
+"物語を語る",
+"時計で時刻を読む"
+],
+"de": [
+"tell on",
+"tell a story",
+"tell the time"
+]
+},
+{
+"word": "tell a story",
+"pos": "熟",
+"meaning": "物語を語る",
+"ipa": "",
+"example": "Grandpa often tells a story to the kids before bedtime.",
+"form": "tells a story",
+"example_ja": "祖父はよく寝る前に子供たちに物語を聞かせる。",
+"level": 1,
+"derived": [],
+"dj": [
+"違いが分かる",
+"〜を見分ける",
+"全部で"
+],
+"de": [
+"tell the difference",
+"tell someone apart",
+"all told"
+]
+},
+{
+"word": "say hello to",
+"pos": "熟",
+"meaning": "〜によろしくと言う",
+"ipa": "",
+"example": "Please say hello to your parents for me.",
+"form": "say hello to",
+"example_ja": "ご両親によろしくお伝えください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に別れを告げる",
+"すなわち",
+"控えめに言っても"
+],
+"de": [
+"say goodbye to",
+"that is to say",
+"to say the least"
+]
+},
+{
+"word": "say goodbye to",
+"pos": "熟",
+"meaning": "〜に別れを告げる",
+"ipa": "",
+"example": "We said goodbye to our teacher at the station.",
+"form": "said goodbye to",
+"example_ja": "私たちは駅で先生に別れを告げた。",
+"level": 1,
+"derived": [],
+"dj": [
+"言うまでもなく",
+"〜を断る",
+"〜は言うまでもなく"
+],
+"de": [
+"needless to say",
+"say no to",
+"to say nothing of"
+]
+},
+{
+"word": "needless to say",
+"pos": "熟",
+"meaning": "言うまでもなく",
+"ipa": "",
+"example": "The exam was, needless to say, extremely difficult for everyone.",
+"form": "needless to say",
+"example_ja": "その試験は、言うまでもなく、誰にとってもとても難しかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜によろしくと言う",
+"すなわち"
+],
+"de": [
+"say no to",
+"that is to say",
+"tongue in cheek"
+]
+},
+{
+"word": "it goes without saying",
+"pos": "熟",
+"meaning": "言うまでもない",
+"ipa": "",
+"example": "I think it goes without saying that you should be honest.",
+"form": "it goes without saying",
+"example_ja": "正直であるべきなのは言うまでもないと思う。",
+"level": 2,
+"derived": [],
+"dj": [
+"すなわち",
+"〜によろしくと言う",
+"〜に発言権がある"
+],
+"de": [
+"that is to say",
+"have a say in",
+"it is no use doing"
+]
+},
+{
+"word": "that is to say",
+"pos": "熟",
+"meaning": "すなわち",
+"ipa": "",
+"example": "She is my aunt, that is to say, my mother's sister.",
+"form": "that is to say",
+"example_ja": "彼女は私のおば、つまり母の妹だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"言うまでもない",
+"〜は言うまでもなく",
+"控えめに言っても"
+],
+"de": [
+"it goes without saying",
+"to say nothing of",
+"to say the least"
+]
+},
+{
+"word": "have a say in",
+"pos": "熟",
+"meaning": "〜に発言権がある",
+"ipa": "",
+"example": "Students should have a say in the school rules.",
+"form": "have a say in",
+"example_ja": "生徒は校則について発言権を持つべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"言うまでもない",
+"〜は言うまでもなく",
+"すなわち"
+],
+"de": [
+"it goes without saying",
+"to say nothing of",
+"that is to say"
+]
+},
+{
+"word": "say no to",
+"pos": "熟",
+"meaning": "〜を断る",
+"ipa": "",
+"example": "It is hard to say no to a good friend.",
+"form": "say no to",
+"example_ja": "親しい友人の頼みを断るのは難しい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜は言うまでもなく",
+"言うまでもない",
+"〜に別れを告げる"
+],
+"de": [
+"to say nothing of",
+"it goes without saying",
+"say goodbye to"
+]
+},
+{
+"word": "to say nothing of",
+"pos": "熟",
+"meaning": "〜は言うまでもなく",
+"ipa": "",
+"example": "He speaks French, to say nothing of English and German.",
+"form": "to say nothing of",
+"example_ja": "彼は英語とドイツ語は言うまでもなく、フランス語も話す。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に発言権がある",
+"〜によろしくと言う",
+"すなわち"
+],
+"de": [
+"have a say in",
+"that is to say",
+"to a certain extent"
+]
+},
+{
+"word": "to say the least",
+"pos": "熟",
+"meaning": "控えめに言っても",
+"ipa": "",
+"example": "The movie was, to say the least, rather disappointing.",
+"form": "to say the least",
+"example_ja": "その映画は控えめに言っても、かなり期待外れだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜によろしくと言う",
+"〜に発言権がある"
+],
+"de": [
+"say no to",
+"say hello to",
+"have a say in"
+]
+},
+{
+"word": "ask for",
+"pos": "熟",
+"meaning": "〜を求める",
+"ipa": "",
+"example": "He asked for a glass of water after the long walk.",
+"form": "asked for",
+"example_ja": "長く歩いた後、彼は水を一杯頼んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"あちこちに尋ねて回る",
+"〜の様子を尋ねる",
+"自ら災いを招く"
+],
+"de": [
+"ask around",
+"ask after",
+"ask for trouble"
+]
+},
+{
+"word": "ask after",
+"pos": "熟",
+"meaning": "〜の様子を尋ねる",
+"ipa": "",
+"example": "My aunt asked after you at the party last night.",
+"form": "asked after",
+"example_ja": "おばは昨夜のパーティーであなたの様子を尋ねていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をデートに誘う",
+"〜を求める",
+"自ら災いを招く"
+],
+"de": [
+"ask out",
+"ask for",
+"ask for trouble"
+]
+},
+{
+"word": "ask out",
+"pos": "熟",
+"meaning": "〜をデートに誘う",
+"ipa": "",
+"example": "He finally asked her out to the movies last week.",
+"form": "asked her out",
+"example_ja": "彼は先週ついに彼女を映画に誘った。",
+"level": 1,
+"derived": [],
+"dj": [
+"あちこちに尋ねて回る",
+"自ら災いを招く",
+"〜の様子を尋ねる"
+],
+"de": [
+"ask around",
+"ask for trouble",
+"ask after"
+]
+},
+{
+"word": "ask for trouble",
+"pos": "熟",
+"meaning": "自ら災いを招く",
+"ipa": "",
+"example": "Driving without enough sleep is asking for trouble.",
+"form": "asking for trouble",
+"example_ja": "睡眠不足で運転するのは自ら災いを招くようなものだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"あちこちに尋ねて回る",
+"〜の様子を尋ねる",
+"〜を求める"
+],
+"de": [
+"ask around",
+"ask after",
+"ask for"
+]
+},
+{
+"word": "ask around",
+"pos": "熟",
+"meaning": "あちこちに尋ねて回る",
+"ipa": "",
+"example": "I will ask around to see if anyone found your cat.",
+"form": "ask around",
+"example_ja": "誰かあなたの猫を見つけていないか、尋ねて回ってみる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をデートに誘う",
+"〜に頼みごとをする",
+"〜を求める"
+],
+"de": [
+"ask out",
+"ask a favor of",
+"ask for"
+]
+},
+{
+"word": "ask a favor of",
+"pos": "熟",
+"meaning": "〜に頼みごとをする",
+"ipa": "",
+"example": "May I ask a favor of you before you leave?",
+"form": "ask a favor of",
+"example_ja": "帰る前に一つお願いしてもよろしいですか。",
+"level": 2,
+"derived": [],
+"dj": [
+"自ら災いを招く",
+"あちこちに尋ねて回る",
+"〜をデートに誘う"
+],
+"de": [
+"ask for trouble",
+"ask around",
+"ask out"
+]
+}
+]

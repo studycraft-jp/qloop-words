@@ -1,0 +1,2102 @@
+[
+{
+"word": "back off",
+"pos": "熟",
+"meaning": "手を引く、後ずさりする",
+"ipa": "",
+"example": "The dog growled, so everyone slowly backed off from the gate.",
+"form": "backed off",
+"example_ja": "犬がうなったので、みんなゆっくりと門から離れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を支援する",
+"〜を延期する",
+"〜を復元する"
+],
+"de": [
+"back up",
+"throw off",
+"set off"
+]
+},
+{
+"word": "zoom in on",
+"pos": "熟",
+"meaning": "〜を拡大して見る、〜に焦点を絞る",
+"ipa": "",
+"example": "Please zoom in on the map to see the small streets.",
+"form": "zoom in on",
+"example_ja": "小さな道を見るために地図を拡大してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を素早く通り過ぎる",
+"〜に急に近づく",
+"〜を縮小する"
+],
+"de": [
+"crack down on",
+"put emphasis on",
+"put pressure on"
+]
+},
+{
+"word": "pile up",
+"pos": "熟",
+"meaning": "積み重なる、たまる",
+"ipa": "",
+"example": "Dirty dishes began to pile up in the sink while she was away.",
+"form": "pile up",
+"example_ja": "彼女が留守の間、流しに汚れた皿がたまり始めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を片付ける",
+"〜を詰め込む",
+"〜を投げ捨てる"
+],
+"de": [
+"pick up",
+"hook up",
+"lay up"
+]
+},
+{
+"word": "fit in",
+"pos": "熟",
+"meaning": "溶け込む、〜を予定に入れる",
+"ipa": "",
+"example": "It took him a few weeks to fit in at the new school.",
+"form": "fit in",
+"example_ja": "彼が新しい学校になじむのに数週間かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に合わせて調整する",
+"〜を取り付ける",
+"〜を着こなす"
+],
+"de": [
+"fill in",
+"break in",
+"hand in"
+]
+},
+{
+"word": "mess up",
+"pos": "熟",
+"meaning": "〜を台無しにする、〜を散らかす",
+"ipa": "",
+"example": "I messed up the first question and lost all my confidence.",
+"form": "messed up",
+"example_ja": "私は最初の問題を失敗して自信をすべて失った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を片付ける",
+"〜を準備する",
+"〜を取り戻す"
+],
+"de": [
+"make up",
+"mess around",
+"call up"
+]
+},
+{
+"word": "mess around",
+"pos": "熟",
+"meaning": "ふざける、のんびり過ごす",
+"ipa": "",
+"example": "Stop messing around and finish your homework before dinner.",
+"form": "messing around",
+"example_ja": "ふざけていないで、夕食前に宿題を終わらせなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をあちこち探し回る",
+"〜を取り囲む",
+"〜を台無しにする"
+],
+"de": [
+"mess up",
+"turn around",
+"push around"
+]
+},
+{
+"word": "cool down",
+"pos": "熟",
+"meaning": "冷める、落ち着く",
+"ipa": "",
+"example": "Let the soup cool down a little before you serve it.",
+"form": "cool down",
+"example_ja": "出す前にスープを少し冷ましなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を凍らせる",
+"〜を暖める",
+"〜を冷蔵庫に入れる"
+],
+"de": [
+"go down",
+"pass down",
+"shut down"
+]
+},
+{
+"word": "chip in",
+"pos": "熟",
+"meaning": "お金を出し合う、口をはさむ",
+"ipa": "",
+"example": "All of us chipped in to buy a gift for our teacher.",
+"form": "chipped in",
+"example_ja": "私たちは皆でお金を出し合って先生へのプレゼントを買った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を削り取る",
+"〜に割り込んで止める",
+"〜を投資する"
+],
+"de": [
+"fill in",
+"believe in",
+"come in"
+]
+},
+{
+"word": "crack down on",
+"pos": "熟",
+"meaning": "〜を厳しく取り締まる",
+"ipa": "",
+"example": "The city plans to crack down on illegal parking near the station.",
+"form": "crack down on",
+"example_ja": "市は駅の近くの違法駐車を厳しく取り締まる予定だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を打ち破る",
+"〜に失望する",
+"〜をこっそり調べる"
+],
+"de": [
+"look in on",
+"go back on",
+"put weight on"
+]
+},
+{
+"word": "dig into",
+"pos": "熟",
+"meaning": "〜を掘り下げて調べる、〜をむさぼり食べ始める",
+"ipa": "",
+"example": "The reporter began to dig into the company's financial records.",
+"form": "dig into",
+"example_ja": "記者はその会社の財務記録を掘り下げて調べ始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を埋める",
+"〜の中に隠れる",
+"〜を非難する"
+],
+"de": [
+"fall into",
+"break into",
+"divide into"
+]
+},
+{
+"word": "dig up",
+"pos": "熟",
+"meaning": "〜を掘り起こす、〜を探し出す",
+"ipa": "",
+"example": "Workers dug up an old coin while repairing the road.",
+"form": "dug up",
+"example_ja": "作業員は道路の修理中に古い硬貨を掘り出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を埋める",
+"〜を植える",
+"〜を飾り立てる"
+],
+"de": [
+"put up",
+"run up",
+"end up"
+]
+},
+{
+"word": "dwell on",
+"pos": "熟",
+"meaning": "〜をくよくよ考える",
+"ipa": "",
+"example": "Don't dwell on your mistakes; just learn from them.",
+"form": "dwell on",
+"example_ja": "自分の失敗をくよくよ考えず、そこから学びなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に住み続ける",
+"〜に頼る",
+"〜を軽く扱う"
+],
+"de": [
+"depend on",
+"turn on",
+"comment on"
+]
+},
+{
+"word": "fool around",
+"pos": "熟",
+"meaning": "ふざける、ぶらぶら過ごす",
+"ipa": "",
+"example": "The boys were fooling around in the back of the classroom.",
+"form": "fooling around",
+"example_ja": "男の子たちは教室の後ろでふざけていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をだます",
+"〜を取り囲む",
+"〜を笑いものにする"
+],
+"de": [
+"shop around",
+"come around",
+"look around"
+]
+},
+{
+"word": "freak out",
+"pos": "熟",
+"meaning": "取り乱す、パニックになる",
+"ipa": "",
+"example": "She freaked out when she saw how little time was left.",
+"form": "freaked out",
+"example_ja": "残り時間がわずかだと分かって彼女は取り乱した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を締め出す",
+"〜を驚かせて喜ばせる",
+"気絶する"
+],
+"de": [
+"let out",
+"phase out",
+"fall out"
+]
+},
+{
+"word": "grow out of",
+"pos": "熟",
+"meaning": "〜を成長して卒業する、〜から生じる",
+"ipa": "",
+"example": "He finally grew out of his fear of dogs.",
+"form": "grew out of",
+"example_ja": "彼はついに犬への恐怖を克服して卒業した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を栽培する",
+"〜を使い果たす",
+"〜に成長して入る"
+],
+"de": [
+"take control of",
+"in lieu of",
+"be innocent of"
+]
+},
+{
+"word": "head for",
+"pos": "熟",
+"meaning": "〜に向かう",
+"ipa": "",
+"example": "After the meeting, we headed for the nearest cafe.",
+"form": "headed for",
+"example_ja": "会議の後、私たちは一番近いカフェに向かった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を先導する",
+"〜を阻止する",
+"〜を担当する"
+],
+"de": [
+"head off",
+"long for",
+"reach for"
+]
+},
+{
+"word": "head off",
+"pos": "熟",
+"meaning": "〜を阻止する、出発する",
+"ipa": "",
+"example": "The coach tried to head off any argument before the match.",
+"form": "head off",
+"example_ja": "監督は試合前にあらゆる口論を未然に防ごうとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を先導する",
+"〜を切り落とす",
+"〜に向かう"
+],
+"de": [
+"head for",
+"pay off",
+"cut off"
+]
+},
+{
+"word": "hit upon",
+"pos": "熟",
+"meaning": "〜をふと思いつく",
+"ipa": "",
+"example": "After hours of thinking, she hit upon a perfect solution.",
+"form": "hit upon",
+"example_ja": "何時間も考えた末、彼女は完璧な解決策をふと思いついた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を強く打つ",
+"〜に当たる",
+"〜に頼る"
+],
+"de": [
+"hit the road",
+"hit the ceiling",
+"hit the books"
+]
+},
+{
+"word": "hook up",
+"pos": "熟",
+"meaning": "〜を接続する、〜と会う",
+"ipa": "",
+"example": "Can you hook up the printer to my laptop?",
+"form": "hook up",
+"example_ja": "プリンターを私のノートパソコンにつないでくれますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を吊るす",
+"〜を逮捕する",
+"〜を片付ける"
+],
+"de": [
+"hang up",
+"hold up",
+"lock up"
+]
+},
+{
+"word": "iron out",
+"pos": "熟",
+"meaning": "〜を解決する、〜のしわを伸ばす",
+"ipa": "",
+"example": "We still need to iron out a few problems in the plan.",
+"form": "iron out",
+"example_ja": "私たちはまだ計画のいくつかの問題を解決する必要がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を気絶させる",
+"〜を締め出す",
+"〜を強化する"
+],
+"de": [
+"stand out",
+"wear out",
+"lock out"
+]
+},
+{
+"word": "jot down",
+"pos": "熟",
+"meaning": "〜を手早く書き留める",
+"ipa": "",
+"example": "Let me jot down your phone number before I forget it.",
+"form": "jot down",
+"example_ja": "忘れないうちにあなたの電話番号を書き留めさせて。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を投げ捨てる",
+"〜を削除する",
+"〜を書き写して清書する"
+],
+"de": [
+"settle down",
+"fall down",
+"go down"
+]
+},
+{
+"word": "kick off",
+"pos": "熟",
+"meaning": "始まる、〜を開始する",
+"ipa": "",
+"example": "The festival will kick off with a parade on Saturday morning.",
+"form": "kick off",
+"example_ja": "祭りは土曜の朝のパレードで始まる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を蹴り出す",
+"〜を終える",
+"〜を中断する"
+],
+"de": [
+"rip off",
+"see off",
+"back off"
+]
+},
+{
+"word": "knock out",
+"pos": "熟",
+"meaning": "〜を気絶させる、〜を打ち負かす",
+"ipa": "",
+"example": "The boxer knocked out his opponent in the third round.",
+"form": "knocked out",
+"example_ja": "そのボクサーは第3ラウンドで相手をノックアウトした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を叩いて開ける",
+"〜を呼びに行く",
+"〜を大量に作る"
+],
+"de": [
+"knock down",
+"knock on",
+"cut out"
+]
+},
+{
+"word": "lash out at",
+"pos": "熟",
+"meaning": "〜を激しく非難する、〜に襲いかかる",
+"ipa": "",
+"example": "He lashed out at the referee after the unfair decision.",
+"form": "lashed out at",
+"example_ja": "不当な判定の後、彼は審判を激しく非難した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をむち打つ",
+"〜を縛りつける",
+"〜をからかう"
+],
+"de": [
+"take offense at",
+"be present at",
+"be amazed at"
+]
+},
+{
+"word": "lean on",
+"pos": "熟",
+"meaning": "〜に頼る、〜に寄りかかる",
+"ipa": "",
+"example": "You can lean on me whenever you feel stressed.",
+"form": "lean on",
+"example_ja": "ストレスを感じたらいつでも私に頼っていいよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を傾ける",
+"〜に反対する",
+"〜を圧迫して従わせる"
+],
+"de": [
+"hand on",
+"stumble on",
+"try on"
+]
+},
+{
+"word": "lighten up",
+"pos": "熟",
+"meaning": "気楽にする、明るくなる",
+"ipa": "",
+"example": "You should lighten up a little; it's only a school quiz.",
+"form": "lighten up",
+"example_ja": "少し肩の力を抜いたほうがいいよ。たかが学校の小テストだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に火をつける",
+"〜を軽量化する",
+"〜を照らす"
+],
+"de": [
+"go up",
+"grow up",
+"pick up"
+]
+},
+{
+"word": "lock up",
+"pos": "熟",
+"meaning": "〜に鍵をかける、〜を閉じ込める",
+"ipa": "",
+"example": "Don't forget to lock up before you leave the office.",
+"form": "lock up",
+"example_ja": "退社する前に忘れずに戸締まりをしなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を鍵で開ける",
+"〜を捨てる",
+"〜を見張る"
+],
+"de": [
+"lock out",
+"look up",
+"bring up"
+]
+},
+{
+"word": "lock out",
+"pos": "熟",
+"meaning": "〜を締め出す",
+"ipa": "",
+"example": "I was locked out of the house because I lost my key.",
+"form": "locked out",
+"example_ja": "私は鍵をなくして家から締め出された。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に鍵をかける",
+"〜に閉じ込められる",
+"〜を探し出す"
+],
+"de": [
+"lock up",
+"look out",
+"die out"
+]
+},
+{
+"word": "loosen up",
+"pos": "熟",
+"meaning": "緊張をほぐす、〜をゆるめる",
+"ipa": "",
+"example": "Swimmers usually loosen up with a few light stretches.",
+"form": "loosen up",
+"example_ja": "水泳選手はたいてい軽いストレッチで体をほぐす。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をきつく締める",
+"〜を失う",
+"〜を解雇する"
+],
+"de": [
+"cheer up",
+"wrap up",
+"build up"
+]
+},
+{
+"word": "lose out",
+"pos": "熟",
+"meaning": "損をする、負ける",
+"ipa": "",
+"example": "Small shops often lose out to big supermarkets.",
+"form": "lose out",
+"example_ja": "小さな店はしばしば大型スーパーに負ける。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を失くす",
+"〜を締め出す",
+"〜を探し出す"
+],
+"de": [
+"lose heart",
+"lose track of",
+"lose weight"
+]
+},
+{
+"word": "miss out on",
+"pos": "熟",
+"meaning": "〜を逃す",
+"ipa": "",
+"example": "Don't miss out on this chance to study abroad.",
+"form": "miss out on",
+"example_ja": "この留学のチャンスを逃してはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜がなくて寂しく思う",
+"〜を省略する",
+"〜に乗り遅れる"
+],
+"de": [
+"shed light on",
+"be bent on",
+"rub off on"
+]
+},
+{
+"word": "nod off",
+"pos": "熟",
+"meaning": "うとうとする",
+"ipa": "",
+"example": "Grandpa nodded off in front of the TV again.",
+"form": "nodded off",
+"example_ja": "祖父はまたテレビの前でうとうとした。",
+"level": 2,
+"derived": [],
+"dj": [
+"うなずいて同意する",
+"〜を断る",
+"〜を見送る"
+],
+"de": [
+"drop out",
+"check off",
+"give off"
+]
+},
+{
+"word": "opt for",
+"pos": "熟",
+"meaning": "〜を選ぶ",
+"ipa": "",
+"example": "Most students opted for the cheaper lunch plan.",
+"form": "opted for",
+"example_ja": "ほとんどの学生が安いほうの昼食プランを選んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜を希望して待つ",
+"〜を撤回する"
+],
+"de": [
+"opt out of",
+"look for",
+"speak for"
+]
+},
+{
+"word": "opt out of",
+"pos": "熟",
+"meaning": "〜から抜ける、〜に参加しないことにする",
+"ipa": "",
+"example": "Some members decided to opt out of the school trip.",
+"form": "opt out of",
+"example_ja": "一部のメンバーは修学旅行に参加しないことにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を選ぶ",
+"〜に応募する",
+"〜から追い出される"
+],
+"de": [
+"opt for",
+"on account of",
+"in case of"
+]
+},
+{
+"word": "pass off as",
+"pos": "熟",
+"meaning": "〜を〜だと偽る",
+"ipa": "",
+"example": "He tried to pass off the copy as an original painting.",
+"form": "pass off",
+"example_ja": "彼はその複製を本物の絵だと偽ろうとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を〜に手渡す",
+"〜を〜として受け継ぐ",
+"〜を〜として選ぶ"
+],
+"de": [
+"pass for",
+"pass the salt",
+"pass the time"
+]
+},
+{
+"word": "pay off",
+"pos": "熟",
+"meaning": "報われる、〜を完済する",
+"ipa": "",
+"example": "Her hard work finally paid off when she passed the test.",
+"form": "paid off",
+"example_ja": "彼女の努力は試験に合格してついに報われた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を支払い忘れる",
+"〜を解雇して追い出す",
+"〜に賄賂を渡す"
+],
+"de": [
+"pay for",
+"turn off",
+"show off"
+]
+},
+{
+"word": "phase out",
+"pos": "熟",
+"meaning": "〜を段階的に廃止する",
+"ipa": "",
+"example": "The company will phase out plastic bags by next year.",
+"form": "phase out",
+"example_ja": "その会社は来年までにレジ袋を段階的に廃止する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を導入する",
+"〜を急に中止する",
+"〜を新しくする"
+],
+"de": [
+"figure out",
+"try out",
+"spell out"
+]
+},
+{
+"word": "pitch in",
+"pos": "熟",
+"meaning": "協力する、手を貸す",
+"ipa": "",
+"example": "Everyone pitched in to clean the classroom after the festival.",
+"form": "pitched in",
+"example_ja": "祭りの後、全員が協力して教室を掃除した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を投げ入れる",
+"〜に割り込む",
+"〜を売り込む"
+],
+"de": [
+"fall in",
+"come in",
+"check in"
+]
+},
+{
+"word": "play down",
+"pos": "熟",
+"meaning": "〜を軽く見せる、〜を控えめに扱う",
+"ipa": "",
+"example": "The mayor tried to play down the seriousness of the flood.",
+"form": "play down",
+"example_ja": "市長は洪水の深刻さを軽く見せようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を遊びで過ごす",
+"〜を負かす",
+"〜を録音する"
+],
+"de": [
+"play a trick on",
+"sit down",
+"pull down"
+]
+},
+{
+"word": "play along",
+"pos": "熟",
+"meaning": "調子を合わせる",
+"ipa": "",
+"example": "I decided to play along with their little joke.",
+"form": "play along",
+"example_ja": "私は彼らのちょっとした冗談に調子を合わせることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と並んで遊ぶ",
+"〜を台無しにする",
+"〜を逆らって進める"
+],
+"de": [
+"play a trick on",
+"tag along",
+"all along"
+]
+},
+{
+"word": "point to",
+"pos": "熟",
+"meaning": "〜を指し示す、〜を示唆する",
+"ipa": "",
+"example": "All the evidence points to a simple mistake.",
+"form": "points to",
+"example_ja": "すべての証拠は単純なミスを示している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を非難する",
+"〜を指でさして数える",
+"〜を無視する"
+],
+"de": [
+"point out",
+"thanks to",
+"tend to"
+]
+},
+{
+"word": "pop up",
+"pos": "熟",
+"meaning": "突然現れる、ひょっこり現れる",
+"ipa": "",
+"example": "A strange message popped up on my screen.",
+"form": "popped up",
+"example_ja": "奇妙なメッセージが画面に突然表示された。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を破裂させる",
+"〜を飲み込む",
+"〜を持ち上げて運ぶ"
+],
+"de": [
+"pull up",
+"listen up",
+"lay up"
+]
+},
+{
+"word": "pour in",
+"pos": "熟",
+"meaning": "どっと押し寄せる",
+"ipa": "",
+"example": "Offers of help poured in after the news spread.",
+"form": "poured in",
+"example_ja": "そのニュースが広まると援助の申し出がどっと寄せられた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を注ぎ込んで混ぜる",
+"〜を浸す",
+"雨に濡れる"
+],
+"de": [
+"pour out",
+"rope in",
+"pitch in"
+]
+},
+{
+"word": "pour out",
+"pos": "熟",
+"meaning": "〜を注ぎ出す、〜を吐き出す",
+"ipa": "",
+"example": "She poured out all her worries to her best friend.",
+"form": "poured out",
+"example_ja": "彼女はすべての悩みを親友に打ち明けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をこぼして汚す",
+"〜を我慢する",
+"〜を取り除く"
+],
+"de": [
+"pour in",
+"pull out",
+"send out"
+]
+},
+{
+"word": "pull away",
+"pos": "熟",
+"meaning": "離れる、発進する",
+"ipa": "",
+"example": "The train slowly pulled away from the platform.",
+"form": "pulled away",
+"example_ja": "電車はゆっくりとホームを離れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を引っ張って取る",
+"〜を引き寄せる",
+"〜を片付ける"
+],
+"de": [
+"pull down",
+"pull strings",
+"pull through"
+]
+},
+{
+"word": "pull back",
+"pos": "熟",
+"meaning": "後退する、〜を撤回する",
+"ipa": "",
+"example": "The army decided to pull back from the border.",
+"form": "pull back",
+"example_ja": "軍は国境から撤退することを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を前に引く",
+"〜を取り戻す",
+"〜を引き抜く"
+],
+"de": [
+"push back",
+"pull down",
+"pull through"
+]
+},
+{
+"word": "push back",
+"pos": "熟",
+"meaning": "〜を延期する、〜を押し戻す",
+"ipa": "",
+"example": "They pushed back the deadline by one week.",
+"form": "pushed back",
+"example_ja": "彼らは締め切りを1週間延期した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を前倒しにする",
+"〜に押し入る",
+"〜を取り戻す"
+],
+"de": [
+"push ahead",
+"push on",
+"push around"
+]
+},
+{
+"word": "put forth",
+"pos": "熟",
+"meaning": "〜を提出する、〜を発揮する",
+"ipa": "",
+"example": "The students put forth several ideas to improve the club.",
+"form": "put forth",
+"example_ja": "生徒たちは部を改善するためのいくつかの案を出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を前に置く",
+"〜を先に延ばす",
+"〜を元に戻す"
+],
+"de": [
+"put away",
+"put back",
+"put together"
+]
+},
+{
+"word": "rattle off",
+"pos": "熟",
+"meaning": "〜をすらすら言う",
+"ipa": "",
+"example": "The child rattled off the names of all fifty states.",
+"form": "rattled off",
+"example_ja": "その子は五十州の名前をすらすらと言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をがたがた揺らす",
+"〜を追い払う",
+"〜を怖がらせる"
+],
+"de": [
+"check off",
+"call off",
+"kick off"
+]
+},
+{
+"word": "rip off",
+"pos": "熟",
+"meaning": "〜をだまして金を取る、〜をはぎ取る",
+"ipa": "",
+"example": "I think the shop tried to rip off tourists.",
+"form": "rip off",
+"example_ja": "あの店は観光客からぼったくろうとしたと思う。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を破って開ける",
+"〜を修理する",
+"〜を割引する"
+],
+"de": [
+"cut off",
+"show off",
+"take off"
+]
+},
+{
+"word": "roll out",
+"pos": "熟",
+"meaning": "〜を発売する、〜を広げる",
+"ipa": "",
+"example": "The company will roll out its new phone this fall.",
+"form": "roll out",
+"example_ja": "その会社は今秋、新しい携帯電話を発売する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を転がして取り除く",
+"〜を撤回する",
+"〜を転がして戻す"
+],
+"de": [
+"go out",
+"put out",
+"weed out"
+]
+},
+{
+"word": "root for",
+"pos": "熟",
+"meaning": "〜を応援する",
+"ipa": "",
+"example": "We all rooted for our school team in the final.",
+"form": "rooted for",
+"example_ja": "私たちは決勝で皆、自分の学校のチームを応援した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の根を掘る",
+"〜に反対する",
+"〜に根ざす"
+],
+"de": [
+"allow for",
+"go for",
+"apologize for"
+]
+},
+{
+"word": "rope in",
+"pos": "熟",
+"meaning": "〜を巻き込む",
+"ipa": "",
+"example": "My sister roped me in to help with her party.",
+"form": "roped me in",
+"example_ja": "姉は私を巻き込んで彼女のパーティーを手伝わせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をロープで縛る",
+"〜を引き離す",
+"〜を除外する"
+],
+"de": [
+"succeed in",
+"result in",
+"let in"
+]
+},
+{
+"word": "round up",
+"pos": "熟",
+"meaning": "〜を集める、〜を切り上げる",
+"ipa": "",
+"example": "The teacher rounded up the students after the break.",
+"form": "rounded up",
+"example_ja": "先生は休憩の後、生徒たちを集めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り囲んで守る",
+"〜を切り捨てる",
+"〜を急がせる"
+],
+"de": [
+"wind up",
+"back up",
+"step up"
+]
+},
+{
+"word": "rub off on",
+"pos": "熟",
+"meaning": "〜に影響が移る",
+"ipa": "",
+"example": "His cheerful attitude rubbed off on the whole team.",
+"form": "rubbed off on",
+"example_ja": "彼の明るい態度はチーム全体に影響した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をこすって消す",
+"〜を汚す",
+"〜を磨き上げる"
+],
+"de": [
+"throw light on",
+"take pity on",
+"take revenge on"
+]
+},
+{
+"word": "rush into",
+"pos": "熟",
+"meaning": "〜を急いでする、〜に駆け込む",
+"ipa": "",
+"example": "Don't rush into a decision about your future.",
+"form": "rush into",
+"example_ja": "将来についての決定を急いではいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から急いで出る",
+"〜を急いで通り過ぎる",
+"〜を急がせて止める"
+],
+"de": [
+"run into",
+"turn into",
+"translate into"
+]
+},
+{
+"word": "scale back",
+"pos": "熟",
+"meaning": "〜を縮小する",
+"ipa": "",
+"example": "The school had to scale back its sports events this year.",
+"form": "scale back",
+"example_ja": "学校は今年スポーツ行事を縮小せざるを得なかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を拡大する",
+"〜を登る",
+"〜を再開する"
+],
+"de": [
+"get back",
+"hold back",
+"put back"
+]
+},
+{
+"word": "scrape by",
+"pos": "熟",
+"meaning": "なんとか暮らす、かろうじて通る",
+"ipa": "",
+"example": "Many students scrape by on small part-time wages.",
+"form": "scrape by",
+"example_ja": "多くの学生が少ないアルバイト代でなんとか暮らしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をこすって磨く",
+"〜を通り過ぎる",
+"〜をうまく避ける"
+],
+"de": [
+"pass by",
+"swing by",
+"swear by"
+]
+},
+{
+"word": "screw up",
+"pos": "熟",
+"meaning": "〜を台無しにする、失敗する",
+"ipa": "",
+"example": "I really screwed up my chances by arriving late.",
+"form": "screwed up",
+"example_ja": "私は遅刻して自分のチャンスを台無しにしてしまった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をねじで固定する",
+"〜を締め上げる",
+"〜を丸める"
+],
+"de": [
+"wrap up",
+"split up",
+"touch up"
+]
+},
+{
+"word": "seal off",
+"pos": "熟",
+"meaning": "〜を封鎖する",
+"ipa": "",
+"example": "Police sealed off the street after the accident.",
+"form": "sealed off",
+"example_ja": "警察は事故の後、その通りを封鎖した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を密封して保存する",
+"〜を開放する",
+"〜に署名する"
+],
+"de": [
+"shrug off",
+"give off",
+"send off"
+]
+},
+{
+"word": "settle for",
+"pos": "熟",
+"meaning": "〜で妥協する",
+"ipa": "",
+"example": "I had to settle for a smaller room near the station.",
+"form": "settle for",
+"example_ja": "私は駅の近くの狭い部屋で妥協しなければならなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を求めて落ち着く",
+"〜に定住する",
+"〜の代金を払う"
+],
+"de": [
+"settle on",
+"settle in",
+"settle down"
+]
+},
+{
+"word": "settle in",
+"pos": "熟",
+"meaning": "落ち着く、慣れる",
+"ipa": "",
+"example": "It took the kids a week to settle in at the new house.",
+"form": "settle in",
+"example_ja": "子どもたちが新しい家に慣れるのに1週間かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を解決する",
+"〜に決める",
+"〜から引っ越す"
+],
+"de": [
+"settle for",
+"set in",
+"settle on"
+]
+},
+{
+"word": "settle on",
+"pos": "熟",
+"meaning": "〜に決める",
+"ipa": "",
+"example": "After a long debate, we settled on a date for the trip.",
+"form": "settled on",
+"example_ja": "長い議論の末、私たちは旅行の日取りを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に落ち着いて座る",
+"〜で妥協して諦める",
+"〜に定住する"
+],
+"de": [
+"settle for",
+"settle down",
+"settle in"
+]
+},
+{
+"word": "shake off",
+"pos": "熟",
+"meaning": "〜を振り払う、〜を克服する",
+"ipa": "",
+"example": "He couldn't shake off the cold he caught last week.",
+"form": "shake off",
+"example_ja": "彼は先週ひいた風邪をなかなか治せなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を揺り動かす",
+"〜を脱ぎ捨てる",
+"〜に驚く"
+],
+"de": [
+"shake up",
+"keep off",
+"shake a leg"
+]
+},
+{
+"word": "shake up",
+"pos": "熟",
+"meaning": "〜を大きく変える、〜に衝撃を与える",
+"ipa": "",
+"example": "The new manager plans to shake up the sales team.",
+"form": "shake up",
+"example_ja": "新しい部長は営業チームを大幅に刷新する予定だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を振り払う",
+"〜を目覚めさせる",
+"〜を握手で迎える"
+],
+"de": [
+"shake off",
+"shape up",
+"call up"
+]
+},
+{
+"word": "shape up",
+"pos": "熟",
+"meaning": "改善する、上達する",
+"ipa": "",
+"example": "You'd better shape up if you want to stay in the club.",
+"form": "shape up",
+"example_ja": "部に残りたいなら、態度を改めたほうがいい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を形づくる",
+"〜を完成させる",
+"〜を寄せ集める"
+],
+"de": [
+"shake up",
+"mix up",
+"look up"
+]
+},
+{
+"word": "shop around",
+"pos": "熟",
+"meaning": "いろいろな店を見て回る",
+"ipa": "",
+"example": "It pays to shop around before buying a new laptop.",
+"form": "shop around",
+"example_ja": "新しいノートパソコンを買う前に、いろいろな店を比べる価値がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を買い占める",
+"〜の周りを歩く",
+"〜を売り歩く"
+],
+"de": [
+"bring around",
+"push around",
+"pass around"
+]
+},
+{
+"word": "shrug off",
+"pos": "熟",
+"meaning": "〜を気にしない、〜を受け流す",
+"ipa": "",
+"example": "She shrugged off the criticism and kept working.",
+"form": "shrugged off",
+"example_ja": "彼女は批判を受け流して仕事を続けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を脱ぎ捨てる",
+"〜に落胆する",
+"〜を押しのける"
+],
+"de": [
+"shake up",
+"call off",
+"shake off"
+]
+},
+{
+"word": "shy away from",
+"pos": "熟",
+"meaning": "〜を避ける",
+"ipa": "",
+"example": "He tends to shy away from speaking in public.",
+"form": "shy away from",
+"example_ja": "彼は人前で話すことを避ける傾向がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から恥ずかしそうに離れる",
+"〜を恥じる",
+"〜から逃げ出す"
+],
+"de": [
+"stay away from",
+"keep away from",
+"be different from"
+]
+},
+{
+"word": "sink in",
+"pos": "熟",
+"meaning": "十分に理解される、染み込む",
+"ipa": "",
+"example": "The news was so shocking that it took a while to sink in.",
+"form": "sink in",
+"example_ja": "そのニュースは衝撃的で、実感するのに時間がかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に沈む",
+"〜に投資する",
+"〜に引っ越す"
+],
+"de": [
+"bring in",
+"step in",
+"set in"
+]
+},
+{
+"word": "size up",
+"pos": "熟",
+"meaning": "〜を評価する、〜を見極める",
+"ipa": "",
+"example": "The coach quickly sized up the new players.",
+"form": "sized up",
+"example_ja": "コーチは新しい選手たちをすばやく見極めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を大きくする",
+"〜を並べる",
+"〜の寸法を測って直す"
+],
+"de": [
+"sum up",
+"look up",
+"step up"
+]
+},
+{
+"word": "slip away",
+"pos": "熟",
+"meaning": "こっそり立ち去る、過ぎ去る",
+"ipa": "",
+"example": "I slipped away from the party without saying goodbye.",
+"form": "slipped away",
+"example_ja": "私はあいさつもせずにパーティーをこっそり抜け出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を滑らせて壊す",
+"〜を片付ける",
+"〜を差し出す"
+],
+"de": [
+"slip up",
+"turn away",
+"put away"
+]
+},
+{
+"word": "slip up",
+"pos": "熟",
+"meaning": "うっかりミスをする",
+"ipa": "",
+"example": "Even experts slip up now and then.",
+"form": "slip up",
+"example_ja": "専門家でさえ時々うっかりミスをする。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を滑らせて登る",
+"〜に追いつく",
+"〜をこっそり見る"
+],
+"de": [
+"slip away",
+"warm up",
+"hook up"
+]
+},
+{
+"word": "snap up",
+"pos": "熟",
+"meaning": "〜に飛びつく、〜をすぐに買う",
+"ipa": "",
+"example": "Fans snapped up all the tickets within minutes.",
+"form": "snapped up",
+"example_ja": "ファンは数分ですべてのチケットを買い占めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をぽきんと折る",
+"〜を撮影する",
+"〜に噛みつく"
+],
+"de": [
+"grow up",
+"hurry up",
+"dress up"
+]
+},
+{
+"word": "sneak into",
+"pos": "熟",
+"meaning": "〜にこっそり入る",
+"ipa": "",
+"example": "Some kids tried to sneak into the concert hall.",
+"form": "sneak into",
+"example_ja": "数人の子どもがコンサートホールにこっそり入ろうとした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から抜け出す",
+"〜に堂々と入る",
+"〜を盗み見る"
+],
+"de": [
+"check into",
+"rush into",
+"fall into"
+]
+},
+{
+"word": "sort through",
+"pos": "熟",
+"meaning": "〜を整理しながら調べる",
+"ipa": "",
+"example": "We spent the afternoon sorting through old photos.",
+"form": "sorting through",
+"example_ja": "私たちは午後ずっと古い写真を選り分けていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を解決する",
+"〜を通り抜ける",
+"〜を分類して捨てる"
+],
+"de": [
+"go through with",
+"pull through",
+"get through"
+]
+},
+{
+"word": "spell out",
+"pos": "熟",
+"meaning": "〜をはっきり説明する、〜を略さずに綴る",
+"ipa": "",
+"example": "Let me spell out the rules so everyone understands.",
+"form": "spell out",
+"example_ja": "みんなが理解できるように、規則をはっきり説明させて。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を魔法で追い出す",
+"〜を発音する",
+"〜を読み飛ばす"
+],
+"de": [
+"sell out",
+"look out",
+"leave out"
+]
+},
+{
+"word": "spread out",
+"pos": "熟",
+"meaning": "広がる、〜を広げる",
+"ipa": "",
+"example": "The hikers spread out along the narrow trail.",
+"form": "spread out",
+"example_ja": "ハイカーたちは細い山道に沿って散らばった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を一か所に集める",
+"〜を売り出す",
+"〜を塗る"
+],
+"de": [
+"iron out",
+"lock out",
+"try out"
+]
+},
+{
+"word": "stem from",
+"pos": "熟",
+"meaning": "〜に由来する",
+"ipa": "",
+"example": "Her fear of water stems from a childhood accident.",
+"form": "stems from",
+"example_ja": "彼女の水への恐怖は子どもの頃の事故に由来する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を妨げる",
+"〜から離れる",
+"〜を止める"
+],
+"de": [
+"benefit from",
+"emerge from",
+"keep from"
+]
+},
+{
+"word": "step down",
+"pos": "熟",
+"meaning": "辞任する、退く",
+"ipa": "",
+"example": "The president will step down at the end of March.",
+"form": "step down",
+"example_ja": "社長は3月末で辞任する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を昇進させる",
+"階段を上る",
+"〜を一歩ずつ進む"
+],
+"de": [
+"step up",
+"step in",
+"fall down"
+]
+},
+{
+"word": "step in",
+"pos": "熟",
+"meaning": "介入する、代わりに入る",
+"ipa": "",
+"example": "The teacher stepped in before the argument got worse.",
+"form": "stepped in",
+"example_ja": "口論が悪化する前に先生が介入した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に足を踏み入れて汚す",
+"〜から立ち去る",
+"〜を見過ごす"
+],
+"de": [
+"step up",
+"step down",
+"sink in"
+]
+},
+{
+"word": "step up",
+"pos": "熟",
+"meaning": "〜を強化する、前に出る",
+"ipa": "",
+"example": "The city will step up safety checks on old bridges.",
+"form": "step up",
+"example_ja": "市は古い橋の安全点検を強化する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を辞める",
+"〜を減らす",
+"〜を降りる"
+],
+"de": [
+"step down",
+"stay up",
+"step in"
+]
+},
+{
+"word": "stock up on",
+"pos": "熟",
+"meaning": "〜を買いだめする",
+"ipa": "",
+"example": "People stocked up on water before the typhoon arrived.",
+"form": "stocked up on",
+"example_ja": "台風が来る前に人々は水を買いだめした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を売り払う",
+"〜に投資する"
+],
+"de": [
+"cut back on",
+"do research on",
+"take pity on"
+]
+},
+{
+"word": "stumble on",
+"pos": "熟",
+"meaning": "〜をたまたま見つける",
+"ipa": "",
+"example": "I stumbled on a lovely little bookstore near the river.",
+"form": "stumbled on",
+"example_ja": "私は川の近くで素敵な小さな書店をたまたま見つけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜につまずいて転ぶ",
+"〜に反対する",
+"〜を避けて通る"
+],
+"de": [
+"hand on",
+"comment on",
+"check on"
+]
+},
+{
+"word": "swear by",
+"pos": "熟",
+"meaning": "〜の効果を固く信じる",
+"ipa": "",
+"example": "My mother swears by this herbal tea for colds.",
+"form": "swears by",
+"example_ja": "母は風邪にはこのハーブティーが効くと固く信じている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜にかけて悪態をつく",
+"〜のそばで誓いを破る",
+"〜を呪う"
+],
+"de": [
+"swing by",
+"get by",
+"stand by"
+]
+},
+{
+"word": "swing by",
+"pos": "熟",
+"meaning": "〜にちょっと立ち寄る",
+"ipa": "",
+"example": "I'll swing by your house on my way home.",
+"form": "swing by",
+"example_ja": "帰りがけにあなたの家にちょっと寄るよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を揺らして通り過ぎる",
+"〜を避けて通る",
+"〜に頼って暮らす"
+],
+"de": [
+"get by",
+"swear by",
+"stand by"
+]
+},
+{
+"word": "tag along",
+"pos": "熟",
+"meaning": "ついて行く",
+"ipa": "",
+"example": "My little brother always wants to tag along with us.",
+"form": "tag along",
+"example_ja": "弟はいつも私たちについて来たがる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜にタグをつける",
+"〜を引きずる",
+"〜を追い越す"
+],
+"de": [
+"play along",
+"all along",
+"bring along"
+]
+},
+{
+"word": "team up with",
+"pos": "熟",
+"meaning": "〜と協力する",
+"ipa": "",
+"example": "Our club teamed up with a local shop to hold the event.",
+"form": "teamed up with",
+"example_ja": "私たちの部は地元の店と協力してそのイベントを開いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と競い合う",
+"〜と別れる",
+"〜を組み立てる"
+],
+"de": [
+"keep up with",
+"could do with",
+"go through with"
+]
+},
+{
+"word": "tear down",
+"pos": "熟",
+"meaning": "〜を取り壊す",
+"ipa": "",
+"example": "They will tear down the old gym next spring.",
+"form": "tear down",
+"example_ja": "来春、古い体育館が取り壊される予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を引き裂いて開ける",
+"〜を建て直す",
+"〜を落ち着かせる"
+],
+"de": [
+"tear up",
+"turn down",
+"track down"
+]
+},
+{
+"word": "tone down",
+"pos": "熟",
+"meaning": "〜を和らげる、〜のトーンを落とす",
+"ipa": "",
+"example": "Please tone down your language in front of the children.",
+"form": "tone down",
+"example_ja": "子どもたちの前では言葉づかいを控えめにしてください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を強める",
+"〜を録音する",
+"〜を無視する"
+],
+"de": [
+"fall down",
+"knock down",
+"set down"
+]
+},
+{
+"word": "touch up",
+"pos": "熟",
+"meaning": "〜に手を加えて仕上げる",
+"ipa": "",
+"example": "She touched up the photo before posting it online.",
+"form": "touched up",
+"example_ja": "彼女はネットに載せる前に写真に修正を加えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に軽く触れる",
+"〜を台無しにする",
+"〜に連絡する"
+],
+"de": [
+"touch on",
+"show up",
+"dress up"
+]
+},
+{
+"word": "track down",
+"pos": "熟",
+"meaning": "〜を突き止める",
+"ipa": "",
+"example": "The police finally tracked down the missing car.",
+"form": "tracked down",
+"example_ja": "警察はついに行方不明の車を突き止めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の足跡をたどって逃げる",
+"〜を壊す",
+"〜を追い越す"
+],
+"de": [
+"shut down",
+"turn down",
+"go down"
+]
+},
+{
+"word": "trip over",
+"pos": "熟",
+"meaning": "〜につまずく",
+"ipa": "",
+"example": "I tripped over a stone and scraped my knee.",
+"form": "tripped over",
+"example_ja": "私は石につまずいて膝をすりむいた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を飛び越える",
+"〜に旅行で立ち寄る",
+"〜を引っくり返す"
+],
+"de": [
+"think over",
+"take over",
+"pull over"
+]
+},
+{
+"word": "tune in",
+"pos": "熟",
+"meaning": "(番組などを)聴く・見る、〜に周波数を合わせる",
+"ipa": "",
+"example": "Millions of people tuned in to watch the final.",
+"form": "tuned in",
+"example_ja": "何百万人もの人が決勝を見るためにチャンネルを合わせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を調整して壊す",
+"〜の電源を切る",
+"〜を無視する"
+],
+"de": [
+"stay in",
+"specialize in",
+"call in"
+]
+},
+{
+"word": "wear off",
+"pos": "熟",
+"meaning": "(効果が)徐々に消える",
+"ipa": "",
+"example": "The effect of the medicine will wear off in a few hours.",
+"form": "wear off",
+"example_ja": "薬の効果は数時間で切れる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を着たまま出かける",
+"〜をすり減らして疲れさせる",
+"〜を脱ぐ"
+],
+"de": [
+"wear out",
+"show off",
+"rattle off"
+]
+},
+{
+"word": "weed out",
+"pos": "熟",
+"meaning": "〜を取り除く、〜をふるい落とす",
+"ipa": "",
+"example": "The test is meant to weed out weak candidates.",
+"form": "weed out",
+"example_ja": "そのテストは力の弱い志願者をふるい落とすためのものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を植えかえる",
+"〜を見つけ出して採用する"
+],
+"de": [
+"wipe out",
+"set out",
+"lay out"
+]
+},
+{
+"word": "wind up",
+"pos": "熟",
+"meaning": "結局〜になる、〜を終える",
+"ipa": "",
+"example": "We wound up eating at home because it started to rain.",
+"form": "wound up",
+"example_ja": "雨が降り出したので、結局私たちは家で食べることになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を巻き上げて開始する",
+"〜に勝つ",
+"〜を目覚めさせる"
+],
+"de": [
+"hook up",
+"stand up",
+"warm up"
+]
+},
+{
+"word": "wrap up",
+"pos": "熟",
+"meaning": "〜を終える、〜を包む",
+"ipa": "",
+"example": "Let's wrap up the meeting before it gets too late.",
+"form": "wrap up",
+"example_ja": "遅くなりすぎる前に会議を終わらせよう。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を開ける",
+"〜を延長する",
+"〜を巻き戻す"
+],
+"de": [
+"warm up",
+"wrap one's head around",
+"send up"
+]
+},
+{
+"word": "boil down to",
+"pos": "熟",
+"meaning": "結局〜ということになる",
+"ipa": "",
+"example": "In the end, it all boils down to money.",
+"form": "boils down to",
+"example_ja": "結局のところ、すべてはお金の問題に行き着く。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を煮詰めて減らす",
+"〜に沸き立つ",
+"〜に落ち込む"
+],
+"de": [
+"come down with",
+"be reluctant to",
+"in contrast to"
+]
+},
+{
+"word": "brush up on",
+"pos": "熟",
+"meaning": "〜を復習して磨き直す",
+"ipa": "",
+"example": "I need to brush up on my English before the trip.",
+"form": "brush up on",
+"example_ja": "旅行の前に英語を復習し直さなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をブラシで掃除する",
+"〜に出くわす",
+"〜を払いのける"
+],
+"de": [
+"be based on",
+"check up on",
+"look back on"
+]
+}
+]

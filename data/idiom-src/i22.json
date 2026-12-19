@@ -1,0 +1,2102 @@
+[
+{
+"word": "at a glance",
+"pos": "熟",
+"meaning": "一目で、ひと目見て",
+"ipa": "",
+"example": "You can see the whole schedule at a glance on this chart.",
+"form": "at a glance",
+"example_ja": "この表なら全体の予定が一目で分かる。",
+"level": 1,
+"derived": [],
+"dj": [
+"少しの間だけ",
+"最初のうちは",
+"ちらっと見逃して"
+],
+"de": [
+"at a loss",
+"at first glance",
+"at a discount"
+]
+},
+{
+"word": "at fault",
+"pos": "熟",
+"meaning": "〜に責任がある、悪いのは〜で",
+"ipa": "",
+"example": "The police said the other driver was at fault in the accident.",
+"form": "at fault",
+"example_ja": "警察は事故では相手の運転手に非があると述べた。",
+"level": 2,
+"derived": [],
+"dj": [
+"故障して",
+"間違いなく",
+"欠点を探して"
+],
+"de": [
+"at stake",
+"at best",
+"at least"
+]
+},
+{
+"word": "at peace",
+"pos": "熟",
+"meaning": "平和で、安らいで",
+"ipa": "",
+"example": "The old man finally felt at peace after he retired to the countryside.",
+"form": "at peace",
+"example_ja": "その老人は田舎に引退してようやく心が安らいだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"戦争の最中で",
+"沈黙して",
+"休息を取らずに"
+],
+"de": [
+"at war",
+"in silence",
+"at stake"
+]
+},
+{
+"word": "at work",
+"pos": "熟",
+"meaning": "働いて、仕事中で、作用して",
+"ipa": "",
+"example": "My father is still at work, so he will be home late tonight.",
+"form": "at work",
+"example_ja": "父はまだ仕事中なので、今夜は帰りが遅い。",
+"level": 1,
+"derived": [],
+"dj": [
+"職を失って",
+"仕事を休んで",
+"勤務を終えて"
+],
+"de": [
+"at last",
+"at times",
+"at peace"
+]
+},
+{
+"word": "at war",
+"pos": "熟",
+"meaning": "戦争状態で",
+"ipa": "",
+"example": "The two countries have been at war for nearly ten years.",
+"form": "at war",
+"example_ja": "その二国はほぼ10年間戦争状態にある。",
+"level": 1,
+"derived": [],
+"dj": [
+"平和を保って",
+"警戒して",
+"争いを避けて"
+],
+"de": [
+"at peace",
+"at first",
+"at best"
+]
+},
+{
+"word": "at one's best",
+"pos": "熟",
+"meaning": "最高の状態で",
+"ipa": "",
+"example": "She is at her best when she performs in front of a large audience.",
+"form": "at her best",
+"example_ja": "彼女は大勢の観客の前で演じるとき最高の状態になる。",
+"level": 2,
+"derived": [],
+"dj": [
+"せいぜい",
+"最善を尽くして",
+"最良の選択として"
+],
+"de": [
+"at best",
+"at full speed",
+"at short notice"
+]
+},
+{
+"word": "at one's disposal",
+"pos": "熟",
+"meaning": "〜が自由に使える",
+"ipa": "",
+"example": "We have a car at our disposal during the whole trip.",
+"form": "at our disposal",
+"example_ja": "旅行中はずっと自由に使える車がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の意のままにされて",
+"〜を処分する権利を失って",
+"〜の手の届かない所に"
+],
+"de": [
+"at any rate",
+"at a time",
+"at one's best"
+]
+},
+{
+"word": "at the sight of",
+"pos": "熟",
+"meaning": "〜を見て",
+"ipa": "",
+"example": "The child burst into tears at the sight of the huge dog.",
+"form": "at the sight of",
+"example_ja": "その子は大きな犬を見て泣き出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が見える所で",
+"〜を見落として",
+"〜の視界の外で"
+],
+"de": [
+"at the cost of",
+"at the end of",
+"at the expense of"
+]
+},
+{
+"word": "at the thought of",
+"pos": "熟",
+"meaning": "〜を考えただけで",
+"ipa": "",
+"example": "I feel nervous at the thought of speaking in front of everyone.",
+"form": "at the thought of",
+"example_ja": "みんなの前で話すことを考えただけで緊張する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を考える代わりに",
+"〜と思って",
+"〜を忘れて"
+],
+"de": [
+"at the end of",
+"at the mercy of",
+"at the sight of"
+]
+},
+{
+"word": "at a distance",
+"pos": "熟",
+"meaning": "離れて、遠くから",
+"ipa": "",
+"example": "The mountains look beautiful when you see them at a distance.",
+"form": "at a distance",
+"example_ja": "山々は遠くから見ると美しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐ近くで",
+"しばらくして",
+"間隔を置かずに"
+],
+"de": [
+"at no time",
+"at the moment",
+"at first sight"
+]
+},
+{
+"word": "at short notice",
+"pos": "熟",
+"meaning": "急な知らせで、直前の通知で",
+"ipa": "",
+"example": "The meeting was cancelled at short notice because of the storm.",
+"form": "at short notice",
+"example_ja": "会議は嵐のため直前の通知で中止された。",
+"level": 3,
+"derived": [],
+"dj": [
+"短期間のうちに",
+"簡単な説明つきで",
+"注目を集めて"
+],
+"de": [
+"at one's best",
+"at a loss",
+"at first sight"
+]
+},
+{
+"word": "at first sight",
+"pos": "熟",
+"meaning": "ひと目見て",
+"ipa": "",
+"example": "They fell in love with each other at first sight.",
+"form": "at first sight",
+"example_ja": "二人はひと目で恋に落ちた。",
+"level": 2,
+"derived": [],
+"dj": [
+"最初のうちは",
+"最後に",
+"見かけによらず"
+],
+"de": [
+"for the first time",
+"at one's best",
+"at one's disposal"
+]
+},
+{
+"word": "at one's wits' end",
+"pos": "熟",
+"meaning": "どうしてよいか分からず途方に暮れて",
+"ipa": "",
+"example": "I was at my wits' end trying to fix the broken computer.",
+"form": "at my wits' end",
+"example_ja": "壊れたコンピュータを直そうとして途方に暮れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"機転を利かせて",
+"頭が冴えて",
+"知恵を絞って"
+],
+"de": [
+"at the mercy of",
+"at least for now",
+"at the sight of"
+]
+},
+{
+"word": "at a discount",
+"pos": "熟",
+"meaning": "割引で",
+"ipa": "",
+"example": "You can buy these shoes at a discount until the end of the month.",
+"form": "at a discount",
+"example_ja": "月末までこの靴を割引価格で買える。",
+"level": 2,
+"derived": [],
+"dj": [
+"割増料金で",
+"無料で",
+"分割払いで"
+],
+"de": [
+"at a loss",
+"at any time",
+"at first sight"
+]
+},
+{
+"word": "at full speed",
+"pos": "熟",
+"meaning": "全速力で",
+"ipa": "",
+"example": "The train was running at full speed when the brakes failed.",
+"form": "at full speed",
+"example_ja": "ブレーキが故障したとき電車は全速力で走っていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ゆっくりと",
+"一定の速度で",
+"最高点に達して"
+],
+"de": [
+"at short notice",
+"at one's convenience",
+"at a glance"
+]
+},
+{
+"word": "at issue",
+"pos": "熟",
+"meaning": "問題になっている、論点の",
+"ipa": "",
+"example": "The question at issue is who should pay for the repairs.",
+"form": "at issue",
+"example_ja": "問題になっているのは誰が修理費を払うかだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"発行されて",
+"出口に向かって",
+"争いを避けて"
+],
+"de": [
+"at times",
+"at least",
+"at random"
+]
+},
+{
+"word": "at heart",
+"pos": "熟",
+"meaning": "心の底では、本当は",
+"ipa": "",
+"example": "He looks tough, but he is a kind person at heart.",
+"form": "at heart",
+"example_ja": "彼は強面だが、根は優しい人だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"心臓の近くで",
+"心から喜んで",
+"暗記して"
+],
+"de": [
+"by heart",
+"at work",
+"at length"
+]
+},
+{
+"word": "at no time",
+"pos": "熟",
+"meaning": "決して〜ない",
+"ipa": "",
+"example": "At no time did he admit that he had made a mistake.",
+"form": "At no time",
+"example_ja": "彼は自分の間違いを認めたことが一度もなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"いつでも",
+"時間通りに",
+"しばらくの間"
+],
+"de": [
+"at any time",
+"in no time",
+"at a time"
+]
+},
+{
+"word": "at one's convenience",
+"pos": "熟",
+"meaning": "都合のよいときに",
+"ipa": "",
+"example": "Please call me back at your convenience.",
+"form": "at your convenience",
+"example_ja": "ご都合のよいときに折り返しお電話ください。",
+"level": 2,
+"derived": [],
+"dj": [
+"不便を我慢して",
+"便利さを犠牲にして",
+"すぐに"
+],
+"de": [
+"at the latest",
+"at short notice",
+"at a glance"
+]
+},
+{
+"word": "at a standstill",
+"pos": "熟",
+"meaning": "行き詰まって、停止して",
+"ipa": "",
+"example": "Traffic was at a standstill because of the accident ahead.",
+"form": "at a standstill",
+"example_ja": "前方の事故のため交通は完全に止まっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"全速力で",
+"まだ立ち止まって",
+"少しずつ進んで"
+],
+"de": [
+"at any rate",
+"at any time",
+"at the moment"
+]
+},
+{
+"word": "on the rise",
+"pos": "熟",
+"meaning": "増加して、上昇して",
+"ipa": "",
+"example": "Housing prices in the city are on the rise again.",
+"form": "on the rise",
+"example_ja": "その市の住宅価格はまた上昇している。",
+"level": 2,
+"derived": [],
+"dj": [
+"起床して",
+"反乱を起こして",
+"下降して"
+],
+"de": [
+"on the market",
+"on the go",
+"on account of"
+]
+},
+{
+"word": "on the decline",
+"pos": "熟",
+"meaning": "衰退して、減少して",
+"ipa": "",
+"example": "The number of small shops is on the decline in this town.",
+"form": "on the decline",
+"example_ja": "この町では小さな店の数が減っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"拒否されて",
+"傾斜地にあって",
+"増加して"
+],
+"de": [
+"on the phone",
+"on the way",
+"on and on"
+]
+},
+{
+"word": "on the increase",
+"pos": "熟",
+"meaning": "増加中で",
+"ipa": "",
+"example": "Cases of the flu are on the increase this winter.",
+"form": "on the increase",
+"example_ja": "この冬はインフルエンザの患者が増えている。",
+"level": 2,
+"derived": [],
+"dj": [
+"値引きされて",
+"余分に",
+"収入が増えて"
+],
+"de": [
+"on thin ice",
+"on the ball",
+"on condition that"
+]
+},
+{
+"word": "on the run",
+"pos": "熟",
+"meaning": "逃走中で、忙しく動き回って",
+"ipa": "",
+"example": "The thief has been on the run for three weeks.",
+"form": "on the run",
+"example_ja": "その泥棒は3週間逃走中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"走って練習して",
+"順調に進んで",
+"遅れを取り戻して"
+],
+"de": [
+"on behalf of",
+"on the spot",
+"on the ball"
+]
+},
+{
+"word": "on leave",
+"pos": "熟",
+"meaning": "休暇中で",
+"ipa": "",
+"example": "Our manager is on leave until the end of next week.",
+"form": "on leave",
+"example_ja": "私たちの部長は来週末まで休暇中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"退職して",
+"出張中で",
+"残業して"
+],
+"de": [
+"on time",
+"on purpose",
+"on guard"
+]
+},
+{
+"word": "on strike",
+"pos": "熟",
+"meaning": "ストライキ中で",
+"ipa": "",
+"example": "The bus drivers have been on strike since Monday.",
+"form": "on strike",
+"example_ja": "バスの運転手は月曜からストライキ中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"打撃を受けて",
+"勤務中で",
+"仕事を探して"
+],
+"de": [
+"on display",
+"on guard",
+"on sale"
+]
+},
+{
+"word": "on holiday",
+"pos": "熟",
+"meaning": "休暇で、休暇中の",
+"ipa": "",
+"example": "We are going to Spain on holiday next summer.",
+"form": "on holiday",
+"example_ja": "来年の夏は休暇でスペインに行く予定だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"祝日に限って",
+"仕事で",
+"休みなく"
+],
+"de": [
+"on fire",
+"on time",
+"on strike"
+]
+},
+{
+"word": "on the air",
+"pos": "熟",
+"meaning": "放送中で",
+"ipa": "",
+"example": "The radio program has been on the air for twenty years.",
+"form": "on the air",
+"example_ja": "そのラジオ番組は20年間放送されている。",
+"level": 2,
+"derived": [],
+"dj": [
+"空中に浮いて",
+"風にあたって",
+"噂になって"
+],
+"de": [
+"in the air",
+"on one's own",
+"on the market"
+]
+},
+{
+"word": "on the market",
+"pos": "熟",
+"meaning": "売りに出されて、市場に出回って",
+"ipa": "",
+"example": "Their house has been on the market for six months.",
+"form": "on the market",
+"example_ja": "彼らの家は半年間売りに出されている。",
+"level": 2,
+"derived": [],
+"dj": [
+"市場で働いて",
+"市場の近くに",
+"買い手を探して"
+],
+"de": [
+"on and off",
+"on one's own",
+"on the phone"
+]
+},
+{
+"word": "on the edge of",
+"pos": "熟",
+"meaning": "〜の瀬戸際で、〜の端で",
+"ipa": "",
+"example": "The company is on the edge of bankruptcy.",
+"form": "on the edge of",
+"example_ja": "その会社は倒産の瀬戸際にある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の中心にあって",
+"〜を避けて",
+"〜を乗り越えて"
+],
+"de": [
+"on the part of",
+"on the verge of",
+"on the point of"
+]
+},
+{
+"word": "on the brink of",
+"pos": "熟",
+"meaning": "まさに〜しようとして",
+"ipa": "",
+"example": "The two countries were on the brink of war.",
+"form": "on the brink of",
+"example_ja": "両国は戦争の寸前にあった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を終えたばかりで",
+"〜から遠く離れて",
+"〜を避けて"
+],
+"de": [
+"on the part of",
+"on the verge of",
+"on the edge of"
+]
+},
+{
+"word": "on one's mind",
+"pos": "熟",
+"meaning": "気にかかって",
+"ipa": "",
+"example": "Something has been on my mind all day, and I can't focus.",
+"form": "on my mind",
+"example_ja": "一日中気にかかることがあって集中できない。",
+"level": 2,
+"derived": [],
+"dj": [
+"記憶になくて",
+"心を決めて",
+"心から願って"
+],
+"de": [
+"on condition that",
+"on behalf of",
+"on the spot"
+]
+},
+{
+"word": "on guard",
+"pos": "熟",
+"meaning": "警戒して",
+"ipa": "",
+"example": "You should be on guard against people who ask for your password.",
+"form": "on guard",
+"example_ja": "パスワードを尋ねてくる人には警戒すべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"見張りを辞めて",
+"守りを固めずに",
+"護衛をつけて"
+],
+"de": [
+"on sale",
+"on leave",
+"on time"
+]
+},
+{
+"word": "on the phone",
+"pos": "熟",
+"meaning": "電話中で",
+"ipa": "",
+"example": "My sister has been on the phone for over an hour.",
+"form": "on the phone",
+"example_ja": "姉は1時間以上電話している。",
+"level": 1,
+"derived": [],
+"dj": [
+"電話を切って",
+"電話の近くで",
+"電話を買って"
+],
+"de": [
+"on the agenda",
+"on the air",
+"on second thought"
+]
+},
+{
+"word": "on the lookout for",
+"pos": "熟",
+"meaning": "〜を探して警戒して",
+"ipa": "",
+"example": "Police are on the lookout for the missing child.",
+"form": "on the lookout for",
+"example_ja": "警察は行方不明の子どもを捜している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見落として",
+"〜を眺めて",
+"〜から目をそらして"
+],
+"de": [
+"on the verge of",
+"on the edge of",
+"on good terms with"
+]
+},
+{
+"word": "on second thought",
+"pos": "熟",
+"meaning": "考え直してみると",
+"ipa": "",
+"example": "I'll have tea, or on second thought, maybe coffee.",
+"form": "on second thought",
+"example_ja": "紅茶にします、いや、考え直してコーヒーにしようかな。",
+"level": 3,
+"derived": [],
+"dj": [
+"二番目の考えで",
+"深く考えずに",
+"第二に"
+],
+"de": [
+"on the go",
+"on thin ice",
+"on the contrary"
+]
+},
+{
+"word": "on good terms with",
+"pos": "熟",
+"meaning": "〜と仲がよい",
+"ipa": "",
+"example": "She is on good terms with all her classmates.",
+"form": "on good terms with",
+"example_ja": "彼女はクラスメート全員と仲がよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と良い条件で",
+"〜に好意を抱いて",
+"〜と口をきかずに"
+],
+"de": [
+"on the verge of",
+"on the edge of",
+"on the same page"
+]
+},
+{
+"word": "on the agenda",
+"pos": "熟",
+"meaning": "議題に上って",
+"ipa": "",
+"example": "The budget is the first item on the agenda today.",
+"form": "on the agenda",
+"example_ja": "予算が今日の議題の最初の項目だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"予定より遅れて",
+"議論の対象外で",
+"日記に書かれて"
+],
+"de": [
+"on the phone",
+"on the whole",
+"on the contrary"
+]
+},
+{
+"word": "in bloom",
+"pos": "熟",
+"meaning": "花盛りで",
+"ipa": "",
+"example": "The cherry trees are in bloom in the park now.",
+"form": "in bloom",
+"example_ja": "公園では今、桜が満開だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"枯れかけて",
+"種をまいて",
+"花を摘んで"
+],
+"de": [
+"in secret",
+"in surprise",
+"in common"
+]
+},
+{
+"word": "in debt",
+"pos": "熟",
+"meaning": "借金をして",
+"ipa": "",
+"example": "He is deeply in debt because of his gambling.",
+"form": "in debt",
+"example_ja": "彼はギャンブルのせいで多額の借金がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"恩義を忘れて",
+"債権者となって",
+"貯金して"
+],
+"de": [
+"in danger",
+"in ruins",
+"in pairs"
+]
+},
+{
+"word": "in disguise",
+"pos": "熟",
+"meaning": "変装して",
+"ipa": "",
+"example": "The prince walked through the town in disguise.",
+"form": "in disguise",
+"example_ja": "王子は変装して町を歩いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"正体を現して",
+"姿を消して",
+"秘密を守って"
+],
+"de": [
+"in place",
+"in total",
+"in practice"
+]
+},
+{
+"word": "in doubt",
+"pos": "熟",
+"meaning": "疑わしくて、迷って",
+"ipa": "",
+"example": "If you are in doubt, ask the teacher for help.",
+"form": "in doubt",
+"example_ja": "迷ったときは先生に助けを求めなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"疑う余地なく",
+"信じ切って",
+"恐れて"
+],
+"de": [
+"in person",
+"in general",
+"in total"
+]
+},
+{
+"word": "in full swing",
+"pos": "熟",
+"meaning": "たけなわで、最高潮で",
+"ipa": "",
+"example": "The summer festival was in full swing by seven o'clock.",
+"form": "in full swing",
+"example_ja": "7時には夏祭りがたけなわだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"始まる前で",
+"終わりかけて",
+"全力で泳いで"
+],
+"de": [
+"in honor of",
+"in a hurry",
+"in a pickle"
+]
+},
+{
+"word": "in good shape",
+"pos": "熟",
+"meaning": "体調が良くて、状態が良くて",
+"ipa": "",
+"example": "My grandfather is in good shape for his age.",
+"form": "in good shape",
+"example_ja": "祖父は年の割に健康だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"良い形をして",
+"計画通りに",
+"形だけ整えて"
+],
+"de": [
+"in danger of",
+"in comparison with",
+"in addition to"
+]
+},
+{
+"word": "in motion",
+"pos": "熟",
+"meaning": "動いて、始動して",
+"ipa": "",
+"example": "Wait until the train is no longer in motion before standing up.",
+"form": "in motion",
+"example_ja": "電車が止まってから立ち上がりなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"感動して",
+"動かずに",
+"運動不足で"
+],
+"de": [
+"in trouble",
+"in practice",
+"in vain"
+]
+},
+{
+"word": "in no way",
+"pos": "熟",
+"meaning": "決して〜ない",
+"ipa": "",
+"example": "This result is in no way surprising to me.",
+"form": "in no way",
+"example_ja": "この結果は私には全く意外ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"道に迷って",
+"どんな方法でも",
+"途中で"
+],
+"de": [
+"in a way",
+"in the same way",
+"in no time"
+]
+},
+{
+"word": "in one's twenties",
+"pos": "熟",
+"meaning": "20代で",
+"ipa": "",
+"example": "My brother is in his twenties and works in Osaka.",
+"form": "in his twenties",
+"example_ja": "兄は20代で、大阪で働いている。",
+"level": 1,
+"derived": [],
+"dj": [
+"20年前に",
+"20人のうちで",
+"20歳未満で"
+],
+"de": [
+"in exchange for",
+"in other respects",
+"in need of"
+]
+},
+{
+"word": "in operation",
+"pos": "熟",
+"meaning": "稼働して、実施されて",
+"ipa": "",
+"example": "The new subway line will be in operation next spring.",
+"form": "in operation",
+"example_ja": "新しい地下鉄の路線は来春から運行される。",
+"level": 2,
+"derived": [],
+"dj": [
+"手術中で",
+"作動を停止して",
+"運営に反対して"
+],
+"de": [
+"in vain",
+"in total",
+"in brief"
+]
+},
+{
+"word": "in pairs",
+"pos": "熟",
+"meaning": "二人[2つ]ずつ",
+"ipa": "",
+"example": "The students were asked to work in pairs on the project.",
+"form": "in pairs",
+"example_ja": "生徒たちはその課題に二人ずつで取り組むよう言われた。",
+"level": 1,
+"derived": [],
+"dj": [
+"一人きりで",
+"大勢で",
+"交互に"
+],
+"de": [
+"in debt",
+"in style",
+"in silence"
+]
+},
+{
+"word": "in progress",
+"pos": "熟",
+"meaning": "進行中で",
+"ipa": "",
+"example": "Please be quiet because an exam is in progress.",
+"form": "in progress",
+"example_ja": "試験中なので静かにしてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"進歩を遂げて",
+"中断されて",
+"終了して"
+],
+"de": [
+"in vain",
+"in conclusion",
+"in particular"
+]
+},
+{
+"word": "in ruins",
+"pos": "熟",
+"meaning": "廃墟となって、台無しで",
+"ipa": "",
+"example": "The ancient city lies in ruins on top of the hill.",
+"form": "in ruins",
+"example_ja": "その古代都市は丘の上で廃墟となっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"修復されて",
+"建設中で",
+"繁栄して"
+],
+"de": [
+"in disguise",
+"in total",
+"in need"
+]
+},
+{
+"word": "in sight",
+"pos": "熟",
+"meaning": "見えて、視野に入って",
+"ipa": "",
+"example": "The end of the long project is finally in sight.",
+"form": "in sight",
+"example_ja": "長いプロジェクトの終わりがやっと見えてきた。",
+"level": 2,
+"derived": [],
+"dj": [
+"見えなくなって",
+"見張られて",
+"目を引いて"
+],
+"de": [
+"in total",
+"in debt",
+"in practice"
+]
+},
+{
+"word": "in stock",
+"pos": "熟",
+"meaning": "在庫があって",
+"ipa": "",
+"example": "I'm sorry, that model is not in stock at the moment.",
+"form": "in stock",
+"example_ja": "申し訳ありませんが、その機種は現在在庫がありません。",
+"level": 1,
+"derived": [],
+"dj": [
+"株を持って",
+"売り切れて",
+"注文を受けて"
+],
+"de": [
+"in person",
+"in common",
+"in need"
+]
+},
+{
+"word": "in style",
+"pos": "熟",
+"meaning": "流行して、おしゃれに",
+"ipa": "",
+"example": "Short skirts are back in style this year.",
+"form": "in style",
+"example_ja": "今年はミニスカートがまた流行している。",
+"level": 2,
+"derived": [],
+"dj": [
+"古めかしく",
+"型にはまって",
+"文体にこだわって"
+],
+"de": [
+"in vain",
+"in addition",
+"in brief"
+]
+},
+{
+"word": "in tune with",
+"pos": "熟",
+"meaning": "〜と調和して、〜に合って",
+"ipa": "",
+"example": "The mayor is in tune with the needs of young people.",
+"form": "in tune with",
+"example_ja": "市長は若者のニーズをよく理解している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反対して",
+"〜の音程を外して",
+"〜と無関係に"
+],
+"de": [
+"in comparison with",
+"in the black",
+"in other words"
+]
+},
+{
+"word": "in use",
+"pos": "熟",
+"meaning": "使用されて",
+"ipa": "",
+"example": "Sorry, the meeting room is in use until noon.",
+"form": "in use",
+"example_ja": "すみませんが、会議室は正午まで使用中です。",
+"level": 1,
+"derived": [],
+"dj": [
+"役に立たなくて",
+"使われなくなって",
+"使い古されて"
+],
+"de": [
+"in effect",
+"in advance",
+"in short"
+]
+},
+{
+"word": "in a sense",
+"pos": "熟",
+"meaning": "ある意味では",
+"ipa": "",
+"example": "In a sense, failure can be a good teacher.",
+"form": "In a sense",
+"example_ja": "ある意味では、失敗は良い先生になりうる。",
+"level": 2,
+"derived": [],
+"dj": [
+"感覚が鈍って",
+"正気を失って",
+"一言で言えば"
+],
+"de": [
+"in favor of",
+"in danger of",
+"in the distance"
+]
+},
+{
+"word": "in the air",
+"pos": "熟",
+"meaning": "空中に、漂って、噂されて",
+"ipa": "",
+"example": "There was a feeling of excitement in the air before the concert.",
+"form": "in the air",
+"example_ja": "コンサートの前は興奮した空気が漂っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"放送中で",
+"風に吹かれて",
+"空を飛んで"
+],
+"de": [
+"on the air",
+"in the open air",
+"in the future"
+]
+},
+{
+"word": "in the dark",
+"pos": "熟",
+"meaning": "暗闇で、何も知らされずに",
+"ipa": "",
+"example": "The employees were kept in the dark about the merger.",
+"form": "in the dark",
+"example_ja": "従業員は合併について何も知らされなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"夜遅くに",
+"落ち込んで",
+"暗い色の服で"
+],
+"de": [
+"in the red",
+"in return for",
+"in a sense"
+]
+},
+{
+"word": "in the spotlight",
+"pos": "熟",
+"meaning": "脚光を浴びて、注目の的で",
+"ipa": "",
+"example": "The young singer has been in the spotlight since her first album.",
+"form": "in the spotlight",
+"example_ja": "その若い歌手は最初のアルバム以来、注目を集めている。",
+"level": 3,
+"derived": [],
+"dj": [
+"舞台裏で",
+"照明を消して",
+"隠れて"
+],
+"de": [
+"in the end",
+"in any case",
+"in comparison with"
+]
+},
+{
+"word": "in the mood for",
+"pos": "熟",
+"meaning": "〜したい気分で",
+"ipa": "",
+"example": "I'm not in the mood for a long movie tonight.",
+"form": "in the mood for",
+"example_ja": "今夜は長い映画を観る気分ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に腹を立てて",
+"〜を見逃して",
+"〜の最中で"
+],
+"de": [
+"in return for",
+"in exchange for",
+"in the habit of"
+]
+},
+{
+"word": "in the wrong",
+"pos": "熟",
+"meaning": "間違っていて",
+"ipa": "",
+"example": "The judge decided that the driver was in the wrong.",
+"form": "in the wrong",
+"example_ja": "裁判官はその運転手が悪いと判断した。",
+"level": 3,
+"derived": [],
+"dj": [
+"道に迷って",
+"間違った場所で",
+"遅れて"
+],
+"de": [
+"in other words",
+"in a nutshell",
+"in a sense"
+]
+},
+{
+"word": "in the distance",
+"pos": "熟",
+"meaning": "遠くに",
+"ipa": "",
+"example": "I could see a small boat in the distance.",
+"form": "in the distance",
+"example_ja": "遠くに小さな船が見えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"すぐ近くに",
+"しばらくして",
+"差が開いて"
+],
+"de": [
+"in memory of",
+"in the spotlight",
+"in charge of"
+]
+},
+{
+"word": "by the dozen",
+"pos": "熟",
+"meaning": "ダース単位で",
+"ipa": "",
+"example": "These pencils are sold by the dozen, not one by one.",
+"form": "by the dozen",
+"example_ja": "この鉛筆は1本ずつでなくダース単位で売られている。",
+"level": 3,
+"derived": [],
+"dj": [
+"12時に",
+"12人で",
+"12回に分けて"
+],
+"de": [
+"by no means",
+"by virtue of",
+"by the time"
+]
+},
+{
+"word": "by the hour",
+"pos": "熟",
+"meaning": "時間単位で",
+"ipa": "",
+"example": "The workers at this shop are paid by the hour.",
+"form": "by the hour",
+"example_ja": "この店の従業員は時給で支払われる。",
+"level": 2,
+"derived": [],
+"dj": [
+"毎時間",
+"時間通りに",
+"1時間以内に"
+],
+"de": [
+"by the way",
+"by all means",
+"by the time"
+]
+},
+{
+"word": "by birth",
+"pos": "熟",
+"meaning": "生まれは",
+"ipa": "",
+"example": "He is British by birth, but he grew up in Canada.",
+"form": "by birth",
+"example_ja": "彼は生まれはイギリス人だが、カナダで育った。",
+"level": 2,
+"derived": [],
+"dj": [
+"誕生日までに",
+"出産の際に",
+"生まれつき得意で"
+],
+"de": [
+"by now",
+"by oneself",
+"by contrast"
+]
+},
+{
+"word": "by day",
+"pos": "熟",
+"meaning": "日中は",
+"ipa": "",
+"example": "The cafe is a quiet library by day and a bar by night.",
+"form": "by day",
+"example_ja": "そのカフェは昼は静かな図書館、夜はバーになる。",
+"level": 2,
+"derived": [],
+"dj": [
+"毎日",
+"一日ごとに",
+"日が暮れるまで"
+],
+"de": [
+"by contrast",
+"by now",
+"by oneself"
+]
+},
+{
+"word": "for certain",
+"pos": "熟",
+"meaning": "確実に",
+"ipa": "",
+"example": "I don't know for certain when the bus will arrive.",
+"form": "for certain",
+"example_ja": "バスがいつ着くのかはっきりとは分からない。",
+"level": 2,
+"derived": [],
+"dj": [
+"ある特定の目的で",
+"ある程度",
+"あきらめて"
+],
+"de": [
+"for good",
+"for ages",
+"for free"
+]
+},
+{
+"word": "for a change",
+"pos": "熟",
+"meaning": "気分転換に、たまには",
+"ipa": "",
+"example": "Let's eat Italian food for a change.",
+"form": "for a change",
+"example_ja": "たまにはイタリア料理を食べよう。",
+"level": 2,
+"derived": [],
+"dj": [
+"変化を恐れて",
+"お釣りのために",
+"永遠に"
+],
+"de": [
+"for one thing",
+"for a while",
+"for fear of"
+]
+},
+{
+"word": "for lack of",
+"pos": "熟",
+"meaning": "〜がないために",
+"ipa": "",
+"example": "The plan failed for lack of money.",
+"form": "for lack of",
+"example_ja": "その計画は資金不足のために失敗した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を欠いているにもかかわらず",
+"〜の代わりに",
+"〜を恐れて"
+],
+"de": [
+"for the purpose of",
+"for a change",
+"for the moment"
+]
+},
+{
+"word": "for rent",
+"pos": "熟",
+"meaning": "賃貸用の",
+"ipa": "",
+"example": "There is a small apartment for rent near the station.",
+"form": "for rent",
+"example_ja": "駅の近くに賃貸の小さなアパートがある。",
+"level": 1,
+"derived": [],
+"dj": [
+"売却済みの",
+"貸し出し中の",
+"家賃が高い"
+],
+"de": [
+"for ages",
+"for oneself",
+"for certain"
+]
+},
+{
+"word": "for the better",
+"pos": "熟",
+"meaning": "良い方向へ",
+"ipa": "",
+"example": "Things have changed for the better since the new teacher arrived.",
+"form": "for the better",
+"example_ja": "新しい先生が来てから状況は良くなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"より良いものを求めて",
+"皆のために",
+"もっと上手に"
+],
+"de": [
+"for dear life",
+"for a while",
+"for a change"
+]
+},
+{
+"word": "for the benefit of",
+"pos": "熟",
+"meaning": "〜のために",
+"ipa": "",
+"example": "The park was built for the benefit of local residents.",
+"form": "for the benefit of",
+"example_ja": "その公園は地元住民のために作られた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の利益を無視して",
+"〜の代わりに",
+"〜を記念して"
+],
+"de": [
+"for the purpose of",
+"for fear of",
+"for what it's worth"
+]
+},
+{
+"word": "for dear life",
+"pos": "熟",
+"meaning": "必死で",
+"ipa": "",
+"example": "The boy held on to the rope for dear life.",
+"form": "for dear life",
+"example_ja": "少年は必死にロープにしがみついた。",
+"level": 3,
+"derived": [],
+"dj": [
+"大切な人のために",
+"一生涯",
+"のんびりと"
+],
+"de": [
+"for the moment",
+"for the better",
+"for a while"
+]
+},
+{
+"word": "for nothing",
+"pos": "熟",
+"meaning": "無料で、むだに",
+"ipa": "",
+"example": "I worked all night for nothing because the file was lost.",
+"form": "for nothing",
+"example_ja": "ファイルが消えて、徹夜がむだになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"何も持たずに",
+"理由もなく怒って",
+"何としても"
+],
+"de": [
+"for good",
+"for sure",
+"for example"
+]
+},
+{
+"word": "for the purpose of",
+"pos": "熟",
+"meaning": "〜の目的で",
+"ipa": "",
+"example": "This room is used for the purpose of storing old books.",
+"form": "for the purpose of",
+"example_ja": "この部屋は古い本を保管する目的で使われている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反対して",
+"〜の代わりに",
+"〜をうっかり"
+],
+"de": [
+"for the benefit of",
+"for lack of",
+"for fear of"
+]
+},
+{
+"word": "with ease",
+"pos": "熟",
+"meaning": "楽々と",
+"ipa": "",
+"example": "She solved the difficult problem with ease.",
+"form": "with ease",
+"example_ja": "彼女はその難問を楽々と解いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"苦労して",
+"のんびりと",
+"不安げに"
+],
+"de": [
+"with care",
+"with difficulty",
+"with the exception of"
+]
+},
+{
+"word": "with care",
+"pos": "熟",
+"meaning": "注意して、慎重に",
+"ipa": "",
+"example": "Please handle these glasses with care.",
+"form": "with care",
+"example_ja": "このグラスは丁寧に扱ってください。",
+"level": 1,
+"derived": [],
+"dj": [
+"気にせずに",
+"〜の世話をして",
+"心配して"
+],
+"de": [
+"with ease",
+"with the help of",
+"with the exception of"
+]
+},
+{
+"word": "with difficulty",
+"pos": "熟",
+"meaning": "苦労して、やっとのことで",
+"ipa": "",
+"example": "The old woman climbed the stairs with difficulty.",
+"form": "with difficulty",
+"example_ja": "老婦人はやっとのことで階段を上った。",
+"level": 2,
+"derived": [],
+"dj": [
+"難なく",
+"異議を唱えて",
+"喜んで"
+],
+"de": [
+"with ease",
+"with the exception of",
+"with the help of"
+]
+},
+{
+"word": "without fail",
+"pos": "熟",
+"meaning": "必ず、間違いなく",
+"ipa": "",
+"example": "Please come to the meeting at nine without fail.",
+"form": "without fail",
+"example_ja": "9時の会議に必ず来てください。",
+"level": 2,
+"derived": [],
+"dj": [
+"失敗を恐れずに",
+"失敗の後で",
+"時々"
+],
+"de": [
+"without delay",
+"stand around",
+"make progress"
+]
+},
+{
+"word": "without delay",
+"pos": "熟",
+"meaning": "遅れずに、すぐに",
+"ipa": "",
+"example": "The doctor told him to take the medicine without delay.",
+"form": "without delay",
+"example_ja": "医者は彼にすぐ薬を飲むよう言った。",
+"level": 2,
+"derived": [],
+"dj": [
+"遅刻して",
+"後回しにして",
+"遠慮なく"
+],
+"de": [
+"without fail",
+"pay for",
+"warm up"
+]
+},
+{
+"word": "under way",
+"pos": "熟",
+"meaning": "進行中で",
+"ipa": "",
+"example": "Preparations for the school festival are already under way.",
+"form": "under way",
+"example_ja": "文化祭の準備はすでに進行中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"道に迷って",
+"途中で中止されて",
+"計画を立てて"
+],
+"de": [
+"under repair",
+"under arrest",
+"under investigation"
+]
+},
+{
+"word": "under arrest",
+"pos": "熟",
+"meaning": "逮捕されて",
+"ipa": "",
+"example": "The man was placed under arrest at the airport.",
+"form": "under arrest",
+"example_ja": "その男は空港で逮捕された。",
+"level": 2,
+"derived": [],
+"dj": [
+"休息を取って",
+"保護されて",
+"検査を受けて"
+],
+"de": [
+"under investigation",
+"under discussion",
+"under repair"
+]
+},
+{
+"word": "under repair",
+"pos": "熟",
+"meaning": "修理中で",
+"ipa": "",
+"example": "The bridge has been under repair since last month.",
+"form": "under repair",
+"example_ja": "その橋は先月から修理中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"修復不能で",
+"新築されて",
+"補償を受けて"
+],
+"de": [
+"under control",
+"under way",
+"under investigation"
+]
+},
+{
+"word": "under investigation",
+"pos": "熟",
+"meaning": "調査中で",
+"ipa": "",
+"example": "The cause of the fire is still under investigation.",
+"form": "under investigation",
+"example_ja": "火災の原因はまだ調査中だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"投資を受けて",
+"捜査を免れて",
+"調査を拒否して"
+],
+"de": [
+"under discussion",
+"under repair",
+"under arrest"
+]
+},
+{
+"word": "under discussion",
+"pos": "熟",
+"meaning": "議論中で",
+"ipa": "",
+"example": "The new school rules are still under discussion.",
+"form": "under discussion",
+"example_ja": "新しい校則はまだ議論中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"議論を避けて",
+"討論に負けて",
+"会話を禁じられて"
+],
+"de": [
+"under control",
+"under pressure",
+"under construction"
+]
+},
+{
+"word": "under no circumstances",
+"pos": "熟",
+"meaning": "どんな事情があっても〜ない",
+"ipa": "",
+"example": "Under no circumstances should you open this door.",
+"form": "Under no circumstances",
+"example_ja": "どんな事情があってもこのドアを開けてはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"状況次第で",
+"まれに",
+"不運にも"
+],
+"de": [
+"under control",
+"under arrest",
+"under construction"
+]
+},
+{
+"word": "out of reach",
+"pos": "熟",
+"meaning": "手の届かない所に",
+"ipa": "",
+"example": "Keep the medicine out of reach of small children.",
+"form": "out of reach",
+"example_ja": "薬は小さな子どもの手の届かない所に置きなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐ近くに",
+"連絡がつかなくて",
+"楽に取れて"
+],
+"de": [
+"out of place",
+"out of season",
+"out of practice"
+]
+},
+{
+"word": "out of fashion",
+"pos": "熟",
+"meaning": "流行遅れで",
+"ipa": "",
+"example": "Those wide jeans went out of fashion years ago.",
+"form": "out of fashion",
+"example_ja": "あの幅広のジーンズは何年も前に流行遅れになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"最新流行で",
+"型破りで",
+"似合わなくて"
+],
+"de": [
+"out of order",
+"out of season",
+"out of place"
+]
+},
+{
+"word": "out of shape",
+"pos": "熟",
+"meaning": "体調が悪くて、型崩れして",
+"ipa": "",
+"example": "I'm completely out of shape after a winter without exercise.",
+"form": "out of shape",
+"example_ja": "冬の間運動しなかったので、体がすっかりなまっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"形がきれいで",
+"体型を気にして",
+"思いのままに"
+],
+"de": [
+"out of season",
+"out of date",
+"out of curiosity"
+]
+},
+{
+"word": "out of curiosity",
+"pos": "熟",
+"meaning": "好奇心から",
+"ipa": "",
+"example": "I opened the box out of curiosity.",
+"form": "out of curiosity",
+"example_ja": "私は好奇心からその箱を開けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"必要に迫られて",
+"好奇心を失って",
+"恐怖心から"
+],
+"de": [
+"out of place",
+"out of work",
+"out of sight"
+]
+},
+{
+"word": "out of the ordinary",
+"pos": "熟",
+"meaning": "普通でない、並外れた",
+"ipa": "",
+"example": "Nothing out of the ordinary happened during the trip.",
+"form": "out of the ordinary",
+"example_ja": "旅行中、特に変わったことは何も起きなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"日常的に",
+"規則に従って",
+"秩序を乱して"
+],
+"de": [
+"out of the question",
+"out of the blue",
+"out of one's mind"
+]
+},
+{
+"word": "out of season",
+"pos": "熟",
+"meaning": "季節外れの、旬を過ぎて",
+"ipa": "",
+"example": "Strawberries are expensive when they are out of season.",
+"form": "out of season",
+"example_ja": "イチゴは旬でない時期には高い。",
+"level": 2,
+"derived": [],
+"dj": [
+"最盛期で",
+"一年中",
+"休暇を取って"
+],
+"de": [
+"out of stock",
+"out of hand",
+"out of place"
+]
+},
+{
+"word": "out of one's mind",
+"pos": "熟",
+"meaning": "正気を失って",
+"ipa": "",
+"example": "You must be out of your mind to go out in this storm.",
+"form": "out of your mind",
+"example_ja": "この嵐の中で出かけるなんて正気じゃない。",
+"level": 3,
+"derived": [],
+"dj": [
+"忘れ去られて",
+"心から",
+"よく考えて"
+],
+"de": [
+"out of the blue",
+"out of the ordinary",
+"out of the question"
+]
+},
+{
+"word": "out of danger",
+"pos": "熟",
+"meaning": "危険を脱して",
+"ipa": "",
+"example": "The doctor said the patient is now out of danger.",
+"form": "out of danger",
+"example_ja": "医者はその患者はもう危険を脱したと言った。",
+"level": 2,
+"derived": [],
+"dj": [
+"危険にさらされて",
+"危険を冒して",
+"安全装置なしで"
+],
+"de": [
+"out of place",
+"out of practice",
+"out of control"
+]
+},
+{
+"word": "beyond belief",
+"pos": "熟",
+"meaning": "信じられないほど",
+"ipa": "",
+"example": "The view from the top was beautiful beyond belief.",
+"form": "beyond belief",
+"example_ja": "頂上からの眺めは信じられないほど美しかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"信念に基づいて",
+"信仰を捨てて",
+"疑い深く"
+],
+"de": [
+"beyond question",
+"beyond repair",
+"beyond doubt"
+]
+},
+{
+"word": "beyond question",
+"pos": "熟",
+"meaning": "疑いなく",
+"ipa": "",
+"example": "His honesty is beyond question.",
+"form": "beyond question",
+"example_ja": "彼の誠実さは疑う余地がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"質問を無視して",
+"質問に答えられず",
+"疑わしくて"
+],
+"de": [
+"beyond belief",
+"beyond description",
+"beyond repair"
+]
+},
+{
+"word": "beyond repair",
+"pos": "熟",
+"meaning": "修理不能で",
+"ipa": "",
+"example": "The old car was damaged beyond repair in the crash.",
+"form": "beyond repair",
+"example_ja": "その古い車は衝突で修理不能なほど壊れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"修理中で",
+"簡単に直せて",
+"保証期間内で"
+],
+"de": [
+"beyond question",
+"beyond description",
+"beyond belief"
+]
+},
+{
+"word": "beyond doubt",
+"pos": "熟",
+"meaning": "疑いなく",
+"ipa": "",
+"example": "It was proved beyond doubt that he was innocent.",
+"form": "beyond doubt",
+"example_ja": "彼が無実であることは疑いなく証明された。",
+"level": 3,
+"derived": [],
+"dj": [
+"疑って",
+"疑いを残して",
+"半信半疑で"
+],
+"de": [
+"beyond belief",
+"beyond description",
+"beyond repair"
+]
+},
+{
+"word": "within walking distance",
+"pos": "熟",
+"meaning": "徒歩圏内に",
+"ipa": "",
+"example": "The hotel is within walking distance of the station.",
+"form": "within walking distance",
+"example_ja": "そのホテルは駅から徒歩圏内にある。",
+"level": 2,
+"derived": [],
+"dj": [
+"歩いて行けないほど遠くに",
+"歩きながら",
+"車で数分の所に"
+],
+"de": [
+"within reach of",
+"at a distance",
+"in the distance"
+]
+}
+]

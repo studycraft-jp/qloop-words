@@ -1,0 +1,2417 @@
+[
+{
+"word": "turn out",
+"pos": "熟",
+"meaning": "結局〜になる、〜と判明する",
+"ipa": "",
+"example": "The weather turned out better than we had expected yesterday.",
+"form": "turned out",
+"example_ja": "昨日の天気は予想していたより良くなった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を消す",
+"〜を断る",
+"〜を提出する"
+],
+"de": [
+"turn off",
+"turn down",
+"turn in"
+]
+},
+{
+"word": "turn up",
+"pos": "熟",
+"meaning": "現れる、姿を見せる、〜を上げる",
+"ipa": "",
+"example": "He finally turned up at the party an hour late.",
+"form": "turned up",
+"example_ja": "彼は1時間遅れでようやくパーティーに現れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を拒否する",
+"〜を裏返す",
+"〜を明かりで照らす"
+],
+"de": [
+"turn over",
+"turn away",
+"turn into"
+]
+},
+{
+"word": "turn down",
+"pos": "熟",
+"meaning": "〜を断る、〜の音量を下げる",
+"ipa": "",
+"example": "She turned down the job offer because the salary was low.",
+"form": "turned down",
+"example_ja": "給料が低かったので、彼女はその仕事の申し出を断った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を引き渡す",
+"〜を始動させる"
+],
+"de": [
+"turn in",
+"turn on",
+"turn out"
+]
+},
+{
+"word": "turn on",
+"pos": "熟",
+"meaning": "〜をつける、〜を作動させる",
+"ipa": "",
+"example": "Please turn on the light because it is getting dark.",
+"form": "turn on",
+"example_ja": "暗くなってきたので電気をつけてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を消す",
+"〜を取り消す",
+"〜を外へ出す"
+],
+"de": [
+"turn off",
+"turn out",
+"turn up"
+]
+},
+{
+"word": "turn off",
+"pos": "熟",
+"meaning": "〜を消す、〜を止める",
+"ipa": "",
+"example": "Don't forget to turn off the TV before you leave.",
+"form": "turn off",
+"example_ja": "出かける前にテレビを消し忘れないでね。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をつける",
+"〜を断る",
+"〜を引き渡す"
+],
+"de": [
+"turn on",
+"turn up",
+"turn in"
+]
+},
+{
+"word": "turn in",
+"pos": "熟",
+"meaning": "〜を提出する、床につく",
+"ipa": "",
+"example": "You must turn in your report by Friday afternoon.",
+"form": "turn in",
+"example_ja": "金曜の午後までにレポートを提出しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を消す",
+"〜を断る",
+"〜を裏返す"
+],
+"de": [
+"turn out",
+"turn off",
+"turn down"
+]
+},
+{
+"word": "turn over",
+"pos": "熟",
+"meaning": "〜をひっくり返す、〜を引き渡す",
+"ipa": "",
+"example": "Turn over the page and start the second question.",
+"form": "Turn over",
+"example_ja": "ページをめくって第2問を始めなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を消す",
+"〜に変わる",
+"〜を提出する"
+],
+"de": [
+"turn up",
+"turn around",
+"turn out"
+]
+},
+{
+"word": "turn into",
+"pos": "熟",
+"meaning": "〜に変わる、〜になる",
+"ipa": "",
+"example": "The caterpillar will turn into a beautiful butterfly soon.",
+"form": "turn into",
+"example_ja": "その毛虫はもうすぐ美しい蝶に変わる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜に出くわす",
+"〜に頼る"
+],
+"de": [
+"turn out",
+"turn over",
+"turn up"
+]
+},
+{
+"word": "turn around",
+"pos": "熟",
+"meaning": "向きを変える、〜を好転させる",
+"ipa": "",
+"example": "The driver turned around when he realized the road was closed.",
+"form": "turned around",
+"example_ja": "道が閉鎖されていると気づいて、運転手は向きを変えた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜を消す",
+"〜を引き渡す"
+],
+"de": [
+"turn away",
+"turn over",
+"turn up"
+]
+},
+{
+"word": "turn away",
+"pos": "熟",
+"meaning": "〜を追い返す、顔をそむける",
+"ipa": "",
+"example": "The guard turned away anyone without a ticket at the gate.",
+"form": "turned away",
+"example_ja": "警備員は入口でチケットのない人を追い返した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を好転させる",
+"〜をつける"
+],
+"de": [
+"turn around",
+"turn down",
+"turn out"
+]
+},
+{
+"word": "turn back",
+"pos": "熟",
+"meaning": "引き返す、〜を引き返させる",
+"ipa": "",
+"example": "The climbers turned back because of the heavy snow.",
+"form": "turned back",
+"example_ja": "激しい雪のため登山者たちは引き返した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜を作動させる",
+"〜を提出する"
+],
+"de": [
+"turn out",
+"turn up",
+"turn down"
+]
+},
+{
+"word": "turn to someone",
+"pos": "熟",
+"meaning": "〜に頼る、〜に助けを求める",
+"ipa": "",
+"example": "When I was in trouble, I turned to my older brother.",
+"form": "turned to my older brother",
+"example_ja": "困ったとき、私は兄に助けを求めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に変わる",
+"〜に背を向ける",
+"〜に出くわす"
+],
+"de": [
+"turn out well",
+"turn back",
+"turn a blind eye to"
+]
+},
+{
+"word": "turn out to be",
+"pos": "熟",
+"meaning": "〜であると判明する",
+"ipa": "",
+"example": "The rumor turned out to be completely false in the end.",
+"form": "turned out to be",
+"example_ja": "そのうわさは結局まったくの嘘だと分かった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜になりたがる",
+"〜を断る",
+"〜であり続ける"
+],
+"de": [
+"turn in a report",
+"turn one's back on",
+"turn out the light"
+]
+},
+{
+"word": "turn one's back on",
+"pos": "熟",
+"meaning": "〜に背を向ける、〜を見捨てる",
+"ipa": "",
+"example": "He would never turn his back on a friend in need.",
+"form": "turn his back on",
+"example_ja": "彼は困っている友人を決して見捨てたりしない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を振り返る",
+"〜を後押しする",
+"〜に頼る"
+],
+"de": [
+"turn a blind eye to",
+"turn out to be",
+"turn in a report"
+]
+},
+{
+"word": "turn a blind eye to",
+"pos": "熟",
+"meaning": "〜を見て見ぬふりをする",
+"ipa": "",
+"example": "The manager turned a blind eye to the small mistakes.",
+"form": "turned a blind eye to",
+"example_ja": "部長はそのささいなミスを見て見ぬふりをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を細かく調べる",
+"〜に目を光らせる",
+"〜に注意を払う"
+],
+"de": [
+"turn a deaf ear to",
+"turn over a new leaf",
+"turn in"
+]
+},
+{
+"word": "turn over a new leaf",
+"pos": "熟",
+"meaning": "心を入れ替える、新規まき直しをする",
+"ipa": "",
+"example": "After the failure, he decided to turn over a new leaf.",
+"form": "turn over a new leaf",
+"example_ja": "失敗のあと、彼は心を入れ替えることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"本のページをめくる",
+"落ち葉を集める",
+"〜を見て見ぬふりをする"
+],
+"de": [
+"turn a blind eye to",
+"turn a deaf ear to",
+"turn into"
+]
+},
+{
+"word": "turn a deaf ear to",
+"pos": "熟",
+"meaning": "〜に耳を貸さない",
+"ipa": "",
+"example": "The mayor turned a deaf ear to the citizens' complaints.",
+"form": "turned a deaf ear to",
+"example_ja": "市長は市民の苦情に耳を貸さなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜をよく聞く",
+"〜を見て見ぬふりをする",
+"〜に背を向ける"
+],
+"de": [
+"turn a blind eye to",
+"turn one's back on",
+"turn over a new leaf"
+]
+},
+{
+"word": "run out of",
+"pos": "熟",
+"meaning": "〜を使い果たす、〜がなくなる",
+"ipa": "",
+"example": "We ran out of milk, so I went to the store.",
+"form": "ran out of",
+"example_ja": "牛乳を切らしたので、私は店に行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に出くわす",
+"〜から逃げ出す",
+"〜を経営する"
+],
+"de": [
+"run into",
+"run away from",
+"run short of"
+]
+},
+{
+"word": "run into",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜にぶつかる",
+"ipa": "",
+"example": "I ran into my old teacher at the station yesterday.",
+"form": "ran into",
+"example_ja": "昨日、駅で昔の先生にばったり会った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜から逃げる",
+"〜を追いかける"
+],
+"de": [
+"run out of",
+"run over",
+"run after"
+]
+},
+{
+"word": "run away",
+"pos": "熟",
+"meaning": "逃げ出す、家出する",
+"ipa": "",
+"example": "The boy ran away from home after the quarrel.",
+"form": "ran away",
+"example_ja": "その少年はけんかのあと家出した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を轢く",
+"〜を運営する"
+],
+"de": [
+"run out",
+"run over",
+"run for"
+]
+},
+{
+"word": "run over",
+"pos": "熟",
+"meaning": "〜を轢く、〜にざっと目を通す",
+"ipa": "",
+"example": "Be careful not to run over the cat in the road.",
+"form": "run over",
+"example_ja": "道路にいる猫を轢かないよう気をつけて。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に偶然出会う",
+"〜から逃げる",
+"〜を使い果たす"
+],
+"de": [
+"run into",
+"run away",
+"run after"
+]
+},
+{
+"word": "run after",
+"pos": "熟",
+"meaning": "〜を追いかける",
+"ipa": "",
+"example": "The dog ran after the boy on the bicycle.",
+"form": "ran after",
+"example_ja": "その犬は自転車に乗った少年を追いかけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に偶然出会う",
+"〜を轢く",
+"〜から逃げる"
+],
+"de": [
+"run away",
+"run for",
+"run into"
+]
+},
+{
+"word": "run down",
+"pos": "熟",
+"meaning": "〜を轢く、〜をけなす、(電池が)切れる",
+"ipa": "",
+"example": "The battery ran down while I was taking pictures.",
+"form": "ran down",
+"example_ja": "写真を撮っている間に電池が切れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に立候補する",
+"〜を使い果たす",
+"〜に偶然出会う"
+],
+"de": [
+"run up",
+"run after",
+"run for"
+]
+},
+{
+"word": "run for",
+"pos": "熟",
+"meaning": "〜に立候補する",
+"ipa": "",
+"example": "She decided to run for class president this year.",
+"form": "run for",
+"example_ja": "彼女は今年、学級委員長に立候補することにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を追いかける",
+"〜のために走る練習をする",
+"〜から逃げる"
+],
+"de": [
+"run after",
+"run into",
+"run away"
+]
+},
+{
+"word": "run across",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜を偶然見つける",
+"ipa": "",
+"example": "I ran across an interesting article while searching online.",
+"form": "ran across",
+"example_ja": "ネットで検索中に面白い記事を偶然見つけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を横断して走る",
+"〜を使い果たす",
+"〜を轢く"
+],
+"de": [
+"run over",
+"run out of",
+"run up"
+]
+},
+{
+"word": "run through",
+"pos": "熟",
+"meaning": "〜にざっと目を通す、〜を突き抜ける",
+"ipa": "",
+"example": "Let's run through the schedule once more before the meeting.",
+"form": "run through",
+"example_ja": "会議の前にもう一度予定をざっと確認しましょう。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜に立候補する",
+"〜を追いかける"
+],
+"de": [
+"run into",
+"run away",
+"run down"
+]
+},
+{
+"word": "run up",
+"pos": "熟",
+"meaning": "(借金など)をためる、駆け上がる",
+"ipa": "",
+"example": "He ran up a huge debt by using his credit card too much.",
+"form": "ran up",
+"example_ja": "彼はクレジットカードを使いすぎて多額の借金を作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を轢く",
+"〜に立候補する"
+],
+"de": [
+"run down",
+"run out",
+"run into"
+]
+},
+{
+"word": "run away with",
+"pos": "熟",
+"meaning": "〜を持ち逃げする、〜に圧倒される",
+"ipa": "",
+"example": "The thief ran away with all the money in the safe.",
+"form": "ran away with",
+"example_ja": "泥棒は金庫の中の金をすべて持ち逃げした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と駆け比べをする",
+"〜を追いかける",
+"〜に偶然出会う"
+],
+"de": [
+"run after",
+"run an errand",
+"run out of"
+]
+},
+{
+"word": "run short of",
+"pos": "熟",
+"meaning": "〜が不足する",
+"ipa": "",
+"example": "We are running short of time, so let's hurry.",
+"form": "running short of",
+"example_ja": "時間が足りなくなってきているので、急ごう。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を使い果たした",
+"〜を短くする",
+"〜に偶然出会う"
+],
+"de": [
+"run out",
+"run into",
+"run out of"
+]
+},
+{
+"word": "run a business",
+"pos": "熟",
+"meaning": "事業を経営する",
+"ipa": "",
+"example": "His parents run a small business in the town.",
+"form": "run a small business",
+"example_ja": "彼の両親は町で小さな事業を営んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"事業に失敗する",
+"事業を売却する",
+"事業を始める準備をする"
+],
+"de": [
+"run a risk",
+"run into debt",
+"run away from"
+]
+},
+{
+"word": "run in the family",
+"pos": "熟",
+"meaning": "(特徴などが)家系に遺伝する",
+"ipa": "",
+"example": "Musical talent runs in the family on my mother's side.",
+"form": "runs in the family",
+"example_ja": "音楽の才能は母方の家系に受け継がれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"家族の間で口論になる",
+"家族を養う",
+"家族で走る"
+],
+"de": [
+"run out of time",
+"run for one's life",
+"run out of steam"
+]
+},
+{
+"word": "pass away",
+"pos": "熟",
+"meaning": "亡くなる",
+"ipa": "",
+"example": "My grandfather passed away peacefully last winter.",
+"form": "passed away",
+"example_ja": "祖父は昨冬、安らかに亡くなった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を通り過ぎる",
+"〜を手渡す",
+"気絶する"
+],
+"de": [
+"pass out",
+"pass by",
+"pass on"
+]
+},
+{
+"word": "pass by",
+"pos": "熟",
+"meaning": "〜のそばを通り過ぎる、〜を見過ごす",
+"ipa": "",
+"example": "Many people passed by without noticing the little shop.",
+"form": "passed by",
+"example_ja": "多くの人がその小さな店に気づかず通り過ぎた。",
+"level": 1,
+"derived": [],
+"dj": [
+"亡くなる",
+"〜を回覧する",
+"〜を断る"
+],
+"de": [
+"pass away",
+"pass over",
+"pass out"
+]
+},
+{
+"word": "pass on",
+"pos": "熟",
+"meaning": "〜を伝える、〜を次の人に渡す",
+"ipa": "",
+"example": "Please pass on my thanks to your parents.",
+"form": "pass on",
+"example_ja": "ご両親によろしくお礼をお伝えください。",
+"level": 2,
+"derived": [],
+"dj": [
+"亡くなる",
+"気絶する",
+"〜を通り過ぎる"
+],
+"de": [
+"pass out",
+"pass up",
+"pass away"
+]
+},
+{
+"word": "pass out",
+"pos": "熟",
+"meaning": "気絶する、〜を配る",
+"ipa": "",
+"example": "He nearly passed out from the heat during the match.",
+"form": "passed out",
+"example_ja": "彼は試合中、暑さで気絶しそうになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"亡くなる",
+"〜を伝える",
+"〜を見送る"
+],
+"de": [
+"pass away",
+"pass on",
+"pass by"
+]
+},
+{
+"word": "pass down",
+"pos": "熟",
+"meaning": "〜を代々伝える",
+"ipa": "",
+"example": "The recipe has been passed down in our family for years.",
+"form": "passed down",
+"example_ja": "そのレシピは我が家で何代にもわたり受け継がれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通り過ぎる",
+"〜を断る",
+"〜を配る"
+],
+"de": [
+"pass by",
+"pass away",
+"pass up"
+]
+},
+{
+"word": "pass through",
+"pos": "熟",
+"meaning": "〜を通り抜ける、〜を経験する",
+"ipa": "",
+"example": "The train passes through a long tunnel before reaching the city.",
+"form": "passes through",
+"example_ja": "その列車は市に着く前に長いトンネルを通り抜ける。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見過ごす",
+"〜に合格する",
+"〜を手渡す"
+],
+"de": [
+"pass over",
+"pass out",
+"pass on"
+]
+},
+{
+"word": "pass over",
+"pos": "熟",
+"meaning": "〜を見逃す、〜を無視する",
+"ipa": "",
+"example": "The company passed over him for the promotion again.",
+"form": "passed over",
+"example_ja": "会社はまたしても彼を昇進の対象から外した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を乗り越える",
+"〜を手渡す",
+"〜に合格する"
+],
+"de": [
+"pass by",
+"pass on",
+"pass away"
+]
+},
+{
+"word": "pass around",
+"pos": "熟",
+"meaning": "〜を回覧する、〜を順に回す",
+"ipa": "",
+"example": "Please pass around these handouts to everyone in the row.",
+"form": "pass around",
+"example_ja": "このプリントを列の全員に回してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を通り抜ける",
+"〜を断る",
+"〜を見逃す"
+],
+"de": [
+"pass out",
+"pass over",
+"pass by"
+]
+},
+{
+"word": "pass for",
+"pos": "熟",
+"meaning": "〜として通用する",
+"ipa": "",
+"example": "With that beard, he could pass for a professor.",
+"form": "pass for",
+"example_ja": "そのひげなら、彼は教授で通用するだろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の代わりに合格する",
+"〜を見逃す",
+"〜のために手渡す"
+],
+"de": [
+"pass by",
+"pass on",
+"pass out"
+]
+},
+{
+"word": "pass up",
+"pos": "熟",
+"meaning": "(機会)を逃す、〜を見送る",
+"ipa": "",
+"example": "I couldn't pass up such a great opportunity to study abroad.",
+"form": "pass up",
+"example_ja": "留学というこんなに素晴らしい機会を見送ることはできなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を伝える",
+"〜を配る",
+"〜を通り抜ける"
+],
+"de": [
+"pass out",
+"pass down",
+"pass through"
+]
+},
+{
+"word": "pass the time",
+"pos": "熟",
+"meaning": "時間をつぶす",
+"ipa": "",
+"example": "We played cards to pass the time while waiting for the train.",
+"form": "pass the time",
+"example_ja": "電車を待つ間、私たちは時間をつぶすためにトランプをした。",
+"level": 2,
+"derived": [],
+"dj": [
+"時刻を知らせる",
+"時間を守る",
+"時間に遅れる"
+],
+"de": [
+"pass an exam",
+"pass judgment on",
+"pass the salt"
+]
+},
+{
+"word": "pass judgment on",
+"pos": "熟",
+"meaning": "〜に判断を下す、〜を批判する",
+"ipa": "",
+"example": "It is unfair to pass judgment on people you hardly know.",
+"form": "pass judgment on",
+"example_ja": "ほとんど知らない人を批判するのは不公平だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を裁判にかける",
+"〜を見逃す",
+"〜に判決を待つ"
+],
+"de": [
+"pass on",
+"pass an exam",
+"pass the buck"
+]
+},
+{
+"word": "bring up",
+"pos": "熟",
+"meaning": "〜を育てる、(話題)を持ち出す",
+"ipa": "",
+"example": "She was brought up by her grandparents in the countryside.",
+"form": "brought up",
+"example_ja": "彼女は田舎で祖父母に育てられた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を持ち帰る",
+"〜を引き起こす",
+"〜を連れてくる"
+],
+"de": [
+"bring about",
+"bring in",
+"bring down"
+]
+},
+{
+"word": "bring about",
+"pos": "熟",
+"meaning": "〜を引き起こす",
+"ipa": "",
+"example": "The new law brought about many changes in people's lives.",
+"form": "brought about",
+"example_ja": "その新法は人々の生活に多くの変化をもたらした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を持ち帰る",
+"〜について話し合う"
+],
+"de": [
+"bring up",
+"bring forward",
+"bring along"
+]
+},
+{
+"word": "bring back",
+"pos": "熟",
+"meaning": "〜を返す、〜を思い出させる",
+"ipa": "",
+"example": "This song always brings back memories of my school days.",
+"form": "brings back",
+"example_ja": "この歌を聞くといつも学生時代の思い出がよみがえる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を引き起こす",
+"〜を持ち出す",
+"〜を発表する"
+],
+"de": [
+"bring up",
+"bring out",
+"bring down"
+]
+},
+{
+"word": "bring down",
+"pos": "熟",
+"meaning": "〜を倒す、〜を下げる",
+"ipa": "",
+"example": "The new policy helped bring down the price of rice.",
+"form": "bring down",
+"example_ja": "新しい政策は米の値段を下げるのに役立った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を引き起こす",
+"〜を持ち込む"
+],
+"de": [
+"bring up",
+"bring in",
+"bring about"
+]
+},
+{
+"word": "bring in",
+"pos": "熟",
+"meaning": "〜を導入する、〜を稼ぐ",
+"ipa": "",
+"example": "The school brought in a new system for online classes.",
+"form": "brought in",
+"example_ja": "学校はオンライン授業の新しい制度を導入した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を引き起こす",
+"〜を取り戻す"
+],
+"de": [
+"bring up",
+"bring out",
+"bring on"
+]
+},
+{
+"word": "bring out",
+"pos": "熟",
+"meaning": "〜を出す、〜を引き出す",
+"ipa": "",
+"example": "The company will bring out a new smartphone next month.",
+"form": "bring out",
+"example_ja": "その会社は来月、新しいスマートフォンを発売する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜を導入する",
+"〜を倒す"
+],
+"de": [
+"bring in",
+"bring down",
+"bring forward"
+]
+},
+{
+"word": "bring together",
+"pos": "熟",
+"meaning": "〜を集める、〜を結びつける",
+"ipa": "",
+"example": "The festival brings together people from all over the world.",
+"form": "brings together",
+"example_ja": "その祭りは世界中の人々を一堂に集める。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を引き離す",
+"〜を育てる",
+"〜を引き起こす"
+],
+"de": [
+"bring along",
+"bring up",
+"bring in"
+]
+},
+{
+"word": "bring along",
+"pos": "熟",
+"meaning": "〜を連れて(持って)くる",
+"ipa": "",
+"example": "You can bring along a friend to the concert if you like.",
+"form": "bring along",
+"example_ja": "よければコンサートに友人を連れてきてもいいですよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を引き起こす",
+"〜を育てる",
+"〜を返す"
+],
+"de": [
+"bring together",
+"bring about",
+"bring up"
+]
+},
+{
+"word": "bring on",
+"pos": "熟",
+"meaning": "〜を引き起こす、〜をもたらす",
+"ipa": "",
+"example": "Stress can bring on headaches and other health problems.",
+"form": "bring on",
+"example_ja": "ストレスは頭痛やその他の健康問題を引き起こすことがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を連れてくる",
+"〜を育てる",
+"〜を返す"
+],
+"de": [
+"bring in",
+"bring around",
+"bring along"
+]
+},
+{
+"word": "bring forward",
+"pos": "熟",
+"meaning": "〜を前倒しにする、〜を提案する",
+"ipa": "",
+"example": "They decided to bring forward the meeting by two days.",
+"form": "bring forward",
+"example_ja": "彼らは会議を2日前倒しすることに決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を延期する",
+"〜を連れてくる",
+"〜を引き起こす"
+],
+"de": [
+"bring back",
+"bring along",
+"bring up"
+]
+},
+{
+"word": "bring around",
+"pos": "熟",
+"meaning": "〜を説得して考えを変えさせる、〜を意識回復させる",
+"ipa": "",
+"example": "It took hours to bring him around to our plan.",
+"form": "bring him around",
+"example_ja": "彼を私たちの計画に賛成させるのに何時間もかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を連れてくる",
+"〜を持ち帰る",
+"〜を育てる"
+],
+"de": [
+"bring up",
+"bring about",
+"bring down"
+]
+},
+{
+"word": "bring to mind",
+"pos": "熟",
+"meaning": "〜を思い出させる",
+"ipa": "",
+"example": "The smell of the sea brings to mind my childhood trips.",
+"form": "brings to mind",
+"example_ja": "海の香りは子供の頃の旅行を思い出させる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を心配させる",
+"〜を連れてくる",
+"〜を引き起こす"
+],
+"de": [
+"bring down",
+"bring forward",
+"change one's mind"
+]
+},
+{
+"word": "bring something to an end",
+"pos": "熟",
+"meaning": "〜を終わらせる",
+"ipa": "",
+"example": "The two countries agreed to bring the war to an end.",
+"form": "bring the war to an end",
+"example_ja": "両国は戦争を終わらせることで合意した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を始める",
+"〜を延長する",
+"〜を端に置く"
+],
+"de": [
+"bring out the best in",
+"bring up a child",
+"bring home the bacon"
+]
+},
+{
+"word": "carry out",
+"pos": "熟",
+"meaning": "〜を実行する、〜を遂行する",
+"ipa": "",
+"example": "The scientists carried out an experiment on plant growth.",
+"form": "carried out",
+"example_ja": "科学者たちは植物の成長に関する実験を行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を運び出す",
+"〜を続ける",
+"〜を持ち越す"
+],
+"de": [
+"carry over",
+"carry through",
+"carry off"
+]
+},
+{
+"word": "carry on",
+"pos": "熟",
+"meaning": "〜を続ける、続行する",
+"ipa": "",
+"example": "Please carry on with your work while I answer the phone.",
+"form": "carry on",
+"example_ja": "私が電話に出る間、仕事を続けてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を実行する",
+"〜を運び去る",
+"〜を持ち越す"
+],
+"de": [
+"carry over",
+"carry through",
+"carry weight"
+]
+},
+{
+"word": "carry on with",
+"pos": "熟",
+"meaning": "〜を続ける",
+"ipa": "",
+"example": "Despite the rain, they carried on with the baseball game.",
+"form": "carried on with",
+"example_ja": "雨にもかかわらず、彼らは野球の試合を続けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を中止する",
+"〜を実行する",
+"〜を運ぶ"
+],
+"de": [
+"carry over",
+"carry a baby",
+"be satisfied with"
+]
+},
+{
+"word": "carry over",
+"pos": "熟",
+"meaning": "〜を持ち越す、〜を繰り越す",
+"ipa": "",
+"example": "You can carry over unused vacation days to next year.",
+"form": "carry over",
+"example_ja": "使わなかった休暇は来年に持ち越せる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を実行する",
+"〜を続ける",
+"〜を運び出す"
+],
+"de": [
+"carry on",
+"carry out",
+"carry through"
+]
+},
+{
+"word": "carry off",
+"pos": "熟",
+"meaning": "〜をやってのける、〜を運び去る",
+"ipa": "",
+"example": "She carried off the difficult speech without any mistakes.",
+"form": "carried off",
+"example_ja": "彼女は難しいスピーチをミスなくやってのけた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を続ける",
+"〜を持ち越す",
+"〜を中止する"
+],
+"de": [
+"carry out",
+"carry weight",
+"carry through"
+]
+},
+{
+"word": "carry through",
+"pos": "熟",
+"meaning": "〜をやり遂げる、〜を切り抜けさせる",
+"ipa": "",
+"example": "He carried through his plan despite strong opposition.",
+"form": "carried through",
+"example_ja": "彼は強い反対にもかかわらず計画をやり遂げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を持ち越す",
+"〜を運び去る",
+"〜を通り抜ける"
+],
+"de": [
+"carry over",
+"carry off",
+"carry on"
+]
+},
+{
+"word": "carry weight",
+"pos": "熟",
+"meaning": "重みを持つ、影響力がある",
+"ipa": "",
+"example": "Her opinion carries weight in the committee.",
+"form": "carries weight",
+"example_ja": "委員会では彼女の意見は重みがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"体重を支える",
+"重い荷物を運ぶ",
+"重さを量る"
+],
+"de": [
+"carry out",
+"carry off",
+"carry on"
+]
+},
+{
+"word": "be carried away",
+"pos": "熟",
+"meaning": "夢中になる、我を忘れる",
+"ipa": "",
+"example": "I was carried away by the music and forgot the time.",
+"form": "was carried away",
+"example_ja": "私は音楽に夢中になって時間を忘れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"連れ去られる",
+"運び出される",
+"気絶する"
+],
+"de": [
+"be involved in",
+"be bound to",
+"be off duty"
+]
+},
+{
+"word": "hand in",
+"pos": "熟",
+"meaning": "〜を提出する",
+"ipa": "",
+"example": "Students must hand in their homework before class starts.",
+"form": "hand in",
+"example_ja": "生徒は授業開始前に宿題を提出しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を配る",
+"〜を手渡す",
+"〜を伝える"
+],
+"de": [
+"hand out",
+"hand over",
+"hand down"
+]
+},
+{
+"word": "hand out",
+"pos": "熟",
+"meaning": "〜を配る",
+"ipa": "",
+"example": "The teacher handed out the test papers to the students.",
+"form": "handed out",
+"example_ja": "先生は生徒たちに試験用紙を配った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を引き渡す",
+"〜を代々伝える"
+],
+"de": [
+"hand in",
+"hand over",
+"hand down"
+]
+},
+{
+"word": "hand over",
+"pos": "熟",
+"meaning": "〜を引き渡す",
+"ipa": "",
+"example": "The suspect handed over the keys to the police.",
+"form": "handed over",
+"example_ja": "容疑者は鍵を警察に引き渡した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を配る",
+"〜を受け取る"
+],
+"de": [
+"hand in",
+"hand out",
+"hand back"
+]
+},
+{
+"word": "hand down",
+"pos": "熟",
+"meaning": "〜を後世に伝える、〜を下の者に譲る",
+"ipa": "",
+"example": "Stories were handed down from generation to generation.",
+"form": "were handed down",
+"example_ja": "物語は世代から世代へと語り継がれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を配る",
+"〜を引き渡す"
+],
+"de": [
+"hand in",
+"hand out",
+"hand back"
+]
+},
+{
+"word": "hand back",
+"pos": "熟",
+"meaning": "〜を返却する",
+"ipa": "",
+"example": "The teacher handed back the essays with her comments.",
+"form": "handed back",
+"example_ja": "先生は感想を添えて作文を返却した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を配る",
+"〜を後ろに回す"
+],
+"de": [
+"hand in",
+"hand over",
+"hand out"
+]
+},
+{
+"word": "hand in hand",
+"pos": "熟",
+"meaning": "手を取り合って、協力して",
+"ipa": "",
+"example": "The couple walked hand in hand along the beach.",
+"form": "hand in hand",
+"example_ja": "そのカップルは手をつないで浜辺を歩いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"手を貸して",
+"手を離して",
+"手際よく"
+],
+"de": [
+"hand over",
+"hand in",
+"be at hand"
+]
+},
+{
+"word": "try one's hand at",
+"pos": "熟",
+"meaning": "〜に挑戦してみる",
+"ipa": "",
+"example": "I'd like to try my hand at painting this summer.",
+"form": "try my hand at",
+"example_ja": "今年の夏は絵を描くことに挑戦してみたい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の手伝いをする",
+"〜に手を出して失敗する",
+"〜を手で触る"
+],
+"de": [
+"try out",
+"try on",
+"take a look at"
+]
+},
+{
+"word": "get out of hand",
+"pos": "熟",
+"meaning": "手に負えなくなる",
+"ipa": "",
+"example": "The party got out of hand and the neighbors complained.",
+"form": "got out of hand",
+"example_ja": "パーティーは手に負えなくなり、近所の人が苦情を言った。",
+"level": 3,
+"derived": [],
+"dj": [
+"手が空く",
+"手元から離れる",
+"手に入る"
+],
+"de": [
+"get in the way",
+"get in touch with",
+"get along well with"
+]
+},
+{
+"word": "at hand",
+"pos": "熟",
+"meaning": "手近に、間近に",
+"ipa": "",
+"example": "Keep a dictionary at hand while you study English.",
+"form": "at hand",
+"example_ja": "英語を勉強するときは辞書を手元に置いておきなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"手伝って",
+"手を取り合って",
+"自由に使って"
+],
+"de": [
+"out of hand",
+"at worst",
+"at fault"
+]
+},
+{
+"word": "out of hand",
+"pos": "熟",
+"meaning": "手に負えない、即座に",
+"ipa": "",
+"example": "The teacher rejected the idea out of hand.",
+"form": "out of hand",
+"example_ja": "先生はその案を即座に却下した。",
+"level": 3,
+"derived": [],
+"dj": [
+"手伝って",
+"手近に",
+"手を取り合って"
+],
+"de": [
+"at hand",
+"by hand",
+"out of date"
+]
+},
+{
+"word": "send for",
+"pos": "熟",
+"meaning": "〜を呼びにやる、〜を取り寄せる",
+"ipa": "",
+"example": "The nurse sent for a doctor right away.",
+"form": "sent for",
+"example_ja": "看護師はすぐに医者を呼びにやった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を送り返す",
+"〜を見送る",
+"〜に向けて送る"
+],
+"de": [
+"send out",
+"send off",
+"send in"
+]
+},
+{
+"word": "send off",
+"pos": "熟",
+"meaning": "〜を送り出す、〜を発送する",
+"ipa": "",
+"example": "We went to the airport to send off our friend.",
+"form": "send off",
+"example_ja": "私たちは友人を見送りに空港へ行った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を呼びにやる",
+"〜を提出する",
+"〜を取り寄せる"
+],
+"de": [
+"send for",
+"send away",
+"send up"
+]
+},
+{
+"word": "send out",
+"pos": "熟",
+"meaning": "〜を発送する、〜を放つ",
+"ipa": "",
+"example": "The school sent out invitations to all the parents.",
+"form": "sent out",
+"example_ja": "学校はすべての保護者に招待状を発送した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を取り寄せる",
+"〜を見送る",
+"〜を送り返す"
+],
+"de": [
+"send for",
+"send in",
+"send word"
+]
+},
+{
+"word": "send in",
+"pos": "熟",
+"meaning": "〜を送付する、〜を提出する",
+"ipa": "",
+"example": "Please send in your application before the end of May.",
+"form": "send in",
+"example_ja": "5月末までに申込書を提出してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を発送する",
+"〜を呼びにやる",
+"〜を見送る"
+],
+"de": [
+"send out",
+"send for",
+"send away"
+]
+},
+{
+"word": "send back",
+"pos": "熟",
+"meaning": "〜を送り返す、〜を返送する",
+"ipa": "",
+"example": "I had to send back the shoes because they were too small.",
+"form": "send back",
+"example_ja": "靴が小さすぎたので返送しなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を呼びにやる",
+"〜を見送る",
+"〜を提出する"
+],
+"de": [
+"send away",
+"send in",
+"send up"
+]
+},
+{
+"word": "send away",
+"pos": "熟",
+"meaning": "〜を追い払う、〜を遠くへやる",
+"ipa": "",
+"example": "His parents sent him away to a boarding school.",
+"form": "sent him away",
+"example_ja": "両親は彼を寄宿学校へ行かせた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見送る",
+"〜を返送する",
+"〜を取り寄せる"
+],
+"de": [
+"send off",
+"send back",
+"send out"
+]
+},
+{
+"word": "send word",
+"pos": "熟",
+"meaning": "知らせを送る、伝言する",
+"ipa": "",
+"example": "She sent word that she would arrive a little late.",
+"form": "sent word",
+"example_ja": "彼女は少し遅れて着くと知らせてきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"言葉を発する",
+"約束を守る",
+"言葉を取り消す"
+],
+"de": [
+"send away",
+"send up",
+"send in"
+]
+},
+{
+"word": "throw away",
+"pos": "熟",
+"meaning": "〜を捨てる、(機会)を無駄にする",
+"ipa": "",
+"example": "Don't throw away those old books; I want them.",
+"form": "throw away",
+"example_ja": "その古い本を捨てないで。私がほしい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を投げ返す",
+"〜を吐く",
+"〜を放り出す"
+],
+"de": [
+"throw up",
+"throw back",
+"throw together"
+]
+},
+{
+"word": "throw up",
+"pos": "熟",
+"meaning": "吐く、〜を急いで作る",
+"ipa": "",
+"example": "He felt sick and threw up on the way home.",
+"form": "threw up",
+"example_ja": "彼は気分が悪くなり、帰り道で吐いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を追い出す",
+"〜を投げ返す"
+],
+"de": [
+"throw away",
+"throw out",
+"throw off"
+]
+},
+{
+"word": "throw out",
+"pos": "熟",
+"meaning": "〜を捨てる、〜を追い出す",
+"ipa": "",
+"example": "I threw out all the old magazines to make some room.",
+"form": "threw out",
+"example_ja": "場所を空けるため古い雑誌をすべて捨てた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を吐く",
+"〜を投げ返す",
+"〜を催す"
+],
+"de": [
+"throw up",
+"throw together",
+"throw back"
+]
+},
+{
+"word": "throw off",
+"pos": "熟",
+"meaning": "〜を振り払う、〜を脱ぎ捨てる",
+"ipa": "",
+"example": "It took him a week to throw off his cold.",
+"form": "throw off",
+"example_ja": "彼が風邪を治すのに1週間かかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を吐く",
+"〜を催す"
+],
+"de": [
+"throw up",
+"throw together",
+"throw back"
+]
+},
+{
+"word": "throw in the towel",
+"pos": "熟",
+"meaning": "降参する、あきらめる",
+"ipa": "",
+"example": "After three failed attempts, he finally threw in the towel.",
+"form": "threw in the towel",
+"example_ja": "3回失敗して、彼はとうとうあきらめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"タオルを洗う",
+"汗をぬぐう",
+"気持ちを切り替える"
+],
+"de": [
+"drop the ball",
+"throw off",
+"throw up"
+]
+},
+{
+"word": "throw a party",
+"pos": "熟",
+"meaning": "パーティーを開く",
+"ipa": "",
+"example": "We are going to throw a party for her birthday.",
+"form": "throw a party",
+"example_ja": "私たちは彼女の誕生日にパーティーを開く予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"パーティーに参加する",
+"パーティーを中止する",
+"パーティーを抜け出す"
+],
+"de": [
+"throw oneself into",
+"throw light on",
+"throw a ball"
+]
+},
+{
+"word": "throw light on",
+"pos": "熟",
+"meaning": "〜を解明する、〜に光を当てる",
+"ipa": "",
+"example": "The new evidence threw light on the mystery of the fire.",
+"form": "threw light on",
+"example_ja": "新しい証拠はその火事の謎を解明する手がかりとなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を明るくつける",
+"〜を軽く投げる",
+"〜を軽視する"
+],
+"de": [
+"throw a party",
+"throw a ball",
+"throw oneself into"
+]
+},
+{
+"word": "throw oneself into",
+"pos": "熟",
+"meaning": "〜に没頭する、〜に打ち込む",
+"ipa": "",
+"example": "She threw herself into her studies to pass the exam.",
+"form": "threw herself into",
+"example_ja": "彼女は試験に受かるため勉強に没頭した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に飛び込んで自殺する",
+"〜を軽視する",
+"〜から逃げ出す"
+],
+"de": [
+"throw a ball",
+"throw light on",
+"throw a party"
+]
+},
+{
+"word": "throw together",
+"pos": "熟",
+"meaning": "〜を急ごしらえする",
+"ipa": "",
+"example": "I threw together a quick dinner from what was in the fridge.",
+"form": "threw together",
+"example_ja": "冷蔵庫にあるもので簡単な夕食を急いで作った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を一緒に捨てる",
+"〜を集める",
+"〜を引き離す"
+],
+"de": [
+"bring together",
+"throw out",
+"throw off"
+]
+},
+{
+"word": "throw back",
+"pos": "熟",
+"meaning": "〜を投げ返す",
+"ipa": "",
+"example": "The boy threw back the ball to the other team.",
+"form": "threw back",
+"example_ja": "少年はボールを相手チームに投げ返した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を吐く",
+"〜を追い出す"
+],
+"de": [
+"throw away",
+"throw up",
+"throw out"
+]
+},
+{
+"word": "turn out well",
+"pos": "熟",
+"meaning": "うまくいく",
+"ipa": "",
+"example": "I hope everything turns out well for you in the end.",
+"form": "turns out well",
+"example_ja": "結局すべてがあなたにとってうまくいくよう願っています。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をうまく消す",
+"〜をよく断る",
+"よく人が集まる"
+],
+"de": [
+"turn to someone",
+"turn in a report",
+"turn away"
+]
+},
+{
+"word": "run out",
+"pos": "熟",
+"meaning": "尽きる、期限が切れる",
+"ipa": "",
+"example": "Our time is running out, so we have to decide now.",
+"form": "running out",
+"example_ja": "時間がなくなってきているので、今決めなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"逃げ出す",
+"〜に出くわす",
+"〜を轢く"
+],
+"de": [
+"run away",
+"run into",
+"run over"
+]
+},
+{
+"word": "run into debt",
+"pos": "熟",
+"meaning": "借金を背負う",
+"ipa": "",
+"example": "Many students run into debt to pay for college.",
+"form": "run into debt",
+"example_ja": "大学の学費を払うために借金を背負う学生は多い。",
+"level": 3,
+"derived": [],
+"dj": [
+"借金を返す",
+"借金を貸す",
+"借金から逃げる"
+],
+"de": [
+"run away from",
+"run out of",
+"run short of"
+]
+},
+{
+"word": "bring up a topic",
+"pos": "熟",
+"meaning": "話題を持ち出す",
+"ipa": "",
+"example": "Nobody wanted to bring up a topic that might upset her.",
+"form": "bring up a topic",
+"example_ja": "誰も彼女を動揺させそうな話題を持ち出したくなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"話題を変える",
+"話題を終わらせる",
+"話題を避ける"
+],
+"de": [
+"bring up a child",
+"bring home the bacon",
+"bring forward"
+]
+},
+{
+"word": "hand on",
+"pos": "熟",
+"meaning": "〜を次へ渡す、〜を伝える",
+"ipa": "",
+"example": "Please read the notice and hand it on to the next person.",
+"form": "hand it on",
+"example_ja": "お知らせを読んだら次の人に回してください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を配る",
+"〜を引き渡す"
+],
+"de": [
+"hand in",
+"hand out",
+"hand back"
+]
+},
+{
+"word": "send up",
+"pos": "熟",
+"meaning": "〜を打ち上げる、〜をからかう",
+"ipa": "",
+"example": "The space agency will send up a new satellite next year.",
+"form": "send up",
+"example_ja": "宇宙機関は来年、新しい衛星を打ち上げる予定だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を送り返す",
+"〜を呼びにやる",
+"〜を発送する"
+],
+"de": [
+"send off",
+"send out",
+"send back"
+]
+},
+{
+"word": "pass the buck",
+"pos": "熟",
+"meaning": "責任を転嫁する",
+"ipa": "",
+"example": "Don't pass the buck; admit that you made the mistake.",
+"form": "pass the buck",
+"example_ja": "責任転嫁しないで、自分のミスだと認めなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"お金を手渡す",
+"お金を貸す",
+"お金を節約する"
+],
+"de": [
+"pass the time",
+"pass the salt",
+"pass judgment on"
+]
+},
+{
+"word": "turn out the light",
+"pos": "熟",
+"meaning": "明かりを消す",
+"ipa": "",
+"example": "Please turn out the light when you leave the room.",
+"form": "turn out the light",
+"example_ja": "部屋を出るときは明かりを消してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"明かりをつける",
+"明かりを暗くする",
+"明かりを買う"
+],
+"de": [
+"turn one's back on",
+"turn out to be",
+"turn in a report"
+]
+},
+{
+"word": "carry a baby",
+"pos": "熟",
+"meaning": "赤ん坊を抱く",
+"ipa": "",
+"example": "She carried a baby in her arms and smiled.",
+"form": "carried a baby",
+"example_ja": "彼女は腕に赤ちゃんを抱いて微笑んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"赤ん坊を育てる",
+"赤ん坊を産む",
+"赤ん坊を寝かせる"
+],
+"de": [
+"carry on with",
+"carry through",
+"carry weight"
+]
+},
+{
+"word": "pass an exam",
+"pos": "熟",
+"meaning": "試験に合格する",
+"ipa": "",
+"example": "He studied hard to pass an exam for the medical school.",
+"form": "pass an exam",
+"example_ja": "彼は医学部の試験に合格するために懸命に勉強した。",
+"level": 1,
+"derived": [],
+"dj": [
+"試験を受ける",
+"試験に落ちる",
+"試験を実施する"
+],
+"de": [
+"pass off as",
+"pass the time",
+"pass judgment on"
+]
+},
+{
+"word": "run out of time",
+"pos": "熟",
+"meaning": "時間切れになる",
+"ipa": "",
+"example": "Hurry up, or we will run out of time before the bus leaves.",
+"form": "run out of time",
+"example_ja": "急がないとバスが出る前に時間切れになるよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"時間を守る",
+"時間に追われる",
+"時間を計る"
+],
+"de": [
+"run out of steam",
+"run for one's life",
+"run in the family"
+]
+},
+{
+"word": "turn in a report",
+"pos": "熟",
+"meaning": "レポートを提出する",
+"ipa": "",
+"example": "I need to turn in a report on Monday morning.",
+"form": "turn in a report",
+"example_ja": "月曜の朝にレポートを提出しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"レポートを書き直す",
+"レポートを読み上げる",
+"レポートを断る"
+],
+"de": [
+"turn out to be",
+"turn out the light",
+"turn one's back on"
+]
+},
+{
+"word": "run away from",
+"pos": "熟",
+"meaning": "〜から逃げる",
+"ipa": "",
+"example": "The little girl ran away from the barking dog.",
+"form": "ran away from",
+"example_ja": "その少女は吠える犬から逃げた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を追いかける",
+"〜に偶然出会う",
+"〜を使い果たす"
+],
+"de": [
+"run after",
+"run into",
+"run out of"
+]
+},
+{
+"word": "send for help",
+"pos": "熟",
+"meaning": "助けを呼ぶ",
+"ipa": "",
+"example": "The hikers sent for help after one of them broke a leg.",
+"form": "sent for help",
+"example_ja": "登山者の一人が足を骨折したため、彼らは助けを呼んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"助けを断る",
+"助けに駆けつける",
+"助けを求めて逃げる"
+],
+"de": [
+"send a message",
+"send off",
+"send back"
+]
+},
+{
+"word": "bring up a child",
+"pos": "熟",
+"meaning": "子供を育てる",
+"ipa": "",
+"example": "It is not easy to bring up a child alone.",
+"form": "bring up a child",
+"example_ja": "一人で子供を育てるのは簡単ではない。",
+"level": 1,
+"derived": [],
+"dj": [
+"子供を産む",
+"子供を叱る",
+"子供を連れて行く"
+],
+"de": [
+"bring home the bacon",
+"bring up a topic",
+"bring around"
+]
+},
+{
+"word": "carry out a plan",
+"pos": "熟",
+"meaning": "計画を実行する",
+"ipa": "",
+"example": "They carried out a plan to clean up the river.",
+"form": "carried out a plan",
+"example_ja": "彼らは川を清掃する計画を実行した。",
+"level": 2,
+"derived": [],
+"dj": [
+"計画を立てる",
+"計画を変更する",
+"計画を断念する"
+],
+"de": [
+"carry on with",
+"carry through",
+"carry a baby"
+]
+},
+{
+"word": "hand in hand with",
+"pos": "熟",
+"meaning": "〜と協力して、〜と密接に結びついて",
+"ipa": "",
+"example": "Economic growth often goes hand in hand with pollution.",
+"form": "hand in hand with",
+"example_ja": "経済成長はしばしば環境汚染と密接に結びついている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と手を切って",
+"〜に手を貸して",
+"〜と競い合って"
+],
+"de": [
+"hand back",
+"hand down",
+"keep in touch with"
+]
+},
+{
+"word": "send a message",
+"pos": "熟",
+"meaning": "メッセージを送る",
+"ipa": "",
+"example": "I sent a message to my friend to say sorry.",
+"form": "sent a message",
+"example_ja": "私は謝るために友人にメッセージを送った。",
+"level": 1,
+"derived": [],
+"dj": [
+"メッセージを受け取る",
+"メッセージを削除する",
+"メッセージを断る"
+],
+"de": [
+"send for help",
+"send away",
+"send off"
+]
+},
+{
+"word": "throw a ball",
+"pos": "熟",
+"meaning": "ボールを投げる",
+"ipa": "",
+"example": "The boy threw a ball over the fence.",
+"form": "threw a ball",
+"example_ja": "少年はフェンスの向こうにボールを投げた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ボールを蹴る",
+"ボールを受け取る",
+"ボールを打つ"
+],
+"de": [
+"throw a party",
+"throw light on",
+"throw oneself into"
+]
+},
+{
+"word": "turn red",
+"pos": "熟",
+"meaning": "赤くなる",
+"ipa": "",
+"example": "The leaves begin to turn red in autumn.",
+"form": "turn red",
+"example_ja": "秋になると葉が赤くなり始める。",
+"level": 1,
+"derived": [],
+"dj": [
+"赤を消す",
+"赤を断る",
+"赤を提出する"
+],
+"de": [
+"turn into",
+"turn up",
+"turn away"
+]
+},
+{
+"word": "run for one's life",
+"pos": "熟",
+"meaning": "必死で逃げる",
+"ipa": "",
+"example": "The villagers ran for their lives when the flood came.",
+"form": "ran for their lives",
+"example_ja": "洪水が来ると村人たちは必死で逃げた。",
+"level": 3,
+"derived": [],
+"dj": [
+"一生走り続ける",
+"命を守るために戦う",
+"人生に立候補する"
+],
+"de": [
+"run out of steam",
+"run out of time",
+"run in the family"
+]
+},
+{
+"word": "bring out the best in",
+"pos": "熟",
+"meaning": "〜の最もよい面を引き出す",
+"ipa": "",
+"example": "A good teacher can bring out the best in every student.",
+"form": "bring out the best in",
+"example_ja": "よい教師はすべての生徒の最もよい面を引き出せる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を最高に値上げする",
+"〜に最善を尽くさせる",
+"〜の最高点を取る"
+],
+"de": [
+"bring in",
+"bring something to an end",
+"bring forward"
+]
+},
+{
+"word": "pass the salt",
+"pos": "熟",
+"meaning": "塩を渡す",
+"ipa": "",
+"example": "Could you pass the salt, please?",
+"form": "pass the salt",
+"example_ja": "塩を取ってもらえますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"塩を加える",
+"塩を減らす",
+"塩を買う"
+],
+"de": [
+"pass the time",
+"pass the buck",
+"pass judgment on"
+]
+},
+{
+"word": "send someone a letter",
+"pos": "熟",
+"meaning": "〜に手紙を送る",
+"ipa": "",
+"example": "I will send her a letter after I arrive in London.",
+"form": "send her a letter",
+"example_ja": "ロンドンに着いたら彼女に手紙を出すつもりだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から手紙を受け取る",
+"〜に手紙を書き直す",
+"〜を手紙で呼ぶ"
+],
+"de": [
+"send back",
+"send for help",
+"send off"
+]
+}
+]

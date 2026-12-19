@@ -33,11 +33,16 @@ export function speak(text, lang = 'en-US', opts = {}) {
     } catch { resolve(); }
   });
 }
-export function speakWord(w, speed = 1) {
-  // 固定MP3（audio/words/<単語>.mp3）を優先し、無ければ音声合成
+// 単語: audio/words/<単語>.mp3 ／ 熟語（id が i で始まる）: audio/idioms/<ID>.mp3。文字列を渡すと単語として扱う
+const wordUrl = x => typeof x === 'string' ? 'audio/words/' + encodeURIComponent(x.toLowerCase()) + '.mp3'
+  : /^i\d/.test(x.id) ? 'audio/idioms/' + encodeURIComponent(x.id) + '.mp3'
+  : 'audio/words/' + encodeURIComponent(x.word.toLowerCase()) + '.mp3';
+export function speakWord(x, speed = 1) {
+  // 固定MP3を優先し、無ければ音声合成
+  const w = typeof x === 'string' ? x : x.word;
   return new Promise(resolve => {
     stop();
-    const a = new Audio('audio/words/' + encodeURIComponent(w.toLowerCase()) + '.mp3');
+    const a = new Audio(wordUrl(x));
     curAudio = a;
     a.playbackRate = getSettings().rate / 0.9 * speed;
     a.onended = () => { mp3WordOk = true; resolve(); };
@@ -58,10 +63,10 @@ export function meaningForSpeech(t) {
 }
 
 export function speakMeaning(w, speed = 1) {
-  // VOICEVOX固定MP3（audio/meanings/<単語ID>.mp3）を優先し、無ければ音声合成
+  // VOICEVOX固定MP3（単語 audio/meanings/<ID>.mp3 ／ 熟語 audio/idiom-meanings/<ID>.mp3）を優先し、無ければ音声合成
   return new Promise(resolve => {
     stop();
-    const a = new Audio('audio/meanings/' + encodeURIComponent(w.id) + '.mp3');
+    const a = new Audio((/^i\d/.test(w.id) ? 'audio/idiom-meanings/' : 'audio/meanings/') + encodeURIComponent(w.id) + '.mp3');
     curAudio = a;
     a.playbackRate = speed;
     a.onended = () => resolve();

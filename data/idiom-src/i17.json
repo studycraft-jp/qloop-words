@@ -1,0 +1,2417 @@
+[
+{
+"word": "a number of",
+"pos": "熟",
+"meaning": "いくつかの、かなりの数の",
+"ipa": "",
+"example": "A number of students stayed after school to practice for the concert.",
+"form": "A number of students",
+"example_ja": "数人の生徒が放課後に残ってコンサートの練習をした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の番号",
+"〜の総数",
+"〜の大部分"
+],
+"de": [
+"a lot of",
+"a kind of",
+"a bit of"
+]
+},
+{
+"word": "a great deal of",
+"pos": "熟",
+"meaning": "たくさんの、多量の",
+"ipa": "",
+"example": "She spent a great deal of time preparing for the entrance exam.",
+"form": "a great deal of time",
+"example_ja": "彼女は入試の準備に多くの時間を費やした。",
+"level": 2,
+"derived": [],
+"dj": [
+"ほんの少しの",
+"〜の大部分",
+"〜と同じ量の"
+],
+"de": [
+"a wide range of",
+"a large amount of",
+"a kind of"
+]
+},
+{
+"word": "sooner or later",
+"pos": "熟",
+"meaning": "遅かれ早かれ、いずれは",
+"ipa": "",
+"example": "You will have to tell her the truth sooner or later.",
+"form": "sooner or later",
+"example_ja": "遅かれ早かれ、あなたは彼女に真実を話さなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"できるだけ早く",
+"すぐに、直ちに",
+"早くも遅くもなく"
+],
+"de": [
+"as soon as",
+"have no idea",
+"hit the sack"
+]
+},
+{
+"word": "from now on",
+"pos": "熟",
+"meaning": "今後は、これからは",
+"ipa": "",
+"example": "From now on, I will get up at six every morning.",
+"form": "From now on",
+"example_ja": "今後は、毎朝6時に起きるつもりだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"今のところは",
+"今すぐに",
+"今でさえ"
+],
+"de": [
+"up to now",
+"cast doubt on",
+"lay emphasis on"
+]
+},
+{
+"word": "once in a while",
+"pos": "熟",
+"meaning": "ときどき、たまに",
+"ipa": "",
+"example": "My father cooks dinner once in a while on weekends.",
+"form": "once in a while",
+"example_ja": "父は週末にときどき夕食を作る。",
+"level": 1,
+"derived": [],
+"dj": [
+"一度にすべて",
+"しばらくの間",
+"二度と〜ない"
+],
+"de": [
+"once and for all",
+"once bitten twice shy",
+"once and again"
+]
+},
+{
+"word": "more or less",
+"pos": "熟",
+"meaning": "だいたい、多かれ少なかれ",
+"ipa": "",
+"example": "The project is more or less finished, so we can relax now.",
+"form": "more or less",
+"example_ja": "そのプロジェクトはほぼ終わったので、もう気を楽にしてよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"もっと少なく",
+"それ以上でも以下でもなく",
+"ますます少なく"
+],
+"de": [
+"more and more",
+"more often than not",
+"more than"
+]
+},
+{
+"word": "no longer",
+"pos": "熟",
+"meaning": "もはや〜ない",
+"ipa": "",
+"example": "My grandmother no longer lives in the countryside near the river.",
+"form": "no longer",
+"example_ja": "祖母はもう川の近くの田舎には住んでいない。",
+"level": 1,
+"derived": [],
+"dj": [
+"ずっと長く",
+"まだ〜している",
+"〜より長く"
+],
+"de": [
+"no matter what",
+"no sooner said than done",
+"no less than"
+]
+},
+{
+"word": "as many as",
+"pos": "熟",
+"meaning": "〜もの数の、〜と同数の",
+"ipa": "",
+"example": "As many as ten thousand people attended the outdoor festival.",
+"form": "As many as ten thousand people",
+"example_ja": "1万人もの人々がその野外フェスティバルに参加した。",
+"level": 2,
+"derived": [],
+"dj": [
+"少なくとも〜",
+"〜と同じくらい多くの",
+"せいぜい〜"
+],
+"de": [
+"as much as",
+"as well as",
+"as far as"
+]
+},
+{
+"word": "so far",
+"pos": "熟",
+"meaning": "今までのところ、これまで",
+"ipa": "",
+"example": "The new teacher has been very kind to us so far.",
+"form": "so far",
+"example_ja": "その新しい先生は今までのところ私たちにとても親切だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"遠く離れて",
+"これほどまでに",
+"今から先は"
+],
+"de": [
+"as far as",
+"so that",
+"so to speak"
+]
+},
+{
+"word": "by the time",
+"pos": "熟",
+"meaning": "〜するまでには",
+"ipa": "",
+"example": "By the time we got to the station, the train had left.",
+"form": "By the time",
+"example_ja": "私たちが駅に着くまでに、電車は出てしまっていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するときはいつも",
+"〜する間に",
+"〜するまでずっと"
+],
+"de": [
+"every time",
+"by and large",
+"by means of"
+]
+},
+{
+"word": "at the same time",
+"pos": "熟",
+"meaning": "同時に、それでも",
+"ipa": "",
+"example": "It is hard to listen and take notes at the same time.",
+"form": "at the same time",
+"example_ja": "聞きながら同時にメモを取るのは難しい。",
+"level": 1,
+"derived": [],
+"dj": [
+"同じ時代に",
+"いつも同じ時間に",
+"最初のうちは"
+],
+"de": [
+"at any time",
+"at a time",
+"at no time"
+]
+},
+{
+"word": "in the long run",
+"pos": "熟",
+"meaning": "長い目で見れば、結局は",
+"ipa": "",
+"example": "Saving a little money each month will help you in the long run.",
+"form": "in the long run",
+"example_ja": "毎月少しずつ貯金すれば、長い目で見て役に立つ。",
+"level": 2,
+"derived": [],
+"dj": [
+"長距離を走って",
+"当面は",
+"短期的には"
+],
+"de": [
+"in the short run",
+"in the open air",
+"in the event of"
+]
+},
+{
+"word": "for the time being",
+"pos": "熟",
+"meaning": "当分の間、さしあたり",
+"ipa": "",
+"example": "You can stay in this room for the time being.",
+"form": "for the time being",
+"example_ja": "さしあたりは、この部屋にいてよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"一度に",
+"そのうちに",
+"ずっと長い間"
+],
+"de": [
+"for the most part",
+"for what it's worth",
+"for the benefit of"
+]
+},
+{
+"word": "at the moment",
+"pos": "熟",
+"meaning": "今のところ、現在は",
+"ipa": "",
+"example": "I am busy at the moment, so please call me later.",
+"form": "at the moment",
+"example_ja": "今は忙しいので、後で電話してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"少し前に",
+"その瞬間に",
+"ちょうどその時から"
+],
+"de": [
+"in a moment",
+"at one's disposal",
+"at a standstill"
+]
+},
+{
+"word": "at once",
+"pos": "熟",
+"meaning": "すぐに、同時に",
+"ipa": "",
+"example": "Please come here at once because the doctor wants to see you.",
+"form": "at once",
+"example_ja": "医者があなたに会いたがっているので、すぐここに来てください。",
+"level": 1,
+"derived": [],
+"dj": [
+"一度だけ",
+"ときどき",
+"最初に"
+],
+"de": [
+"at a time",
+"at heart",
+"at last"
+]
+},
+{
+"word": "in time",
+"pos": "熟",
+"meaning": "間に合って、やがて",
+"ipa": "",
+"example": "We got to the airport in time for the first flight.",
+"form": "in time",
+"example_ja": "私たちは始発便に間に合って空港に着いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"時間通りに",
+"ずっと昔に",
+"時間をかけて"
+],
+"de": [
+"on time",
+"in no time",
+"at times"
+]
+},
+{
+"word": "on time",
+"pos": "熟",
+"meaning": "時間通りに",
+"ipa": "",
+"example": "The bus arrived on time despite the heavy snow.",
+"form": "on time",
+"example_ja": "大雪にもかかわらず、バスは時間通りに到着した。",
+"level": 1,
+"derived": [],
+"dj": [
+"間に合って",
+"ときどき",
+"長い間"
+],
+"de": [
+"in time",
+"at times",
+"on leave"
+]
+},
+{
+"word": "all the time",
+"pos": "熟",
+"meaning": "いつも、ずっと",
+"ipa": "",
+"example": "He listens to music all the time while he studies.",
+"form": "all the time",
+"example_ja": "彼は勉強中ずっと音楽を聴いている。",
+"level": 1,
+"derived": [],
+"dj": [
+"その時までに",
+"時間をかけて",
+"同時に"
+],
+"de": [
+"all the same",
+"all in all",
+"all at once"
+]
+},
+{
+"word": "for a while",
+"pos": "熟",
+"meaning": "しばらくの間",
+"ipa": "",
+"example": "Let's rest here for a while before we start climbing again.",
+"form": "for a while",
+"example_ja": "再び登り始める前に、ここでしばらく休もう。",
+"level": 1,
+"derived": [],
+"dj": [
+"ついに",
+"ときどき",
+"長い目で見れば"
+],
+"de": [
+"for lack of",
+"for fear that",
+"for dear life"
+]
+},
+{
+"word": "once and for all",
+"pos": "熟",
+"meaning": "きっぱりと、これを最後に",
+"ipa": "",
+"example": "I decided to quit smoking once and for all.",
+"form": "once and for all",
+"example_ja": "私はきっぱりとたばこをやめることに決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"何度も繰り返し",
+"一度に全部",
+"昔々"
+],
+"de": [
+"once in a while",
+"all at once",
+"once bitten twice shy"
+]
+},
+{
+"word": "over and over again",
+"pos": "熟",
+"meaning": "何度も繰り返し",
+"ipa": "",
+"example": "The teacher explained the rule over and over again.",
+"form": "over and over again",
+"example_ja": "先生はその規則を何度も繰り返し説明した。",
+"level": 2,
+"derived": [],
+"dj": [
+"何もかも終わって",
+"上から下まで",
+"時々思い出して"
+],
+"de": [
+"over time",
+"over the years",
+"in the middle of"
+]
+},
+{
+"word": "every other day",
+"pos": "熟",
+"meaning": "1日おきに",
+"ipa": "",
+"example": "I go to the gym every other day to stay healthy.",
+"form": "every other day",
+"example_ja": "私は健康を保つために1日おきにジムに通っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"毎日",
+"他の日はいつも",
+"毎日ほかのことを"
+],
+"de": [
+"day by day",
+"every time",
+"every cloud has a silver lining"
+]
+},
+{
+"word": "as soon as",
+"pos": "熟",
+"meaning": "〜するとすぐに",
+"ipa": "",
+"example": "Call me as soon as you arrive at the hotel.",
+"form": "as soon as",
+"example_ja": "ホテルに着いたらすぐに電話して。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜しない限り",
+"〜する間じゅう",
+"〜するまでには"
+],
+"de": [
+"as long as",
+"as good as",
+"as much as"
+]
+},
+{
+"word": "as long as",
+"pos": "熟",
+"meaning": "〜する限り、〜しさえすれば",
+"ipa": "",
+"example": "You can use my computer as long as you save your files.",
+"form": "as long as",
+"example_ja": "ファイルを保存する限り、私のパソコンを使ってよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するとすぐに",
+"〜と同じくらい遠くまで",
+"〜するまでには"
+],
+"de": [
+"as well as",
+"as much as",
+"as good as"
+]
+},
+{
+"word": "as far as",
+"pos": "熟",
+"meaning": "〜する限り（範囲）",
+"ipa": "",
+"example": "As far as I know, the shop is closed on Mondays.",
+"form": "As far as I know",
+"example_ja": "私の知る限り、その店は月曜日が定休日だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜しさえすれば",
+"〜と同じくらい長く",
+"〜と同様に"
+],
+"de": [
+"as much as",
+"as well as",
+"as many as"
+]
+},
+{
+"word": "in the meantime",
+"pos": "熟",
+"meaning": "その間に、それまでの間",
+"ipa": "",
+"example": "The food will be ready soon, and in the meantime, set the table.",
+"form": "in the meantime",
+"example_ja": "料理はもうすぐできるので、その間にテーブルの用意をして。",
+"level": 2,
+"derived": [],
+"dj": [
+"平均すると",
+"結局は",
+"当分の間は〜ない"
+],
+"de": [
+"in terms of",
+"in a hurry",
+"in case of"
+]
+},
+{
+"word": "in advance",
+"pos": "熟",
+"meaning": "前もって、事前に",
+"ipa": "",
+"example": "Please book your tickets in advance to avoid long lines.",
+"form": "in advance",
+"example_ja": "長い列を避けるため、チケットは事前に予約してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"先頭に立って",
+"進歩して",
+"後になって"
+],
+"de": [
+"in front of",
+"in pairs",
+"in detail"
+]
+},
+{
+"word": "ahead of time",
+"pos": "熟",
+"meaning": "予定より早く、前もって",
+"ipa": "",
+"example": "She finished the report ahead of time and went home.",
+"form": "ahead of time",
+"example_ja": "彼女は予定より早くレポートを終えて帰宅した。",
+"level": 2,
+"derived": [],
+"dj": [
+"時代の先を行って",
+"時間通りに",
+"遅れて"
+],
+"de": [
+"in no time",
+"time after time",
+"at no time"
+]
+},
+{
+"word": "behind schedule",
+"pos": "熟",
+"meaning": "予定より遅れて",
+"ipa": "",
+"example": "The construction is two weeks behind schedule because of the rain.",
+"form": "behind schedule",
+"example_ja": "雨のため、工事は予定より2週間遅れている。",
+"level": 2,
+"derived": [],
+"dj": [
+"予定通りに",
+"予定を隠して",
+"予定より早く"
+],
+"de": [
+"sink in",
+"stand still",
+"in private"
+]
+},
+{
+"word": "right away",
+"pos": "熟",
+"meaning": "すぐに、直ちに",
+"ipa": "",
+"example": "I'll send you the photos right away.",
+"form": "right away",
+"example_ja": "すぐにその写真を送るよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"はるか遠くに",
+"そのうちに",
+"自分の力で"
+],
+"de": [
+"go away",
+"run away",
+"put away"
+]
+},
+{
+"word": "at least",
+"pos": "熟",
+"meaning": "少なくとも",
+"ipa": "",
+"example": "You should sleep at least seven hours every night.",
+"form": "at least",
+"example_ja": "毎晩少なくとも7時間は眠るべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"せいぜい",
+"最後には",
+"ほとんど〜ない"
+],
+"de": [
+"at last",
+"at most",
+"at best"
+]
+},
+{
+"word": "at most",
+"pos": "熟",
+"meaning": "多くても、せいぜい",
+"ipa": "",
+"example": "The trip will take two hours at most.",
+"form": "at most",
+"example_ja": "その旅行は長くてもせいぜい2時間だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"少なくとも",
+"たいていは",
+"何よりもまず"
+],
+"de": [
+"at least",
+"at peace",
+"at issue"
+]
+},
+{
+"word": "at best",
+"pos": "熟",
+"meaning": "よくてせいぜい",
+"ipa": "",
+"example": "Our team can finish third at best this season.",
+"form": "at best",
+"example_ja": "今シーズン、私たちのチームはよくて3位だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"最良の状態で",
+"最後には",
+"まず最初に"
+],
+"de": [
+"at one's best",
+"at last",
+"at ease"
+]
+},
+{
+"word": "at first",
+"pos": "熟",
+"meaning": "最初は",
+"ipa": "",
+"example": "At first, I could not understand his accent.",
+"form": "At first",
+"example_ja": "最初は、彼のなまりが理解できなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"何よりもまず",
+"ついに",
+"最初から"
+],
+"de": [
+"at last",
+"first of all",
+"for the first time"
+]
+},
+{
+"word": "at last",
+"pos": "熟",
+"meaning": "ついに、やっと",
+"ipa": "",
+"example": "At last, the long rainy season came to an end.",
+"form": "At last",
+"example_ja": "ついに長い梅雨が終わった。",
+"level": 1,
+"derived": [],
+"dj": [
+"最初は",
+"少なくとも",
+"最後には必ず"
+],
+"de": [
+"at least",
+"at first",
+"at length"
+]
+},
+{
+"word": "in the end",
+"pos": "熟",
+"meaning": "結局、最後には",
+"ipa": "",
+"example": "We tried many plans, but in the end we stayed home.",
+"form": "in the end",
+"example_ja": "私たちは多くの計画を試したが、結局家にいた。",
+"level": 1,
+"derived": [],
+"dj": [
+"末端に",
+"最後に近づいて",
+"終わりまでずっと"
+],
+"de": [
+"in charge of",
+"in the distance",
+"in the meantime"
+]
+},
+{
+"word": "in the past",
+"pos": "熟",
+"meaning": "過去に、昔は",
+"ipa": "",
+"example": "In the past, people wrote letters instead of sending messages.",
+"form": "In the past",
+"example_ja": "昔の人は、メッセージを送る代わりに手紙を書いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"通り過ぎて",
+"将来は",
+"最近では"
+],
+"de": [
+"in the future",
+"in response to",
+"in return for"
+]
+},
+{
+"word": "in the future",
+"pos": "熟",
+"meaning": "将来は",
+"ipa": "",
+"example": "I want to work in a foreign country in the future.",
+"form": "in the future",
+"example_ja": "私は将来、外国で働きたい。",
+"level": 1,
+"derived": [],
+"dj": [
+"過去には",
+"今すぐ",
+"いつでも"
+],
+"de": [
+"in the past",
+"in full swing",
+"in no way"
+]
+},
+{
+"word": "for the first time",
+"pos": "熟",
+"meaning": "初めて",
+"ipa": "",
+"example": "I saw the ocean for the first time last summer.",
+"form": "for the first time",
+"example_ja": "私は昨年の夏、初めて海を見た。",
+"level": 1,
+"derived": [],
+"dj": [
+"最初のうちは",
+"久しぶりに",
+"二度目に"
+],
+"de": [
+"for the last time",
+"for what it's worth",
+"for the time being"
+]
+},
+{
+"word": "for the last time",
+"pos": "熟",
+"meaning": "最後に、これを最後に",
+"ipa": "",
+"example": "He looked at the old house for the last time before moving.",
+"form": "for the last time",
+"example_ja": "彼は引っ越す前に、これを最後に古い家を見た。",
+"level": 2,
+"derived": [],
+"dj": [
+"最近になって",
+"久しぶりに",
+"初めて"
+],
+"de": [
+"for the first time",
+"at last",
+"for what it's worth"
+]
+},
+{
+"word": "from time to time",
+"pos": "熟",
+"meaning": "ときどき",
+"ipa": "",
+"example": "We visit our grandparents from time to time.",
+"form": "from time to time",
+"example_ja": "私たちはときどき祖父母を訪ねる。",
+"level": 1,
+"derived": [],
+"dj": [
+"時間とともに",
+"いつも時間通りに",
+"時間をかけて"
+],
+"de": [
+"at the same time",
+"for the first time",
+"run out of time"
+]
+},
+{
+"word": "now and then",
+"pos": "熟",
+"meaning": "ときどき",
+"ipa": "",
+"example": "I eat out now and then, but usually I cook.",
+"form": "now and then",
+"example_ja": "私はときどき外食するが、たいていは自炊する。",
+"level": 1,
+"derived": [],
+"dj": [
+"今すぐに",
+"昔も今も",
+"そのとき以来ずっと"
+],
+"de": [
+"here and there",
+"every now and then",
+"once and again"
+]
+},
+{
+"word": "time after time",
+"pos": "熟",
+"meaning": "何度も何度も",
+"ipa": "",
+"example": "He made the same mistake time after time.",
+"form": "time after time",
+"example_ja": "彼は何度も何度も同じ間違いをした。",
+"level": 2,
+"derived": [],
+"dj": [
+"時間をかけて",
+"時間通りに",
+"時間がたつにつれて"
+],
+"de": [
+"day after day",
+"at any time",
+"take one's time"
+]
+},
+{
+"word": "day after day",
+"pos": "熟",
+"meaning": "来る日も来る日も",
+"ipa": "",
+"example": "It rained day after day throughout the month of June.",
+"form": "day after day",
+"example_ja": "6月の間じゅう、来る日も来る日も雨が降った。",
+"level": 2,
+"derived": [],
+"dj": [
+"毎日のように",
+"一日おきに",
+"その日のうちに"
+],
+"de": [
+"day by day",
+"every other day",
+"by day"
+]
+},
+{
+"word": "year after year",
+"pos": "熟",
+"meaning": "毎年毎年",
+"ipa": "",
+"example": "The festival draws more visitors year after year.",
+"form": "year after year",
+"example_ja": "その祭りは年々訪問客が増えている。",
+"level": 2,
+"derived": [],
+"dj": [
+"1年おきに",
+"昨年以来",
+"1年ごとに区切って"
+],
+"de": [
+"make an announcement",
+"in order to",
+"break up with"
+]
+},
+{
+"word": "one after another",
+"pos": "熟",
+"meaning": "次々に",
+"ipa": "",
+"example": "The guests arrived one after another at the party.",
+"form": "one after another",
+"example_ja": "客たちはパーティーに次々と到着した。",
+"level": 2,
+"derived": [],
+"dj": [
+"お互いに",
+"交互に",
+"一つずつ慎重に"
+],
+"de": [
+"one by one",
+"make a fortune",
+"be eager to"
+]
+},
+{
+"word": "step by step",
+"pos": "熟",
+"meaning": "一歩ずつ、着実に",
+"ipa": "",
+"example": "Learning a language is easier if you go step by step.",
+"form": "step by step",
+"example_ja": "言語は一歩ずつ進めば学びやすい。",
+"level": 2,
+"derived": [],
+"dj": [
+"歩いて",
+"一段飛ばしで",
+"急速に"
+],
+"de": [
+"day by day",
+"watch one's step",
+"step down"
+]
+},
+{
+"word": "little by little",
+"pos": "熟",
+"meaning": "少しずつ",
+"ipa": "",
+"example": "My English is improving little by little.",
+"form": "little by little",
+"example_ja": "私の英語は少しずつ上達している。",
+"level": 1,
+"derived": [],
+"dj": [
+"ほとんど〜ない",
+"ますます少なく",
+"少なくとも"
+],
+"de": [
+"less and less",
+"make allowances for",
+"come to life"
+]
+},
+{
+"word": "more and more",
+"pos": "熟",
+"meaning": "ますます多くの、ますます",
+"ipa": "",
+"example": "More and more people are using smartphones to pay for things.",
+"form": "More and more people",
+"example_ja": "ますます多くの人が支払いにスマホを使っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"それ以上は〜ない",
+"多かれ少なかれ",
+"多ければ多いほど"
+],
+"de": [
+"more or less",
+"more often than not",
+"all the more"
+]
+},
+{
+"word": "less and less",
+"pos": "熟",
+"meaning": "ますます少なく",
+"ipa": "",
+"example": "I have less and less time to read books these days.",
+"form": "less and less time",
+"example_ja": "最近は本を読む時間がますます少なくなっている。",
+"level": 2,
+"derived": [],
+"dj": [
+"多かれ少なかれ",
+"少なければ少ないほど",
+"せいぜい"
+],
+"de": [
+"hang in there",
+"be surprised at",
+"be indifferent to"
+]
+},
+{
+"word": "all day long",
+"pos": "熟",
+"meaning": "一日中",
+"ipa": "",
+"example": "The baby cried all day long yesterday.",
+"form": "all day long",
+"example_ja": "赤ちゃんは昨日一日中泣いていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"一日おきに",
+"毎日",
+"その日のうちに"
+],
+"de": [
+"all the time",
+"all things considered",
+"all in all"
+]
+},
+{
+"word": "a couple of",
+"pos": "熟",
+"meaning": "2、3の、2つの",
+"ipa": "",
+"example": "I bought a couple of apples at the market.",
+"form": "a couple of apples",
+"example_ja": "私は市場でりんごを2、3個買った。",
+"level": 1,
+"derived": [],
+"dj": [
+"多数の",
+"一組の夫婦の",
+"少しの"
+],
+"de": [
+"a pair of",
+"a piece of",
+"a variety of"
+]
+},
+{
+"word": "quite a few",
+"pos": "熟",
+"meaning": "かなりたくさんの",
+"ipa": "",
+"example": "Quite a few people came to the meeting despite the rain.",
+"form": "Quite a few people",
+"example_ja": "雨にもかかわらず、かなり多くの人が会合に来た。",
+"level": 2,
+"derived": [],
+"dj": [
+"ほとんど〜ない",
+"ほんの少し",
+"あまり多くない"
+],
+"de": [
+"be tired of",
+"be responsible for",
+"on one's own"
+]
+},
+{
+"word": "a lot of",
+"pos": "熟",
+"meaning": "たくさんの",
+"ipa": "",
+"example": "My sister has a lot of books in her room.",
+"form": "a lot of books",
+"example_ja": "姉は部屋にたくさんの本を持っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"ほとんど〜ない",
+"ある種の",
+"少しの"
+],
+"de": [
+"a bit of",
+"a series of",
+"a pair of"
+]
+},
+{
+"word": "plenty of",
+"pos": "熟",
+"meaning": "たくさんの、十分な",
+"ipa": "",
+"example": "We still have plenty of time before the movie starts.",
+"form": "plenty of time",
+"example_ja": "映画が始まるまでまだたっぷり時間がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"少しの",
+"不足している",
+"ちょうどよい"
+],
+"de": [
+"convince of",
+"instead of",
+"consist of"
+]
+},
+{
+"word": "a large amount of",
+"pos": "熟",
+"meaning": "大量の",
+"ipa": "",
+"example": "The factory uses a large amount of water every day.",
+"form": "a large amount of water",
+"example_ja": "その工場は毎日大量の水を使う。",
+"level": 2,
+"derived": [],
+"dj": [
+"多数の",
+"ほんの少しの",
+"平均的な量の"
+],
+"de": [
+"a great deal of",
+"a wide range of",
+"a series of"
+]
+},
+{
+"word": "a variety of",
+"pos": "熟",
+"meaning": "さまざまな",
+"ipa": "",
+"example": "The shop sells a variety of fresh vegetables.",
+"form": "a variety of fresh vegetables",
+"example_ja": "その店はさまざまな新鮮な野菜を売っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"ある種の",
+"少数の",
+"一連の"
+],
+"de": [
+"a series of",
+"a kind of",
+"a piece of"
+]
+},
+{
+"word": "a series of",
+"pos": "熟",
+"meaning": "一連の",
+"ipa": "",
+"example": "A series of small earthquakes hit the area last week.",
+"form": "A series of small earthquakes",
+"example_ja": "先週、その地域を一連の小さな地震が襲った。",
+"level": 3,
+"derived": [],
+"dj": [
+"さまざまな",
+"2つの",
+"数多くの"
+],
+"de": [
+"a variety of",
+"a bit of",
+"a piece of"
+]
+},
+{
+"word": "a pair of",
+"pos": "熟",
+"meaning": "1組の、1対の",
+"ipa": "",
+"example": "I need a pair of scissors to cut this paper.",
+"form": "a pair of scissors",
+"example_ja": "この紙を切るのにはさみが1丁必要だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"数組の",
+"2、3の",
+"ある種の"
+],
+"de": [
+"a couple of",
+"a piece of",
+"a lot of"
+]
+},
+{
+"word": "a piece of",
+"pos": "熟",
+"meaning": "1つの、1個の（不可算名詞）",
+"ipa": "",
+"example": "She gave me a piece of useful advice before the interview.",
+"form": "a piece of useful advice",
+"example_ja": "彼女は面接の前に役立つ助言を1つくれた。",
+"level": 1,
+"derived": [],
+"dj": [
+"1組の",
+"大量の",
+"さまざまな"
+],
+"de": [
+"a pair of",
+"a bit of",
+"a kind of"
+]
+},
+{
+"word": "a bit of",
+"pos": "熟",
+"meaning": "少しの",
+"ipa": "",
+"example": "I need a bit of help with this math problem.",
+"form": "a bit of help",
+"example_ja": "私はこの数学の問題で少し助けが必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"たくさんの",
+"大量の",
+"かみつくような"
+],
+"de": [
+"a series of",
+"a number of",
+"a variety of"
+]
+},
+{
+"word": "a kind of",
+"pos": "熟",
+"meaning": "一種の、〜のようなもの",
+"ipa": "",
+"example": "A tomato is a kind of fruit in some countries.",
+"form": "a kind of fruit",
+"example_ja": "国によってはトマトは果物の一種だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"親切な",
+"さまざまな",
+"一連の"
+],
+"de": [
+"a lot of",
+"a series of",
+"a number of"
+]
+},
+{
+"word": "hundreds of",
+"pos": "熟",
+"meaning": "何百もの",
+"ipa": "",
+"example": "Hundreds of birds gathered on the lake in winter.",
+"form": "Hundreds of birds",
+"example_ja": "冬になると何百羽もの鳥が湖に集まった。",
+"level": 2,
+"derived": [],
+"dj": [
+"数百人の",
+"百分の一の",
+"何百番目の"
+],
+"de": [
+"die of",
+"because of",
+"approve of"
+]
+},
+{
+"word": "not at all",
+"pos": "熟",
+"meaning": "全く〜ない、どういたしまして",
+"ipa": "",
+"example": "I do not mind waiting at all.",
+"form": "at all",
+"example_ja": "私は待つことは全く気にならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"少しは〜",
+"いつも〜ない",
+"必ずしも〜ない"
+],
+"de": [
+"not more than",
+"not to mention",
+"not less than"
+]
+},
+{
+"word": "not always",
+"pos": "熟",
+"meaning": "必ずしも〜ない",
+"ipa": "",
+"example": "Expensive things are not always better than cheap ones.",
+"form": "are not always better",
+"example_ja": "高いものが必ずしも安いものより良いとは限らない。",
+"level": 2,
+"derived": [],
+"dj": [
+"いつも〜ない",
+"決して〜ない",
+"いつまでも〜ない"
+],
+"de": [
+"not to mention",
+"not less than",
+"not more than"
+]
+},
+{
+"word": "hardly ever",
+"pos": "熟",
+"meaning": "めったに〜ない",
+"ipa": "",
+"example": "My brother hardly ever watches television on weekdays.",
+"form": "hardly ever",
+"example_ja": "兄は平日はめったにテレビを見ない。",
+"level": 2,
+"derived": [],
+"dj": [
+"いつも",
+"ほとんど毎日",
+"これまでに一度も"
+],
+"de": [
+"clear up",
+"go over",
+"save time"
+]
+},
+{
+"word": "as well as",
+"pos": "熟",
+"meaning": "〜だけでなく、〜と同様に",
+"ipa": "",
+"example": "She speaks French as well as English.",
+"form": "as well as English",
+"example_ja": "彼女は英語だけでなくフランス語も話す。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と同じくらい上手に",
+"〜しさえすれば",
+"〜の代わりに"
+],
+"de": [
+"as good as",
+"as far as",
+"as much as"
+]
+},
+{
+"word": "as much as",
+"pos": "熟",
+"meaning": "〜と同じくらい多く、〜ほども",
+"ipa": "",
+"example": "You can eat as much as you like at the buffet.",
+"form": "as much as you like",
+"example_ja": "ビュッフェでは好きなだけ食べてよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と同数の",
+"〜より多く",
+"ほとんど〜ない"
+],
+"de": [
+"as many as",
+"as far as",
+"as soon as"
+]
+},
+{
+"word": "as good as",
+"pos": "熟",
+"meaning": "〜も同然、〜と同じくらい良い",
+"ipa": "",
+"example": "The old bike is as good as new after the repair.",
+"form": "as good as new",
+"example_ja": "その古い自転車は修理して新品同然だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と同じくらい上手に",
+"〜に等しいほど高価な",
+"〜よりずっと良い"
+],
+"de": [
+"as well as",
+"as far as",
+"as soon as"
+]
+},
+{
+"word": "no more than",
+"pos": "熟",
+"meaning": "わずか〜しか、〜にすぎない",
+"ipa": "",
+"example": "I have no more than five dollars in my wallet.",
+"form": "no more than five dollars",
+"example_ja": "私は財布にわずか5ドルしか持っていない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜も",
+"〜以上は",
+"〜に劣らず"
+],
+"de": [
+"not more than",
+"no less than",
+"no matter what"
+]
+},
+{
+"word": "no less than",
+"pos": "熟",
+"meaning": "〜も、〜ほど多くの",
+"ipa": "",
+"example": "He donated no less than a million yen to the school.",
+"form": "no less than a million yen",
+"example_ja": "彼は学校に100万円も寄付した。",
+"level": 3,
+"derived": [],
+"dj": [
+"わずか〜しか",
+"〜より少ない",
+"〜以下で"
+],
+"de": [
+"no more than",
+"not less than",
+"no matter what"
+]
+},
+{
+"word": "not more than",
+"pos": "熟",
+"meaning": "多くても〜、〜以下",
+"ipa": "",
+"example": "The tickets cost not more than two thousand yen each.",
+"form": "not more than two thousand yen",
+"example_ja": "そのチケットは1枚多くても2000円だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜も",
+"少なくとも〜",
+"わずか〜しか"
+],
+"de": [
+"no more than",
+"not less than",
+"not at all"
+]
+},
+{
+"word": "not less than",
+"pos": "熟",
+"meaning": "少なくとも〜、〜以上",
+"ipa": "",
+"example": "The test takes not less than two hours to finish.",
+"form": "not less than two hours",
+"example_ja": "そのテストは終えるのに少なくとも2時間はかかる。",
+"level": 3,
+"derived": [],
+"dj": [
+"多くても〜",
+"〜も",
+"わずか〜しか"
+],
+"de": [
+"no less than",
+"not more than",
+"no more than"
+]
+},
+{
+"word": "more than",
+"pos": "熟",
+"meaning": "〜以上、〜よりも",
+"ipa": "",
+"example": "More than half of the class chose the second plan.",
+"form": "More than half",
+"example_ja": "クラスの半数以上が2番目の案を選んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜より少ない",
+"〜だけでなく",
+"〜にほかならない"
+],
+"de": [
+"more or less",
+"other than",
+"more and more"
+]
+},
+{
+"word": "less than",
+"pos": "熟",
+"meaning": "〜未満、〜より少ない",
+"ipa": "",
+"example": "The walk to school takes less than ten minutes.",
+"form": "less than ten minutes",
+"example_ja": "学校まで歩いて10分もかからない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜以上",
+"〜よりもっと",
+"〜にほかならない"
+],
+"de": [
+"other than",
+"no less than",
+"not more than"
+]
+},
+{
+"word": "rather than",
+"pos": "熟",
+"meaning": "〜よりむしろ、〜ではなく",
+"ipa": "",
+"example": "I would choose tea rather than coffee at night.",
+"form": "rather than coffee",
+"example_ja": "夜はコーヒーよりむしろお茶を選ぶ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と同じくらい",
+"〜の代わりにもっと",
+"〜はともかく"
+],
+"de": [
+"other than",
+"no more than",
+"no less than"
+]
+},
+{
+"word": "other than",
+"pos": "熟",
+"meaning": "〜以外の、〜を除いて",
+"ipa": "",
+"example": "There is nobody here other than me.",
+"form": "other than me",
+"example_ja": "ここには私以外に誰もいない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜よりむしろ",
+"〜の次に",
+"〜と同じように"
+],
+"de": [
+"rather than",
+"more than",
+"less than"
+]
+},
+{
+"word": "the same as",
+"pos": "熟",
+"meaning": "〜と同じ",
+"ipa": "",
+"example": "Your bag is the same as mine.",
+"form": "the same as mine",
+"example_ja": "あなたのかばんは私のものと同じだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と似ていない",
+"〜と同時に",
+"〜のようなもの"
+],
+"de": [
+"the next time",
+"the rest of",
+"the lion's share"
+]
+},
+{
+"word": "in comparison with",
+"pos": "熟",
+"meaning": "〜と比べて",
+"ipa": "",
+"example": "Prices are low in comparison with those in the city.",
+"form": "in comparison with",
+"example_ja": "物価は都会と比べて低い。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に比べて劣って",
+"〜の代わりに",
+"〜と対照的に"
+],
+"de": [
+"in line with",
+"in tune with",
+"in accordance with"
+]
+},
+{
+"word": "in contrast to",
+"pos": "熟",
+"meaning": "〜と対照的に",
+"ipa": "",
+"example": "In contrast to his brother, he is very quiet.",
+"form": "In contrast to his brother",
+"example_ja": "兄とは対照的に、彼はとても静かだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と比べると",
+"〜と同じように",
+"〜に従って"
+],
+"de": [
+"in regard to",
+"in relation to",
+"in order to"
+]
+},
+{
+"word": "on the other hand",
+"pos": "熟",
+"meaning": "他方では、一方",
+"ipa": "",
+"example": "Cars are fast. On the other hand, they cause pollution.",
+"form": "On the other hand",
+"example_ja": "車は速い。その一方で、汚染を引き起こす。",
+"level": 1,
+"derived": [],
+"dj": [
+"その上",
+"言い換えると",
+"その結果"
+],
+"de": [
+"on the basis of",
+"on top of that",
+"on the edge of"
+]
+},
+{
+"word": "by far",
+"pos": "熟",
+"meaning": "はるかに、断然",
+"ipa": "",
+"example": "This is by far the best movie I have seen.",
+"form": "by far the best",
+"example_ja": "これは私が見た中で断然最高の映画だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"今までのところ",
+"遠くまで",
+"ほとんど"
+],
+"de": [
+"so far",
+"by now",
+"by chance"
+]
+},
+{
+"word": "far from",
+"pos": "熟",
+"meaning": "決して〜ではない、〜から遠い",
+"ipa": "",
+"example": "The answer is far from correct, so try again.",
+"form": "far from correct",
+"example_ja": "その答えは決して正しくないので、もう一度やってみなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に近い",
+"〜も同然の",
+"〜だけでなく"
+],
+"de": [
+"keep from",
+"graduate from",
+"differ from"
+]
+},
+{
+"word": "to a certain extent",
+"pos": "熟",
+"meaning": "ある程度まで",
+"ipa": "",
+"example": "I agree with you to a certain extent.",
+"form": "to a certain extent",
+"example_ja": "私はある程度まではあなたに賛成だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"完全に",
+"全く〜ない",
+"ほんのわずかも"
+],
+"de": [
+"to a great extent",
+"to a large extent",
+"to say nothing of"
+]
+},
+{
+"word": "to a great extent",
+"pos": "熟",
+"meaning": "大いに、大部分は",
+"ipa": "",
+"example": "His success is due to a great extent to hard work.",
+"form": "to a great extent",
+"example_ja": "彼の成功は大部分が努力によるものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"ほんの少し",
+"時折",
+"ある程度は〜ない"
+],
+"de": [
+"to a certain extent",
+"to some extent",
+"to make matters worse"
+]
+},
+{
+"word": "in part",
+"pos": "熟",
+"meaning": "一部は、部分的には",
+"ipa": "",
+"example": "The failure was due in part to bad weather.",
+"form": "in part",
+"example_ja": "その失敗は一部には悪天候のせいだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"全体として",
+"参加して",
+"別々に"
+],
+"de": [
+"in short",
+"in doubt",
+"in debt"
+]
+},
+{
+"word": "for the most part",
+"pos": "熟",
+"meaning": "たいてい、大部分は",
+"ipa": "",
+"example": "For the most part, the students enjoyed the trip.",
+"form": "For the most part",
+"example_ja": "生徒たちはおおむねその旅行を楽しんだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"最も重要な点で",
+"少なくとも",
+"最後には"
+],
+"de": [
+"for the last time",
+"for the benefit of",
+"for the first time"
+]
+},
+{
+"word": "in general",
+"pos": "熟",
+"meaning": "一般に、たいていは",
+"ipa": "",
+"example": "In general, Japanese people eat rice every day.",
+"form": "In general",
+"example_ja": "一般に、日本人は毎日米を食べる。",
+"level": 1,
+"derived": [],
+"dj": [
+"将軍として",
+"特に",
+"個人的には"
+],
+"de": [
+"in particular",
+"in fact",
+"in advance"
+]
+},
+{
+"word": "on average",
+"pos": "熟",
+"meaning": "平均して",
+"ipa": "",
+"example": "On average, I read about two books a month.",
+"form": "On average",
+"example_ja": "平均して、私は1か月に約2冊本を読む。",
+"level": 2,
+"derived": [],
+"dj": [
+"平均以上で",
+"たいてい",
+"少なくとも"
+],
+"de": [
+"on time",
+"on leave",
+"on fire"
+]
+},
+{
+"word": "at a time",
+"pos": "熟",
+"meaning": "一度に",
+"ipa": "",
+"example": "Please enter the room two people at a time.",
+"form": "at a time",
+"example_ja": "一度に2人ずつ部屋に入ってください。",
+"level": 2,
+"derived": [],
+"dj": [
+"ときどき",
+"同時に",
+"その時に"
+],
+"de": [
+"at times",
+"at any time",
+"at no time"
+]
+},
+{
+"word": "in a hurry",
+"pos": "熟",
+"meaning": "急いで",
+"ipa": "",
+"example": "She left home in a hurry and forgot her umbrella.",
+"form": "in a hurry",
+"example_ja": "彼女は急いで家を出て傘を忘れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ゆっくりと",
+"喜んで",
+"怒って"
+],
+"de": [
+"in the distance",
+"in any case",
+"in proportion to"
+]
+},
+{
+"word": "in no time",
+"pos": "熟",
+"meaning": "すぐに、あっという間に",
+"ipa": "",
+"example": "The food was gone in no time at the party.",
+"form": "in no time",
+"example_ja": "パーティーで料理はあっという間になくなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"決して〜ない",
+"ずいぶん長い間",
+"間に合って"
+],
+"de": [
+"in time",
+"at no time",
+"in the meantime"
+]
+},
+{
+"word": "in a row",
+"pos": "熟",
+"meaning": "続けて、連続して",
+"ipa": "",
+"example": "Our team won the title three years in a row.",
+"form": "in a row",
+"example_ja": "私たちのチームは3年連続で優勝した。",
+"level": 2,
+"derived": [],
+"dj": [
+"並んで座って",
+"議論をして",
+"1列ずつ"
+],
+"de": [
+"in hot water",
+"in danger of",
+"in comparison with"
+]
+},
+{
+"word": "at the beginning of",
+"pos": "熟",
+"meaning": "〜の初めに",
+"ipa": "",
+"example": "We start a new class at the beginning of April.",
+"form": "at the beginning of April",
+"example_ja": "私たちは4月の初めに新しいクラスが始まる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の終わりに",
+"〜の最中に",
+"〜のはずれに"
+],
+"de": [
+"at the end of",
+"at the sight of",
+"at the expense of"
+]
+},
+{
+"word": "at the end of",
+"pos": "熟",
+"meaning": "〜の終わりに",
+"ipa": "",
+"example": "There will be a test at the end of this month.",
+"form": "at the end of this month",
+"example_ja": "今月末にテストがある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の初めに",
+"〜の途中で",
+"〜の期間中に"
+],
+"de": [
+"at the cost of",
+"at the mercy of",
+"at the thought of"
+]
+},
+{
+"word": "in the middle of",
+"pos": "熟",
+"meaning": "〜の最中に、〜の真ん中に",
+"ipa": "",
+"example": "He fell asleep in the middle of the lecture.",
+"form": "in the middle of the lecture",
+"example_ja": "彼は講義の最中に眠ってしまった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の終わりに",
+"〜の初めに",
+"〜の間に"
+],
+"de": [
+"in the interest of",
+"in the event of",
+"in the light of"
+]
+},
+{
+"word": "by the end of",
+"pos": "熟",
+"meaning": "〜の終わりまでに",
+"ipa": "",
+"example": "Please submit the report by the end of this week.",
+"form": "by the end of this week",
+"example_ja": "今週末までにレポートを提出してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の終わりに",
+"〜の終わりまでずっと",
+"〜の最後に近づいて"
+],
+"de": [
+"by way of",
+"by virtue of",
+"by means of"
+]
+},
+{
+"word": "before long",
+"pos": "熟",
+"meaning": "まもなく、やがて",
+"ipa": "",
+"example": "You will get used to the new school before long.",
+"form": "before long",
+"example_ja": "あなたはまもなく新しい学校に慣れるだろう。",
+"level": 2,
+"derived": [],
+"dj": [
+"長い間",
+"ずっと昔に",
+"長くなる前に"
+],
+"de": [
+"all day long",
+"account for",
+"graduate from"
+]
+},
+{
+"word": "long ago",
+"pos": "熟",
+"meaning": "ずっと昔に",
+"ipa": "",
+"example": "Long ago, dinosaurs lived all over the earth.",
+"form": "Long ago",
+"example_ja": "ずっと昔、恐竜は地球上のいたるところに生息していた。",
+"level": 1,
+"derived": [],
+"dj": [
+"少し前に",
+"長い間",
+"今までずっと"
+],
+"de": [
+"long for",
+"stay alive",
+"pull down"
+]
+},
+{
+"word": "ever since",
+"pos": "熟",
+"meaning": "それ以来ずっと",
+"ipa": "",
+"example": "I have loved this song ever since I was a child.",
+"form": "ever since I was a child",
+"example_ja": "私は子どもの頃からずっとこの歌が大好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"いつまでも",
+"今までに一度でも",
+"それ以来二度と〜ない"
+],
+"de": [
+"lose out",
+"cool down",
+"break up"
+]
+},
+{
+"word": "up to now",
+"pos": "熟",
+"meaning": "今まで（のところ）",
+"ipa": "",
+"example": "Up to now, nobody has found a solution to this problem.",
+"form": "Up to now",
+"example_ja": "今まで、誰もこの問題の解決策を見つけていない。",
+"level": 2,
+"derived": [],
+"dj": [
+"今から先は",
+"今すぐ",
+"今のところ〜しない"
+],
+"de": [
+"up in the air",
+"by now",
+"make a bet"
+]
+},
+{
+"word": "until now",
+"pos": "熟",
+"meaning": "今までは",
+"ipa": "",
+"example": "Until now, I had never traveled abroad alone.",
+"form": "Until now",
+"example_ja": "今まで、私は一人で海外旅行をしたことがなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"今から先は",
+"今になってやっと",
+"今すぐに"
+],
+"de": [
+"by now",
+"at least for now",
+"frankly speaking"
+]
+},
+{
+"word": "each time",
+"pos": "熟",
+"meaning": "〜するたびに",
+"ipa": "",
+"example": "Each time I visit Kyoto, I find something new.",
+"form": "Each time",
+"example_ja": "京都を訪れるたびに、私は何か新しいものを見つける。",
+"level": 1,
+"derived": [],
+"dj": [
+"一度に",
+"ときどき",
+"時間をかけて"
+],
+"de": [
+"over time",
+"waste time",
+"save time"
+]
+},
+{
+"word": "every time",
+"pos": "熟",
+"meaning": "〜するたびに、いつも",
+"ipa": "",
+"example": "Every time I see that movie, I cry.",
+"form": "Every time",
+"example_ja": "その映画を見るたびに私は泣いてしまう。",
+"level": 1,
+"derived": [],
+"dj": [
+"ときどき",
+"一度だけ",
+"時間通りに"
+],
+"de": [
+"in time",
+"on time",
+"every cloud has a silver lining"
+]
+},
+{
+"word": "the next time",
+"pos": "熟",
+"meaning": "次に〜するときは",
+"ipa": "",
+"example": "Let me know the next time you come to Osaka.",
+"form": "the next time",
+"example_ja": "次に大阪に来るときは知らせてね。",
+"level": 2,
+"derived": [],
+"dj": [
+"前回は",
+"その次の日に",
+"次の時代に"
+],
+"de": [
+"the last straw",
+"the same as",
+"the lion's share"
+]
+},
+{
+"word": "on and off",
+"pos": "熟",
+"meaning": "断続的に、ときどき",
+"ipa": "",
+"example": "It rained on and off all afternoon.",
+"form": "on and off",
+"example_ja": "午後ずっと雨が降ったりやんだりした。",
+"level": 3,
+"derived": [],
+"dj": [
+"絶え間なく",
+"電源を入れて",
+"すっかり終わって"
+],
+"de": [
+"on behalf of",
+"on the whole",
+"on the market"
+]
+},
+{
+"word": "all at once",
+"pos": "熟",
+"meaning": "突然、いっせいに",
+"ipa": "",
+"example": "All at once, the lights went out in the whole building.",
+"form": "All at once",
+"example_ja": "突然、建物全体の明かりが消えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"何度も繰り返し",
+"ついに",
+"きっぱりと"
+],
+"de": [
+"at once",
+"all in all",
+"all things considered"
+]
+},
+{
+"word": "twice as many as",
+"pos": "熟",
+"meaning": "〜の2倍の数の",
+"ipa": "",
+"example": "This year we have twice as many members as last year.",
+"form": "twice as many members as last year",
+"example_ja": "今年は去年の2倍の会員がいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の半分の数の",
+"〜より2つ多い",
+"〜の2番目の"
+],
+"de": [
+"as good as",
+"insofar as",
+"as much as"
+]
+},
+{
+"word": "at any time",
+"pos": "熟",
+"meaning": "いつでも",
+"ipa": "",
+"example": "You can call me at any time if you need help.",
+"form": "at any time",
+"example_ja": "助けが必要ならいつでも電話していいよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"ときどき",
+"決して〜ない",
+"同時に"
+],
+"de": [
+"at no time",
+"at a time",
+"at the same time"
+]
+},
+{
+"word": "once in a blue moon",
+"pos": "熟",
+"meaning": "ごくまれに",
+"ipa": "",
+"example": "We eat at a fancy restaurant once in a blue moon.",
+"form": "once in a blue moon",
+"example_ja": "私たちはごくまれに高級レストランで食事をする。",
+"level": 3,
+"derived": [],
+"dj": [
+"毎月一度",
+"ときどき",
+"満月の夜に"
+],
+"de": [
+"once in a while",
+"once bitten twice shy",
+"once and for all"
+]
+},
+{
+"word": "in the near future",
+"pos": "熟",
+"meaning": "近い将来に",
+"ipa": "",
+"example": "Scientists hope to cure this disease in the near future.",
+"form": "in the near future",
+"example_ja": "科学者たちは近い将来この病気を治したいと願っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"遠い将来に",
+"ずっと昔に",
+"最近になって"
+],
+"de": [
+"in the middle of",
+"in the absence of",
+"in the long term"
+]
+},
+{
+"word": "at times",
+"pos": "熟",
+"meaning": "ときどき",
+"ipa": "",
+"example": "The path becomes very steep at times.",
+"form": "at times",
+"example_ja": "その道はときどきとても急になる。",
+"level": 2,
+"derived": [],
+"dj": [
+"その当時は",
+"一度に",
+"いつも"
+],
+"de": [
+"at a time",
+"at worst",
+"at peace"
+]
+},
+{
+"word": "all along",
+"pos": "熟",
+"meaning": "初めからずっと",
+"ipa": "",
+"example": "I knew all along that she would win the prize.",
+"form": "all along",
+"example_ja": "私は彼女が賞を取ると初めからずっとわかっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"道に沿って",
+"突然に",
+"やがて"
+],
+"de": [
+"all told",
+"all things considered",
+"all day long"
+]
+},
+{
+"word": "for ages",
+"pos": "熟",
+"meaning": "長い間、久しく",
+"ipa": "",
+"example": "I have not seen my cousin for ages.",
+"form": "for ages",
+"example_ja": "私はいとこに長い間会っていない。",
+"level": 2,
+"derived": [],
+"dj": [
+"何年も先まで",
+"永遠に",
+"年齢に応じて"
+],
+"de": [
+"for oneself",
+"for sure",
+"for example"
+]
+},
+{
+"word": "every few days",
+"pos": "熟",
+"meaning": "数日おきに",
+"ipa": "",
+"example": "She waters the plants every few days in summer.",
+"form": "every few days",
+"example_ja": "夏には彼女は数日おきに植物に水をやる。",
+"level": 2,
+"derived": [],
+"dj": [
+"毎日",
+"ほんの数日間",
+"1日おきに"
+],
+"de": [
+"every cloud has a silver lining",
+"every now and then",
+"every time"
+]
+}
+]

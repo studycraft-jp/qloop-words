@@ -1,0 +1,770 @@
+{
+ "i0005": {
+  "de": [
+   "get on",
+   "get off",
+   "get into"
+  ],
+  "dj": [
+   "〜から降りる",
+   "〜に追いつく",
+   "〜を始める"
+  ]
+ },
+ "i0007": {
+  "de": [
+   "get on",
+   "get up",
+   "get nervous"
+  ],
+  "dj": [
+   "〜に乗る",
+   "〜を着る",
+   "〜を借りる"
+  ]
+ },
+ "i0012": {
+  "de": [
+   "get around",
+   "get on",
+   "get ahead"
+  ],
+  "dj": [
+   "〜を乗り越える",
+   "〜を断る",
+   "〜と出会う"
+  ]
+ },
+ "i0013": {
+  "de": [
+   "get across",
+   "get over",
+   "get through"
+  ],
+  "dj": [
+   "〜を取り戻す",
+   "〜を延期する",
+   "〜に慣れる"
+  ]
+ },
+ "i0014": {
+  "de": [
+   "get through",
+   "get over",
+   "get on"
+  ],
+  "dj": [
+   "〜を取り戻す",
+   "成功する",
+   "〜に追いつく"
+  ]
+ },
+ "i0016": {
+  "de": [
+   "get rid of",
+   "get tired of",
+   "get through to"
+  ],
+  "dj": [
+   "〜を使い果たす",
+   "〜に飽きる",
+   "〜を利用する"
+  ]
+ },
+ "i0020": {
+  "de": [
+   "get rid of",
+   "get ahead of",
+   "get out of"
+  ],
+  "dj": [
+   "〜を取り除く",
+   "〜を片づける",
+   "〜を延期する"
+  ]
+ },
+ "i0026": {
+  "de": [
+   "get hold of",
+   "get the better of",
+   "get the point"
+  ],
+  "dj": [
+   "〜を取り除く",
+   "〜を放っておく",
+   "〜に打ち勝つ"
+  ]
+ },
+ "i0028": {
+  "de": [
+   "get in the way",
+   "get in touch with",
+   "get the ball rolling"
+  ],
+  "dj": [
+   "〜を笑わせる",
+   "〜を勇気づける",
+   "〜を安心させる"
+  ]
+ },
+ "i0031": {
+  "de": [
+   "get over",
+   "get the hang of",
+   "get rid of"
+  ],
+  "dj": [
+   "〜を改善する",
+   "〜を理解する",
+   "〜に降参する"
+  ]
+ },
+ "i0039": {
+  "de": [
+   "take part in",
+   "look for",
+   "take up"
+  ],
+  "dj": [
+   "〜を無視する",
+   "〜を心配する",
+   "〜を連れ去る"
+  ]
+ },
+ "i0046": {
+  "de": [
+   "turn up",
+   "turn down",
+   "turn into"
+  ],
+  "dj": [
+   "〜を消す",
+   "〜を返す",
+   "〜を探し出す"
+  ]
+ },
+ "i0050": {
+  "de": [
+   "put off",
+   "put out",
+   "put in"
+  ],
+  "dj": [
+   "〜を脱ぐ",
+   "〜を片づける",
+   "〜を延期する"
+  ]
+ },
+ "i0053": {
+  "de": [
+   "give way to",
+   "give credit to",
+   "give off"
+  ],
+  "dj": [
+   "〜を増やす",
+   "〜を解決する",
+   "〜に譲る"
+  ]
+ },
+ "i0054": {
+  "de": [
+   "come up with",
+   "come over",
+   "come out"
+  ],
+  "dj": [
+   "〜に追いつく",
+   "〜に反対する",
+   "〜を調べる"
+  ]
+ },
+ "i0059": {
+  "de": [
+   "make up one's mind",
+   "make out",
+   "make way for"
+  ],
+  "dj": [
+   "〜をでっち上げる",
+   "〜を化粧する",
+   "〜と仲直りする"
+  ]
+ },
+ "i0062": {
+  "de": [
+   "look at",
+   "look after",
+   "look on"
+  ],
+  "dj": [
+   "〜を見返す",
+   "〜を見落とす",
+   "〜を尊敬する"
+  ]
+ },
+ "i0064": {
+  "de": [
+   "look down on",
+   "look out for",
+   "look forward to"
+  ],
+  "dj": [
+   "〜を見下す",
+   "〜を調べる",
+   "〜を楽しみに待つ"
+  ]
+ },
+ "i0066": {
+  "de": [
+   "look after",
+   "look up to",
+   "look forward to"
+  ],
+  "dj": [
+   "〜を楽しみに待つ",
+   "〜の世話をする",
+   "〜を見下す"
+  ]
+ },
+ "i0067": {
+  "de": [
+   "look up to",
+   "look for",
+   "look into"
+  ],
+  "dj": [
+   "〜を見下す",
+   "〜を見送る",
+   "〜を尊敬する"
+  ]
+ },
+ "i0068": {
+  "de": [
+   "carry over",
+   "call off",
+   "carry weight"
+  ],
+  "dj": [
+   "〜を引き継ぐ",
+   "〜を延期する",
+   "〜を中止する"
+  ]
+ },
+ "i0072": {
+  "de": [
+   "break down",
+   "break up",
+   "break in"
+  ],
+  "dj": [
+   "〜を修理する",
+   "〜を中断する",
+   "故障する"
+  ]
+ },
+ "i0073": {
+  "de": [
+   "break out",
+   "break up",
+   "break in"
+  ],
+  "dj": [
+   "〜に押し入る",
+   "突然始まる",
+   "別れる"
+  ]
+ },
+ "i0074": {
+  "de": [
+   "cut off",
+   "cut out",
+   "cut in on"
+  ],
+  "dj": [
+   "〜を切り倒す",
+   "〜を中断する",
+   "〜に集中する"
+  ]
+ },
+ "i0077": {
+  "de": [
+   "point out",
+   "work on",
+   "make up"
+  ],
+  "dj": [
+   "〜を計算に入れない",
+   "〜を描き出す",
+   "〜を取り除く"
+  ]
+ },
+ "i0078": {
+  "de": [
+   "carry out",
+   "look out",
+   "work out"
+  ],
+  "dj": [
+   "〜を見張る",
+   "〜を忘れる",
+   "〜を隠す"
+  ]
+ },
+ "i0080": {
+  "de": [
+   "keep in touch with",
+   "fall in with",
+   "put up with"
+  ],
+  "dj": [
+   "〜を我慢する",
+   "〜と連絡を取り続ける",
+   "〜を追い越す"
+  ]
+ },
+ "i0082": {
+  "de": [
+   "take care of",
+   "pay respect to",
+   "pay tribute to"
+  ],
+  "dj": [
+   "〜に敬意を払う",
+   "〜の代金を払う",
+   "〜に気づかない"
+  ]
+ },
+ "i0085": {
+  "de": [
+   "stand by",
+   "stand out",
+   "stand up for"
+  ],
+  "dj": [
+   "〜に反対する",
+   "〜に立ち向かう",
+   "〜を我慢する"
+  ]
+ },
+ "i0086": {
+  "de": [
+   "stand for",
+   "stand by",
+   "stand up"
+  ],
+  "dj": [
+   "〜に立ち寄る",
+   "〜に耐える",
+   "〜を支持する"
+  ]
+ },
+ "i0087": {
+  "de": [
+   "turn off",
+   "clear off",
+   "let off"
+  ],
+  "dj": [
+   "〜を隠す",
+   "〜を案内する",
+   "〜を放り出す"
+  ]
+ },
+ "i0090": {
+  "de": [
+   "as soon as",
+   "as far as",
+   "as long as"
+  ],
+  "dj": [
+   "〜と同時に",
+   "〜の代わりに",
+   "〜にもかかわらず"
+  ]
+ },
+ "i0093": {
+  "de": [
+   "be senior to",
+   "be reluctant to",
+   "be eager to"
+  ],
+  "dj": [
+   "〜するつもりがない",
+   "〜するのが苦手だ",
+   "〜しなければよかった"
+  ]
+ },
+ "i0094": {
+  "de": [
+   "be willing to",
+   "be about to",
+   "be free to"
+  ],
+  "dj": [
+   "〜するのが好きだ",
+   "〜しそうにない",
+   "〜するべきだ"
+  ]
+ },
+ "i0095": {
+  "de": [
+   "be reluctant to",
+   "be loyal to",
+   "be entitled to"
+  ],
+  "dj": [
+   "〜に失望している",
+   "〜を使い果たした",
+   "以前〜していた"
+  ]
+ },
+ "i0096": {
+  "de": [
+   "be famous for",
+   "be fond of",
+   "be popular with"
+  ],
+  "dj": [
+   "〜に親しみがない",
+   "〜に興味がある",
+   "〜に似ている"
+  ]
+ },
+ "i0098": {
+  "de": [
+   "be known as",
+   "be familiar with",
+   "be fond of"
+  ],
+  "dj": [
+   "〜に熱中している",
+   "〜に慣れている",
+   "〜をよく知っている"
+  ]
+ },
+ "i0100": {
+  "de": [
+   "be fond of",
+   "be ashamed of",
+   "be afraid of"
+  ],
+  "dj": [
+   "〜を恥ずかしく思う",
+   "〜に頼っている",
+   "〜を恐れている"
+  ]
+ },
+ "i0106": {
+  "de": [
+   "next to",
+   "in spite of",
+   "according to"
+  ],
+  "dj": [
+   "〜にもかかわらず",
+   "〜に加えて",
+   "〜に従って"
+  ]
+ },
+ "i0109": {
+  "de": [
+   "by accident",
+   "on time",
+   "on foot"
+  ],
+  "dj": [
+   "偶然に",
+   "時間通りに",
+   "急いで"
+  ]
+ },
+ "i0110": {
+  "de": [
+   "on purpose",
+   "by heart",
+   "by hand"
+  ],
+  "dj": [
+   "わざと",
+   "一人で",
+   "親切心から"
+  ]
+ },
+ "i0114": {
+  "de": [
+   "first of all",
+   "now and then",
+   "once and for all"
+  ],
+  "dj": [
+   "すぐに",
+   "何度も",
+   "時々"
+  ]
+ },
+ "i0115": {
+  "de": [
+   "in the dark",
+   "in the short run",
+   "at the end of"
+  ],
+  "dj": [
+   "長距離走で",
+   "すぐに",
+   "最近では"
+  ]
+ },
+ "i0118": {
+  "de": [
+   "take off",
+   "take medicine",
+   "take cover"
+  ],
+  "dj": [
+   "〜をやめる",
+   "〜を取り壊す",
+   "〜を褒める"
+  ]
+ },
+ "i0122": {
+  "de": [
+   "take over",
+   "take after",
+   "take root"
+  ],
+  "dj": [
+   "〜を思い出させる",
+   "〜を預かる",
+   "〜を後ろへ押す"
+  ]
+ },
+ "i0123": {
+  "de": [
+   "take off",
+   "take over",
+   "take to"
+  ],
+  "dj": [
+   "〜を持ち上げる",
+   "〜を持ち帰る",
+   "〜を見下す"
+  ]
+ },
+ "i0124": {
+  "de": [
+   "take after",
+   "take up",
+   "take effect"
+  ],
+  "dj": [
+   "〜を組み立てる",
+   "〜を繰り返す",
+   "〜に似ている"
+  ]
+ },
+ "i0127": {
+  "de": [
+   "take a risk",
+   "take into account",
+   "take charge of"
+  ],
+  "dj": [
+   "それを簡単に手に入れる",
+   "全力で頑張る",
+   "それを軽視する"
+  ]
+ },
+ "i0129": {
+  "de": [
+   "take a chance",
+   "break off",
+   "take a stand"
+  ],
+  "dj": [
+   "〜を壊す",
+   "〜を逃す",
+   "〜に別れを告げる"
+  ]
+ },
+ "i0131": {
+  "de": [
+   "take credit for",
+   "take pride in",
+   "take a bath"
+  ],
+  "dj": [
+   "〜に責任を負わせる",
+   "〜の責任を問う",
+   "〜の責任を逃れる"
+  ]
+ },
+ "i0132": {
+  "de": [
+   "take part in",
+   "take an interest in",
+   "take a course in"
+  ],
+  "dj": [
+   "〜を恥じる",
+   "〜を軽蔑する",
+   "〜に頼る"
+  ]
+ },
+ "i0135": {
+  "de": [
+   "take a nap",
+   "take a break",
+   "take a risk"
+  ],
+  "dj": [
+   "〜を許可する",
+   "〜を保証する",
+   "〜を疑う"
+  ]
+ },
+ "i0138": {
+  "de": [
+   "take care of",
+   "take notice of",
+   "take advantage of"
+  ],
+  "dj": [
+   "〜を放す",
+   "〜を保管する",
+   "〜を預かる"
+  ]
+ },
+ "i0148": {
+  "de": [
+   "take offense at",
+   "take a seat",
+   "take a break"
+  ],
+  "dj": [
+   "〜に同意する",
+   "〜を雑誌に載せる",
+   "〜と争いを避ける"
+  ]
+ },
+ "i0156": {
+  "de": [
+   "make use of",
+   "make up for",
+   "make much of"
+  ],
+  "dj": [
+   "〜を利用する",
+   "〜の感覚を失う",
+   "〜を作り出す"
+  ]
+ },
+ "i0162": {
+  "de": [
+   "make up with",
+   "make do with",
+   "make a deal with"
+  ],
+  "dj": [
+   "〜と仲直りする",
+   "〜と別れる",
+   "〜に友達を紹介する"
+  ]
+ },
+ "i0163": {
+  "de": [
+   "make use of",
+   "make light of",
+   "make sense of"
+  ],
+  "dj": [
+   "〜を楽しませる",
+   "〜を楽しみにする",
+   "〜で遊ぶ"
+  ]
+ },
+ "i0169": {
+  "de": [
+   "make for",
+   "make amends for",
+   "make up for"
+  ],
+  "dj": [
+   "〜の邪魔をする",
+   "〜を迂回する",
+   "〜をまっすぐ進む"
+  ]
+ },
+ "i0179": {
+  "de": [
+   "make a statement",
+   "make much of",
+   "make a mistake"
+  ],
+  "dj": [
+   "約束を取り消す",
+   "任命を断る",
+   "約束を忘れる"
+  ]
+ },
+ "i0187": {
+  "de": [
+   "make way for",
+   "make fun of",
+   "make use of"
+  ],
+  "dj": [
+   "道を譲る",
+   "〜に道を譲る",
+   "道に迷う"
+  ]
+ },
+ "i0188": {
+  "de": [
+   "make up for",
+   "make room for",
+   "make a case for"
+  ],
+  "dj": [
+   "〜を作り直す",
+   "〜に反対する",
+   "〜を補う"
+  ]
+ },
+ "i0190": {
+  "de": [
+   "make up for",
+   "make allowances for",
+   "make room for"
+  ],
+  "dj": [
+   "〜を修繕する",
+   "〜を弁解する",
+   "〜を貸す"
+  ]
+ },
+ "i0191": {
+  "de": [
+   "make amends for",
+   "make up for",
+   "make room for"
+  ],
+  "dj": [
+   "〜に小遣いを与える",
+   "〜を許可しない",
+   "〜に反対する"
+  ]
+ },
+ "i0195": {
+  "de": [
+   "get away with",
+   "do without",
+   "do business with"
+  ],
+  "dj": [
+   "〜を遠ざける",
+   "〜を新しく加える",
+   "〜を維持する"
+  ]
+ }
+}

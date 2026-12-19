@@ -1,0 +1,2102 @@
+[
+{
+"word": "once bitten twice shy",
+"pos": "熟",
+"meaning": "あつものに懲りてなますを吹く",
+"ipa": "",
+"example": "He lost money in stocks, and now he is once bitten twice shy.",
+"form": "once bitten twice shy",
+"example_ja": "彼は株で損をして、今では懲りて慎重になっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"二度目は成功する",
+"一度噛むと二度離さない",
+"犬を怖がる"
+],
+"de": [
+"better late than never",
+"once and for all",
+"once in a while"
+]
+},
+{
+"word": "the elephant in the room",
+"pos": "熟",
+"meaning": "誰もが避けている大きな問題",
+"ipa": "",
+"example": "Nobody mentioned the elephant in the room during the meeting.",
+"form": "the elephant in the room",
+"example_ja": "会議では誰も皆が避けている大問題に触れなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"部屋の中の大きな家具",
+"動物園の人気者",
+"巨大な利益"
+],
+"de": [
+"a white elephant",
+"the tip of the iceberg",
+"the apple of one's eye"
+]
+},
+{
+"word": "a white elephant",
+"pos": "熟",
+"meaning": "無用の長物",
+"ipa": "",
+"example": "The old stadium became a white elephant for the city.",
+"form": "a white elephant",
+"example_ja": "その古いスタジアムは市にとって無用の長物となった。",
+"level": 2,
+"derived": [],
+"dj": [
+"珍しい贈り物",
+"貴重な宝物",
+"神聖な動物"
+],
+"de": [
+"a red herring",
+"a dark horse",
+"a white lie"
+]
+},
+{
+"word": "a red herring",
+"pos": "熟",
+"meaning": "人の注意をそらす偽の手がかり",
+"ipa": "",
+"example": "The clue turned out to be a red herring.",
+"form": "a red herring",
+"example_ja": "その手がかりは注意をそらすおとりにすぎなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"赤い魚の料理",
+"新鮮な情報",
+"危険信号"
+],
+"de": [
+"a white elephant",
+"a bit of",
+"a lot of"
+]
+},
+{
+"word": "a dark horse",
+"pos": "熟",
+"meaning": "意外な有力候補、伏兵",
+"ipa": "",
+"example": "The young runner was a dark horse in the race.",
+"form": "a dark horse",
+"example_ja": "その若い走者はレースの伏兵だった。",
+"level": 1,
+"derived": [],
+"dj": [
+"黒い馬の持ち主",
+"怪しい人物",
+"人気の本命"
+],
+"de": [
+"a lame duck",
+"a wild goose chase",
+"a red flag"
+]
+},
+{
+"word": "the black sheep of the family",
+"pos": "熟",
+"meaning": "家族の厄介者",
+"ipa": "",
+"example": "He was the black sheep of the family because he quit school.",
+"form": "the black sheep of the family",
+"example_ja": "彼は学校を辞めたので一家の厄介者だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"家族の人気者",
+"家族の長",
+"家族の守り神"
+],
+"de": [
+"the apple of one's eye",
+"the salt of the earth",
+"the ball is in your court"
+]
+},
+{
+"word": "a wild goose chase",
+"pos": "熟",
+"meaning": "無駄な追跡、むなしい探索",
+"ipa": "",
+"example": "We went on a wild goose chase looking for the lost keys.",
+"form": "a wild goose chase",
+"example_ja": "私たちは無くした鍵を探して無駄骨を折った。",
+"level": 1,
+"derived": [],
+"dj": [
+"野鳥観察の旅",
+"鳥を狩る遊び",
+"素早い逃走"
+],
+"de": [
+"a piece of cake",
+"a matter of course",
+"a large amount of"
+]
+},
+{
+"word": "a lame duck",
+"pos": "熟",
+"meaning": "任期終了間近で影響力のない人",
+"ipa": "",
+"example": "The mayor became a lame duck after losing the election.",
+"form": "a lame duck",
+"example_ja": "その市長は選挙に負けた後、影響力を失った。",
+"level": 2,
+"derived": [],
+"dj": [
+"足の速い人",
+"愛されている人",
+"怪我をした選手"
+],
+"de": [
+"a sitting duck",
+"a dark horse",
+"a variety of"
+]
+},
+{
+"word": "a sitting duck",
+"pos": "熟",
+"meaning": "格好の標的、無防備な人",
+"ipa": "",
+"example": "The small boat was a sitting duck for the storm.",
+"form": "a sitting duck",
+"example_ja": "その小舟は嵐に対して全く無防備だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"落ち着いた人",
+"のんびりした人",
+"静かな池"
+],
+"de": [
+"a lame duck",
+"a red flag",
+"a green thumb"
+]
+},
+{
+"word": "the early bird catches the worm",
+"pos": "熟",
+"meaning": "早起きは三文の徳",
+"ipa": "",
+"example": "Get there first; the early bird catches the worm.",
+"form": "the early bird catches the worm",
+"example_ja": "先に行きなさい。早起きは三文の徳だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"鳥は虫を食べる",
+"遅れた者が勝つ",
+"虫は鳥を避ける"
+],
+"de": [
+"a bird in the hand is worth two in the bush",
+"birds of a feather flock together",
+"the ball is in your court"
+]
+},
+{
+"word": "a bird in the hand is worth two in the bush",
+"pos": "熟",
+"meaning": "明日の百より今日の五十",
+"ipa": "",
+"example": "Take the offer now; a bird in the hand is worth two in the bush.",
+"form": "a bird in the hand is worth two in the bush",
+"example_ja": "今その申し出を受けなさい。明日の百より今日の五十だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"鳥は手で飼うべきだ",
+"二羽の鳥は一羽に勝る",
+"茂みには鳥が多い"
+],
+"de": [
+"the early bird catches the worm",
+"kill two birds with one stone",
+"a red herring"
+]
+},
+{
+"word": "birds of a feather flock together",
+"pos": "熟",
+"meaning": "類は友を呼ぶ",
+"ipa": "",
+"example": "They are all musicians; birds of a feather flock together.",
+"form": "birds of a feather flock together",
+"example_ja": "彼らは皆音楽家だ。類は友を呼ぶ。",
+"level": 2,
+"derived": [],
+"dj": [
+"鳥は群れで渡る",
+"羽が生え変わる",
+"鳥かごを持つ"
+],
+"de": [
+"too many cooks spoil the broth",
+"the early bird catches the worm",
+"bring together"
+]
+},
+{
+"word": "too many cooks spoil the broth",
+"pos": "熟",
+"meaning": "船頭多くして船山に登る",
+"ipa": "",
+"example": "The plan failed because too many cooks spoil the broth.",
+"form": "too many cooks spoil the broth",
+"example_ja": "船頭多くして船山に登る、で計画は失敗した。",
+"level": 3,
+"derived": [],
+"dj": [
+"料理人が多いと儲かる",
+"スープは熱いうちに飲め",
+"台所は広いほど良い"
+],
+"de": [
+"a watched pot never boils",
+"every cloud has a silver lining",
+"a taste of one's own medicine"
+]
+},
+{
+"word": "a watched pot never boils",
+"pos": "熟",
+"meaning": "待っていると時間は長く感じる",
+"ipa": "",
+"example": "Stop checking your phone; a watched pot never boils.",
+"form": "a watched pot never boils",
+"example_ja": "携帯を見るのをやめなさい。待つ身は長く感じるものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"鍋は見張らなくてよい",
+"熱い鍋は冷めにくい",
+"水は沸騰しにくい"
+],
+"de": [
+"a rolling stone gathers no moss",
+"a drop in the ocean",
+"a pat on the back"
+]
+},
+{
+"word": "a rolling stone gathers no moss",
+"pos": "熟",
+"meaning": "転石苔を生ぜず",
+"ipa": "",
+"example": "He changes jobs often; a rolling stone gathers no moss.",
+"form": "a rolling stone gathers no moss",
+"example_ja": "彼はよく転職する。転石苔を生ぜず、だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"石は転がるほど丸くなる",
+"苔は石に好まれる",
+"石の上にも三年"
+],
+"de": [
+"let sleeping dogs lie",
+"a taste of one's own medicine",
+"a piece of cake"
+]
+},
+{
+"word": "it never rains but it pours",
+"pos": "熟",
+"meaning": "降れば土砂降り、悪いことは重なる",
+"ipa": "",
+"example": "First I lost my wallet, then missed the bus; it never rains but it pours.",
+"form": "it never rains but it pours",
+"example_ja": "財布をなくし、バスも逃した。悪いことは重なる。",
+"level": 3,
+"derived": [],
+"dj": [
+"雨はめったに降らない",
+"雨のたびに喜ぶ",
+"降っても少しだけだ"
+],
+"de": [
+"every cloud has a silver lining",
+"come rain or shine",
+"it goes without saying that"
+]
+},
+{
+"word": "the calm before the storm",
+"pos": "熟",
+"meaning": "嵐の前の静けさ",
+"ipa": "",
+"example": "The quiet morning was just the calm before the storm.",
+"form": "the calm before the storm",
+"example_ja": "その静かな朝は嵐の前の静けさにすぎなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"嵐の後の静けさ",
+"天気予報の的中",
+"穏やかな海の旅"
+],
+"de": [
+"a storm in a teacup",
+"weather the storm",
+"the talk of the town"
+]
+},
+{
+"word": "weather the storm",
+"pos": "熟",
+"meaning": "困難を乗り切る",
+"ipa": "",
+"example": "The company managed to weather the storm of the recession.",
+"form": "weather the storm",
+"example_ja": "その会社は不況の嵐を何とか乗り切った。",
+"level": 1,
+"derived": [],
+"dj": [
+"天気を予報する",
+"嵐を避けて逃げる",
+"天気を楽しむ"
+],
+"de": [
+"face the music",
+"the calm before the storm",
+"in the meanwhile"
+]
+},
+{
+"word": "a storm in a teacup",
+"pos": "熟",
+"meaning": "つまらないことでの大騒ぎ",
+"ipa": "",
+"example": "The argument was just a storm in a teacup.",
+"form": "a storm in a teacup",
+"example_ja": "その口論はつまらないことでの大騒ぎにすぎなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"紅茶の香りの嵐",
+"大きな嵐の前触れ",
+"お茶の時間の嵐"
+],
+"de": [
+"the calm before the storm",
+"a drop in the ocean",
+"a watched pot never boils"
+]
+},
+{
+"word": "steal someone's thunder",
+"pos": "熟",
+"meaning": "〜の手柄を横取りする",
+"ipa": "",
+"example": "He stole my thunder by announcing the news first.",
+"form": "stole my thunder",
+"example_ja": "彼は先にその知らせを発表して私の手柄を横取りした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を雷から守る",
+"〜を驚かせる",
+"〜をうるさがらせる"
+],
+"de": [
+"steal the show",
+"rain on someone's parade",
+"in the distance"
+]
+},
+{
+"word": "rain on someone's parade",
+"pos": "熟",
+"meaning": "〜の楽しみに水を差す",
+"ipa": "",
+"example": "I don't want to rain on your parade, but the tickets are sold out.",
+"form": "rain on your parade",
+"example_ja": "水を差したくないけど、チケットは売り切れだよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の行進を応援する",
+"〜を雨から守る",
+"〜の計画に協力する"
+],
+"de": [
+"steal someone's thunder",
+"rain cats and dogs",
+"out of the ordinary"
+]
+},
+{
+"word": "a drop in the ocean",
+"pos": "熟",
+"meaning": "焼け石に水、ごくわずか",
+"ipa": "",
+"example": "My donation was just a drop in the ocean.",
+"form": "a drop in the ocean",
+"example_ja": "私の寄付はほんのわずかな額にすぎなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"海に落ちる水滴",
+"大きな成功",
+"雨上がりの海"
+],
+"de": [
+"the tip of the iceberg",
+"a fish out of water",
+"a storm in a teacup"
+]
+},
+{
+"word": "a fish out of water",
+"pos": "熟",
+"meaning": "場違いな人",
+"ipa": "",
+"example": "He felt like a fish out of water at the fancy party.",
+"form": "a fish out of water",
+"example_ja": "彼は豪華なパーティーで場違いに感じた。",
+"level": 1,
+"derived": [],
+"dj": [
+"水を求める魚",
+"釣りの名人",
+"泳ぎの得意な人"
+],
+"de": [
+"a big fish in a small pond",
+"a pat on the back",
+"a watched pot never boils"
+]
+},
+{
+"word": "a big fish in a small pond",
+"pos": "熟",
+"meaning": "井の中の蛙(小さな集団の大物)",
+"ipa": "",
+"example": "She is a big fish in a small pond at her village school.",
+"form": "a big fish in a small pond",
+"example_ja": "彼女は村の学校では井の中の大物だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"大きな池の小さな魚",
+"釣りの名人",
+"豊かな漁場"
+],
+"de": [
+"a fish out of water",
+"a dark horse",
+"a shot in the dark"
+]
+},
+{
+"word": "smell a rat",
+"pos": "熟",
+"meaning": "怪しいと感じる",
+"ipa": "",
+"example": "When he refused to answer, I began to smell a rat.",
+"form": "smell a rat",
+"example_ja": "彼が答えるのを拒んだので、私は怪しいと感じ始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"ネズミを見つける",
+"嫌な臭いに気づく",
+"害虫を駆除する"
+],
+"de": [
+"after a while",
+"burst into tears",
+"play host to"
+]
+},
+{
+"word": "let off steam",
+"pos": "熟",
+"meaning": "うっぷんを晴らす、発散する",
+"ipa": "",
+"example": "Playing soccer helps him let off steam after work.",
+"form": "let off steam",
+"example_ja": "サッカーをすると、彼は仕事後のうっぷんを晴らせる。",
+"level": 2,
+"derived": [],
+"dj": [
+"蒸気を逃がして調理する",
+"怒りを爆発させる",
+"熱を出す"
+],
+"de": [
+"run out of steam",
+"let it go",
+"let oneself go"
+]
+},
+{
+"word": "hit the jackpot",
+"pos": "熟",
+"meaning": "大当たりする、大成功する",
+"ipa": "",
+"example": "The small bakery hit the jackpot with its new bread.",
+"form": "hit the jackpot",
+"example_ja": "その小さなパン屋は新しいパンで大当たりした。",
+"level": 2,
+"derived": [],
+"dj": [
+"賭けに負ける",
+"宝石を盗む",
+"大金を失う"
+],
+"de": [
+"hit rock bottom",
+"hit the sack",
+"hit the ceiling"
+]
+},
+{
+"word": "hit rock bottom",
+"pos": "熟",
+"meaning": "どん底に落ちる",
+"ipa": "",
+"example": "After losing his job, he hit rock bottom.",
+"form": "hit rock bottom",
+"example_ja": "失業して、彼はどん底に落ちた。",
+"level": 1,
+"derived": [],
+"dj": [
+"岩に激突する",
+"山を登る",
+"底を掘る"
+],
+"de": [
+"hit the ceiling",
+"rock the boat",
+"hit the sack"
+]
+},
+{
+"word": "hit the ceiling",
+"pos": "熟",
+"meaning": "激怒する",
+"ipa": "",
+"example": "My father hit the ceiling when he saw my test score.",
+"form": "hit the ceiling",
+"example_ja": "父は私の試験の点数を見て激怒した。",
+"level": 3,
+"derived": [],
+"dj": [
+"天井を修理する",
+"頭をぶつける",
+"背が高くなる"
+],
+"de": [
+"hit the road",
+"hit the books",
+"hit the jackpot"
+]
+},
+{
+"word": "rock the boat",
+"pos": "熟",
+"meaning": "波風を立てる",
+"ipa": "",
+"example": "Don't rock the boat just before the big presentation.",
+"form": "rock the boat",
+"example_ja": "大事な発表の直前に波風を立てないで。",
+"level": 2,
+"derived": [],
+"dj": [
+"ボートを漕ぐ",
+"海で遊ぶ",
+"船を修理する"
+],
+"de": [
+"miss the boat",
+"in the same boat",
+"get cold feet"
+]
+},
+{
+"word": "on the same page",
+"pos": "熟",
+"meaning": "同じ認識で、意見が一致して",
+"ipa": "",
+"example": "Let's check that we are all on the same page.",
+"form": "on the same page",
+"example_ja": "全員が同じ認識かどうか確認しよう。",
+"level": 2,
+"derived": [],
+"dj": [
+"同じページを読んで",
+"同じ本を持って",
+"同じ場所に住んで"
+],
+"de": [
+"on the grounds that",
+"on the verge of",
+"on the basis of"
+]
+},
+{
+"word": "get the ball rolling",
+"pos": "熟",
+"meaning": "(物事を)始める",
+"ipa": "",
+"example": "Let's get the ball rolling with a short introduction.",
+"form": "get the ball rolling",
+"example_ja": "短い紹介から始めましょう。",
+"level": 2,
+"derived": [],
+"dj": [
+"ボールを転がして遊ぶ",
+"球技を観戦する",
+"玉を拾い集める"
+],
+"de": [
+"drop the ball",
+"get the better of",
+"get in the way"
+]
+},
+{
+"word": "drop the ball",
+"pos": "熟",
+"meaning": "失敗する、へまをする",
+"ipa": "",
+"example": "He dropped the ball and forgot to send the report.",
+"form": "dropped the ball",
+"example_ja": "彼はへまをして報告書を送るのを忘れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"ボールを拾う",
+"試合を中断する",
+"球を投げ返す"
+],
+"de": [
+"get the ball rolling",
+"pass the buck",
+"drop in on"
+]
+},
+{
+"word": "the buck stops here",
+"pos": "熟",
+"meaning": "最終責任は私にある",
+"ipa": "",
+"example": "As the leader, I accept it; the buck stops here.",
+"form": "the buck stops here",
+"example_ja": "リーダーとして受け入れる。最終責任は私にある。",
+"level": 3,
+"derived": [],
+"dj": [
+"ここでお金が止まる",
+"ここで鹿が止まる",
+"ここが終点だ"
+],
+"de": [
+"the whole nine yards",
+"the vast majority of",
+"the other way around"
+]
+},
+{
+"word": "live from hand to mouth",
+"pos": "熟",
+"meaning": "その日暮らしをする",
+"ipa": "",
+"example": "They lived from hand to mouth during the war.",
+"form": "lived from hand to mouth",
+"example_ja": "彼らは戦時中その日暮らしをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"手作業で生活する",
+"食べ物を手で食べる",
+"口が重い"
+],
+"de": [
+"live it up",
+"live on",
+"put one's foot in one's mouth"
+]
+},
+{
+"word": "live it up",
+"pos": "熟",
+"meaning": "派手に楽しむ",
+"ipa": "",
+"example": "They decided to live it up on their last night in Paris.",
+"form": "live it up",
+"example_ja": "彼らはパリでの最後の夜を派手に楽しむことにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"生き続ける",
+"生活水準を上げる",
+"命を懸ける"
+],
+"de": [
+"live beyond one's means",
+"live on",
+"cheer someone up"
+]
+},
+{
+"word": "live beyond one's means",
+"pos": "熟",
+"meaning": "収入以上の暮らしをする",
+"ipa": "",
+"example": "He got into debt because he lived beyond his means.",
+"form": "lived beyond his means",
+"example_ja": "彼は収入以上の暮らしをして借金を抱えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"遠くに住む",
+"意味を理解せず生きる",
+"長生きする"
+],
+"de": [
+"live on",
+"live it up",
+"by no means"
+]
+},
+{
+"word": "cross one's fingers",
+"pos": "熟",
+"meaning": "幸運を祈る",
+"ipa": "",
+"example": "I'll cross my fingers for you on the exam day.",
+"form": "cross my fingers",
+"example_ja": "試験の日にはあなたの幸運を祈っているよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"指を切る",
+"約束を破る",
+"指を折る"
+],
+"de": [
+"come across as",
+"food for thought",
+"in comparison with"
+]
+},
+{
+"word": "a bird's eye view",
+"pos": "熟",
+"meaning": "鳥瞰図、全体像",
+"ipa": "",
+"example": "From the tower, we had a bird's eye view of the city.",
+"form": "a bird's eye view",
+"example_ja": "塔から、私たちは街を見渡せた。",
+"level": 3,
+"derived": [],
+"dj": [
+"鳥の目の病気",
+"近くから見る視点",
+"偏った見方"
+],
+"de": [
+"a great deal of",
+"a piece of cake",
+"a rule of thumb"
+]
+},
+{
+"word": "the apple of one's eye",
+"pos": "熟",
+"meaning": "目に入れても痛くないほど大事な人",
+"ipa": "",
+"example": "His little daughter is the apple of his eye.",
+"form": "the apple of his eye",
+"example_ja": "彼の幼い娘は目に入れても痛くないほどかわいい。",
+"level": 3,
+"derived": [],
+"dj": [
+"目の病気",
+"気になる食べ物",
+"目立つ果物"
+],
+"de": [
+"a bad apple",
+"the calm before the storm",
+"the talk of the town"
+]
+},
+{
+"word": "a bad apple",
+"pos": "熟",
+"meaning": "周りに悪影響を与える人",
+"ipa": "",
+"example": "One bad apple can spoil the whole team.",
+"form": "bad apple",
+"example_ja": "一人の悪い人がチーム全体をだめにしかねない。",
+"level": 1,
+"derived": [],
+"dj": [
+"腐った果物",
+"不運な出来事",
+"安いリンゴ"
+],
+"de": [
+"a red flag",
+"a tough cookie",
+"a number of"
+]
+},
+{
+"word": "an apple a day keeps the doctor away",
+"pos": "熟",
+"meaning": "1日1個のリンゴで医者いらず",
+"ipa": "",
+"example": "My grandmother says an apple a day keeps the doctor away.",
+"form": "an apple a day keeps the doctor away",
+"example_ja": "祖母は1日1個のリンゴで医者いらずと言う。",
+"level": 2,
+"derived": [],
+"dj": [
+"リンゴは高価な薬だ",
+"医者は果物が好きだ",
+"果物は毎日買うべきだ"
+],
+"de": [
+"break away",
+"put away",
+"pull away"
+]
+},
+{
+"word": "compare apples and oranges",
+"pos": "熟",
+"meaning": "全く違うものを比べる",
+"ipa": "",
+"example": "Comparing those two jobs is like comparing apples and oranges.",
+"form": "comparing apples and oranges",
+"example_ja": "その二つの仕事を比べるのは全く違うものを比べるようなものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"果物を売り比べる",
+"似たものを比べる",
+"値段を比べる"
+],
+"de": [
+"compare to",
+"compare with",
+"in the event of"
+]
+},
+{
+"word": "the salt of the earth",
+"pos": "熟",
+"meaning": "世の中の善良な人",
+"ipa": "",
+"example": "My grandparents were the salt of the earth.",
+"form": "the salt of the earth",
+"example_ja": "私の祖父母は世の中の善良な人たちだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"大地の塩分",
+"貴重な鉱物",
+"贅沢な食事"
+],
+"de": [
+"rub salt in the wound",
+"the cream of the crop",
+"the talk of the town"
+]
+},
+{
+"word": "rub salt in the wound",
+"pos": "熟",
+"meaning": "傷口に塩を塗る",
+"ipa": "",
+"example": "Don't rub salt in the wound by mentioning her failure.",
+"form": "rub salt in the wound",
+"example_ja": "彼女の失敗に触れて傷口に塩を塗らないで。",
+"level": 3,
+"derived": [],
+"dj": [
+"傷を手当てする",
+"塩で味付けする",
+"古傷を忘れる"
+],
+"de": [
+"add fuel to the fire",
+"rub off on",
+"be in the process of"
+]
+},
+{
+"word": "the cream of the crop",
+"pos": "熟",
+"meaning": "えり抜きの最良のもの",
+"ipa": "",
+"example": "These students are the cream of the crop.",
+"form": "the cream of the crop",
+"example_ja": "この学生たちはえり抜きの優秀な人たちだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"作物の収穫期",
+"安い乳製品",
+"農家の収入"
+],
+"de": [
+"the salt of the earth",
+"the icing on the cake",
+"the talk of the town"
+]
+},
+{
+"word": "the icing on the cake",
+"pos": "熟",
+"meaning": "さらに良くするもの、錦上花を添えるもの",
+"ipa": "",
+"example": "Winning the prize was the icing on the cake.",
+"form": "the icing on the cake",
+"example_ja": "その賞を取ったことが、さらに花を添えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ケーキの飾りつけ",
+"誕生日の贈り物",
+"ケーキの失敗"
+],
+"de": [
+"a piece of cake",
+"have one's cake and eat it too",
+"the salt of the earth"
+]
+},
+{
+"word": "have one's cake and eat it too",
+"pos": "熟",
+"meaning": "両方を手に入れる(虫のいい話)",
+"ipa": "",
+"example": "You can't have your cake and eat it too.",
+"form": "have your cake and eat it too",
+"example_ja": "両方を手に入れようなんて虫のいい話だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"ケーキを分けて食べる",
+"好きなだけ食べる",
+"ケーキを焼く"
+],
+"de": [
+"take the cake",
+"have confidence in",
+"have a word with"
+]
+},
+{
+"word": "take the cake",
+"pos": "熟",
+"meaning": "際立っている、最悪である",
+"ipa": "",
+"example": "His excuse takes the cake for being the silliest.",
+"form": "takes the cake",
+"example_ja": "彼の言い訳は最もばかげていて群を抜いている。",
+"level": 2,
+"derived": [],
+"dj": [
+"ケーキを持ち帰る",
+"パーティーに参加する",
+"ケーキを作る"
+],
+"de": [
+"take the lead",
+"take issue with",
+"take offense at"
+]
+},
+{
+"word": "a bitter pill to swallow",
+"pos": "熟",
+"meaning": "受け入れがたい事実",
+"ipa": "",
+"example": "Losing the final was a bitter pill to swallow.",
+"form": "a bitter pill to swallow",
+"example_ja": "決勝で負けたことは受け入れがたい事実だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"苦い薬の飲み方",
+"病気の治療法",
+"薬局の商品"
+],
+"de": [
+"a hard nut to crack",
+"a stab in the back",
+"a drop in the ocean"
+]
+},
+{
+"word": "a hard nut to crack",
+"pos": "熟",
+"meaning": "難問、手ごわい相手",
+"ipa": "",
+"example": "This math problem is a hard nut to crack.",
+"form": "a hard nut to crack",
+"example_ja": "この数学の問題は難問だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"固い木の実",
+"簡単な作業",
+"割れやすいもの"
+],
+"de": [
+"a bitter pill to swallow",
+"a piece of cake",
+"a shot in the dark"
+]
+},
+{
+"word": "a tough cookie",
+"pos": "熟",
+"meaning": "手ごわい人",
+"ipa": "",
+"example": "Our coach is a tough cookie, but she is fair.",
+"form": "a tough cookie",
+"example_ja": "うちのコーチは手ごわい人だが公平だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"硬いお菓子",
+"おいしい食べ物",
+"小さな問題"
+],
+"de": [
+"a white elephant",
+"a pair of",
+"a white lie"
+]
+},
+{
+"word": "a piece of the pie",
+"pos": "熟",
+"meaning": "分け前",
+"ipa": "",
+"example": "Every company wants a piece of the pie in this market.",
+"form": "a piece of the pie",
+"example_ja": "どの会社もこの市場で分け前を得たがっている。",
+"level": 1,
+"derived": [],
+"dj": [
+"パイの一切れ",
+"焼きたての菓子",
+"料理の腕前"
+],
+"de": [
+"a hard nut to crack",
+"a pain in the neck",
+"a chip on one's shoulder"
+]
+},
+{
+"word": "pie in the sky",
+"pos": "熟",
+"meaning": "絵に描いた餅",
+"ipa": "",
+"example": "His plan to become rich overnight is pie in the sky.",
+"form": "pie in the sky",
+"example_ja": "一夜で金持ちになる彼の計画は絵に描いた餅だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"空に浮かぶ雲",
+"高級料理",
+"空の旅"
+],
+"de": [
+"have a look at",
+"easier said than done",
+"look forward to doing"
+]
+},
+{
+"word": "food for thought",
+"pos": "熟",
+"meaning": "考えさせられること",
+"ipa": "",
+"example": "Her speech gave us a lot of food for thought.",
+"form": "food for thought",
+"example_ja": "彼女のスピーチは私たちに多くの考えるべき材料を与えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"思考力を高める食べ物",
+"軽い食事",
+"食欲をそそる話"
+],
+"de": [
+"set a goal",
+"hit the jackpot",
+"at one's best"
+]
+},
+{
+"word": "save one's bacon",
+"pos": "熟",
+"meaning": "窮地を救う",
+"ipa": "",
+"example": "Your advice saved my bacon during the interview.",
+"form": "saved my bacon",
+"example_ja": "あなたの助言のおかげで面接で窮地を救われた。",
+"level": 2,
+"derived": [],
+"dj": [
+"食料を貯える",
+"朝食を節約する",
+"料理を手伝う"
+],
+"de": [
+"bring home the bacon",
+"save face",
+"save time"
+]
+},
+{
+"word": "in a pickle",
+"pos": "熟",
+"meaning": "困った状況で",
+"ipa": "",
+"example": "I'm in a pickle because I lost my train pass.",
+"form": "in a pickle",
+"example_ja": "定期券をなくして困っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"漬物を作って",
+"食べ過ぎて",
+"急いで"
+],
+"de": [
+"in accordance with",
+"in tune with",
+"in other respects"
+]
+},
+{
+"word": "full of beans",
+"pos": "熟",
+"meaning": "元気いっぱいで",
+"ipa": "",
+"example": "The children were full of beans after the long nap.",
+"form": "full of beans",
+"example_ja": "子供たちは長い昼寝の後、元気いっぱいだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"豆をたくさん持って",
+"お腹がいっぱいで",
+"うそをついて"
+],
+"de": [
+"spill the beans",
+"say goodbye to",
+"a lot of"
+]
+},
+{
+"word": "as cool as a cucumber",
+"pos": "熟",
+"meaning": "とても落ち着いて",
+"ipa": "",
+"example": "She stayed as cool as a cucumber during the interview.",
+"form": "as cool as a cucumber",
+"example_ja": "彼女は面接中とても落ち着いていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"とても冷たい",
+"野菜のように新鮮で",
+"とても健康で"
+],
+"de": [
+"as fresh as a daisy",
+"as free as a bird",
+"as busy as a bee"
+]
+},
+{
+"word": "as fresh as a daisy",
+"pos": "熟",
+"meaning": "元気はつらつとして",
+"ipa": "",
+"example": "After a good sleep, I felt as fresh as a daisy.",
+"form": "as fresh as a daisy",
+"example_ja": "よく眠って、私は元気はつらつと感じた。",
+"level": 1,
+"derived": [],
+"dj": [
+"花のように美しい",
+"花粉症で",
+"新鮮な野菜のように安い"
+],
+"de": [
+"as cool as a cucumber",
+"as quiet as a mouse",
+"as far as I know"
+]
+},
+{
+"word": "as right as rain",
+"pos": "熟",
+"meaning": "すっかり元気で、申し分なくて",
+"ipa": "",
+"example": "After a few days of rest, she was as right as rain.",
+"form": "as right as rain",
+"example_ja": "数日休んで、彼女はすっかり元気になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"雨のように規則正しく",
+"雨に濡れて",
+"天気が良くて"
+],
+"de": [
+"as a result of",
+"as a consequence of",
+"as compared with"
+]
+},
+{
+"word": "as busy as a bee",
+"pos": "熟",
+"meaning": "とても忙しくて",
+"ipa": "",
+"example": "My mother is as busy as a bee before the holidays.",
+"form": "as busy as a bee",
+"example_ja": "母は休暇前はとても忙しい。",
+"level": 1,
+"derived": [],
+"dj": [
+"ハチのように刺す",
+"ハチを集めて",
+"のんびりして"
+],
+"de": [
+"as quiet as a mouse",
+"as free as a bird",
+"as cool as a cucumber"
+]
+},
+{
+"word": "as free as a bird",
+"pos": "熟",
+"meaning": "とても自由で",
+"ipa": "",
+"example": "After graduation, I felt as free as a bird.",
+"form": "as free as a bird",
+"example_ja": "卒業後、私はとても自由な気分だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"鳥のように軽くて",
+"鳥を飼って",
+"空腹で"
+],
+"de": [
+"as busy as a bee",
+"as proud as a peacock",
+"as sharp as a tack"
+]
+},
+{
+"word": "as quiet as a mouse",
+"pos": "熟",
+"meaning": "とても静かに",
+"ipa": "",
+"example": "The kids were as quiet as a mouse during the movie.",
+"form": "as quiet as a mouse",
+"example_ja": "子供たちは映画の間とても静かだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"ネズミのように臆病で",
+"ネズミを怖がって",
+"ずるくて"
+],
+"de": [
+"as busy as a bee",
+"as stubborn as a mule",
+"as cool as a cucumber"
+]
+},
+{
+"word": "as stubborn as a mule",
+"pos": "熟",
+"meaning": "非常に頑固で",
+"ipa": "",
+"example": "He is as stubborn as a mule and never listens.",
+"form": "as stubborn as a mule",
+"example_ja": "彼はとても頑固で、決して人の話を聞かない。",
+"level": 1,
+"derived": [],
+"dj": [
+"ロバのように力持ちで",
+"疲れ知らずで",
+"のろまで"
+],
+"de": [
+"as proud as a peacock",
+"as far as I know",
+"as sharp as a tack"
+]
+},
+{
+"word": "as proud as a peacock",
+"pos": "熟",
+"meaning": "とても得意になって",
+"ipa": "",
+"example": "He was as proud as a peacock when he won the prize.",
+"form": "as proud as a peacock",
+"example_ja": "彼は賞を取ってとても得意になっていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"孔雀のように美しく",
+"鳥の羽で飾って",
+"とても恥ずかしがって"
+],
+"de": [
+"as stubborn as a mule",
+"as blind as a bat",
+"as a matter of fact"
+]
+},
+{
+"word": "as blind as a bat",
+"pos": "熟",
+"meaning": "ひどく目が悪くて",
+"ipa": "",
+"example": "Without my glasses, I'm as blind as a bat.",
+"form": "as blind as a bat",
+"example_ja": "眼鏡がないと、私はひどく目が悪い。",
+"level": 1,
+"derived": [],
+"dj": [
+"夜に活動して",
+"コウモリのように賢くて",
+"見て見ぬふりで"
+],
+"de": [
+"as quiet as a mouse",
+"as sharp as a tack",
+"as far as I know"
+]
+},
+{
+"word": "as sharp as a tack",
+"pos": "熟",
+"meaning": "頭の切れる",
+"ipa": "",
+"example": "My grandmother is 90 but still as sharp as a tack.",
+"form": "as sharp as a tack",
+"example_ja": "祖母は90歳だが今でも頭がさえている。",
+"level": 1,
+"derived": [],
+"dj": [
+"画びょうのように痛くて",
+"とても細くて",
+"怒りっぽくて"
+],
+"de": [
+"as thick as thieves",
+"as proud as a peacock",
+"as far as I know"
+]
+},
+{
+"word": "as thick as thieves",
+"pos": "熟",
+"meaning": "とても仲が良くて",
+"ipa": "",
+"example": "The two girls have been as thick as thieves since childhood.",
+"form": "as thick as thieves",
+"example_ja": "その二人の少女は子供の頃からとても仲が良い。",
+"level": 2,
+"derived": [],
+"dj": [
+"泥棒のように太って",
+"盗みに慣れて",
+"とても疑い深く"
+],
+"de": [
+"as a result of",
+"as a consequence of",
+"as proud as a peacock"
+]
+},
+{
+"word": "as good as gold",
+"pos": "熟",
+"meaning": "とても行儀が良くて",
+"ipa": "",
+"example": "The baby was as good as gold all day.",
+"form": "as good as gold",
+"example_ja": "赤ちゃんは一日中とてもおとなしかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"金のように価値が高くて",
+"お金持ちで",
+"輝いて"
+],
+"de": [
+"as a result of",
+"as a consequence of",
+"as proud as a peacock"
+]
+},
+{
+"word": "in the red",
+"pos": "熟",
+"meaning": "赤字で",
+"ipa": "",
+"example": "The company has been in the red for three years.",
+"form": "in the red",
+"example_ja": "その会社は3年間赤字だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"赤い服を着て",
+"怒って",
+"顔が赤くて"
+],
+"de": [
+"in the black",
+"in order to",
+"in lieu of"
+]
+},
+{
+"word": "in the black",
+"pos": "熟",
+"meaning": "黒字で",
+"ipa": "",
+"example": "At last, our small shop is in the black.",
+"form": "in the black",
+"example_ja": "ついに私たちの小さな店は黒字になった。",
+"level": 2,
+"derived": [],
+"dj": [
+"暗闇の中で",
+"喪に服して",
+"悪い評判で"
+],
+"de": [
+"in the red",
+"in the dark",
+"in the air"
+]
+},
+{
+"word": "feel blue",
+"pos": "熟",
+"meaning": "憂うつである",
+"ipa": "",
+"example": "I've been feeling blue since my best friend moved away.",
+"form": "feeling blue",
+"example_ja": "親友が引っ越してから、ずっと憂うつだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"寒く感じる",
+"緊張する",
+"元気が出る"
+],
+"de": [
+"feel at home",
+"feel like doing",
+"feel sorry for"
+]
+},
+{
+"word": "green with envy",
+"pos": "熟",
+"meaning": "ひどく嫉妬して",
+"ipa": "",
+"example": "She was green with envy when she saw his new car.",
+"form": "green with envy",
+"example_ja": "彼女は彼の新車を見てひどく嫉妬した。",
+"level": 1,
+"derived": [],
+"dj": [
+"環境に優しくて",
+"気分が悪くて",
+"経験が浅くて"
+],
+"de": [
+"white as a sheet",
+"get back to",
+"by means of"
+]
+},
+{
+"word": "a green thumb",
+"pos": "熟",
+"meaning": "園芸の才能",
+"ipa": "",
+"example": "My aunt has a green thumb and grows great tomatoes.",
+"form": "a green thumb",
+"example_ja": "叔母は園芸の才能があり、見事なトマトを育てる。",
+"level": 2,
+"derived": [],
+"dj": [
+"緑色の親指",
+"嫉妬深い性格",
+"環境活動家"
+],
+"de": [
+"a rule of thumb",
+"a red herring",
+"a variety of"
+]
+},
+{
+"word": "give the green light",
+"pos": "熟",
+"meaning": "ゴーサインを出す",
+"ipa": "",
+"example": "The mayor gave the green light to the new project.",
+"form": "gave the green light",
+"example_ja": "市長は新計画にゴーサインを出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"青信号で渡る",
+"緑化を進める",
+"環境を守る"
+],
+"de": [
+"give it a try",
+"give someone a ride",
+"give someone a break"
+]
+},
+{
+"word": "white as a sheet",
+"pos": "熟",
+"meaning": "顔面蒼白で",
+"ipa": "",
+"example": "She turned white as a sheet when she heard the news.",
+"form": "white as a sheet",
+"example_ja": "彼女はその知らせを聞いて顔面蒼白になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"シーツのように清潔で",
+"雪のように冷たくて",
+"とても恥ずかしくて"
+],
+"de": [
+"green with envy",
+"be cut out for",
+"in the event of"
+]
+},
+{
+"word": "a white lie",
+"pos": "熟",
+"meaning": "罪のないうそ",
+"ipa": "",
+"example": "I told a white lie to avoid hurting her feelings.",
+"form": "a white lie",
+"example_ja": "彼女を傷つけないよう罪のないうそをついた。",
+"level": 1,
+"derived": [],
+"dj": [
+"真っ赤なうそ",
+"白状すること",
+"大きな秘密"
+],
+"de": [
+"a green thumb",
+"a kind of",
+"a dark horse"
+]
+},
+{
+"word": "tickled pink",
+"pos": "熟",
+"meaning": "大喜びして",
+"ipa": "",
+"example": "My grandfather was tickled pink by the little gift.",
+"form": "tickled pink",
+"example_ja": "祖父はそのささやかな贈り物に大喜びした。",
+"level": 2,
+"derived": [],
+"dj": [
+"くすぐられて怒って",
+"顔が赤くなって",
+"笑いすぎて疲れて"
+],
+"de": [
+"take after",
+"turn up",
+"shape up"
+]
+},
+{
+"word": "rose-colored glasses",
+"pos": "熟",
+"meaning": "物事を楽観視する見方",
+"ipa": "",
+"example": "He looks at life through rose-colored glasses.",
+"form": "rose-colored glasses",
+"example_ja": "彼は人生を楽観的に見ている。",
+"level": 3,
+"derived": [],
+"dj": [
+"バラ色の眼鏡の販売",
+"ファッションの流行",
+"視力の矯正具"
+],
+"de": [
+"track down",
+"stay over",
+"hold water"
+]
+},
+{
+"word": "a chip on one's shoulder",
+"pos": "熟",
+"meaning": "不満を抱いて攻撃的な態度",
+"ipa": "",
+"example": "He has a chip on his shoulder about not going to college.",
+"form": "a chip on his shoulder",
+"example_ja": "彼は大学に行かなかったことで不満を抱いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"肩の荷が下りた状態",
+"肩こり",
+"自慢の種"
+],
+"de": [
+"a hard nut to crack",
+"a fish out of water",
+"a drop in the ocean"
+]
+},
+{
+"word": "bite off more than one can chew",
+"pos": "熟",
+"meaning": "手に余ることをする",
+"ipa": "",
+"example": "I bit off more than I could chew with three clubs.",
+"form": "bit off more than I could chew",
+"example_ja": "三つの部活は手に余ることをしてしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"食べ過ぎて太る",
+"噛み切れない肉を食べる",
+"大口を開けて笑う"
+],
+"de": [
+"bite the bullet",
+"let the cat out of the bag",
+"put all one's eggs in one basket"
+]
+},
+{
+"word": "cut to the chase",
+"pos": "熟",
+"meaning": "要点に入る",
+"ipa": "",
+"example": "Let's cut to the chase and discuss the price.",
+"form": "cut to the chase",
+"example_ja": "要点に入って、価格について話そう。",
+"level": 1,
+"derived": [],
+"dj": [
+"追跡を打ち切る",
+"映画を編集する",
+"近道を走る"
+],
+"de": [
+"cut corners",
+"cut short",
+"cut across"
+]
+},
+{
+"word": "a dime a dozen",
+"pos": "熟",
+"meaning": "ありふれた、安っぽい",
+"ipa": "",
+"example": "Cheap souvenirs like these are a dime a dozen here.",
+"form": "a dime a dozen",
+"example_ja": "こうした安い土産はここではありふれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"少額の価値しかない大金",
+"12枚一組の硬貨",
+"高級品"
+],
+"de": [
+"a great deal of",
+"a piece of cake",
+"a wild goose chase"
+]
+},
+{
+"word": "burn one's bridges",
+"pos": "熟",
+"meaning": "後戻りできなくする",
+"ipa": "",
+"example": "Don't burn your bridges when you leave the company.",
+"form": "burn your bridges",
+"example_ja": "会社を辞めるとき、後戻りできなくするな。",
+"level": 3,
+"derived": [],
+"dj": [
+"橋を壊して逃げる",
+"橋を建設する",
+"川を渡る"
+],
+"de": [
+"water under the bridge",
+"burn the midnight oil",
+"be on sale"
+]
+},
+{
+"word": "bend over backwards",
+"pos": "熟",
+"meaning": "最大限の努力をする",
+"ipa": "",
+"example": "The staff bent over backwards to help the guests.",
+"form": "bent over backwards",
+"example_ja": "従業員は客を助けるために最大限の努力をした。",
+"level": 3,
+"derived": [],
+"dj": [
+"後ろ向きに歩く",
+"体を柔らかくする",
+"背を向ける"
+],
+"de": [
+"go along with",
+"give a warning",
+"make a bet"
+]
+},
+{
+"word": "a taste of one's own medicine",
+"pos": "熟",
+"meaning": "自分がした仕打ちを味わうこと",
+"ipa": "",
+"example": "The bully got a taste of his own medicine.",
+"form": "a taste of his own medicine",
+"example_ja": "そのいじめっ子は自分の仕打ちを味わった。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分用の薬の味",
+"病院の薬",
+"苦い経験の予防"
+],
+"de": [
+"a rolling stone gathers no moss",
+"a rule of thumb",
+"a pain in the neck"
+]
+},
+{
+"word": "the grass is always greener on the other side",
+"pos": "熟",
+"meaning": "隣の芝生は青い",
+"ipa": "",
+"example": "Remember, the grass is always greener on the other side.",
+"form": "the grass is always greener on the other side",
+"example_ja": "隣の芝生は青く見えるものだと覚えておいて。",
+"level": 3,
+"derived": [],
+"dj": [
+"向こう側の草は刈られている",
+"草は春に緑になる",
+"外国は住みやすい"
+],
+"de": [
+"the other way around",
+"the salt of the earth",
+"the same as"
+]
+},
+{
+"word": "curiosity killed the cat",
+"pos": "熟",
+"meaning": "好奇心は身を滅ぼす",
+"ipa": "",
+"example": "Stop asking about it; curiosity killed the cat.",
+"form": "curiosity killed the cat",
+"example_ja": "それを詮索するのはやめなさい。好奇心は身を滅ぼす。",
+"level": 1,
+"derived": [],
+"dj": [
+"猫は好奇心が強い",
+"猫は九つの命を持つ",
+"好奇心は成功の鍵"
+],
+"de": [
+"let the cat out of the bag",
+"in the middle of",
+"look high and low"
+]
+},
+{
+"word": "when pigs fly",
+"pos": "熟",
+"meaning": "絶対にありえない",
+"ipa": "",
+"example": "He will clean his room when pigs fly.",
+"form": "when pigs fly",
+"example_ja": "彼が部屋を掃除するなんて絶対にありえない。",
+"level": 3,
+"derived": [],
+"dj": [
+"豚が空を飛ぶ祭りのとき",
+"豚の飼育が終わるとき",
+"飛行機が着くとき"
+],
+"de": [
+"when it comes to",
+"see the point",
+"make a noise"
+]
+},
+{
+"word": "the lion's share",
+"pos": "熟",
+"meaning": "一番大きな分け前",
+"ipa": "",
+"example": "The oldest son received the lion's share of the land.",
+"form": "the lion's share",
+"example_ja": "長男が土地の一番大きな分け前を受け取った。",
+"level": 1,
+"derived": [],
+"dj": [
+"ライオンの餌",
+"百獣の王の座",
+"勇気ある行動"
+],
+"de": [
+"the cream of the crop",
+"the last straw",
+"the rest of"
+]
+},
+{
+"word": "a wolf in sheep's clothing",
+"pos": "熟",
+"meaning": "羊の皮をかぶった狼",
+"ipa": "",
+"example": "The friendly salesman was a wolf in sheep's clothing.",
+"form": "a wolf in sheep's clothing",
+"example_ja": "その親切な販売員は羊の皮をかぶった狼だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"羊飼いの仕事着",
+"弱い者の味方",
+"群れのリーダー"
+],
+"de": [
+"a piece of the pie",
+"a pain in the neck",
+"a hard nut to crack"
+]
+},
+{
+"word": "cold turkey",
+"pos": "熟",
+"meaning": "(習慣を)きっぱりやめること",
+"ipa": "",
+"example": "He quit smoking cold turkey last year.",
+"form": "cold turkey",
+"example_ja": "彼は昨年きっぱりと禁煙した。",
+"level": 2,
+"derived": [],
+"dj": [
+"冷めた七面鳥料理",
+"感謝祭の習慣",
+"冷たい態度"
+],
+"de": [
+"speak for",
+"take cover",
+"stay put"
+]
+},
+{
+"word": "red tape",
+"pos": "熟",
+"meaning": "お役所仕事、煩雑な手続き",
+"ipa": "",
+"example": "It took weeks to cut through the red tape.",
+"form": "the red tape",
+"example_ja": "煩雑な手続きを済ませるのに数週間かかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"赤い包装用の紐",
+"危険信号",
+"緊急の知らせ"
+],
+"de": [
+"a red flag",
+"break into",
+"in debt"
+]
+},
+{
+"word": "a red flag",
+"pos": "熟",
+"meaning": "警告のしるし",
+"ipa": "",
+"example": "His sudden silence was a red flag to us.",
+"form": "a red flag",
+"example_ja": "彼の突然の沈黙は私たちには警告のしるしだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"革命の旗",
+"勝利の印",
+"お祝いの飾り"
+],
+"de": [
+"a red herring",
+"a pair of",
+"a variety of"
+]
+},
+{
+"word": "a flash in the pan",
+"pos": "熟",
+"meaning": "一時的な成功で終わるもの",
+"ipa": "",
+"example": "Their hit song was just a flash in the pan.",
+"form": "a flash in the pan",
+"example_ja": "彼らのヒット曲は一時的なものにすぎなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"料理の油はね",
+"突然の閃き",
+"長い人気"
+],
+"de": [
+"a shot in the dark",
+"a storm in a teacup",
+"a bitter pill to swallow"
+]
+},
+{
+"word": "a shot in the dark",
+"pos": "熟",
+"meaning": "当てずっぽう",
+"ipa": "",
+"example": "The answer was just a shot in the dark.",
+"form": "a shot in the dark",
+"example_ja": "その答えは単なる当てずっぽうだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"暗闇での撮影",
+"夜間の射撃練習",
+"必死の抵抗"
+],
+"de": [
+"a stab in the back",
+"a flash in the pan",
+"a fish out of water"
+]
+},
+{
+"word": "a stab in the back",
+"pos": "熟",
+"meaning": "裏切り",
+"ipa": "",
+"example": "His lie felt like a stab in the back.",
+"form": "a stab in the back",
+"example_ja": "彼のうそは裏切りのように感じられた。",
+"level": 1,
+"derived": [],
+"dj": [
+"背中の痛み",
+"背後からの助言",
+"急な不運"
+],
+"de": [
+"a pain in the neck",
+"a pat on the back",
+"a bitter pill to swallow"
+]
+},
+{
+"word": "a pain in the neck",
+"pos": "熟",
+"meaning": "うるさい厄介者",
+"ipa": "",
+"example": "My little brother can be a pain in the neck.",
+"form": "a pain in the neck",
+"example_ja": "弟は時にうっとうしい厄介者になる。",
+"level": 1,
+"derived": [],
+"dj": [
+"首の怪我",
+"首の治療",
+"楽な仕事"
+],
+"de": [
+"a stab in the back",
+"a fish out of water",
+"a watched pot never boils"
+]
+},
+{
+"word": "a pat on the back",
+"pos": "熟",
+"meaning": "ほめ言葉、称賛",
+"ipa": "",
+"example": "The team deserves a pat on the back.",
+"form": "a pat on the back",
+"example_ja": "チームは称賛に値する。",
+"level": 1,
+"derived": [],
+"dj": [
+"背中のマッサージ",
+"励ましの手紙",
+"小さな贈り物"
+],
+"de": [
+"a stab in the back",
+"a hard nut to crack",
+"a wolf in sheep's clothing"
+]
+}
+]

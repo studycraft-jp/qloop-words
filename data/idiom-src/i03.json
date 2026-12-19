@@ -1,0 +1,2417 @@
+[
+{
+"word": "give up",
+"pos": "熟",
+"meaning": "〜をやめる、あきらめる",
+"ipa": "",
+"example": "Don't give up even if the exam seems too difficult.",
+"form": "give up",
+"example_ja": "試験が難しそうでもあきらめてはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を差し出す",
+"〜を断る",
+"〜を延期する"
+],
+"de": [
+"give in",
+"give out",
+"put up"
+]
+},
+{
+"word": "give in",
+"pos": "熟",
+"meaning": "降参する、屈する",
+"ipa": "",
+"example": "After hours of arguing, he finally gave in to his sister.",
+"form": "gave in",
+"example_ja": "何時間も言い争った後、彼はついに妹に折れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を手放す",
+"〜を配る"
+],
+"de": [
+"give up",
+"give off",
+"give way to"
+]
+},
+{
+"word": "give away",
+"pos": "熟",
+"meaning": "〜をただで与える、〜を暴露する",
+"ipa": "",
+"example": "She decided to give away her old books to the library.",
+"form": "give away",
+"example_ja": "彼女は古い本を図書館に無料で譲ることにした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を返す",
+"〜を放棄する",
+"〜を配布して回る"
+],
+"de": [
+"give back",
+"give out",
+"throw out"
+]
+},
+{
+"word": "give back",
+"pos": "熟",
+"meaning": "〜を返す",
+"ipa": "",
+"example": "Please give back my dictionary by Friday.",
+"form": "give back",
+"example_ja": "金曜日までに私の辞書を返してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を与える",
+"〜を持ち去る",
+"〜を取り戻す"
+],
+"de": [
+"give away",
+"give up",
+"give advice"
+]
+},
+{
+"word": "give off",
+"pos": "熟",
+"meaning": "〜を放つ、〜を発する",
+"ipa": "",
+"example": "Old fridges give off a strange smell when broken.",
+"form": "give off",
+"example_ja": "壊れた古い冷蔵庫は変なにおいを発する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を手放す",
+"〜を中断する",
+"〜を配る"
+],
+"de": [
+"give out",
+"give in",
+"put off"
+]
+},
+{
+"word": "give out",
+"pos": "熟",
+"meaning": "〜を配る、尽きる",
+"ipa": "",
+"example": "The teacher gave out the test papers to every student.",
+"form": "gave out",
+"example_ja": "先生は全生徒に試験用紙を配った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を発する",
+"〜を諦める",
+"〜を返す"
+],
+"de": [
+"give off",
+"give up",
+"hand in"
+]
+},
+{
+"word": "give rise to",
+"pos": "熟",
+"meaning": "〜を引き起こす",
+"ipa": "",
+"example": "Heavy smoking can give rise to serious health problems.",
+"form": "give rise to",
+"example_ja": "ヘビースモークは深刻な健康問題を引き起こしうる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を急に高める",
+"〜に席を譲る",
+"〜に屈する"
+],
+"de": [
+"give way to",
+"bring down",
+"give in to"
+]
+},
+{
+"word": "give way to",
+"pos": "熟",
+"meaning": "〜に道を譲る、〜に取って代わられる",
+"ipa": "",
+"example": "Old customs often give way to new technology.",
+"form": "give way to",
+"example_ja": "古い習慣はしばしば新しい技術に取って代わられる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を生み出す",
+"〜に道を教える",
+"〜を誰かに与える"
+],
+"de": [
+"give rise to",
+"give in to",
+"give birth to"
+]
+},
+{
+"word": "give birth to",
+"pos": "熟",
+"meaning": "〜を産む",
+"ipa": "",
+"example": "She gave birth to a healthy baby boy last night.",
+"form": "gave birth to",
+"example_ja": "彼女は昨夜、元気な男の子を出産した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜の誕生日を祝う",
+"〜を妊娠する"
+],
+"de": [
+"give rise to",
+"give up on",
+"bring up"
+]
+},
+{
+"word": "give it a try",
+"pos": "熟",
+"meaning": "試しにやってみる",
+"ipa": "",
+"example": "I've never eaten natto, but I'll give it a try.",
+"form": "give it a try",
+"example_ja": "納豆は食べたことがないが、試してみるよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"それを試験にかける",
+"それをあきらめる",
+"それを真似する"
+],
+"de": [
+"give a hand",
+"give someone one's regards",
+"give someone a call"
+]
+},
+{
+"word": "give someone a hand",
+"pos": "熟",
+"meaning": "〜に手を貸す",
+"ipa": "",
+"example": "Could you give me a hand with these heavy boxes?",
+"form": "give me a hand",
+"example_ja": "この重い箱を運ぶのを手伝ってくれませんか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に拍手を送る",
+"〜に手を渡す",
+"〜に手紙を渡す"
+],
+"de": [
+"give someone a ride",
+"lend an ear",
+"give the green light"
+]
+},
+{
+"word": "give someone a ride",
+"pos": "熟",
+"meaning": "〜を車に乗せる",
+"ipa": "",
+"example": "My father gave me a ride to the station this morning.",
+"form": "gave me a ride",
+"example_ja": "今朝、父が駅まで車で送ってくれた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を乗り換えさせる",
+"〜に乗馬を教える",
+"〜をだます"
+],
+"de": [
+"give someone a hand",
+"give someone a call",
+"give an account of"
+]
+},
+{
+"word": "give someone a call",
+"pos": "熟",
+"meaning": "〜に電話する",
+"ipa": "",
+"example": "I'll give you a call when I get to the airport.",
+"form": "give you a call",
+"example_ja": "空港に着いたら電話するよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を呼び出して叱る",
+"〜に呼びかけを頼む",
+"〜に声援を送る"
+],
+"de": [
+"give someone a ride",
+"give someone a hand",
+"give someone a lift"
+]
+},
+{
+"word": "give someone a lift",
+"pos": "熟",
+"meaning": "〜を車で送る",
+"ipa": "",
+"example": "Can you give me a lift to the city hall?",
+"form": "give me a lift",
+"example_ja": "市役所まで車で送ってもらえますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を持ち上げる",
+"〜を昇進させる",
+"〜を励ます"
+],
+"de": [
+"give someone a hand",
+"give someone a call",
+"give it a try"
+]
+},
+{
+"word": "give someone a break",
+"pos": "熟",
+"meaning": "〜を大目に見る",
+"ipa": "",
+"example": "Give him a break; he's only been working here a week.",
+"form": "Give him a break",
+"example_ja": "彼を大目に見てやれよ。ここで働いてまだ1週間なんだから。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に休暇を取らせる",
+"〜を解雇する",
+"〜の骨を折る"
+],
+"de": [
+"give someone a hand",
+"take a break",
+"give one's seat to"
+]
+},
+{
+"word": "give up on",
+"pos": "熟",
+"meaning": "〜を見限る、〜に見切りをつける",
+"ipa": "",
+"example": "Never give up on your dreams, no matter what people say.",
+"form": "give up on",
+"example_ja": "人が何と言おうと、夢を見限ってはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を人に譲る",
+"〜を上司に報告する",
+"〜の上に載せる"
+],
+"de": [
+"give in to",
+"give up",
+"give out"
+]
+},
+{
+"word": "give in to",
+"pos": "熟",
+"meaning": "〜に屈する",
+"ipa": "",
+"example": "He refused to give in to the pressure from his boss.",
+"form": "give in to",
+"example_ja": "彼は上司からの圧力に屈することを拒んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜に与える",
+"〜に参加する"
+],
+"de": [
+"give way to",
+"give up on",
+"give rise to"
+]
+},
+{
+"word": "give priority to",
+"pos": "熟",
+"meaning": "〜を優先する",
+"ipa": "",
+"example": "Hospitals must give priority to patients in serious condition.",
+"form": "give priority to",
+"example_ja": "病院は重症の患者を優先しなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に特権を与える",
+"〜を最初に購入する",
+"〜に先に電話する"
+],
+"de": [
+"put emphasis on",
+"give credit to",
+"give way to"
+]
+},
+{
+"word": "give credit to",
+"pos": "熟",
+"meaning": "〜の功績を認める",
+"ipa": "",
+"example": "We should give credit to the team for their hard work.",
+"form": "give credit to",
+"example_ja": "私たちはチームの努力の功績を認めるべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に金を貸す",
+"〜に信用取引を許す",
+"〜を評価から外す"
+],
+"de": [
+"give priority to",
+"take credit for",
+"give way to"
+]
+},
+{
+"word": "give someone the benefit of the doubt",
+"pos": "熟",
+"meaning": "〜を善意に解釈する",
+"ipa": "",
+"example": "I'll give you the benefit of the doubt this time.",
+"form": "give you the benefit of the doubt",
+"example_ja": "今回は君を善意に受け取っておくよ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の疑いを晴らしてやる",
+"〜に疑問点を説明する",
+"〜の利益を疑う"
+],
+"de": [
+"give someone a break",
+"give someone a piece of one's mind",
+"give it one's best shot"
+]
+},
+{
+"word": "give or take",
+"pos": "熟",
+"meaning": "〜ほど、〜前後",
+"ipa": "",
+"example": "The trip takes two hours, give or take ten minutes.",
+"form": "give or take",
+"example_ja": "その旅は10分前後の違いはあるが2時間かかる。",
+"level": 3,
+"derived": [],
+"dj": [
+"与えたり奪ったりする",
+"〜を受け入れる",
+"〜を交換する"
+],
+"de": [
+"give and take",
+"give up on",
+"give one's word"
+]
+},
+{
+"word": "give and take",
+"pos": "熟",
+"meaning": "互いに譲り合うこと",
+"ipa": "",
+"example": "A good marriage requires a lot of give and take.",
+"form": "give and take",
+"example_ja": "良い結婚には多くの譲り合いが必要だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を貸し借りする",
+"〜を与えて奪う",
+"〜をおおよそ見積もる"
+],
+"de": [
+"give or take",
+"give a lecture",
+"give a hand"
+]
+},
+{
+"word": "give a speech",
+"pos": "熟",
+"meaning": "スピーチをする",
+"ipa": "",
+"example": "He was nervous when he had to give a speech.",
+"form": "give a speech",
+"example_ja": "彼はスピーチをしなければならず緊張していた。",
+"level": 1,
+"derived": [],
+"dj": [
+"演説を聞く",
+"演説を中止する",
+"スピーチを暗記する"
+],
+"de": [
+"make a promise",
+"give a hand",
+"give credit to"
+]
+},
+{
+"word": "give advice",
+"pos": "熟",
+"meaning": "助言する",
+"ipa": "",
+"example": "My grandmother always gives good advice about life.",
+"form": "gives good advice",
+"example_ja": "祖母はいつも人生について的確な助言をしてくれる。",
+"level": 1,
+"derived": [],
+"dj": [
+"忠告を無視する",
+"通知を出す",
+"助言を求める"
+],
+"de": [
+"take advice",
+"give a speech",
+"give in"
+]
+},
+{
+"word": "give one's word",
+"pos": "熟",
+"meaning": "約束する",
+"ipa": "",
+"example": "He gave his word that he would come on time.",
+"form": "gave his word",
+"example_ja": "彼は時間通りに来ると約束した。",
+"level": 2,
+"derived": [],
+"dj": [
+"言葉を失う",
+"言い訳をする",
+"言葉を教える"
+],
+"de": [
+"give and take",
+"give up on",
+"give priority to"
+]
+},
+{
+"word": "give someone one's regards",
+"pos": "熟",
+"meaning": "〜によろしく伝える",
+"ipa": "",
+"example": "Please give my regards to your parents.",
+"form": "give my regards",
+"example_ja": "ご両親によろしくお伝えください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に敬意を払う",
+"〜に挨拶を求める",
+"〜の心配をする"
+],
+"de": [
+"give someone a call",
+"give someone a break",
+"give it a try"
+]
+},
+{
+"word": "give someone the cold shoulder",
+"pos": "熟",
+"meaning": "〜に冷たくする",
+"ipa": "",
+"example": "She gave him the cold shoulder after their argument.",
+"form": "gave him the cold shoulder",
+"example_ja": "口論の後、彼女は彼に冷たくした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に肩を貸す",
+"〜の肩をもんでやる",
+"〜に寒さを避けさせる"
+],
+"de": [
+"give someone a hand",
+"give someone a hard time",
+"give one's seat to"
+]
+},
+{
+"word": "give a lecture",
+"pos": "熟",
+"meaning": "講義をする、説教する",
+"ipa": "",
+"example": "The professor will give a lecture on climate change tomorrow.",
+"form": "give a lecture",
+"example_ja": "教授は明日、気候変動について講義をする。",
+"level": 2,
+"derived": [],
+"dj": [
+"講義を受ける",
+"講義を欠席する",
+"講義を録音する"
+],
+"de": [
+"give a speech",
+"give a hand",
+"give rise to"
+]
+},
+{
+"word": "give oneself up",
+"pos": "熟",
+"meaning": "自首する、降伏する",
+"ipa": "",
+"example": "The thief gave himself up to the police the next day.",
+"form": "gave himself up",
+"example_ja": "その泥棒は翌日、警察に自首した。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分を犠牲にする",
+"自分に褒美を与える",
+"自分を責める"
+],
+"de": [
+"give up",
+"give in",
+"give a speech"
+]
+},
+{
+"word": "put off",
+"pos": "熟",
+"meaning": "〜を延期する",
+"ipa": "",
+"example": "We had to put off the picnic because of rain.",
+"form": "put off",
+"example_ja": "雨のため、私たちはピクニックを延期せざるを得なかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を着る",
+"〜を片付ける",
+"〜を消す"
+],
+"de": [
+"put on",
+"put out",
+"call off"
+]
+},
+{
+"word": "put up with",
+"pos": "熟",
+"meaning": "〜を我慢する",
+"ipa": "",
+"example": "I can't put up with this noise any longer.",
+"form": "put up with",
+"example_ja": "この騒音にはもう我慢できない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を提供する",
+"〜に泊まる",
+"〜を設置する"
+],
+"de": [
+"come up with",
+"put up",
+"catch up with"
+]
+},
+{
+"word": "put on",
+"pos": "熟",
+"meaning": "〜を身につける、〜を上演する",
+"ipa": "",
+"example": "He put on his coat and went outside.",
+"form": "put on",
+"example_ja": "彼はコートを着て外に出た。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を脱ぐ",
+"〜を片付ける",
+"〜を延期する"
+],
+"de": [
+"put off",
+"put out",
+"take off"
+]
+},
+{
+"word": "put out",
+"pos": "熟",
+"meaning": "〜を消す、〜を出版する",
+"ipa": "",
+"example": "The firefighters quickly put out the fire in the kitchen.",
+"form": "put out",
+"example_ja": "消防士たちは台所の火をすぐに消した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を延期する",
+"〜を着る",
+"〜を設置する"
+],
+"de": [
+"put off",
+"put away",
+"give out"
+]
+},
+{
+"word": "put away",
+"pos": "熟",
+"meaning": "〜を片付ける",
+"ipa": "",
+"example": "Please put away your toys before dinner.",
+"form": "put away",
+"example_ja": "夕食の前におもちゃを片付けてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を借りる",
+"〜を遠ざける"
+],
+"de": [
+"put aside",
+"throw away",
+"put forth"
+]
+},
+{
+"word": "put down",
+"pos": "熟",
+"meaning": "〜を置く、〜を書き留める",
+"ipa": "",
+"example": "She put down her bag and sat on the sofa.",
+"form": "put down",
+"example_ja": "彼女はかばんを置いてソファに座った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を持ち上げる",
+"〜を押し上げる",
+"〜を延期する"
+],
+"de": [
+"put up",
+"put out",
+"put one's foot down"
+]
+},
+{
+"word": "put up",
+"pos": "熟",
+"meaning": "〜を建てる、〜を掲げる",
+"ipa": "",
+"example": "They put up a tent near the lake.",
+"form": "put up",
+"example_ja": "彼らは湖の近くにテントを張った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を我慢する",
+"〜を取り壊す",
+"〜を片付ける"
+],
+"de": [
+"put down",
+"put up with",
+"set up"
+]
+},
+{
+"word": "put together",
+"pos": "熟",
+"meaning": "〜を組み立てる、〜をまとめる",
+"ipa": "",
+"example": "It took us an hour to put together the bookshelf.",
+"form": "put together",
+"example_ja": "その本棚を組み立てるのに1時間かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を分解する",
+"〜を並べて比べる",
+"〜を一緒に置き去りにする"
+],
+"de": [
+"set apart",
+"put two and two together",
+"put aside"
+]
+},
+{
+"word": "put aside",
+"pos": "熟",
+"meaning": "〜を脇に置く、〜を取っておく",
+"ipa": "",
+"example": "She put aside some money every month for travel.",
+"form": "put aside",
+"example_ja": "彼女は旅行のために毎月いくらかお金を取っておいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を使い果たす",
+"〜を貸す"
+],
+"de": [
+"put away",
+"put off",
+"put out"
+]
+},
+{
+"word": "put forward",
+"pos": "熟",
+"meaning": "〜を提案する、〜を提出する",
+"ipa": "",
+"example": "He put forward a new plan at the meeting.",
+"form": "put forward",
+"example_ja": "彼は会議で新しい計画を提案した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を先延ばしする",
+"〜を前に進める",
+"〜を撤回する"
+],
+"de": [
+"put off",
+"put one's best foot forward",
+"put aside"
+]
+},
+{
+"word": "put across",
+"pos": "熟",
+"meaning": "〜を伝える、分からせる",
+"ipa": "",
+"example": "She is good at putting across complex ideas simply.",
+"form": "putting across",
+"example_ja": "彼女は複雑な考えを簡単に伝えるのが上手だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を横切らせる",
+"〜を邪魔する",
+"〜をだます"
+],
+"de": [
+"put aside",
+"put forward",
+"put on"
+]
+},
+{
+"word": "put back",
+"pos": "熟",
+"meaning": "〜を元の場所に戻す",
+"ipa": "",
+"example": "Please put the scissors back where you found them.",
+"form": "put the scissors back",
+"example_ja": "ハサミは見つけた場所に戻してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を買い戻す",
+"〜を後ろに下げる",
+"〜を壊す"
+],
+"de": [
+"give back",
+"put away",
+"set back"
+]
+},
+{
+"word": "put in",
+"pos": "熟",
+"meaning": "〜を取り付ける、〜を費やす",
+"ipa": "",
+"example": "They put in a new heater in the classroom.",
+"form": "put in",
+"example_ja": "彼らは教室に新しいヒーターを取り付けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を取り外す",
+"〜を注文する",
+"〜を中に閉じ込める"
+],
+"de": [
+"put up",
+"put aside",
+"put back"
+]
+},
+{
+"word": "put into practice",
+"pos": "熟",
+"meaning": "〜を実行に移す",
+"ipa": "",
+"example": "It's time to put your ideas into practice.",
+"form": "put your ideas into practice",
+"example_ja": "君の考えを実行に移すときだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を練習する",
+"〜を理論化する",
+"〜を延期する"
+],
+"de": [
+"put into words",
+"put into effect",
+"put forward"
+]
+},
+{
+"word": "put an end to",
+"pos": "熟",
+"meaning": "〜を終わらせる",
+"ipa": "",
+"example": "We must put an end to this endless argument.",
+"form": "put an end to",
+"example_ja": "私たちはこの終わりのない議論に終止符を打たなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を最後に回す",
+"〜を端に置く",
+"〜を延期する"
+],
+"de": [
+"put off",
+"put something down to",
+"put one's mind to"
+]
+},
+{
+"word": "put a stop to",
+"pos": "熟",
+"meaning": "〜をやめさせる",
+"ipa": "",
+"example": "The school wants to put a stop to bullying.",
+"form": "put a stop to",
+"example_ja": "学校はいじめをやめさせたいと考えている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を止めて立ち寄る",
+"〜を始める",
+"〜を延期する"
+],
+"de": [
+"put off",
+"put something down to",
+"put one's mind to"
+]
+},
+{
+"word": "put emphasis on",
+"pos": "熟",
+"meaning": "〜を強調する、重視する",
+"ipa": "",
+"example": "Our teacher puts great emphasis on reading aloud.",
+"form": "puts great emphasis on",
+"example_ja": "私たちの先生は音読をとても重視している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に重圧をかける",
+"〜を大げさに話す",
+"〜を軽視する"
+],
+"de": [
+"put pressure on",
+"give priority to",
+"put weight on"
+]
+},
+{
+"word": "put pressure on",
+"pos": "熟",
+"meaning": "〜に圧力をかける",
+"ipa": "",
+"example": "Parents shouldn't put too much pressure on their children.",
+"form": "put too much pressure on",
+"example_ja": "親は子どもに過度の圧力をかけるべきではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を押しつぶす",
+"〜を強調する",
+"〜を応援する"
+],
+"de": [
+"put emphasis on",
+"put weight on",
+"put one's finger on"
+]
+},
+{
+"word": "put one's foot down",
+"pos": "熟",
+"meaning": "断固として主張する",
+"ipa": "",
+"example": "Mom finally put her foot down about video games.",
+"form": "put her foot down",
+"example_ja": "母はテレビゲームについてついに断固たる態度をとった。",
+"level": 3,
+"derived": [],
+"dj": [
+"足を止める",
+"足を踏みつける",
+"足をけがする"
+],
+"de": [
+"set foot in",
+"put one's feet up",
+"put down"
+]
+},
+{
+"word": "put oneself in someone's shoes",
+"pos": "熟",
+"meaning": "〜の立場になって考える",
+"ipa": "",
+"example": "Try to put yourself in her shoes before you judge.",
+"form": "put yourself in her shoes",
+"example_ja": "判断する前に彼女の立場になって考えてみなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の靴を履く",
+"〜の真似をする",
+"〜の代わりに働く"
+],
+"de": [
+"put oneself first",
+"put two and two together",
+"put the finishing touches on"
+]
+},
+{
+"word": "put on weight",
+"pos": "熟",
+"meaning": "体重が増える",
+"ipa": "",
+"example": "He put on weight during the long winter holidays.",
+"form": "put on weight",
+"example_ja": "彼は長い冬休みの間に体重が増えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"体重を量る",
+"体重が減る",
+"重荷を負う"
+],
+"de": [
+"put oneself first",
+"put in order",
+"put at risk"
+]
+},
+{
+"word": "put someone through",
+"pos": "熟",
+"meaning": "〜を電話につなぐ",
+"ipa": "",
+"example": "Please put me through to the sales department.",
+"form": "put me through",
+"example_ja": "営業部につないでください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通過させる",
+"〜を苦しめる",
+"〜を一時停止させる"
+],
+"de": [
+"put someone off",
+"put someone up",
+"put pressure on"
+]
+},
+{
+"word": "put in order",
+"pos": "熟",
+"meaning": "〜を整理する",
+"ipa": "",
+"example": "He spent the morning putting his papers in order.",
+"form": "putting his papers in order",
+"example_ja": "彼は午前中ずっと書類を整理していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を注文する",
+"〜を命令する",
+"〜を順番に並べ替えて捨てる"
+],
+"de": [
+"put away",
+"out of order",
+"put someone off"
+]
+},
+{
+"word": "put one's mind to",
+"pos": "熟",
+"meaning": "〜に全力で取り組む",
+"ipa": "",
+"example": "You can pass if you put your mind to it.",
+"form": "put your mind to it",
+"example_ja": "全力で取り組めば合格できる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に注意を向けない",
+"〜を心配する",
+"〜を気にしない"
+],
+"de": [
+"make up one's mind",
+"bear in mind",
+"put one's heart into"
+]
+},
+{
+"word": "put something to use",
+"pos": "熟",
+"meaning": "〜を活用する",
+"ipa": "",
+"example": "You should put your English skills to use abroad.",
+"form": "put your English skills to use",
+"example_ja": "英語力を海外で活用すべきだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を使用禁止にする",
+"〜を貸し出す"
+],
+"de": [
+"put into practice",
+"put to the test",
+"put up one's hand"
+]
+},
+{
+"word": "put someone up",
+"pos": "熟",
+"meaning": "〜を泊める",
+"ipa": "",
+"example": "Our friends put us up for two nights in Osaka.",
+"form": "put us up",
+"example_ja": "大阪で友人が私たちを2晩泊めてくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を立候補させる",
+"〜を起こす",
+"〜を我慢する"
+],
+"de": [
+"put up with",
+"put someone off",
+"put someone through"
+]
+},
+{
+"word": "put to the test",
+"pos": "熟",
+"meaning": "〜を試す",
+"ipa": "",
+"example": "The new car was put to the test on rough roads.",
+"form": "put to the test",
+"example_ja": "その新車は悪路で試験された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を試験に出す",
+"〜を実験室に入れる",
+"〜を延期する"
+],
+"de": [
+"put into practice",
+"put on a play",
+"put something to use"
+]
+},
+{
+"word": "put at risk",
+"pos": "熟",
+"meaning": "〜を危険にさらす",
+"ipa": "",
+"example": "Careless driving puts everyone at risk.",
+"form": "puts everyone at risk",
+"example_ja": "不注意な運転は皆を危険にさらす。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を危険から救う",
+"〜の危険性を調べる",
+"〜を賭ける"
+],
+"de": [
+"put into words",
+"put into practice",
+"put out of"
+]
+},
+{
+"word": "put into words",
+"pos": "熟",
+"meaning": "〜を言葉で表す",
+"ipa": "",
+"example": "It is hard to put my feelings into words.",
+"form": "put my feelings into words",
+"example_ja": "自分の気持ちを言葉で表すのは難しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を単語に分ける",
+"〜を翻訳する",
+"〜を口に出さない"
+],
+"de": [
+"put into practice",
+"put across",
+"put emphasis on"
+]
+},
+{
+"word": "put one's heart into",
+"pos": "熟",
+"meaning": "〜に心血を注ぐ",
+"ipa": "",
+"example": "She put her heart into every piece she painted.",
+"form": "put her heart into",
+"example_ja": "彼女は描くすべての作品に心血を注いだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に恋をする",
+"〜をあきらめる",
+"〜を心配する"
+],
+"de": [
+"set one's heart on",
+"put one's mind to",
+"lose heart"
+]
+},
+{
+"word": "put one's finger on",
+"pos": "熟",
+"meaning": "〜を正確に指摘する",
+"ipa": "",
+"example": "I can't quite put my finger on what is wrong.",
+"form": "put my finger on",
+"example_ja": "何が悪いのかをはっきり言い当てることができない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に指を触れる",
+"〜を指さして笑う",
+"〜を指でなぞる"
+],
+"de": [
+"put the blame on",
+"put pressure on",
+"put the finishing touches on"
+]
+},
+{
+"word": "put two and two together",
+"pos": "熟",
+"meaning": "状況から推論する",
+"ipa": "",
+"example": "When I saw the empty cage, I put two and two together.",
+"form": "put two and two together",
+"example_ja": "空のかごを見て、私は状況を推測した。",
+"level": 3,
+"derived": [],
+"dj": [
+"2つのものを合計する",
+"2人を組ませる",
+"簡単な計算をする"
+],
+"de": [
+"put together",
+"add up to",
+"put oneself in someone's shoes"
+]
+},
+{
+"word": "put in a good word for",
+"pos": "熟",
+"meaning": "〜のことをよく言ってやる",
+"ipa": "",
+"example": "Could you put in a good word for me?",
+"form": "put in a good word for",
+"example_ja": "私のことをよく言っておいてもらえませんか。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜のために言い訳する",
+"〜を褒めちぎる",
+"〜のために一言反対する"
+],
+"de": [
+"speak ill of",
+"put one's foot in one's mouth",
+"put off"
+]
+},
+{
+"word": "put the blame on",
+"pos": "熟",
+"meaning": "〜のせいにする",
+"ipa": "",
+"example": "Don't put the blame on others for your own mistakes.",
+"form": "put the blame on",
+"example_ja": "自分の失敗を他人のせいにしてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を非難から守る",
+"〜に責任をとらせる",
+"〜をかばう"
+],
+"de": [
+"take the blame for",
+"put pressure on",
+"put one's finger on"
+]
+},
+{
+"word": "put into effect",
+"pos": "熟",
+"meaning": "〜を実施する",
+"ipa": "",
+"example": "The new rule will be put into effect next April.",
+"form": "be put into effect",
+"example_ja": "新しい規則は来年4月に実施される。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の効果を確かめる",
+"〜を無効にする",
+"〜に影響を与える"
+],
+"de": [
+"put into practice",
+"come into effect",
+"put an end to"
+]
+},
+{
+"word": "put up one's hand",
+"pos": "熟",
+"meaning": "手を挙げる",
+"ipa": "",
+"example": "Please put up your hand if you have a question.",
+"form": "put up your hand",
+"example_ja": "質問がある人は手を挙げてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"手を貸す",
+"手を引く",
+"降参して手を下げる"
+],
+"de": [
+"give a hand",
+"hold on",
+"put on a play"
+]
+},
+{
+"word": "put up a notice",
+"pos": "熟",
+"meaning": "掲示を出す",
+"ipa": "",
+"example": "The school put up a notice about the schedule change.",
+"form": "put up a notice",
+"example_ja": "学校は日程変更についての掲示を出した。",
+"level": 2,
+"derived": [],
+"dj": [
+"通知を無視する",
+"通知を読む",
+"通知を取り消す"
+],
+"de": [
+"put one's feet up",
+"put the blame on",
+"put up one's hand"
+]
+},
+{
+"word": "put on a play",
+"pos": "熟",
+"meaning": "劇を上演する",
+"ipa": "",
+"example": "Our class will put on a play at the school festival.",
+"form": "put on a play",
+"example_ja": "私たちのクラスは文化祭で劇を上演する。",
+"level": 2,
+"derived": [],
+"dj": [
+"劇を見に行く",
+"劇を書く",
+"劇を中止する"
+],
+"de": [
+"put to the test",
+"put one's foot down",
+"put one's heart into"
+]
+},
+{
+"word": "put oneself first",
+"pos": "熟",
+"meaning": "自分を優先する",
+"ipa": "",
+"example": "It's okay to put yourself first sometimes.",
+"form": "put yourself first",
+"example_ja": "ときには自分を優先してもよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"自分を最初に紹介する",
+"自分を責める",
+"自分を磨く"
+],
+"de": [
+"put oneself in someone's shoes",
+"put out of",
+"put emphasis on"
+]
+},
+{
+"word": "put out a fire",
+"pos": "熟",
+"meaning": "火を消す",
+"ipa": "",
+"example": "It took two hours to put out a fire in the forest.",
+"form": "put out a fire",
+"example_ja": "森の火を消すのに2時間かかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"火をおこす",
+"火をつける",
+"火に近づく"
+],
+"de": [
+"set fire to",
+"put one's foot down",
+"put a stop to"
+]
+},
+{
+"word": "set up",
+"pos": "熟",
+"meaning": "〜を設立する、〜を設置する",
+"ipa": "",
+"example": "They set up a new company in Tokyo last year.",
+"form": "set up",
+"example_ja": "彼らは昨年、東京に新会社を設立した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を取り壊す",
+"〜を延期する",
+"〜を出発する"
+],
+"de": [
+"set out",
+"put up",
+"give up"
+]
+},
+{
+"word": "set out",
+"pos": "熟",
+"meaning": "出発する、〜に着手する",
+"ipa": "",
+"example": "We set out for the mountains early in the morning.",
+"form": "set out",
+"example_ja": "私たちは朝早く山へ向けて出発した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を取り出す",
+"〜を設立する",
+"〜を片付ける"
+],
+"de": [
+"set up",
+"give out",
+"set aside"
+]
+},
+{
+"word": "set off",
+"pos": "熟",
+"meaning": "出発する、〜を引き起こす",
+"ipa": "",
+"example": "They set off on their trip at dawn.",
+"form": "set off",
+"example_ja": "彼らは夜明けに旅に出発した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を設置する",
+"〜を消す",
+"〜を延期する"
+],
+"de": [
+"put off",
+"set up",
+"set sail"
+]
+},
+{
+"word": "set about",
+"pos": "熟",
+"meaning": "〜に取りかかる",
+"ipa": "",
+"example": "He set about cleaning the room right away.",
+"form": "set about",
+"example_ja": "彼はすぐに部屋の掃除に取りかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り囲む",
+"〜について尋ねる",
+"〜を見回す"
+],
+"de": [
+"set out",
+"set off",
+"set aside"
+]
+},
+{
+"word": "set aside",
+"pos": "熟",
+"meaning": "〜を取っておく、〜を脇に置く",
+"ipa": "",
+"example": "She sets aside an hour each day for reading.",
+"form": "sets aside",
+"example_ja": "彼女は毎日1時間を読書のために取っておく。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を捨てる",
+"〜を譲る",
+"〜を使い果たす"
+],
+"de": [
+"set apart",
+"give away",
+"set in"
+]
+},
+{
+"word": "set down",
+"pos": "熟",
+"meaning": "〜を下に置く、〜を書き留める",
+"ipa": "",
+"example": "He set down his heavy backpack beside the door.",
+"form": "set down",
+"example_ja": "彼は重いリュックをドアの横に下ろした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を持ち上げる",
+"〜を壊す",
+"〜を延期する"
+],
+"de": [
+"set up",
+"set back",
+"set about"
+]
+},
+{
+"word": "set free",
+"pos": "熟",
+"meaning": "〜を自由にする",
+"ipa": "",
+"example": "The children set the little bird free in the garden.",
+"form": "set the little bird free",
+"example_ja": "子どもたちは庭で小鳥を逃がしてやった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を無料にする",
+"〜を捕まえる",
+"〜を放置する"
+],
+"de": [
+"let go of",
+"set up",
+"give away"
+]
+},
+{
+"word": "set fire to",
+"pos": "熟",
+"meaning": "〜に火をつける",
+"ipa": "",
+"example": "Someone set fire to the old barn last night.",
+"form": "set fire to",
+"example_ja": "昨夜、誰かが古い納屋に火をつけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の火を消す",
+"〜を爆破する",
+"〜を火にかざす"
+],
+"de": [
+"put out a fire",
+"catch fire",
+"set in motion"
+]
+},
+{
+"word": "set the table",
+"pos": "熟",
+"meaning": "食卓の準備をする",
+"ipa": "",
+"example": "Could you set the table while I cook dinner?",
+"form": "set the table",
+"example_ja": "私が夕食を作る間、食卓の準備をしてくれる？",
+"level": 1,
+"derived": [],
+"dj": [
+"テーブルを片付ける",
+"テーブルを予約する",
+"会議を開く"
+],
+"de": [
+"set the tone",
+"set a date",
+"set a record"
+]
+},
+{
+"word": "set an example",
+"pos": "熟",
+"meaning": "手本を示す",
+"ipa": "",
+"example": "Older students should set an example for the younger ones.",
+"form": "set an example",
+"example_ja": "上級生は下級生に手本を示すべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"例を挙げる",
+"例外を認める",
+"実験をする"
+],
+"de": [
+"give an example",
+"set a record",
+"set a goal"
+]
+},
+{
+"word": "set a record",
+"pos": "熟",
+"meaning": "記録を樹立する",
+"ipa": "",
+"example": "She set a new world record in the 100-meter race.",
+"form": "set a new world record",
+"example_ja": "彼女は100メートル走で新しい世界記録を樹立した。",
+"level": 2,
+"derived": [],
+"dj": [
+"記録を破棄する",
+"記録を読み上げる",
+"録音する"
+],
+"de": [
+"set a goal",
+"set the pace",
+"set the table"
+]
+},
+{
+"word": "set one's heart on",
+"pos": "熟",
+"meaning": "〜をしきりに望む",
+"ipa": "",
+"example": "He has set his heart on becoming a pilot.",
+"form": "set his heart on",
+"example_ja": "彼はパイロットになることを強く望んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に心を痛める",
+"〜を心配する",
+"〜に夢中で近づく"
+],
+"de": [
+"put one's heart into",
+"lose heart",
+"set one's sights on"
+]
+},
+{
+"word": "set foot in",
+"pos": "熟",
+"meaning": "〜に足を踏み入れる",
+"ipa": "",
+"example": "I have never set foot in a foreign country.",
+"form": "set foot in",
+"example_ja": "私は外国に足を踏み入れたことがない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に足をおく",
+"〜から足を洗う",
+"〜を歩いて通過する"
+],
+"de": [
+"put one's foot down",
+"set in",
+"set a trap"
+]
+},
+{
+"word": "set in motion",
+"pos": "熟",
+"meaning": "〜を動かし始める",
+"ipa": "",
+"example": "The mayor set the new plan in motion last month.",
+"form": "set the new plan in motion",
+"example_ja": "市長は先月、新しい計画を始動させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を一時停止する",
+"〜を取り消す",
+"〜を調整する"
+],
+"de": [
+"put into effect",
+"set off",
+"set about"
+]
+},
+{
+"word": "set the alarm",
+"pos": "熟",
+"meaning": "目覚ましをセットする",
+"ipa": "",
+"example": "I set the alarm for six o'clock last night.",
+"form": "set the alarm",
+"example_ja": "昨夜、6時に目覚ましをセットした。",
+"level": 1,
+"derived": [],
+"dj": [
+"警報を止める",
+"警報を鳴らして逃げる",
+"非常ベルを調べる"
+],
+"de": [
+"set a record",
+"set a goal",
+"set the scene"
+]
+},
+{
+"word": "set a goal",
+"pos": "熟",
+"meaning": "目標を設定する",
+"ipa": "",
+"example": "It's important to set a goal before you start studying.",
+"form": "set a goal",
+"example_ja": "勉強を始める前に目標を設定することが大切だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"ゴールを決める",
+"目標を捨てる",
+"目標を達成する"
+],
+"de": [
+"set a record",
+"set a trap",
+"set fire to"
+]
+},
+{
+"word": "set apart",
+"pos": "熟",
+"meaning": "〜を区別する",
+"ipa": "",
+"example": "His honesty sets him apart from the other candidates.",
+"form": "sets him apart",
+"example_ja": "彼は誠実さで他の候補者から際立っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を分解する",
+"〜を取っておく",
+"〜を遠ざける"
+],
+"de": [
+"set aside",
+"tell apart",
+"take apart"
+]
+},
+{
+"word": "set back",
+"pos": "熟",
+"meaning": "〜を遅らせる",
+"ipa": "",
+"example": "The storm set back the construction by two weeks.",
+"form": "set back",
+"example_ja": "嵐のせいで工事が2週間遅れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を元に戻す",
+"〜を進める",
+"〜を取り戻す"
+],
+"de": [
+"put back",
+"give back",
+"set out"
+]
+},
+{
+"word": "set sail",
+"pos": "熟",
+"meaning": "出航する",
+"ipa": "",
+"example": "The ship set sail for Hawaii at noon.",
+"form": "set sail",
+"example_ja": "その船は正午にハワイへ向けて出航した。",
+"level": 2,
+"derived": [],
+"dj": [
+"船を沈める",
+"船を修理する",
+"帆を下ろす"
+],
+"de": [
+"set off",
+"set out",
+"set apart"
+]
+},
+{
+"word": "set the tone",
+"pos": "熟",
+"meaning": "雰囲気を決定づける",
+"ipa": "",
+"example": "The opening scene sets the tone for the whole film.",
+"form": "sets the tone",
+"example_ja": "冒頭のシーンが映画全体の雰囲気を決める。",
+"level": 3,
+"derived": [],
+"dj": [
+"音量を調整する",
+"調子を狂わせる",
+"声を落とす"
+],
+"de": [
+"set the pace",
+"set the alarm",
+"set foot in"
+]
+},
+{
+"word": "set a trap",
+"pos": "熟",
+"meaning": "わなを仕掛ける",
+"ipa": "",
+"example": "The farmer set a trap to catch the fox.",
+"form": "set a trap",
+"example_ja": "農夫はキツネを捕まえるためにわなを仕掛けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"わなにかかる",
+"わなを壊す",
+"わなを見破る"
+],
+"de": [
+"set a date",
+"set foot in",
+"set the alarm"
+]
+},
+{
+"word": "set a date",
+"pos": "熟",
+"meaning": "日取りを決める",
+"ipa": "",
+"example": "Let's set a date for the next meeting.",
+"form": "set a date",
+"example_ja": "次の会議の日取りを決めましょう。",
+"level": 2,
+"derived": [],
+"dj": [
+"デートの約束をする",
+"日付を忘れる",
+"日程を延期する"
+],
+"de": [
+"set a deadline",
+"set foot in",
+"set the alarm"
+]
+},
+{
+"word": "set one's sights on",
+"pos": "熟",
+"meaning": "〜を目標に定める",
+"ipa": "",
+"example": "She set her sights on winning the national contest.",
+"form": "set her sights on",
+"example_ja": "彼女は全国大会での優勝を目標に定めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を観光する",
+"〜に目を向けない",
+"〜を見失う"
+],
+"de": [
+"set one's heart on",
+"put one's mind to",
+"lose sight of"
+]
+},
+{
+"word": "set to work",
+"pos": "熟",
+"meaning": "仕事に取りかかる",
+"ipa": "",
+"example": "After lunch, they set to work on the garden.",
+"form": "set to work",
+"example_ja": "昼食後、彼らは庭仕事に取りかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"仕事をやめる",
+"仕事を割り当てる",
+"職場に着く"
+],
+"de": [
+"set the table",
+"set someone against",
+"set an example"
+]
+},
+{
+"word": "set the record straight",
+"pos": "熟",
+"meaning": "誤解を正す",
+"ipa": "",
+"example": "I want to set the record straight about what happened.",
+"form": "set the record straight",
+"example_ja": "何が起きたのかについて誤解を正したい。",
+"level": 3,
+"derived": [],
+"dj": [
+"記録を更新する",
+"記録をまっすぐ並べる",
+"記録を隠す"
+],
+"de": [
+"set a record",
+"break a record",
+"set the ball rolling"
+]
+},
+{
+"word": "set the stage for",
+"pos": "熟",
+"meaning": "〜の舞台を整える",
+"ipa": "",
+"example": "The agreement set the stage for lasting peace.",
+"form": "set the stage for",
+"example_ja": "その合意は永続的な平和への地ならしとなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を舞台で演じる",
+"〜に準備を妨げる",
+"〜を中止する"
+],
+"de": [
+"set the tone",
+"set the example for",
+"set one's heart on"
+]
+},
+{
+"word": "set up a business",
+"pos": "熟",
+"meaning": "事業を始める",
+"ipa": "",
+"example": "He used his savings to set up a business.",
+"form": "set up a business",
+"example_ja": "彼は貯金を使って事業を始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"事業を売却する",
+"事業を拡大する",
+"事業を畳む"
+],
+"de": [
+"set a limit on",
+"set the example for",
+"set one's heart on"
+]
+},
+{
+"word": "set oneself a goal",
+"pos": "熟",
+"meaning": "自分に目標を課す",
+"ipa": "",
+"example": "Set yourself a goal that you can really reach.",
+"form": "Set yourself a goal",
+"example_ja": "本当に達成できる目標を自分に課しなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"目標を人に任せる",
+"自分を目標にする",
+"目標を見失う"
+],
+"de": [
+"give oneself up",
+"set the record straight",
+"set a limit on"
+]
+},
+{
+"word": "put up a fight",
+"pos": "熟",
+"meaning": "抵抗する",
+"ipa": "",
+"example": "The small team put up a fight until the end.",
+"form": "put up a fight",
+"example_ja": "その小さなチームは最後まで抵抗した。",
+"level": 3,
+"derived": [],
+"dj": [
+"けんかを始める",
+"けんかを止める",
+"けんかを見物する"
+],
+"de": [
+"pick a fight",
+"put up with",
+"put out a fire"
+]
+},
+{
+"word": "put one's feet up",
+"pos": "熟",
+"meaning": "くつろぐ",
+"ipa": "",
+"example": "After a long day, I just want to put my feet up.",
+"form": "put my feet up",
+"example_ja": "長い一日の後は、ただくつろぎたい。",
+"level": 3,
+"derived": [],
+"dj": [
+"足を踏み入れる",
+"足をけがする",
+"立ち上がる"
+],
+"de": [
+"put one's foot down",
+"set foot in",
+"put someone up"
+]
+},
+{
+"word": "put the finishing touches on",
+"pos": "熟",
+"meaning": "〜の仕上げをする",
+"ipa": "",
+"example": "She put the finishing touches on her report at midnight.",
+"form": "put the finishing touches on",
+"example_ja": "彼女は真夜中にレポートの仕上げをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を最初から始める",
+"〜に手を触れる",
+"〜を終わらせずに残す"
+],
+"de": [
+"put an end to",
+"give up on",
+"put weight on"
+]
+},
+{
+"word": "give someone a piece of one's mind",
+"pos": "熟",
+"meaning": "〜に率直に文句を言う",
+"ipa": "",
+"example": "I'm going to give him a piece of my mind.",
+"form": "give him a piece of my mind",
+"example_ja": "彼に率直に文句を言ってやるつもりだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に考えを教える",
+"〜を気遣う",
+"〜に知恵を貸す"
+],
+"de": [
+"change one's mind",
+"make up one's mind",
+"give someone the benefit of the doubt"
+]
+},
+{
+"word": "give it one's best shot",
+"pos": "熟",
+"meaning": "全力を尽くす",
+"ipa": "",
+"example": "I'll give it my best shot at the audition tomorrow.",
+"form": "give it my best shot",
+"example_ja": "明日のオーディションでは全力を尽くす。",
+"level": 3,
+"derived": [],
+"dj": [
+"それを撃ち落とす",
+"それを写真に撮る",
+"それをあきらめる"
+],
+"de": [
+"give it a try",
+"give someone a hard time",
+"give someone a lift"
+]
+},
+{
+"word": "put someone off",
+"pos": "熟",
+"meaning": "〜をうんざりさせる、〜の気をそらす",
+"ipa": "",
+"example": "The smell of the food put me off.",
+"form": "put me off",
+"example_ja": "その食べ物のにおいで食欲がなくなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を延期する",
+"〜を泊める",
+"〜を乗せる"
+],
+"de": [
+"put off",
+"put someone up",
+"put pressure on"
+]
+},
+{
+"word": "set someone against",
+"pos": "熟",
+"meaning": "〜を敵対させる",
+"ipa": "",
+"example": "The dispute set brother against brother.",
+"form": "set brother against brother",
+"example_ja": "その争いは兄弟を対立させた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を背もたれにする",
+"〜に反対して投票する",
+"〜を落ち着かせる"
+],
+"de": [
+"set a standard",
+"set the tone",
+"set foot in"
+]
+},
+{
+"word": "set in",
+"pos": "熟",
+"meaning": "始まる、定着する",
+"ipa": "",
+"example": "Winter has set in early this year.",
+"form": "has set in",
+"example_ja": "今年は冬が早く到来した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を中に置く",
+"〜を取り付ける",
+"〜を差し込む"
+],
+"de": [
+"set out",
+"put in",
+"break in"
+]
+},
+{
+"word": "put something down to",
+"pos": "熟",
+"meaning": "〜を…のせいにする",
+"ipa": "",
+"example": "I put the mistake down to simple tiredness.",
+"form": "put the mistake down to",
+"example_ja": "私はそのミスをただの疲れのせいだと考えた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を…に書き込む",
+"〜を…から取り除く",
+"〜を…に預ける"
+],
+"de": [
+"put up with",
+"put an end to",
+"put one's mind to"
+]
+},
+{
+"word": "put out of",
+"pos": "熟",
+"meaning": "〜を…から追い出す",
+"ipa": "",
+"example": "The flood put thousands of people out of work.",
+"form": "put thousands of people out of work",
+"example_ja": "洪水で何千人もの人が職を失った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を…から救い出す",
+"〜を…に入れる",
+"〜を…で働かせる"
+],
+"de": [
+"put out",
+"put in",
+"set free"
+]
+},
+{
+"word": "give someone a chance",
+"pos": "熟",
+"meaning": "〜にチャンスを与える",
+"ipa": "",
+"example": "Please give me a chance to explain myself.",
+"form": "give me a chance",
+"example_ja": "私に説明する機会をください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に賭けをさせる",
+"〜の機会を奪う",
+"〜を偶然に会わせる"
+],
+"de": [
+"take a chance",
+"give someone a hand",
+"give someone a break"
+]
+},
+{
+"word": "give someone a hard time",
+"pos": "熟",
+"meaning": "〜を困らせる",
+"ipa": "",
+"example": "Stop giving your little brother a hard time.",
+"form": "giving your little brother a hard time",
+"example_ja": "弟をいじめるのはやめなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に時間を与える",
+"〜を長く待たせる",
+"〜に厳しく教える"
+],
+"de": [
+"give someone a break",
+"have a hard time",
+"give it one's best shot"
+]
+},
+{
+"word": "give one's seat to",
+"pos": "熟",
+"meaning": "〜に席を譲る",
+"ipa": "",
+"example": "He gave his seat to an elderly woman on the bus.",
+"form": "gave his seat to",
+"example_ja": "彼はバスで年配の女性に席を譲った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の席を予約する",
+"〜の席を取る",
+"〜に座り方を教える"
+],
+"de": [
+"take a seat",
+"give up on",
+"give rise to"
+]
+},
+{
+"word": "set the example for",
+"pos": "熟",
+"meaning": "〜の手本となる",
+"ipa": "",
+"example": "The captain set the example for the whole team.",
+"form": "set the example for",
+"example_ja": "主将はチーム全体の手本となった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の例を示す",
+"〜を実験する",
+"〜を誘導する"
+],
+"de": [
+"give an example",
+"set the stage for",
+"set oneself a goal"
+]
+},
+{
+"word": "give an example",
+"pos": "熟",
+"meaning": "例を挙げる",
+"ipa": "",
+"example": "Can you give an example of what you mean?",
+"form": "give an example",
+"example_ja": "どういう意味か例を挙げてもらえますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"手本を示す",
+"例外を認める",
+"実例を隠す"
+],
+"de": [
+"set an example",
+"give oneself up",
+"give rise to"
+]
+},
+{
+"word": "give a presentation",
+"pos": "熟",
+"meaning": "発表をする",
+"ipa": "",
+"example": "She gave a presentation on recycling in English class.",
+"form": "gave a presentation",
+"example_ja": "彼女は英語の授業でリサイクルについて発表した。",
+"level": 1,
+"derived": [],
+"dj": [
+"贈り物をする",
+"発表を延期する",
+"プレゼントを受け取る"
+],
+"de": [
+"give a speech",
+"give an example",
+"give birth to"
+]
+},
+{
+"word": "put weight on",
+"pos": "熟",
+"meaning": "〜に重きを置く",
+"ipa": "",
+"example": "Many companies put weight on communication skills.",
+"form": "put weight on",
+"example_ja": "多くの企業はコミュニケーション能力に重きを置く。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の体重を量る",
+"〜に重荷を負わせる",
+"〜を軽く扱う"
+],
+"de": [
+"put on weight",
+"put emphasis on",
+"put pressure on"
+]
+},
+{
+"word": "set the pace",
+"pos": "熟",
+"meaning": "ペースを決める",
+"ipa": "",
+"example": "The leader set the pace for the rest of the runners.",
+"form": "set the pace",
+"example_ja": "先頭の選手が他の走者のペースを決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"ペースを落とす",
+"歩幅を測る",
+"追い越す"
+],
+"de": [
+"set the tone",
+"keep pace with",
+"set a trap"
+]
+}
+]

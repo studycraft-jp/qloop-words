@@ -1,0 +1,2417 @@
+[
+{
+"word": "at last",
+"pos": "熟",
+"meaning": "ついに、やっと",
+"ipa": "",
+"example": "After a long wait, the bus arrived at last.",
+"form": "at last",
+"example_ja": "長い待ち時間の後、ついにバスが来た。",
+"level": 1,
+"derived": [],
+"dj": [
+"順番に",
+"ひとりで",
+"旬で"
+],
+"de": [
+"at most",
+"step by step",
+"in return"
+]
+},
+{
+"word": "at length",
+"pos": "熟",
+"meaning": "詳しく、長々と",
+"ipa": "",
+"example": "The teacher explained the new rule at length to the students.",
+"form": "at length",
+"example_ja": "先生は新しい規則を生徒たちに詳しく説明した。",
+"level": 3,
+"derived": [],
+"dj": [
+"一般に",
+"自分のために",
+"流行して"
+],
+"de": [
+"at best",
+"little by little",
+"in common"
+]
+},
+{
+"word": "by chance",
+"pos": "熟",
+"meaning": "偶然に",
+"ipa": "",
+"example": "I met my old teacher by chance at the station.",
+"form": "by chance",
+"example_ja": "私は駅で偶然昔の先生に会った。",
+"level": 1,
+"derived": [],
+"dj": [
+"特に",
+"自発的に",
+"危険な状態で"
+],
+"de": [
+"at worst",
+"one by one",
+"in charge"
+]
+},
+{
+"word": "by accident",
+"pos": "熟",
+"meaning": "偶然に、うっかり",
+"ipa": "",
+"example": "She broke the window by accident while playing catch.",
+"form": "by accident",
+"example_ja": "彼女はキャッチボールをしていて誤って窓を割った。",
+"level": 1,
+"derived": [],
+"dj": [
+"要するに",
+"独力で",
+"困って"
+],
+"de": [
+"in the end",
+"side by side",
+"in need"
+]
+},
+{
+"word": "on purpose",
+"pos": "熟",
+"meaning": "わざと、故意に",
+"ipa": "",
+"example": "He didn't spill the juice on purpose, so don't blame him.",
+"form": "on purpose",
+"example_ja": "彼はわざとジュースをこぼしたのではないので、責めないで。",
+"level": 1,
+"derived": [],
+"dj": [
+"実際は",
+"その場で",
+"涙を流して"
+],
+"de": [
+"in the long run",
+"face to face",
+"in season"
+]
+},
+{
+"word": "for good",
+"pos": "熟",
+"meaning": "永久に、これを最後に",
+"ipa": "",
+"example": "After the war, they left their hometown for good.",
+"form": "for good",
+"example_ja": "戦後、彼らは故郷を永久に去った。",
+"level": 2,
+"derived": [],
+"dj": [
+"そもそも",
+"途中で",
+"黙って"
+],
+"de": [
+"in the meantime",
+"back to back",
+"in fashion"
+]
+},
+{
+"word": "by mistake",
+"pos": "熟",
+"meaning": "間違って",
+"ipa": "",
+"example": "I took someone else's umbrella by mistake this morning.",
+"form": "by mistake",
+"example_ja": "私は今朝間違って他の人の傘を持って行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"過去に",
+"他方では",
+"驚いて"
+],
+"de": [
+"in a hurry",
+"by heart",
+"in danger"
+]
+},
+{
+"word": "in person",
+"pos": "熟",
+"meaning": "本人が直接、じかに",
+"ipa": "",
+"example": "You must go to the office in person to apply.",
+"form": "in person",
+"example_ja": "申し込むには本人が直接事務所へ行かねばならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"将来は",
+"それどころか",
+"ある意味では"
+],
+"de": [
+"in a row",
+"by hand",
+"in trouble"
+]
+},
+{
+"word": "all of a sudden",
+"pos": "熟",
+"meaning": "突然",
+"ipa": "",
+"example": "All of a sudden the lights went out in the room.",
+"form": "All of a sudden",
+"example_ja": "突然、部屋の明かりが消えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"すぐに",
+"徒歩で",
+"屋外で"
+],
+"de": [
+"in turn",
+"by oneself",
+"in tears"
+]
+},
+{
+"word": "at once",
+"pos": "熟",
+"meaning": "すぐに、同時に",
+"ipa": "",
+"example": "Please come home at once because your mother is sick.",
+"form": "at once",
+"example_ja": "お母さんが病気なので、すぐに帰宅してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"遅かれ早かれ",
+"売り出し中で",
+"時代遅れの"
+],
+"de": [
+"in general",
+"for oneself",
+"in silence"
+]
+},
+{
+"word": "for the time being",
+"pos": "熟",
+"meaning": "当分の間、さしあたり",
+"ipa": "",
+"example": "You can stay with us for the time being.",
+"form": "for the time being",
+"example_ja": "当分の間、私たちのところにいていいですよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"まもなく",
+"勤務中で",
+"故障して"
+],
+"de": [
+"in particular",
+"of one's own accord",
+"in surprise"
+]
+},
+{
+"word": "in public",
+"pos": "熟",
+"meaning": "人前で、公然と",
+"ipa": "",
+"example": "It is rude to shout at your children in public.",
+"form": "in public",
+"example_ja": "人前で子どもを怒鳴るのは失礼だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"遅かれ早かれ",
+"乗船して",
+"息を切らして"
+],
+"de": [
+"in short",
+"on one's own",
+"in a way"
+]
+},
+{
+"word": "on the whole",
+"pos": "熟",
+"meaning": "全体として、概して",
+"ipa": "",
+"example": "On the whole, the students did well on the exam.",
+"form": "On the whole",
+"example_ja": "全体として、生徒たちは試験でよくできた。",
+"level": 2,
+"derived": [],
+"dj": [
+"たまに",
+"予定通りに",
+"出し抜けに"
+],
+"de": [
+"in fact",
+"on the spot",
+"in the open air"
+]
+},
+{
+"word": "in private",
+"pos": "熟",
+"meaning": "内密に、人のいない所で",
+"ipa": "",
+"example": "Can we talk about this matter in private later?",
+"form": "in private",
+"example_ja": "この件については後で内密に話せますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"時々",
+"予定通りに",
+"見えない所に"
+],
+"de": [
+"in the first place",
+"on the way",
+"out of date"
+]
+},
+{
+"word": "in secret",
+"pos": "熟",
+"meaning": "ひそかに、こっそりと",
+"ipa": "",
+"example": "They planned the surprise party in secret for weeks.",
+"form": "in secret",
+"example_ja": "彼らは何週間もひそかにサプライズパーティーを計画した。",
+"level": 2,
+"derived": [],
+"dj": [
+"時々",
+"延々と",
+"制御不能で"
+],
+"de": [
+"in the past",
+"on the other hand",
+"out of order"
+]
+},
+{
+"word": "in vain",
+"pos": "熟",
+"meaning": "むだに、むなしく",
+"ipa": "",
+"example": "We tried in vain to open the old door.",
+"form": "in vain",
+"example_ja": "私たちはその古い扉を開けようとしたがむだだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"日ごとに",
+"詳細に",
+"在庫切れで"
+],
+"de": [
+"in the future",
+"on the contrary",
+"out of breath"
+]
+},
+{
+"word": "in time",
+"pos": "熟",
+"meaning": "間に合って、やがて",
+"ipa": "",
+"example": "We got to the station in time for the last train.",
+"form": "in time",
+"example_ja": "私たちは終電に間に合って駅に着いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"一歩ずつ",
+"整頓されて",
+"失業して"
+],
+"de": [
+"in no time",
+"on foot",
+"out of the blue"
+]
+},
+{
+"word": "on time",
+"pos": "熟",
+"meaning": "時間通りに",
+"ipa": "",
+"example": "The train left the station exactly on time today.",
+"form": "on time",
+"example_ja": "今日、電車は時刻ちょうどに駅を出発した。",
+"level": 1,
+"derived": [],
+"dj": [
+"少しずつ",
+"所定の位置に",
+"はるかに"
+],
+"de": [
+"in a moment",
+"on sale",
+"out of sight"
+]
+},
+{
+"word": "in advance",
+"pos": "熟",
+"meaning": "前もって",
+"ipa": "",
+"example": "You should book the tickets in advance for the concert.",
+"form": "in advance",
+"example_ja": "コンサートのチケットは前もって予約すべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"一つずつ",
+"お返しに",
+"交互に"
+],
+"de": [
+"before long",
+"on duty",
+"out of control"
+]
+},
+{
+"word": "ahead of time",
+"pos": "熟",
+"meaning": "予定より早く、前もって",
+"ipa": "",
+"example": "She finished the report ahead of time and went home.",
+"form": "ahead of time",
+"example_ja": "彼女は予定より早く報告書を終えて帰宅した。",
+"level": 2,
+"derived": [],
+"dj": [
+"並んで",
+"共通して",
+"徐々に"
+],
+"de": [
+"sooner or later",
+"on board",
+"out of stock"
+]
+},
+{
+"word": "for the moment",
+"pos": "熟",
+"meaning": "さしあたり、今のところ",
+"ipa": "",
+"example": "I'm fine with this plan for the moment.",
+"form": "for the moment",
+"example_ja": "さしあたり私はこの計画で構わない。",
+"level": 2,
+"derived": [],
+"dj": [
+"面と向かって",
+"担当して",
+"生まれつき"
+],
+"de": [
+"once in a while",
+"on average",
+"out of work"
+]
+},
+{
+"word": "for the first time",
+"pos": "熟",
+"meaning": "初めて",
+"ipa": "",
+"example": "I saw the ocean for the first time last summer.",
+"form": "for the first time",
+"example_ja": "私は去年の夏、初めて海を見た。",
+"level": 1,
+"derived": [],
+"dj": [
+"背中合わせに",
+"困窮して",
+"名前で"
+],
+"de": [
+"now and then",
+"on schedule",
+"by far"
+]
+},
+{
+"word": "for the last time",
+"pos": "熟",
+"meaning": "これを最後に",
+"ipa": "",
+"example": "He looked at his old school for the last time.",
+"form": "for the last time",
+"example_ja": "彼は最後にもう一度母校を眺めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"暗記して",
+"旬で",
+"飛行機で"
+],
+"de": [
+"from time to time",
+"on and on",
+"by turns"
+]
+},
+{
+"word": "at first",
+"pos": "熟",
+"meaning": "最初は",
+"ipa": "",
+"example": "At first I didn't like the food, but I do now.",
+"form": "At first",
+"example_ja": "最初はその食べ物が好きではなかったが、今は好きだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"手で",
+"流行して",
+"ところで"
+],
+"de": [
+"day by day",
+"in detail",
+"by degrees"
+]
+},
+{
+"word": "at the moment",
+"pos": "熟",
+"meaning": "今のところ、ちょうど今",
+"ipa": "",
+"example": "My father is not at home at the moment.",
+"form": "at the moment",
+"example_ja": "父は今のところ家にいない。",
+"level": 1,
+"derived": [],
+"dj": [
+"ひとりで",
+"危険な状態で",
+"ぜひ"
+],
+"de": [
+"step by step",
+"in order",
+"by nature"
+]
+},
+{
+"word": "at the same time",
+"pos": "熟",
+"meaning": "同時に",
+"ipa": "",
+"example": "Two students raised their hands at the same time.",
+"form": "at the same time",
+"example_ja": "二人の生徒が同時に手を挙げた。",
+"level": 1,
+"derived": [],
+"dj": [
+"自分のために",
+"困って",
+"決して〜ない"
+],
+"de": [
+"little by little",
+"in place",
+"by name"
+]
+},
+{
+"word": "at times",
+"pos": "熟",
+"meaning": "時々",
+"ipa": "",
+"example": "The old man can be very kind at times.",
+"form": "at times",
+"example_ja": "その老人は時々とても優しいことがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"自発的に",
+"涙を流して",
+"無作為に"
+],
+"de": [
+"one by one",
+"in return",
+"by air"
+]
+},
+{
+"word": "at any rate",
+"pos": "熟",
+"meaning": "とにかく、少なくとも",
+"ipa": "",
+"example": "It may rain, but at any rate we'll go.",
+"form": "at any rate",
+"example_ja": "雨かもしれないが、とにかく行こう。",
+"level": 3,
+"derived": [],
+"dj": [
+"独力で",
+"黙って",
+"くつろいで"
+],
+"de": [
+"side by side",
+"in common",
+"by the way"
+]
+},
+{
+"word": "at least",
+"pos": "熟",
+"meaning": "少なくとも",
+"ipa": "",
+"example": "You should sleep at least seven hours every night.",
+"form": "at least",
+"example_ja": "毎晩少なくとも7時間は寝るべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"その場で",
+"驚いて",
+"途方に暮れて"
+],
+"de": [
+"face to face",
+"in charge",
+"by all means"
+]
+},
+{
+"word": "at most",
+"pos": "熟",
+"meaning": "多くても、せいぜい",
+"ipa": "",
+"example": "The trip will take two hours at most.",
+"form": "at most",
+"example_ja": "その旅行は長くてもせいぜい2時間だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"途中で",
+"ある意味では",
+"どんなことをしても"
+],
+"de": [
+"back to back",
+"in need",
+"by no means"
+]
+},
+{
+"word": "at best",
+"pos": "熟",
+"meaning": "良くても、せいぜい",
+"ipa": "",
+"example": "The result was at best average for our team.",
+"form": "at best",
+"example_ja": "その結果は私たちのチームにとって良くても平均的だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"他方では",
+"屋外で",
+"一度に"
+],
+"de": [
+"by heart",
+"in season",
+"at random"
+]
+},
+{
+"word": "at worst",
+"pos": "熟",
+"meaning": "最悪の場合でも",
+"ipa": "",
+"example": "At worst, we will arrive an hour late.",
+"form": "At worst",
+"example_ja": "最悪でも、私たちは1時間遅れて着くだけだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"それどころか",
+"時代遅れの",
+"遅くとも"
+],
+"de": [
+"by hand",
+"in fashion",
+"at ease"
+]
+},
+{
+"word": "in the end",
+"pos": "熟",
+"meaning": "結局、ついに",
+"ipa": "",
+"example": "In the end, he decided to study abroad.",
+"form": "In the end",
+"example_ja": "結局、彼は留学することに決めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"徒歩で",
+"故障して",
+"偶然に"
+],
+"de": [
+"by oneself",
+"in danger",
+"at a loss"
+]
+},
+{
+"word": "in the long run",
+"pos": "熟",
+"meaning": "長い目で見れば",
+"ipa": "",
+"example": "Eating well will help you in the long run.",
+"form": "in the long run",
+"example_ja": "きちんと食べることは長い目で見れば役に立つ。",
+"level": 2,
+"derived": [],
+"dj": [
+"売り出し中で",
+"息を切らして",
+"詳しく"
+],
+"de": [
+"for oneself",
+"in trouble",
+"at all costs"
+]
+},
+{
+"word": "in the meantime",
+"pos": "熟",
+"meaning": "その間に、それまでは",
+"ipa": "",
+"example": "Dinner is not ready, so read a book in the meantime.",
+"form": "in the meantime",
+"example_ja": "夕食はまだなので、それまで本を読んでいて。",
+"level": 2,
+"derived": [],
+"dj": [
+"勤務中で",
+"出し抜けに",
+"偶然に"
+],
+"de": [
+"of one's own accord",
+"in tears",
+"at a time"
+]
+},
+{
+"word": "in a hurry",
+"pos": "熟",
+"meaning": "急いで",
+"ipa": "",
+"example": "I left my phone at home because I was in a hurry.",
+"form": "in a hurry",
+"example_ja": "急いでいたので、私は携帯電話を家に忘れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"乗船して",
+"見えない所に",
+"偶然に"
+],
+"de": [
+"on one's own",
+"in silence",
+"at the latest"
+]
+},
+{
+"word": "in a row",
+"pos": "熟",
+"meaning": "連続して",
+"ipa": "",
+"example": "Our team won the championship three years in a row.",
+"form": "in a row",
+"example_ja": "私たちのチームは3年連続で優勝した。",
+"level": 2,
+"derived": [],
+"dj": [
+"平均して",
+"制御不能で",
+"わざと"
+],
+"de": [
+"on the spot",
+"in surprise",
+"at last"
+]
+},
+{
+"word": "in turn",
+"pos": "熟",
+"meaning": "順番に、今度は",
+"ipa": "",
+"example": "The children spoke in turn about their summer plans.",
+"form": "in turn",
+"example_ja": "子どもたちは順番に夏の計画について話した。",
+"level": 2,
+"derived": [],
+"dj": [
+"予定通りに",
+"在庫切れで",
+"永久に"
+],
+"de": [
+"on the way",
+"in a way",
+"at length"
+]
+},
+{
+"word": "in general",
+"pos": "熟",
+"meaning": "一般に、概して",
+"ipa": "",
+"example": "Boys in general like sports more than reading.",
+"form": "in general",
+"example_ja": "一般に、男の子は読書よりスポーツが好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"延々と",
+"失業して",
+"間違って"
+],
+"de": [
+"on the other hand",
+"in the open air",
+"by chance"
+]
+},
+{
+"word": "in particular",
+"pos": "熟",
+"meaning": "特に",
+"ipa": "",
+"example": "I love Italian food, pasta in particular.",
+"form": "in particular",
+"example_ja": "私はイタリア料理、特にパスタが大好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"詳細に",
+"はるかに",
+"本人が直接"
+],
+"de": [
+"on the contrary",
+"out of date",
+"by accident"
+]
+},
+{
+"word": "in short",
+"pos": "熟",
+"meaning": "要するに、手短に言えば",
+"ipa": "",
+"example": "In short, we need more time to finish this.",
+"form": "In short",
+"example_ja": "要するに、これを終えるにはもっと時間が必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"整頓されて",
+"交互に",
+"突然"
+],
+"de": [
+"on foot",
+"out of order",
+"on purpose"
+]
+},
+{
+"word": "in fact",
+"pos": "熟",
+"meaning": "実際は、それどころか",
+"ipa": "",
+"example": "I thought it was easy, but in fact it was hard.",
+"form": "in fact",
+"example_ja": "簡単だと思ったが、実際は難しかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"所定の位置に",
+"徐々に",
+"すぐに"
+],
+"de": [
+"on sale",
+"out of breath",
+"for good"
+]
+},
+{
+"word": "in the first place",
+"pos": "熟",
+"meaning": "そもそも、まず第一に",
+"ipa": "",
+"example": "Why did you go there in the first place?",
+"form": "in the first place",
+"example_ja": "そもそもなぜあなたはそこへ行ったのですか。",
+"level": 3,
+"derived": [],
+"dj": [
+"お返しに",
+"生まれつき",
+"当分の間"
+],
+"de": [
+"on duty",
+"out of the blue",
+"by mistake"
+]
+},
+{
+"word": "in the past",
+"pos": "熟",
+"meaning": "過去に、昔は",
+"ipa": "",
+"example": "People in the past traveled mostly on foot or horse.",
+"form": "in the past",
+"example_ja": "昔の人々は主に徒歩か馬で旅をした。",
+"level": 1,
+"derived": [],
+"dj": [
+"共通して",
+"名前で",
+"人前で"
+],
+"de": [
+"on board",
+"out of sight",
+"in person"
+]
+},
+{
+"word": "in the future",
+"pos": "熟",
+"meaning": "将来は",
+"ipa": "",
+"example": "I want to work in a hospital in the future.",
+"form": "in the future",
+"example_ja": "私は将来、病院で働きたい。",
+"level": 1,
+"derived": [],
+"dj": [
+"担当して",
+"飛行機で",
+"全体として"
+],
+"de": [
+"on average",
+"out of control",
+"all of a sudden"
+]
+},
+{
+"word": "in no time",
+"pos": "熟",
+"meaning": "すぐに、あっという間に",
+"ipa": "",
+"example": "Don't worry, I'll finish this homework in no time.",
+"form": "in no time",
+"example_ja": "心配しないで、この宿題はすぐに終わらせるから。",
+"level": 3,
+"derived": [],
+"dj": [
+"困窮して",
+"ところで",
+"内密に"
+],
+"de": [
+"on schedule",
+"out of stock",
+"for the time being"
+]
+},
+{
+"word": "in a moment",
+"pos": "熟",
+"meaning": "すぐに、ただちに",
+"ipa": "",
+"example": "Wait here, and the doctor will see you in a moment.",
+"form": "in a moment",
+"example_ja": "ここでお待ちください。医師がすぐに診察します。",
+"level": 2,
+"derived": [],
+"dj": [
+"旬で",
+"ぜひ",
+"ひそかに"
+],
+"de": [
+"on and on",
+"out of work",
+"for the time being"
+]
+},
+{
+"word": "before long",
+"pos": "熟",
+"meaning": "まもなく、やがて",
+"ipa": "",
+"example": "The rain will stop before long, so let's wait.",
+"form": "before long",
+"example_ja": "雨はまもなくやむので、待とう。",
+"level": 2,
+"derived": [],
+"dj": [
+"流行して",
+"決して〜ない",
+"むだに"
+],
+"de": [
+"in detail",
+"by far",
+"in public"
+]
+},
+{
+"word": "sooner or later",
+"pos": "熟",
+"meaning": "遅かれ早かれ",
+"ipa": "",
+"example": "You will have to tell the truth sooner or later.",
+"form": "sooner or later",
+"example_ja": "あなたは遅かれ早かれ真実を話さねばならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"危険な状態で",
+"無作為に",
+"間に合って"
+],
+"de": [
+"in order",
+"by turns",
+"on the whole"
+]
+},
+{
+"word": "once in a while",
+"pos": "熟",
+"meaning": "たまに",
+"ipa": "",
+"example": "We eat out at a fancy restaurant once in a while.",
+"form": "once in a while",
+"example_ja": "私たちはたまに高級レストランで外食する。",
+"level": 2,
+"derived": [],
+"dj": [
+"困って",
+"くつろいで",
+"時間通りに"
+],
+"de": [
+"in place",
+"by degrees",
+"in private"
+]
+},
+{
+"word": "now and then",
+"pos": "熟",
+"meaning": "時々",
+"ipa": "",
+"example": "My uncle visits us now and then in the summer.",
+"form": "now and then",
+"example_ja": "叔父は夏に時々私たちを訪ねてくる。",
+"level": 1,
+"derived": [],
+"dj": [
+"涙を流して",
+"途方に暮れて",
+"前もって"
+],
+"de": [
+"in return",
+"by nature",
+"in secret"
+]
+},
+{
+"word": "from time to time",
+"pos": "熟",
+"meaning": "時々、折にふれて",
+"ipa": "",
+"example": "I still hear from my old friend from time to time.",
+"form": "from time to time",
+"example_ja": "私は今でも時々旧友から便りをもらう。",
+"level": 2,
+"derived": [],
+"dj": [
+"黙って",
+"どんなことをしても",
+"予定より早く"
+],
+"de": [
+"in common",
+"by name",
+"in vain"
+]
+},
+{
+"word": "day by day",
+"pos": "熟",
+"meaning": "日ごとに、日増しに",
+"ipa": "",
+"example": "The days are getting shorter day by day now.",
+"form": "day by day",
+"example_ja": "今は日ごとに日が短くなっている。",
+"level": 2,
+"derived": [],
+"dj": [
+"驚いて",
+"一度に",
+"さしあたり"
+],
+"de": [
+"in charge",
+"by air",
+"in time"
+]
+},
+{
+"word": "step by step",
+"pos": "熟",
+"meaning": "一歩ずつ、着実に",
+"ipa": "",
+"example": "Learning a language is done step by step.",
+"form": "step by step",
+"example_ja": "言語の習得は一歩ずつ進めるものだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"ある意味では",
+"遅くとも",
+"初めて"
+],
+"de": [
+"in need",
+"by the way",
+"on time"
+]
+},
+{
+"word": "little by little",
+"pos": "熟",
+"meaning": "少しずつ",
+"ipa": "",
+"example": "His English is getting better little by little.",
+"form": "little by little",
+"example_ja": "彼の英語は少しずつ上達している。",
+"level": 1,
+"derived": [],
+"dj": [
+"屋外で",
+"ついに",
+"これを最後に"
+],
+"de": [
+"in season",
+"by all means",
+"in advance"
+]
+},
+{
+"word": "one by one",
+"pos": "熟",
+"meaning": "一つずつ、一人ずつ",
+"ipa": "",
+"example": "The guests came into the hall one by one.",
+"form": "one by one",
+"example_ja": "客たちは一人ずつホールに入ってきた。",
+"level": 1,
+"derived": [],
+"dj": [
+"時代遅れの",
+"詳しく",
+"最初は"
+],
+"de": [
+"in fashion",
+"by no means",
+"ahead of time"
+]
+},
+{
+"word": "side by side",
+"pos": "熟",
+"meaning": "並んで、仲良く",
+"ipa": "",
+"example": "The two sisters walked side by side along the river.",
+"form": "side by side",
+"example_ja": "二人の姉妹は川沿いを並んで歩いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"故障して",
+"偶然に",
+"今のところ"
+],
+"de": [
+"in danger",
+"at random",
+"for the moment"
+]
+},
+{
+"word": "face to face",
+"pos": "熟",
+"meaning": "面と向かって、直面して",
+"ipa": "",
+"example": "I want to talk with him face to face.",
+"form": "face to face",
+"example_ja": "私は彼と面と向かって話したい。",
+"level": 2,
+"derived": [],
+"dj": [
+"息を切らして",
+"偶然に",
+"同時に"
+],
+"de": [
+"for the first time",
+"face the music",
+"make a face"
+]
+},
+{
+"word": "back to back",
+"pos": "熟",
+"meaning": "背中合わせに、立て続けに",
+"ipa": "",
+"example": "The two boys stood back to back and began to walk.",
+"form": "back to back",
+"example_ja": "二人の少年は背中合わせに立って歩き始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"出し抜けに",
+"わざと",
+"時々"
+],
+"de": [
+"in tears",
+"at a loss",
+"for the last time"
+]
+},
+{
+"word": "by heart",
+"pos": "熟",
+"meaning": "暗記して",
+"ipa": "",
+"example": "The students learned the whole poem by heart.",
+"form": "by heart",
+"example_ja": "生徒たちはその詩を全部暗記した。",
+"level": 1,
+"derived": [],
+"dj": [
+"見えない所に",
+"永久に",
+"とにかく"
+],
+"de": [
+"in silence",
+"at first",
+"by turns"
+]
+},
+{
+"word": "by hand",
+"pos": "熟",
+"meaning": "手で、手作業で",
+"ipa": "",
+"example": "This sweater was made by hand by my grandmother.",
+"form": "by hand",
+"example_ja": "このセーターは祖母が手編みで作った。",
+"level": 2,
+"derived": [],
+"dj": [
+"制御不能で",
+"間違って",
+"少なくとも"
+],
+"de": [
+"in surprise",
+"at a time",
+"at the moment"
+]
+},
+{
+"word": "by oneself",
+"pos": "熟",
+"meaning": "ひとりで、独力で",
+"ipa": "",
+"example": "The little boy cooked dinner by himself yesterday.",
+"form": "by himself",
+"example_ja": "その小さな男の子は昨日ひとりで夕食を作った。",
+"level": 1,
+"derived": [],
+"dj": [
+"在庫切れで",
+"本人が直接",
+"多くても"
+],
+"de": [
+"in a way",
+"at the latest",
+"at the same time"
+]
+},
+{
+"word": "for oneself",
+"pos": "熟",
+"meaning": "自分のために、自分自身で",
+"ipa": "",
+"example": "You should decide for yourself what to do next.",
+"form": "for yourself",
+"example_ja": "次に何をするかは自分自身で決めるべきだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"失業して",
+"突然",
+"良くても"
+],
+"de": [
+"in the open air",
+"at last",
+"at times"
+]
+},
+{
+"word": "of one's own accord",
+"pos": "熟",
+"meaning": "自発的に、自分から",
+"ipa": "",
+"example": "The boy apologized of his own accord.",
+"form": "of his own accord",
+"example_ja": "その少年は自分から進んで謝った。",
+"level": 3,
+"derived": [],
+"dj": [
+"はるかに",
+"すぐに",
+"最悪の場合でも"
+],
+"de": [
+"out of date",
+"at length",
+"at any rate"
+]
+},
+{
+"word": "on one's own",
+"pos": "熟",
+"meaning": "独力で、ひとりで",
+"ipa": "",
+"example": "She started her own shop on her own last year.",
+"form": "on her own",
+"example_ja": "彼女は去年、独力で自分の店を開いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"交互に",
+"当分の間",
+"結局"
+],
+"de": [
+"out of order",
+"by chance",
+"at least"
+]
+},
+{
+"word": "on the spot",
+"pos": "熟",
+"meaning": "その場で、即座に",
+"ipa": "",
+"example": "The company offered him the job on the spot.",
+"form": "on the spot",
+"example_ja": "その会社は彼にその場で採用を申し出た。",
+"level": 3,
+"derived": [],
+"dj": [
+"徐々に",
+"人前で",
+"長い目で見れば"
+],
+"de": [
+"out of breath",
+"by accident",
+"at most"
+]
+},
+{
+"word": "on the way",
+"pos": "熟",
+"meaning": "途中で",
+"ipa": "",
+"example": "I bought some bread on the way to school.",
+"form": "on the way",
+"example_ja": "私は学校へ行く途中でパンを買った。",
+"level": 1,
+"derived": [],
+"dj": [
+"生まれつき",
+"全体として",
+"その間に"
+],
+"de": [
+"out of the blue",
+"on purpose",
+"at best"
+]
+},
+{
+"word": "on the other hand",
+"pos": "熟",
+"meaning": "他方では",
+"ipa": "",
+"example": "I like the city, but on the other hand it is noisy.",
+"form": "on the other hand",
+"example_ja": "私は街が好きだが、他方では騒がしい。",
+"level": 2,
+"derived": [],
+"dj": [
+"名前で",
+"内密に",
+"急いで"
+],
+"de": [
+"out of sight",
+"for good",
+"at worst"
+]
+},
+{
+"word": "on the contrary",
+"pos": "熟",
+"meaning": "それどころか、逆に",
+"ipa": "",
+"example": "I'm not tired. On the contrary, I feel great.",
+"form": "On the contrary",
+"example_ja": "疲れていない。それどころか、気分は最高だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"飛行機で",
+"ひそかに",
+"連続して"
+],
+"de": [
+"out of control",
+"by mistake",
+"in the end"
+]
+},
+{
+"word": "on foot",
+"pos": "熟",
+"meaning": "徒歩で",
+"ipa": "",
+"example": "It takes about ten minutes to get there on foot.",
+"form": "on foot",
+"example_ja": "そこへは徒歩で約10分かかる。",
+"level": 1,
+"derived": [],
+"dj": [
+"ところで",
+"むだに",
+"順番に"
+],
+"de": [
+"out of stock",
+"in person",
+"in the long run"
+]
+},
+{
+"word": "on sale",
+"pos": "熟",
+"meaning": "売り出し中で、特価で",
+"ipa": "",
+"example": "All winter coats are on sale this weekend.",
+"form": "on sale",
+"example_ja": "冬のコートはすべて今週末特価販売中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"ぜひ",
+"間に合って",
+"一般に"
+],
+"de": [
+"out of work",
+"all of a sudden",
+"in the meantime"
+]
+},
+{
+"word": "on duty",
+"pos": "熟",
+"meaning": "勤務中で、当番で",
+"ipa": "",
+"example": "The nurse is on duty until midnight tonight.",
+"form": "on duty",
+"example_ja": "その看護師は今夜零時まで勤務中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"決して〜ない",
+"時間通りに",
+"特に"
+],
+"de": [
+"by far",
+"at once",
+"in a hurry"
+]
+},
+{
+"word": "on board",
+"pos": "熟",
+"meaning": "乗船して、搭乗して",
+"ipa": "",
+"example": "All passengers are now on board the ship.",
+"form": "on board",
+"example_ja": "乗客は全員すでに船に乗っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"無作為に",
+"前もって",
+"要するに"
+],
+"de": [
+"by turns",
+"for the time being",
+"on holiday"
+]
+},
+{
+"word": "on average",
+"pos": "熟",
+"meaning": "平均して",
+"ipa": "",
+"example": "Japanese students study about two hours at home on average.",
+"form": "on average",
+"example_ja": "日本の生徒は平均して家で約2時間勉強する。",
+"level": 2,
+"derived": [],
+"dj": [
+"くつろいで",
+"予定より早く",
+"実際は"
+],
+"de": [
+"by degrees",
+"in public",
+"in turn"
+]
+},
+{
+"word": "on schedule",
+"pos": "熟",
+"meaning": "予定通りに",
+"ipa": "",
+"example": "The construction is going on schedule so far.",
+"form": "on schedule",
+"example_ja": "工事は今のところ予定通りに進んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"途方に暮れて",
+"さしあたり",
+"そもそも"
+],
+"de": [
+"by nature",
+"on the whole",
+"in general"
+]
+},
+{
+"word": "on and on",
+"pos": "熟",
+"meaning": "延々と、どんどん",
+"ipa": "",
+"example": "The speaker talked on and on about his hobbies.",
+"form": "on and on",
+"example_ja": "講演者は延々と自分の趣味について話し続けた。",
+"level": 3,
+"derived": [],
+"dj": [
+"どんなことをしても",
+"初めて",
+"過去に"
+],
+"de": [
+"by name",
+"in private",
+"in particular"
+]
+},
+{
+"word": "in detail",
+"pos": "熟",
+"meaning": "詳細に",
+"ipa": "",
+"example": "The guide explained the history of the castle in detail.",
+"form": "in detail",
+"example_ja": "ガイドはその城の歴史を詳しく説明した。",
+"level": 2,
+"derived": [],
+"dj": [
+"一度に",
+"これを最後に",
+"将来は"
+],
+"de": [
+"by air",
+"in secret",
+"in short"
+]
+},
+{
+"word": "in order",
+"pos": "熟",
+"meaning": "整頓されて、順序正しく",
+"ipa": "",
+"example": "Please put the cards in order by number.",
+"form": "in order",
+"example_ja": "カードを番号順に並べてください。",
+"level": 2,
+"derived": [],
+"dj": [
+"遅くとも",
+"最初は",
+"すぐに"
+],
+"de": [
+"by the way",
+"in fact",
+"in part"
+]
+},
+{
+"word": "in place",
+"pos": "熟",
+"meaning": "所定の位置に、準備できて",
+"ipa": "",
+"example": "Make sure all the chairs are in place before the show.",
+"form": "in place",
+"example_ja": "開演前に椅子がすべて所定の位置にあるか確かめなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"ついに",
+"今のところ",
+"すぐに"
+],
+"de": [
+"by all means",
+"in time",
+"in the first place"
+]
+},
+{
+"word": "in return",
+"pos": "熟",
+"meaning": "お返しに",
+"ipa": "",
+"example": "She gave me a book in return for my help.",
+"form": "in return",
+"example_ja": "彼女は私の手伝いのお返しに本をくれた。",
+"level": 2,
+"derived": [],
+"dj": [
+"詳しく",
+"同時に",
+"まもなく"
+],
+"de": [
+"by no means",
+"on time",
+"in the past"
+]
+},
+{
+"word": "in common",
+"pos": "熟",
+"meaning": "共通して",
+"ipa": "",
+"example": "My brother and I have little in common.",
+"form": "in common",
+"example_ja": "兄と私にはほとんど共通点がない。",
+"level": 2,
+"derived": [],
+"dj": [
+"偶然に",
+"時々",
+"遅かれ早かれ"
+],
+"de": [
+"at random",
+"in advance",
+"in the future"
+]
+},
+{
+"word": "in charge",
+"pos": "熟",
+"meaning": "担当して、責任を持って",
+"ipa": "",
+"example": "Who is in charge of the school festival this year?",
+"form": "in charge",
+"example_ja": "今年の文化祭の担当者は誰ですか。",
+"level": 2,
+"derived": [],
+"dj": [
+"偶然に",
+"とにかく",
+"たまに"
+],
+"de": [
+"in no time",
+"in place",
+"in danger"
+]
+},
+{
+"word": "in need",
+"pos": "熟",
+"meaning": "困窮して、助けを必要として",
+"ipa": "",
+"example": "A friend in need is a friend indeed.",
+"form": "in need",
+"example_ja": "困ったときの友こそ真の友。",
+"level": 3,
+"derived": [],
+"dj": [
+"わざと",
+"少なくとも",
+"時々"
+],
+"de": [
+"for the moment",
+"in a moment",
+"in effect"
+]
+},
+{
+"word": "in season",
+"pos": "熟",
+"meaning": "旬で、出盛りで",
+"ipa": "",
+"example": "Strawberries are in season in the spring.",
+"form": "in season",
+"example_ja": "イチゴは春が旬だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"永久に",
+"多くても",
+"時々"
+],
+"de": [
+"at all costs",
+"for the first time",
+"before long"
+]
+},
+{
+"word": "in fashion",
+"pos": "熟",
+"meaning": "流行して",
+"ipa": "",
+"example": "Long skirts are back in fashion this year.",
+"form": "in fashion",
+"example_ja": "ロングスカートが今年また流行している。",
+"level": 3,
+"derived": [],
+"dj": [
+"間違って",
+"良くても",
+"日ごとに"
+],
+"de": [
+"at a time",
+"for the last time",
+"sooner or later"
+]
+},
+{
+"word": "in danger",
+"pos": "熟",
+"meaning": "危険な状態で",
+"ipa": "",
+"example": "The rare bird is in danger of dying out.",
+"form": "in danger",
+"example_ja": "その珍しい鳥は絶滅の危機にある。",
+"level": 2,
+"derived": [],
+"dj": [
+"本人が直接",
+"最悪の場合でも",
+"一歩ずつ"
+],
+"de": [
+"at the latest",
+"at first",
+"once in a while"
+]
+},
+{
+"word": "in trouble",
+"pos": "熟",
+"meaning": "困って、面倒に巻き込まれて",
+"ipa": "",
+"example": "He will be in trouble if he forgets his homework.",
+"form": "in trouble",
+"example_ja": "宿題を忘れたら彼は困ったことになる。",
+"level": 2,
+"derived": [],
+"dj": [
+"突然",
+"結局",
+"少しずつ"
+],
+"de": [
+"at last",
+"at the moment",
+"now and then"
+]
+},
+{
+"word": "in tears",
+"pos": "熟",
+"meaning": "涙を流して",
+"ipa": "",
+"example": "The girl came home in tears after the game.",
+"form": "in tears",
+"example_ja": "その少女は試合の後、泣きながら帰宅した。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐに",
+"長い目で見れば",
+"一つずつ"
+],
+"de": [
+"at length",
+"at the same time",
+"from time to time"
+]
+},
+{
+"word": "in silence",
+"pos": "熟",
+"meaning": "黙って、静かに",
+"ipa": "",
+"example": "The students listened in silence to the old soldier.",
+"form": "in silence",
+"example_ja": "生徒たちは黙ってその老兵の話を聞いた。",
+"level": 2,
+"derived": [],
+"dj": [
+"当分の間",
+"その間に",
+"並んで"
+],
+"de": [
+"by chance",
+"at times",
+"day by day"
+]
+},
+{
+"word": "in surprise",
+"pos": "熟",
+"meaning": "驚いて",
+"ipa": "",
+"example": "She looked up in surprise when the door opened.",
+"form": "in surprise",
+"example_ja": "ドアが開くと、彼女は驚いて顔を上げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"人前で",
+"急いで",
+"面と向かって"
+],
+"de": [
+"by accident",
+"at any rate",
+"step by step"
+]
+},
+{
+"word": "in a way",
+"pos": "熟",
+"meaning": "ある意味では",
+"ipa": "",
+"example": "In a way, losing the game was a good lesson.",
+"form": "In a way",
+"example_ja": "ある意味では、試合に負けたのはよい教訓だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"全体として",
+"連続して",
+"背中合わせに"
+],
+"de": [
+"on purpose",
+"at least",
+"little by little"
+]
+},
+{
+"word": "in the open air",
+"pos": "熟",
+"meaning": "屋外で",
+"ipa": "",
+"example": "We had lunch in the open air by the lake.",
+"form": "in the open air",
+"example_ja": "私たちは湖のそばで屋外で昼食をとった。",
+"level": 3,
+"derived": [],
+"dj": [
+"内密に",
+"順番に",
+"暗記して"
+],
+"de": [
+"for good",
+"at most",
+"one by one"
+]
+},
+{
+"word": "out of date",
+"pos": "熟",
+"meaning": "時代遅れの、期限切れの",
+"ipa": "",
+"example": "This map is out of date, so let's buy a new one.",
+"form": "out of date",
+"example_ja": "この地図は古いので、新しいのを買おう。",
+"level": 2,
+"derived": [],
+"dj": [
+"ひそかに",
+"一般に",
+"手で"
+],
+"de": [
+"by mistake",
+"at best",
+"side by side"
+]
+},
+{
+"word": "out of order",
+"pos": "熟",
+"meaning": "故障して",
+"ipa": "",
+"example": "The elevator is out of order, so use the stairs.",
+"form": "out of order",
+"example_ja": "エレベーターは故障中なので、階段を使ってください。",
+"level": 1,
+"derived": [],
+"dj": [
+"むだに",
+"特に",
+"ひとりで"
+],
+"de": [
+"in person",
+"at worst",
+"out of practice"
+]
+},
+{
+"word": "out of breath",
+"pos": "熟",
+"meaning": "息を切らして",
+"ipa": "",
+"example": "He was out of breath after running up the hill.",
+"form": "out of breath",
+"example_ja": "彼は丘を駆け上がって息を切らしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"間に合って",
+"要するに",
+"自分のために"
+],
+"de": [
+"all of a sudden",
+"in the end",
+"back to back"
+]
+},
+{
+"word": "out of the blue",
+"pos": "熟",
+"meaning": "出し抜けに、突然",
+"ipa": "",
+"example": "He called me out of the blue after ten years.",
+"form": "out of the blue",
+"example_ja": "彼は10年ぶりに突然私に電話してきた。",
+"level": 3,
+"derived": [],
+"dj": [
+"時間通りに",
+"実際は",
+"自発的に"
+],
+"de": [
+"at once",
+"in the long run",
+"by heart"
+]
+},
+{
+"word": "out of sight",
+"pos": "熟",
+"meaning": "見えない所に",
+"ipa": "",
+"example": "The boat soon went out of sight beyond the cape.",
+"form": "out of sight",
+"example_ja": "その船はやがて岬の向こうに見えなくなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"前もって",
+"そもそも",
+"独力で"
+],
+"de": [
+"for the time being",
+"in the meantime",
+"by hand"
+]
+},
+{
+"word": "out of control",
+"pos": "熟",
+"meaning": "制御不能で",
+"ipa": "",
+"example": "The fire got out of control in the strong wind.",
+"form": "out of control",
+"example_ja": "強風で火事は手がつけられなくなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"予定より早く",
+"過去に",
+"その場で"
+],
+"de": [
+"in public",
+"in a hurry",
+"by oneself"
+]
+},
+{
+"word": "out of stock",
+"pos": "熟",
+"meaning": "在庫切れで",
+"ipa": "",
+"example": "That blue jacket is out of stock at the moment.",
+"form": "out of stock",
+"example_ja": "その青いジャケットは今のところ在庫切れだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"さしあたり",
+"将来は",
+"途中で"
+],
+"de": [
+"on the whole",
+"in a row",
+"for oneself"
+]
+},
+{
+"word": "out of work",
+"pos": "熟",
+"meaning": "失業して",
+"ipa": "",
+"example": "Many people were out of work during the long recession.",
+"form": "out of work",
+"example_ja": "長い不況の間、多くの人が失業していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"初めて",
+"すぐに",
+"他方では"
+],
+"de": [
+"in private",
+"in turn",
+"of one's own accord"
+]
+},
+{
+"word": "by far",
+"pos": "熟",
+"meaning": "はるかに、断然",
+"ipa": "",
+"example": "This is by far the best movie of the year.",
+"form": "by far",
+"example_ja": "これは断然、今年一番の映画だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"これを最後に",
+"すぐに",
+"それどころか"
+],
+"de": [
+"in secret",
+"in general",
+"on one's own"
+]
+},
+{
+"word": "by turns",
+"pos": "熟",
+"meaning": "交互に、代わる代わる",
+"ipa": "",
+"example": "The two drivers drove the truck by turns.",
+"form": "by turns",
+"example_ja": "二人の運転手は交互にトラックを運転した。",
+"level": 3,
+"derived": [],
+"dj": [
+"最初は",
+"まもなく",
+"徒歩で"
+],
+"de": [
+"in vain",
+"in particular",
+"on the spot"
+]
+},
+{
+"word": "by degrees",
+"pos": "熟",
+"meaning": "徐々に",
+"ipa": "",
+"example": "By degrees the sky grew lighter in the east.",
+"form": "By degrees",
+"example_ja": "東の空が徐々に明るくなっていった。",
+"level": 3,
+"derived": [],
+"dj": [
+"今のところ",
+"遅かれ早かれ",
+"売り出し中で"
+],
+"de": [
+"in time",
+"in short",
+"on the way"
+]
+},
+{
+"word": "by nature",
+"pos": "熟",
+"meaning": "生まれつき、本来",
+"ipa": "",
+"example": "My little sister is shy by nature.",
+"form": "by nature",
+"example_ja": "私の妹は生まれつき恥ずかしがりだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"同時に",
+"たまに",
+"勤務中で"
+],
+"de": [
+"on time",
+"in fact",
+"on the other hand"
+]
+},
+{
+"word": "by name",
+"pos": "熟",
+"meaning": "名前で",
+"ipa": "",
+"example": "I know him by name, but we have never met.",
+"form": "by name",
+"example_ja": "彼の名前は知っているが、会ったことはない。",
+"level": 3,
+"derived": [],
+"dj": [
+"時々",
+"日ごとに",
+"乗船して"
+],
+"de": [
+"in advance",
+"in the first place",
+"on the contrary"
+]
+},
+{
+"word": "by air",
+"pos": "熟",
+"meaning": "飛行機で、空路で",
+"ipa": "",
+"example": "Sending the package by air is much faster.",
+"form": "by air",
+"example_ja": "荷物を航空便で送るほうがずっと速い。",
+"level": 2,
+"derived": [],
+"dj": [
+"とにかく",
+"時々",
+"平均して"
+],
+"de": [
+"ahead of time",
+"in the past",
+"on foot"
+]
+},
+{
+"word": "by the way",
+"pos": "熟",
+"meaning": "ところで",
+"ipa": "",
+"example": "By the way, did you finish your homework?",
+"form": "By the way",
+"example_ja": "ところで、宿題は終わりましたか。",
+"level": 1,
+"derived": [],
+"dj": [
+"少なくとも",
+"日ごとに",
+"予定通りに"
+],
+"de": [
+"in the future",
+"on sale",
+"by the time"
+]
+},
+{
+"word": "by all means",
+"pos": "熟",
+"meaning": "ぜひ、もちろん",
+"ipa": "",
+"example": "You may use my dictionary by all means.",
+"form": "by all means",
+"example_ja": "どうぞ私の辞書をぜひ使ってください。",
+"level": 3,
+"derived": [],
+"dj": [
+"多くても",
+"一歩ずつ",
+"延々と"
+],
+"de": [
+"for the first time",
+"in no time",
+"on duty"
+]
+},
+{
+"word": "by no means",
+"pos": "熟",
+"meaning": "決して〜ない",
+"ipa": "",
+"example": "The task is by no means easy for beginners.",
+"form": "by no means",
+"example_ja": "その課題は初心者にとって決して簡単ではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"良くても",
+"少しずつ",
+"詳細に"
+],
+"de": [
+"for the last time",
+"in a moment",
+"by all means"
+]
+},
+{
+"word": "at random",
+"pos": "熟",
+"meaning": "無作為に、手当たり次第に",
+"ipa": "",
+"example": "The winners were chosen at random from the list.",
+"form": "at random",
+"example_ja": "当選者は名簿から無作為に選ばれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"最悪の場合でも",
+"一つずつ",
+"整頓されて"
+],
+"de": [
+"at first",
+"before long",
+"on average"
+]
+},
+{
+"word": "at ease",
+"pos": "熟",
+"meaning": "くつろいで、気楽に",
+"ipa": "",
+"example": "Please feel at ease and enjoy your stay here.",
+"form": "at ease",
+"example_ja": "どうぞくつろいで、ここでの滞在をお楽しみください。",
+"level": 2,
+"derived": [],
+"dj": [
+"結局",
+"並んで",
+"所定の位置に"
+],
+"de": [
+"at the moment",
+"sooner or later",
+"on schedule"
+]
+},
+{
+"word": "at a loss",
+"pos": "熟",
+"meaning": "途方に暮れて",
+"ipa": "",
+"example": "I was at a loss when I lost my passport.",
+"form": "at a loss",
+"example_ja": "パスポートをなくして私は途方に暮れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"長い目で見れば",
+"面と向かって",
+"お返しに"
+],
+"de": [
+"at the same time",
+"once in a while",
+"on and on"
+]
+},
+{
+"word": "at all costs",
+"pos": "熟",
+"meaning": "どんなことをしても",
+"ipa": "",
+"example": "We must protect the children at all costs.",
+"form": "at all costs",
+"example_ja": "私たちは何としても子どもたちを守らねばならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"その間に",
+"背中合わせに",
+"共通して"
+],
+"de": [
+"at times",
+"now and then",
+"in detail"
+]
+},
+{
+"word": "at a time",
+"pos": "熟",
+"meaning": "一度に",
+"ipa": "",
+"example": "You can borrow only three books at a time.",
+"form": "at a time",
+"example_ja": "一度に借りられる本は3冊だけだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"急いで",
+"暗記して",
+"担当して"
+],
+"de": [
+"at any rate",
+"from time to time",
+"in order"
+]
+},
+{
+"word": "at the latest",
+"pos": "熟",
+"meaning": "遅くとも",
+"ipa": "",
+"example": "Please hand in the report by Friday at the latest.",
+"form": "at the latest",
+"example_ja": "遅くとも金曜日までにレポートを提出してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"連続して",
+"手で",
+"困窮して"
+],
+"de": [
+"at least",
+"day by day",
+"in place"
+]
+}
+]

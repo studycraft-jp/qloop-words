@@ -1,0 +1,2417 @@
+[
+{
+"word": "be fond of",
+"pos": "熟",
+"meaning": "〜が好きである",
+"ipa": "",
+"example": "My grandmother is very fond of old Japanese movies.",
+"form": "is very fond of",
+"example_ja": "祖母は古い日本映画がとても好きだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を誇りに思う",
+"〜を怖がる",
+"〜に飽きている"
+],
+"de": [
+"be proud of",
+"be afraid of",
+"be tired of"
+]
+},
+{
+"word": "be capable of",
+"pos": "熟",
+"meaning": "〜の能力がある、〜できる",
+"ipa": "",
+"example": "She is capable of speaking four different languages.",
+"form": "is capable of",
+"example_ja": "彼女は4か国語を話すことができる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を確信している",
+"〜に反対している",
+"〜を担当している"
+],
+"de": [
+"be aware of",
+"be afraid of",
+"be fond of"
+]
+},
+{
+"word": "be familiar with",
+"pos": "熟",
+"meaning": "〜をよく知っている",
+"ipa": "",
+"example": "I am not familiar with this part of the city.",
+"form": "am not familiar with",
+"example_ja": "私は市のこのあたりをよく知らない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に慣れていない",
+"〜に満足している",
+"〜と親戚である"
+],
+"de": [
+"be popular with",
+"be on good terms with",
+"be at war with"
+]
+},
+{
+"word": "be satisfied with",
+"pos": "熟",
+"meaning": "〜に満足している",
+"ipa": "",
+"example": "Most customers were satisfied with the new service.",
+"form": "were satisfied with",
+"example_ja": "ほとんどの客は新しいサービスに満足していた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に失望している",
+"〜に腹を立てている",
+"〜に退屈している"
+],
+"de": [
+"be popular with",
+"be on good terms with",
+"be at war with"
+]
+},
+{
+"word": "be aware of",
+"pos": "熟",
+"meaning": "〜に気づいている",
+"ipa": "",
+"example": "Are you aware of the risks of this plan?",
+"form": "aware of",
+"example_ja": "あなたはこの計画の危険性に気づいていますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を恐れている",
+"〜に反対している",
+"〜を知らない"
+],
+"de": [
+"be afraid of",
+"be fond of",
+"be proud of"
+]
+},
+{
+"word": "be likely to",
+"pos": "熟",
+"meaning": "〜しそうである",
+"ipa": "",
+"example": "It is likely to rain before the game ends.",
+"form": "is likely to",
+"example_ja": "試合が終わる前に雨が降りそうだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜することになっている",
+"〜しなければならない",
+"〜しかけている"
+],
+"de": [
+"be supposed to",
+"be obliged to",
+"be about to"
+]
+},
+{
+"word": "be supposed to",
+"pos": "熟",
+"meaning": "〜することになっている、〜するはずだ",
+"ipa": "",
+"example": "You are supposed to arrive at the station by nine.",
+"form": "are supposed to",
+"example_ja": "あなたは9時までに駅に着くことになっている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜しそうである",
+"〜するつもりだ",
+"〜しても構わない"
+],
+"de": [
+"be likely to",
+"be subject to",
+"be hesitant to"
+]
+},
+{
+"word": "be proud of",
+"pos": "熟",
+"meaning": "〜を誇りに思う",
+"ipa": "",
+"example": "Parents are always proud of their children's success.",
+"form": "are always proud of",
+"example_ja": "親は子どもの成功をいつも誇りに思う。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をうらやましがる",
+"〜を恥じている",
+"〜を好んでいる"
+],
+"de": [
+"be ashamed of",
+"be jealous of",
+"be fond of"
+]
+},
+{
+"word": "be afraid of",
+"pos": "熟",
+"meaning": "〜を怖がる",
+"ipa": "",
+"example": "My little brother is afraid of big dogs.",
+"form": "is afraid of",
+"example_ja": "弟は大きな犬を怖がる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を誇りに思う",
+"〜に気づいている",
+"〜を心配している"
+],
+"de": [
+"be proud of",
+"be aware of",
+"be worried about"
+]
+},
+{
+"word": "be interested in",
+"pos": "熟",
+"meaning": "〜に興味がある",
+"ipa": "",
+"example": "He has been interested in astronomy since childhood.",
+"form": "been interested in",
+"example_ja": "彼は子どもの頃から天文学に興味がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に熱中している",
+"〜に従事している",
+"〜に関係している"
+],
+"de": [
+"be absorbed in",
+"be engaged in",
+"be involved in"
+]
+},
+{
+"word": "be good at",
+"pos": "熟",
+"meaning": "〜が得意である",
+"ipa": "",
+"example": "My sister is good at solving difficult math problems.",
+"form": "is good at",
+"example_ja": "姉は難しい数学の問題を解くのが得意だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が苦手である",
+"〜に親切である",
+"〜に良い影響を与える"
+],
+"de": [
+"be bad at",
+"be astonished at",
+"be poor at"
+]
+},
+{
+"word": "be bad at",
+"pos": "熟",
+"meaning": "〜が苦手である",
+"ipa": "",
+"example": "I am bad at remembering people's names.",
+"form": "am bad at",
+"example_ja": "私は人の名前を覚えるのが苦手だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に悪い",
+"〜を悪く言う",
+"〜が得意である"
+],
+"de": [
+"be good at",
+"be astonished at",
+"be shocked at"
+]
+},
+{
+"word": "be famous for",
+"pos": "熟",
+"meaning": "〜で有名である",
+"ipa": "",
+"example": "Kyoto is famous for its beautiful old temples.",
+"form": "is famous for",
+"example_ja": "京都は美しい古い寺院で有名だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜として有名である",
+"〜に悪名高い",
+"〜を知っている"
+],
+"de": [
+"be known as",
+"be familiar with",
+"be grateful for"
+]
+},
+{
+"word": "be known as",
+"pos": "熟",
+"meaning": "〜として知られている",
+"ipa": "",
+"example": "The scientist is known as the father of modern physics.",
+"form": "is known as",
+"example_ja": "その科学者は近代物理学の父として知られている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜で有名である",
+"〜を知っている",
+"〜のせいで知られていない"
+],
+"de": [
+"be envious of",
+"be carried away",
+"be entitled to"
+]
+},
+{
+"word": "be known for",
+"pos": "熟",
+"meaning": "〜で知られている",
+"ipa": "",
+"example": "This region is known for its mild winters.",
+"form": "is known for",
+"example_ja": "この地方は温暖な冬で知られている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜として知られている",
+"〜に知られている",
+"〜を知らない"
+],
+"de": [
+"be bound for",
+"be accountable for",
+"be qualified for"
+]
+},
+{
+"word": "be responsible for",
+"pos": "熟",
+"meaning": "〜に責任がある、〜の原因である",
+"ipa": "",
+"example": "The manager is responsible for the safety of all workers.",
+"form": "is responsible for",
+"example_ja": "その管理者は全従業員の安全に責任がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反応する",
+"〜に感謝している",
+"〜を代表している"
+],
+"de": [
+"be grateful for",
+"be sorry for",
+"be late for"
+]
+},
+{
+"word": "be tired of",
+"pos": "熟",
+"meaning": "〜に飽きている、〜にうんざりしている",
+"ipa": "",
+"example": "I am tired of eating the same lunch every day.",
+"form": "am tired of",
+"example_ja": "私は毎日同じ昼食を食べるのに飽きた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜で疲れている",
+"〜を恐れている",
+"〜を気にかけている"
+],
+"de": [
+"be afraid of",
+"be fond of",
+"be proud of"
+]
+},
+{
+"word": "be sick of",
+"pos": "熟",
+"meaning": "〜にうんざりしている",
+"ipa": "",
+"example": "She was sick of listening to his endless complaints.",
+"form": "was sick of",
+"example_ja": "彼女は彼の終わりのない不満を聞くのにうんざりしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が好きである",
+"〜を心配している",
+"〜で病気である"
+],
+"de": [
+"be fond of",
+"be terrified of",
+"be capable of"
+]
+},
+{
+"word": "be surprised at",
+"pos": "熟",
+"meaning": "〜に驚く",
+"ipa": "",
+"example": "Everyone was surprised at the sudden change of plans.",
+"form": "was surprised at",
+"example_ja": "誰もが急な計画の変更に驚いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に満足する",
+"〜に腹を立てる",
+"〜を期待する"
+],
+"de": [
+"be pleased with",
+"be eager for",
+"be present at"
+]
+},
+{
+"word": "be shocked at",
+"pos": "熟",
+"meaning": "〜にショックを受ける",
+"ipa": "",
+"example": "We were shocked at the news of his resignation.",
+"form": "were shocked at",
+"example_ja": "私たちは彼の辞職の知らせにショックを受けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に感動する",
+"〜に失望する",
+"〜に慣れている"
+],
+"de": [
+"be used to",
+"be present at",
+"be bad at"
+]
+},
+{
+"word": "be pleased with",
+"pos": "熟",
+"meaning": "〜が気に入っている、〜に満足している",
+"ipa": "",
+"example": "The teacher was pleased with our final presentation.",
+"form": "was pleased with",
+"example_ja": "先生は私たちの最終発表に満足していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に腹を立てている",
+"〜に飽きている",
+"〜を心配している"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be disappointed with",
+"pos": "熟",
+"meaning": "〜に失望している",
+"ipa": "",
+"example": "He was disappointed with his score on the exam.",
+"form": "was disappointed with",
+"example_ja": "彼は試験の点数に失望した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に満足している",
+"〜に驚いている",
+"〜を誇りに思う"
+],
+"de": [
+"be surprised at",
+"be proud of",
+"be popular with"
+]
+},
+{
+"word": "be angry with",
+"pos": "熟",
+"meaning": "〜に腹を立てている",
+"ipa": "",
+"example": "My mother was angry with me for coming home late.",
+"form": "was angry with",
+"example_ja": "母は私が遅く帰ったので腹を立てていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に感謝している",
+"〜に満足している",
+"〜と友好的である"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be worried about",
+"pos": "熟",
+"meaning": "〜を心配している",
+"ipa": "",
+"example": "Many students are worried about the coming entrance exam.",
+"form": "are worried about",
+"example_ja": "多くの生徒が近づく入試を心配している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜について知っている",
+"〜について話す",
+"〜に興奮している"
+],
+"de": [
+"be crazy about",
+"be reluctant about",
+"be forced to"
+]
+},
+{
+"word": "be anxious about",
+"pos": "熟",
+"meaning": "〜を心配している、〜を不安に思う",
+"ipa": "",
+"example": "She felt anxious about speaking in front of the class.",
+"form": "anxious about",
+"example_ja": "彼女はクラスの前で話すことを不安に思った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を切望する",
+"〜に興味がある",
+"〜に怒っている"
+],
+"de": [
+"be reluctant about",
+"be crazy about",
+"be bound to"
+]
+},
+{
+"word": "be crazy about",
+"pos": "熟",
+"meaning": "〜に夢中である",
+"ipa": "",
+"example": "My cousin is crazy about soccer and plays every day.",
+"form": "is crazy about",
+"example_ja": "いとこはサッカーに夢中で毎日プレーしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に腹を立てている",
+"〜を心配している",
+"〜に詳しい"
+],
+"de": [
+"be worried about",
+"be familiar with",
+"be reluctant about"
+]
+},
+{
+"word": "be keen on",
+"pos": "熟",
+"meaning": "〜に熱心である、〜が大好きである",
+"ipa": "",
+"example": "He has always been keen on collecting old coins.",
+"form": "been keen on",
+"example_ja": "彼はずっと古い硬貨の収集に熱心だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に鋭い",
+"〜を恐れている",
+"〜に反対している"
+],
+"de": [
+"be afraid of",
+"be opposed to",
+"be based on"
+]
+},
+{
+"word": "be short of",
+"pos": "熟",
+"meaning": "〜が不足している",
+"ipa": "",
+"example": "We are short of money to finish the project.",
+"form": "are short of",
+"example_ja": "私たちはその計画を終えるための資金が不足している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に近い",
+"〜から離れている",
+"〜に満ちている"
+],
+"de": [
+"be full of",
+"be critical of",
+"be proud of"
+]
+},
+{
+"word": "be full of",
+"pos": "熟",
+"meaning": "〜でいっぱいである",
+"ipa": "",
+"example": "The streets were full of people on New Year's Day.",
+"form": "were full of",
+"example_ja": "元日には通りは人でいっぱいだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が不足している",
+"〜から作られている",
+"〜に覆われている"
+],
+"de": [
+"be short of",
+"be made of",
+"be covered with"
+]
+},
+{
+"word": "be made of",
+"pos": "熟",
+"meaning": "〜でできている",
+"ipa": "",
+"example": "This table is made of solid oak wood.",
+"form": "is made of",
+"example_ja": "このテーブルは頑丈なオーク材でできている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から作られている(化学変化)",
+"〜で満たされている",
+"〜に覆われている"
+],
+"de": [
+"be envious of",
+"be terrified of",
+"be scared of"
+]
+},
+{
+"word": "be made from",
+"pos": "熟",
+"meaning": "〜から作られている(原料)",
+"ipa": "",
+"example": "Cheese is made from milk in many countries.",
+"form": "is made from",
+"example_ja": "多くの国でチーズは牛乳から作られる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜でできている(材料が見える)",
+"〜によって作られた",
+"〜でいっぱいである"
+],
+"de": [
+"be full of",
+"be different from",
+"be reluctant to"
+]
+},
+{
+"word": "be filled with",
+"pos": "熟",
+"meaning": "〜で満たされている",
+"ipa": "",
+"example": "The hall was filled with the sound of laughter.",
+"form": "was filled with",
+"example_ja": "ホールは笑い声で満たされていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が不足している",
+"〜を空にする",
+"〜から作られている"
+],
+"de": [
+"be popular with",
+"be on good terms with",
+"be at war with"
+]
+},
+{
+"word": "be covered with",
+"pos": "熟",
+"meaning": "〜で覆われている",
+"ipa": "",
+"example": "The mountain was covered with snow in early November.",
+"form": "was covered with",
+"example_ja": "その山は11月初めに雪で覆われていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を隠している",
+"〜を守っている",
+"〜で満たされている"
+],
+"de": [
+"be popular with",
+"be on good terms with",
+"be at war with"
+]
+},
+{
+"word": "be crowded with",
+"pos": "熟",
+"meaning": "〜で混雑している",
+"ipa": "",
+"example": "The shopping mall was crowded with holiday shoppers.",
+"form": "was crowded with",
+"example_ja": "そのショッピングモールは休日の買い物客で混雑していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜でいっぱいである",
+"〜が空である",
+"〜に囲まれている"
+],
+"de": [
+"be full of",
+"be popular with",
+"be on good terms with"
+]
+},
+{
+"word": "be accustomed to",
+"pos": "熟",
+"meaning": "〜に慣れている",
+"ipa": "",
+"example": "She is accustomed to getting up at five every morning.",
+"form": "is accustomed to",
+"example_ja": "彼女は毎朝5時に起きるのに慣れている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に適応できない",
+"〜を習慣にしていた",
+"〜に反対している"
+],
+"de": [
+"be willing to",
+"be senior to",
+"be allergic to"
+]
+},
+{
+"word": "be used to",
+"pos": "熟",
+"meaning": "〜に慣れている",
+"ipa": "",
+"example": "I am used to living alone in a small apartment.",
+"form": "am used to",
+"example_ja": "私は小さなアパートで一人暮らしをするのに慣れている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜するために使われる",
+"〜に使われている",
+"〜を以前よくしていた"
+],
+"de": [
+"be senior to",
+"be answerable to",
+"be liable to"
+]
+},
+{
+"word": "be devoted to",
+"pos": "熟",
+"meaning": "〜に打ち込んでいる、〜に献身している",
+"ipa": "",
+"example": "He is devoted to his work as a nurse.",
+"form": "is devoted to",
+"example_ja": "彼は看護師としての仕事に打ち込んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を専念させる",
+"〜に依存している",
+"〜に飽きている"
+],
+"de": [
+"be hesitant to",
+"be next to",
+"be quick to"
+]
+},
+{
+"word": "be committed to",
+"pos": "熟",
+"meaning": "〜に全力を尽くしている、〜を固く約束している",
+"ipa": "",
+"example": "The company is committed to reducing its carbon emissions.",
+"form": "is committed to",
+"example_ja": "その会社は二酸化炭素排出の削減に全力で取り組んでいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を犯している",
+"〜に送られている",
+"〜に反対している"
+],
+"de": [
+"be guilty of",
+"be prone to",
+"be liable to"
+]
+},
+{
+"word": "be dedicated to",
+"pos": "熟",
+"meaning": "〜に身をささげている",
+"ipa": "",
+"example": "The doctor is dedicated to helping children in poor areas.",
+"form": "is dedicated to",
+"example_ja": "その医師は貧しい地域の子どもを助けることに身をささげている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避けている",
+"〜に疲れている",
+"〜に依存している"
+],
+"de": [
+"be indifferent to",
+"be answerable to",
+"be prone to"
+]
+},
+{
+"word": "be married to",
+"pos": "熟",
+"meaning": "〜と結婚している",
+"ipa": "",
+"example": "My aunt has been married to a pilot for ten years.",
+"form": "been married to",
+"example_ja": "叔母は10年間パイロットと結婚している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と婚約している",
+"〜と親戚である",
+"〜と別れている"
+],
+"de": [
+"be likely to",
+"be indifferent to",
+"be sure to"
+]
+},
+{
+"word": "be engaged in",
+"pos": "熟",
+"meaning": "〜に従事している",
+"ipa": "",
+"example": "The group is engaged in research on renewable energy.",
+"form": "is engaged in",
+"example_ja": "そのグループは再生可能エネルギーの研究に従事している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と婚約している",
+"〜に興味がある",
+"〜に夢中になっている"
+],
+"de": [
+"be interested in",
+"be rich in",
+"be loyal to"
+]
+},
+{
+"word": "be absorbed in",
+"pos": "熟",
+"meaning": "〜に夢中になっている",
+"ipa": "",
+"example": "The boy was absorbed in a comic book on the train.",
+"form": "was absorbed in",
+"example_ja": "少年は電車で漫画に夢中になっていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に吸収される",
+"〜に従事している",
+"〜に興味がない"
+],
+"de": [
+"be indifferent to",
+"be interested in",
+"be rich in"
+]
+},
+{
+"word": "be involved in",
+"pos": "熟",
+"meaning": "〜に関わっている",
+"ipa": "",
+"example": "Several students were involved in organizing the school festival.",
+"form": "were involved in",
+"example_ja": "数人の生徒が文化祭の運営に関わっていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に夢中になっている",
+"〜に没頭している",
+"〜を避けている"
+],
+"de": [
+"be interested in",
+"be rich in",
+"be entitled to"
+]
+},
+{
+"word": "be engaged to",
+"pos": "熟",
+"meaning": "〜と婚約している",
+"ipa": "",
+"example": "Her sister is engaged to a young doctor.",
+"form": "is engaged to",
+"example_ja": "彼女の姉は若い医者と婚約している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と結婚している",
+"〜に従事している",
+"〜に雇われている"
+],
+"de": [
+"be indifferent to",
+"be forced to",
+"be inclined to"
+]
+},
+{
+"word": "be related to",
+"pos": "熟",
+"meaning": "〜に関係している、〜と親戚である",
+"ipa": "",
+"example": "Is this problem related to the one we had before?",
+"form": "related to",
+"example_ja": "この問題は以前あった問題に関係していますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に似ている",
+"〜に頼っている",
+"〜に反対している"
+],
+"de": [
+"be senior to",
+"be sensitive to",
+"be subject to"
+]
+},
+{
+"word": "be similar to",
+"pos": "熟",
+"meaning": "〜に似ている",
+"ipa": "",
+"example": "Your idea is similar to the one I had yesterday.",
+"form": "is similar to",
+"example_ja": "あなたの考えは私が昨日持っていた考えに似ている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と異なる",
+"〜と等しい",
+"〜に関係がない"
+],
+"de": [
+"be different from",
+"be equal to",
+"be likely to"
+]
+},
+{
+"word": "be different from",
+"pos": "熟",
+"meaning": "〜と異なる",
+"ipa": "",
+"example": "Life in the city is different from life in the country.",
+"form": "is different from",
+"example_ja": "都会の生活は田舎の生活と異なる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に似ている",
+"〜と同じである",
+"〜から独立している"
+],
+"de": [
+"be similar to",
+"be independent of",
+"be made from"
+]
+},
+{
+"word": "be equal to",
+"pos": "熟",
+"meaning": "〜に等しい、〜に匹敵する",
+"ipa": "",
+"example": "Two plus three is equal to five.",
+"form": "is equal to",
+"example_ja": "2足す3は5に等しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜より優れている",
+"〜に似ている",
+"〜に関係している"
+],
+"de": [
+"be superior to",
+"be similar to",
+"be related to"
+]
+},
+{
+"word": "be superior to",
+"pos": "熟",
+"meaning": "〜より優れている",
+"ipa": "",
+"example": "This model is superior to the old one in speed.",
+"form": "is superior to",
+"example_ja": "このモデルは速度の点で古いものより優れている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜より劣っている",
+"〜に等しい",
+"〜に上司である"
+],
+"de": [
+"be equal to",
+"be forced to",
+"be liable to"
+]
+},
+{
+"word": "be inferior to",
+"pos": "熟",
+"meaning": "〜より劣っている",
+"ipa": "",
+"example": "Their products are inferior to ours in quality.",
+"form": "are inferior to",
+"example_ja": "彼らの製品は品質の点で私たちのものより劣っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜より優れている",
+"〜に似ている",
+"〜に劣等感がある"
+],
+"de": [
+"be subject to",
+"be prepared to",
+"be inclined to"
+]
+},
+{
+"word": "be senior to",
+"pos": "熟",
+"meaning": "〜より年上である、〜より上位である",
+"ipa": "",
+"example": "She is three years senior to me at the company.",
+"form": "is three years senior to",
+"example_ja": "彼女は会社で私より3年先輩だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜より年下である",
+"〜より優れている",
+"〜と同期である"
+],
+"de": [
+"be equal to",
+"be glad to",
+"be exposed to"
+]
+},
+{
+"word": "be bound to",
+"pos": "熟",
+"meaning": "きっと〜する、〜する運命にある",
+"ipa": "",
+"example": "If you keep studying, you are bound to succeed.",
+"form": "are bound to",
+"example_ja": "勉強を続ければ、きっと成功する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に縛られている",
+"〜しそうにない",
+"〜するつもりだ"
+],
+"de": [
+"be new to",
+"be engaged to",
+"be anxious to"
+]
+},
+{
+"word": "be about to",
+"pos": "熟",
+"meaning": "まさに〜しようとしている",
+"ipa": "",
+"example": "The movie is about to start, so please sit down.",
+"form": "is about to",
+"example_ja": "映画がまさに始まろうとしているので座ってください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜について話している",
+"〜しそうである",
+"〜することになっている"
+],
+"de": [
+"be likely to",
+"be senior to",
+"be sensitive to"
+]
+},
+{
+"word": "be due to",
+"pos": "熟",
+"meaning": "〜が原因である、〜の予定である",
+"ipa": "",
+"example": "The delay was due to heavy snow on the tracks.",
+"form": "was due to",
+"example_ja": "遅れは線路の大雪が原因だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に借りがある",
+"〜のおかげで",
+"〜に向かっている"
+],
+"de": [
+"be bound for",
+"be open to",
+"be accustomed to"
+]
+},
+{
+"word": "be willing to",
+"pos": "熟",
+"meaning": "〜するのをいとわない",
+"ipa": "",
+"example": "I am willing to help you with your homework.",
+"form": "am willing to",
+"example_ja": "私は喜んであなたの宿題を手伝うつもりだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜したくてたまらない",
+"〜するはずである",
+"〜せざるを得ない"
+],
+"de": [
+"be supposed to",
+"be determined to",
+"be related to"
+]
+},
+{
+"word": "be eager to",
+"pos": "熟",
+"meaning": "〜したくてたまらない",
+"ipa": "",
+"example": "The children are eager to open their birthday presents.",
+"form": "are eager to",
+"example_ja": "子どもたちは誕生日プレゼントを開けたくてたまらない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するのをいとわない",
+"〜するのが怖い",
+"〜しそうである"
+],
+"de": [
+"be likely to",
+"be addicted to",
+"be used to"
+]
+},
+{
+"word": "be ready for",
+"pos": "熟",
+"meaning": "〜の準備ができている",
+"ipa": "",
+"example": "Are you ready for tomorrow's big test?",
+"form": "ready for",
+"example_ja": "明日の大事なテストの準備はできていますか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を待ち望んでいる",
+"〜に備えて計画する",
+"〜を予約している"
+],
+"de": [
+"be responsible for",
+"be qualified for",
+"be sorry for"
+]
+},
+{
+"word": "be prepared for",
+"pos": "熟",
+"meaning": "〜に備えている",
+"ipa": "",
+"example": "You should be prepared for any kind of emergency.",
+"form": "be prepared for",
+"example_ja": "どんな緊急事態にも備えておくべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を準備している",
+"〜を予想していない",
+"〜を恐れている"
+],
+"de": [
+"be surprised at",
+"be afraid of",
+"be accountable for"
+]
+},
+{
+"word": "be sure of",
+"pos": "熟",
+"meaning": "〜を確信している",
+"ipa": "",
+"example": "I am sure of his honesty and kindness.",
+"form": "am sure of",
+"example_ja": "私は彼の正直さと親切さを確信している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を疑っている",
+"〜に気づいていない",
+"〜を保証する"
+],
+"de": [
+"be innocent of",
+"be ignorant of",
+"be critical of"
+]
+},
+{
+"word": "be certain of",
+"pos": "熟",
+"meaning": "〜を確信している",
+"ipa": "",
+"example": "She was certain of winning the first prize.",
+"form": "was certain of",
+"example_ja": "彼女は一等賞を取ることを確信していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を疑っている",
+"〜を恐れている",
+"〜しそうである"
+],
+"de": [
+"be afraid of",
+"be likely to",
+"be ignorant of"
+]
+},
+{
+"word": "be convinced of",
+"pos": "熟",
+"meaning": "〜を確信している",
+"ipa": "",
+"example": "The jury was convinced of his innocence.",
+"form": "was convinced of",
+"example_ja": "陪審員は彼の無実を確信していた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を疑っている",
+"〜に説得されない",
+"〜で有罪である"
+],
+"de": [
+"be guilty of",
+"be critical of",
+"be terrified of"
+]
+},
+{
+"word": "be guilty of",
+"pos": "熟",
+"meaning": "〜について有罪である",
+"ipa": "",
+"example": "The man was found guilty of stealing a car.",
+"form": "guilty of",
+"example_ja": "その男は車を盗んだ罪で有罪とされた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜について無罪である",
+"〜を恥じている",
+"〜の責任がある"
+],
+"de": [
+"be ashamed of",
+"be responsible for",
+"be convinced of"
+]
+},
+{
+"word": "be innocent of",
+"pos": "熟",
+"meaning": "〜について無罪である、〜の罪がない",
+"ipa": "",
+"example": "The woman was innocent of any crime.",
+"form": "was innocent of",
+"example_ja": "その女性はどんな罪についても無実だった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜で有罪である",
+"〜に無知である",
+"〜を恐れている"
+],
+"de": [
+"be afraid of",
+"be full of",
+"be fond of"
+]
+},
+{
+"word": "be jealous of",
+"pos": "熟",
+"meaning": "〜をうらやむ、〜に嫉妬している",
+"ipa": "",
+"example": "He is jealous of his brother's talent for music.",
+"form": "is jealous of",
+"example_ja": "彼は兄の音楽の才能に嫉妬している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を誇りに思う",
+"〜を恐れている",
+"〜に感謝している"
+],
+"de": [
+"be proud of",
+"be afraid of",
+"be fond of"
+]
+},
+{
+"word": "be envious of",
+"pos": "熟",
+"meaning": "〜をうらやんでいる",
+"ipa": "",
+"example": "I am envious of people who can play the piano well.",
+"form": "am envious of",
+"example_ja": "私はピアノが上手に弾ける人がうらやましい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見下している",
+"〜を恥じている",
+"〜に感心している"
+],
+"de": [
+"be ashamed of",
+"be fond of",
+"be independent of"
+]
+},
+{
+"word": "be ashamed of",
+"pos": "熟",
+"meaning": "〜を恥じている",
+"ipa": "",
+"example": "You should not be ashamed of your honest mistakes.",
+"form": "be ashamed of",
+"example_ja": "正直な間違いを恥じる必要はない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を誇りに思う",
+"〜を恐れている",
+"〜をうらやんでいる"
+],
+"de": [
+"be proud of",
+"be afraid of",
+"be fond of"
+]
+},
+{
+"word": "be scared of",
+"pos": "熟",
+"meaning": "〜を怖がる",
+"ipa": "",
+"example": "Are you scared of staying home alone at night?",
+"form": "scared of",
+"example_ja": "夜に一人で家にいるのが怖いですか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を心配している",
+"〜に驚いている",
+"〜に気づいている"
+],
+"de": [
+"be worried about",
+"be surprised at",
+"be aware of"
+]
+},
+{
+"word": "be terrified of",
+"pos": "熟",
+"meaning": "〜をひどく怖がる",
+"ipa": "",
+"example": "She is terrified of flying in small airplanes.",
+"form": "is terrified of",
+"example_ja": "彼女は小さな飛行機に乗るのがひどく怖い。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に驚嘆している",
+"〜に興奮している",
+"〜を軽蔑している"
+],
+"de": [
+"be amazed at",
+"be excited about",
+"be capable of"
+]
+},
+{
+"word": "be free from",
+"pos": "熟",
+"meaning": "〜がない、〜から解放されている",
+"ipa": "",
+"example": "No one is completely free from stress these days.",
+"form": "free from",
+"example_ja": "最近ではストレスから完全に解放されている人はいない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜は自由に使える",
+"〜から離れている",
+"〜に自由に出入りできる"
+],
+"de": [
+"be different from",
+"be crazy about",
+"be keen on"
+]
+},
+{
+"word": "be free of",
+"pos": "熟",
+"meaning": "〜がない、〜を免れている",
+"ipa": "",
+"example": "The lake is free of ice by the middle of April.",
+"form": "is free of",
+"example_ja": "その湖は4月中旬までには氷がなくなる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜でいっぱいである",
+"〜に覆われている",
+"〜の自由がある"
+],
+"de": [
+"be full of",
+"be capable of",
+"be scared of"
+]
+},
+{
+"word": "be independent of",
+"pos": "熟",
+"meaning": "〜から独立している",
+"ipa": "",
+"example": "Many young people want to be independent of their parents.",
+"form": "be independent of",
+"example_ja": "多くの若者は親から独立したいと思っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に依存している",
+"〜に反対している",
+"〜に関係している"
+],
+"de": [
+"be ignorant of",
+"be full of",
+"be afraid of"
+]
+},
+{
+"word": "be dependent on",
+"pos": "熟",
+"meaning": "〜に頼っている",
+"ipa": "",
+"example": "The island is dependent on tourism for its income.",
+"form": "is dependent on",
+"example_ja": "その島は収入を観光業に頼っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から独立している",
+"〜に従事している",
+"〜に決心している"
+],
+"de": [
+"be keen on",
+"be in progress",
+"be proud of"
+]
+},
+{
+"word": "be based on",
+"pos": "熟",
+"meaning": "〜に基づいている",
+"ipa": "",
+"example": "The movie is based on a true story.",
+"form": "is based on",
+"example_ja": "その映画は実話に基づいている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を基にしている人",
+"〜に頼っている",
+"〜に拠点を置く"
+],
+"de": [
+"be keen on",
+"be reluctant about",
+"be capable of"
+]
+},
+{
+"word": "be concerned about",
+"pos": "熟",
+"meaning": "〜を心配している",
+"ipa": "",
+"example": "Doctors are concerned about the rise in flu cases.",
+"form": "are concerned about",
+"example_ja": "医師たちはインフルエンザ患者の増加を心配している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に関係している",
+"〜に興味がない",
+"〜を担当している"
+],
+"de": [
+"be indifferent to",
+"be reluctant about",
+"be crazy about"
+]
+},
+{
+"word": "be concerned with",
+"pos": "熟",
+"meaning": "〜に関係している",
+"ipa": "",
+"example": "This chapter is concerned with the history of trade.",
+"form": "is concerned with",
+"example_ja": "この章は貿易の歴史に関するものだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を心配している",
+"〜に無関心である",
+"〜を担当している"
+],
+"de": [
+"be indifferent to",
+"be popular with",
+"be on good terms with"
+]
+},
+{
+"word": "be content with",
+"pos": "熟",
+"meaning": "〜に満足している",
+"ipa": "",
+"example": "He is content with his simple life in the village.",
+"form": "is content with",
+"example_ja": "彼は村での質素な生活に満足している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に飽きている",
+"〜を求めている",
+"〜でいっぱいである"
+],
+"de": [
+"be full of",
+"be popular with",
+"be on good terms with"
+]
+},
+{
+"word": "be impressed with",
+"pos": "熟",
+"meaning": "〜に感銘を受けている",
+"ipa": "",
+"example": "The judges were impressed with her fluent English.",
+"form": "were impressed with",
+"example_ja": "審査員たちは彼女の流暢な英語に感銘を受けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に失望している",
+"〜に影響を与えている",
+"〜を押している"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be excited about",
+"pos": "熟",
+"meaning": "〜にわくわくしている",
+"ipa": "",
+"example": "The students are excited about the school trip to Okinawa.",
+"form": "are excited about",
+"example_ja": "生徒たちは沖縄への修学旅行にわくわくしている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に失望している",
+"〜を心配している",
+"〜に驚いている"
+],
+"de": [
+"be surprised at",
+"be reluctant about",
+"be crazy about"
+]
+},
+{
+"word": "be grateful for",
+"pos": "熟",
+"meaning": "〜に感謝している",
+"ipa": "",
+"example": "We are grateful for your kind help last week.",
+"form": "are grateful for",
+"example_ja": "先週のご親切な助けに感謝しています。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に謝罪している",
+"〜を期待している",
+"〜に腹を立てている"
+],
+"de": [
+"be sorry for",
+"be bound for",
+"be famous for"
+]
+},
+{
+"word": "be thankful for",
+"pos": "熟",
+"meaning": "〜をありがたく思う",
+"ipa": "",
+"example": "I am thankful for my family and good friends.",
+"form": "am thankful for",
+"example_ja": "私は家族と良い友人たちをありがたく思う。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を申し訳なく思う",
+"〜を恥じている",
+"〜を恐れている"
+],
+"de": [
+"be ashamed of",
+"be afraid of",
+"be known for"
+]
+},
+{
+"word": "be sorry for",
+"pos": "熟",
+"meaning": "〜を申し訳なく思う、〜を気の毒に思う",
+"ipa": "",
+"example": "I am sorry for the trouble I caused you.",
+"form": "am sorry for",
+"example_ja": "ご迷惑をおかけして申し訳なく思います。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に感謝している",
+"〜に腹を立てている",
+"〜を後悔していない"
+],
+"de": [
+"be grateful for",
+"be angry with",
+"be known for"
+]
+},
+{
+"word": "be late for",
+"pos": "熟",
+"meaning": "〜に遅れる",
+"ipa": "",
+"example": "Hurry up, or we will be late for the train.",
+"form": "be late for",
+"example_ja": "急がないと電車に乗り遅れるよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に早く着く",
+"〜に間に合う",
+"〜を待っている"
+],
+"de": [
+"be responsible for",
+"be accountable for",
+"be prepared for"
+]
+},
+{
+"word": "be absent from",
+"pos": "熟",
+"meaning": "〜を欠席している",
+"ipa": "",
+"example": "Tom was absent from school because of a fever.",
+"form": "was absent from",
+"example_ja": "トムは熱のため学校を欠席した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に出席している",
+"〜から遠く離れている",
+"〜を免れている"
+],
+"de": [
+"be different from",
+"be subject to",
+"be thankful for"
+]
+},
+{
+"word": "be present at",
+"pos": "熟",
+"meaning": "〜に出席している",
+"ipa": "",
+"example": "More than fifty people were present at the meeting.",
+"form": "were present at",
+"example_ja": "50人以上がその会議に出席していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を欠席している",
+"〜を贈る",
+"〜に気づいている"
+],
+"de": [
+"be astonished at",
+"be good at",
+"be amazed at"
+]
+},
+{
+"word": "be exposed to",
+"pos": "熟",
+"meaning": "〜にさらされている",
+"ipa": "",
+"example": "Children are exposed to many kinds of media today.",
+"form": "are exposed to",
+"example_ja": "今日の子どもたちはさまざまなメディアにさらされている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を暴露する",
+"〜から守られている",
+"〜に反対している"
+],
+"de": [
+"be willing to",
+"be bound to",
+"be new to"
+]
+},
+{
+"word": "be subject to",
+"pos": "熟",
+"meaning": "〜を受けやすい、〜の対象である",
+"ipa": "",
+"example": "Prices are subject to change without prior notice.",
+"form": "are subject to",
+"example_ja": "価格は予告なく変更されることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の主題である",
+"〜に従わない",
+"〜に提出される"
+],
+"de": [
+"be free from",
+"be senior to",
+"be engaged to"
+]
+},
+{
+"word": "be open to",
+"pos": "熟",
+"meaning": "〜を受け入れる余地がある、〜に開かれている",
+"ipa": "",
+"example": "The manager is open to any new ideas from staff.",
+"form": "is open to",
+"example_ja": "その管理者はスタッフからのどんな新しい案も受け入れる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に開店している",
+"〜に反対している",
+"〜に気づかない"
+],
+"de": [
+"be loyal to",
+"be glad to",
+"be reluctant to"
+]
+},
+{
+"word": "be new to",
+"pos": "熟",
+"meaning": "〜にとって初めてである、〜に不慣れである",
+"ipa": "",
+"example": "I am new to this city and need a map.",
+"form": "am new to",
+"example_ja": "私はこの街が初めてで地図が必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に慣れている",
+"〜に詳しい",
+"〜を新しくする"
+],
+"de": [
+"be similar to",
+"be suited to",
+"be apt to"
+]
+},
+{
+"word": "be rich in",
+"pos": "熟",
+"meaning": "〜が豊富である",
+"ipa": "",
+"example": "Oranges are rich in vitamin C.",
+"form": "are rich in",
+"example_ja": "オレンジはビタミンCが豊富だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が不足している",
+"〜で裕福である",
+"〜に富を与える"
+],
+"de": [
+"be lacking in",
+"be involved in",
+"be interested in"
+]
+},
+{
+"word": "be lacking in",
+"pos": "熟",
+"meaning": "〜が欠けている",
+"ipa": "",
+"example": "The report is lacking in clear evidence.",
+"form": "is lacking in",
+"example_ja": "その報告書は明確な証拠に欠けている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜が豊富である",
+"〜を欲しがっている",
+"〜に遅れている"
+],
+"de": [
+"be rich in",
+"be late for",
+"be interested in"
+]
+},
+{
+"word": "be blessed with",
+"pos": "熟",
+"meaning": "〜に恵まれている",
+"ipa": "",
+"example": "Our town is blessed with beautiful natural scenery.",
+"form": "is blessed with",
+"example_ja": "私たちの町は美しい自然の景色に恵まれている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を祝福する",
+"〜に苦しんでいる",
+"〜に見舞われている"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be faced with",
+"pos": "熟",
+"meaning": "〜に直面している",
+"ipa": "",
+"example": "The company is faced with a serious shortage of workers.",
+"form": "is faced with",
+"example_ja": "その会社は深刻な人手不足に直面している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に面している",
+"〜を避けている",
+"〜に満足している"
+],
+"de": [
+"be popular with",
+"be on good terms with",
+"be at war with"
+]
+},
+{
+"word": "be amazed at",
+"pos": "熟",
+"meaning": "〜に驚嘆する",
+"ipa": "",
+"example": "We were amazed at the speed of the new train.",
+"form": "were amazed at",
+"example_ja": "私たちは新しい電車の速さに驚嘆した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に失望する",
+"〜を心配する",
+"〜に慣れる"
+],
+"de": [
+"be worried about",
+"be used to",
+"be astonished at"
+]
+},
+{
+"word": "be astonished at",
+"pos": "熟",
+"meaning": "〜に仰天する",
+"ipa": "",
+"example": "He was astonished at how quickly she learned Japanese.",
+"form": "was astonished at",
+"example_ja": "彼は彼女が日本語をとても早く習得したのに仰天した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に満足する",
+"〜を恐れる",
+"〜に退屈する"
+],
+"de": [
+"be pleased with",
+"be afraid of",
+"be bored with"
+]
+},
+{
+"word": "be indifferent to",
+"pos": "熟",
+"meaning": "〜に無関心である",
+"ipa": "",
+"example": "Many young people are indifferent to politics.",
+"form": "are indifferent to",
+"example_ja": "多くの若者は政治に無関心だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に熱心である",
+"〜に敏感である",
+"〜に反対している"
+],
+"de": [
+"be keen on",
+"be sensitive to",
+"be opposed to"
+]
+},
+{
+"word": "be sensitive to",
+"pos": "熟",
+"meaning": "〜に敏感である",
+"ipa": "",
+"example": "Babies are very sensitive to loud noises.",
+"form": "are very sensitive to",
+"example_ja": "赤ちゃんは大きな音にとても敏感だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に無関心である",
+"〜に感心している",
+"〜に分別がある"
+],
+"de": [
+"be indifferent to",
+"be impressed with",
+"be new to"
+]
+},
+{
+"word": "be allergic to",
+"pos": "熟",
+"meaning": "〜にアレルギーがある",
+"ipa": "",
+"example": "My brother is allergic to cats and eggs.",
+"form": "is allergic to",
+"example_ja": "弟は猫と卵にアレルギーがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を嫌っている",
+"〜に耐性がある",
+"〜が好きである"
+],
+"de": [
+"be fond of",
+"be devoted to",
+"be new to"
+]
+},
+{
+"word": "be loyal to",
+"pos": "熟",
+"meaning": "〜に忠実である",
+"ipa": "",
+"example": "The players are loyal to their coach.",
+"form": "are loyal to",
+"example_ja": "選手たちは監督に忠実だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反抗する",
+"〜に似ている",
+"〜に親切である"
+],
+"de": [
+"be similar to",
+"be reluctant to",
+"be equal to"
+]
+},
+{
+"word": "be opposed to",
+"pos": "熟",
+"meaning": "〜に反対している",
+"ipa": "",
+"example": "Most residents are opposed to the new highway.",
+"form": "are opposed to",
+"example_ja": "ほとんどの住民が新しい高速道路に反対している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に賛成している",
+"〜に気づいている",
+"〜と対等である"
+],
+"de": [
+"be equal to",
+"be liable to",
+"be likely to"
+]
+},
+{
+"word": "be addicted to",
+"pos": "熟",
+"meaning": "〜に中毒になっている",
+"ipa": "",
+"example": "Some teenagers are addicted to online games.",
+"form": "are addicted to",
+"example_ja": "ゲームに依存している十代もいる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に慣れている",
+"〜に打ち込んでいる",
+"〜に飽きている"
+],
+"de": [
+"be bound to",
+"be hesitant to",
+"be next to"
+]
+},
+{
+"word": "be associated with",
+"pos": "熟",
+"meaning": "〜と関連している",
+"ipa": "",
+"example": "Heavy smoking is associated with many diseases.",
+"form": "is associated with",
+"example_ja": "ヘビースモーカーは多くの病気と関連している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と提携している",
+"〜に反対している",
+"〜と無関係である"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be annoyed with",
+"pos": "熟",
+"meaning": "〜にいらいらしている",
+"ipa": "",
+"example": "She was annoyed with her brother for losing her pen.",
+"form": "was annoyed with",
+"example_ja": "彼女はペンをなくした弟にいらいらしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に感謝している",
+"〜に退屈している",
+"〜に慣れている"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be bored with",
+"pos": "熟",
+"meaning": "〜に退屈している",
+"ipa": "",
+"example": "Students were bored with the long speech.",
+"form": "were bored with",
+"example_ja": "生徒たちは長い演説に退屈していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に興奮している",
+"〜に感心している",
+"〜に怒っている"
+],
+"de": [
+"be popular with",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be fed up with",
+"pos": "熟",
+"meaning": "〜にうんざりしている",
+"ipa": "",
+"example": "I am fed up with this noisy neighborhood.",
+"form": "am fed up with",
+"example_ja": "私はこの騒がしい近所にうんざりしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に満足している",
+"〜を食べ尽くしている",
+"〜に慣れている"
+],
+"de": [
+"be full of",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be next to",
+"pos": "熟",
+"meaning": "〜の隣にある",
+"ipa": "",
+"example": "The post office is next to the bank.",
+"form": "is next to",
+"example_ja": "郵便局は銀行の隣にある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の向かいにある",
+"〜に近づく",
+"〜の後ろにある"
+],
+"de": [
+"be subject to",
+"be engaged to",
+"be due to"
+]
+},
+{
+"word": "be qualified for",
+"pos": "熟",
+"meaning": "〜の資格がある",
+"ipa": "",
+"example": "She is qualified for the job of a school nurse.",
+"form": "is qualified for",
+"example_ja": "彼女は学校看護師の仕事の資格がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に不適格である",
+"〜に応募している",
+"〜に慣れている"
+],
+"de": [
+"be used to",
+"be responsible for",
+"be prepared for"
+]
+},
+{
+"word": "be suited to",
+"pos": "熟",
+"meaning": "〜に適している",
+"ipa": "",
+"example": "This soil is suited to growing rice.",
+"form": "is suited to",
+"example_ja": "この土壌は米作りに適している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に似ている",
+"〜に訴えられている",
+"〜に合わない"
+],
+"de": [
+"be equal to",
+"be slow to",
+"be next to"
+]
+},
+{
+"word": "be popular with",
+"pos": "熟",
+"meaning": "〜に人気がある",
+"ipa": "",
+"example": "This singer is popular with teenage girls.",
+"form": "is popular with",
+"example_ja": "この歌手は十代の女の子に人気がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に有名である",
+"〜に人気がない",
+"〜を人気者にする"
+],
+"de": [
+"be famous for",
+"be known as",
+"be filled with"
+]
+},
+{
+"word": "be nervous about",
+"pos": "熟",
+"meaning": "〜について緊張している、〜が不安である",
+"ipa": "",
+"example": "I am nervous about my first day at the new school.",
+"form": "am nervous about",
+"example_ja": "私は新しい学校の初日が不安だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に興奮している",
+"〜を恐れている",
+"〜に怒っている"
+],
+"de": [
+"be afraid of",
+"be crazy about",
+"be reluctant about"
+]
+},
+{
+"word": "be curious about",
+"pos": "熟",
+"meaning": "〜について知りたがっている",
+"ipa": "",
+"example": "Children are curious about everything around them.",
+"form": "are curious about",
+"example_ja": "子どもは周りのあらゆることを知りたがる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を心配している",
+"〜に無関心である",
+"〜に熱中している"
+],
+"de": [
+"be indifferent to",
+"be crazy about",
+"be reluctant about"
+]
+},
+{
+"word": "be bound for",
+"pos": "熟",
+"meaning": "〜行きである",
+"ipa": "",
+"example": "This train is bound for Osaka via Nagoya.",
+"form": "is bound for",
+"example_ja": "この電車は名古屋経由大阪行きだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に縛られている",
+"〜から来ている",
+"〜に着いたところだ"
+],
+"de": [
+"be bound to",
+"be late for",
+"be eager for"
+]
+},
+{
+"word": "be critical of",
+"pos": "熟",
+"meaning": "〜に批判的である",
+"ipa": "",
+"example": "The newspaper is critical of the new tax plan.",
+"form": "is critical of",
+"example_ja": "その新聞は新しい税制案に批判的だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜が重大である",
+"〜に賛成している",
+"〜に感謝している"
+],
+"de": [
+"be in favor of",
+"be grateful for",
+"be terrified of"
+]
+},
+{
+"word": "be ignorant of",
+"pos": "熟",
+"meaning": "〜を知らない",
+"ipa": "",
+"example": "He was ignorant of the rules of the game.",
+"form": "was ignorant of",
+"example_ja": "彼はそのゲームのルールを知らなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無視する",
+"〜に気づいている",
+"〜を知っている"
+],
+"de": [
+"be aware of",
+"be familiar with",
+"be confident of"
+]
+},
+{
+"word": "be conscious of",
+"pos": "熟",
+"meaning": "〜を意識している",
+"ipa": "",
+"example": "She was conscious of everyone looking at her.",
+"form": "was conscious of",
+"example_ja": "彼女は皆が自分を見ていることを意識していた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を無意識にしている",
+"〜を恐れている",
+"〜に自信がある"
+],
+"de": [
+"be afraid of",
+"be envious of",
+"be innocent of"
+]
+},
+{
+"word": "be confident of",
+"pos": "熟",
+"meaning": "〜を確信している",
+"ipa": "",
+"example": "The coach is confident of winning the final.",
+"form": "is confident of",
+"example_ja": "監督は決勝に勝つことを確信している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を疑っている",
+"〜を恐れている",
+"〜に打ち明けている"
+],
+"de": [
+"be afraid of",
+"be envious of",
+"be capable of"
+]
+}
+]

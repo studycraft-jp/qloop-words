@@ -16,5 +16,8 @@
 - MP3が無い語はブラウザの音声合成にフォールバック。
 - ライセンス: 表記は個人の非商用利用についての指定に合わせた。商用利用はNo.7の条件を要確認。[VOICEVOX音声モデル規約](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt)・[No.7公式](https://voiceseven.com/)・[VOICEVOXソフトウェア利用規約](https://voicevox.hiroshiba.jp/term/)
 
+## 熟語の読み上げ（audio/idioms/・audio/idiom-meanings/）
+- 熟語2,000語も単語と同じ方式。英語は Piper TTS（en_US-lessac-medium、48kbps/22050Hz/モノラル）で `audio/idioms/<ID>.mp3`（`scripts/generate_idiom_word_mp3.py`）、日本語の意味は VOICEVOX:No.7（speaker 29）で `audio/idiom-meanings/<ID>.mp3`（`scripts/generate_idiom_meaning_mp3.py`、読み上げ文は単語と同じ clean() で助詞を省く）。ライセンス注記は単語と同じ。
+
 ## 例文音声
 未生成（容量が大きいため見送り）。

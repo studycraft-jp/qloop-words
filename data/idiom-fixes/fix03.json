@@ -1,0 +1,422 @@
+{
+ "i0403": {
+  "de": [
+   "stay away from",
+   "stay up",
+   "stay in"
+  ],
+  "dj": [
+   "外出している、外にいる",
+   "遅くまで起きている",
+   "寝たままでいる"
+  ]
+ },
+ "i0409": {
+  "de": [
+   "let out",
+   "let down",
+   "let up"
+  ],
+  "dj": [
+   "羽目を外す、身だしなみに構わなくなる",
+   "〜を降ろす",
+   "くつろぐ、羽目を外す"
+  ]
+ },
+ "i0411": {
+  "de": [
+   "let in",
+   "take off",
+   "let down"
+  ],
+  "dj": [
+   "寝た子を起こさない",
+   "(雨・痛みなどが)弱まる",
+   "〜に知らせる"
+  ]
+ },
+ "i0412": {
+  "de": [
+   "let off",
+   "turn on",
+   "let in"
+  ],
+  "dj": [
+   "〜を通す",
+   "(気にせず)水に流す",
+   "寝た子を起こさない"
+  ]
+ },
+ "i0414": {
+  "de": [
+   "get to know",
+   "let it go",
+   "let off steam"
+  ],
+  "dj": [
+   "〜を通す",
+   "〜を中に入れる",
+   "〜をがっかりさせる、〜を失望させる"
+  ]
+ },
+ "i0415": {
+  "de": [
+   "let it slip",
+   "let oneself go",
+   "let off steam"
+  ],
+  "dj": [
+   "〜を通す",
+   "(秘密などを)漏らす",
+   "〜を中に入れる"
+  ]
+ },
+ "i0419": {
+  "de": [
+   "let sleeping dogs lie",
+   "let one's hair down",
+   "let bygones be bygones"
+  ],
+  "dj": [
+   "〜を通す",
+   "(雨・痛みなどが)弱まる",
+   "羽目を外す、身だしなみに構わなくなる"
+  ]
+ },
+ "i0431": {
+  "de": [
+   "lay claim to",
+   "lay waste to",
+   "lay a trap"
+  ],
+  "dj": [
+   "〜を脇に置く、〜を蓄えておく",
+   "〜の所有権を主張する",
+   "卵を産む"
+  ]
+ },
+ "i0433": {
+  "de": [
+   "lay the blame on",
+   "lay the table",
+   "lay a foundation"
+  ],
+  "dj": [
+   "卵を産む",
+   "〜を一時解雇する",
+   "〜をさらけ出す、〜を暴く"
+  ]
+ },
+ "i0436": {
+  "de": [
+   "lay aside",
+   "lay emphasis on",
+   "lay stress on"
+  ],
+  "dj": [
+   "〜を蓄える、〜を寝込ませる",
+   "卵を産む",
+   "〜を強調する"
+  ]
+ },
+ "i0457": {
+  "de": [
+   "come across",
+   "come along",
+   "come out"
+  ],
+  "dj": [
+   "別れる",
+   "離れて暮らす",
+   "やって来る"
+  ]
+ },
+ "i0461": {
+  "de": [
+   "lose one's life",
+   "come to an end",
+   "come to light"
+  ],
+  "dj": [
+   "生き返らされる",
+   "命を落とす",
+   "一生を終える"
+  ]
+ },
+ "i0467": {
+  "de": [
+   "come to mind",
+   "come to one's senses",
+   "come about"
+  ],
+  "dj": [
+   "考え直して",
+   "思い出せなくて",
+   "考える暇もなく"
+  ]
+ },
+ "i0469": {
+  "de": [
+   "come to an end",
+   "come to terms with",
+   "come rain or shine"
+  ],
+  "dj": [
+   "議論を打ち切る",
+   "結論を先延ばしにする",
+   "結論を覆す"
+  ]
+ },
+ "i0474": {
+  "de": [
+   "come into view",
+   "take part in",
+   "come down with"
+  ],
+  "dj": [
+   "遊びに加わる",
+   "遊びを始める",
+   "試合に勝つ"
+  ]
+ },
+ "i0476": {
+  "de": [
+   "make sense",
+   "come to a stop",
+   "come rain or shine"
+  ],
+  "dj": [
+   "感覚を失う",
+   "意識を研ぎ澄ます",
+   "常識を教わる"
+  ]
+ },
+ "i0491": {
+  "de": [
+   "see off",
+   "go along with",
+   "look for"
+  ],
+  "dj": [
+   "〜を見送る",
+   "〜に賛成する",
+   "〜を拒む"
+  ]
+ },
+ "i0495": {
+  "de": [
+   "look after",
+   "take after",
+   "go up"
+  ],
+  "dj": [
+   "〜の世話をする",
+   "〜を無視する",
+   "〜に先んじる"
+  ]
+ },
+ "i0499": {
+  "de": [
+   "go back",
+   "go down",
+   "go after"
+  ],
+  "dj": [
+   "後ろへ下がる",
+   "悪事を働く",
+   "ひどく下手になる"
+  ]
+ },
+ "i0500": {
+  "de": [
+   "go on",
+   "go through",
+   "go straight"
+  ],
+  "dj": [
+   "右に曲がる",
+   "間違いを正す",
+   "悪い人になる"
+  ]
+ },
+ "i0505": {
+  "de": [
+   "go in at",
+   "go into",
+   "go along with"
+  ],
+  "dj": [
+   "〜に入場する",
+   "〜を探しに行く",
+   "〜に賛成する"
+  ]
+ },
+ "i0509": {
+  "de": [
+   "get together",
+   "go shopping",
+   "go against"
+  ],
+  "dj": [
+   "別々に行動する",
+   "団結する",
+   "仲違いする"
+  ]
+ },
+ "i0511": {
+  "de": [
+   "go to pieces",
+   "use up",
+   "go back to"
+  ],
+  "dj": [
+   "ゴミ捨て場へ行く",
+   "大切に保管される",
+   "消費される"
+  ]
+ },
+ "i0513": {
+  "de": [
+   "go for a walk",
+   "go on a trip",
+   "go on a picnic"
+  ],
+  "dj": [
+   "流行を追いかける",
+   "おしゃれに目覚める",
+   "流行し始める"
+  ]
+ },
+ "i0515": {
+  "de": [
+   "go too far",
+   "go to waste",
+   "go out of fashion"
+  ],
+  "dj": [
+   "長い道のりを歩く",
+   "遠くまで旅行する",
+   "遅刻を繰り返す"
+  ]
+ },
+ "i0516": {
+  "de": [
+   "go out of control",
+   "run out of",
+   "go off duty"
+  ],
+  "dj": [
+   "全員で出かける",
+   "すべて使い果たす",
+   "完全に消える"
+  ]
+ },
+ "i0522": {
+  "de": [
+   "go straight",
+   "go away",
+   "go around"
+  ],
+  "dj": [
+   "遅れて届く",
+   "正しく届く",
+   "返送される"
+  ]
+ },
+ "i0524": {
+  "de": [
+   "go to sleep",
+   "get tired of",
+   "go bankrupt"
+  ],
+  "dj": [
+   "気を失う",
+   "怠ける",
+   "うんざりする"
+  ]
+ },
+ "i0529": {
+  "de": [
+   "go to waste",
+   "go all out",
+   "go out with"
+  ],
+  "dj": [
+   "無駄になる",
+   "上達する",
+   "元気を取り戻す"
+  ]
+ },
+ "i0530": {
+  "de": [
+   "go by",
+   "go against",
+   "go abroad"
+  ],
+  "dj": [
+   "〜を避けて通る",
+   "〜を追いかける",
+   "立ち寄る"
+  ]
+ },
+ "i0535": {
+  "de": [
+   "go out of one's way",
+   "go off",
+   "go to extremes"
+  ],
+  "dj": [
+   "〜の名を捨てる",
+   "〜の名で呼ぶことを禁じる",
+   "〜の名誉を守る"
+  ]
+ },
+ "i0538": {
+  "de": [
+   "go bankrupt",
+   "go wrong",
+   "go crazy"
+  ],
+  "dj": [
+   "店を開く",
+   "買い物を断る",
+   "店で働く"
+  ]
+ },
+ "i0541": {
+  "de": [
+   "wake up",
+   "stay up",
+   "sleep in"
+  ],
+  "dj": [
+   "目を覚ます",
+   "夜更かしする",
+   "ベッドを整える"
+  ]
+ },
+ "i0546": {
+  "de": [
+   "go out",
+   "go off",
+   "go crazy"
+  ],
+  "dj": [
+   "泳ぎに行く",
+   "魚を買いに行く",
+   "魚をさばく"
+  ]
+ },
+ "i0600": {
+  "de": [
+   "listen out for",
+   "talk to",
+   "hear from"
+  ],
+  "dj": [
+   "〜が聞こえないか注意して待つ",
+   "〜を無視する",
+   "〜に話しかける"
+  ]
+ }
+}

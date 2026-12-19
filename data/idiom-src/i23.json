@@ -1,0 +1,2102 @@
+[
+{
+"word": "be cut out for",
+"pos": "熟",
+"meaning": "〜に向いている",
+"ipa": "",
+"example": "I don't think I am cut out for teaching small children.",
+"form": "am cut out for",
+"example_ja": "私は小さな子どもを教えるのに向いていないと思う。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を切り取る",
+"〜を省く",
+"〜に耐えられる"
+],
+"de": [
+"be late for",
+"be accountable for",
+"be bound for"
+]
+},
+{
+"word": "be eager for",
+"pos": "熟",
+"meaning": "〜を切望している",
+"ipa": "",
+"example": "The students were eager for news about the school trip.",
+"form": "were eager for",
+"example_ja": "生徒たちは修学旅行の知らせを待ち望んでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を避けたがる",
+"〜に熱心に反対する",
+"〜に飽きている"
+],
+"de": [
+"be responsible for",
+"be bound for",
+"be sorry for"
+]
+},
+{
+"word": "be anxious to",
+"pos": "熟",
+"meaning": "〜したいと切望する",
+"ipa": "",
+"example": "She was anxious to see the results of her exam.",
+"form": "was anxious to",
+"example_ja": "彼女は試験の結果をぜひ知りたかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するのを恐れる",
+"〜しなければならない",
+"〜するふりをする"
+],
+"de": [
+"be likely to",
+"be answerable to",
+"be inferior to"
+]
+},
+{
+"word": "be quick to",
+"pos": "熟",
+"meaning": "すぐに〜する",
+"ipa": "",
+"example": "He is quick to admit his own mistakes.",
+"form": "is quick to",
+"example_ja": "彼は自分の間違いをすぐに認める。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜するのが遅い",
+"〜を急いで終える",
+"〜に追いつく"
+],
+"de": [
+"be slow to",
+"be eager to",
+"be prone to"
+]
+},
+{
+"word": "be slow to",
+"pos": "熟",
+"meaning": "なかなか〜しない",
+"ipa": "",
+"example": "Some people are slow to accept new ideas.",
+"form": "are slow to",
+"example_ja": "新しい考えをなかなか受け入れない人もいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に遅れる",
+"〜をゆっくり楽しむ",
+"すぐに〜する"
+],
+"de": [
+"be quick to",
+"be allergic to",
+"be bound to"
+]
+},
+{
+"word": "be bound up with",
+"pos": "熟",
+"meaning": "〜と密接に結びついている",
+"ipa": "",
+"example": "Our local economy is closely bound up with tourism.",
+"form": "is closely bound up with",
+"example_ja": "地元経済は観光業と密接に結びついている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に縛られて動けない",
+"〜を包帯で巻く",
+"〜に出発する"
+],
+"de": [
+"be bound for",
+"be at war with",
+"be on good terms with"
+]
+},
+{
+"word": "be fit for",
+"pos": "熟",
+"meaning": "〜に適している",
+"ipa": "",
+"example": "This water is not fit for drinking.",
+"form": "is not fit for",
+"example_ja": "この水は飲用には適していない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に健康である",
+"〜に合わせて調整される",
+"〜のために体を鍛える"
+],
+"de": [
+"be qualified for",
+"be thankful for",
+"be sorry for"
+]
+},
+{
+"word": "be apt to",
+"pos": "熟",
+"meaning": "〜しがちである",
+"ipa": "",
+"example": "Children are apt to catch colds in winter.",
+"form": "are apt to",
+"example_ja": "子どもは冬に風邪をひきやすい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が得意である",
+"〜に応募する",
+"〜するつもりである"
+],
+"de": [
+"be devoted to",
+"be about to",
+"be subject to"
+]
+},
+{
+"word": "be liable to",
+"pos": "熟",
+"meaning": "〜しがちである、〜しやすい",
+"ipa": "",
+"example": "Old wooden bridges are liable to collapse in storms.",
+"form": "are liable to",
+"example_ja": "古い木造の橋は嵐で崩れやすい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を信用している",
+"〜に嘘をつく",
+"〜を担当している"
+],
+"de": [
+"be determined to",
+"be compelled to",
+"be bound to"
+]
+},
+{
+"word": "be inclined to",
+"pos": "熟",
+"meaning": "〜する傾向がある、〜したい気がする",
+"ipa": "",
+"example": "I am inclined to agree with your opinion.",
+"form": "am inclined to",
+"example_ja": "私はあなたの意見に賛成したい気持ちだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に傾いて倒れる",
+"〜を斜めに置く",
+"〜を招待する"
+],
+"de": [
+"be determined to",
+"be exposed to",
+"be opposed to"
+]
+},
+{
+"word": "be prone to",
+"pos": "熟",
+"meaning": "〜しやすい",
+"ipa": "",
+"example": "He is prone to making careless mistakes when he is tired.",
+"form": "is prone to",
+"example_ja": "彼は疲れているとうっかりミスをしやすい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を誇りにしている",
+"〜の前にひれ伏す",
+"〜を証明する"
+],
+"de": [
+"be bound by",
+"be ready for",
+"be related to"
+]
+},
+{
+"word": "be entitled to",
+"pos": "熟",
+"meaning": "〜する権利がある",
+"ipa": "",
+"example": "Every employee is entitled to two weeks of paid leave.",
+"form": "is entitled to",
+"example_ja": "従業員は全員2週間の有給休暇をとる権利がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という題名である",
+"〜に義務づけられている",
+"〜に雇われている"
+],
+"de": [
+"be equal to",
+"be related to",
+"be addicted to"
+]
+},
+{
+"word": "be obliged to",
+"pos": "熟",
+"meaning": "〜せざるを得ない",
+"ipa": "",
+"example": "We were obliged to cancel the picnic because of rain.",
+"form": "were obliged to",
+"example_ja": "雨のため私たちはピクニックを中止せざるを得なかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に感謝していない",
+"〜をやり遂げる",
+"〜を断る"
+],
+"de": [
+"be likely to",
+"be sure to",
+"be sensitive to"
+]
+},
+{
+"word": "be forced to",
+"pos": "熟",
+"meaning": "〜せざるを得ない",
+"ipa": "",
+"example": "The company was forced to close several shops last year.",
+"form": "was forced to",
+"example_ja": "その会社は昨年、数店舗を閉めざるを得なかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を強く押す",
+"〜に抵抗する",
+"〜を力強く守る"
+],
+"de": [
+"be made of",
+"be indifferent to",
+"be inferior to"
+]
+},
+{
+"word": "be compelled to",
+"pos": "熟",
+"meaning": "やむなく〜する",
+"ipa": "",
+"example": "The witness felt compelled to tell the truth.",
+"form": "compelled to",
+"example_ja": "目撃者は真実を話さずにはいられないと感じた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に比較される",
+"〜を完成させる",
+"〜に反対する"
+],
+"de": [
+"be obliged to",
+"be glad to",
+"be quick to"
+]
+},
+{
+"word": "be determined to",
+"pos": "熟",
+"meaning": "〜しようと決心している",
+"ipa": "",
+"example": "She is determined to win the speech contest this year.",
+"form": "is determined to",
+"example_ja": "彼女は今年のスピーチコンテストで優勝しようと決意している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見つけ出す",
+"〜に決定を任せる",
+"〜の影響を受ける"
+],
+"de": [
+"be inclined to",
+"be entitled to",
+"be sure to"
+]
+},
+{
+"word": "be bent on",
+"pos": "熟",
+"meaning": "〜しようと決心している",
+"ipa": "",
+"example": "He is bent on becoming a professional pianist.",
+"form": "is bent on",
+"example_ja": "彼はプロのピアニストになることを固く決意している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に身をかがめる",
+"〜に曲がって付いている",
+"〜に頼っている"
+],
+"de": [
+"be keen on",
+"be rich in",
+"be senior to"
+]
+},
+{
+"word": "be set on",
+"pos": "熟",
+"meaning": "〜を固く決意している",
+"ipa": "",
+"example": "She is set on studying abroad after graduation.",
+"form": "is set on",
+"example_ja": "彼女は卒業後に留学すると固く決めている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の上に置かれている",
+"〜に日が沈む",
+"〜に襲いかかる"
+],
+"de": [
+"be keen on",
+"be senior to",
+"be new to"
+]
+},
+{
+"word": "be reluctant about",
+"pos": "熟",
+"meaning": "〜に気が進まない",
+"ipa": "",
+"example": "Many people are reluctant about sharing personal data online.",
+"form": "are reluctant about",
+"example_ja": "多くの人はネットで個人情報を共有することに気が進まない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に熱心である",
+"〜に反抗する",
+"〜に頼っている"
+],
+"de": [
+"be hesitant to",
+"be nervous about",
+"be curious about"
+]
+},
+{
+"word": "be hesitant to",
+"pos": "熟",
+"meaning": "〜するのをためらう",
+"ipa": "",
+"example": "He was hesitant to ask for help.",
+"form": "was hesitant to",
+"example_ja": "彼は助けを求めるのをためらった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に急いで走る",
+"〜を大胆に行う",
+"〜を必死に探す"
+],
+"de": [
+"be new to",
+"be determined to",
+"be open to"
+]
+},
+{
+"word": "be prepared to",
+"pos": "熟",
+"meaning": "〜する覚悟がある",
+"ipa": "",
+"example": "I am prepared to wait as long as necessary.",
+"form": "am prepared to",
+"example_ja": "私は必要なだけ待つ覚悟がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に準備ができていない",
+"〜を事前に調理する",
+"〜を修理する"
+],
+"de": [
+"be forced to",
+"be anxious to",
+"be loyal to"
+]
+},
+{
+"word": "be bound by",
+"pos": "熟",
+"meaning": "〜に縛られている、〜に拘束される",
+"ipa": "",
+"example": "All members are bound by the rules of the club.",
+"form": "are bound by",
+"example_ja": "会員は全員クラブの規則に拘束される。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に向かっている",
+"〜を跳ね返す",
+"〜と親しい"
+],
+"de": [
+"be busy doing",
+"be anxious to",
+"be hesitant to"
+]
+},
+{
+"word": "be sick and tired of",
+"pos": "熟",
+"meaning": "〜にうんざりしている",
+"ipa": "",
+"example": "I am sick and tired of hearing the same excuses.",
+"form": "am sick and tired of",
+"example_ja": "私は同じ言い訳を聞くのにうんざりしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜で病気になる",
+"〜を看病する",
+"〜が大好きである"
+],
+"de": [
+"be in the middle of",
+"be in the process of",
+"be in the habit of"
+]
+},
+{
+"word": "be accountable for",
+"pos": "熟",
+"meaning": "〜に対して責任がある",
+"ipa": "",
+"example": "The manager is accountable for the safety of all staff.",
+"form": "is accountable for",
+"example_ja": "管理者は全職員の安全に責任がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を会計処理する",
+"〜を数え上げる",
+"〜を説明できない"
+],
+"de": [
+"be famous for",
+"be late for",
+"be bound for"
+]
+},
+{
+"word": "be answerable to",
+"pos": "熟",
+"meaning": "〜に対して責任を負う",
+"ipa": "",
+"example": "The mayor is answerable to the citizens of the town.",
+"form": "is answerable to",
+"example_ja": "市長は町の住民に対して責任を負う。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に返事できる",
+"〜に電話をかける",
+"〜を答えとして選ぶ"
+],
+"de": [
+"be used to",
+"be compelled to",
+"be prone to"
+]
+},
+{
+"word": "be at fault",
+"pos": "熟",
+"meaning": "責任がある、間違っている",
+"ipa": "",
+"example": "The police decided that the other driver was at fault.",
+"form": "was at fault",
+"example_ja": "警察は相手の運転手に非があると判断した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を探している",
+"〜に腹を立てている",
+"安全である"
+],
+"de": [
+"be sensitive to",
+"be hesitant to",
+"be fond of"
+]
+},
+{
+"word": "be at a loss",
+"pos": "熟",
+"meaning": "途方に暮れている",
+"ipa": "",
+"example": "I was at a loss when the computer suddenly stopped working.",
+"form": "was at a loss",
+"example_ja": "コンピューターが突然止まって私は途方に暮れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"損をしている",
+"〜を失っている",
+"〜に遅れている"
+],
+"de": [
+"be out of season",
+"be at war with",
+"be in the red"
+]
+},
+{
+"word": "be at ease",
+"pos": "熟",
+"meaning": "くつろいでいる",
+"ipa": "",
+"example": "The guests felt at ease in the warm living room.",
+"form": "at ease",
+"example_ja": "客たちは暖かい居間でくつろいでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に簡単に勝つ",
+"余裕がない",
+"〜に不安を覚える"
+],
+"de": [
+"be exposed to",
+"be up to",
+"be made of"
+]
+},
+{
+"word": "be on the verge of",
+"pos": "熟",
+"meaning": "まさに〜しようとしている",
+"ipa": "",
+"example": "The company is on the verge of bankruptcy.",
+"form": "is on the verge of",
+"example_ja": "その会社は破産寸前である。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を縁取っている",
+"〜の端を歩く",
+"〜を乗り越えたところだ"
+],
+"de": [
+"be in the process of",
+"be in the habit of",
+"be in the middle of"
+]
+},
+{
+"word": "be on the point of",
+"pos": "熟",
+"meaning": "まさに〜しようとしている",
+"ipa": "",
+"example": "I was on the point of leaving when the phone rang.",
+"form": "was on the point of",
+"example_ja": "私が出かけようとしたとき電話が鳴った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の要点を述べている",
+"〜を指さしている",
+"〜に賛成している"
+],
+"de": [
+"be in the process of",
+"be in the habit of",
+"be in the middle of"
+]
+},
+{
+"word": "be in the habit of",
+"pos": "熟",
+"meaning": "〜する習慣がある",
+"ipa": "",
+"example": "My grandfather is in the habit of walking before breakfast.",
+"form": "is in the habit of",
+"example_ja": "祖父は朝食前に散歩する習慣がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の癖を直している",
+"修道服を着ている",
+"〜をやめたがっている"
+],
+"de": [
+"be in the process of",
+"be on the point of",
+"be sick and tired of"
+]
+},
+{
+"word": "be in the mood for",
+"pos": "熟",
+"meaning": "〜したい気分である",
+"ipa": "",
+"example": "I am not in the mood for a long movie tonight.",
+"form": "am not in the mood for",
+"example_ja": "今夜は長い映画を見る気分ではない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の機嫌をとる",
+"〜に腹を立てている",
+"〜に乗り気で参加する"
+],
+"de": [
+"be prepared for",
+"be famous for",
+"be bound for"
+]
+},
+{
+"word": "be in charge of",
+"pos": "熟",
+"meaning": "〜を担当している",
+"ipa": "",
+"example": "Ms. Tanaka is in charge of the new project.",
+"form": "is in charge of",
+"example_ja": "田中さんが新しいプロジェクトを担当している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に請求している",
+"〜に充電している",
+"〜を告発している"
+],
+"de": [
+"be in the middle of",
+"be envious of",
+"be in the habit of"
+]
+},
+{
+"word": "be in need of",
+"pos": "熟",
+"meaning": "〜を必要としている",
+"ipa": "",
+"example": "The old school building is in need of repair.",
+"form": "is in need of",
+"example_ja": "古い校舎は修理が必要だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を貧しく感じる",
+"〜を手に入れている",
+"〜に困窮を与える"
+],
+"de": [
+"be in the middle of",
+"be scared of",
+"be envious of"
+]
+},
+{
+"word": "be in favor of",
+"pos": "熟",
+"meaning": "〜に賛成している",
+"ipa": "",
+"example": "Most students are in favor of the new uniform.",
+"form": "are in favor of",
+"example_ja": "大半の生徒は新しい制服に賛成している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に恩を受けている",
+"〜を好んで食べる",
+"〜に反対している"
+],
+"de": [
+"be afraid of",
+"be guilty of",
+"be in the habit of"
+]
+},
+{
+"word": "be in debt to",
+"pos": "熟",
+"meaning": "〜に借金がある、〜に恩義がある",
+"ipa": "",
+"example": "I am deeply in debt to my parents.",
+"form": "am deeply in debt to",
+"example_ja": "私は両親に大きな恩がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に貸している",
+"〜を借りて返さない",
+"〜の借金を免除する"
+],
+"de": [
+"be in a position to",
+"be bound to",
+"be prone to"
+]
+},
+{
+"word": "be out of order",
+"pos": "熟",
+"meaning": "故障している",
+"ipa": "",
+"example": "The elevator is out of order, so please use the stairs.",
+"form": "is out of order",
+"example_ja": "エレベーターは故障中なので階段をご利用ください。",
+"level": 1,
+"derived": [],
+"dj": [
+"順番を待っている",
+"注文を取り消している",
+"整理されている"
+],
+"de": [
+"be in the black",
+"be at war with",
+"be out of reach"
+]
+},
+{
+"word": "be out of the question",
+"pos": "熟",
+"meaning": "論外である、不可能である",
+"ipa": "",
+"example": "Going on vacation this month is out of the question.",
+"form": "is out of the question",
+"example_ja": "今月休暇に出かけるなど論外だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"質問に答えない",
+"質問を出し終えた",
+"疑問の余地がない"
+],
+"de": [
+"be out of the ordinary",
+"be on good terms with",
+"be sick and tired of"
+]
+},
+{
+"word": "be out of breath",
+"pos": "熟",
+"meaning": "息が切れている",
+"ipa": "",
+"example": "He was out of breath after running up the hill.",
+"form": "was out of breath",
+"example_ja": "彼は丘を駆け上がって息が切れていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"息をのんでいる",
+"息を止めている",
+"呼吸が楽である"
+],
+"de": [
+"be in the red",
+"be out of luck",
+"be going to do"
+]
+},
+{
+"word": "be out of date",
+"pos": "熟",
+"meaning": "時代遅れである",
+"ipa": "",
+"example": "This map is out of date and no longer useful.",
+"form": "is out of date",
+"example_ja": "この地図は古くてもう役に立たない。",
+"level": 1,
+"derived": [],
+"dj": [
+"日付が書いていない",
+"デートに出ている",
+"最新である"
+],
+"de": [
+"be in the way",
+"be in love with",
+"be on the decline"
+]
+},
+{
+"word": "be out of the ordinary",
+"pos": "熟",
+"meaning": "並外れている、普通ではない",
+"ipa": "",
+"example": "The weather this spring has been out of the ordinary.",
+"form": "been out of the ordinary",
+"example_ja": "今年の春の天気は普通ではなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"規則に従っている",
+"注文を受けている",
+"典型的である"
+],
+"de": [
+"be in the habit of",
+"be on good terms with",
+"be on the way to"
+]
+},
+{
+"word": "be on good terms with",
+"pos": "熟",
+"meaning": "〜と仲が良い",
+"ipa": "",
+"example": "She has always been on good terms with her neighbors.",
+"form": "been on good terms with",
+"example_ja": "彼女はいつも近所の人たちと仲が良い。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と条件交渉をしている",
+"〜を期限付きで借りている",
+"〜と仲が悪い"
+],
+"de": [
+"be out of touch with",
+"be impressed with",
+"be faced with"
+]
+},
+{
+"word": "be in good shape",
+"pos": "熟",
+"meaning": "体調が良い、状態が良い",
+"ipa": "",
+"example": "My grandmother is still in good shape at the age of eighty.",
+"form": "is still in good shape",
+"example_ja": "祖母は80歳になってもまだ元気だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"形が整っていない",
+"良い体型を作る",
+"良い形を描く"
+],
+"de": [
+"be made up of",
+"be in the black",
+"be in the dark"
+]
+},
+{
+"word": "be in a hurry",
+"pos": "熟",
+"meaning": "急いでいる",
+"ipa": "",
+"example": "I am in a hurry, so I cannot stay for dinner.",
+"form": "am in a hurry",
+"example_ja": "急いでいるので夕食までいられない。",
+"level": 1,
+"derived": [],
+"dj": [
+"心配している",
+"〜に迷惑をかけている",
+"ゆっくりしている"
+],
+"de": [
+"be fed up with",
+"be in need of",
+"be in the red"
+]
+},
+{
+"word": "be in the way",
+"pos": "熟",
+"meaning": "邪魔になっている",
+"ipa": "",
+"example": "Your bag is in the way, so please move it.",
+"form": "is in the way",
+"example_ja": "あなたのかばんが邪魔になっているので動かしてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"道に迷っている",
+"〜への途中である",
+"道を教えている"
+],
+"de": [
+"be under way",
+"be out of stock",
+"be out of luck"
+]
+},
+{
+"word": "be on the way to",
+"pos": "熟",
+"meaning": "〜へ向かう途中である",
+"ipa": "",
+"example": "We were on the way to the station when it began to rain.",
+"form": "were on the way to",
+"example_ja": "駅へ向かう途中で雨が降り出した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜への道を尋ねる",
+"〜の邪魔をする",
+"〜に近道をする"
+],
+"de": [
+"be in a position to",
+"be willing to",
+"be allergic to"
+]
+},
+{
+"word": "be in the middle of",
+"pos": "熟",
+"meaning": "〜の最中である",
+"ipa": "",
+"example": "I am in the middle of cooking dinner right now.",
+"form": "am in the middle of",
+"example_ja": "私は今ちょうど夕食を作っている最中だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の中心に立っている",
+"〜に挟まれて困る",
+"〜を半分終えたところだ"
+],
+"de": [
+"be sick and tired of",
+"be on the verge of",
+"be on the point of"
+]
+},
+{
+"word": "be in the process of",
+"pos": "熟",
+"meaning": "〜の最中である",
+"ipa": "",
+"example": "The city is in the process of building a new library.",
+"form": "is in the process of",
+"example_ja": "市は新しい図書館を建設している最中である。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を処理し終えた",
+"〜を加工する",
+"〜を検査している"
+],
+"de": [
+"be in the habit of",
+"be on the verge of",
+"be on the point of"
+]
+},
+{
+"word": "be under construction",
+"pos": "熟",
+"meaning": "建設中である",
+"ipa": "",
+"example": "The new stadium is still under construction.",
+"form": "is still under construction",
+"example_ja": "新しいスタジアムはまだ建設中である。",
+"level": 1,
+"derived": [],
+"dj": [
+"建設に反対している",
+"建設を担当している",
+"建て替えを終えた"
+],
+"de": [
+"be confident of",
+"be innocent of",
+"be worried about"
+]
+},
+{
+"word": "be under pressure",
+"pos": "熟",
+"meaning": "圧力を受けている",
+"ipa": "",
+"example": "Teachers are under pressure to improve test scores.",
+"form": "are under pressure",
+"example_ja": "教師たちはテストの点数を上げるよう圧力を受けている。",
+"level": 2,
+"derived": [],
+"dj": [
+"気圧が下がっている",
+"水中にいる",
+"圧力に強い"
+],
+"de": [
+"be busy doing",
+"be famous for",
+"be forced to"
+]
+},
+{
+"word": "be under the impression that",
+"pos": "熟",
+"meaning": "〜という印象を抱いている",
+"ipa": "",
+"example": "I was under the impression that the shop closed at nine.",
+"form": "under the impression that",
+"example_ja": "私はその店は9時に閉まると思い込んでいた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に感動している",
+"〜を印刷している",
+"〜を印象づけようとしている"
+],
+"de": [
+"be on the way to",
+"be in a good mood",
+"be in the habit of"
+]
+},
+{
+"word": "be under way",
+"pos": "熟",
+"meaning": "進行中である",
+"ipa": "",
+"example": "Preparations for the school festival are already under way.",
+"form": "are already under way",
+"example_ja": "文化祭の準備はすでに進行中だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"道に迷っている",
+"出発を遅らせている",
+"道路の下にある"
+],
+"de": [
+"be in the way",
+"be concerned about",
+"be poor at"
+]
+},
+{
+"word": "be at stake",
+"pos": "熟",
+"meaning": "危うくなっている、問題となっている",
+"ipa": "",
+"example": "Thousands of jobs are at stake in the negotiations.",
+"form": "are at stake",
+"example_ja": "その交渉では何千もの雇用がかかっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"杭に縛られている",
+"〜を賭けに出している",
+"〜の分け前を受け取る"
+],
+"de": [
+"be due to",
+"be obliged to",
+"be critical of"
+]
+},
+{
+"word": "be at risk",
+"pos": "熟",
+"meaning": "危険にさらされている",
+"ipa": "",
+"example": "Many rare birds are at risk because of habitat loss.",
+"form": "are at risk",
+"example_ja": "多くの希少な鳥が生息地の減少で危機に瀕している。",
+"level": 2,
+"derived": [],
+"dj": [
+"危険を冒したがっている",
+"危険を取り除く",
+"保険に入っている"
+],
+"de": [
+"be new to",
+"be good at",
+"be scared of"
+]
+},
+{
+"word": "be at war with",
+"pos": "熟",
+"meaning": "〜と交戦中である",
+"ipa": "",
+"example": "The two countries were at war with each other for years.",
+"form": "were at war with",
+"example_ja": "その2国は何年も互いに戦争状態にあった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と和解している",
+"〜と競争を楽しんでいる",
+"〜を倒した"
+],
+"de": [
+"be fed up with",
+"be in love with",
+"be bound up with"
+]
+},
+{
+"word": "be at hand",
+"pos": "熟",
+"meaning": "間近にある、手元にある",
+"ipa": "",
+"example": "Summer vacation is at hand, and everyone is excited.",
+"form": "is at hand",
+"example_ja": "夏休みが間近で、みんなわくわくしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"手を貸している",
+"手に負えない",
+"手を振っている"
+],
+"de": [
+"be made of",
+"be superior to",
+"be covered with"
+]
+},
+{
+"word": "be on duty",
+"pos": "熟",
+"meaning": "勤務中である",
+"ipa": "",
+"example": "The nurse is on duty until midnight.",
+"form": "is on duty",
+"example_ja": "その看護師は真夜中まで勤務中である。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の義務を免れる",
+"税金を払っている",
+"休暇中である"
+],
+"de": [
+"be jealous of",
+"be proud of",
+"be married to"
+]
+},
+{
+"word": "be off duty",
+"pos": "熟",
+"meaning": "勤務時間外である",
+"ipa": "",
+"example": "The doctor was off duty when the accident happened.",
+"form": "was off duty",
+"example_ja": "事故が起きたとき、その医師は勤務時間外だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の義務に反している",
+"勤務を始めようとしている",
+"勤務に就いている"
+],
+"de": [
+"be filled with",
+"be bored with",
+"be keen on"
+]
+},
+{
+"word": "be on sale",
+"pos": "熟",
+"meaning": "販売されている、特売中である",
+"ipa": "",
+"example": "The new model will be on sale next month.",
+"form": "be on sale",
+"example_ja": "新型は来月発売される。",
+"level": 1,
+"derived": [],
+"dj": [
+"売り切れている",
+"〜を売りたがっている",
+"〜を売り込んでいる"
+],
+"de": [
+"be worth doing",
+"be interested in",
+"be terrified of"
+]
+},
+{
+"word": "be on the air",
+"pos": "熟",
+"meaning": "放送中である",
+"ipa": "",
+"example": "The radio program is on the air every Sunday morning.",
+"form": "is on the air",
+"example_ja": "そのラジオ番組は毎週日曜の朝に放送される。",
+"level": 2,
+"derived": [],
+"dj": [
+"空中に浮いている",
+"〜を空気に触れさせる",
+"〜に空輸される"
+],
+"de": [
+"be on the increase",
+"be out of control",
+"be out of season"
+]
+},
+{
+"word": "be on display",
+"pos": "熟",
+"meaning": "展示されている",
+"ipa": "",
+"example": "Several famous paintings are on display in the museum.",
+"form": "are on display",
+"example_ja": "その美術館には有名な絵画が何点か展示されている。",
+"level": 1,
+"derived": [],
+"dj": [
+"表示を消している",
+"〜の画面を見ている",
+"展示を終えた"
+],
+"de": [
+"be on duty",
+"be under way",
+"be bad at"
+]
+},
+{
+"word": "be on the increase",
+"pos": "熟",
+"meaning": "増加している",
+"ipa": "",
+"example": "Crime in this area has been on the increase.",
+"form": "been on the increase",
+"example_ja": "この地域では犯罪が増加している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を増やしたがっている",
+"〜に賛成している",
+"増加を防いでいる"
+],
+"de": [
+"be out of luck",
+"be going to do",
+"be on the air"
+]
+},
+{
+"word": "be on the decline",
+"pos": "熟",
+"meaning": "減少している",
+"ipa": "",
+"example": "The number of small shops is on the decline.",
+"form": "is on the decline",
+"example_ja": "小さな店の数は減少している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を断っている",
+"〜を傾けている",
+"〜の下り坂を歩く"
+],
+"de": [
+"be out of date",
+"be out of reach",
+"be at war with"
+]
+},
+{
+"word": "be on the rise",
+"pos": "熟",
+"meaning": "上昇している",
+"ipa": "",
+"example": "Prices are on the rise again this year.",
+"form": "are on the rise",
+"example_ja": "今年も物価が再び上昇している。",
+"level": 2,
+"derived": [],
+"dj": [
+"起床している",
+"反乱を起こしている",
+"〜の上に昇る"
+],
+"de": [
+"be in the black",
+"be going to do",
+"be out of date"
+]
+},
+{
+"word": "be on edge",
+"pos": "熟",
+"meaning": "緊張している、ぴりぴりしている",
+"ipa": "",
+"example": "Everyone was on edge before the final exam.",
+"form": "was on edge",
+"example_ja": "期末試験の前、みんなぴりぴりしていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"崖っぷちに立っている",
+"端に座っている",
+"優位に立っている"
+],
+"de": [
+"be fond of",
+"be rich in",
+"be characterized by"
+]
+},
+{
+"word": "be on one's guard",
+"pos": "熟",
+"meaning": "警戒している",
+"ipa": "",
+"example": "You should be on your guard against online fraud.",
+"form": "be on your guard",
+"example_ja": "ネット詐欺には警戒すべきだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"警備員として働いている",
+"〜を守るのをやめる",
+"油断している"
+],
+"de": [
+"be in good shape",
+"be out of luck",
+"be at war with"
+]
+},
+{
+"word": "be in the dark",
+"pos": "熟",
+"meaning": "何も知らされていない",
+"ipa": "",
+"example": "The staff were kept in the dark about the plan.",
+"form": "in the dark",
+"example_ja": "職員たちはその計画について何も知らされていなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"暗闇を怖がる",
+"夜に出かける",
+"秘密を打ち明ける"
+],
+"de": [
+"be hard of hearing",
+"be in a hurry",
+"be out of date"
+]
+},
+{
+"word": "be in the red",
+"pos": "熟",
+"meaning": "赤字である",
+"ipa": "",
+"example": "The company has been in the red for three years.",
+"form": "been in the red",
+"example_ja": "その会社は3年間赤字が続いている。",
+"level": 3,
+"derived": [],
+"dj": [
+"顔を赤らめている",
+"赤い服を着ている",
+"黒字である"
+],
+"de": [
+"be cut out for",
+"be at war with",
+"be in the black"
+]
+},
+{
+"word": "be in the black",
+"pos": "熟",
+"meaning": "黒字である",
+"ipa": "",
+"example": "The shop is finally in the black this year.",
+"form": "is finally in the black",
+"example_ja": "その店は今年ついに黒字になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"不機嫌である",
+"喪に服している",
+"赤字である"
+],
+"de": [
+"be out of control",
+"be used to doing",
+"be out of season"
+]
+},
+{
+"word": "be in session",
+"pos": "熟",
+"meaning": "開会中である",
+"ipa": "",
+"example": "Parliament is in session until the end of June.",
+"form": "is in session",
+"example_ja": "国会は6月末まで開会中である。",
+"level": 3,
+"derived": [],
+"dj": [
+"授業をさぼっている",
+"勉強の時間をとる",
+"閉会している"
+],
+"de": [
+"be filled with",
+"be famous for",
+"be made of"
+]
+},
+{
+"word": "be in progress",
+"pos": "熟",
+"meaning": "進行中である",
+"ipa": "",
+"example": "The meeting is in progress, so please be quiet.",
+"form": "is in progress",
+"example_ja": "会議中なのでお静かに願います。",
+"level": 2,
+"derived": [],
+"dj": [
+"進歩を妨げている",
+"進歩を遂げた",
+"〜を進行役として務める"
+],
+"de": [
+"be on duty",
+"be faced with",
+"be ashamed of"
+]
+},
+{
+"word": "be in operation",
+"pos": "熟",
+"meaning": "稼働している、実施されている",
+"ipa": "",
+"example": "The new rules have been in operation since April.",
+"form": "been in operation",
+"example_ja": "新しい規則は4月から実施されている。",
+"level": 3,
+"derived": [],
+"dj": [
+"手術を受けている",
+"手術を待っている",
+"作業を終えている"
+],
+"de": [
+"be new to",
+"be reluctant about",
+"be full of"
+]
+},
+{
+"word": "be in effect",
+"pos": "熟",
+"meaning": "有効である、実施されている",
+"ipa": "",
+"example": "The new law will be in effect from next year.",
+"form": "be in effect",
+"example_ja": "その新法は来年から施行される。",
+"level": 3,
+"derived": [],
+"dj": [
+"効果がまったくない",
+"結果として〜になる",
+"影響を受けている"
+],
+"de": [
+"be eager to",
+"be new to",
+"be senior to"
+]
+},
+{
+"word": "be in force",
+"pos": "熟",
+"meaning": "有効である、施行されている",
+"ipa": "",
+"example": "The ban on smoking has been in force since 2020.",
+"form": "been in force",
+"example_ja": "禁煙の規則は2020年から施行されている。",
+"level": 3,
+"derived": [],
+"dj": [
+"力で押している",
+"軍隊に所属している",
+"力が入っている"
+],
+"de": [
+"be sure to",
+"be anxious to",
+"be ignorant of"
+]
+},
+{
+"word": "be out of season",
+"pos": "熟",
+"meaning": "季節外れである",
+"ipa": "",
+"example": "Tomatoes are out of season in the middle of winter.",
+"form": "are out of season",
+"example_ja": "トマトは真冬には旬ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"季節を楽しんでいる",
+"旬を迎えている",
+"季節に敏感である"
+],
+"de": [
+"be fed up with",
+"be out of date",
+"be hard of hearing"
+]
+},
+{
+"word": "be out of stock",
+"pos": "熟",
+"meaning": "在庫切れである",
+"ipa": "",
+"example": "The book you want is currently out of stock.",
+"form": "is currently out of stock",
+"example_ja": "お求めの本は現在在庫切れです。",
+"level": 1,
+"derived": [],
+"dj": [
+"株を売りに出している",
+"株が値上がりしている",
+"倉庫に置かれている"
+],
+"de": [
+"be cut out for",
+"be in the red",
+"be in the dark"
+]
+},
+{
+"word": "be out of control",
+"pos": "熟",
+"meaning": "制御できない",
+"ipa": "",
+"example": "The fire was out of control within minutes.",
+"form": "was out of control",
+"example_ja": "火は数分で手に負えなくなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"管理を任されている",
+"制御に成功している",
+"落ち着いている"
+],
+"de": [
+"be on the increase",
+"be at a loss",
+"be at war with"
+]
+},
+{
+"word": "be out of reach",
+"pos": "熟",
+"meaning": "手の届かない所にある",
+"ipa": "",
+"example": "Keep medicine out of reach of children.",
+"form": "out of reach",
+"example_ja": "薬は子どもの手の届かない所に置きなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"連絡がつく",
+"手が届く距離にある",
+"手を伸ばしている"
+],
+"de": [
+"be out of shape",
+"be going to do",
+"be in favor of"
+]
+},
+{
+"word": "be out of shape",
+"pos": "熟",
+"meaning": "体調が悪い、体がなまっている",
+"ipa": "",
+"example": "I am out of shape because I haven't exercised for months.",
+"form": "am out of shape",
+"example_ja": "何か月も運動していないので体がなまっている。",
+"level": 2,
+"derived": [],
+"dj": [
+"形が整っている",
+"変形している",
+"体型を気にしている"
+],
+"de": [
+"be at war with",
+"be in debt to",
+"be going to do"
+]
+},
+{
+"word": "be out of luck",
+"pos": "熟",
+"meaning": "運が悪い",
+"ipa": "",
+"example": "If you wanted a ticket, you are out of luck.",
+"form": "are out of luck",
+"example_ja": "チケットが欲しいなら運が悪かったね。",
+"level": 2,
+"derived": [],
+"dj": [
+"幸運を祈っている",
+"運に恵まれている",
+"運命を信じている"
+],
+"de": [
+"be in a hurry",
+"be at war with",
+"be made up of"
+]
+},
+{
+"word": "be out of touch with",
+"pos": "熟",
+"meaning": "〜と連絡が途絶えている、〜に疎い",
+"ipa": "",
+"example": "I have been out of touch with my old classmates.",
+"form": "been out of touch with",
+"example_ja": "私は昔の同級生と連絡を取っていない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に触れられない",
+"〜と親しくしている",
+"〜を感じ取れない"
+],
+"de": [
+"be on good terms with",
+"be popular with",
+"be at war with"
+]
+},
+{
+"word": "be in tears",
+"pos": "熟",
+"meaning": "涙を流している",
+"ipa": "",
+"example": "The little girl was in tears when she lost her toy.",
+"form": "was in tears",
+"example_ja": "幼い女の子はおもちゃをなくして泣いていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をずたずたに裂いている",
+"涙をこらえている",
+"涙を拭いている"
+],
+"de": [
+"be amazed at",
+"be sorry for",
+"be in progress"
+]
+},
+{
+"word": "be in a position to",
+"pos": "熟",
+"meaning": "〜できる立場にある",
+"ipa": "",
+"example": "I am not in a position to give you advice.",
+"form": "in a position to",
+"example_ja": "私はあなたに助言できる立場にない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の位置を示している",
+"〜に反対する立場にある",
+"〜を並べ替える"
+],
+"de": [
+"be on the way to",
+"be used to",
+"be loyal to"
+]
+},
+{
+"word": "have no choice but to",
+"pos": "熟",
+"meaning": "〜するしかない",
+"ipa": "",
+"example": "We had no choice but to walk home in the rain.",
+"form": "had no choice but to",
+"example_ja": "私たちは雨の中を歩いて帰るしかなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を選ぶ自由がある",
+"〜を除いて選ぶ",
+"〜に選択を任せる"
+],
+"de": [
+"have access to",
+"have a right to do",
+"have a good command of"
+]
+},
+{
+"word": "have a good command of",
+"pos": "熟",
+"meaning": "〜を自由に操れる",
+"ipa": "",
+"example": "She has a good command of three foreign languages.",
+"form": "has a good command of",
+"example_ja": "彼女は3か国語を自在に操れる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を指揮している",
+"〜に命令を出す",
+"〜を良い景色で眺める"
+],
+"de": [
+"have a bad habit of",
+"have a habit of",
+"have butterflies in one's stomach"
+]
+},
+{
+"word": "have an eye for",
+"pos": "熟",
+"meaning": "〜を見る目がある",
+"ipa": "",
+"example": "My aunt has an eye for beautiful antiques.",
+"form": "has an eye for",
+"example_ja": "おばは美しい骨董品を見る目がある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に目を光らせる",
+"〜に目をつぶる",
+"〜を見張っている"
+],
+"de": [
+"have an ear for",
+"have a gift for",
+"have a talent for"
+]
+},
+{
+"word": "have an ear for",
+"pos": "熟",
+"meaning": "〜を聞き分ける耳がある",
+"ipa": "",
+"example": "He has an ear for music and learns songs quickly.",
+"form": "has an ear for",
+"example_ja": "彼は音楽の耳がよく、すぐに曲を覚える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に耳を貸す",
+"〜を盗み聞きする",
+"〜の耳が痛い"
+],
+"de": [
+"have an eye for",
+"have a knack for",
+"have a talent for"
+]
+},
+{
+"word": "have a gift for",
+"pos": "熟",
+"meaning": "〜の才能がある",
+"ipa": "",
+"example": "She has a gift for explaining difficult ideas simply.",
+"form": "has a gift for",
+"example_ja": "彼女は難しい考えを簡単に説明する才能がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を贈り物にする",
+"〜のお礼をもらう",
+"〜を欠いている"
+],
+"de": [
+"have a knack for",
+"have a weakness for",
+"have an eye for"
+]
+},
+{
+"word": "have a knack for",
+"pos": "熟",
+"meaning": "〜のこつを心得ている",
+"ipa": "",
+"example": "He has a knack for fixing old radios.",
+"form": "has a knack for",
+"example_ja": "彼は古いラジオを直すのが得意だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を苦手とする",
+"〜を軽く叩く",
+"〜を断る癖がある"
+],
+"de": [
+"have an ear for",
+"have a weakness for",
+"have a gift for"
+]
+},
+{
+"word": "have a talent for",
+"pos": "熟",
+"meaning": "〜の才能がある",
+"ipa": "",
+"example": "The boy has a talent for drawing animals.",
+"form": "has a talent for",
+"example_ja": "その少年は動物を描く才能がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に才能を使い果たす",
+"〜について話したがる",
+"〜を嫌う性格だ"
+],
+"de": [
+"have a weakness for",
+"have an eye for",
+"have a knack for"
+]
+},
+{
+"word": "have a weakness for",
+"pos": "熟",
+"meaning": "〜に目がない",
+"ipa": "",
+"example": "I have a weakness for chocolate cake.",
+"form": "have a weakness for",
+"example_ja": "私はチョコレートケーキに目がない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜が嫌いである",
+"〜の弱点を知っている",
+"〜に弱音を吐く"
+],
+"de": [
+"have a talent for",
+"have an eye for",
+"have a knack for"
+]
+},
+{
+"word": "have a soft spot for",
+"pos": "熟",
+"meaning": "〜に弱い、〜に特別な愛着がある",
+"ipa": "",
+"example": "Teachers often have a soft spot for hardworking students.",
+"form": "have a soft spot for",
+"example_ja": "教師は努力家の生徒に甘くなりがちだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に柔らかい場所を作る",
+"〜の傷あとを気にする",
+"〜を柔らかくする"
+],
+"de": [
+"have a knack for",
+"have an ear for",
+"have a weakness for"
+]
+},
+{
+"word": "have a grudge against",
+"pos": "熟",
+"meaning": "〜に恨みを抱いている",
+"ipa": "",
+"example": "He seems to have a grudge against his former boss.",
+"form": "have a grudge against",
+"example_ja": "彼は元上司に恨みを抱いているようだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に不満を言う",
+"〜と争う",
+"〜に感謝している"
+],
+"de": [
+"have a gift for",
+"have difficulty in doing",
+"have a sweet tooth"
+]
+},
+{
+"word": "have a bad habit of",
+"pos": "熟",
+"meaning": "〜する悪い癖がある",
+"ipa": "",
+"example": "My brother has a bad habit of biting his nails.",
+"form": "has a bad habit of",
+"example_ja": "兄は爪を噛む悪い癖がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をやめる習慣がある",
+"〜を悪く言う",
+"〜に悪影響を及ぼす"
+],
+"de": [
+"have a good command of",
+"have a habit of",
+"have butterflies in one's stomach"
+]
+},
+{
+"word": "have a habit of",
+"pos": "熟",
+"meaning": "〜する癖がある",
+"ipa": "",
+"example": "She has a habit of humming while she cooks.",
+"form": "has a habit of",
+"example_ja": "彼女は料理しながら鼻歌を歌う癖がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を習慣にしたがる",
+"修道服を着ている",
+"〜を習得している"
+],
+"de": [
+"have a good command of",
+"have a bad habit of",
+"have second thoughts about"
+]
+},
+{
+"word": "have a feeling that",
+"pos": "熟",
+"meaning": "〜のような気がする",
+"ipa": "",
+"example": "I have a feeling that something good will happen today.",
+"form": "have a feeling that",
+"example_ja": "今日は何か良いことが起こる気がする。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に感情を込める",
+"〜を触って確かめる",
+"〜と感じさせる"
+],
+"de": [
+"have a hunch that",
+"have a talk with",
+"have a good time"
+]
+},
+{
+"word": "have a hunch that",
+"pos": "熟",
+"meaning": "〜という予感がする",
+"ipa": "",
+"example": "I have a hunch that she will accept the offer.",
+"form": "have a hunch that",
+"example_ja": "彼女はその申し出を受ける気がする。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に背を丸める",
+"〜を推測できない",
+"〜を一口食べる"
+],
+"de": [
+"have a feeling that",
+"have to do with",
+"have an influence on"
+]
+},
+{
+"word": "have second thoughts about",
+"pos": "熟",
+"meaning": "〜について考え直す",
+"ipa": "",
+"example": "He began to have second thoughts about changing jobs.",
+"form": "have second thoughts about",
+"example_ja": "彼は転職について考え直し始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を二度繰り返す",
+"〜に2つの意見を持つ",
+"〜を後回しにする"
+],
+"de": [
+"have an impact on",
+"have to do with",
+"have a say in"
+]
+},
+{
+"word": "have a change of heart",
+"pos": "熟",
+"meaning": "心変わりする",
+"ipa": "",
+"example": "She had a change of heart and decided to stay.",
+"form": "had a change of heart",
+"example_ja": "彼女は気が変わって残ることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"心臓の手術を受ける",
+"心を入れ替えて頑張る",
+"心を痛める"
+],
+"de": [
+"have a bad habit of",
+"have a good command of",
+"have nothing to do with"
+]
+},
+{
+"word": "have a word with",
+"pos": "熟",
+"meaning": "〜と少し話をする",
+"ipa": "",
+"example": "Could I have a word with you after class?",
+"form": "have a word with",
+"example_ja": "授業の後で少しお話しできますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と言い争う",
+"〜に言葉を教える",
+"〜の言葉を借りる"
+],
+"de": [
+"have a talk with",
+"have an appointment with",
+"have to do with"
+]
+}
+]

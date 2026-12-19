@@ -1,0 +1,494 @@
+{
+ "i1602": {
+  "de": [
+   "turn up",
+   "wear out",
+   "go up"
+  ],
+  "dj": [
+   "〜を洗濯して干す",
+   "〜を使い果たす",
+   "〜を片付けて捨てる"
+  ]
+ },
+ "i1605": {
+  "de": [
+   "bring up",
+   "run up",
+   "throw up"
+  ],
+  "dj": [
+   "〜を育てる",
+   "〜を持ち上げる",
+   "衰える"
+  ]
+ },
+ "i1607": {
+  "de": [
+   "die down",
+   "die of",
+   "carry out"
+  ],
+  "dj": [
+   "〜を死なせる",
+   "〜を産み出す",
+   "〜を消し止める"
+  ]
+ },
+ "i1608": {
+  "de": [
+   "sum up",
+   "come down to",
+   "be glad to"
+  ],
+  "dj": [
+   "〜に追いつく",
+   "〜を引き算する",
+   "〜を追い上げる"
+  ]
+ },
+ "i1609": {
+  "de": [
+   "account for",
+   "ask for",
+   "call for"
+  ],
+  "dj": [
+   "〜を禁止する",
+   "〜に許しを求める",
+   "〜を割り当てる"
+  ]
+ },
+ "i1612": {
+  "de": [
+   "mix up",
+   "work on",
+   "watch out"
+  ],
+  "dj": [
+   "〜を分けて捨てる",
+   "〜を売り切る",
+   "〜を混ぜる"
+  ]
+ },
+ "i1614": {
+  "de": [
+   "it goes without saying that",
+   "run the risk of doing",
+   "it is time to do"
+  ],
+  "dj": [
+   "〜するのが便利だ",
+   "〜することは禁止だ",
+   "〜する必要はない"
+  ]
+ },
+ "i1621": {
+  "de": [
+   "what is worse",
+   "what is more",
+   "what if"
+  ],
+  "dj": [
+   "何と呼ばれているか",
+   "さらに言えば",
+   "もしそうなら"
+  ]
+ },
+ "i1623": {
+  "de": [
+   "after all",
+   "once in a while",
+   "take the lead"
+  ],
+  "dj": [
+   "一度だけ",
+   "やむを得ず",
+   "すぐに"
+  ]
+ },
+ "i1624": {
+  "de": [
+   "every other day",
+   "every time",
+   "ever since"
+  ],
+  "dj": [
+   "今まさに",
+   "毎日",
+   "いつ何時でも"
+  ]
+ },
+ "i1626": {
+  "de": [
+   "after all",
+   "once and for all",
+   "not at all"
+  ],
+  "dj": [
+   "全部の上に",
+   "結局は",
+   "最後に"
+  ]
+ },
+ "i1628": {
+  "de": [
+   "as well as",
+   "as many as",
+   "as much as"
+  ],
+  "dj": [
+   "規則として禁止されて",
+   "例外として",
+   "定規として"
+  ]
+ },
+ "i1631": {
+  "de": [
+   "be engaged to",
+   "be entitled to",
+   "be dedicated to"
+  ],
+  "dj": [
+   "〜するのを避ける",
+   "〜に自信がない",
+   "〜を確かめない"
+  ]
+ },
+ "i1633": {
+  "de": [
+   "be bound to",
+   "be apt to",
+   "be subject to"
+  ],
+  "dj": [
+   "〜に飽きている",
+   "〜しそうにない",
+   "〜を終えたばかりだ"
+  ]
+ },
+ "i1635": {
+  "de": [
+   "it is no use doing",
+   "keep it in mind that",
+   "be under the impression that"
+  ],
+  "dj": [
+   "何も言わずに行く",
+   "〜と言わざるを得ない",
+   "〜を言い続ける"
+  ]
+ },
+ "i1636": {
+  "de": [
+   "look the other way",
+   "look high and low",
+   "look down on"
+  ],
+  "dj": [
+   "〜を前向きに見る",
+   "〜に期待しない",
+   "〜を振り返る"
+  ]
+ },
+ "i1639": {
+  "de": [
+   "be worth doing",
+   "cannot help doing",
+   "keep from doing"
+  ],
+  "dj": [
+   "〜を終わらせる",
+   "〜をやめる",
+   "〜をやり直す"
+  ]
+ },
+ "i1643": {
+  "de": [
+   "crack down on",
+   "get along with",
+   "put pressure on"
+  ],
+  "dj": [
+   "〜を素早く通り過ぎる",
+   "〜に急に近づく",
+   "〜を縮小する"
+  ]
+ },
+ "i1656": {
+  "de": [
+   "take control of",
+   "in lieu of",
+   "be innocent of"
+  ],
+  "dj": [
+   "〜を栽培する",
+   "〜を使い果たす",
+   "〜を伸ばして広げる"
+  ]
+ },
+ "i1664": {
+  "de": [
+   "knock off",
+   "knock on",
+   "cut out"
+  ],
+  "dj": [
+   "〜を叩いて開ける",
+   "〜を呼びに行く",
+   "〜を大量に作る"
+  ]
+ },
+ "i1665": {
+  "de": [
+   "take offense at",
+   "be present at",
+   "be amazed at"
+  ],
+  "dj": [
+   "〜を見守る",
+   "〜を縛りつける",
+   "〜をからかう"
+  ]
+ },
+ "i1666": {
+  "de": [
+   "hand on",
+   "stumble on",
+   "try on"
+  ],
+  "dj": [
+   "〜を傾ける",
+   "〜に反対する",
+   "〜を押しのける"
+  ]
+ },
+ "i1672": {
+  "de": [
+   "shed light on",
+   "be bent on",
+   "rub off on"
+  ],
+  "dj": [
+   "〜がなくて寂しく思う",
+   "〜を省略する",
+   "〜に立ち会う"
+  ]
+ },
+ "i1676": {
+  "de": [
+   "pass out",
+   "pass the salt",
+   "pass the time"
+  ],
+  "dj": [
+   "〜を〜に手渡す",
+   "〜を〜として受け継ぐ",
+   "〜を〜として選ぶ"
+  ]
+ },
+ "i1682": {
+  "de": [
+   "pay attention to",
+   "thanks to",
+   "tend to"
+  ],
+  "dj": [
+   "〜を非難する",
+   "〜を指でさして数える",
+   "〜を無視する"
+  ]
+ },
+ "i1689": {
+  "de": [
+   "put away",
+   "put back",
+   "put together"
+  ],
+  "dj": [
+   "〜を取り下げる",
+   "〜を先に延ばす",
+   "〜を元に戻す"
+  ]
+ },
+ "i1705": {
+  "de": [
+   "shake up",
+   "keep off",
+   "shake a leg"
+  ],
+  "dj": [
+   "〜を揺り動かす",
+   "〜を握りしめる",
+   "〜に驚く"
+  ]
+ },
+ "i1706": {
+  "de": [
+   "shake off",
+   "shape up",
+   "call up"
+  ],
+  "dj": [
+   "〜を振り払う",
+   "〜を落ち着かせる",
+   "〜を握手で迎える"
+  ]
+ },
+ "i1709": {
+  "de": [
+   "shake up",
+   "call off",
+   "shut off"
+  ],
+  "dj": [
+   "〜を脱ぎ捨てる",
+   "〜に落胆する",
+   "〜を押しのける"
+  ]
+ },
+ "i1710": {
+  "de": [
+   "suffer from",
+   "result from",
+   "be different from"
+  ],
+  "dj": [
+   "〜から恥ずかしそうに離れる",
+   "〜を恥じる",
+   "〜に近づく"
+  ]
+ },
+ "i1726": {
+  "de": [
+   "swing by",
+   "get by",
+   "stand by"
+  ],
+  "dj": [
+   "〜にかけて悪態をつく",
+   "〜を軽蔑する",
+   "〜を呪う"
+  ]
+ },
+ "i1733": {
+  "de": [
+   "shut down",
+   "turn down",
+   "go down"
+  ],
+  "dj": [
+   "〜を見失う",
+   "〜を壊す",
+   "〜を追い越す"
+  ]
+ },
+ "i1737": {
+  "de": [
+   "wash out",
+   "set out",
+   "lay out"
+  ],
+  "dj": [
+   "〜を育てる",
+   "〜を植えかえる",
+   "〜を見つけ出して採用する"
+  ]
+ },
+ "i1742": {
+  "de": [
+   "at a loss",
+   "at a stretch",
+   "at a discount"
+  ],
+  "dj": [
+   "少しの間だけ",
+   "最初のうちは",
+   "目を離さずに"
+  ]
+ },
+ "i1761": {
+  "de": [
+   "at any rate",
+   "at any time",
+   "at the moment"
+  ],
+  "dj": [
+   "全速力で",
+   "後戻りして",
+   "少しずつ進んで"
+  ]
+ },
+ "i1764": {
+  "de": [
+   "on thin ice",
+   "on the ball",
+   "on condition that"
+  ],
+  "dj": [
+   "値引きされて",
+   "余分に",
+   "予約されて"
+  ]
+ },
+ "i1770": {
+  "de": [
+   "on and off",
+   "on one's own",
+   "on the phone"
+  ],
+  "dj": [
+   "市場で働いて",
+   "市場の近くに",
+   "買い物に出て"
+  ]
+ },
+ "i1771": {
+  "de": [
+   "on the part of",
+   "on top of",
+   "on the basis of"
+  ],
+  "dj": [
+   "〜の中心にあって",
+   "〜を避けて",
+   "〜を乗り越えて"
+  ]
+ },
+ "i1772": {
+  "de": [
+   "on the part of",
+   "on top of",
+   "on the basis of"
+  ],
+  "dj": [
+   "〜を終えたばかりで",
+   "〜から遠く離れて",
+   "〜を避けて"
+  ]
+ },
+ "i1778": {
+  "de": [
+   "on the verge of",
+   "on the edge of",
+   "on behalf of"
+  ],
+  "dj": [
+   "〜と良い条件で",
+   "〜に好意を抱いて",
+   "〜と口をきかずに"
+  ]
+ },
+ "i1799": {
+  "de": [
+   "on the air",
+   "in the open air",
+   "in the future"
+  ],
+  "dj": [
+   "放送中で",
+   "風に吹かれて",
+   "空気が悪くて"
+  ]
+ }
+}

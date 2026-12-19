@@ -1,0 +1,2417 @@
+[
+{
+"word": "depend on",
+"pos": "熟",
+"meaning": "〜に頼る、〜次第である",
+"ipa": "",
+"example": "Whether we go hiking tomorrow depends on the weather.",
+"form": "depends on",
+"example_ja": "明日ハイキングに行くかどうかは天気次第だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を延期する",
+"〜に反対する",
+"〜を主張する"
+],
+"de": [
+"put off",
+"turn on",
+"give up"
+]
+},
+{
+"word": "consist of",
+"pos": "熟",
+"meaning": "〜から成る",
+"ipa": "",
+"example": "The committee consists of five teachers and four students.",
+"form": "consists of",
+"example_ja": "その委員会は教師5人と生徒4人から成る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に存在する",
+"〜と一致する",
+"〜を構成要素から外す"
+],
+"de": [
+"insist on",
+"dispose of",
+"regardless of"
+]
+},
+{
+"word": "result in",
+"pos": "熟",
+"meaning": "〜という結果になる",
+"ipa": "",
+"example": "Careless driving can result in serious accidents on the road.",
+"form": "result in",
+"example_ja": "不注意な運転は道路で重大な事故を招くことがある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から生じる",
+"〜に由来する",
+"〜を取り除く"
+],
+"de": [
+"result from",
+"fill in",
+"rope in"
+]
+},
+{
+"word": "result from",
+"pos": "熟",
+"meaning": "〜から生じる",
+"ipa": "",
+"example": "Many health problems result from a lack of sleep.",
+"form": "result from",
+"example_ja": "多くの健康問題は睡眠不足から生じる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜という結果になる",
+"〜に貢献する",
+"〜を免れる"
+],
+"de": [
+"result in",
+"lead to",
+"differ from"
+]
+},
+{
+"word": "apologize for",
+"pos": "熟",
+"meaning": "〜について謝る",
+"ipa": "",
+"example": "You should apologize for being late to the meeting.",
+"form": "apologize for",
+"example_ja": "会議に遅れたことを謝るべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に感謝する",
+"〜を非難する",
+"〜を許す"
+],
+"de": [
+"thank for",
+"qualify for",
+"hope for"
+]
+},
+{
+"word": "object to",
+"pos": "熟",
+"meaning": "〜に反対する",
+"ipa": "",
+"example": "Many residents object to the plan to build a new airport.",
+"form": "object to",
+"example_ja": "多くの住民が新空港建設計画に反対している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を目的とする",
+"〜に同意する",
+"〜に気づく"
+],
+"de": [
+"agree to",
+"refer to",
+"object of"
+]
+},
+{
+"word": "contribute to",
+"pos": "熟",
+"meaning": "〜に貢献する、〜の一因となる",
+"ipa": "",
+"example": "Regular exercise contributes to good health and a clear mind.",
+"form": "contributes to",
+"example_ja": "定期的な運動は健康と明晰な頭脳に役立つ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に寄りかかる",
+"〜に由来する",
+"〜を寄付で買う"
+],
+"de": [
+"according to",
+"react to",
+"belong to"
+]
+},
+{
+"word": "deal with",
+"pos": "熟",
+"meaning": "〜を扱う、〜に対処する",
+"ipa": "",
+"example": "The new manager knows how to deal with difficult customers.",
+"form": "deal with",
+"example_ja": "新しい店長は難しい客への対処法を心得ている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と取引をやめる",
+"〜を分け合う",
+"〜に賭ける"
+],
+"de": [
+"do away with",
+"fill with",
+"interfere with"
+]
+},
+{
+"word": "refer to",
+"pos": "熟",
+"meaning": "〜に言及する、〜を参照する",
+"ipa": "",
+"example": "The speaker referred to a recent survey during her talk.",
+"form": "referred to",
+"example_ja": "講演者は話の中で最近の調査に言及した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を延期する",
+"〜を推薦する",
+"〜を無視する"
+],
+"de": [
+"thanks to",
+"consent to",
+"take to"
+]
+},
+{
+"word": "succeed in",
+"pos": "熟",
+"meaning": "〜に成功する",
+"ipa": "",
+"example": "She succeeded in passing the exam on her first try.",
+"form": "succeeded in",
+"example_ja": "彼女は一度目の挑戦で試験に合格できた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の後を継ぐ",
+"〜に失敗する",
+"〜を期待する"
+],
+"de": [
+"call in",
+"result in",
+"fill in"
+]
+},
+{
+"word": "suffer from",
+"pos": "熟",
+"meaning": "〜に苦しむ",
+"ipa": "",
+"example": "My grandfather suffers from a serious back problem these days.",
+"form": "suffers from",
+"example_ja": "祖父は最近ひどい腰の不調に苦しんでいる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を我慢して受け入れる",
+"〜から回復する",
+"〜を恐れる"
+],
+"de": [
+"recover from",
+"hear from",
+"keep from"
+]
+},
+{
+"word": "believe in",
+"pos": "熟",
+"meaning": "〜の存在を信じる、〜の価値を信じる",
+"ipa": "",
+"example": "Children often believe in Santa Claus until they are seven.",
+"form": "believe in",
+"example_ja": "子どもはたいてい7歳頃までサンタクロースの存在を信じている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を信用して任せる",
+"〜を疑う",
+"〜を想像する"
+],
+"de": [
+"plug in",
+"hand in",
+"chip in"
+]
+},
+{
+"word": "belong to",
+"pos": "熟",
+"meaning": "〜に所属する、〜のものである",
+"ipa": "",
+"example": "This old bicycle belongs to my older brother.",
+"form": "belongs to",
+"example_ja": "この古い自転車は兄のものだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を恋しく思う",
+"〜を長く待つ",
+"〜を借りる"
+],
+"de": [
+"long for",
+"consent to",
+"according to"
+]
+},
+{
+"word": "agree with",
+"pos": "熟",
+"meaning": "〜に同意する",
+"ipa": "",
+"example": "I completely agree with your opinion about the new rules.",
+"form": "agree with",
+"example_ja": "新しい規則についてのあなたの意見に全く同感だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜に承諾する",
+"〜と口論する"
+],
+"de": [
+"argue with",
+"supply with",
+"stay with"
+]
+},
+{
+"word": "agree to",
+"pos": "熟",
+"meaning": "〜に同意する、〜を承諾する",
+"ipa": "",
+"example": "The company agreed to our request for a longer deadline.",
+"form": "agreed to",
+"example_ja": "会社は期限延長の私たちの要望に応じた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に賛同する",
+"〜について合意する",
+"〜を断る"
+],
+"de": [
+"object to",
+"lead to",
+"owing to"
+]
+},
+{
+"word": "listen to",
+"pos": "熟",
+"meaning": "〜に耳を傾ける",
+"ipa": "",
+"example": "Please listen to the teacher carefully before you start writing.",
+"form": "listen to",
+"example_ja": "書き始める前に先生の話をよく聞きなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を聞こえる",
+"〜を見つめる",
+"〜に話しかける"
+],
+"de": [
+"hear of",
+"look at",
+"talk to"
+]
+},
+{
+"word": "wait for",
+"pos": "熟",
+"meaning": "〜を待つ",
+"ipa": "",
+"example": "We waited for the train for almost thirty minutes.",
+"form": "waited for",
+"example_ja": "私たちは30分近く電車を待った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を期待する",
+"〜に仕える",
+"〜を探す"
+],
+"de": [
+"look for",
+"ask for",
+"root for"
+]
+},
+{
+"word": "look for",
+"pos": "熟",
+"meaning": "〜を探す",
+"ipa": "",
+"example": "I am looking for a quiet cafe near the station.",
+"form": "looking for",
+"example_ja": "私は駅の近くの静かなカフェを探している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を見つめる",
+"〜を楽しみに待つ",
+"〜を調べる"
+],
+"de": [
+"look at",
+"look after",
+"look into"
+]
+},
+{
+"word": "look at",
+"pos": "熟",
+"meaning": "〜を見る",
+"ipa": "",
+"example": "Look at the map before you decide which road to take.",
+"form": "Look at",
+"example_ja": "どの道を行くか決める前に地図を見なさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を探す",
+"〜の世話をする",
+"〜を調査する"
+],
+"de": [
+"look for",
+"look after",
+"look into"
+]
+},
+{
+"word": "think of",
+"pos": "熟",
+"meaning": "〜を思いつく、〜のことを考える",
+"ipa": "",
+"example": "I cannot think of a better way to solve this problem.",
+"form": "think of",
+"example_ja": "この問題を解く良い方法は思いつかない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を軽んじる",
+"〜をよく考え抜く",
+"〜を信頼する"
+],
+"de": [
+"think highly of",
+"because of",
+"instead of"
+]
+},
+{
+"word": "think about",
+"pos": "熟",
+"meaning": "〜について考える",
+"ipa": "",
+"example": "He is thinking about studying abroad after high school.",
+"form": "thinking about",
+"example_ja": "彼は高校卒業後に留学することを考えている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を思い出す",
+"〜を思いつく",
+"〜を見下す"
+],
+"de": [
+"come about",
+"bring about",
+"think highly of"
+]
+},
+{
+"word": "talk about",
+"pos": "熟",
+"meaning": "〜について話す",
+"ipa": "",
+"example": "We talked about our plans for the winter vacation.",
+"form": "talked about",
+"example_ja": "私たちは冬休みの計画について話した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に話しかける",
+"〜を説得する",
+"〜と口論する"
+],
+"de": [
+"talk back",
+"talk shop",
+"talk nonsense"
+]
+},
+{
+"word": "laugh at",
+"pos": "熟",
+"meaning": "〜を笑う、〜をあざ笑う",
+"ipa": "",
+"example": "Nobody should laugh at someone who makes an honest mistake.",
+"form": "laugh at",
+"example_ja": "誠実な失敗をした人を笑うべきではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に微笑みかける",
+"〜に叫ぶ",
+"〜をからかい始める"
+],
+"de": [
+"smile at",
+"shout at",
+"stare at"
+]
+},
+{
+"word": "stare at",
+"pos": "熟",
+"meaning": "〜をじっと見つめる",
+"ipa": "",
+"example": "The little boy stared at the huge dinosaur skeleton.",
+"form": "stared at",
+"example_ja": "その男の子は巨大な恐竜の骨格をじっと見つめた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をちらりと見る",
+"〜を探し回る",
+"〜に驚く"
+],
+"de": [
+"look for",
+"laugh at",
+"arrive at"
+]
+},
+{
+"word": "aim at",
+"pos": "熟",
+"meaning": "〜を目指す、〜を狙う",
+"ipa": "",
+"example": "The new program aims at improving students' speaking skills.",
+"form": "aims at",
+"example_ja": "その新しい課程は生徒の会話力の向上を目指している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜を笑う",
+"〜に頼る"
+],
+"de": [
+"point out",
+"arrive at",
+"smile at"
+]
+},
+{
+"word": "insist on",
+"pos": "熟",
+"meaning": "〜を強く主張する、〜を要求する",
+"ipa": "",
+"example": "My mother insisted on paying for the whole dinner.",
+"form": "insisted on",
+"example_ja": "母は夕食の全額を払うと言って譲らなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に頼る",
+"〜に反対する",
+"〜を延期する"
+],
+"de": [
+"rely on",
+"hand on",
+"get on"
+]
+},
+{
+"word": "rely on",
+"pos": "熟",
+"meaning": "〜に頼る、〜を当てにする",
+"ipa": "",
+"example": "You cannot rely on him to arrive on time.",
+"form": "rely on",
+"example_ja": "彼が時間通りに来ると当てにはできない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜を試す",
+"〜に似ている"
+],
+"de": [
+"reply to",
+"live on",
+"comment on"
+]
+},
+{
+"word": "count on",
+"pos": "熟",
+"meaning": "〜を当てにする、〜に頼る",
+"ipa": "",
+"example": "You can count on me whenever you need help.",
+"form": "count on",
+"example_ja": "助けが必要なときはいつでも私を頼ってよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を数え上げる",
+"〜を重要視しない",
+"〜を除外する"
+],
+"de": [
+"account for",
+"bring on",
+"try on"
+]
+},
+{
+"word": "focus on",
+"pos": "熟",
+"meaning": "〜に焦点を当てる、〜に集中する",
+"ipa": "",
+"example": "Let us focus on the main point of the article.",
+"form": "focus on",
+"example_ja": "その記事の要点に焦点を当てよう。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を無視する",
+"〜を拡大する",
+"〜に反対する"
+],
+"de": [
+"pass on",
+"check on",
+"depend on"
+]
+},
+{
+"word": "concentrate on",
+"pos": "熟",
+"meaning": "〜に集中する",
+"ipa": "",
+"example": "It is hard to concentrate on homework with the TV on.",
+"form": "concentrate on",
+"example_ja": "テレビがついていると宿題に集中しにくい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を中止する",
+"〜を要約する",
+"〜を気にかける"
+],
+"de": [
+"depend on",
+"let on",
+"stumble on"
+]
+},
+{
+"word": "comment on",
+"pos": "熟",
+"meaning": "〜について意見を述べる",
+"ipa": "",
+"example": "The mayor refused to comment on the rumor.",
+"form": "comment on",
+"example_ja": "市長はその噂についてコメントを拒んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を批判する",
+"〜に従う",
+"〜を伝える"
+],
+"de": [
+"switch on",
+"touch on",
+"call on"
+]
+},
+{
+"word": "specialize in",
+"pos": "熟",
+"meaning": "〜を専門にする",
+"ipa": "",
+"example": "My aunt specializes in teaching English to young children.",
+"form": "specializes in",
+"example_ja": "おばは幼い子どもへの英語指導を専門にしている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を特別扱いする",
+"〜に特化をやめる",
+"〜を専攻に変える"
+],
+"de": [
+"participate in",
+"sink in",
+"call in"
+]
+},
+{
+"word": "participate in",
+"pos": "熟",
+"meaning": "〜に参加する",
+"ipa": "",
+"example": "Over a hundred students participated in the school marathon.",
+"form": "participated in",
+"example_ja": "百人以上の生徒が校内マラソンに参加した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を主催する",
+"〜を見学する",
+"〜に加入を断る"
+],
+"de": [
+"believe in",
+"plug in",
+"check in"
+]
+},
+{
+"word": "graduate from",
+"pos": "熟",
+"meaning": "〜を卒業する",
+"ipa": "",
+"example": "She graduated from a local university in March.",
+"form": "graduated from",
+"example_ja": "彼女は3月に地元の大学を卒業した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に入学する",
+"〜に編入する",
+"〜を中退する"
+],
+"de": [
+"apply to",
+"recover from",
+"apart from"
+]
+},
+{
+"word": "recover from",
+"pos": "熟",
+"meaning": "〜から回復する",
+"ipa": "",
+"example": "It took him two weeks to recover from the flu.",
+"form": "recover from",
+"example_ja": "彼がインフルエンザから回復するのに2週間かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に苦しむ",
+"〜に感染する",
+"〜を予防する"
+],
+"de": [
+"suffer from",
+"apart from",
+"derive from"
+]
+},
+{
+"word": "differ from",
+"pos": "熟",
+"meaning": "〜と異なる",
+"ipa": "",
+"example": "Life in the city differs greatly from life in the countryside.",
+"form": "differs greatly from",
+"example_ja": "都会の生活は田舎の生活と大きく異なる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と一致する",
+"〜に似ている",
+"〜を区別する"
+],
+"de": [
+"agree with",
+"result from",
+"far from"
+]
+},
+{
+"word": "protect from",
+"pos": "熟",
+"meaning": "〜から守る",
+"ipa": "",
+"example": "Sunscreen protects your skin from harmful sunlight.",
+"form": "protects your skin from",
+"example_ja": "日焼け止めは有害な日光から肌を守る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を隠す",
+"〜に近づける",
+"〜に慣れさせる"
+],
+"de": [
+"differ from",
+"derive from",
+"apart from"
+]
+},
+{
+"word": "keep from",
+"pos": "熟",
+"meaning": "〜を控える、〜を妨げる",
+"ipa": "",
+"example": "I could hardly keep from laughing during the serious speech.",
+"form": "keep from",
+"example_ja": "その真面目な演説の間、笑わずにいるのがやっとだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を続ける",
+"〜を隠しておく",
+"〜を預かる"
+],
+"de": [
+"keep up",
+"keep away from",
+"keep out"
+]
+},
+{
+"word": "benefit from",
+"pos": "熟",
+"meaning": "〜から利益を得る",
+"ipa": "",
+"example": "Small businesses can benefit from the new tax policy.",
+"form": "benefit from",
+"example_ja": "中小企業は新しい税制の恩恵を受けられる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に損害を与える",
+"〜に寄付する",
+"〜に貢献する"
+],
+"de": [
+"suffer from",
+"stem from",
+"derive from"
+]
+},
+{
+"word": "complain about",
+"pos": "熟",
+"meaning": "〜について不平を言う",
+"ipa": "",
+"example": "Customers often complain about the slow service at that shop.",
+"form": "complain about",
+"example_ja": "客はあの店の遅い接客についてよく不満を言う。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を称賛する",
+"〜に感謝する",
+"〜を心配する"
+],
+"de": [
+"praise for",
+"bring about",
+"care about"
+]
+},
+{
+"word": "worry about",
+"pos": "熟",
+"meaning": "〜について心配する",
+"ipa": "",
+"example": "Don't worry about the test, because you are well prepared.",
+"form": "worry about",
+"example_ja": "試験の心配はいらない。十分に準備できているから。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を怒る",
+"〜を気にしない",
+"〜に興奮する"
+],
+"de": [
+"care about",
+"set about",
+"bring about"
+]
+},
+{
+"word": "care about",
+"pos": "熟",
+"meaning": "〜を気にかける、〜を大切に思う",
+"ipa": "",
+"example": "He really cares about the environment and recycles everything.",
+"form": "cares about",
+"example_ja": "彼は環境を本当に大切に思い、何でもリサイクルする。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の世話をする",
+"〜を好む",
+"〜に不平を言う"
+],
+"de": [
+"care for",
+"complain about",
+"worry about"
+]
+},
+{
+"word": "care for",
+"pos": "熟",
+"meaning": "〜の世話をする、〜を好む",
+"ipa": "",
+"example": "Nurses care for patients day and night in this hospital.",
+"form": "care for",
+"example_ja": "この病院では看護師が昼夜患者の世話をする。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を気にする",
+"〜に反対する",
+"〜を恐れる"
+],
+"de": [
+"care about",
+"look into",
+"head for"
+]
+},
+{
+"word": "hear from",
+"pos": "熟",
+"meaning": "〜から連絡をもらう",
+"ipa": "",
+"example": "I haven't heard from my old friend since last spring.",
+"form": "heard from",
+"example_ja": "昨年の春から旧友の連絡がない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の噂を聞く",
+"〜に耳を傾ける",
+"〜に返事を書く"
+],
+"de": [
+"hear of",
+"listen to",
+"hear about"
+]
+},
+{
+"word": "hear of",
+"pos": "熟",
+"meaning": "〜のことを耳にする、〜の存在を知る",
+"ipa": "",
+"example": "I have never heard of that author before today.",
+"form": "heard of",
+"example_ja": "今日までその作家のことは聞いたことがなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から連絡をもらう",
+"〜を聞き逃す",
+"〜に耳を貸す"
+],
+"de": [
+"hear from",
+"listen to",
+"hear a pin drop"
+]
+},
+{
+"word": "search for",
+"pos": "熟",
+"meaning": "〜を探す、〜を捜索する",
+"ipa": "",
+"example": "Police are still searching for the missing hiker.",
+"form": "searching for",
+"example_ja": "警察は行方不明のハイカーをまだ捜索している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を調べ上げる",
+"〜を発見する",
+"〜を待ち伏せる"
+],
+"de": [
+"look at",
+"wait for",
+"reach for"
+]
+},
+{
+"word": "ask for",
+"pos": "熟",
+"meaning": "〜を求める、〜を頼む",
+"ipa": "",
+"example": "Don't be afraid to ask for help when you need it.",
+"form": "ask for",
+"example_ja": "必要なときは遠慮せず助けを求めなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に尋ねる",
+"〜を断る",
+"〜を要求に応じる"
+],
+"de": [
+"ask after",
+"ask out",
+"call on"
+]
+},
+{
+"word": "apply for",
+"pos": "熟",
+"meaning": "〜に応募する、〜を申請する",
+"ipa": "",
+"example": "He decided to apply for a job at the city library.",
+"form": "apply for",
+"example_ja": "彼は市立図書館の仕事に応募することにした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に当てはまる",
+"〜に適用する",
+"〜を採用する"
+],
+"de": [
+"apply to",
+"wait for",
+"forgive for"
+]
+},
+{
+"word": "apply to",
+"pos": "熟",
+"meaning": "〜に当てはまる、〜に適用される",
+"ipa": "",
+"example": "This rule applies to all members of the club.",
+"form": "applies to",
+"example_ja": "この規則はクラブの全員に当てはまる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に応募する",
+"〜を申請する",
+"〜に反対する"
+],
+"de": [
+"apply for",
+"tend to",
+"consent to"
+]
+},
+{
+"word": "account for",
+"pos": "熟",
+"meaning": "〜を説明する、〜の割合を占める",
+"ipa": "",
+"example": "Young people account for half of the website's users.",
+"form": "account for",
+"example_ja": "若者がそのサイトの利用者の半分を占める。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を計算に入れない",
+"〜を預金する",
+"〜を非難する"
+],
+"de": [
+"count on",
+"call for",
+"prepare for"
+]
+},
+{
+"word": "blame for",
+"pos": "熟",
+"meaning": "〜のことで責める",
+"ipa": "",
+"example": "Don't blame him for a mistake he didn't make.",
+"form": "blame him for",
+"example_ja": "彼がしていない間違いのことで責めてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を許す",
+"〜を弁護する",
+"〜に感謝する"
+],
+"de": [
+"forgive for",
+"accuse of",
+"qualify for"
+]
+},
+{
+"word": "thank for",
+"pos": "熟",
+"meaning": "〜のことで感謝する",
+"ipa": "",
+"example": "I want to thank you for your kind advice.",
+"form": "thank you for",
+"example_ja": "あなたの親切な助言に感謝したい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に謝る",
+"〜を称賛する",
+"〜を責める"
+],
+"de": [
+"apologize for",
+"praise for",
+"prepare for"
+]
+},
+{
+"word": "praise for",
+"pos": "熟",
+"meaning": "〜のことを褒める",
+"ipa": "",
+"example": "The teacher praised the class for working so hard.",
+"form": "praised the class for",
+"example_ja": "先生はクラスがとても熱心に取り組んだことを褒めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を叱る",
+"〜に感謝する",
+"〜を励ます"
+],
+"de": [
+"punish for",
+"apply for",
+"hope for"
+]
+},
+{
+"word": "punish for",
+"pos": "熟",
+"meaning": "〜のことで罰する",
+"ipa": "",
+"example": "Parents should not punish children for telling the truth.",
+"form": "punish children for",
+"example_ja": "親は本当のことを言った子どもを罰すべきではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を褒める",
+"〜を許す",
+"〜を責任から外す"
+],
+"de": [
+"forgive for",
+"pay for",
+"listen for"
+]
+},
+{
+"word": "forgive for",
+"pos": "熟",
+"meaning": "〜のことを許す",
+"ipa": "",
+"example": "I forgave my brother for breaking my favorite mug.",
+"form": "forgave my brother for",
+"example_ja": "私は兄がお気に入りのマグカップを割ったことを許した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を責める",
+"〜に謝る",
+"〜を忘れる"
+],
+"de": [
+"blame for",
+"qualify for",
+"thank for"
+]
+},
+{
+"word": "congratulate on",
+"pos": "熟",
+"meaning": "〜のことでお祝いを言う",
+"ipa": "",
+"example": "We congratulated her on winning the speech contest.",
+"form": "congratulated her on",
+"example_ja": "私たちは彼女がスピーチコンテストで優勝したことを祝った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に感謝する",
+"〜を慰める",
+"〜を励ます"
+],
+"de": [
+"thank for",
+"call on",
+"stumble on"
+]
+},
+{
+"word": "compare with",
+"pos": "熟",
+"meaning": "〜と比較する",
+"ipa": "",
+"example": "If you compare this year's results with last year's, you will see progress.",
+"form": "compare this year's results with",
+"example_ja": "今年の結果を昨年と比べると進歩がわかる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を例える",
+"〜と競争する",
+"〜を区別する"
+],
+"de": [
+"compare to",
+"cope with",
+"cover with"
+]
+},
+{
+"word": "compare to",
+"pos": "熟",
+"meaning": "〜に例える",
+"ipa": "",
+"example": "Poets often compare life to a long journey.",
+"form": "compare life to",
+"example_ja": "詩人はしばしば人生を長い旅に例える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と区別する",
+"〜と競う",
+"〜を比較して選ぶ"
+],
+"de": [
+"compare with",
+"reply to",
+"respond to"
+]
+},
+{
+"word": "provide with",
+"pos": "熟",
+"meaning": "〜に…を提供する",
+"ipa": "",
+"example": "The school provides every student with a free laptop.",
+"form": "provides every student with",
+"example_ja": "その学校は全生徒に無料のノートパソコンを支給する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から…を取り上げる",
+"〜に…を貸す",
+"〜を…で満たす"
+],
+"de": [
+"deal with",
+"supply with",
+"sympathize with"
+]
+},
+{
+"word": "supply with",
+"pos": "熟",
+"meaning": "〜に…を供給する",
+"ipa": "",
+"example": "The farm supplies local restaurants with fresh vegetables.",
+"form": "supplies local restaurants with",
+"example_ja": "その農場は地元のレストランに新鮮な野菜を供給している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜から…を買う",
+"〜を…で覆う",
+"〜に…を要求する"
+],
+"de": [
+"fill with",
+"cover with",
+"agree with"
+]
+},
+{
+"word": "replace with",
+"pos": "熟",
+"meaning": "〜を…と取り替える",
+"ipa": "",
+"example": "You should replace the old battery with a new one.",
+"form": "replace the old battery with",
+"example_ja": "古い電池を新しいものと交換したほうがよい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を…に付け足す",
+"〜を…と比べる",
+"〜を…で包む"
+],
+"de": [
+"compare with",
+"fill with",
+"cope with"
+]
+},
+{
+"word": "fill with",
+"pos": "熟",
+"meaning": "〜を…で満たす",
+"ipa": "",
+"example": "She filled the glass with cold orange juice.",
+"form": "filled the glass with",
+"example_ja": "彼女はグラスを冷たいオレンジジュースで満たした。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を…から空にする",
+"〜を…で覆う",
+"〜に…を提供する"
+],
+"de": [
+"fill in",
+"cover with",
+"fill up"
+]
+},
+{
+"word": "cover with",
+"pos": "熟",
+"meaning": "〜を…で覆う",
+"ipa": "",
+"example": "Cover the pot with a lid and wait for ten minutes.",
+"form": "Cover the pot with",
+"example_ja": "鍋にふたをして10分待ちなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から…を取り除く",
+"〜を…で満たす",
+"〜を…から守る"
+],
+"de": [
+"fill with",
+"protect from",
+"cope with"
+]
+},
+{
+"word": "remind of",
+"pos": "熟",
+"meaning": "〜に…を思い出させる",
+"ipa": "",
+"example": "This song always reminds me of my childhood summers.",
+"form": "reminds me of",
+"example_ja": "この歌を聞くといつも子どもの頃の夏を思い出す。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に…を忘れさせる",
+"〜に…を警告する",
+"〜を…と区別する"
+],
+"de": [
+"warn of",
+"boast of",
+"dispose of"
+]
+},
+{
+"word": "accuse of",
+"pos": "熟",
+"meaning": "〜を…のことで非難する、〜を…の罪で訴える",
+"ipa": "",
+"example": "The woman was accused of stealing money from her company.",
+"form": "was accused of",
+"example_ja": "その女性は会社の金を盗んだ疑いで告発された。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を…のことで褒める",
+"〜を…から救う",
+"〜を…と間違える"
+],
+"de": [
+"blame for",
+"dispose of",
+"hundreds of"
+]
+},
+{
+"word": "convince of",
+"pos": "熟",
+"meaning": "〜に…を納得させる",
+"ipa": "",
+"example": "He tried to convince his parents of the plan's value.",
+"form": "convince his parents of",
+"example_ja": "彼は両親にその計画の価値を納得させようとした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に…を思い出させる",
+"〜に…を警告する",
+"〜を…から遠ざける"
+],
+"de": [
+"warn of",
+"because of",
+"regardless of"
+]
+},
+{
+"word": "warn of",
+"pos": "熟",
+"meaning": "〜に…を警告する",
+"ipa": "",
+"example": "The radio warned us of heavy rain and strong winds.",
+"form": "warned us of",
+"example_ja": "ラジオは大雨と強風を警告した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に…を思い出させる",
+"〜に…を約束する",
+"〜を…に招待する"
+],
+"de": [
+"remind of",
+"because of",
+"accuse of"
+]
+},
+{
+"word": "approve of",
+"pos": "熟",
+"meaning": "〜に賛成する、〜を認める",
+"ipa": "",
+"example": "My parents do not approve of my staying out late.",
+"form": "approve of",
+"example_ja": "両親は私が夜遅くまで外出するのを認めない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を処分する",
+"〜に反対する",
+"〜を証明する"
+],
+"de": [
+"dispose of",
+"boast of",
+"remind of"
+]
+},
+{
+"word": "dream of",
+"pos": "熟",
+"meaning": "〜を夢見る",
+"ipa": "",
+"example": "She dreams of becoming a famous pianist someday.",
+"form": "dreams of",
+"example_ja": "彼女はいつか有名なピアニストになることを夢見ている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を恐れる",
+"〜を忘れる",
+"〜を計画する"
+],
+"de": [
+"think of",
+"convince of",
+"as of"
+]
+},
+{
+"word": "adapt to",
+"pos": "熟",
+"meaning": "〜に適応する",
+"ipa": "",
+"example": "It took a few months to adapt to the new school.",
+"form": "adapt to",
+"example_ja": "新しい学校に慣れるのに数か月かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を改造する",
+"〜から離れる",
+"〜を採用する"
+],
+"de": [
+"speak to",
+"object to",
+"stick to"
+]
+},
+{
+"word": "adjust to",
+"pos": "熟",
+"meaning": "〜に順応する",
+"ipa": "",
+"example": "Travelers need time to adjust to the local time.",
+"form": "adjust to",
+"example_ja": "旅行者は現地の時間に慣れるのに時間が必要だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を調整して外す",
+"〜に反対する",
+"〜を比べる"
+],
+"de": [
+"object to",
+"thanks to",
+"owing to"
+]
+},
+{
+"word": "lead to",
+"pos": "熟",
+"meaning": "〜につながる、〜に至る",
+"ipa": "",
+"example": "Hard work will lead to success in the end.",
+"form": "lead to",
+"example_ja": "努力は最終的に成功につながる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から生じる",
+"〜を率いて出る",
+"〜に従う"
+],
+"de": [
+"result from",
+"subscribe to",
+"thanks to"
+]
+},
+{
+"word": "respond to",
+"pos": "熟",
+"meaning": "〜に応答する、〜に反応する",
+"ipa": "",
+"example": "Please respond to my email as soon as possible.",
+"form": "respond to",
+"example_ja": "私のメールにできるだけ早く返信してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反論する",
+"〜を責任とする",
+"〜に勝つ"
+],
+"de": [
+"depend on",
+"account for",
+"speak to"
+]
+},
+{
+"word": "react to",
+"pos": "熟",
+"meaning": "〜に反応する",
+"ipa": "",
+"example": "How did your teacher react to the news?",
+"form": "react to",
+"example_ja": "先生はその知らせにどう反応しましたか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に抵抗する",
+"〜に先立つ",
+"〜を発表する"
+],
+"de": [
+"refer to",
+"object to",
+"compare to"
+]
+},
+{
+"word": "reply to",
+"pos": "熟",
+"meaning": "〜に返事をする",
+"ipa": "",
+"example": "I will reply to your letter by the end of the week.",
+"form": "reply to",
+"example_ja": "週末までにあなたの手紙に返事を出します。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を要求する",
+"〜を訂正する",
+"〜を再び折る"
+],
+"de": [
+"apply to",
+"refer to",
+"consent to"
+]
+},
+{
+"word": "subscribe to",
+"pos": "熟",
+"meaning": "〜を定期購読する",
+"ipa": "",
+"example": "My father subscribes to two newspapers and a magazine.",
+"form": "subscribes to",
+"example_ja": "父は新聞2紙と雑誌を1誌定期購読している。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を書き写す",
+"〜に寄付する",
+"〜を解約する"
+],
+"de": [
+"agree to",
+"listen to",
+"reply to"
+]
+},
+{
+"word": "turn into",
+"pos": "熟",
+"meaning": "〜に変わる",
+"ipa": "",
+"example": "The caterpillar turned into a beautiful butterfly.",
+"form": "turned into",
+"example_ja": "青虫は美しい蝶に変わった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に参加する",
+"〜を調べる",
+"〜に出会う"
+],
+"de": [
+"turn on",
+"turn in",
+"turn off"
+]
+},
+{
+"word": "divide into",
+"pos": "熟",
+"meaning": "〜に分ける",
+"ipa": "",
+"example": "The teacher divided the class into four small groups.",
+"form": "divided the class into",
+"example_ja": "先生はクラスを4つの小グループに分けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から切り離す",
+"〜を共有する",
+"〜に加える"
+],
+"de": [
+"break up",
+"fall into",
+"check into"
+]
+},
+{
+"word": "translate into",
+"pos": "熟",
+"meaning": "〜に翻訳する",
+"ipa": "",
+"example": "This novel has been translated into more than thirty languages.",
+"form": "translated into",
+"example_ja": "この小説は30以上の言語に翻訳されている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から訳す",
+"〜を解釈する",
+"〜を要約する"
+],
+"de": [
+"turn out",
+"check into",
+"divide into"
+]
+},
+{
+"word": "break into",
+"pos": "熟",
+"meaning": "〜に押し入る",
+"ipa": "",
+"example": "Someone broke into our house while we were away.",
+"form": "broke into",
+"example_ja": "私たちの留守中に誰かが家に押し入った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を壊して出る",
+"〜から逃げる",
+"〜を修理する"
+],
+"de": [
+"break down",
+"break up",
+"break off"
+]
+},
+{
+"word": "run into",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜にぶつかる",
+"ipa": "",
+"example": "I ran into my old teacher at the supermarket yesterday.",
+"form": "ran into",
+"example_ja": "昨日スーパーで恩師にばったり会った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から逃げ出す",
+"〜を追いかける",
+"〜を使い果たす"
+],
+"de": [
+"run out of",
+"run after",
+"run over"
+]
+},
+{
+"word": "arrive at",
+"pos": "熟",
+"meaning": "〜に到着する",
+"ipa": "",
+"example": "We arrived at the airport two hours before departure.",
+"form": "arrived at",
+"example_ja": "私たちは出発の2時間前に空港に到着した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を出発する",
+"〜に着くのが遅れる",
+"〜を通り過ぎる"
+],
+"de": [
+"smile at",
+"laugh at",
+"aim at"
+]
+},
+{
+"word": "reach for",
+"pos": "熟",
+"meaning": "〜に手を伸ばす",
+"ipa": "",
+"example": "He reached for the dictionary on the top shelf.",
+"form": "reached for",
+"example_ja": "彼は一番上の棚にある辞書に手を伸ばした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に到達する",
+"〜を取り下ろす",
+"〜から逃れる"
+],
+"de": [
+"look for",
+"reach out",
+"hope for"
+]
+},
+{
+"word": "smile at",
+"pos": "熟",
+"meaning": "〜に微笑みかける",
+"ipa": "",
+"example": "The baby smiled at everyone who walked past.",
+"form": "smiled at",
+"example_ja": "赤ちゃんは通りかかる誰にでも微笑みかけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を笑いものにする",
+"〜に怒鳴る",
+"〜を見つめる"
+],
+"de": [
+"laugh at",
+"shout at",
+"stare at"
+]
+},
+{
+"word": "shout at",
+"pos": "熟",
+"meaning": "〜に怒鳴る",
+"ipa": "",
+"example": "It is rude to shout at people in public.",
+"form": "shout at",
+"example_ja": "人前で人に怒鳴るのは失礼だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に呼びかける",
+"〜を応援する",
+"〜に微笑む"
+],
+"de": [
+"smile at",
+"call on",
+"stare at"
+]
+},
+{
+"word": "hope for",
+"pos": "熟",
+"meaning": "〜を望む、〜を期待する",
+"ipa": "",
+"example": "We are all hoping for good weather on sports day.",
+"form": "hoping for",
+"example_ja": "私たちはみな運動会の日の好天を願っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を恐れる",
+"〜を探す",
+"〜を待ちきれない"
+],
+"de": [
+"wait for",
+"settle for",
+"account for"
+]
+},
+{
+"word": "long for",
+"pos": "熟",
+"meaning": "〜を切望する",
+"ipa": "",
+"example": "After a long winter, people long for warm spring days.",
+"form": "long for",
+"example_ja": "長い冬のあと、人々は暖かい春の日々を待ち焦がれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を長く待たせる",
+"〜を恋しく思わない",
+"〜に属する"
+],
+"de": [
+"belong to",
+"look for",
+"long ago"
+]
+},
+{
+"word": "pay for",
+"pos": "熟",
+"meaning": "〜の代金を払う",
+"ipa": "",
+"example": "Who is going to pay for the tickets?",
+"form": "pay for",
+"example_ja": "誰がそのチケット代を払うのですか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に注意を払う",
+"〜を返金する",
+"〜を盗む"
+],
+"de": [
+"pay back",
+"care for",
+"pay off"
+]
+},
+{
+"word": "vote for",
+"pos": "熟",
+"meaning": "〜に投票する、〜に賛成票を入れる",
+"ipa": "",
+"example": "Most of the members voted for the new plan.",
+"form": "voted for",
+"example_ja": "会員の大半が新しい計画に賛成票を投じた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反対票を入れる",
+"〜に立候補する",
+"〜を棄権する"
+],
+"de": [
+"vote against",
+"run for",
+"forgive for"
+]
+},
+{
+"word": "vote against",
+"pos": "熟",
+"meaning": "〜に反対票を投じる",
+"ipa": "",
+"example": "Only two members voted against the proposal.",
+"form": "voted against",
+"example_ja": "その提案に反対票を投じたのは2人だけだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に賛成票を入れる",
+"〜を提案する",
+"〜を議題にする"
+],
+"de": [
+"vote for",
+"go against",
+"have a grudge against"
+]
+},
+{
+"word": "prepare for",
+"pos": "熟",
+"meaning": "〜の準備をする",
+"ipa": "",
+"example": "Students are busy preparing for the entrance exams.",
+"form": "preparing for",
+"example_ja": "生徒たちは入試の準備で忙しい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を予測する",
+"〜を延期する",
+"〜に参加する"
+],
+"de": [
+"care for",
+"pay for",
+"run for"
+]
+},
+{
+"word": "qualify for",
+"pos": "熟",
+"meaning": "〜の資格を得る",
+"ipa": "",
+"example": "She qualified for the national tennis tournament this year.",
+"form": "qualified for",
+"example_ja": "彼女は今年全国テニス大会の出場資格を得た。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に応募する",
+"〜を失う",
+"〜を辞退する"
+],
+"de": [
+"apply for",
+"vote for",
+"ask for"
+]
+},
+{
+"word": "escape from",
+"pos": "熟",
+"meaning": "〜から逃れる",
+"ipa": "",
+"example": "Two prisoners escaped from the jail last night.",
+"form": "escaped from",
+"example_ja": "昨夜2人の囚人が刑務所から脱走した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に戻る",
+"〜に押し入る",
+"〜に追いつく"
+],
+"de": [
+"break into",
+"keep from",
+"differ from"
+]
+},
+{
+"word": "die of",
+"pos": "熟",
+"meaning": "〜が原因で死ぬ",
+"ipa": "",
+"example": "Many people died of hunger during the war.",
+"form": "died of",
+"example_ja": "戦争中、多くの人が飢えで亡くなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を生き延びる",
+"〜のために戦う",
+"〜を恐れる"
+],
+"de": [
+"live on",
+"die out",
+"instead of"
+]
+},
+{
+"word": "live on",
+"pos": "熟",
+"meaning": "〜を常食とする、〜で生計を立てる",
+"ipa": "",
+"example": "Pandas live on bamboo and little else.",
+"form": "live on",
+"example_ja": "パンダは竹を主食としてほとんどほかのものは食べない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に住みつく",
+"〜を生き延びる",
+"〜の上に住む"
+],
+"de": [
+"live beyond one's means",
+"turn on",
+"push on"
+]
+},
+{
+"word": "cope with",
+"pos": "熟",
+"meaning": "〜にうまく対処する",
+"ipa": "",
+"example": "It is not easy to cope with stress in daily life.",
+"form": "cope with",
+"example_ja": "日常生活でストレスにうまく対処するのは簡単ではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を我慢できない",
+"〜と競う",
+"〜を覆い隠す"
+],
+"de": [
+"put up with",
+"go with",
+"sympathize with"
+]
+},
+{
+"word": "interfere with",
+"pos": "熟",
+"meaning": "〜を妨げる",
+"ipa": "",
+"example": "Loud noise can interfere with your concentration.",
+"form": "interfere with",
+"example_ja": "大きな騒音は集中力を妨げることがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を手伝う",
+"〜に参加する",
+"〜と交流する"
+],
+"de": [
+"deal with",
+"cooperate with",
+"coincide with"
+]
+},
+{
+"word": "communicate with",
+"pos": "熟",
+"meaning": "〜と意思疎通をする",
+"ipa": "",
+"example": "He communicates with his family by video call every week.",
+"form": "communicates with",
+"example_ja": "彼は毎週ビデオ通話で家族と連絡を取っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を放送する",
+"〜に反対する",
+"〜を隠す"
+],
+"de": [
+"fill with",
+"coincide with",
+"argue with"
+]
+},
+{
+"word": "cooperate with",
+"pos": "熟",
+"meaning": "〜と協力する",
+"ipa": "",
+"example": "The two countries agreed to cooperate with each other on research.",
+"form": "cooperate with",
+"example_ja": "両国は研究面で互いに協力することで合意した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と競争する",
+"〜に反対する",
+"〜を管理する"
+],
+"de": [
+"provide with",
+"deal with",
+"interfere with"
+]
+},
+{
+"word": "argue with",
+"pos": "熟",
+"meaning": "〜と口論する",
+"ipa": "",
+"example": "I don't want to argue with you about money.",
+"form": "argue with",
+"example_ja": "お金のことであなたと言い争いたくない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に同意する",
+"〜を説得する",
+"〜に賛成する"
+],
+"de": [
+"agree with",
+"talk to",
+"cooperate with"
+]
+},
+{
+"word": "quarrel with",
+"pos": "熟",
+"meaning": "〜とけんかする",
+"ipa": "",
+"example": "He quarreled with his best friend over a silly joke.",
+"form": "quarreled with",
+"example_ja": "彼はくだらない冗談のことで親友とけんかした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と和解する",
+"〜を許す",
+"〜に協力する"
+],
+"de": [
+"make up with",
+"do with",
+"cope with"
+]
+},
+{
+"word": "sympathize with",
+"pos": "熟",
+"meaning": "〜に同情する、〜に共感する",
+"ipa": "",
+"example": "I sympathize with people who have lost their homes in the flood.",
+"form": "sympathize with",
+"example_ja": "洪水で家を失った人々に同情する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を非難する",
+"〜に反対する",
+"〜を助成する"
+],
+"de": [
+"agree with",
+"apologize for",
+"quarrel with"
+]
+},
+{
+"word": "coincide with",
+"pos": "熟",
+"meaning": "〜と同時に起こる、〜と一致する",
+"ipa": "",
+"example": "My vacation coincides with the festival in the town.",
+"form": "coincides with",
+"example_ja": "私の休暇は町の祭りと重なっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と衝突する",
+"〜に協力する",
+"〜と比較する"
+],
+"de": [
+"compare with",
+"cooperate with",
+"stay with"
+]
+},
+{
+"word": "stand for",
+"pos": "熟",
+"meaning": "〜を表す、〜を支持する",
+"ipa": "",
+"example": "The letters UN stand for United Nations.",
+"form": "stand for",
+"example_ja": "UNという文字は国際連合を表す。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に立ち向かう",
+"〜の代わりに立つのをやめる",
+"〜を我慢して座る"
+],
+"de": [
+"stand by",
+"stand up to",
+"stand out"
+]
+},
+{
+"word": "work on",
+"pos": "熟",
+"meaning": "〜に取り組む",
+"ipa": "",
+"example": "She is working on a report about solar energy.",
+"form": "working on",
+"example_ja": "彼女は太陽エネルギーに関するレポートに取り組んでいる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を職場にする",
+"〜を運動する",
+"〜のために働く"
+],
+"de": [
+"work out",
+"count on",
+"come on"
+]
+},
+{
+"word": "invest in",
+"pos": "熟",
+"meaning": "〜に投資する",
+"ipa": "",
+"example": "The government plans to invest in public transportation.",
+"form": "invest in",
+"example_ja": "政府は公共交通機関に投資する計画だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を節約する",
+"〜から借りる",
+"〜を保険に入れる"
+],
+"de": [
+"drop in",
+"chip in",
+"bring in"
+]
+},
+{
+"word": "boast of",
+"pos": "熟",
+"meaning": "〜を自慢する",
+"ipa": "",
+"example": "He likes to boast of his excellent exam scores.",
+"form": "boast of",
+"example_ja": "彼は優秀な試験の成績を自慢したがる。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を恥じる",
+"〜を隠す",
+"〜を誇りに思わない"
+],
+"de": [
+"make fun of",
+"consist of",
+"as of"
+]
+},
+{
+"word": "emerge from",
+"pos": "熟",
+"meaning": "〜から現れる",
+"ipa": "",
+"example": "The sun emerged from behind the dark clouds.",
+"form": "emerged from",
+"example_ja": "太陽が暗い雲の陰から現れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に沈む",
+"〜から逃げ込む",
+"〜に隠れる"
+],
+"de": [
+"result in",
+"graduate from",
+"apart from"
+]
+},
+{
+"word": "dispose of",
+"pos": "熟",
+"meaning": "〜を処分する、〜を捨てる",
+"ipa": "",
+"example": "Please dispose of used batteries at the collection box.",
+"form": "dispose of",
+"example_ja": "使用済みの電池は回収箱に捨ててください。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を並べる",
+"〜を保管する",
+"〜に傾く"
+],
+"de": [
+"approve of",
+"get over",
+"plenty of"
+]
+},
+{
+"word": "consent to",
+"pos": "熟",
+"meaning": "〜に同意する",
+"ipa": "",
+"example": "The patient consented to the operation after a long talk.",
+"form": "consented to",
+"example_ja": "患者は長い話し合いの末に手術に同意した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を拒む",
+"〜を感じ取る",
+"〜を相談する"
+],
+"de": [
+"object to",
+"see to",
+"apply to"
+]
+},
+{
+"word": "knock on",
+"pos": "熟",
+"meaning": "〜をノックする",
+"ipa": "",
+"example": "Please knock on the door before you come in.",
+"form": "knock on",
+"example_ja": "入る前にドアをノックしてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を壊す",
+"〜に出会う",
+"〜を開ける"
+],
+"de": [
+"knock down",
+"knock out",
+"live on"
+]
+},
+{
+"word": "look into",
+"pos": "熟",
+"meaning": "〜を調べる、〜を調査する",
+"ipa": "",
+"example": "The police promised to look into the case carefully.",
+"form": "look into",
+"example_ja": "警察はその事件を慎重に調べると約束した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見つめる",
+"〜を探す",
+"〜の世話をする"
+],
+"de": [
+"look at",
+"look for",
+"look after"
+]
+},
+{
+"word": "get over",
+"pos": "熟",
+"meaning": "〜を乗り越える、〜から立ち直る",
+"ipa": "",
+"example": "It took her a long time to get over the loss.",
+"form": "get over",
+"example_ja": "彼女がその喪失から立ち直るには長い時間がかかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を理解させる",
+"〜に到着する",
+"〜を飛び越して避ける"
+],
+"de": [
+"get on",
+"get into",
+"get dressed"
+]
+},
+{
+"word": "pass through",
+"pos": "熟",
+"meaning": "〜を通り抜ける",
+"ipa": "",
+"example": "The train passes through a long tunnel before the next station.",
+"form": "passes through",
+"example_ja": "電車は次の駅の前に長いトンネルを通り抜ける。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に合格する",
+"〜を追い越す",
+"〜を渡す"
+],
+"de": [
+"pass on",
+"go over",
+"pass over"
+]
+},
+{
+"word": "rely upon",
+"pos": "熟",
+"meaning": "〜に頼る",
+"ipa": "",
+"example": "Farmers rely upon the rain for their crops.",
+"form": "rely upon",
+"example_ja": "農家は作物を雨に頼っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜に返事をする",
+"〜に関連する"
+],
+"de": [
+"reply to",
+"hit upon",
+"not always"
+]
+}
+]

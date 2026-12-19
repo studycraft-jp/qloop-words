@@ -1,0 +1,386 @@
+{
+ "i1216": {
+  "de": [
+   "in a way",
+   "at the latest",
+   "at the same time"
+  ],
+  "dj": [
+   "在庫切れで",
+   "声に出して",
+   "多くても"
+  ]
+ },
+ "i1256": {
+  "de": [
+   "in conclusion",
+   "no matter what",
+   "on top of that"
+  ],
+  "dj": [
+   "実際には、それどころか",
+   "〜に関係なく",
+   "〜はもちろん、まして〜ない"
+  ]
+ },
+ "i1257": {
+  "de": [
+   "in short",
+   "as if",
+   "that is to say"
+  ],
+  "dj": [
+   "実を言うと、実際は",
+   "〜を除いて",
+   "さらに悪いことに"
+  ]
+ },
+ "i1258": {
+  "de": [
+   "to sum up",
+   "even if",
+   "such as"
+  ],
+  "dj": [
+   "〜を除いて",
+   "はるかに、断然",
+   "特に"
+  ]
+ },
+ "i1275": {
+  "de": [
+   "at once",
+   "step by step",
+   "so that"
+  ],
+  "dj": [
+   "初めて",
+   "それでもなお",
+   "〜に関して"
+  ]
+ },
+ "i1285": {
+  "de": [
+   "once and for all",
+   "in time",
+   "to begin with"
+  ],
+  "dj": [
+   "それに加えて",
+   "偶然に",
+   "他方では、これに対して"
+  ]
+ },
+ "i1299": {
+  "de": [
+   "in favor of",
+   "as well as",
+   "in case of"
+  ],
+  "dj": [
+   "〜によって、〜を使って",
+   "〜の最中に",
+   "少なくとも"
+  ]
+ },
+ "i1300": {
+  "de": [
+   "as a consequence",
+   "in case",
+   "in need of"
+  ],
+  "dj": [
+   "〜に賛成して",
+   "〜する限り、〜しさえすれば",
+   "結局、最後には"
+  ]
+ },
+ "i1317": {
+  "de": [
+   "lose sight of",
+   "catch up with",
+   "keep an eye on"
+  ],
+  "dj": [
+   "〜を見失う",
+   "〜を視野に入れる",
+   "〜を見物する"
+  ]
+ },
+ "i1323": {
+  "de": [
+   "take part in",
+   "take notice of",
+   "take care of"
+  ],
+  "dj": [
+   "〜を点検する",
+   "〜の制御を失う",
+   "〜を手放す"
+  ]
+ },
+ "i1325": {
+  "de": [
+   "pay respect to",
+   "pay heed to",
+   "pay attention to"
+  ],
+  "dj": [
+   "〜に電話をかける",
+   "〜を見学しない",
+   "〜を見送る"
+  ]
+ },
+ "i1326": {
+  "de": [
+   "look down on",
+   "pay attention to",
+   "pay heed to"
+  ],
+  "dj": [
+   "〜を軽蔑する",
+   "〜に注意を払う",
+   "〜に返事をする"
+  ]
+ },
+ "i1327": {
+  "de": [
+   "have a sweet tooth",
+   "have an influence on",
+   "have a talent for"
+  ],
+  "dj": [
+   "〜を笑う",
+   "〜を見落とす",
+   "〜に似ている"
+  ]
+ },
+ "i1329": {
+  "de": [
+   "have a sweet tooth",
+   "have a habit of",
+   "have a grudge against"
+  ],
+  "dj": [
+   "〜に感謝する",
+   "〜を所有する",
+   "〜に反対する"
+  ]
+ },
+ "i1331": {
+  "de": [
+   "have no idea",
+   "have access to",
+   "have in common"
+  ],
+  "dj": [
+   "〜するのが得意だ",
+   "〜するのを心配する",
+   "〜するのをやめる"
+  ]
+ },
+ "i1346": {
+  "de": [
+   "do harm to",
+   "do damage to",
+   "do justice to"
+  ],
+  "dj": [
+   "〜に害を与える",
+   "〜に似合う",
+   "〜を上手に行う"
+  ]
+ },
+ "i1347": {
+  "de": [
+   "draw a conclusion",
+   "be up to",
+   "be slow to"
+  ],
+  "dj": [
+   "〜に注意を払う",
+   "〜から注意をそらす",
+   "〜に気づかない"
+  ]
+ },
+ "i1349": {
+  "de": [
+   "beyond question",
+   "out of the question",
+   "in question"
+  ],
+  "dj": [
+   "質問に答える",
+   "質問をはぐらかす",
+   "問題を解決する"
+  ]
+ },
+ "i1350": {
+  "de": [
+   "answer the door",
+   "hang up the phone",
+   "pick up the tab"
+  ],
+  "dj": [
+   "電話をかける",
+   "電話を切る",
+   "電話を修理する"
+  ]
+ },
+ "i1352": {
+  "de": [
+   "crack down on",
+   "lay emphasis on",
+   "give up on"
+  ],
+  "dj": [
+   "〜に水をかける",
+   "〜の電気を消す",
+   "〜を軽く扱う"
+  ]
+ },
+ "i1356": {
+  "de": [
+   "keep on doing",
+   "insist on doing",
+   "have trouble doing"
+  ],
+  "dj": [
+   "〜する時間を節約する",
+   "〜する時間を忘れる",
+   "〜するのに遅れる"
+  ]
+ },
+ "i1358": {
+  "de": [
+   "pay a fine",
+   "pay respect to",
+   "pay the bill"
+  ],
+  "dj": [
+   "苦情を言う",
+   "文句に返事をする",
+   "謝罪する"
+  ]
+ },
+ "i1364": {
+  "de": [
+   "settle for",
+   "break down",
+   "hand down"
+  ],
+  "dj": [
+   "気を失う",
+   "〜を黙らせる",
+   "元気を失う"
+  ]
+ },
+ "i1368": {
+  "de": [
+   "make friends with",
+   "make up for",
+   "make do with"
+  ],
+  "dj": [
+   "〜に言い訳をする",
+   "〜と友達になる",
+   "〜と別れる"
+  ]
+ },
+ "i1371": {
+  "de": [
+   "get through to",
+   "get back to",
+   "get used to"
+  ],
+  "dj": [
+   "〜と婚約を解消する",
+   "〜と口論する",
+   "〜と離婚する"
+  ]
+ },
+ "i1373": {
+  "de": [
+   "lose sight of",
+   "lose one's life",
+   "lose one's appetite"
+  ],
+  "dj": [
+   "〜を見習う",
+   "〜と親しくなる",
+   "〜を気にかける"
+  ]
+ },
+ "i1374": {
+  "de": [
+   "think of",
+   "think over",
+   "take notice of"
+  ],
+  "dj": [
+   "〜を軽く見る",
+   "〜を深く悩んで考える",
+   "〜を過大に期待する"
+  ]
+ },
+ "i1389": {
+  "de": [
+   "get lost",
+   "get over",
+   "get through"
+  ],
+  "dj": [
+   "迷子になる",
+   "急いで行く",
+   "お腹がすく"
+  ]
+ },
+ "i1390": {
+  "de": [
+   "get undressed",
+   "dress up",
+   "get on"
+  ],
+  "dj": [
+   "おしゃれをして出かける",
+   "服を脱ぐ",
+   "服を洗う"
+  ]
+ },
+ "i1391": {
+  "de": [
+   "get dressed",
+   "put on",
+   "make up"
+  ],
+  "dj": [
+   "服を脱ぐ",
+   "服を片付ける",
+   "服を借りる"
+  ]
+ },
+ "i1396": {
+  "de": [
+   "shed light on",
+   "burst into flames",
+   "break into a smile"
+  ],
+  "dj": [
+   "涙をこらえる",
+   "涙を拭く",
+   "涙が止まる"
+  ]
+ },
+ "i1400": {
+  "de": [
+   "be in need of",
+   "be at war with",
+   "be on good terms with"
+  ],
+  "dj": [
+   "〜と戦争している",
+   "〜と別れた",
+   "〜を愛想よく扱う"
+  ]
+ }
+}

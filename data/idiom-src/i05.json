@@ -1,0 +1,2417 @@
+[
+{
+"word": "come up with",
+"pos": "熟",
+"meaning": "〜を思いつく、〜を考え出す",
+"ipa": "",
+"example": "She came up with a clever plan to save money.",
+"form": "came up with",
+"example_ja": "彼女はお金を節約する賢い計画を思いついた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に追いつく",
+"〜を我慢する",
+"〜に耐える"
+],
+"de": [
+"put up with",
+"keep up with",
+"come out with"
+]
+},
+{
+"word": "come across",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜を偶然見つける",
+"ipa": "",
+"example": "I came across an old photo while cleaning my room.",
+"form": "came across",
+"example_ja": "部屋を掃除していて古い写真を偶然見つけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を横切って走る",
+"〜を乗り越える",
+"〜に反対する"
+],
+"de": [
+"run out of",
+"get across",
+"come down with"
+]
+},
+{
+"word": "come about",
+"pos": "熟",
+"meaning": "起こる、生じる",
+"ipa": "",
+"example": "How did this misunderstanding come about between them?",
+"form": "come about",
+"example_ja": "この誤解は彼らの間でどうして生じたのか。",
+"level": 2,
+"derived": [],
+"dj": [
+"戻ってくる",
+"成功する",
+"終わる"
+],
+"de": [
+"come back",
+"come off",
+"come to"
+]
+},
+{
+"word": "come back",
+"pos": "熟",
+"meaning": "戻ってくる、帰る",
+"ipa": "",
+"example": "My brother will come back from Canada next month.",
+"form": "come back",
+"example_ja": "兄は来月カナダから戻ってくる。",
+"level": 1,
+"derived": [],
+"dj": [
+"出発する",
+"立ち寄る",
+"引き返せない"
+],
+"de": [
+"drop by",
+"go ahead",
+"come up"
+]
+},
+{
+"word": "come down with",
+"pos": "熟",
+"meaning": "〜(病気)にかかる",
+"ipa": "",
+"example": "He came down with a bad cold after the trip.",
+"form": "came down with",
+"example_ja": "彼は旅行の後にひどい風邪にかかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に追いつく",
+"〜を思いつく",
+"〜に反対する"
+],
+"de": [
+"come up with",
+"get over",
+"come across"
+]
+},
+{
+"word": "come from",
+"pos": "熟",
+"meaning": "〜の出身である、〜に由来する",
+"ipa": "",
+"example": "Many of these words come from Latin and Greek.",
+"form": "come from",
+"example_ja": "これらの言葉の多くはラテン語とギリシャ語に由来する。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に向かう",
+"〜を訪れる",
+"〜を手に入れる"
+],
+"de": [
+"come to",
+"come out",
+"come true"
+]
+},
+{
+"word": "come true",
+"pos": "熟",
+"meaning": "実現する、現実になる",
+"ipa": "",
+"example": "Her dream of becoming a doctor finally came true.",
+"form": "came true",
+"example_ja": "医者になるという彼女の夢がついに実現した。",
+"level": 1,
+"derived": [],
+"dj": [
+"本当だと分かる",
+"嘘になる",
+"真剣になる"
+],
+"de": [
+"come out",
+"go wrong",
+"turn out"
+]
+},
+{
+"word": "come out",
+"pos": "熟",
+"meaning": "出版される、現れる、明らかになる",
+"ipa": "",
+"example": "Their new album will come out in early spring.",
+"form": "come out",
+"example_ja": "彼らの新しいアルバムは早春に発売される。",
+"level": 1,
+"derived": [],
+"dj": [
+"外出する",
+"〜を出発する",
+"〜を取り除く"
+],
+"de": [
+"go out",
+"take out",
+"set out"
+]
+},
+{
+"word": "come over",
+"pos": "熟",
+"meaning": "(人の家に)立ち寄る、やって来る",
+"ipa": "",
+"example": "Why don't you come over for dinner tomorrow night?",
+"form": "come over",
+"example_ja": "明日の夜、夕食に来ませんか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を乗り越える",
+"〜を見直す",
+"〜を引き継ぐ"
+],
+"de": [
+"go over",
+"take over",
+"come from"
+]
+},
+{
+"word": "come up",
+"pos": "熟",
+"meaning": "話題に上る、近づく、生じる",
+"ipa": "",
+"example": "The issue of safety came up during the meeting.",
+"form": "came up",
+"example_ja": "会議中に安全の問題が話題に上った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を思いつく",
+"上へ登る",
+"成長する"
+],
+"de": [
+"come up with",
+"go up",
+"grow up"
+]
+},
+{
+"word": "come along",
+"pos": "熟",
+"meaning": "一緒に来る、進展する",
+"ipa": "",
+"example": "We are going hiking tomorrow, so please come along.",
+"form": "come along",
+"example_ja": "明日ハイキングに行くので、一緒に来てください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に追いつく",
+"〜と仲良くやる",
+"立ち去る"
+],
+"de": [
+"go away",
+"keep up",
+"come off"
+]
+},
+{
+"word": "come by",
+"pos": "熟",
+"meaning": "〜を手に入れる、立ち寄る",
+"ipa": "",
+"example": "Good jobs are hard to come by in this town.",
+"form": "come by",
+"example_ja": "この町ではよい仕事は手に入れにくい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜のそばを通り過ぎる",
+"〜に頼る",
+"〜を買い占める"
+],
+"de": [
+"go by",
+"stand by",
+"come forward"
+]
+},
+{
+"word": "come in",
+"pos": "熟",
+"meaning": "入る、到着する",
+"ipa": "",
+"example": "Please come in and make yourself at home.",
+"form": "come in",
+"example_ja": "どうぞ入って、くつろいでください。",
+"level": 1,
+"derived": [],
+"dj": [
+"出て行く",
+"戻ってくる",
+"降りる"
+],
+"de": [
+"go out",
+"come back",
+"get off"
+]
+},
+{
+"word": "come into",
+"pos": "熟",
+"meaning": "〜に入る、〜を相続する",
+"ipa": "",
+"example": "She came into a large fortune when her uncle died.",
+"form": "came into",
+"example_ja": "叔父が亡くなったとき、彼女は莫大な財産を相続した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜に出会う",
+"〜を失う"
+],
+"de": [
+"go against",
+"come across",
+"come forward"
+]
+},
+{
+"word": "come to",
+"pos": "熟",
+"meaning": "意識を取り戻す、合計〜になる",
+"ipa": "",
+"example": "The bill came to over ten thousand yen in total.",
+"form": "came to",
+"example_ja": "勘定は合計で1万円を超えた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に到着し損ねる",
+"〜を訪れる",
+"〜を思いつく"
+],
+"de": [
+"come from",
+"come up with",
+"come up to"
+]
+},
+{
+"word": "come off",
+"pos": "熟",
+"meaning": "うまくいく、取れる、外れる",
+"ipa": "",
+"example": "The button came off my coat on the way home.",
+"form": "came off",
+"example_ja": "帰り道でコートのボタンが取れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"出発する",
+"〜を脱ぐ",
+"〜を中止する"
+],
+"de": [
+"take off",
+"set off",
+"call off"
+]
+},
+{
+"word": "come on",
+"pos": "熟",
+"meaning": "さあ、急いで、進歩する",
+"ipa": "",
+"example": "Come on, we are going to miss the last train!",
+"form": "Come on",
+"example_ja": "急いで、終電に乗り遅れちゃうよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"待って",
+"行ってしまう",
+"戻ってくる"
+],
+"de": [
+"hold on",
+"go away",
+"come back"
+]
+},
+{
+"word": "come around",
+"pos": "熟",
+"meaning": "(人が)訪ねて来る、意見を変える、意識を取り戻す",
+"ipa": "",
+"example": "He finally came around to my way of thinking.",
+"form": "came around",
+"example_ja": "彼はついに私の考え方に同意するようになった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避けて通る",
+"立ち去る",
+"〜を探し回る"
+],
+"de": [
+"go around",
+"get around",
+"look around"
+]
+},
+{
+"word": "come up to",
+"pos": "熟",
+"meaning": "〜に近づく、〜に匹敵する",
+"ipa": "",
+"example": "The movie did not come up to my expectations.",
+"form": "come up to",
+"example_ja": "その映画は私の期待に及ばなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に耐える",
+"〜を思いつく",
+"〜を超える"
+],
+"de": [
+"put up with",
+"come up with",
+"come down to"
+]
+},
+{
+"word": "come down to",
+"pos": "熟",
+"meaning": "結局〜ということになる",
+"ipa": "",
+"example": "In the end, it all comes down to money.",
+"form": "comes down to",
+"example_ja": "結局のところ、すべてはお金の問題に行き着く。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に降りて来る",
+"〜に追いつく",
+"〜を訪問する"
+],
+"de": [
+"come up to",
+"get down to",
+"come to"
+]
+},
+{
+"word": "come apart",
+"pos": "熟",
+"meaning": "ばらばらになる、壊れる",
+"ipa": "",
+"example": "The old chair came apart when he sat on it.",
+"form": "came apart",
+"example_ja": "古い椅子は彼が座るとばらばらになった。",
+"level": 3,
+"derived": [],
+"dj": [
+"別れる",
+"離れて暮らす",
+"やって来る"
+],
+"de": [
+"break up",
+"come along",
+"come out"
+]
+},
+{
+"word": "come forward",
+"pos": "熟",
+"meaning": "名乗り出る、進み出る",
+"ipa": "",
+"example": "The witness came forward and told police what she saw.",
+"form": "came forward",
+"example_ja": "目撃者が名乗り出て、見たことを警察に話した。",
+"level": 2,
+"derived": [],
+"dj": [
+"前進して追い越す",
+"先に進む",
+"前向きになる"
+],
+"de": [
+"go ahead",
+"stand out",
+"come up"
+]
+},
+{
+"word": "come in handy",
+"pos": "熟",
+"meaning": "役に立つ",
+"ipa": "",
+"example": "This map will come in handy during our trip.",
+"form": "come in handy",
+"example_ja": "この地図は旅行中に役に立つだろう。",
+"level": 2,
+"derived": [],
+"dj": [
+"手に入る",
+"手を貸す",
+"手渡される"
+],
+"de": [
+"hand in",
+"come up to",
+"come out with"
+]
+},
+{
+"word": "come to an end",
+"pos": "熟",
+"meaning": "終わる、終了する",
+"ipa": "",
+"example": "The long summer vacation finally came to an end.",
+"form": "came to an end",
+"example_ja": "長い夏休みがついに終わった。",
+"level": 1,
+"derived": [],
+"dj": [
+"端に着く",
+"始まる",
+"行き詰まる"
+],
+"de": [
+"come to one's senses",
+"come rain or shine",
+"come to a conclusion"
+]
+},
+{
+"word": "come to life",
+"pos": "熟",
+"meaning": "生き生きとする、活気づく",
+"ipa": "",
+"example": "The quiet town comes to life every summer.",
+"form": "comes to life",
+"example_ja": "その静かな町は毎年夏になると活気づく。",
+"level": 2,
+"derived": [],
+"dj": [
+"生き返らされる",
+"命を落とす",
+"一生を終える"
+],
+"de": [
+"lose one's life",
+"come to an end",
+"come into being"
+]
+},
+{
+"word": "come to terms with",
+"pos": "熟",
+"meaning": "〜を受け入れる、〜と折り合いをつける",
+"ipa": "",
+"example": "It took him years to come to terms with the loss.",
+"form": "come to terms with",
+"example_ja": "彼がその喪失を受け入れるのに何年もかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と契約を結ぶ",
+"〜を用語として使う",
+"〜と口論する"
+],
+"de": [
+"come up with",
+"fall out with",
+"come out with"
+]
+},
+{
+"word": "come to light",
+"pos": "熟",
+"meaning": "明るみに出る、明らかになる",
+"ipa": "",
+"example": "New facts about the accident came to light yesterday.",
+"form": "came to light",
+"example_ja": "その事故に関する新事実が昨日明らかになった。",
+"level": 3,
+"derived": [],
+"dj": [
+"光を当てる",
+"火をつける",
+"明るくなる"
+],
+"de": [
+"set fire to",
+"come in handy",
+"come to nothing"
+]
+},
+{
+"word": "come to mind",
+"pos": "熟",
+"meaning": "心に浮かぶ、思い浮かぶ",
+"ipa": "",
+"example": "Her name was the first one that came to mind.",
+"form": "came to mind",
+"example_ja": "彼女の名前が最初に思い浮かんだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"気にかかる",
+"心を決める",
+"気が変わる"
+],
+"de": [
+"make up one's mind",
+"change one's mind",
+"come up to"
+]
+},
+{
+"word": "come into effect",
+"pos": "熟",
+"meaning": "(法律などが)施行される、効力を生じる",
+"ipa": "",
+"example": "The new law will come into effect next April.",
+"form": "come into effect",
+"example_ja": "その新しい法律は来年4月に施行される。",
+"level": 3,
+"derived": [],
+"dj": [
+"効果を失う",
+"影響を与える",
+"成果が出る"
+],
+"de": [
+"come into play",
+"come up to",
+"come up with"
+]
+},
+{
+"word": "come into being",
+"pos": "熟",
+"meaning": "生まれる、成立する",
+"ipa": "",
+"example": "The company came into being in the early 1950s.",
+"form": "came into being",
+"example_ja": "その会社は1950年代初めに設立された。",
+"level": 3,
+"derived": [],
+"dj": [
+"存在をやめる",
+"人間になる",
+"機会を得る"
+],
+"de": [
+"go out of business",
+"come into play",
+"come up against"
+]
+},
+{
+"word": "come to think of it",
+"pos": "熟",
+"meaning": "そういえば、考えてみると",
+"ipa": "",
+"example": "Come to think of it, I haven't seen him lately.",
+"form": "Come to think of it",
+"example_ja": "そういえば、最近彼に会っていない。",
+"level": 2,
+"derived": [],
+"dj": [
+"考えがまとまって",
+"思い出せなくて",
+"考える暇もなく"
+],
+"de": [
+"come to mind",
+"come to one's senses",
+"come about"
+]
+},
+{
+"word": "come of age",
+"pos": "熟",
+"meaning": "成人する、成熟する",
+"ipa": "",
+"example": "In Japan, people come of age at the age of eighteen.",
+"form": "come of age",
+"example_ja": "日本では18歳で成人になる。",
+"level": 2,
+"derived": [],
+"dj": [
+"年を取る",
+"年齢を偽る",
+"時代遅れになる"
+],
+"de": [
+"come up against",
+"come across as",
+"come down with"
+]
+},
+{
+"word": "come to a conclusion",
+"pos": "熟",
+"meaning": "結論に達する",
+"ipa": "",
+"example": "The committee came to a conclusion after a long debate.",
+"form": "came to a conclusion",
+"example_ja": "委員会は長い議論の末に結論に達した。",
+"level": 2,
+"derived": [],
+"dj": [
+"議論を打ち切る",
+"結論を先延ばしにする",
+"決着を疑う"
+],
+"de": [
+"come to an end",
+"come to terms with",
+"come rain or shine"
+]
+},
+{
+"word": "come clean",
+"pos": "熟",
+"meaning": "白状する、本当のことを打ち明ける",
+"ipa": "",
+"example": "He decided to come clean about the mistake.",
+"form": "come clean",
+"example_ja": "彼はそのミスについて正直に打ち明けることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"きれいに片付く",
+"潔白を証明される",
+"身なりを整える"
+],
+"de": [
+"dress up",
+"come into",
+"come apart"
+]
+},
+{
+"word": "come out with",
+"pos": "熟",
+"meaning": "〜を言い出す、〜を発表する",
+"ipa": "",
+"example": "She suddenly came out with a very strange idea.",
+"form": "came out with",
+"example_ja": "彼女は突然とても奇妙な考えを言い出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を持ち出して使う",
+"〜と外出する",
+"〜を我慢する"
+],
+"de": [
+"go out with",
+"put up with",
+"come up with"
+]
+},
+{
+"word": "come up against",
+"pos": "熟",
+"meaning": "〜(困難など)に直面する",
+"ipa": "",
+"example": "The team came up against many problems at first.",
+"form": "came up against",
+"example_ja": "そのチームは最初、多くの問題に直面した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に逆らって登る",
+"〜に追いつく",
+"〜を思いつく"
+],
+"de": [
+"come up with",
+"go against",
+"run away from"
+]
+},
+{
+"word": "come through",
+"pos": "熟",
+"meaning": "(困難を)切り抜ける、無事に済む",
+"ipa": "",
+"example": "She came through the surgery without any trouble.",
+"form": "came through",
+"example_ja": "彼女は何の問題もなく手術を乗り切った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通り抜けて外へ出る",
+"〜を調べる",
+"〜を我慢して続ける"
+],
+"de": [
+"look through",
+"come in",
+"come into"
+]
+},
+{
+"word": "come into play",
+"pos": "熟",
+"meaning": "作用し始める、働き出す",
+"ipa": "",
+"example": "Luck also comes into play in this kind of game.",
+"form": "comes into play",
+"example_ja": "この種のゲームでは運も作用する。",
+"level": 3,
+"derived": [],
+"dj": [
+"遊びに加わる",
+"遊びを始める",
+"試合に勝つ"
+],
+"de": [
+"come into effect",
+"take part in",
+"come down with"
+]
+},
+{
+"word": "come to nothing",
+"pos": "熟",
+"meaning": "無に終わる、失敗する",
+"ipa": "",
+"example": "All his efforts came to nothing in the end.",
+"form": "came to nothing",
+"example_ja": "彼の努力はすべて結局無駄に終わった。",
+"level": 3,
+"derived": [],
+"dj": [
+"何も気にしない",
+"何もない状態から始まる",
+"何とか成功する"
+],
+"de": [
+"come true",
+"come into effect",
+"come up against"
+]
+},
+{
+"word": "come to one's senses",
+"pos": "熟",
+"meaning": "正気に戻る、我に返る",
+"ipa": "",
+"example": "He came to his senses and stopped arguing.",
+"form": "came to his senses",
+"example_ja": "彼は我に返って口論をやめた。",
+"level": 3,
+"derived": [],
+"dj": [
+"感覚を失う",
+"意識を研ぎ澄ます",
+"常識を教わる"
+],
+"de": [
+"make sense",
+"come to",
+"come rain or shine"
+]
+},
+{
+"word": "come across as",
+"pos": "熟",
+"meaning": "〜という印象を与える",
+"ipa": "",
+"example": "He comes across as a very honest person.",
+"form": "comes across as",
+"example_ja": "彼はとても正直な人という印象を与える。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜として横切る",
+"〜として偶然出会う",
+"〜を〜と間違える"
+],
+"de": [
+"turn out to be",
+"come down with",
+"come to life"
+]
+},
+{
+"word": "go on",
+"pos": "熟",
+"meaning": "続く、続ける、起こる",
+"ipa": "",
+"example": "The meeting went on for more than three hours.",
+"form": "went on",
+"example_ja": "会議は3時間以上続いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"出かける",
+"終わる",
+"入る"
+],
+"de": [
+"go out",
+"come to an end",
+"go back on"
+]
+},
+{
+"word": "go through",
+"pos": "熟",
+"meaning": "〜を経験する、〜を調べる、〜を通り抜ける",
+"ipa": "",
+"example": "She went through a very difficult time last year.",
+"form": "went through",
+"example_ja": "彼女は昨年とても困難な時期を経験した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜をあきらめる",
+"〜を乗り越えて逃げる",
+"〜に反対する"
+],
+"de": [
+"give up",
+"get over",
+"go against"
+]
+},
+{
+"word": "go over",
+"pos": "熟",
+"meaning": "〜を見直す、〜を確認する",
+"ipa": "",
+"example": "Let's go over the main points once more.",
+"form": "go over",
+"example_ja": "もう一度要点を見直しましょう。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を越えて行く",
+"〜に失敗する",
+"〜に立ち寄る"
+],
+"de": [
+"drop by",
+"go together",
+"go abroad"
+]
+},
+{
+"word": "go out",
+"pos": "熟",
+"meaning": "外出する、(明かりが)消える",
+"ipa": "",
+"example": "The lights went out during the heavy storm.",
+"form": "went out",
+"example_ja": "激しい嵐の間に明かりが消えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"外に出されて入る",
+"点灯する",
+"出発する"
+],
+"de": [
+"come on",
+"set off",
+"go all out"
+]
+},
+{
+"word": "go off",
+"pos": "熟",
+"meaning": "(爆弾・警報が)鳴る、爆発する、立ち去る",
+"ipa": "",
+"example": "The alarm went off at six this morning.",
+"form": "went off",
+"example_ja": "今朝6時に目覚ましが鳴った。",
+"level": 2,
+"derived": [],
+"dj": [
+"スイッチを入れる",
+"出かけて戻る",
+"眠り込む"
+],
+"de": [
+"turn on",
+"come back",
+"go to sleep"
+]
+},
+{
+"word": "go away",
+"pos": "熟",
+"meaning": "立ち去る、行ってしまう",
+"ipa": "",
+"example": "I hope this headache will go away soon.",
+"form": "go away",
+"example_ja": "この頭痛が早く治まってほしい。",
+"level": 1,
+"derived": [],
+"dj": [
+"長く続く",
+"ひどくなる",
+"戻ってくる"
+],
+"de": [
+"go on",
+"go over",
+"go by"
+]
+},
+{
+"word": "go back",
+"pos": "熟",
+"meaning": "戻る、さかのぼる",
+"ipa": "",
+"example": "We have to go back to the hotel before dark.",
+"form": "go back",
+"example_ja": "暗くなる前にホテルに戻らなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"先に進む",
+"立ち寄る",
+"出発する"
+],
+"de": [
+"go ahead",
+"drop by",
+"set off"
+]
+},
+{
+"word": "go ahead",
+"pos": "熟",
+"meaning": "先に行く、(どうぞ)始める",
+"ipa": "",
+"example": "Please go ahead and start without me.",
+"form": "go ahead",
+"example_ja": "私を待たずにどうぞ始めてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"戻る",
+"遅れて行く",
+"あきらめる"
+],
+"de": [
+"go back",
+"fall behind",
+"go together"
+]
+},
+{
+"word": "go along with",
+"pos": "熟",
+"meaning": "〜に賛成する、〜に従う",
+"ipa": "",
+"example": "I can't go along with your plan at all.",
+"form": "go along with",
+"example_ja": "私はあなたの計画にはまったく賛成できない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と一緒に出かける",
+"〜と仲良くやる",
+"〜に追いつく"
+],
+"de": [
+"get along with",
+"go out with",
+"catch up with"
+]
+},
+{
+"word": "go around",
+"pos": "熟",
+"meaning": "歩き回る、(うわさなどが)広まる",
+"ipa": "",
+"example": "A strange rumor is going around the school.",
+"form": "going around",
+"example_ja": "奇妙なうわさが学校中に広まっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避けて通る",
+"〜をやり遂げる",
+"一周して戻る"
+],
+"de": [
+"go over",
+"go through",
+"go after"
+]
+},
+{
+"word": "go by",
+"pos": "熟",
+"meaning": "(時が)過ぎる、〜のそばを通る",
+"ipa": "",
+"example": "Time goes by quickly when you are having fun.",
+"form": "goes by",
+"example_ja": "楽しいときは時間がすぐに過ぎる。",
+"level": 2,
+"derived": [],
+"dj": [
+"立ち寄る",
+"止まる",
+"戻る"
+],
+"de": [
+"drop by",
+"stand by",
+"go back"
+]
+},
+{
+"word": "go down",
+"pos": "熟",
+"meaning": "下がる、沈む、(価格が)下落する",
+"ipa": "",
+"example": "The price of vegetables has gone down this month.",
+"form": "gone down",
+"example_ja": "今月は野菜の値段が下がった。",
+"level": 1,
+"derived": [],
+"dj": [
+"上がる",
+"増える",
+"続く"
+],
+"de": [
+"go up",
+"go on",
+"go through"
+]
+},
+{
+"word": "go up",
+"pos": "熟",
+"meaning": "上がる、増える",
+"ipa": "",
+"example": "The number of tourists has gone up every year.",
+"form": "gone up",
+"example_ja": "観光客の数は毎年増えている。",
+"level": 1,
+"derived": [],
+"dj": [
+"下がる",
+"減る",
+"終わる"
+],
+"de": [
+"go down",
+"fall off",
+"go off"
+]
+},
+{
+"word": "go for",
+"pos": "熟",
+"meaning": "〜を取りに行く、〜を目指す、〜に当てはまる",
+"ipa": "",
+"example": "I decided to go for the first prize.",
+"form": "go for",
+"example_ja": "私は一等賞を目指すことにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見送る",
+"〜に賛成する",
+"〜を探しに出かける"
+],
+"de": [
+"see off",
+"go along with",
+"look for"
+]
+},
+{
+"word": "go into",
+"pos": "熟",
+"meaning": "〜に入る、〜を詳しく調べる",
+"ipa": "",
+"example": "I don't want to go into details right now.",
+"form": "go into",
+"example_ja": "今は詳しい話には入りたくない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から出る",
+"〜に反対する",
+"〜を通り過ぎる"
+],
+"de": [
+"go against",
+"go by",
+"go for"
+]
+},
+{
+"word": "go with",
+"pos": "熟",
+"meaning": "〜と合う、〜に伴う、〜を選ぶ",
+"ipa": "",
+"example": "This tie goes well with your blue shirt.",
+"form": "goes well with",
+"example_ja": "このネクタイはあなたの青いシャツによく合う。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と戦う",
+"〜と別れる",
+"〜なしで済ます"
+],
+"de": [
+"go against",
+"break up with",
+"go without"
+]
+},
+{
+"word": "go without",
+"pos": "熟",
+"meaning": "〜なしで済ませる",
+"ipa": "",
+"example": "We had to go without water for two days.",
+"form": "go without",
+"example_ja": "私たちは2日間水なしで過ごさなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜と一緒に行く",
+"〜を使わない",
+"〜の後を追う"
+],
+"de": [
+"go with",
+"do away with",
+"go after"
+]
+},
+{
+"word": "go after",
+"pos": "熟",
+"meaning": "〜を追いかける、〜を追い求める",
+"ipa": "",
+"example": "The police went after the thief on foot.",
+"form": "went after",
+"example_ja": "警察は徒歩で泥棒を追いかけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の後で行く",
+"〜を無視する",
+"〜に先んじる"
+],
+"de": [
+"look after",
+"take after",
+"go up"
+]
+},
+{
+"word": "go against",
+"pos": "熟",
+"meaning": "〜に反する、〜に逆らう",
+"ipa": "",
+"example": "His decision went against my advice.",
+"form": "went against",
+"example_ja": "彼の決定は私の忠告に反していた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に賛成する",
+"〜と一緒に行く",
+"〜に近づく"
+],
+"de": [
+"go along with",
+"go with",
+"go abroad"
+]
+},
+{
+"word": "go back on",
+"pos": "熟",
+"meaning": "(約束など)を破る",
+"ipa": "",
+"example": "He never goes back on his word.",
+"form": "goes back on",
+"example_ja": "彼は決して約束を破らない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に戻る",
+"〜に乗り込む",
+"〜を思い返す"
+],
+"de": [
+"go back to",
+"get on",
+"look back on"
+]
+},
+{
+"word": "go back to",
+"pos": "熟",
+"meaning": "〜に戻る、〜にさかのぼる",
+"ipa": "",
+"example": "This custom goes back to the Edo period.",
+"form": "goes back to",
+"example_ja": "この習慣は江戸時代にさかのぼる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜を引き継ぐ",
+"〜を見直す"
+],
+"de": [
+"go against",
+"take over",
+"go over"
+]
+},
+{
+"word": "go bad",
+"pos": "熟",
+"meaning": "腐る、悪くなる",
+"ipa": "",
+"example": "Milk goes bad quickly in hot weather.",
+"form": "goes bad",
+"example_ja": "牛乳は暑い天気ではすぐに腐る。",
+"level": 2,
+"derived": [],
+"dj": [
+"悪い方向へ進む",
+"悪事を働く",
+"ひどく下手になる"
+],
+"de": [
+"go back",
+"go down",
+"go after"
+]
+},
+{
+"word": "go wrong",
+"pos": "熟",
+"meaning": "うまくいかなくなる、故障する",
+"ipa": "",
+"example": "Something went wrong with my computer this morning.",
+"form": "went wrong",
+"example_ja": "今朝、私のコンピューターの調子がおかしくなった。",
+"level": 2,
+"derived": [],
+"dj": [
+"間違った道を行く",
+"間違いを正す",
+"悪い人になる"
+],
+"de": [
+"go astray",
+"go through",
+"go straight"
+]
+},
+{
+"word": "go missing",
+"pos": "熟",
+"meaning": "行方不明になる",
+"ipa": "",
+"example": "Her dog went missing two days ago.",
+"form": "went missing",
+"example_ja": "彼女の犬が2日前に行方不明になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"見逃される",
+"無視される",
+"ミスをする"
+],
+"de": [
+"make a mistake",
+"go after",
+"go into"
+]
+},
+{
+"word": "go to bed",
+"pos": "熟",
+"meaning": "寝る、就寝する",
+"ipa": "",
+"example": "I usually go to bed around eleven at night.",
+"form": "go to bed",
+"example_ja": "私はたいてい夜11時ごろに寝る。",
+"level": 1,
+"derived": [],
+"dj": [
+"起きる",
+"寝坊する",
+"昼寝する"
+],
+"de": [
+"get up",
+"take a nap",
+"go to school"
+]
+},
+{
+"word": "go for a walk",
+"pos": "熟",
+"meaning": "散歩に出かける",
+"ipa": "",
+"example": "We often go for a walk along the river.",
+"form": "go for a walk",
+"example_ja": "私たちはよく川沿いに散歩に出かける。",
+"level": 1,
+"derived": [],
+"dj": [
+"走りに行く",
+"買い物に行く",
+"旅行に出かける"
+],
+"de": [
+"go shopping",
+"go off the rails",
+"go to great lengths"
+]
+},
+{
+"word": "go through with",
+"pos": "熟",
+"meaning": "〜をやり遂げる、〜を実行する",
+"ipa": "",
+"example": "She decided to go through with the plan.",
+"form": "go through with",
+"example_ja": "彼女はその計画をやり遂げることに決めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通り抜ける",
+"〜と一緒に調べる",
+"〜を経験する"
+],
+"de": [
+"go through",
+"put up with",
+"go along with"
+]
+},
+{
+"word": "go in for",
+"pos": "熟",
+"meaning": "〜(競技など)に参加する、〜を好む",
+"ipa": "",
+"example": "He doesn't go in for sports very much.",
+"form": "go in for",
+"example_ja": "彼はあまりスポーツに熱心ではない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に入場する",
+"〜を探しに行く",
+"〜に賛成する"
+],
+"de": [
+"go for",
+"go into",
+"go along with"
+]
+},
+{
+"word": "go out with",
+"pos": "熟",
+"meaning": "〜と付き合う、〜と出かける",
+"ipa": "",
+"example": "She has been going out with him for two years.",
+"form": "going out with",
+"example_ja": "彼女は2年間彼と付き合っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を持ち出す",
+"〜に賛成する",
+"〜なしで済ます"
+],
+"de": [
+"go along with",
+"go without",
+"take out"
+]
+},
+{
+"word": "go too far",
+"pos": "熟",
+"meaning": "やりすぎる、度を越す",
+"ipa": "",
+"example": "Your joke went too far this time.",
+"form": "went too far",
+"example_ja": "今回の君の冗談は度が過ぎていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"遠くへ行く",
+"遠回りする",
+"遅れる"
+],
+"de": [
+"fall behind",
+"go into detail",
+"go in for"
+]
+},
+{
+"word": "go under",
+"pos": "熟",
+"meaning": "沈む、倒産する",
+"ipa": "",
+"example": "Many small shops went under during the crisis.",
+"form": "went under",
+"example_ja": "その危機の間に多くの小さな店が倒産した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の下を通る",
+"地下に潜る",
+"〜に従う"
+],
+"de": [
+"go over",
+"go missing",
+"go straight"
+]
+},
+{
+"word": "go together",
+"pos": "熟",
+"meaning": "似合う、調和する",
+"ipa": "",
+"example": "Red wine and cheese go together very well.",
+"form": "go together",
+"example_ja": "赤ワインとチーズはとてもよく合う。",
+"level": 2,
+"derived": [],
+"dj": [
+"一緒に出かける",
+"団結する",
+"並んで歩く"
+],
+"de": [
+"get together",
+"go shopping",
+"go against"
+]
+},
+{
+"word": "go without saying",
+"pos": "熟",
+"meaning": "言うまでもない",
+"ipa": "",
+"example": "It goes without saying that health is important.",
+"form": "goes without saying",
+"example_ja": "健康が大切なことは言うまでもない。",
+"level": 2,
+"derived": [],
+"dj": [
+"黙って行く",
+"口をきかずに過ごす",
+"言い過ぎる"
+],
+"de": [
+"go too far",
+"go on holiday",
+"go in for"
+]
+},
+{
+"word": "go to waste",
+"pos": "熟",
+"meaning": "無駄になる",
+"ipa": "",
+"example": "Don't let all this good food go to waste.",
+"form": "go to waste",
+"example_ja": "このおいしい食べ物を無駄にしてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"ゴミ捨て場へ行く",
+"廃棄される",
+"消費される"
+],
+"de": [
+"go to pieces",
+"use up",
+"go back to"
+]
+},
+{
+"word": "go out of business",
+"pos": "熟",
+"meaning": "倒産する、廃業する",
+"ipa": "",
+"example": "The bookstore went out of business last year.",
+"form": "went out of business",
+"example_ja": "その書店は昨年廃業した。",
+"level": 2,
+"derived": [],
+"dj": [
+"仕事に出かける",
+"商売を始める",
+"商売に熱心になる"
+],
+"de": [
+"go into business",
+"go on a trip",
+"go to great lengths"
+]
+},
+{
+"word": "go out of fashion",
+"pos": "熟",
+"meaning": "流行遅れになる",
+"ipa": "",
+"example": "Those shoes went out of fashion years ago.",
+"form": "went out of fashion",
+"example_ja": "その靴は何年も前に流行遅れになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"流行を追いかける",
+"ファッションで外出する",
+"流行し始める"
+],
+"de": [
+"go for a walk",
+"go on a trip",
+"go on a picnic"
+]
+},
+{
+"word": "go into detail",
+"pos": "熟",
+"meaning": "詳細に立ち入る",
+"ipa": "",
+"example": "I can't go into detail because it's a secret.",
+"form": "go into detail",
+"example_ja": "秘密なので詳細には立ち入れない。",
+"level": 2,
+"derived": [],
+"dj": [
+"詳細を見落とす",
+"細部を省略する",
+"詳しく調べ終える"
+],
+"de": [
+"go through with",
+"go into business",
+"go to school"
+]
+},
+{
+"word": "go to great lengths",
+"pos": "熟",
+"meaning": "あらゆる努力をする、大変な苦労をする",
+"ipa": "",
+"example": "He went to great lengths to find his lost son.",
+"form": "went to great lengths",
+"example_ja": "彼は行方不明の息子を見つけるために大変な努力をした。",
+"level": 3,
+"derived": [],
+"dj": [
+"長い道のりを歩く",
+"遠くまで旅行する",
+"時間をかけて遅れる"
+],
+"de": [
+"go too far",
+"go to waste",
+"go out of fashion"
+]
+},
+{
+"word": "go all out",
+"pos": "熟",
+"meaning": "全力を尽くす",
+"ipa": "",
+"example": "Our team went all out to win the final.",
+"form": "went all out",
+"example_ja": "私たちのチームは決勝に勝つために全力を尽くした。",
+"level": 3,
+"derived": [],
+"dj": [
+"全員で出かける",
+"すべて使い果たす",
+"完全に消える"
+],
+"de": [
+"go out of control",
+"run out of",
+"go for it"
+]
+},
+{
+"word": "go out of control",
+"pos": "熟",
+"meaning": "制御不能になる",
+"ipa": "",
+"example": "The fire quickly went out of control in the strong wind.",
+"form": "went out of control",
+"example_ja": "その火は強風の中ですぐに制御不能になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"自制心を鍛える",
+"管理を任せる",
+"火が消える"
+],
+"de": [
+"go out of fashion",
+"lose one's temper",
+"go out for dinner"
+]
+},
+{
+"word": "go on strike",
+"pos": "熟",
+"meaning": "ストライキに入る",
+"ipa": "",
+"example": "The workers went on strike for higher pay.",
+"form": "went on strike",
+"example_ja": "労働者たちは賃上げを求めてストライキに入った。",
+"level": 3,
+"derived": [],
+"dj": [
+"打撃を与える",
+"仕事に出かける",
+"ストを終わらせる"
+],
+"de": [
+"go on a trip",
+"go on a diet",
+"go on holiday"
+]
+},
+{
+"word": "go for it",
+"pos": "熟",
+"meaning": "思い切ってやってみる、挑戦する",
+"ipa": "",
+"example": "If you really want the job, just go for it.",
+"form": "go for it",
+"example_ja": "本当にその仕事が欲しいなら、思い切ってやってみなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"それを取りに行く",
+"それをあきらめる",
+"それに賛成する"
+],
+"de": [
+"go to extremes",
+"go to sleep",
+"go too far"
+]
+},
+{
+"word": "go down with",
+"pos": "熟",
+"meaning": "〜(病気)にかかる",
+"ipa": "",
+"example": "Half of the class went down with the flu.",
+"form": "went down with",
+"example_ja": "クラスの半分がインフルエンザにかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に賛成する",
+"〜と一緒に沈む",
+"〜を我慢する"
+],
+"de": [
+"go along with",
+"put up with",
+"go out with"
+]
+},
+{
+"word": "go over to",
+"pos": "熟",
+"meaning": "〜に立ち寄る、〜の方へ行く",
+"ipa": "",
+"example": "I will go over to her house after lunch.",
+"form": "go over to",
+"example_ja": "昼食の後、彼女の家へ行くつもりだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を越えて行く",
+"〜を調べる",
+"〜に戻る"
+],
+"de": [
+"go back to",
+"go through",
+"go on doing"
+]
+},
+{
+"word": "go astray",
+"pos": "熟",
+"meaning": "道に迷う、道を踏み外す",
+"ipa": "",
+"example": "The letter went astray and never reached her.",
+"form": "went astray",
+"example_ja": "その手紙は行方が分からなくなり、彼女に届かなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"遅れて届く",
+"正しく届く",
+"返送される"
+],
+"de": [
+"go missing",
+"go away",
+"go around"
+]
+},
+{
+"word": "go bankrupt",
+"pos": "熟",
+"meaning": "破産する",
+"ipa": "",
+"example": "The company went bankrupt because of poor sales.",
+"form": "went bankrupt",
+"example_ja": "その会社は売り上げ不振のために破産した。",
+"level": 2,
+"derived": [],
+"dj": [
+"銀行に行く",
+"大金持ちになる",
+"黒字になる"
+],
+"de": [
+"make a fortune",
+"go into business",
+"go abroad"
+]
+},
+{
+"word": "go crazy",
+"pos": "熟",
+"meaning": "気が狂う、夢中になる、取り乱す",
+"ipa": "",
+"example": "The fans went crazy when the singer appeared.",
+"form": "went crazy",
+"example_ja": "歌手が現れるとファンは熱狂した。",
+"level": 2,
+"derived": [],
+"dj": [
+"落ち着きを失い眠る",
+"怠ける",
+"うんざりする"
+],
+"de": [
+"go to sleep",
+"get tired of",
+"go bankrupt"
+]
+},
+{
+"word": "go on a diet",
+"pos": "熟",
+"meaning": "ダイエットを始める",
+"ipa": "",
+"example": "She went on a diet before the wedding.",
+"form": "went on a diet",
+"example_ja": "彼女は結婚式の前にダイエットを始めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"食事に出かける",
+"食事を楽しむ",
+"断食をやめる"
+],
+"de": [
+"go on a trip",
+"go out for dinner",
+"eat out"
+]
+},
+{
+"word": "go on a trip",
+"pos": "熟",
+"meaning": "旅行に出かける",
+"ipa": "",
+"example": "Our family goes on a trip every summer.",
+"form": "goes on a trip",
+"example_ja": "私たち家族は毎年夏に旅行に出かける。",
+"level": 1,
+"derived": [],
+"dj": [
+"遠足を計画する",
+"旅行から戻る",
+"出張を断る"
+],
+"de": [
+"go on a diet",
+"go out of control",
+"go off the rails"
+]
+},
+{
+"word": "go abroad",
+"pos": "熟",
+"meaning": "外国へ行く",
+"ipa": "",
+"example": "Many students want to go abroad to study English.",
+"form": "go abroad",
+"example_ja": "多くの学生が英語を勉強するために外国へ行きたがっている。",
+"level": 1,
+"derived": [],
+"dj": [
+"国内を旅行する",
+"外国から帰る",
+"海岸へ行く"
+],
+"de": [
+"go home",
+"come back",
+"go by"
+]
+},
+{
+"word": "go to extremes",
+"pos": "熟",
+"meaning": "極端に走る",
+"ipa": "",
+"example": "Don't go to extremes when you are dieting.",
+"form": "go to extremes",
+"example_ja": "ダイエット中は極端に走ってはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"端まで歩く",
+"最後までやり抜く",
+"遠くまで旅する"
+],
+"de": [
+"go to great lengths",
+"go all out",
+"go back to"
+]
+},
+{
+"word": "go to pieces",
+"pos": "熟",
+"meaning": "取り乱す、ばらばらになる",
+"ipa": "",
+"example": "She went to pieces when she heard the bad news.",
+"form": "went to pieces",
+"example_ja": "彼女は悪い知らせを聞いて取り乱した。",
+"level": 3,
+"derived": [],
+"dj": [
+"無駄になる",
+"細かく分けられる",
+"元気を取り戻す"
+],
+"de": [
+"go to waste",
+"go all out",
+"go out with"
+]
+},
+{
+"word": "go round",
+"pos": "熟",
+"meaning": "回る、行き渡る",
+"ipa": "",
+"example": "There wasn't enough cake to go round.",
+"form": "go round",
+"example_ja": "ケーキが全員に行き渡るほどなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避けて通る",
+"歩き回る",
+"立ち寄る"
+],
+"de": [
+"go by",
+"go against",
+"go abroad"
+]
+},
+{
+"word": "let go of",
+"pos": "熟",
+"meaning": "〜を手放す、〜を放す",
+"ipa": "",
+"example": "He didn't want to let go of his old toys.",
+"form": "let go of",
+"example_ja": "彼は古いおもちゃを手放したくなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を逃がす",
+"〜を許可する",
+"〜を後回しにする"
+],
+"de": [
+"hold on to",
+"let out",
+"put off"
+]
+},
+{
+"word": "be going to do",
+"pos": "熟",
+"meaning": "〜するつもりである、〜しそうである",
+"ipa": "",
+"example": "I am going to visit my aunt this weekend.",
+"form": "am going to visit",
+"example_ja": "私は今週末おばを訪ねるつもりだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜し終えたところだ",
+"〜するべきだった",
+"〜したことがある"
+],
+"de": [
+"used to do",
+"be out of stock",
+"be in debt to"
+]
+},
+{
+"word": "on the go",
+"pos": "熟",
+"meaning": "忙しく動き回って",
+"ipa": "",
+"example": "My mother is always on the go from morning to night.",
+"form": "on the go",
+"example_ja": "母は朝から晩までいつも忙しく動き回っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"出発の準備ができて",
+"上機嫌で",
+"休憩中で"
+],
+"de": [
+"at a loss",
+"on the way",
+"on and on"
+]
+},
+{
+"word": "go on doing",
+"pos": "熟",
+"meaning": "〜し続ける",
+"ipa": "",
+"example": "She went on talking even after the bell rang.",
+"form": "went on talking",
+"example_ja": "彼女はベルが鳴った後も話し続けた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜しに出かける",
+"〜をやめる",
+"〜し始める"
+],
+"de": [
+"go to sleep",
+"go in for",
+"go through with"
+]
+},
+{
+"word": "go out of one's way",
+"pos": "熟",
+"meaning": "わざわざ〜する、骨を折る",
+"ipa": "",
+"example": "He went out of his way to help the new student.",
+"form": "went out of his way",
+"example_ja": "彼は新入生を助けるためにわざわざ骨を折った。",
+"level": 3,
+"derived": [],
+"dj": [
+"道に迷う",
+"道をそれて逃げる",
+"邪魔になる"
+],
+"de": [
+"get in the way",
+"lose one's way",
+"go out of control"
+]
+},
+{
+"word": "go by the name of",
+"pos": "熟",
+"meaning": "〜という名で通っている",
+"ipa": "",
+"example": "The singer goes by the name of Luna on stage.",
+"form": "goes by the name of",
+"example_ja": "その歌手は舞台ではルナという名前で通っている。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の名にちなんで行く",
+"〜の名で呼ぶことを禁じる",
+"〜の名誉を守る"
+],
+"de": [
+"go out of one's way",
+"go off",
+"go to extremes"
+]
+},
+{
+"word": "go off the rails",
+"pos": "熟",
+"meaning": "正常でなくなる、道を踏み外す",
+"ipa": "",
+"example": "His life went off the rails after he lost his job.",
+"form": "went off the rails",
+"example_ja": "仕事を失った後、彼の人生は道を踏み外した。",
+"level": 3,
+"derived": [],
+"dj": [
+"鉄道に乗って出かける",
+"脱線事故を防ぐ",
+"順調に進む"
+],
+"de": [
+"go on a diet",
+"go on a picnic",
+"go to great lengths"
+]
+},
+{
+"word": "go for a drive",
+"pos": "熟",
+"meaning": "ドライブに出かける",
+"ipa": "",
+"example": "They went for a drive along the coast on Sunday.",
+"form": "went for a drive",
+"example_ja": "彼らは日曜日に海岸沿いをドライブした。",
+"level": 1,
+"derived": [],
+"dj": [
+"散歩に出かける",
+"泳ぎに行く",
+"車を売りに行く"
+],
+"de": [
+"go for a swim",
+"go the extra mile",
+"go off the rails"
+]
+},
+{
+"word": "go shopping",
+"pos": "熟",
+"meaning": "買い物に行く",
+"ipa": "",
+"example": "My sister and I went shopping downtown yesterday.",
+"form": "went shopping",
+"example_ja": "姉と私は昨日繁華街へ買い物に行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"店を開く",
+"買い物を楽しむ",
+"店で働く"
+],
+"de": [
+"go bankrupt",
+"go wrong",
+"go crazy"
+]
+},
+{
+"word": "go to school",
+"pos": "熟",
+"meaning": "学校に通う",
+"ipa": "",
+"example": "Children in Japan go to school from the age of six.",
+"form": "go to school",
+"example_ja": "日本の子どもは6歳から学校に通う。",
+"level": 1,
+"derived": [],
+"dj": [
+"学校を建てる",
+"学校を休む",
+"学校を卒業する"
+],
+"de": [
+"go on doing",
+"go into detail",
+"go to extremes"
+]
+},
+{
+"word": "go on a picnic",
+"pos": "熟",
+"meaning": "ピクニックに出かける",
+"ipa": "",
+"example": "We went on a picnic by the lake last Sunday.",
+"form": "went on a picnic",
+"example_ja": "先週の日曜日、私たちは湖のそばへピクニックに出かけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"キャンプに出かける",
+"遠足を中止する",
+"食事を作る"
+],
+"de": [
+"go on a diet",
+"go on strike",
+"go out of business"
+]
+},
+{
+"word": "go to sleep",
+"pos": "熟",
+"meaning": "眠りにつく、寝入る",
+"ipa": "",
+"example": "The baby went to sleep right after the song.",
+"form": "went to sleep",
+"example_ja": "その赤ちゃんは歌の直後に眠りについた。",
+"level": 1,
+"derived": [],
+"dj": [
+"目を覚ます",
+"夜更かしする",
+"寝室へ行く"
+],
+"de": [
+"wake up",
+"stay up",
+"go to bed"
+]
+},
+{
+"word": "go home",
+"pos": "熟",
+"meaning": "家に帰る、帰宅する",
+"ipa": "",
+"example": "Let's go home before it starts to rain.",
+"form": "go home",
+"example_ja": "雨が降り出す前に家に帰ろう。",
+"level": 1,
+"derived": [],
+"dj": [
+"家を出る",
+"家に招く",
+"家を買う"
+],
+"de": [
+"go crazy",
+"go on",
+"go under"
+]
+},
+{
+"word": "go out for dinner",
+"pos": "熟",
+"meaning": "夕食に出かける",
+"ipa": "",
+"example": "We went out for dinner to celebrate her birthday.",
+"form": "went out for dinner",
+"example_ja": "私たちは彼女の誕生日を祝うために夕食に出かけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"夕食を作る",
+"夕食を断る",
+"夕食に遅れる"
+],
+"de": [
+"go out of fashion",
+"go to great lengths",
+"go out of control"
+]
+},
+{
+"word": "go on holiday",
+"pos": "熟",
+"meaning": "休暇に出かける",
+"ipa": "",
+"example": "They will go on holiday to Italy in August.",
+"form": "go on holiday",
+"example_ja": "彼らは8月にイタリアへ休暇に出かける。",
+"level": 2,
+"derived": [],
+"dj": [
+"休日に働く",
+"休暇を取り消す",
+"休暇から戻る"
+],
+"de": [
+"go down with",
+"go into hiding",
+"go into detail"
+]
+},
+{
+"word": "go for a swim",
+"pos": "熟",
+"meaning": "泳ぎに行く",
+"ipa": "",
+"example": "The kids went for a swim in the river.",
+"form": "went for a swim",
+"example_ja": "子どもたちは川へ泳ぎに行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"釣りに行く",
+"散歩に出かける",
+"魚を捕りに行く"
+],
+"de": [
+"go for a walk",
+"go for a drive",
+"go out of fashion"
+]
+},
+{
+"word": "go fishing",
+"pos": "熟",
+"meaning": "釣りに行く",
+"ipa": "",
+"example": "My grandfather often goes fishing on weekends.",
+"form": "goes fishing",
+"example_ja": "祖父は週末によく釣りに行く。",
+"level": 1,
+"derived": [],
+"dj": [
+"泳ぎに行く",
+"魚を買いに行く",
+"狩りに行く"
+],
+"de": [
+"go out",
+"go off",
+"go crazy"
+]
+},
+{
+"word": "go on a hike",
+"pos": "熟",
+"meaning": "ハイキングに出かける",
+"ipa": "",
+"example": "We went on a hike in the mountains last weekend.",
+"form": "went on a hike",
+"example_ja": "先週末、私たちは山へハイキングに出かけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"キャンプに出かける",
+"山登りをやめる",
+"自転車で出かける"
+],
+"de": [
+"go out of business",
+"go to great lengths",
+"go out of control"
+]
+},
+{
+"word": "go straight",
+"pos": "熟",
+"meaning": "まっすぐ行く",
+"ipa": "",
+"example": "Go straight along this street for two blocks.",
+"form": "Go straight",
+"example_ja": "この通りを2ブロックまっすぐ行ってください。",
+"level": 1,
+"derived": [],
+"dj": [
+"右に曲がる",
+"引き返す",
+"まっすぐ立つ"
+],
+"de": [
+"turn back",
+"go without",
+"go through"
+]
+},
+{
+"word": "go into business",
+"pos": "熟",
+"meaning": "事業を始める",
+"ipa": "",
+"example": "He went into business with his old friend.",
+"form": "went into business",
+"example_ja": "彼は旧友と一緒に事業を始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"仕事に出かける",
+"事業をたたむ",
+"商売を終える"
+],
+"de": [
+"go out of business",
+"go bankrupt",
+"go to waste"
+]
+},
+{
+"word": "go into hiding",
+"pos": "熟",
+"meaning": "身を隠す、潜伏する",
+"ipa": "",
+"example": "The criminal went into hiding in the mountains.",
+"form": "went into hiding",
+"example_ja": "犯人は山の中に身を隠した。",
+"level": 3,
+"derived": [],
+"dj": [
+"隠れ家から出る",
+"隠し事を打ち明ける",
+"人前に出る"
+],
+"de": [
+"come clean",
+"go to school",
+"go back to"
+]
+}
+]

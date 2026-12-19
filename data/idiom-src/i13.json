@@ -1,0 +1,2417 @@
+[
+{
+"word": "as long as",
+"pos": "熟",
+"meaning": "〜する限り、〜しさえすれば",
+"ipa": "",
+"example": "You can borrow my bike as long as you return it tomorrow.",
+"form": "as long as",
+"example_ja": "明日返してくれるなら、私の自転車を借りてもいいよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"まず第一に、そもそも",
+"〜に関係なく",
+"いつものように"
+],
+"de": [
+"in addition",
+"so as to",
+"in particular"
+]
+},
+{
+"word": "as soon as",
+"pos": "熟",
+"meaning": "〜するとすぐに",
+"ipa": "",
+"example": "Please call me as soon as you arrive at the station.",
+"form": "as soon as",
+"example_ja": "駅に着いたらすぐに私に電話してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"結局のところ、なんといっても",
+"〜に関して",
+"全体として"
+],
+"de": [
+"in fact",
+"so far",
+"in any case"
+]
+},
+{
+"word": "as well as",
+"pos": "熟",
+"meaning": "〜に加えて、〜だけでなく",
+"ipa": "",
+"example": "He speaks French as well as English and Spanish.",
+"form": "as well as",
+"example_ja": "彼は英語とスペイン語に加えてフランス語も話す。",
+"level": 1,
+"derived": [],
+"dj": [
+"さらに、加えて",
+"〜に関しては",
+"〜は言うまでもなく"
+],
+"de": [
+"as a matter of fact",
+"by far",
+"for one thing"
+]
+},
+{
+"word": "so that",
+"pos": "熟",
+"meaning": "〜するために、その結果〜",
+"ipa": "",
+"example": "I got up early so that I could catch the first train.",
+"form": "so that",
+"example_ja": "私は始発に乗れるように早く起きた。",
+"level": 1,
+"derived": [],
+"dj": [
+"実際には、それどころか",
+"〜するために",
+"〜はもちろん、まして〜ない"
+],
+"de": [
+"in conclusion",
+"no matter what",
+"on top of that"
+]
+},
+{
+"word": "in case",
+"pos": "熟",
+"meaning": "〜といけないから、万一〜の場合に備えて",
+"ipa": "",
+"example": "Take an umbrella in case it rains this afternoon.",
+"form": "in case",
+"example_ja": "今日の午後雨が降るといけないから傘を持っていきなさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"実を言うと、実際は",
+"〜するために",
+"さらに悪いことに"
+],
+"de": [
+"in short",
+"as if",
+"that is to say"
+]
+},
+{
+"word": "on the other hand",
+"pos": "熟",
+"meaning": "他方では、これに対して",
+"ipa": "",
+"example": "Cities are convenient, but on the other hand they are very noisy.",
+"form": "on the other hand",
+"example_ja": "都会は便利だが、その一方でとても騒がしい。",
+"level": 1,
+"derived": [],
+"dj": [
+"結論として、最後に",
+"今までのところ",
+"その上、さらに"
+],
+"de": [
+"in brief",
+"as though",
+"to some extent"
+]
+},
+{
+"word": "in other words",
+"pos": "熟",
+"meaning": "言い換えれば",
+"ipa": "",
+"example": "He is a bachelor, in other words, he has never been married.",
+"form": "in other words",
+"example_ja": "彼は独身、言い換えれば一度も結婚したことがない。",
+"level": 1,
+"derived": [],
+"dj": [
+"要するに、手短に言えば",
+"はるかに、断然",
+"特に"
+],
+"de": [
+"to sum up",
+"even if",
+"such as"
+]
+},
+{
+"word": "as a result",
+"pos": "熟",
+"meaning": "その結果",
+"ipa": "",
+"example": "The road was icy, and as a result many accidents happened.",
+"form": "as a result",
+"example_ja": "道路が凍っていて、その結果多くの事故が起きた。",
+"level": 1,
+"derived": [],
+"dj": [
+"手短に言えば",
+"何が〜でも",
+"いずれにせよ"
+],
+"de": [
+"first of all",
+"even though",
+"rather than"
+]
+},
+{
+"word": "as a result of",
+"pos": "熟",
+"meaning": "〜の結果として",
+"ipa": "",
+"example": "The match was cancelled as a result of the heavy snow.",
+"form": "as a result of",
+"example_ja": "大雪の結果、試合は中止になった。",
+"level": 2,
+"derived": [],
+"dj": [
+"要約すると",
+"まるで〜であるかのように",
+"一つには"
+],
+"de": [
+"at last",
+"as far as I know",
+"other than"
+]
+},
+{
+"word": "for example",
+"pos": "熟",
+"meaning": "たとえば",
+"ipa": "",
+"example": "Many countries, for example Canada, offer free language classes to immigrants.",
+"form": "for example",
+"example_ja": "多くの国、たとえばカナダは、移民に無料の語学講座を提供している。",
+"level": 1,
+"derived": [],
+"dj": [
+"まず第一に、何よりもまず",
+"まるで〜であるかのように",
+"それに加えて"
+],
+"de": [
+"at least",
+"provided that",
+"as opposed to"
+]
+},
+{
+"word": "for instance",
+"pos": "熟",
+"meaning": "たとえば",
+"ipa": "",
+"example": "Some animals, for instance bats, can see well in the dark.",
+"form": "for instance",
+"example_ja": "一部の動物、たとえばコウモリは暗闇でもよく見える。",
+"level": 1,
+"derived": [],
+"dj": [
+"ついに、とうとう",
+"たとえ〜でも",
+"すなわち、つまり"
+],
+"de": [
+"at most",
+"on condition that",
+"in comparison with"
+]
+},
+{
+"word": "to begin with",
+"pos": "熟",
+"meaning": "まず第一に、そもそも",
+"ipa": "",
+"example": "I won't buy that car; to begin with, it is far too expensive.",
+"form": "to begin with",
+"example_ja": "その車は買わない。まず第一に高すぎる。",
+"level": 2,
+"derived": [],
+"dj": [
+"少なくとも",
+"〜なのに、〜だけれども",
+"ある程度まで"
+],
+"de": [
+"in the end",
+"for the time being",
+"all the same"
+]
+},
+{
+"word": "after all",
+"pos": "熟",
+"meaning": "結局のところ、なんといっても",
+"ipa": "",
+"example": "You should forgive him; he is only a child after all.",
+"form": "after all",
+"example_ja": "彼を許してあげなさい。なんといってもまだ子どもなのだから。",
+"level": 1,
+"derived": [],
+"dj": [
+"多くても、せいぜい",
+"私の知る限りでは",
+"たとえば〜のような"
+],
+"de": [
+"in the long run",
+"for the first time",
+"even so"
+]
+},
+{
+"word": "in addition",
+"pos": "熟",
+"meaning": "さらに、加えて",
+"ipa": "",
+"example": "The hotel is cheap, and in addition it is close to the station.",
+"form": "in addition",
+"example_ja": "そのホテルは安く、さらに駅からも近い。",
+"level": 1,
+"derived": [],
+"dj": [
+"結局、最後には",
+"〜という条件で、もし〜ならば",
+"〜よりむしろ、〜ではなく"
+],
+"de": [
+"in the meantime",
+"at the same time",
+"either way"
+]
+},
+{
+"word": "in fact",
+"pos": "熟",
+"meaning": "実際には、それどころか",
+"ipa": "",
+"example": "People think he is rich, but in fact he is deeply in debt.",
+"form": "in fact",
+"example_ja": "彼は金持ちだと思われているが、実際には借金まみれだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"長い目で見れば、結局は",
+"〜という条件で",
+"〜以外の"
+],
+"de": [
+"in the first place",
+"at once",
+"in turn"
+]
+},
+{
+"word": "as a matter of fact",
+"pos": "熟",
+"meaning": "実を言うと、実際は",
+"ipa": "",
+"example": "I like this song; as a matter of fact, it is my favorite.",
+"form": "as a matter of fact",
+"example_ja": "この曲は好きだ。実を言うと一番のお気に入りだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"その間に、それまでは",
+"当分の間、さしあたり",
+"〜とは対照的に"
+],
+"de": [
+"on the contrary",
+"once in a while",
+"one after another"
+]
+},
+{
+"word": "in conclusion",
+"pos": "熟",
+"meaning": "結論として、最後に",
+"ipa": "",
+"example": "The writer says, in conclusion, that education is the key to peace.",
+"form": "in conclusion",
+"example_ja": "筆者は結論として、教育こそが平和の鍵だと述べている。",
+"level": 2,
+"derived": [],
+"dj": [
+"そもそも、まず第一に",
+"初めて",
+"〜と比べて"
+],
+"de": [
+"by contrast",
+"from now on",
+"step by step"
+]
+},
+{
+"word": "in short",
+"pos": "熟",
+"meaning": "要するに、手短に言えば",
+"ipa": "",
+"example": "The plan was costly and slow; in short, it was a failure.",
+"form": "in short",
+"example_ja": "その計画は費用がかかり遅く、要するに失敗だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"それどころか、逆に",
+"同時に、それと同時に",
+"それでも、やはり"
+],
+"de": [
+"in spite of",
+"sooner or later",
+"to a certain extent"
+]
+},
+{
+"word": "in brief",
+"pos": "熟",
+"meaning": "手短に言えば",
+"ipa": "",
+"example": "The report, in brief, says that sales have fallen sharply this year.",
+"form": "in brief",
+"example_ja": "報告書は手短に言えば、今年売上が急落したと述べている。",
+"level": 3,
+"derived": [],
+"dj": [
+"対照的に",
+"すぐに、同時に",
+"それでもなお"
+],
+"de": [
+"because of",
+"more or less",
+"for fear of"
+]
+},
+{
+"word": "to sum up",
+"pos": "熟",
+"meaning": "要約すると",
+"ipa": "",
+"example": "The teacher paused and said, to sum up, we need more practice.",
+"form": "to sum up",
+"example_ja": "先生は少し間を置き、要約すると、もっと練習が必要だと言った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜にもかかわらず",
+"ときどき",
+"どちらにしても"
+],
+"de": [
+"thanks to",
+"less and less",
+"on account of"
+]
+},
+{
+"word": "first of all",
+"pos": "熟",
+"meaning": "まず第一に、何よりもまず",
+"ipa": "",
+"example": "You should first of all wash your hands before you eat.",
+"form": "first of all",
+"example_ja": "食べる前に、まず何よりも手を洗うべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜のために、〜が原因で",
+"今後は、これからは",
+"順番に、今度は"
+],
+"de": [
+"due to",
+"as usual",
+"by means of"
+]
+},
+{
+"word": "at last",
+"pos": "熟",
+"meaning": "ついに、とうとう",
+"ipa": "",
+"example": "After a long wait, the bus at last arrived at the stop.",
+"form": "at last",
+"example_ja": "長い待ち時間の後、バスがついに停留所に到着した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜のおかげで",
+"遅かれ早かれ",
+"次々に"
+],
+"de": [
+"owing to",
+"as a whole",
+"by way of"
+]
+},
+{
+"word": "at least",
+"pos": "熟",
+"meaning": "少なくとも",
+"ipa": "",
+"example": "You should sleep at least seven hours every night.",
+"form": "at least",
+"example_ja": "毎晩少なくとも7時間は眠るべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が原因で",
+"多かれ少なかれ、およそ",
+"一歩ずつ、着実に"
+],
+"de": [
+"instead of",
+"in favor of",
+"at peace"
+]
+},
+{
+"word": "at most",
+"pos": "熟",
+"meaning": "多くても、せいぜい",
+"ipa": "",
+"example": "The repair will take two hours at most, so please wait here.",
+"form": "at most",
+"example_ja": "修理は長くてもせいぜい2時間なので、ここでお待ちください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜のせいで、〜のために",
+"ますます少なく",
+"ある程度まで"
+],
+"de": [
+"except for",
+"let alone",
+"in the case of"
+]
+},
+{
+"word": "in the end",
+"pos": "熟",
+"meaning": "結局、最後には",
+"ipa": "",
+"example": "We argued for hours, but in the end we agreed on a plan.",
+"form": "in the end",
+"example_ja": "何時間も議論したが、結局計画に合意した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の代わりに、〜しないで",
+"いつものように",
+"〜を恐れて、〜しないように"
+],
+"de": [
+"regardless of",
+"to make matters worse",
+"as a consequence"
+]
+},
+{
+"word": "in the long run",
+"pos": "熟",
+"meaning": "長い目で見れば、結局は",
+"ipa": "",
+"example": "Saving a little money each month will help you in the long run.",
+"form": "in the long run",
+"example_ja": "毎月少しずつ貯金すれば、長い目で見て役に立つ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を除いて",
+"全体として",
+"〜のために"
+],
+"de": [
+"with regard to",
+"what is more",
+"in the same way"
+]
+},
+{
+"word": "in the meantime",
+"pos": "熟",
+"meaning": "その間に、それまでは",
+"ipa": "",
+"example": "The food will be ready soon; in the meantime, please have a drink.",
+"form": "in the meantime",
+"example_ja": "料理はもうすぐできますので、それまで飲み物をどうぞ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に関係なく",
+"〜は言うまでもなく",
+"〜によって、〜を使って"
+],
+"de": [
+"as to",
+"in particular",
+"to be sure"
+]
+},
+{
+"word": "in the first place",
+"pos": "熟",
+"meaning": "そもそも、まず第一に",
+"ipa": "",
+"example": "I should not have gone there in the first place.",
+"form": "in the first place",
+"example_ja": "そもそも私はそこへ行くべきではなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に関して",
+"〜はもちろん、まして〜ない",
+"〜を経由して"
+],
+"de": [
+"in order to",
+"in any case",
+"in effect"
+]
+},
+{
+"word": "on the contrary",
+"pos": "熟",
+"meaning": "それどころか、逆に",
+"ipa": "",
+"example": "I am not angry with you; on the contrary, I am grateful.",
+"form": "on the contrary",
+"example_ja": "君に怒ってなどいない。それどころか感謝している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に関しては",
+"さらに悪いことに",
+"〜に賛成して"
+],
+"de": [
+"so as to",
+"for one thing",
+"in reality"
+]
+},
+{
+"word": "by contrast",
+"pos": "熟",
+"meaning": "対照的に",
+"ipa": "",
+"example": "The north is cold; by contrast, the south is warm all year.",
+"form": "by contrast",
+"example_ja": "北部は寒いが、対照的に南部は一年中暖かい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜するために",
+"その上、さらに",
+"〜の場合には、〜に関しては"
+],
+"de": [
+"so far",
+"on top of that",
+"by accident"
+]
+},
+{
+"word": "in spite of",
+"pos": "熟",
+"meaning": "〜にもかかわらず",
+"ipa": "",
+"example": "They went hiking in spite of the bad weather.",
+"form": "in spite of",
+"example_ja": "彼らは悪天候にもかかわらずハイキングに出かけた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜するために",
+"特に",
+"その結果として"
+],
+"de": [
+"by far",
+"that is to say",
+"on purpose"
+]
+},
+{
+"word": "because of",
+"pos": "熟",
+"meaning": "〜のために、〜が原因で",
+"ipa": "",
+"example": "The train was late because of the heavy rain.",
+"form": "because of",
+"example_ja": "大雨のために電車が遅れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"今までのところ",
+"いずれにせよ",
+"同じように"
+],
+"de": [
+"no matter what",
+"to some extent",
+"in advance"
+]
+},
+{
+"word": "thanks to",
+"pos": "熟",
+"meaning": "〜のおかげで",
+"ipa": "",
+"example": "We finished early thanks to your kind help.",
+"form": "thanks to",
+"example_ja": "あなたの親切な助けのおかげで私たちは早く終えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"はるかに、断然",
+"一つには",
+"確かに"
+],
+"de": [
+"as if",
+"such as",
+"on time"
+]
+},
+{
+"word": "due to",
+"pos": "熟",
+"meaning": "〜が原因で",
+"ipa": "",
+"example": "The flight was delayed due to a technical problem.",
+"form": "due to",
+"example_ja": "その便は技術的な問題のために遅れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"何が〜でも",
+"それに加えて",
+"事実上、実質的には"
+],
+"de": [
+"as though",
+"rather than",
+"in time"
+]
+},
+{
+"word": "owing to",
+"pos": "熟",
+"meaning": "〜のせいで、〜のために",
+"ipa": "",
+"example": "The festival was postponed owing to a typhoon.",
+"form": "owing to",
+"example_ja": "祭りは台風のせいで延期された。",
+"level": 3,
+"derived": [],
+"dj": [
+"まるで〜であるかのように",
+"すなわち、つまり",
+"実際には"
+],
+"de": [
+"even if",
+"other than",
+"in the past"
+]
+},
+{
+"word": "instead of",
+"pos": "熟",
+"meaning": "〜の代わりに、〜しないで",
+"ipa": "",
+"example": "She walked to school instead of taking the bus.",
+"form": "instead of",
+"example_ja": "彼女はバスに乗らずに歩いて学校へ行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"まるで〜であるかのように",
+"ある程度まで",
+"偶然に"
+],
+"de": [
+"even though",
+"as opposed to",
+"in the future"
+]
+},
+{
+"word": "except for",
+"pos": "熟",
+"meaning": "〜を除いて",
+"ipa": "",
+"example": "The shop is open every day except for Sunday.",
+"form": "except for",
+"example_ja": "その店は日曜日を除いて毎日開いている。",
+"level": 1,
+"derived": [],
+"dj": [
+"たとえ〜でも",
+"たとえば〜のような",
+"わざと"
+],
+"de": [
+"as far as I know",
+"in comparison with",
+"at the moment"
+]
+},
+{
+"word": "regardless of",
+"pos": "熟",
+"meaning": "〜に関係なく",
+"ipa": "",
+"example": "The club welcomes everyone regardless of age or experience.",
+"form": "regardless of",
+"example_ja": "そのクラブは年齢や経験に関係なく誰でも歓迎する。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜なのに、〜だけれども",
+"〜よりむしろ、〜ではなく",
+"前もって"
+],
+"de": [
+"provided that",
+"all the same",
+"for a while"
+]
+},
+{
+"word": "with regard to",
+"pos": "熟",
+"meaning": "〜に関して",
+"ipa": "",
+"example": "I am writing with regard to your recent order.",
+"form": "with regard to",
+"example_ja": "あなたの最近のご注文に関してご連絡しています。",
+"level": 3,
+"derived": [],
+"dj": [
+"私の知る限りでは",
+"〜以外の",
+"時間通りに"
+],
+"de": [
+"on condition that",
+"even so",
+"in a hurry"
+]
+},
+{
+"word": "as to",
+"pos": "熟",
+"meaning": "〜に関しては",
+"ipa": "",
+"example": "There is no doubt as to his honesty.",
+"form": "as to",
+"example_ja": "彼の正直さについては疑いの余地がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜という条件で、もし〜ならば",
+"〜とは対照的に",
+"間に合って"
+],
+"de": [
+"for the time being",
+"for sure",
+"as opposed to"
+]
+},
+{
+"word": "in order to",
+"pos": "熟",
+"meaning": "〜するために",
+"ipa": "",
+"example": "He saved money in order to travel around Europe.",
+"form": "in order to",
+"example_ja": "彼はヨーロッパを旅行するためにお金を貯めた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜という条件で",
+"〜と比べて",
+"過去に、以前は"
+],
+"de": [
+"for the first time",
+"in turn",
+"in public"
+]
+},
+{
+"word": "so as to",
+"pos": "熟",
+"meaning": "〜するために",
+"ipa": "",
+"example": "Speak slowly so as to be understood by everyone.",
+"form": "so as to",
+"example_ja": "みんなに理解されるようにゆっくり話しなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"当分の間、さしあたり",
+"それでも、やはり",
+"将来は"
+],
+"de": [
+"at the same time",
+"one after another",
+"in private"
+]
+},
+{
+"word": "so far",
+"pos": "熟",
+"meaning": "今までのところ",
+"ipa": "",
+"example": "I have read three chapters so far, and they are all good.",
+"form": "so far",
+"example_ja": "今までに3章読んだが、どれも面白い。",
+"level": 1,
+"derived": [],
+"dj": [
+"初めて",
+"それでもなお",
+"今のところ、ちょうど今"
+],
+"de": [
+"at once",
+"step by step",
+"so that"
+]
+},
+{
+"word": "by far",
+"pos": "熟",
+"meaning": "はるかに、断然",
+"ipa": "",
+"example": "This is by far the best movie I have seen this year.",
+"form": "by far",
+"example_ja": "これは今年見た中で断然一番いい映画だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"同時に、それと同時に",
+"どちらにしても",
+"しばらくの間"
+],
+"de": [
+"once in a while",
+"to a certain extent",
+"in other respects"
+]
+},
+{
+"word": "no matter what",
+"pos": "熟",
+"meaning": "何が〜でも",
+"ipa": "",
+"example": "I will support you no matter what happens.",
+"form": "no matter what",
+"example_ja": "何が起きても私はあなたを支える。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐに、同時に",
+"順番に、今度は",
+"急いで"
+],
+"de": [
+"from now on",
+"for fear of",
+"on average"
+]
+},
+{
+"word": "as if",
+"pos": "熟",
+"meaning": "まるで〜であるかのように",
+"ipa": "",
+"example": "He talks as if he knew everything about the case.",
+"form": "as if",
+"example_ja": "彼はまるでその事件の全てを知っているかのように話す。",
+"level": 2,
+"derived": [],
+"dj": [
+"ときどき",
+"次々に",
+"確実に"
+],
+"de": [
+"sooner or later",
+"on account of",
+"in total"
+]
+},
+{
+"word": "as though",
+"pos": "熟",
+"meaning": "まるで〜であるかのように",
+"ipa": "",
+"example": "She looked as though she had seen a ghost.",
+"form": "as though",
+"example_ja": "彼女はまるで幽霊を見たかのような顔をしていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"今後は、これからは",
+"一歩ずつ、着実に",
+"公の場で、人前で"
+],
+"de": [
+"more or less",
+"by means of",
+"in the middle of"
+]
+},
+{
+"word": "even if",
+"pos": "熟",
+"meaning": "たとえ〜でも",
+"ipa": "",
+"example": "I will go out even if it rains tomorrow.",
+"form": "even if",
+"example_ja": "たとえ明日雨でも私は出かける。",
+"level": 1,
+"derived": [],
+"dj": [
+"遅かれ早かれ",
+"ある程度まで",
+"内密に、非公開で"
+],
+"de": [
+"less and less",
+"by way of",
+"at the beginning of"
+]
+},
+{
+"word": "even though",
+"pos": "熟",
+"meaning": "〜なのに、〜だけれども",
+"ipa": "",
+"example": "He went to work even though he had a high fever.",
+"form": "even though",
+"example_ja": "彼は高熱があるのに仕事に行った。",
+"level": 1,
+"derived": [],
+"dj": [
+"多かれ少なかれ、およそ",
+"〜を恐れて、〜しないように",
+"少なくとも今のところは"
+],
+"de": [
+"as usual",
+"in favor of",
+"as long as"
+]
+},
+{
+"word": "as far as I know",
+"pos": "熟",
+"meaning": "私の知る限りでは",
+"ipa": "",
+"example": "He is, as far as I know, still living in Osaka.",
+"form": "as far as I know",
+"example_ja": "私の知る限り、彼はまだ大阪に住んでいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"ますます少なく",
+"〜のために",
+"他の点では"
+],
+"de": [
+"as a whole",
+"in the case of",
+"as soon as"
+]
+},
+{
+"word": "provided that",
+"pos": "熟",
+"meaning": "〜という条件で、もし〜ならば",
+"ipa": "",
+"example": "You may go out provided that you are back by nine.",
+"form": "provided that",
+"example_ja": "9時までに戻るなら外出してもよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"いつものように",
+"〜によって、〜を使って",
+"平均して"
+],
+"de": [
+"not to mention",
+"as a consequence",
+"as well as"
+]
+},
+{
+"word": "on condition that",
+"pos": "熟",
+"meaning": "〜という条件で",
+"ipa": "",
+"example": "He lent me the car on condition that I drive carefully.",
+"form": "on condition that",
+"example_ja": "彼は慎重に運転するという条件で私に車を貸してくれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"全体として",
+"〜を経由して",
+"合計で"
+],
+"de": [
+"let alone",
+"in the same way",
+"so that"
+]
+},
+{
+"word": "for the time being",
+"pos": "熟",
+"meaning": "当分の間、さしあたり",
+"ipa": "",
+"example": "You can stay here for the time being until you find a flat.",
+"form": "for the time being",
+"example_ja": "アパートが見つかるまで、当分ここにいていいよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜は言うまでもなく",
+"〜に賛成して",
+"〜の最中に"
+],
+"de": [
+"to make matters worse",
+"to be sure",
+"in case"
+]
+},
+{
+"word": "for the first time",
+"pos": "熟",
+"meaning": "初めて",
+"ipa": "",
+"example": "I saw snow for the first time when I was ten.",
+"form": "for the first time",
+"example_ja": "私は10歳のときに初めて雪を見た。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜はもちろん、まして〜ない",
+"〜の場合には、〜に関しては",
+"〜の初めに"
+],
+"de": [
+"what is more",
+"in effect",
+"on the other hand"
+]
+},
+{
+"word": "at the same time",
+"pos": "熟",
+"meaning": "同時に、それと同時に",
+"ipa": "",
+"example": "The two runners reached the goal at the same time.",
+"form": "at the same time",
+"example_ja": "2人のランナーは同時にゴールした。",
+"level": 1,
+"derived": [],
+"dj": [
+"さらに悪いことに",
+"その結果として",
+"〜する限り、〜しさえすれば"
+],
+"de": [
+"in particular",
+"in reality",
+"in other words"
+]
+},
+{
+"word": "at once",
+"pos": "熟",
+"meaning": "すぐに、同時に",
+"ipa": "",
+"example": "You must leave this building at once.",
+"form": "at once",
+"example_ja": "すぐにこの建物から出なければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"その上、さらに",
+"同じように",
+"〜するとすぐに"
+],
+"de": [
+"in any case",
+"by accident",
+"as a result"
+]
+},
+{
+"word": "once in a while",
+"pos": "熟",
+"meaning": "ときどき",
+"ipa": "",
+"example": "I go to the movies once in a while with my sister.",
+"form": "once in a while",
+"example_ja": "私はときどき姉と映画に行く。",
+"level": 2,
+"derived": [],
+"dj": [
+"特に",
+"確かに",
+"〜に加えて、〜だけでなく"
+],
+"de": [
+"for one thing",
+"on purpose",
+"as a result of"
+]
+},
+{
+"word": "from now on",
+"pos": "熟",
+"meaning": "今後は、これからは",
+"ipa": "",
+"example": "I will study harder from now on to pass the exam.",
+"form": "from now on",
+"example_ja": "試験に受かるために、これからはもっと一生懸命勉強する。",
+"level": 1,
+"derived": [],
+"dj": [
+"いずれにせよ",
+"事実上、実質的には",
+"〜するために、その結果〜"
+],
+"de": [
+"on top of that",
+"in advance",
+"for example"
+]
+},
+{
+"word": "sooner or later",
+"pos": "熟",
+"meaning": "遅かれ早かれ",
+"ipa": "",
+"example": "The truth will come out sooner or later.",
+"form": "sooner or later",
+"example_ja": "真実は遅かれ早かれ明らかになる。",
+"level": 2,
+"derived": [],
+"dj": [
+"一つには",
+"実際には",
+"〜といけないから、万一〜の場合に備えて"
+],
+"de": [
+"that is to say",
+"on time",
+"for instance"
+]
+},
+{
+"word": "more or less",
+"pos": "熟",
+"meaning": "多かれ少なかれ、およそ",
+"ipa": "",
+"example": "The job is more or less finished, so we can relax now.",
+"form": "more or less",
+"example_ja": "仕事はほぼ終わったので、もう一息つける。",
+"level": 2,
+"derived": [],
+"dj": [
+"それに加えて",
+"偶然に",
+"他方では、これに対して"
+],
+"de": [
+"to some extent",
+"in time",
+"to begin with"
+]
+},
+{
+"word": "less and less",
+"pos": "熟",
+"meaning": "ますます少なく",
+"ipa": "",
+"example": "He eats less and less as he gets older.",
+"form": "less and less",
+"example_ja": "彼は年を取るにつれてますます食べなくなっている。",
+"level": 3,
+"derived": [],
+"dj": [
+"すなわち、つまり",
+"わざと",
+"言い換えれば"
+],
+"de": [
+"such as",
+"in the past",
+"after all"
+]
+},
+{
+"word": "as usual",
+"pos": "熟",
+"meaning": "いつものように",
+"ipa": "",
+"example": "She got up at six as usual and made breakfast.",
+"form": "as usual",
+"example_ja": "彼女はいつものように6時に起きて朝食を作った。",
+"level": 1,
+"derived": [],
+"dj": [
+"ある程度まで",
+"前もって",
+"その結果"
+],
+"de": [
+"rather than",
+"in the future",
+"in addition"
+]
+},
+{
+"word": "as a whole",
+"pos": "熟",
+"meaning": "全体として",
+"ipa": "",
+"example": "The class as a whole did well on the final test.",
+"form": "as a whole",
+"example_ja": "クラス全体として期末テストの出来はよかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"たとえば〜のような",
+"時間通りに",
+"〜の結果として"
+],
+"de": [
+"other than",
+"at the moment",
+"in fact"
+]
+},
+{
+"word": "not to mention",
+"pos": "熟",
+"meaning": "〜は言うまでもなく",
+"ipa": "",
+"example": "She speaks German, not to mention French and Italian.",
+"form": "not to mention",
+"example_ja": "彼女はフランス語とイタリア語は言うまでもなく、ドイツ語も話す。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜よりむしろ、〜ではなく",
+"間に合って",
+"たとえば"
+],
+"de": [
+"as opposed to",
+"for a while",
+"not at all"
+]
+},
+{
+"word": "let alone",
+"pos": "熟",
+"meaning": "〜はもちろん、まして〜ない",
+"ipa": "",
+"example": "He cannot swim, let alone dive from that high cliff.",
+"form": "let alone",
+"example_ja": "彼は泳げないのだから、あの高い崖から飛び込むなどなおさらだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜以外の",
+"過去に、以前は",
+"たとえば"
+],
+"de": [
+"in comparison with",
+"in a hurry",
+"let on"
+]
+},
+{
+"word": "to make matters worse",
+"pos": "熟",
+"meaning": "さらに悪いことに",
+"ipa": "",
+"example": "It was late, and to make matters worse, it began to snow.",
+"form": "to make matters worse",
+"example_ja": "遅い時間で、さらに悪いことに雪が降り出した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜とは対照的に",
+"将来は",
+"まず第一に、そもそも"
+],
+"de": [
+"all the same",
+"for sure",
+"in short"
+]
+},
+{
+"word": "what is more",
+"pos": "熟",
+"meaning": "その上、さらに",
+"ipa": "",
+"example": "He is smart, and what is more, he works very hard.",
+"form": "what is more",
+"example_ja": "彼は賢く、その上とてもよく働く。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と比べて",
+"今のところ、ちょうど今",
+"結局のところ、なんといっても"
+],
+"de": [
+"even so",
+"in public",
+"in brief"
+]
+},
+{
+"word": "in particular",
+"pos": "熟",
+"meaning": "特に",
+"ipa": "",
+"example": "I love fruit, in particular strawberries and peaches.",
+"form": "in particular",
+"example_ja": "私は果物、特にイチゴと桃が大好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"それでも、やはり",
+"しばらくの間",
+"さらに、加えて"
+],
+"de": [
+"either way",
+"in private",
+"to sum up"
+]
+},
+{
+"word": "in any case",
+"pos": "熟",
+"meaning": "いずれにせよ",
+"ipa": "",
+"example": "I may be late, but in any case I will come.",
+"form": "in any case",
+"example_ja": "遅れるかもしれないが、いずれにせよ行く。",
+"level": 2,
+"derived": [],
+"dj": [
+"それでもなお",
+"急いで",
+"実際には、それどころか"
+],
+"de": [
+"in turn",
+"at least for now",
+"first of all"
+]
+},
+{
+"word": "for one thing",
+"pos": "熟",
+"meaning": "一つには",
+"ipa": "",
+"example": "I cannot go; for one thing, I have no money.",
+"form": "for one thing",
+"example_ja": "私は行けない。一つには、お金がないからだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"どちらにしても",
+"確実に",
+"実を言うと、実際は"
+],
+"de": [
+"one after another",
+"in other respects",
+"at last"
+]
+},
+{
+"word": "on top of that",
+"pos": "熟",
+"meaning": "それに加えて",
+"ipa": "",
+"example": "The room was small, and on top of that, it was dirty.",
+"form": "on top of that",
+"example_ja": "部屋は狭く、それに加えて汚かった。",
+"level": 3,
+"derived": [],
+"dj": [
+"順番に、今度は",
+"公の場で、人前で",
+"結論として、最後に"
+],
+"de": [
+"step by step",
+"on average",
+"at least"
+]
+},
+{
+"word": "that is to say",
+"pos": "熟",
+"meaning": "すなわち、つまり",
+"ipa": "",
+"example": "He was born in the Year of the Dog, that is to say, in 1994.",
+"form": "that is to say",
+"example_ja": "彼は戌年、つまり1994年生まれだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"次々に",
+"内密に、非公開で",
+"要するに、手短に言えば"
+],
+"de": [
+"to a certain extent",
+"in total",
+"at most"
+]
+},
+{
+"word": "to some extent",
+"pos": "熟",
+"meaning": "ある程度まで",
+"ipa": "",
+"example": "What he says is true to some extent.",
+"form": "to some extent",
+"example_ja": "彼の言うことはある程度は本当だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"一歩ずつ、着実に",
+"少なくとも今のところは",
+"手短に言えば"
+],
+"de": [
+"for fear of",
+"in the middle of",
+"in the end"
+]
+},
+{
+"word": "such as",
+"pos": "熟",
+"meaning": "たとえば〜のような",
+"ipa": "",
+"example": "I like winter sports such as skiing and snowboarding.",
+"form": "such as",
+"example_ja": "私はスキーやスノーボードのようなウィンタースポーツが好きだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"ある程度まで",
+"他の点では",
+"要約すると"
+],
+"de": [
+"on account of",
+"at the beginning of",
+"in the long run"
+]
+},
+{
+"word": "rather than",
+"pos": "熟",
+"meaning": "〜よりむしろ、〜ではなく",
+"ipa": "",
+"example": "She chose to walk rather than wait for the late bus.",
+"form": "rather than",
+"example_ja": "彼女は遅れているバスを待たずに歩くことにした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を恐れて、〜しないように",
+"平均して",
+"まず第一に、何よりもまず"
+],
+"de": [
+"by means of",
+"as long as",
+"in the meantime"
+]
+},
+{
+"word": "other than",
+"pos": "熟",
+"meaning": "〜以外の",
+"ipa": "",
+"example": "I have no friends other than you in this town.",
+"form": "other than",
+"example_ja": "この町にあなた以外の友達はいない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜のために",
+"合計で",
+"ついに、とうとう"
+],
+"de": [
+"by way of",
+"as soon as",
+"in the first place"
+]
+},
+{
+"word": "as opposed to",
+"pos": "熟",
+"meaning": "〜とは対照的に",
+"ipa": "",
+"example": "He likes classical music, as opposed to his sister who likes rock.",
+"form": "as opposed to",
+"example_ja": "彼はクラシック好きで、ロック好きの妹とは対照的だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜によって、〜を使って",
+"〜の最中に",
+"少なくとも"
+],
+"de": [
+"in favor of",
+"as well as",
+"on the contrary"
+]
+},
+{
+"word": "in comparison with",
+"pos": "熟",
+"meaning": "〜と比べて",
+"ipa": "",
+"example": "Prices here are low in comparison with those in Tokyo.",
+"form": "in comparison with",
+"example_ja": "ここの物価は東京と比べて低い。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を経由して",
+"〜の初めに",
+"多くても、せいぜい"
+],
+"de": [
+"in the case of",
+"so that",
+"by contrast"
+]
+},
+{
+"word": "all the same",
+"pos": "熟",
+"meaning": "それでも、やはり",
+"ipa": "",
+"example": "It was raining; all the same, we decided to go out.",
+"form": "all the same",
+"example_ja": "雨だったが、それでも私たちは出かけることにした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に賛成して",
+"〜する限り、〜しさえすれば",
+"結局、最後には"
+],
+"de": [
+"as a consequence",
+"in case",
+"in spite of"
+]
+},
+{
+"word": "even so",
+"pos": "熟",
+"meaning": "それでもなお",
+"ipa": "",
+"example": "The test was hard; even so, most students passed it.",
+"form": "even so",
+"example_ja": "試験は難しかったが、それでもほとんどの生徒が合格した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の場合には、〜に関しては",
+"〜するとすぐに",
+"長い目で見れば、結局は"
+],
+"de": [
+"in the same way",
+"on the other hand",
+"because of"
+]
+},
+{
+"word": "either way",
+"pos": "熟",
+"meaning": "どちらにしても",
+"ipa": "",
+"example": "We can walk or take a taxi; either way is fine.",
+"form": "either way",
+"example_ja": "歩いてもタクシーに乗ってもいい。どちらでも構わない。",
+"level": 2,
+"derived": [],
+"dj": [
+"その結果として",
+"〜に加えて、〜だけでなく",
+"その間に、それまでは"
+],
+"de": [
+"to be sure",
+"in other words",
+"thanks to"
+]
+},
+{
+"word": "in turn",
+"pos": "熟",
+"meaning": "順番に、今度は",
+"ipa": "",
+"example": "Each student spoke in turn about their summer plans.",
+"form": "in turn",
+"example_ja": "生徒たちは順番に夏の計画について話した。",
+"level": 2,
+"derived": [],
+"dj": [
+"同じように",
+"〜するために、その結果〜",
+"そもそも、まず第一に"
+],
+"de": [
+"in effect",
+"as a result",
+"due to"
+]
+},
+{
+"word": "one after another",
+"pos": "熟",
+"meaning": "次々に",
+"ipa": "",
+"example": "The guests arrived one after another until the room was full.",
+"form": "one after another",
+"example_ja": "客が次々に到着し、部屋はいっぱいになった。",
+"level": 2,
+"derived": [],
+"dj": [
+"確かに",
+"〜といけないから、万一〜の場合に備えて",
+"それどころか、逆に"
+],
+"de": [
+"in reality",
+"as a result of",
+"owing to"
+]
+},
+{
+"word": "step by step",
+"pos": "熟",
+"meaning": "一歩ずつ、着実に",
+"ipa": "",
+"example": "Learn the rules step by step and you will improve.",
+"form": "step by step",
+"example_ja": "ルールを一歩ずつ学べば上達するよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"事実上、実質的には",
+"他方では、これに対して",
+"対照的に"
+],
+"de": [
+"by accident",
+"for example",
+"instead of"
+]
+},
+{
+"word": "to a certain extent",
+"pos": "熟",
+"meaning": "ある程度まで",
+"ipa": "",
+"example": "I agree with you to a certain extent.",
+"form": "to a certain extent",
+"example_ja": "私はある程度まであなたに同意する。",
+"level": 3,
+"derived": [],
+"dj": [
+"実際には",
+"言い換えれば",
+"〜にもかかわらず"
+],
+"de": [
+"on purpose",
+"for instance",
+"except for"
+]
+},
+{
+"word": "for fear of",
+"pos": "熟",
+"meaning": "〜を恐れて、〜しないように",
+"ipa": "",
+"example": "He spoke quietly for fear of waking the baby.",
+"form": "for fear of",
+"example_ja": "彼は赤ちゃんを起こさないように静かに話した。",
+"level": 3,
+"derived": [],
+"dj": [
+"偶然に",
+"その結果",
+"〜のために、〜が原因で"
+],
+"de": [
+"in advance",
+"to begin with",
+"regardless of"
+]
+},
+{
+"word": "on account of",
+"pos": "熟",
+"meaning": "〜のために",
+"ipa": "",
+"example": "The game was stopped on account of the thick fog.",
+"form": "on account of",
+"example_ja": "濃い霧のため試合は中断された。",
+"level": 3,
+"derived": [],
+"dj": [
+"わざと",
+"〜の結果として",
+"〜のおかげで"
+],
+"de": [
+"on time",
+"after all",
+"with regard to"
+]
+},
+{
+"word": "by means of",
+"pos": "熟",
+"meaning": "〜によって、〜を使って",
+"ipa": "",
+"example": "They crossed the river by means of a small boat.",
+"form": "by means of",
+"example_ja": "彼らは小さな船を使って川を渡った。",
+"level": 3,
+"derived": [],
+"dj": [
+"前もって",
+"たとえば",
+"〜が原因で"
+],
+"de": [
+"in addition",
+"as to",
+"by way of"
+]
+},
+{
+"word": "by way of",
+"pos": "熟",
+"meaning": "〜を経由して",
+"ipa": "",
+"example": "We flew to Rome by way of Paris.",
+"form": "by way of",
+"example_ja": "私たちはパリ経由でローマへ飛んだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"時間通りに",
+"たとえば",
+"〜のせいで、〜のために"
+],
+"de": [
+"in the past",
+"in fact",
+"in order to"
+]
+},
+{
+"word": "in favor of",
+"pos": "熟",
+"meaning": "〜に賛成して",
+"ipa": "",
+"example": "Most people were in favor of the new plan.",
+"form": "in favor of",
+"example_ja": "ほとんどの人が新しい計画に賛成だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"間に合って",
+"まず第一に、そもそも",
+"〜の代わりに、〜しないで"
+],
+"de": [
+"in the future",
+"as a matter of fact",
+"so as to"
+]
+},
+{
+"word": "in the case of",
+"pos": "熟",
+"meaning": "〜の場合には、〜に関しては",
+"ipa": "",
+"example": "The rule is strict in the case of foreign students.",
+"form": "in the case of",
+"example_ja": "その規則は留学生の場合には厳しい。",
+"level": 3,
+"derived": [],
+"dj": [
+"過去に、以前は",
+"結局のところ、なんといっても",
+"〜を除いて"
+],
+"de": [
+"at the moment",
+"so far",
+"in the habit of"
+]
+},
+{
+"word": "as a consequence",
+"pos": "熟",
+"meaning": "その結果として",
+"ipa": "",
+"example": "He ignored the warning and, as a consequence, lost his job.",
+"form": "as a consequence",
+"example_ja": "彼は警告を無視し、その結果として職を失った。",
+"level": 3,
+"derived": [],
+"dj": [
+"将来は",
+"さらに、加えて",
+"〜に関係なく"
+],
+"de": [
+"for a while",
+"in short",
+"by far"
+]
+},
+{
+"word": "in the same way",
+"pos": "熟",
+"meaning": "同じように",
+"ipa": "",
+"example": "Bees and ants work in the same way as a team.",
+"form": "in the same way",
+"example_ja": "ハチとアリは同じようにチームとして働く。",
+"level": 2,
+"derived": [],
+"dj": [
+"今のところ、ちょうど今",
+"実際には、それどころか",
+"〜に関して"
+],
+"de": [
+"in a hurry",
+"in brief",
+"no matter what"
+]
+},
+{
+"word": "to be sure",
+"pos": "熟",
+"meaning": "確かに",
+"ipa": "",
+"example": "The plan is, to be sure, risky, but it may work.",
+"form": "to be sure",
+"example_ja": "その計画は確かに危険だが、うまくいくかもしれない。",
+"level": 3,
+"derived": [],
+"dj": [
+"しばらくの間",
+"実を言うと、実際は",
+"〜に関しては"
+],
+"de": [
+"to sum up",
+"as if",
+"to some degree"
+]
+},
+{
+"word": "in effect",
+"pos": "熟",
+"meaning": "事実上、実質的には",
+"ipa": "",
+"example": "The new rule in effect bans all cars from the center.",
+"form": "in effect",
+"example_ja": "その新しい規則は事実上、すべての車を中心部から締め出す。",
+"level": 3,
+"derived": [],
+"dj": [
+"急いで",
+"結論として、最後に",
+"〜するために"
+],
+"de": [
+"in public",
+"first of all",
+"as though"
+]
+},
+{
+"word": "in reality",
+"pos": "熟",
+"meaning": "実際には",
+"ipa": "",
+"example": "He looks calm, but in reality he is very nervous.",
+"form": "in reality",
+"example_ja": "彼は落ち着いて見えるが、実際はとても緊張している。",
+"level": 2,
+"derived": [],
+"dj": [
+"確実に",
+"要するに、手短に言えば",
+"〜するために"
+],
+"de": [
+"in private",
+"at last",
+"even if"
+]
+},
+{
+"word": "by accident",
+"pos": "熟",
+"meaning": "偶然に",
+"ipa": "",
+"example": "I met my old teacher by accident at the library.",
+"form": "by accident",
+"example_ja": "私は図書館で偶然、昔の先生に会った。",
+"level": 1,
+"derived": [],
+"dj": [
+"公の場で、人前で",
+"手短に言えば",
+"今までのところ"
+],
+"de": [
+"at least for now",
+"at least",
+"even though"
+]
+},
+{
+"word": "on purpose",
+"pos": "熟",
+"meaning": "わざと",
+"ipa": "",
+"example": "I think he broke the cup on purpose.",
+"form": "on purpose",
+"example_ja": "彼はわざとそのカップを割ったのだと思う。",
+"level": 1,
+"derived": [],
+"dj": [
+"内密に、非公開で",
+"要約すると",
+"はるかに、断然"
+],
+"de": [
+"in other respects",
+"at most",
+"as far as I know"
+]
+},
+{
+"word": "in advance",
+"pos": "熟",
+"meaning": "前もって",
+"ipa": "",
+"example": "Please book the tickets well in advance.",
+"form": "in advance",
+"example_ja": "チケットはかなり前もって予約してください。",
+"level": 1,
+"derived": [],
+"dj": [
+"少なくとも今のところは",
+"まず第一に、何よりもまず",
+"何が〜でも"
+],
+"de": [
+"on average",
+"in the end",
+"provided that"
+]
+},
+{
+"word": "on time",
+"pos": "熟",
+"meaning": "時間通りに",
+"ipa": "",
+"example": "The train arrived on time despite the snow.",
+"form": "on time",
+"example_ja": "雪にもかかわらず電車は時間通りに到着した。",
+"level": 1,
+"derived": [],
+"dj": [
+"他の点では",
+"ついに、とうとう",
+"まるで〜であるかのように"
+],
+"de": [
+"in total",
+"in the long run",
+"on condition that"
+]
+},
+{
+"word": "in time",
+"pos": "熟",
+"meaning": "間に合って",
+"ipa": "",
+"example": "We got to the airport just in time for the flight.",
+"form": "in time",
+"example_ja": "私たちはちょうど飛行機に間に合って空港に着いた。",
+"level": 1,
+"derived": [],
+"dj": [
+"平均して",
+"少なくとも",
+"まるで〜であるかのように"
+],
+"de": [
+"in the middle of",
+"in the meantime",
+"for the time being"
+]
+},
+{
+"word": "in the past",
+"pos": "熟",
+"meaning": "過去に、以前は",
+"ipa": "",
+"example": "Many people in the past believed the earth was flat.",
+"form": "in the past",
+"example_ja": "昔は多くの人が地球は平らだと信じていた。",
+"level": 1,
+"derived": [],
+"dj": [
+"合計で",
+"多くても、せいぜい",
+"たとえ〜でも"
+],
+"de": [
+"at the beginning of",
+"in the first place",
+"for the first time"
+]
+},
+{
+"word": "in the future",
+"pos": "熟",
+"meaning": "将来は",
+"ipa": "",
+"example": "I hope to work abroad in the future.",
+"form": "in the future",
+"example_ja": "私は将来、海外で働きたいと思っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の最中に",
+"結局、最後には",
+"〜なのに、〜だけれども"
+],
+"de": [
+"as long as",
+"on the contrary",
+"at the same time"
+]
+},
+{
+"word": "at the moment",
+"pos": "熟",
+"meaning": "今のところ、ちょうど今",
+"ipa": "",
+"example": "My father is out at the moment, so please call later.",
+"form": "at the moment",
+"example_ja": "父は今外出中なので、後でお電話ください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の初めに",
+"長い目で見れば、結局は",
+"私の知る限りでは"
+],
+"de": [
+"as soon as",
+"by contrast",
+"at once"
+]
+},
+{
+"word": "for a while",
+"pos": "熟",
+"meaning": "しばらくの間",
+"ipa": "",
+"example": "Let us rest here for a while before we go on.",
+"form": "for a while",
+"example_ja": "先へ進む前にここでしばらく休もう。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜する限り、〜しさえすれば",
+"その間に、それまでは",
+"〜という条件で、もし〜ならば"
+],
+"de": [
+"as well as",
+"in spite of",
+"once in a while"
+]
+},
+{
+"word": "in a hurry",
+"pos": "熟",
+"meaning": "急いで",
+"ipa": "",
+"example": "She left the house in a hurry and forgot her phone.",
+"form": "in a hurry",
+"example_ja": "彼女は急いで家を出て、携帯を忘れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜するとすぐに",
+"そもそも、まず第一に",
+"〜という条件で"
+],
+"de": [
+"so that",
+"because of",
+"from now on"
+]
+},
+{
+"word": "for sure",
+"pos": "熟",
+"meaning": "確実に",
+"ipa": "",
+"example": "I cannot say for sure when the meeting will end.",
+"form": "for sure",
+"example_ja": "会議がいつ終わるか、確実には言えない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に加えて、〜だけでなく",
+"それどころか、逆に",
+"当分の間、さしあたり"
+],
+"de": [
+"in case",
+"thanks to",
+"sooner or later"
+]
+},
+{
+"word": "in public",
+"pos": "熟",
+"meaning": "公の場で、人前で",
+"ipa": "",
+"example": "You should not shout at your children in public.",
+"form": "in public",
+"example_ja": "人前で子どもを怒鳴るべきではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するために、その結果〜",
+"対照的に",
+"初めて"
+],
+"de": [
+"on the other hand",
+"due to",
+"more or less"
+]
+},
+{
+"word": "in private",
+"pos": "熟",
+"meaning": "内密に、非公開で",
+"ipa": "",
+"example": "The two leaders talked in private for an hour.",
+"form": "in private",
+"example_ja": "2人の指導者は1時間、非公開で話し合った。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜といけないから、万一〜の場合に備えて",
+"〜にもかかわらず",
+"同時に、それと同時に"
+],
+"de": [
+"in other words",
+"owing to",
+"less and less"
+]
+},
+{
+"word": "at least for now",
+"pos": "熟",
+"meaning": "少なくとも今のところは",
+"ipa": "",
+"example": "The weather is fine at least for now, so let us start.",
+"form": "at least for now",
+"example_ja": "天気は少なくとも今のところは良いので、始めよう。",
+"level": 3,
+"derived": [],
+"dj": [
+"他方では、これに対して",
+"〜のために、〜が原因で",
+"すぐに、同時に"
+],
+"de": [
+"as a result",
+"instead of",
+"as usual"
+]
+},
+{
+"word": "in other respects",
+"pos": "熟",
+"meaning": "他の点では",
+"ipa": "",
+"example": "The plan is good, but in other respects it is weak.",
+"form": "in other respects",
+"example_ja": "その計画は良いが、他の点では弱い。",
+"level": 3,
+"derived": [],
+"dj": [
+"言い換えれば",
+"〜のおかげで",
+"ときどき"
+],
+"de": [
+"as a result of",
+"except for",
+"as a whole"
+]
+},
+{
+"word": "on average",
+"pos": "熟",
+"meaning": "平均して",
+"ipa": "",
+"example": "Students here read five books a year on average.",
+"form": "on average",
+"example_ja": "ここの生徒は平均して年に5冊本を読む。",
+"level": 2,
+"derived": [],
+"dj": [
+"その結果",
+"〜が原因で",
+"今後は、これからは"
+],
+"de": [
+"for example",
+"regardless of",
+"not to mention"
+]
+},
+{
+"word": "in total",
+"pos": "熟",
+"meaning": "合計で",
+"ipa": "",
+"example": "We collected two thousand yen in total for the gift.",
+"form": "in total",
+"example_ja": "私たちは贈り物のために合計2000円集めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の結果として",
+"〜のせいで、〜のために",
+"遅かれ早かれ"
+],
+"de": [
+"for instance",
+"with regard to",
+"let alone"
+]
+},
+{
+"word": "in the middle of",
+"pos": "熟",
+"meaning": "〜の最中に",
+"ipa": "",
+"example": "He called me in the middle of the night.",
+"form": "in the middle of",
+"example_ja": "彼は真夜中に私に電話してきた。",
+"level": 1,
+"derived": [],
+"dj": [
+"たとえば",
+"〜の代わりに、〜しないで",
+"多かれ少なかれ、およそ"
+],
+"de": [
+"to begin with",
+"as to",
+"to make matters worse"
+]
+},
+{
+"word": "at the beginning of",
+"pos": "熟",
+"meaning": "〜の初めに",
+"ipa": "",
+"example": "We start a new term at the beginning of April.",
+"form": "at the beginning of",
+"example_ja": "私たちは4月の初めに新学期を始める。",
+"level": 1,
+"derived": [],
+"dj": [
+"たとえば",
+"〜を除いて",
+"ますます少なく"
+],
+"de": [
+"after all",
+"in order to",
+"what is more"
+]
+}
+]

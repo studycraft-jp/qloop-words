@@ -117,7 +117,7 @@ a{color:var(--navy)}
 /* リザルト */
 .res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
 .tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10}
-.tabbar .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.tabbar .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
 .tab{border:0;background:none;padding:6px 0 4px;font-size:11px;font-weight:800;color:var(--ink-soft);display:grid;justify-items:center;gap:2px;min-height:54px}
 .tab[aria-current=page]{color:var(--navy)}
 .ti svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}

@@ -1,0 +1,2417 @@
+[
+{
+"word": "break the ice",
+"pos": "熟",
+"meaning": "緊張をほぐす、打ち解ける",
+"ipa": "",
+"example": "A joke from the host helped break the ice at the party.",
+"form": "break the ice",
+"example_ja": "司会者の冗談がパーティーの緊張をほぐすのに役立った。",
+"level": 1,
+"derived": [],
+"dj": [
+"氷を割って水を得る",
+"関係を断ち切る",
+"冷たくあしらう"
+],
+"de": [
+"break the news",
+"break up with",
+"break a promise"
+]
+},
+{
+"word": "a piece of cake",
+"pos": "熟",
+"meaning": "とても簡単なこと",
+"ipa": "",
+"example": "The math test was a piece of cake for her.",
+"form": "a piece of cake",
+"example_ja": "その数学のテストは彼女にはとても簡単だった。",
+"level": 1,
+"derived": [],
+"dj": [
+"とても高価なもの",
+"ごくわずかな量",
+"ご褒美の甘い物"
+],
+"de": [
+"a matter of time",
+"a matter of course",
+"a great deal of"
+]
+},
+{
+"word": "once in a blue moon",
+"pos": "熟",
+"meaning": "ごくまれに",
+"ipa": "",
+"example": "We only eat at a restaurant once in a blue moon.",
+"form": "once in a blue moon",
+"example_ja": "私たちはごくまれにしか外食しない。",
+"level": 1,
+"derived": [],
+"dj": [
+"毎月決まって",
+"夜遅くに",
+"突然"
+],
+"de": [
+"once in a while",
+"once and for all",
+"once bitten twice shy"
+]
+},
+{
+"word": "spill the beans",
+"pos": "熟",
+"meaning": "うっかり秘密をばらす",
+"ipa": "",
+"example": "Don't spill the beans about the surprise party.",
+"form": "spill the beans",
+"example_ja": "サプライズパーティーのことをうっかり話してはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"豆をこぼして掃除する",
+"失敗を認める",
+"大金を使う"
+],
+"de": [
+"full of beans",
+"give rise to",
+"on the whole"
+]
+},
+{
+"word": "hit the books",
+"pos": "熟",
+"meaning": "猛勉強する",
+"ipa": "",
+"example": "I have to hit the books tonight for tomorrow's exam.",
+"form": "hit the books",
+"example_ja": "明日の試験のために今夜は猛勉強しなければならない。",
+"level": 1,
+"derived": [],
+"dj": [
+"本を投げ捨てる",
+"図書館へ行く",
+"本を出版する"
+],
+"de": [
+"hit the road",
+"hit the sack",
+"hit the jackpot"
+]
+},
+{
+"word": "under the weather",
+"pos": "熟",
+"meaning": "体調がすぐれない",
+"ipa": "",
+"example": "She stayed home because she felt under the weather.",
+"form": "under the weather",
+"example_ja": "彼女は体調がすぐれなかったので家にいた。",
+"level": 1,
+"derived": [],
+"dj": [
+"天候に左右される",
+"雨の中で働く",
+"とても幸せで"
+],
+"de": [
+"under control",
+"under the circumstances",
+"under way"
+]
+},
+{
+"word": "cost an arm and a leg",
+"pos": "熟",
+"meaning": "非常に高価である",
+"ipa": "",
+"example": "That new smartphone cost an arm and a leg.",
+"form": "cost an arm and a leg",
+"example_ja": "あの新しいスマートフォンはものすごく高かった。",
+"level": 1,
+"derived": [],
+"dj": [
+"体の一部を失う",
+"少し値段が下がる",
+"買い手がつかない"
+],
+"de": [
+"pay through the nose",
+"shake a leg",
+"pull someone's leg"
+]
+},
+{
+"word": "let the cat out of the bag",
+"pos": "熟",
+"meaning": "秘密をうっかり漏らす",
+"ipa": "",
+"example": "He let the cat out of the bag about their engagement.",
+"form": "let the cat out of the bag",
+"example_ja": "彼は二人の婚約についてうっかり秘密を漏らした。",
+"level": 2,
+"derived": [],
+"dj": [
+"猫を自由にしてやる",
+"問題を解決する",
+"計画を中止する"
+],
+"de": [
+"let it go",
+"let go of",
+"let bygones be bygones"
+]
+},
+{
+"word": "call it a day",
+"pos": "熟",
+"meaning": "今日はここまでにする",
+"ipa": "",
+"example": "We were tired, so we decided to call it a day.",
+"form": "call it a day",
+"example_ja": "私たちは疲れたので今日はここまでにすることにした。",
+"level": 1,
+"derived": [],
+"dj": [
+"一日中休む",
+"その日を記念日にする",
+"毎日電話をかける"
+],
+"de": [
+"call out",
+"call up",
+"call on"
+]
+},
+{
+"word": "hit the sack",
+"pos": "熟",
+"meaning": "寝る、就寝する",
+"ipa": "",
+"example": "I was exhausted and hit the sack right after dinner.",
+"form": "hit the sack",
+"example_ja": "私はくたくたで夕食のすぐ後に寝た。",
+"level": 2,
+"derived": [],
+"dj": [
+"袋を叩いて怒る",
+"荷物をまとめる",
+"解雇される"
+],
+"de": [
+"hit the books",
+"hit the road",
+"hit the ceiling"
+]
+},
+{
+"word": "beat around the bush",
+"pos": "熟",
+"meaning": "遠回しに言う",
+"ipa": "",
+"example": "Stop beating around the bush and tell me the truth.",
+"form": "beating around the bush",
+"example_ja": "遠回しに言うのをやめて本当のことを言って。",
+"level": 2,
+"derived": [],
+"dj": [
+"茂みの中を探し回る",
+"やぶを刈り払う",
+"頭を悩ませる"
+],
+"de": [
+"a bird in the hand is worth two in the bush",
+"put on a play",
+"go out of fashion"
+]
+},
+{
+"word": "bite the bullet",
+"pos": "熟",
+"meaning": "嫌なことを覚悟して我慢してやる",
+"ipa": "",
+"example": "I had to bite the bullet and go to the dentist.",
+"form": "bite the bullet",
+"example_ja": "私は覚悟を決めて歯医者に行かなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"急いで食事をする",
+"銃弾を避ける",
+"話を中断する"
+],
+"de": [
+"bite off more than one can chew",
+"be at risk",
+"catch the flu"
+]
+},
+{
+"word": "cut corners",
+"pos": "熟",
+"meaning": "手を抜く、費用を切り詰める",
+"ipa": "",
+"example": "The company cut corners and ignored safety rules.",
+"form": "cut corners",
+"example_ja": "その会社は手を抜いて安全規則を無視した。",
+"level": 2,
+"derived": [],
+"dj": [
+"角を曲がる",
+"近道をして先に着く",
+"角を丸く切る"
+],
+"de": [
+"cut in line",
+"cut out",
+"cut short"
+]
+},
+{
+"word": "face the music",
+"pos": "熟",
+"meaning": "自分の行いの報いを受ける",
+"ipa": "",
+"example": "He broke the window and now he must face the music.",
+"form": "face the music",
+"example_ja": "彼は窓を割ったので、今度は報いを受けなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"音楽を楽しむ",
+"大勢の前で演奏する",
+"騒音に耐える"
+],
+"de": [
+"face to face",
+"play it by ear",
+"be sensitive to"
+]
+},
+{
+"word": "get cold feet",
+"pos": "熟",
+"meaning": "怖気づく",
+"ipa": "",
+"example": "She got cold feet just before the wedding.",
+"form": "got cold feet",
+"example_ja": "彼女は結婚式の直前に怖気づいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"足が冷える",
+"風邪をひく",
+"ひどく疲れる"
+],
+"de": [
+"put one's foot down",
+"get divorced from",
+"get used to"
+]
+},
+{
+"word": "go the extra mile",
+"pos": "熟",
+"meaning": "人一倍の努力をする",
+"ipa": "",
+"example": "Our teacher always goes the extra mile for her students.",
+"form": "goes the extra mile",
+"example_ja": "私たちの先生は生徒のためにいつも人一倍努力してくれる。",
+"level": 2,
+"derived": [],
+"dj": [
+"遠くまで旅行する",
+"最後までやり遂げず諦める",
+"必要以上に高い料金を払う"
+],
+"de": [
+"go on a diet",
+"go for a swim",
+"go out of fashion"
+]
+},
+{
+"word": "hit the nail on the head",
+"pos": "熟",
+"meaning": "的を射たことを言う",
+"ipa": "",
+"example": "You hit the nail on the head with that comment.",
+"form": "hit the nail on the head",
+"example_ja": "あなたのその意見はまさに的を射ている。",
+"level": 2,
+"derived": [],
+"dj": [
+"釘を打って修理する",
+"間違いを犯す",
+"怒りを爆発させる"
+],
+"de": [
+"hit the ceiling",
+"hit the jackpot",
+"hit the sack"
+]
+},
+{
+"word": "in the same boat",
+"pos": "熟",
+"meaning": "同じ境遇にある",
+"ipa": "",
+"example": "We are all in the same boat when it comes to taxes.",
+"form": "in the same boat",
+"example_ja": "税金に関しては私たちは皆同じ境遇だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"同じ船で旅行している",
+"互いに助け合う",
+"違う立場に立っている"
+],
+"de": [
+"in the light of",
+"in the long run",
+"in the midst of"
+]
+},
+{
+"word": "kill two birds with one stone",
+"pos": "熟",
+"meaning": "一石二鳥である",
+"ipa": "",
+"example": "Walking to work kills two birds with one stone.",
+"form": "kills two birds with one stone",
+"example_ja": "歩いて通勤するのは一石二鳥だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"無駄な殺生をする",
+"やぶへびになる",
+"危険を冒して挑む"
+],
+"de": [
+"hit the nail on the head",
+"to the best of one's knowledge",
+"have a lot on one's plate"
+]
+},
+{
+"word": "miss the boat",
+"pos": "熟",
+"meaning": "好機を逃す",
+"ipa": "",
+"example": "If you don't apply now, you'll miss the boat.",
+"form": "miss the boat",
+"example_ja": "今応募しないと好機を逃してしまうよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"船酔いする",
+"旅行に出かける",
+"間違った方向に進む"
+],
+"de": [
+"rock the boat",
+"in the same boat",
+"be responsible for"
+]
+},
+{
+"word": "on the ball",
+"pos": "熟",
+"meaning": "状況をよく把握していて抜け目がない",
+"ipa": "",
+"example": "Our manager is always on the ball.",
+"form": "on the ball",
+"example_ja": "私たちの部長はいつも状況をよく把握していて抜け目がない。",
+"level": 3,
+"derived": [],
+"dj": [
+"球技が得意で",
+"遊んでばかりで",
+"舞踏会に出席して"
+],
+"de": [
+"on the go",
+"on the way",
+"on the agenda"
+]
+},
+{
+"word": "pull someone's leg",
+"pos": "熟",
+"meaning": "〜をからかう",
+"ipa": "",
+"example": "Are you serious, or are you pulling my leg?",
+"form": "pulling my leg",
+"example_ja": "本気なの、それとも私をからかっているの？",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の足を引っ張って邪魔をする",
+"〜を助け起こす",
+"〜を急がせる"
+],
+"de": [
+"pull one's weight",
+"pull strings",
+"pull oneself together"
+]
+},
+{
+"word": "rain cats and dogs",
+"pos": "熟",
+"meaning": "土砂降りの雨が降る",
+"ipa": "",
+"example": "It was raining cats and dogs when we left the station.",
+"form": "raining cats and dogs",
+"example_ja": "私たちが駅を出たとき土砂降りだった。",
+"level": 1,
+"derived": [],
+"dj": [
+"ペットが逃げ出す",
+"霧雨が降る",
+"嵐が過ぎ去る"
+],
+"de": [
+"rain on someone's parade",
+"make a habit of",
+"come to terms with"
+]
+},
+{
+"word": "see eye to eye",
+"pos": "熟",
+"meaning": "意見が一致する",
+"ipa": "",
+"example": "My brother and I rarely see eye to eye on politics.",
+"form": "see eye to eye",
+"example_ja": "兄と私は政治に関してめったに意見が合わない。",
+"level": 2,
+"derived": [],
+"dj": [
+"目と目を合わせて話す",
+"〜を見下す",
+"〜と偶然出会う"
+],
+"de": [
+"keep an eye on",
+"turn a blind eye to",
+"see to it that"
+]
+},
+{
+"word": "sit on the fence",
+"pos": "熟",
+"meaning": "どちらにも味方せず中立の立場をとる",
+"ipa": "",
+"example": "Don't sit on the fence, tell us which plan you support.",
+"form": "sit on the fence",
+"example_ja": "中立でいないで、どちらの案を支持するか教えてよ。",
+"level": 2,
+"derived": [],
+"dj": [
+"塀の上で休憩する",
+"境界線を守る",
+"状況を見張る"
+],
+"de": [
+"sit down",
+"play a role in",
+"to the effect that"
+]
+},
+{
+"word": "steal the show",
+"pos": "熟",
+"meaning": "注目を独り占めする",
+"ipa": "",
+"example": "The little boy stole the show at the school concert.",
+"form": "stole the show",
+"example_ja": "その小さな男の子が学校のコンサートで注目を独り占めした。",
+"level": 3,
+"derived": [],
+"dj": [
+"舞台の道具を盗む",
+"ショーを中止させる",
+"番組を企画する"
+],
+"de": [
+"steal someone's thunder",
+"beside the point",
+"pay attention to"
+]
+},
+{
+"word": "take it easy",
+"pos": "熟",
+"meaning": "のんびりやる、気楽にする",
+"ipa": "",
+"example": "You should take it easy after such a long trip.",
+"form": "take it easy",
+"example_ja": "あんなに長い旅行の後はのんびりすべきだよ。",
+"level": 1,
+"derived": [],
+"dj": [
+"それを簡単に手に入れる",
+"甘く見て失敗する",
+"無理を押し通す"
+],
+"de": [
+"take it out on",
+"take a nap",
+"take part in"
+]
+},
+{
+"word": "the ball is in your court",
+"pos": "熟",
+"meaning": "次はあなたが行動する番だ",
+"ipa": "",
+"example": "I've made my offer, so the ball is in your court.",
+"form": "the ball is in your court",
+"example_ja": "私は提案したので、次はあなたが決める番だ。",
+"level": 3,
+"derived": [],
+"dj": [
+"あなたが責任を負うべきではない",
+"あなたに勝ち目がある",
+"あなたは試合に出られない"
+],
+"de": [
+"the black sheep of the family",
+"the early bird catches the worm",
+"the same as"
+]
+},
+{
+"word": "throw in the towel",
+"pos": "熟",
+"meaning": "諦める、降参する",
+"ipa": "",
+"example": "After three failed attempts, he threw in the towel.",
+"form": "threw in the towel",
+"example_ja": "三度失敗して、彼は諦めた。",
+"level": 2,
+"derived": [],
+"dj": [
+"タオルを洗濯する",
+"熱心に練習する",
+"落ち着きを取り戻す"
+],
+"de": [
+"throw a party",
+"throw oneself into",
+"throw out"
+]
+},
+{
+"word": "the last straw",
+"pos": "熟",
+"meaning": "我慢の限界を超える最後の一撃",
+"ipa": "",
+"example": "His constant lateness was the last straw for me.",
+"form": "the last straw",
+"example_ja": "彼の度重なる遅刻で、私はもう我慢の限界だった。",
+"level": 2,
+"derived": [],
+"dj": [
+"最後の頼みの綱",
+"最後の機会",
+"一番の楽しみ"
+],
+"de": [
+"the same as",
+"the next time",
+"the rest of"
+]
+},
+{
+"word": "turn a blind eye to",
+"pos": "熟",
+"meaning": "〜を見て見ぬふりをする",
+"ipa": "",
+"example": "The guard turned a blind eye to the broken rule.",
+"form": "turned a blind eye to",
+"example_ja": "警備員はその規則違反を見て見ぬふりをした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を厳しく取り締まる",
+"〜に気づいて注意する",
+"〜から目をそらして逃げる"
+],
+"de": [
+"keep an eye on",
+"turn a deaf ear to",
+"turn over a new leaf"
+]
+},
+{
+"word": "cry over spilled milk",
+"pos": "熟",
+"meaning": "済んだことを悔やむ",
+"ipa": "",
+"example": "It's no use crying over spilled milk, let's move on.",
+"form": "crying over spilled milk",
+"example_ja": "済んだことを悔やんでも仕方がない。先へ進もう。",
+"level": 2,
+"derived": [],
+"dj": [
+"悲しい映画を見て泣く",
+"食べ物を粗末にする",
+"将来に不安を感じる"
+],
+"de": [
+"spill the beans",
+"have a word with",
+"give one's seat to"
+]
+},
+{
+"word": "add fuel to the fire",
+"pos": "熟",
+"meaning": "火に油を注ぐ",
+"ipa": "",
+"example": "Your angry reply only added fuel to the fire.",
+"form": "added fuel to the fire",
+"example_ja": "あなたの怒った返事は火に油を注いだだけだった。",
+"level": 2,
+"derived": [],
+"dj": [
+"燃料を節約する",
+"火事を消し止める",
+"議論を冷静に整理する"
+],
+"de": [
+"add up to",
+"on fire",
+"catch fire"
+]
+},
+{
+"word": "bark up the wrong tree",
+"pos": "熟",
+"meaning": "見当違いのことをする",
+"ipa": "",
+"example": "If you think I took it, you're barking up the wrong tree.",
+"form": "barking up the wrong tree",
+"example_ja": "私が取ったと思っているなら、お門違いだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"大声で人を非難する",
+"木に登って遊ぶ",
+"道に迷って困る"
+],
+"de": [
+"as busy as a bee",
+"be out of the question",
+"have no choice but to"
+]
+},
+{
+"word": "burn the midnight oil",
+"pos": "熟",
+"meaning": "夜遅くまで勉強する、働く",
+"ipa": "",
+"example": "She burned the midnight oil to finish her report.",
+"form": "burned the midnight oil",
+"example_ja": "彼女はレポートを仕上げるために夜遅くまで頑張った。",
+"level": 2,
+"derived": [],
+"dj": [
+"燃料を無駄に使う",
+"真夜中に出かける",
+"火事を起こす"
+],
+"de": [
+"burn one's bridges",
+"out of the ordinary",
+"get along well with"
+]
+},
+{
+"word": "by the book",
+"pos": "熟",
+"meaning": "規則どおりに",
+"ipa": "",
+"example": "The police officer did everything by the book.",
+"form": "by the book",
+"example_ja": "その警官はすべて規則どおりに行った。",
+"level": 2,
+"derived": [],
+"dj": [
+"本を読んで学んで",
+"予約を取って",
+"本の題名にちなんで"
+],
+"de": [
+"by the way",
+"by heart",
+"by the dozen"
+]
+},
+{
+"word": "down to earth",
+"pos": "熟",
+"meaning": "現実的で気取らない",
+"ipa": "",
+"example": "Despite his fame, he is a very down to earth person.",
+"form": "down to earth",
+"example_ja": "有名なのに、彼はとても気取らない人だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"落ち込んで元気がない",
+"地面に倒れた",
+"夢のような"
+],
+"de": [
+"the salt of the earth",
+"tell the time",
+"a green thumb"
+]
+},
+{
+"word": "drive someone crazy",
+"pos": "熟",
+"meaning": "〜をひどくいらいらさせる",
+"ipa": "",
+"example": "The noise from upstairs is driving me crazy.",
+"form": "driving me crazy",
+"example_ja": "上の階の騒音で頭がおかしくなりそうだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を遠くまで車で送る",
+"〜を夢中にさせる",
+"〜を怖がらせて追い払う"
+],
+"de": [
+"go crazy",
+"set in motion",
+"to a degree"
+]
+},
+{
+"word": "get out of hand",
+"pos": "熟",
+"meaning": "手に負えなくなる",
+"ipa": "",
+"example": "The party got out of hand and the neighbors complained.",
+"form": "got out of hand",
+"example_ja": "パーティーは手に負えなくなり、近所の人が苦情を言った。",
+"level": 2,
+"derived": [],
+"dj": [
+"手が空く",
+"手際よく片付く",
+"手から滑り落ちる"
+],
+"de": [
+"get in touch with",
+"get in the way",
+"get the better of"
+]
+},
+{
+"word": "give someone a hand",
+"pos": "熟",
+"meaning": "〜に手を貸す",
+"ipa": "",
+"example": "Could you give me a hand with these heavy boxes?",
+"form": "give me a hand",
+"example_ja": "この重い箱を運ぶのを手伝ってくれませんか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に拍手を送る",
+"〜に握手を求める",
+"〜を手放す"
+],
+"de": [
+"give someone the cold shoulder",
+"give one's seat to",
+"give the green light"
+]
+},
+{
+"word": "have a sweet tooth",
+"pos": "熟",
+"meaning": "甘いものが大好きである",
+"ipa": "",
+"example": "My little sister has a sweet tooth and loves candy.",
+"form": "has a sweet tooth",
+"example_ja": "妹は甘党で、あめが大好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"虫歯がある",
+"歯が丈夫である",
+"甘い言葉に弱い"
+],
+"de": [
+"have an eye for",
+"have an ear for",
+"have a sore throat"
+]
+},
+{
+"word": "head over heels",
+"pos": "熟",
+"meaning": "すっかり夢中になって",
+"ipa": "",
+"example": "He fell head over heels in love with her.",
+"form": "head over heels",
+"example_ja": "彼は彼女にすっかり夢中になった。",
+"level": 3,
+"derived": [],
+"dj": [
+"頭から転んで",
+"急いで逃げ出して",
+"心から悲しんで"
+],
+"de": [
+"head off",
+"head for",
+"run out of"
+]
+},
+{
+"word": "hold one's breath",
+"pos": "熟",
+"meaning": "息を止める、固唾をのんで待つ",
+"ipa": "",
+"example": "We held our breath as the results were announced.",
+"form": "held our breath",
+"example_ja": "結果が発表されるとき、私たちは固唾をのんだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"深呼吸して落ち着く",
+"息を切らして走る",
+"息を引き取る"
+],
+"de": [
+"catch one's breath",
+"hold an election",
+"hold a party"
+]
+},
+{
+"word": "in hot water",
+"pos": "熟",
+"meaning": "困った立場に陥って",
+"ipa": "",
+"example": "He is in hot water for lying to his boss.",
+"form": "in hot water",
+"example_ja": "彼は上司にうそをついて困った立場にある。",
+"level": 2,
+"derived": [],
+"dj": [
+"お風呂に入って温まって",
+"熱心に取り組んで",
+"とても有名で"
+],
+"de": [
+"in return for",
+"in contrast to",
+"in relation to"
+]
+},
+{
+"word": "jump on the bandwagon",
+"pos": "熟",
+"meaning": "時流に乗る",
+"ipa": "",
+"example": "Many companies jumped on the bandwagon and started selling online.",
+"form": "jumped on the bandwagon",
+"example_ja": "多くの会社が時流に乗ってネット販売を始めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"楽隊に加わる",
+"急いで馬車に乗る",
+"周囲の反対を押し切る"
+],
+"de": [
+"out of the blue",
+"to a certain extent",
+"hand in hand with"
+]
+},
+{
+"word": "keep an eye on",
+"pos": "熟",
+"meaning": "〜から目を離さずに見張る",
+"ipa": "",
+"example": "Please keep an eye on my bag for a minute.",
+"form": "keep an eye on",
+"example_ja": "ちょっと私のかばんを見ていてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に目を向けない",
+"〜を鋭く観察して批判する",
+"〜を大切に保管する"
+],
+"de": [
+"keep a straight face",
+"keep in touch with",
+"keep up with"
+]
+},
+{
+"word": "lend an ear",
+"pos": "熟",
+"meaning": "耳を傾ける",
+"ipa": "",
+"example": "A good friend will always lend an ear when you need help.",
+"form": "lend an ear",
+"example_ja": "良い友人は困った時にいつも耳を傾けてくれる。",
+"level": 3,
+"derived": [],
+"dj": [
+"耳を貸して取引する",
+"大声で叫ぶ",
+"うわさ話を広める"
+],
+"de": [
+"play it by ear",
+"be bent on",
+"pay a fine"
+]
+},
+{
+"word": "lose one's temper",
+"pos": "熟",
+"meaning": "腹を立てる、かっとなる",
+"ipa": "",
+"example": "He lost his temper and shouted at the referee.",
+"form": "lost his temper",
+"example_ja": "彼はかっとなって審判に怒鳴った。",
+"level": 1,
+"derived": [],
+"dj": [
+"冷静さを取り戻す",
+"気温が下がる",
+"気が変わる"
+],
+"de": [
+"lose heart",
+"lose track of",
+"lose one's way"
+]
+},
+{
+"word": "make ends meet",
+"pos": "熟",
+"meaning": "収入内でなんとかやりくりする",
+"ipa": "",
+"example": "It's hard to make ends meet on such a low salary.",
+"form": "make ends meet",
+"example_ja": "そんな低い給料でやりくりするのは大変だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"物事を終わらせる",
+"両端を結びつける",
+"仲間をつなぐ"
+],
+"de": [
+"make a scene",
+"make a statement",
+"make fun of"
+]
+},
+{
+"word": "off the top of one's head",
+"pos": "熟",
+"meaning": "即興で、深く考えずに",
+"ipa": "",
+"example": "I can't tell you the price off the top of my head.",
+"form": "off the top of my head",
+"example_ja": "すぐには値段を思い出せません。",
+"level": 3,
+"derived": [],
+"dj": [
+"頭の上から落ちて",
+"頭に血が上って",
+"最も重要なことは"
+],
+"de": [
+"hit the nail on the head",
+"keep one's head",
+"the early bird catches the worm"
+]
+},
+{
+"word": "on thin ice",
+"pos": "熟",
+"meaning": "危険な状況にいて",
+"ipa": "",
+"example": "If you lie to the teacher again, you'll be on thin ice.",
+"form": "on thin ice",
+"example_ja": "もう一度先生にうそをつけば、あなたは危ない立場になる。",
+"level": 2,
+"derived": [],
+"dj": [
+"氷の上で滑って",
+"うまく進んで",
+"冷たい態度で"
+],
+"de": [
+"on the rise",
+"on and off",
+"on the way"
+]
+},
+{
+"word": "out of the blue",
+"pos": "熟",
+"meaning": "突然、思いがけなく",
+"ipa": "",
+"example": "A call from my old friend came out of the blue.",
+"form": "out of the blue",
+"example_ja": "昔の友人から突然電話がかかってきた。",
+"level": 2,
+"derived": [],
+"dj": [
+"憂鬱な気分で",
+"大空の下で",
+"ごくまれに"
+],
+"de": [
+"out of the question",
+"once in a blue moon",
+"out of one's mind"
+]
+},
+{
+"word": "pay through the nose",
+"pos": "熟",
+"meaning": "法外な金額を払う",
+"ipa": "",
+"example": "We had to pay through the nose for tickets to the final.",
+"form": "pay through the nose",
+"example_ja": "私たちは決勝のチケットに法外な金額を払わなければならなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"鼻を治療してもらう",
+"少額ずつ支払う",
+"現金で全額払う"
+],
+"de": [
+"pay a visit to",
+"pay off",
+"pay respect to"
+]
+},
+{
+"word": "pull oneself together",
+"pos": "熟",
+"meaning": "気を取り直す、冷静になる",
+"ipa": "",
+"example": "After crying for a while, she pulled herself together.",
+"form": "pulled herself together",
+"example_ja": "しばらく泣いた後、彼女は気を取り直した。",
+"level": 3,
+"derived": [],
+"dj": [
+"体を引き寄せて抱き合う",
+"協力して一つにまとまる",
+"自分を責める"
+],
+"de": [
+"pull someone's leg",
+"pull one's weight",
+"pull back"
+]
+},
+{
+"word": "put one's foot in one's mouth",
+"pos": "熟",
+"meaning": "うっかり失言する",
+"ipa": "",
+"example": "I really put my foot in my mouth when I mentioned his divorce.",
+"form": "put my foot in my mouth",
+"example_ja": "彼の離婚の話をして、本当に失言してしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"ものを食べ過ぎる",
+"大声で話す",
+"足を痛める"
+],
+"de": [
+"put one's foot down",
+"put in a good word for",
+"put out of"
+]
+},
+{
+"word": "read between the lines",
+"pos": "熟",
+"meaning": "行間を読む、言外の意味を読み取る",
+"ipa": "",
+"example": "You need to read between the lines of his letter.",
+"form": "read between the lines",
+"example_ja": "彼の手紙の行間を読み取る必要がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"文章をざっと読む",
+"文章を声に出して読む",
+"読書の線を引く"
+],
+"de": [
+"make a habit of",
+"cut to the chase",
+"take steps to do"
+]
+},
+{
+"word": "a rule of thumb",
+"pos": "熟",
+"meaning": "経験則、大ざっぱな目安",
+"ipa": "",
+"example": "As a rule of thumb, drink two liters of water a day.",
+"form": "a rule of thumb",
+"example_ja": "経験則として、一日に二リットルの水を飲むとよい。",
+"level": 3,
+"derived": [],
+"dj": [
+"厳格な規則",
+"絶対に守るべき法律",
+"親指のけが"
+],
+"de": [
+"a green thumb",
+"a dime a dozen",
+"a matter of time"
+]
+},
+{
+"word": "save face",
+"pos": "熟",
+"meaning": "面目を保つ",
+"ipa": "",
+"example": "He lied to save face in front of his friends.",
+"form": "save face",
+"example_ja": "彼は友人たちの前で面目を保つためにうそをついた。",
+"level": 3,
+"derived": [],
+"dj": [
+"顔の傷を治す",
+"顔を隠す",
+"表情を和らげる"
+],
+"de": [
+"face the music",
+"save time",
+"save one's bacon"
+]
+},
+{
+"word": "shake a leg",
+"pos": "熟",
+"meaning": "急ぐ",
+"ipa": "",
+"example": "Shake a leg, or we'll miss the first train!",
+"form": "Shake a leg",
+"example_ja": "急いで、さもないと始発に乗り遅れるよ！",
+"level": 3,
+"derived": [],
+"dj": [
+"足を休める",
+"ダンスを踊る",
+"運動して体をほぐす"
+],
+"de": [
+"break a leg",
+"pull someone's leg",
+"shake hands with"
+]
+},
+{
+"word": "sleep on it",
+"pos": "熟",
+"meaning": "一晩じっくり考える",
+"ipa": "",
+"example": "I'll sleep on it and give you my answer tomorrow.",
+"form": "sleep on it",
+"example_ja": "一晩考えて明日お返事します。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐに決断する",
+"眠って忘れる",
+"寝坊して遅れる"
+],
+"de": [
+"sleep in",
+"go for it",
+"hear the end of it"
+]
+},
+{
+"word": "speak of the devil",
+"pos": "熟",
+"meaning": "噂をすれば影",
+"ipa": "",
+"example": "Speak of the devil, here comes Tom now!",
+"form": "Speak of the devil",
+"example_ja": "噂をすれば、ちょうどトムが来た！",
+"level": 2,
+"derived": [],
+"dj": [
+"悪口を言う",
+"悪い予感がする",
+"秘密を打ち明ける"
+],
+"de": [
+"speak up",
+"speak one's mind",
+"speak ill of"
+]
+},
+{
+"word": "stab someone in the back",
+"pos": "熟",
+"meaning": "〜を裏切る",
+"ipa": "",
+"example": "I can't believe he stabbed me in the back like that.",
+"form": "stabbed me in the back",
+"example_ja": "彼があんなふうに私を裏切ったなんて信じられない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を背後から守る",
+"〜を背中で励ます",
+"〜に背を向けて去る"
+],
+"de": [
+"watch one's back",
+"turn one's back on",
+"a pat on the back"
+]
+},
+{
+"word": "take something with a grain of salt",
+"pos": "熟",
+"meaning": "〜を割り引いて聞く",
+"ipa": "",
+"example": "You should take his stories with a grain of salt.",
+"form": "take his stories with a grain of salt",
+"example_ja": "彼の話は割り引いて聞いたほうがいい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を言葉通りに信じる",
+"〜に塩味をつける",
+"〜を慎重に保存する"
+],
+"de": [
+"take to",
+"take shape",
+"take on"
+]
+},
+{
+"word": "the tip of the iceberg",
+"pos": "熟",
+"meaning": "氷山の一角",
+"ipa": "",
+"example": "The reported cases are only the tip of the iceberg.",
+"form": "the tip of the iceberg",
+"example_ja": "報告された件数は氷山の一角にすぎない。",
+"level": 2,
+"derived": [],
+"dj": [
+"大きな危険のたとえ",
+"問題の核心",
+"最後に残った部分"
+],
+"de": [
+"the icing on the cake",
+"the cream of the crop",
+"the apple of one's eye"
+]
+},
+{
+"word": "tongue in cheek",
+"pos": "熟",
+"meaning": "冗談のつもりで、皮肉を込めて",
+"ipa": "",
+"example": "His remark was meant tongue in cheek, not seriously.",
+"form": "tongue in cheek",
+"example_ja": "彼の発言は本気ではなく冗談のつもりだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"口を閉ざして",
+"言葉に詰まって",
+"おしゃべりで"
+],
+"de": [
+"be bent on",
+"sooner or later",
+"in other words"
+]
+},
+{
+"word": "up in the air",
+"pos": "熟",
+"meaning": "まだ決まっていなくて",
+"ipa": "",
+"example": "Our travel plans are still up in the air.",
+"form": "up in the air",
+"example_ja": "私たちの旅行の計画はまだ決まっていない。",
+"level": 2,
+"derived": [],
+"dj": [
+"空を飛んで",
+"とても興奮して",
+"取り消されて"
+],
+"de": [
+"out of the blue",
+"in the open air",
+"be on the air"
+]
+},
+{
+"word": "water under the bridge",
+"pos": "熟",
+"meaning": "過ぎたこと、済んだこと",
+"ipa": "",
+"example": "We argued before, but that's water under the bridge now.",
+"form": "water under the bridge",
+"example_ja": "以前は口論したが、それはもう過ぎたことだ。",
+"level": 3,
+"derived": [],
+"dj": [
+"橋の下の水",
+"大雨による洪水",
+"今も続く問題"
+],
+"de": [
+"burn one's bridges",
+"the vast majority of",
+"give one's seat to"
+]
+},
+{
+"word": "wrap one's head around",
+"pos": "熟",
+"meaning": "〜をなんとか理解する",
+"ipa": "",
+"example": "I can't wrap my head around this physics problem.",
+"form": "wrap my head around",
+"example_ja": "この物理の問題がどうしても理解できない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に頭を包帯で巻く",
+"〜に頭を悩ませて怒る",
+"〜を頭にかぶる"
+],
+"de": [
+"wrap up",
+"the other way around",
+"push around"
+]
+},
+{
+"word": "you can't judge a book by its cover",
+"pos": "熟",
+"meaning": "人は見かけによらない",
+"ipa": "",
+"example": "The shy boy is brilliant, you can't judge a book by its cover.",
+"form": "you can't judge a book by its cover",
+"example_ja": "その内気な少年は優秀だ。人は見かけによらない。",
+"level": 2,
+"derived": [],
+"dj": [
+"本はきちんと読むべきだ",
+"本は高価なほど良い",
+"表紙のきれいな本は売れる"
+],
+"de": [
+"take cover",
+"an apple a day keeps the doctor away",
+"hang in there"
+]
+},
+{
+"word": "a blessing in disguise",
+"pos": "熟",
+"meaning": "災い転じて福となるもの",
+"ipa": "",
+"example": "Losing that job was a blessing in disguise.",
+"form": "a blessing in disguise",
+"example_ja": "その仕事を失ったことは結果的に幸いだった。",
+"level": 3,
+"derived": [],
+"dj": [
+"変装した祝福",
+"見えない災い",
+"ありがたい贈り物"
+],
+"de": [
+"a dime a dozen",
+"a great deal of",
+"a matter of time"
+]
+},
+{
+"word": "actions speak louder than words",
+"pos": "熟",
+"meaning": "行動は言葉よりも雄弁である",
+"ipa": "",
+"example": "Remember that actions speak louder than words.",
+"form": "actions speak louder than words",
+"example_ja": "行動は言葉よりも雄弁だということを覚えておきなさい。",
+"level": 2,
+"derived": [],
+"dj": [
+"口は災いの元である",
+"大声で話すほど説得力がある",
+"沈黙は金である"
+],
+"de": [
+"in other words",
+"as quiet as a mouse",
+"a drop in the ocean"
+]
+},
+{
+"word": "at the drop of a hat",
+"pos": "熟",
+"meaning": "ためらわずにすぐに",
+"ipa": "",
+"example": "She would travel anywhere at the drop of a hat.",
+"form": "at the drop of a hat",
+"example_ja": "彼女はすぐにどこへでも旅行に出かけただろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"帽子を落とした場所で",
+"たいへん苦労して",
+"時間をかけて慎重に"
+],
+"de": [
+"at times",
+"at a distance",
+"at first"
+]
+},
+{
+"word": "back to square one",
+"pos": "熟",
+"meaning": "振り出しに戻って",
+"ipa": "",
+"example": "The plan failed, so we're back to square one.",
+"form": "back to square one",
+"example_ja": "計画が失敗したので、私たちは振り出しに戻った。",
+"level": 2,
+"derived": [],
+"dj": [
+"最初の成功を収めて",
+"四角い場所に戻って",
+"勝利に近づいて"
+],
+"de": [
+"back to back",
+"back off",
+"back up"
+]
+},
+{
+"word": "better late than never",
+"pos": "熟",
+"meaning": "遅れてもやらないよりはまし",
+"ipa": "",
+"example": "You finally came, and better late than never.",
+"form": "better late than never",
+"example_ja": "やっと来たね。遅れてもやらないよりはましだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"遅刻は絶対に許されない",
+"早ければ早いほど良い",
+"遅れた者は置いていく"
+],
+"de": [
+"exert an influence on",
+"be in charge of",
+"take a course in"
+]
+},
+{
+"word": "break a leg",
+"pos": "熟",
+"meaning": "がんばって、成功を祈る",
+"ipa": "",
+"example": "Break a leg in tonight's performance, Kate!",
+"form": "Break a leg",
+"example_ja": "ケイト、今夜の公演がんばってね！",
+"level": 2,
+"derived": [],
+"dj": [
+"足を骨折する",
+"転ばないで気をつけて",
+"足を引きずって歩く"
+],
+"de": [
+"shake a leg",
+"pull someone's leg",
+"cost an arm and a leg"
+]
+},
+{
+"word": "clear the air",
+"pos": "熟",
+"meaning": "わだかまりを解消する",
+"ipa": "",
+"example": "The two friends talked and cleared the air.",
+"form": "cleared the air",
+"example_ja": "二人の友人は話し合ってわだかまりを解消した。",
+"level": 3,
+"derived": [],
+"dj": [
+"空気を換気する",
+"雰囲気をさらに悪くする",
+"空に雲が晴れる"
+],
+"de": [
+"clear the table",
+"clear up",
+"clear one's mind"
+]
+},
+{
+"word": "come rain or shine",
+"pos": "熟",
+"meaning": "天候にかかわらず、何があっても",
+"ipa": "",
+"example": "The festival will be held come rain or shine.",
+"form": "come rain or shine",
+"example_ja": "その祭りは天候にかかわらず開催される。",
+"level": 2,
+"derived": [],
+"dj": [
+"雨が降ったら中止して",
+"雨の日だけ来て",
+"晴れたら出かけて"
+],
+"de": [
+"rain cats and dogs",
+"come to terms with",
+"come to one's senses"
+]
+},
+{
+"word": "easier said than done",
+"pos": "熟",
+"meaning": "言うは易く行うは難し",
+"ipa": "",
+"example": "Quitting sugar is easier said than done.",
+"form": "easier said than done",
+"example_ja": "砂糖をやめるのは言うは易く行うは難しだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"言わなくても簡単に分かる",
+"やればすぐに終わる",
+"言葉で説明するほうが難しい"
+],
+"de": [
+"a piece of cake",
+"put something to use",
+"have a word with"
+]
+},
+{
+"word": "every cloud has a silver lining",
+"pos": "熟",
+"meaning": "どんな困難にもよい面がある",
+"ipa": "",
+"example": "Every cloud has a silver lining, so cheer up.",
+"form": "Every cloud has a silver lining",
+"example_ja": "どんな困難にもよい面があるのだから、元気を出して。",
+"level": 3,
+"derived": [],
+"dj": [
+"雲が出れば雨が降る",
+"銀の裏地が高く売れる",
+"曇った日は外出を控えるべきだ"
+],
+"de": [
+"every now and then",
+"every few days",
+"every time"
+]
+},
+{
+"word": "get the hang of",
+"pos": "熟",
+"meaning": "〜のコツをつかむ",
+"ipa": "",
+"example": "It took a week to get the hang of the new software.",
+"form": "get the hang of",
+"example_ja": "新しいソフトのコツをつかむのに一週間かかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を吊るして干す",
+"〜をだらだらと先延ばしにする",
+"〜に疲れ果てる"
+],
+"de": [
+"get the better of",
+"get hold of",
+"get out of"
+]
+},
+{
+"word": "get something off one's chest",
+"pos": "熟",
+"meaning": "胸のつかえを下ろす",
+"ipa": "",
+"example": "I felt better after I got it off my chest.",
+"form": "got it off my chest",
+"example_ja": "胸のつかえを下ろしたら気分が良くなった。",
+"level": 3,
+"derived": [],
+"dj": [
+"重い荷物を運ぶ",
+"責任を人に押し付ける",
+"深呼吸して落ち着く"
+],
+"de": [
+"get cold feet",
+"get through to",
+"get to know"
+]
+},
+{
+"word": "give someone the cold shoulder",
+"pos": "熟",
+"meaning": "〜に冷たくする",
+"ipa": "",
+"example": "She gave him the cold shoulder after the argument.",
+"form": "gave him the cold shoulder",
+"example_ja": "口論の後、彼女は彼に冷たくした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の肩をもむ",
+"〜を肩車して運ぶ",
+"〜に励ましの言葉をかける"
+],
+"de": [
+"give someone a hand",
+"give someone a piece of one's mind",
+"give someone a hard time"
+]
+},
+{
+"word": "go back to the drawing board",
+"pos": "熟",
+"meaning": "最初から考え直す",
+"ipa": "",
+"example": "The design failed, so we had to go back to the drawing board.",
+"form": "go back to the drawing board",
+"example_ja": "設計が失敗したので、最初から考え直さなければならなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"絵を描き始める",
+"設計図を提出する",
+"昔の仕事に戻る"
+],
+"de": [
+"go for it",
+"go along with",
+"go by the name of"
+]
+},
+{
+"word": "hang in there",
+"pos": "熟",
+"meaning": "がんばり続ける、辛抱する",
+"ipa": "",
+"example": "Hang in there, and things will get better soon.",
+"form": "Hang in there",
+"example_ja": "がんばって、もうすぐ良くなるから。",
+"level": 2,
+"derived": [],
+"dj": [
+"そこにぶら下がる",
+"その場に居座る",
+"電話を切らずに待つ"
+],
+"de": [
+"hang up",
+"hang out",
+"here and there"
+]
+},
+{
+"word": "have a lot on one's plate",
+"pos": "熟",
+"meaning": "やることを多く抱えている",
+"ipa": "",
+"example": "I can't join you because I have a lot on my plate.",
+"form": "have a lot on my plate",
+"example_ja": "やることが多くて、あなたたちに加われない。",
+"level": 3,
+"derived": [],
+"dj": [
+"たくさん食べる",
+"皿洗いをする",
+"食事の準備をする"
+],
+"de": [
+"have an accident",
+"have an influence on",
+"have confidence in"
+]
+},
+{
+"word": "hit the road",
+"pos": "熟",
+"meaning": "出発する",
+"ipa": "",
+"example": "We should hit the road before the traffic gets bad.",
+"form": "hit the road",
+"example_ja": "渋滞がひどくなる前に出発したほうがいい。",
+"level": 2,
+"derived": [],
+"dj": [
+"道路で事故に遭う",
+"道端で立ち止まる",
+"道を間違える"
+],
+"de": [
+"hit the books",
+"hit the jackpot",
+"hit the sack"
+]
+},
+{
+"word": "in a nutshell",
+"pos": "熟",
+"meaning": "要するに",
+"ipa": "",
+"example": "In a nutshell, the plan is too expensive.",
+"form": "In a nutshell",
+"example_ja": "要するに、その計画は費用がかかりすぎる。",
+"level": 3,
+"derived": [],
+"dj": [
+"殻に閉じこもって",
+"とても小さくて",
+"ありのままに隠さず"
+],
+"de": [
+"in a row",
+"in front of",
+"in a way"
+]
+},
+{
+"word": "keep a straight face",
+"pos": "熟",
+"meaning": "真顔を保つ",
+"ipa": "",
+"example": "It was hard to keep a straight face during his speech.",
+"form": "keep a straight face",
+"example_ja": "彼のスピーチの間、真顔でいるのは難しかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"顔をまっすぐ上げる",
+"率直な意見を言う",
+"笑顔を絶やさない"
+],
+"de": [
+"keep an eye on",
+"keep one's mouth shut",
+"keep one's eyes open"
+]
+},
+{
+"word": "know the ropes",
+"pos": "熟",
+"meaning": "やり方をよく心得ている",
+"ipa": "",
+"example": "She knows the ropes, so ask her for help.",
+"form": "knows the ropes",
+"example_ja": "彼女はやり方をよく心得ているので、助けを求めるといい。",
+"level": 3,
+"derived": [],
+"dj": [
+"ロープの結び方を知る",
+"危険な場所を避ける",
+"縛られて動けない"
+],
+"de": [
+"by the hour",
+"tell the time",
+"on and off"
+]
+},
+{
+"word": "learn something by heart",
+"pos": "熟",
+"meaning": "〜を暗記する",
+"ipa": "",
+"example": "Students had to learn the poem by heart.",
+"form": "learn the poem by heart",
+"example_ja": "生徒たちはその詩を暗記しなければならなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を心から理解して好きになる",
+"〜を経験から学ぶ",
+"〜を夢中になって読む"
+],
+"de": [
+"at heart",
+"lose heart",
+"take heart"
+]
+},
+{
+"word": "let sleeping dogs lie",
+"pos": "熟",
+"meaning": "寝た子を起こさない",
+"ipa": "",
+"example": "I'll let sleeping dogs lie and say nothing about it.",
+"form": "let sleeping dogs lie",
+"example_ja": "私はそのことには触れず、寝た子を起こさないでおこう。",
+"level": 3,
+"derived": [],
+"dj": [
+"犬を静かに眠らせて育てる",
+"横になって休む",
+"うそをついて犬をだます"
+],
+"de": [
+"let off steam",
+"let one's hair down",
+"let bygones be bygones"
+]
+},
+{
+"word": "look on the bright side",
+"pos": "熟",
+"meaning": "物事の明るい面を見る",
+"ipa": "",
+"example": "Look on the bright side, at least nobody was hurt.",
+"form": "Look on the bright side",
+"example_ja": "明るい面を見よう。少なくとも誰もけがをしなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"明るい場所を探して座る",
+"日当たりのよい側に引っ越す",
+"表面だけ見て判断する"
+],
+"de": [
+"look the other way",
+"look down on",
+"look after"
+]
+},
+{
+"word": "make a long story short",
+"pos": "熟",
+"meaning": "要するに、手短に言えば",
+"ipa": "",
+"example": "To make a long story short, we missed the flight.",
+"form": "make a long story short",
+"example_ja": "手短に言えば、私たちは飛行機に乗り遅れた。",
+"level": 3,
+"derived": [],
+"dj": [
+"長い話を作り上げる",
+"話を聞かずに終わる",
+"話を大げさに盛る"
+],
+"de": [
+"make a scene",
+"make a good impression on",
+"make a name for oneself"
+]
+},
+{
+"word": "not one's cup of tea",
+"pos": "熟",
+"meaning": "好みではない、肌に合わない",
+"ipa": "",
+"example": "Horror movies are not my cup of tea.",
+"form": "not my cup of tea",
+"example_ja": "ホラー映画は私の好みではない。",
+"level": 2,
+"derived": [],
+"dj": [
+"お茶を飲まない人",
+"得意中の得意",
+"あまり重要でない問題"
+],
+"de": [
+"not to mention",
+"not more than",
+"not less than"
+]
+},
+{
+"word": "on cloud nine",
+"pos": "熟",
+"meaning": "有頂天になって",
+"ipa": "",
+"example": "She was on cloud nine after winning the prize.",
+"form": "on cloud nine",
+"example_ja": "彼女は賞を取って有頂天になっていた。",
+"level": 2,
+"derived": [],
+"dj": [
+"飛行機の上で",
+"空想にふけって",
+"落ち込んで"
+],
+"de": [
+"on account of",
+"on behalf of",
+"on second thought"
+]
+},
+{
+"word": "once and for all",
+"pos": "熟",
+"meaning": "きっぱりと、これを最後に",
+"ipa": "",
+"example": "I want to settle this problem once and for all.",
+"form": "once and for all",
+"example_ja": "この問題をこれを最後にきっぱり解決したい。",
+"level": 2,
+"derived": [],
+"dj": [
+"何度も繰り返して",
+"時々たまに",
+"全員のために一度だけ"
+],
+"de": [
+"once in a while",
+"all at once",
+"once bitten twice shy"
+]
+},
+{
+"word": "pass the buck",
+"pos": "熟",
+"meaning": "責任を転嫁する",
+"ipa": "",
+"example": "Politicians often pass the buck instead of fixing problems.",
+"form": "pass the buck",
+"example_ja": "政治家は問題を解決せず責任を転嫁することがよくある。",
+"level": 3,
+"derived": [],
+"dj": [
+"お金を貸す",
+"大金を手渡す",
+"節約に努める"
+],
+"de": [
+"pass away",
+"pass the salt",
+"pass an exam"
+]
+},
+{
+"word": "play it by ear",
+"pos": "熟",
+"meaning": "臨機応変に対応する",
+"ipa": "",
+"example": "We have no plan, so let's play it by ear.",
+"form": "play it by ear",
+"example_ja": "計画がないので、臨機応変にやろう。",
+"level": 2,
+"derived": [],
+"dj": [
+"耳で聞いて楽器を弾く",
+"周囲の話をよく聞く",
+"ゲームを真剣にやる"
+],
+"de": [
+"play a trick on",
+"play a role in",
+"play host to"
+]
+},
+{
+"word": "pull strings",
+"pos": "熟",
+"meaning": "コネを使って働きかける",
+"ipa": "",
+"example": "He pulled strings to get his son into the company.",
+"form": "pulled strings",
+"example_ja": "彼は息子をその会社に入れるためコネを使った。",
+"level": 3,
+"derived": [],
+"dj": [
+"糸を引いて操り人形を動かす",
+"節約して暮らす",
+"苦労して働く"
+],
+"de": [
+"pull one's weight",
+"pull away",
+"pull over"
+]
+},
+{
+"word": "put all one's eggs in one basket",
+"pos": "熟",
+"meaning": "一つに賭けてリスクを負う",
+"ipa": "",
+"example": "Don't put all your eggs in one basket when you invest.",
+"form": "put all your eggs in one basket",
+"example_ja": "投資するときは全部を一つに賭けてはいけない。",
+"level": 3,
+"derived": [],
+"dj": [
+"卵を一つのかごに集める",
+"買い物をまとめてする",
+"大切なものを大事に保管する"
+],
+"de": [
+"put into practice",
+"put into words",
+"put pressure on"
+]
+},
+{
+"word": "run out of steam",
+"pos": "熟",
+"meaning": "勢いを失う、疲れ果てる",
+"ipa": "",
+"example": "The runner ran out of steam near the finish line.",
+"form": "ran out of steam",
+"example_ja": "そのランナーはゴール近くで力尽きた。",
+"level": 3,
+"derived": [],
+"dj": [
+"蒸気を使い切る",
+"急いで逃げ出す",
+"怒りを爆発させる"
+],
+"de": [
+"let off steam",
+"run out of time",
+"run in the family"
+]
+},
+{
+"word": "set the ball rolling",
+"pos": "熟",
+"meaning": "物事を始める",
+"ipa": "",
+"example": "Let's set the ball rolling with a quick introduction.",
+"form": "set the ball rolling",
+"example_ja": "簡単な自己紹介から始めましょう。",
+"level": 3,
+"derived": [],
+"dj": [
+"球技を始める",
+"状況を悪化させる",
+"計画を延期する"
+],
+"de": [
+"drop the ball",
+"set the example for",
+"set a limit on"
+]
+},
+{
+"word": "show someone the ropes",
+"pos": "熟",
+"meaning": "〜にやり方を教える",
+"ipa": "",
+"example": "A senior worker showed me the ropes on my first day.",
+"form": "showed me the ropes",
+"example_ja": "先輩社員が初日に私に仕事のやり方を教えてくれた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜にロープを見せて危険を知らせる",
+"〜を縛って動けなくする",
+"〜に不満をぶつける"
+],
+"de": [
+"show off",
+"show up",
+"put on a play"
+]
+},
+{
+"word": "split the bill",
+"pos": "熟",
+"meaning": "割り勘にする",
+"ipa": "",
+"example": "Let's split the bill among the four of us.",
+"form": "split the bill",
+"example_ja": "四人で割り勘にしましょう。",
+"level": 1,
+"derived": [],
+"dj": [
+"勘定を一人で払う",
+"請求書を細かく分ける",
+"請求を断る"
+],
+"de": [
+"pick up the tab",
+"pay the bill",
+"split up"
+]
+},
+{
+"word": "stick to one's guns",
+"pos": "熟",
+"meaning": "自分の主張を曲げない",
+"ipa": "",
+"example": "She stuck to her guns despite everyone's criticism.",
+"form": "stuck to her guns",
+"example_ja": "彼女は皆の批判にもかかわらず主張を曲げなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"銃を手放さずに持つ",
+"攻撃的に反撃する",
+"規則に従う"
+],
+"de": [
+"stick out",
+"stick to",
+"in the process of"
+]
+},
+{
+"word": "take the plunge",
+"pos": "熟",
+"meaning": "思い切って踏み出す",
+"ipa": "",
+"example": "After years of thinking, he took the plunge and quit his job.",
+"form": "took the plunge",
+"example_ja": "何年も考えた末、彼は思い切って仕事を辞めた。",
+"level": 3,
+"derived": [],
+"dj": [
+"海に飛び込んで泳ぐ",
+"計画を断念する",
+"急に値下がりする"
+],
+"de": [
+"take the lead",
+"take care of",
+"take charge of"
+]
+},
+{
+"word": "talk shop",
+"pos": "熟",
+"meaning": "仕事の話をする",
+"ipa": "",
+"example": "We promised not to talk shop during dinner.",
+"form": "talk shop",
+"example_ja": "私たちは夕食中は仕事の話をしないと約束した。",
+"level": 3,
+"derived": [],
+"dj": [
+"店で買い物をする",
+"噂話に花を咲かせる",
+"仕事の愚痴を言う"
+],
+"de": [
+"talk nonsense",
+"talk back",
+"talk to"
+]
+},
+{
+"word": "the whole nine yards",
+"pos": "熟",
+"meaning": "何から何まで全部",
+"ipa": "",
+"example": "He wanted the whole nine yards for his dream wedding.",
+"form": "the whole nine yards",
+"example_ja": "彼は夢の結婚式のために何から何まで全部そろえたかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"九ヤード程度の短い距離",
+"ほんの少しだけ",
+"一番高価なもの"
+],
+"de": [
+"the vast majority of",
+"the other way around",
+"the buck stops here"
+]
+},
+{
+"word": "through thick and thin",
+"pos": "熟",
+"meaning": "どんな時でも",
+"ipa": "",
+"example": "They stayed friends through thick and thin.",
+"form": "through thick and thin",
+"example_ja": "二人はどんな時も友達のままでいた。",
+"level": 2,
+"derived": [],
+"dj": [
+"厚い物と薄い物を問わず",
+"苦労せずに楽に",
+"最終的には"
+],
+"de": [
+"take a picture of",
+"for the time being",
+"be in charge of"
+]
+},
+{
+"word": "turn over a new leaf",
+"pos": "熟",
+"meaning": "心機一転して出直す",
+"ipa": "",
+"example": "He promised to turn over a new leaf after the accident.",
+"form": "turn over a new leaf",
+"example_ja": "彼はその事故の後、心機一転すると約束した。",
+"level": 2,
+"derived": [],
+"dj": [
+"木の葉をひっくり返す",
+"新しい本を開く",
+"昔の習慣に戻る"
+],
+"de": [
+"turn a blind eye to",
+"turn a deaf ear to",
+"turn one's back on"
+]
+},
+{
+"word": "twist someone's arm",
+"pos": "熟",
+"meaning": "〜に無理に頼み込む、説得する",
+"ipa": "",
+"example": "It didn't take much to twist her arm into joining us.",
+"form": "twist her arm",
+"example_ja": "彼女を説得して仲間に加えるのに大して手間はかからなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜の腕を治療する",
+"〜と腕相撲をする",
+"〜をひどく痛めつける"
+],
+"de": [
+"pull someone's leg",
+"give someone a hand",
+"for a while"
+]
+},
+{
+"word": "have butterflies in one's stomach",
+"pos": "熟",
+"meaning": "緊張してそわそわする",
+"ipa": "",
+"example": "I had butterflies in my stomach before the speech.",
+"form": "had butterflies in my stomach",
+"example_ja": "スピーチの前、私は緊張してそわそわした。",
+"level": 3,
+"derived": [],
+"dj": [
+"胃の調子が悪い",
+"食欲がなくなる",
+"虫が好かない"
+],
+"de": [
+"have a sweet tooth",
+"have a good command of",
+"have a soft spot for"
+]
+},
+{
+"word": "put one's best foot forward",
+"pos": "熟",
+"meaning": "全力を尽くして好印象を与える",
+"ipa": "",
+"example": "Put your best foot forward at the job interview.",
+"form": "Put your best foot forward",
+"example_ja": "就職の面接では最善の姿を見せなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"最初に右足から歩き出す",
+"早足で進む",
+"足元に気をつける"
+],
+"de": [
+"put one's feet up",
+"put forward",
+"put two and two together"
+]
+},
+{
+"word": "keep one's fingers crossed",
+"pos": "熟",
+"meaning": "幸運を祈る",
+"ipa": "",
+"example": "I'm keeping my fingers crossed for your interview tomorrow.",
+"form": "keeping my fingers crossed",
+"example_ja": "明日のあなたの面接がうまくいくよう祈っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"指を交差させて遊ぶ",
+"約束を必ず守る",
+"手を出さずに見守る"
+],
+"de": [
+"keep an eye on",
+"keep in touch with",
+"keep something to oneself"
+]
+},
+{
+"word": "bring home the bacon",
+"pos": "熟",
+"meaning": "生活費を稼ぐ",
+"ipa": "",
+"example": "He works two jobs to bring home the bacon.",
+"form": "bring home the bacon",
+"example_ja": "彼は生活費を稼ぐために二つの仕事をしている。",
+"level": 3,
+"derived": [],
+"dj": [
+"食料品を買って帰る",
+"家に客を招く",
+"賞を獲得する"
+],
+"de": [
+"bring up",
+"bring about",
+"save one's bacon"
+]
+}
+]

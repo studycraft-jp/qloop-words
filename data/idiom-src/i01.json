@@ -1,0 +1,2417 @@
+[
+{
+"word": "get along with",
+"pos": "熟",
+"meaning": "〜と仲良くやっていく",
+"ipa": "",
+"example": "I really get along with my new classmates this year.",
+"form": "get along with",
+"example_ja": "私は今年、新しいクラスメートととても仲良くやっている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を我慢する",
+"〜を無視する",
+"〜と口論する"
+],
+"de": [
+"get back to",
+"get around to",
+"get angry with"
+]
+},
+{
+"word": "get over",
+"pos": "熟",
+"meaning": "〜を乗り越える、〜から立ち直る",
+"ipa": "",
+"example": "It took her a long time to get over the shock.",
+"form": "get over",
+"example_ja": "彼女がそのショックから立ち直るには長い時間がかかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に追いつく",
+"〜を訪ねる",
+"〜を見下ろす"
+],
+"de": [
+"get into",
+"get on",
+"get away"
+]
+},
+{
+"word": "get rid of",
+"pos": "熟",
+"meaning": "〜を取り除く、〜を処分する",
+"ipa": "",
+"example": "We need to get rid of these old magazines soon.",
+"form": "get rid of",
+"example_ja": "私たちはこれらの古い雑誌をすぐに処分する必要がある。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を手に入れる",
+"〜に乗り遅れる",
+"〜を使い果たす"
+],
+"de": [
+"get hold of",
+"get out of",
+"get tired of"
+]
+},
+{
+"word": "get through",
+"pos": "熟",
+"meaning": "〜を終える、〜をやり抜く",
+"ipa": "",
+"example": "I must get through all this homework before dinner.",
+"form": "get through",
+"example_ja": "私は夕食前にこの宿題を全部終わらせなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を無視する",
+"〜を延期する",
+"〜を見落とす"
+],
+"de": [
+"get around",
+"get by",
+"get into"
+]
+},
+{
+"word": "get up",
+"pos": "熟",
+"meaning": "起きる、起床する",
+"ipa": "",
+"example": "My brother never gets up before eight on weekends.",
+"form": "gets up",
+"example_ja": "兄は週末は8時前に起きることがない。",
+"level": 1,
+"derived": [],
+"dj": [
+"立ち上がって去る",
+"〜に追いつく",
+"〜を始める"
+],
+"de": [
+"get on",
+"get off",
+"get into"
+]
+},
+{
+"word": "get on",
+"pos": "熟",
+"meaning": "〜に乗る",
+"ipa": "",
+"example": "We got on the train just before the doors closed.",
+"form": "got on",
+"example_ja": "ドアが閉まる直前に私たちは電車に乗った。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から降りる",
+"〜を脱ぐ",
+"〜を預ける"
+],
+"de": [
+"get off",
+"get over",
+"get lost"
+]
+},
+{
+"word": "get off",
+"pos": "熟",
+"meaning": "〜から降りる",
+"ipa": "",
+"example": "You should get off at the next station.",
+"form": "get off",
+"example_ja": "次の駅で降りるべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に乗る",
+"〜を着る",
+"〜を出発させる"
+],
+"de": [
+"get on",
+"get up",
+"get nervous"
+]
+},
+{
+"word": "get out of",
+"pos": "熟",
+"meaning": "〜から出る、〜を避ける",
+"ipa": "",
+"example": "He tried to get out of cleaning the room.",
+"form": "get out of",
+"example_ja": "彼は部屋の掃除をさぼろうとした。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に参加する",
+"〜を片づける",
+"〜に慣れる"
+],
+"de": [
+"get rid of",
+"get hold of",
+"get tired of"
+]
+},
+{
+"word": "get back",
+"pos": "熟",
+"meaning": "戻る、〜を取り戻す",
+"ipa": "",
+"example": "We usually get back home around six in the evening.",
+"form": "get back",
+"example_ja": "私たちはたいてい夕方6時ごろ家に戻る。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を忘れる",
+"〜を預ける",
+"〜を断る"
+],
+"de": [
+"get away",
+"get ahead",
+"get nervous"
+]
+},
+{
+"word": "get away",
+"pos": "熟",
+"meaning": "逃げる、離れる",
+"ipa": "",
+"example": "The thief managed to get away before the police arrived.",
+"form": "get away",
+"example_ja": "警察が来る前に泥棒は何とか逃げた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見逃す",
+"〜に近づく",
+"〜に出会う"
+],
+"de": [
+"get back",
+"get across",
+"get carried away"
+]
+},
+{
+"word": "get away with",
+"pos": "熟",
+"meaning": "〜をうまくやってのける、〜の罰を免れる",
+"ipa": "",
+"example": "He thought he could get away with cheating on the test.",
+"form": "get away with",
+"example_ja": "彼はテストでのカンニングが罰せられずに済むと思っていた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜と仲良くする",
+"〜を取り除く",
+"〜をやめる"
+],
+"de": [
+"get rid of",
+"get angry with",
+"get along well with"
+]
+},
+{
+"word": "get across",
+"pos": "熟",
+"meaning": "〜を伝える、〜を渡る",
+"ipa": "",
+"example": "It is hard to get across my ideas in English.",
+"form": "get across",
+"example_ja": "英語で自分の考えを伝えるのは難しい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を乗り越える",
+"〜を横切って逃げる",
+"〜と出会う"
+],
+"de": [
+"get around",
+"get on",
+"get ahead"
+]
+},
+{
+"word": "get around",
+"pos": "熟",
+"meaning": "動き回る、〜を避ける",
+"ipa": "",
+"example": "Many students get around the city by bicycle.",
+"form": "get around",
+"example_ja": "多くの学生は自転車で市内を移動する。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り戻す",
+"〜を乗り越える",
+"〜に慣れる"
+],
+"de": [
+"get across",
+"get over",
+"get through"
+]
+},
+{
+"word": "get by",
+"pos": "熟",
+"meaning": "何とかやっていく",
+"ipa": "",
+"example": "She can get by on a small salary.",
+"form": "get by",
+"example_ja": "彼女は少ない給料で何とかやっていける。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜のそばを離れる",
+"成功する",
+"〜を通り過ぎて来る"
+],
+"de": [
+"get through",
+"get over",
+"get on"
+]
+},
+{
+"word": "get together",
+"pos": "熟",
+"meaning": "集まる、会う",
+"ipa": "",
+"example": "Our family gets together every New Year's Day.",
+"form": "gets together",
+"example_ja": "私たちの家族は毎年元日に集まる。",
+"level": 1,
+"derived": [],
+"dj": [
+"別れる",
+"〜を片づける",
+"一緒に旅行する"
+],
+"de": [
+"get back",
+"get away",
+"get up"
+]
+},
+{
+"word": "get used to",
+"pos": "熟",
+"meaning": "〜に慣れる",
+"ipa": "",
+"example": "It took me a month to get used to the cold weather.",
+"form": "get used to",
+"example_ja": "寒い天気に慣れるのに1か月かかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を以前よく使っていた",
+"〜を利用する"
+],
+"de": [
+"get rid of",
+"get tired of",
+"get through to"
+]
+},
+{
+"word": "get into",
+"pos": "熟",
+"meaning": "〜に入る、〜に没頭する",
+"ipa": "",
+"example": "She finally got into her first-choice university.",
+"form": "got into",
+"example_ja": "彼女はついに第一志望の大学に入った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から出る",
+"〜を乗り越える",
+"〜を避ける"
+],
+"de": [
+"get out of",
+"get off",
+"get over"
+]
+},
+{
+"word": "get ahead",
+"pos": "熟",
+"meaning": "成功する、先に進む",
+"ipa": "",
+"example": "You must work hard if you want to get ahead.",
+"form": "get ahead",
+"example_ja": "成功したいなら一生懸命働かなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"遅れをとる",
+"〜に追いつく",
+"引き返す"
+],
+"de": [
+"get away",
+"get on",
+"get together"
+]
+},
+{
+"word": "get down to",
+"pos": "熟",
+"meaning": "〜に本腰を入れて取りかかる",
+"ipa": "",
+"example": "Let's get down to work before it gets too late.",
+"form": "get down to",
+"example_ja": "遅くなりすぎる前に仕事に本腰を入れて取りかかろう。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を落ち込ませる",
+"〜に降りる",
+"〜に慣れる"
+],
+"de": [
+"get through to",
+"get back to",
+"get married to"
+]
+},
+{
+"word": "get hold of",
+"pos": "熟",
+"meaning": "〜を手に入れる、〜と連絡を取る",
+"ipa": "",
+"example": "I couldn't get hold of him all afternoon.",
+"form": "get hold of",
+"example_ja": "午後ずっと彼と連絡が取れなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り除く",
+"〜をつかんで放す",
+"〜を延期する"
+],
+"de": [
+"get rid of",
+"get ahead of",
+"get out of"
+]
+},
+{
+"word": "get in touch with",
+"pos": "熟",
+"meaning": "〜と連絡を取る",
+"ipa": "",
+"example": "Please get in touch with me as soon as possible.",
+"form": "get in touch with",
+"example_ja": "できるだけ早く私に連絡してください。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に触れる",
+"〜と仲良くなる",
+"〜に慣れる"
+],
+"de": [
+"get along with",
+"get rid of",
+"get along well with"
+]
+},
+{
+"word": "get lost",
+"pos": "熟",
+"meaning": "道に迷う",
+"ipa": "",
+"example": "We got lost in the forest and called for help.",
+"form": "got lost",
+"example_ja": "私たちは森で道に迷い、助けを呼んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"遅れる",
+"取り残される",
+"夢中になる"
+],
+"de": [
+"get away",
+"get off",
+"get back"
+]
+},
+{
+"word": "get married",
+"pos": "熟",
+"meaning": "結婚する",
+"ipa": "",
+"example": "They plan to get married next spring.",
+"form": "get married",
+"example_ja": "彼らは来春に結婚する予定だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"婚約を解消する",
+"引っ越す",
+"仲直りする"
+],
+"de": [
+"get dressed",
+"get off",
+"get lost"
+]
+},
+{
+"word": "get tired of",
+"pos": "熟",
+"meaning": "〜に飽きる、〜にうんざりする",
+"ipa": "",
+"example": "I never get tired of listening to this song.",
+"form": "get tired of",
+"example_ja": "私はこの曲を聞いても決して飽きない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜で疲れ果てる",
+"〜を取り除く",
+"〜に慣れる"
+],
+"de": [
+"get rid of",
+"get used to",
+"get out of"
+]
+},
+{
+"word": "get ready for",
+"pos": "熟",
+"meaning": "〜の準備をする",
+"ipa": "",
+"example": "The students are getting ready for the school festival.",
+"form": "getting ready for",
+"example_ja": "生徒たちは学園祭の準備をしている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から戻る",
+"〜を楽しみにする",
+"〜に飽きる"
+],
+"de": [
+"get ahead of",
+"get used to",
+"get down to"
+]
+},
+{
+"word": "get the hang of",
+"pos": "熟",
+"meaning": "〜のこつをつかむ",
+"ipa": "",
+"example": "You'll soon get the hang of this new software.",
+"form": "get the hang of",
+"example_ja": "この新しいソフトのこつはすぐにつかめるよ。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を取り除く",
+"〜を放っておく",
+"〜を使いこなせず諦める"
+],
+"de": [
+"get hold of",
+"get the better of",
+"get the point"
+]
+},
+{
+"word": "get the point",
+"pos": "熟",
+"meaning": "要点を理解する",
+"ipa": "",
+"example": "I didn't get the point of his long speech.",
+"form": "get the point",
+"example_ja": "私は彼の長い演説の要点が理解できなかった。",
+"level": 2,
+"derived": [],
+"dj": [
+"要点を省く",
+"長話をする",
+"目標を達成する"
+],
+"de": [
+"get rid of",
+"get back to",
+"get divorced from"
+]
+},
+{
+"word": "get on one's nerves",
+"pos": "熟",
+"meaning": "〜の神経にさわる、〜をいらいらさせる",
+"ipa": "",
+"example": "His loud laughter really gets on my nerves.",
+"form": "gets on my nerves",
+"example_ja": "彼の大きな笑い声は本当に私の神経にさわる。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を緊張させる",
+"〜を勇気づける",
+"〜を安心させる"
+],
+"de": [
+"get in the way",
+"get in touch with",
+"get the ball rolling"
+]
+},
+{
+"word": "get in the way",
+"pos": "熟",
+"meaning": "邪魔になる",
+"ipa": "",
+"example": "Don't let small problems get in the way of your dreams.",
+"form": "get in the way",
+"example_ja": "小さな問題を夢の邪魔にさせてはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"道に迷う",
+"先に進む",
+"道を譲る"
+],
+"de": [
+"lose one's way",
+"get in touch with",
+"get on one's nerves"
+]
+},
+{
+"word": "get carried away",
+"pos": "熟",
+"meaning": "夢中になりすぎる、我を忘れる",
+"ipa": "",
+"example": "I got carried away and talked for over an hour.",
+"form": "got carried away",
+"example_ja": "私は夢中になりすぎて1時間以上も話してしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"運び去られる",
+"病院に運ばれる",
+"仕事を任される"
+],
+"de": [
+"get away with",
+"get lost",
+"get over"
+]
+},
+{
+"word": "get the better of",
+"pos": "熟",
+"meaning": "〜に打ち勝つ、〜を負かす",
+"ipa": "",
+"example": "Curiosity got the better of her and she opened the box.",
+"form": "got the better of",
+"example_ja": "好奇心に負けて、彼女は箱を開けてしまった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を改善する",
+"〜を理解する",
+"〜より優れている"
+],
+"de": [
+"get over",
+"get the hang of",
+"get rid of"
+]
+},
+{
+"word": "get back to",
+"pos": "熟",
+"meaning": "〜に戻る、〜にまた連絡する",
+"ipa": "",
+"example": "I'll get back to you after I check my schedule.",
+"form": "get back to",
+"example_ja": "予定を確認したらまたあなたに連絡します。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を取り戻す",
+"〜に追いつく",
+"〜に仕返しをする"
+],
+"de": [
+"get down to",
+"get around to",
+"get through to"
+]
+},
+{
+"word": "get around to",
+"pos": "熟",
+"meaning": "ようやく〜に取りかかる",
+"ipa": "",
+"example": "I finally got around to cleaning the garage.",
+"form": "got around to",
+"example_ja": "私はようやくガレージの掃除に取りかかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を避ける",
+"〜に慣れる",
+"〜を取り戻す"
+],
+"de": [
+"get back to",
+"get through to",
+"get used to"
+]
+},
+{
+"word": "get sick of",
+"pos": "熟",
+"meaning": "〜にうんざりする",
+"ipa": "",
+"example": "I'm getting sick of eating the same lunch every day.",
+"form": "getting sick of",
+"example_ja": "毎日同じ昼食を食べるのにうんざりしてきた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜で病気になる",
+"〜から回復する",
+"〜を取り除く"
+],
+"de": [
+"get over",
+"get rid of",
+"get used to"
+]
+},
+{
+"word": "get out of hand",
+"pos": "熟",
+"meaning": "手に負えなくなる",
+"ipa": "",
+"example": "The party got out of hand and the neighbors complained.",
+"form": "got out of hand",
+"example_ja": "パーティーが手に負えなくなり、近所から苦情が来た。",
+"level": 3,
+"derived": [],
+"dj": [
+"手から離れる",
+"うまくいく",
+"人気が出る"
+],
+"de": [
+"get out of",
+"get over",
+"get off"
+]
+},
+{
+"word": "get to know",
+"pos": "熟",
+"meaning": "〜を知るようになる",
+"ipa": "",
+"example": "It takes time to get to know a new city.",
+"form": "get to know",
+"example_ja": "新しい街を知るようになるには時間がかかる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を忘れる",
+"〜に気づく",
+"〜を教える"
+],
+"de": [
+"get used to",
+"get along with",
+"get rid of"
+]
+},
+{
+"word": "get through to",
+"pos": "熟",
+"meaning": "〜に電話が通じる、〜に理解させる",
+"ipa": "",
+"example": "I tried calling, but I couldn't get through to her.",
+"form": "get through to",
+"example_ja": "電話したが彼女につながらなかった。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を通り抜ける",
+"〜を終える",
+"〜に到着する"
+],
+"de": [
+"get around to",
+"get back to",
+"get down to"
+]
+},
+{
+"word": "get ahead of",
+"pos": "熟",
+"meaning": "〜を追い越す、〜に先んじる",
+"ipa": "",
+"example": "She worked hard to get ahead of her rivals.",
+"form": "get ahead of",
+"example_ja": "彼女はライバルに先んじるために懸命に働いた。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜に遅れる",
+"〜に追いつく",
+"〜に従う"
+],
+"de": [
+"get over",
+"get hold of",
+"get out of"
+]
+},
+{
+"word": "take care of",
+"pos": "熟",
+"meaning": "〜の世話をする、〜を処理する",
+"ipa": "",
+"example": "My sister takes care of our dog every morning.",
+"form": "takes care of",
+"example_ja": "姉は毎朝うちの犬の世話をする。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に注意する",
+"〜を心配する",
+"〜を連れ去る"
+],
+"de": [
+"take part in",
+"look for",
+"take up"
+]
+},
+{
+"word": "take part in",
+"pos": "熟",
+"meaning": "〜に参加する",
+"ipa": "",
+"example": "Over fifty students took part in the speech contest.",
+"form": "took part in",
+"example_ja": "50人以上の生徒がスピーチコンテストに参加した。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の一部を取る",
+"〜に別れを告げる",
+"〜を開催する"
+],
+"de": [
+"take care of",
+"take over",
+"take pride in"
+]
+},
+{
+"word": "take advantage of",
+"pos": "熟",
+"meaning": "〜を利用する",
+"ipa": "",
+"example": "You should take advantage of this chance to study abroad.",
+"form": "take advantage of",
+"example_ja": "この留学の機会を利用するべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の長所を認める",
+"〜を邪魔する",
+"〜に感謝する"
+],
+"de": [
+"take part in",
+"take charge of",
+"take care of"
+]
+},
+{
+"word": "take place",
+"pos": "熟",
+"meaning": "行われる、起こる",
+"ipa": "",
+"example": "The meeting will take place in the main hall.",
+"form": "take place",
+"example_ja": "会議は大ホールで行われる予定だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の代わりをする",
+"席に着く",
+"〜を占領する"
+],
+"de": [
+"take over",
+"take off",
+"take after"
+]
+},
+{
+"word": "take after",
+"pos": "熟",
+"meaning": "〜に似ている",
+"ipa": "",
+"example": "She takes after her mother in many ways.",
+"form": "takes after",
+"example_ja": "彼女は多くの点で母親に似ている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を追いかける",
+"〜の世話をする",
+"〜に従う"
+],
+"de": [
+"take over",
+"look after",
+"take up"
+]
+},
+{
+"word": "take over",
+"pos": "熟",
+"meaning": "〜を引き継ぐ",
+"ipa": "",
+"example": "He will take over the family business next year.",
+"form": "take over",
+"example_ja": "彼は来年家業を引き継ぐ予定だ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をやめる",
+"〜を持ち帰る",
+"〜を見直す"
+],
+"de": [
+"take after",
+"take off",
+"take up"
+]
+},
+{
+"word": "turn down",
+"pos": "熟",
+"meaning": "〜を断る、〜の音量を下げる",
+"ipa": "",
+"example": "She turned down the job offer from the company.",
+"form": "turned down",
+"example_ja": "彼女はその会社の仕事の申し出を断った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を受け入れる",
+"〜を延期する",
+"〜を点検する"
+],
+"de": [
+"turn in",
+"turn out",
+"turn into"
+]
+},
+{
+"word": "turn out",
+"pos": "熟",
+"meaning": "〜だと判明する、結局〜になる",
+"ipa": "",
+"example": "The rumor turned out to be false.",
+"form": "turned out",
+"example_ja": "その噂は結局うそだと分かった。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を消す",
+"〜を返す",
+"〜に変わる"
+],
+"de": [
+"turn up",
+"turn down",
+"turn into"
+]
+},
+{
+"word": "turn up",
+"pos": "熟",
+"meaning": "現れる、〜の音量を上げる",
+"ipa": "",
+"example": "He turned up late for the meeting again.",
+"form": "turned up",
+"example_ja": "彼はまた会議に遅れて現れた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜を見上げる",
+"〜に変わる"
+],
+"de": [
+"turn out",
+"turn over",
+"turn into"
+]
+},
+{
+"word": "put off",
+"pos": "熟",
+"meaning": "〜を延期する",
+"ipa": "",
+"example": "We had to put off the picnic because of rain.",
+"form": "put off",
+"example_ja": "雨のため私たちはピクニックを延期しなければならなかった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を着る",
+"〜を続ける",
+"〜を我慢する"
+],
+"de": [
+"put on",
+"put out",
+"put away"
+]
+},
+{
+"word": "put up with",
+"pos": "熟",
+"meaning": "〜を我慢する",
+"ipa": "",
+"example": "I can't put up with this noise any longer.",
+"form": "put up with",
+"example_ja": "この騒音にはもうこれ以上我慢できない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を設置する",
+"〜に宿泊する",
+"〜を推薦する"
+],
+"de": [
+"put off",
+"get along with",
+"come up with"
+]
+},
+{
+"word": "put on",
+"pos": "熟",
+"meaning": "〜を身につける、〜を上演する",
+"ipa": "",
+"example": "Put on your coat before you go outside.",
+"form": "Put on",
+"example_ja": "外に出る前にコートを着なさい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を脱ぐ",
+"〜を片づける",
+"〜を延期する"
+],
+"de": [
+"put off",
+"put out",
+"put weight on"
+]
+},
+{
+"word": "give up",
+"pos": "熟",
+"meaning": "〜をあきらめる、やめる",
+"ipa": "",
+"example": "Never give up on your dreams.",
+"form": "give up",
+"example_ja": "自分の夢をあきらめてはいけない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を与える",
+"〜に屈服させる",
+"〜を大切にする"
+],
+"de": [
+"give in",
+"give out",
+"give away"
+]
+},
+{
+"word": "give in",
+"pos": "熟",
+"meaning": "降参する、屈服する",
+"ipa": "",
+"example": "The teacher finally gave in and allowed the trip.",
+"form": "gave in",
+"example_ja": "先生はついに折れて、その旅行を許可した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を提出する",
+"〜を配る",
+"〜を断る"
+],
+"de": [
+"give up",
+"give out",
+"give off"
+]
+},
+{
+"word": "give rise to",
+"pos": "熟",
+"meaning": "〜を引き起こす",
+"ipa": "",
+"example": "Heavy rain can give rise to serious floods.",
+"form": "give rise to",
+"example_ja": "大雨は深刻な洪水を引き起こすことがある。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を増やす",
+"〜を解決する",
+"〜に起き上がらせる"
+],
+"de": [
+"give way to",
+"give birth to",
+"give off"
+]
+},
+{
+"word": "come across",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜を偶然見つける",
+"ipa": "",
+"example": "I came across an old photo in the drawer.",
+"form": "came across",
+"example_ja": "私は引き出しの中で古い写真を偶然見つけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を横切って走る",
+"〜に反対する",
+"〜を調べる"
+],
+"de": [
+"come up with",
+"come over",
+"come out"
+]
+},
+{
+"word": "come up with",
+"pos": "熟",
+"meaning": "〜を思いつく",
+"ipa": "",
+"example": "She came up with a great idea for the project.",
+"form": "came up with",
+"example_ja": "彼女はそのプロジェクトのすばらしい案を思いついた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に追いつく",
+"〜に耐える",
+"〜と合流する"
+],
+"de": [
+"come across",
+"put up with",
+"come out with"
+]
+},
+{
+"word": "run out of",
+"pos": "熟",
+"meaning": "〜を使い果たす",
+"ipa": "",
+"example": "We ran out of gas on the highway.",
+"form": "ran out of",
+"example_ja": "私たちは高速道路でガソリンが切れた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜から逃げ出す",
+"〜に走って入る",
+"〜を追い出す"
+],
+"de": [
+"run into",
+"run over",
+"run away from"
+]
+},
+{
+"word": "run into",
+"pos": "熟",
+"meaning": "〜に偶然出会う、〜にぶつかる",
+"ipa": "",
+"example": "I ran into my old teacher at the station.",
+"form": "ran into",
+"example_ja": "私は駅で昔の先生にばったり会った。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜から逃げる",
+"〜を使い果たす",
+"〜を管理する"
+],
+"de": [
+"run out of",
+"run over",
+"run after"
+]
+},
+{
+"word": "make sense",
+"pos": "熟",
+"meaning": "意味をなす、道理にかなう",
+"ipa": "",
+"example": "His explanation doesn't make sense to me.",
+"form": "make sense",
+"example_ja": "彼の説明は私には意味が通らない。",
+"level": 1,
+"derived": [],
+"dj": [
+"感覚を鈍らせる",
+"〜を感じ取る",
+"〜を作り出す"
+],
+"de": [
+"make sense of",
+"make up",
+"make out"
+]
+},
+{
+"word": "make up for",
+"pos": "熟",
+"meaning": "〜を埋め合わせる",
+"ipa": "",
+"example": "I'll work harder to make up for my mistake.",
+"form": "make up for",
+"example_ja": "私は自分のミスを埋め合わせるためにもっと頑張る。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜をでっち上げる",
+"〜を化粧する",
+"〜に仲直りする"
+],
+"de": [
+"make up one's mind",
+"make out",
+"make way for"
+]
+},
+{
+"word": "make up one's mind",
+"pos": "熟",
+"meaning": "決心する",
+"ipa": "",
+"example": "I can't make up my mind which university to choose.",
+"form": "make up my mind",
+"example_ja": "私はどの大学を選ぶか決心できない。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の考えを変える",
+"〜を気にする",
+"〜を思い出す"
+],
+"de": [
+"change one's mind",
+"make up for",
+"keep in mind"
+]
+},
+{
+"word": "make do with",
+"pos": "熟",
+"meaning": "〜で間に合わせる",
+"ipa": "",
+"example": "We have to make do with what we have.",
+"form": "make do with",
+"example_ja": "私たちは今あるもので間に合わせなければならない。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜なしで済ませる",
+"〜を作り直す",
+"〜と仲直りする"
+],
+"de": [
+"do away with",
+"make up with",
+"make out"
+]
+},
+{
+"word": "look into",
+"pos": "熟",
+"meaning": "〜を調べる、〜を調査する",
+"ipa": "",
+"example": "The police are looking into the cause of the fire.",
+"form": "are looking into",
+"example_ja": "警察は火事の原因を調べている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の中をのぞき込む",
+"〜を見落とす",
+"〜を尊敬する"
+],
+"de": [
+"look at",
+"look after",
+"look over"
+]
+},
+{
+"word": "look after",
+"pos": "熟",
+"meaning": "〜の世話をする",
+"ipa": "",
+"example": "Could you look after my cat while I'm away?",
+"form": "look after",
+"example_ja": "留守の間、うちの猫の世話をしてくれませんか。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜の後を追う",
+"〜を探す",
+"〜を見送る"
+],
+"de": [
+"look for",
+"look into",
+"look out for"
+]
+},
+{
+"word": "look up to",
+"pos": "熟",
+"meaning": "〜を尊敬する",
+"ipa": "",
+"example": "Many young players look up to him.",
+"form": "look up to",
+"example_ja": "多くの若い選手が彼を尊敬している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を見下す",
+"〜を調べる",
+"〜を見上げて探す"
+],
+"de": [
+"look down on",
+"look out for",
+"look forward to"
+]
+},
+{
+"word": "look down on",
+"pos": "熟",
+"meaning": "〜を見下す",
+"ipa": "",
+"example": "You shouldn't look down on people who work hard.",
+"form": "look down on",
+"example_ja": "懸命に働く人を見下してはいけない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を尊敬する",
+"〜を調べる",
+"〜を見落とす"
+],
+"de": [
+"look up to",
+"look into",
+"look out for"
+]
+},
+{
+"word": "look for",
+"pos": "熟",
+"meaning": "〜を探す",
+"ipa": "",
+"example": "I'm looking for a part-time job near the station.",
+"form": "looking for",
+"example_ja": "私は駅の近くでアルバイトを探している。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を楽しみに待つ",
+"〜の世話をする",
+"〜を調べる"
+],
+"de": [
+"look after",
+"look into",
+"look forward to"
+]
+},
+{
+"word": "look out for",
+"pos": "熟",
+"meaning": "〜に気をつける、〜を警戒する",
+"ipa": "",
+"example": "Look out for pickpockets in crowded places.",
+"form": "Look out for",
+"example_ja": "人混みではスリに気をつけなさい。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を見下す",
+"〜を探しに出かける",
+"〜を尊敬する"
+],
+"de": [
+"look up to",
+"look for",
+"look into"
+]
+},
+{
+"word": "carry out",
+"pos": "熟",
+"meaning": "〜を実行する",
+"ipa": "",
+"example": "The team carried out the experiment last week.",
+"form": "carried out",
+"example_ja": "そのチームは先週その実験を実施した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を運び出す",
+"〜を延期する",
+"〜を中止する"
+],
+"de": [
+"carry over",
+"call off",
+"carry weight"
+]
+},
+{
+"word": "call off",
+"pos": "熟",
+"meaning": "〜を中止する",
+"ipa": "",
+"example": "The game was called off because of the typhoon.",
+"form": "called off",
+"example_ja": "台風のためその試合は中止された。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に電話をかける",
+"〜を呼び出す",
+"〜を延期する"
+],
+"de": [
+"call on",
+"call up",
+"put off"
+]
+},
+{
+"word": "bring up",
+"pos": "熟",
+"meaning": "〜を育てる、〜を持ち出す",
+"ipa": "",
+"example": "She was brought up by her grandparents.",
+"form": "brought up",
+"example_ja": "彼女は祖父母に育てられた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を持ってくる",
+"〜を引き起こす",
+"〜を連れ去る"
+],
+"de": [
+"bring about",
+"bring in",
+"bring back"
+]
+},
+{
+"word": "bring about",
+"pos": "熟",
+"meaning": "〜を引き起こす",
+"ipa": "",
+"example": "The new law brought about many changes in society.",
+"form": "brought about",
+"example_ja": "その新しい法律は社会に多くの変化をもたらした。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を育てる",
+"〜について話し合う",
+"〜を持ち帰る"
+],
+"de": [
+"bring up",
+"bring in",
+"bring along"
+]
+},
+{
+"word": "break out",
+"pos": "熟",
+"meaning": "(戦争・火事などが)勃発する",
+"ipa": "",
+"example": "A fire broke out in the kitchen at midnight.",
+"form": "broke out",
+"example_ja": "真夜中に台所で火事が起きた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を壊して出る",
+"〜を中断する",
+"故障する"
+],
+"de": [
+"break down",
+"break up",
+"break in"
+]
+},
+{
+"word": "break down",
+"pos": "熟",
+"meaning": "故障する、崩れる",
+"ipa": "",
+"example": "Our car broke down on the way to the beach.",
+"form": "broke down",
+"example_ja": "私たちの車は海へ行く途中で故障した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を押し入る",
+"突然始まる",
+"別れる"
+],
+"de": [
+"break out",
+"break up",
+"break in"
+]
+},
+{
+"word": "cut down on",
+"pos": "熟",
+"meaning": "〜を減らす",
+"ipa": "",
+"example": "You should cut down on sugar to stay healthy.",
+"form": "cut down on",
+"example_ja": "健康でいるために砂糖を減らすべきだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を切り倒す",
+"〜を中断する",
+"〜に集中する"
+],
+"de": [
+"cut off",
+"cut out",
+"cut back on"
+]
+},
+{
+"word": "deal with",
+"pos": "熟",
+"meaning": "〜を扱う、〜に対処する",
+"ipa": "",
+"example": "The nurse knows how to deal with difficult patients.",
+"form": "deal with",
+"example_ja": "その看護師は気難しい患者への対処法を心得ている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と取引をやめる",
+"〜に分け与える",
+"〜を配る"
+],
+"de": [
+"provide with",
+"sympathize with",
+"cooperate with"
+]
+},
+{
+"word": "depend on",
+"pos": "熟",
+"meaning": "〜次第である、〜に頼る",
+"ipa": "",
+"example": "Success depends on how hard you try.",
+"form": "depends on",
+"example_ja": "成功はどれだけ努力するか次第だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を拒否する",
+"〜に反対する",
+"〜から独立する"
+],
+"de": [
+"insist on",
+"push on",
+"stay on"
+]
+},
+{
+"word": "figure out",
+"pos": "熟",
+"meaning": "〜を理解する、〜を解く",
+"ipa": "",
+"example": "I can't figure out how to use this machine.",
+"form": "figure out",
+"example_ja": "私はこの機械の使い方が分からない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を計算に入れない",
+"〜を描き出す",
+"〜を取り除く"
+],
+"de": [
+"find out",
+"work on",
+"make up"
+]
+},
+{
+"word": "find out",
+"pos": "熟",
+"meaning": "〜を知る、〜を突き止める",
+"ipa": "",
+"example": "I want to find out the truth about the accident.",
+"form": "find out",
+"example_ja": "私はその事故の真相を突き止めたい。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を探し出して渡す",
+"〜を忘れる",
+"〜を隠す"
+],
+"de": [
+"figure out",
+"look out",
+"work out"
+]
+},
+{
+"word": "fall behind",
+"pos": "熟",
+"meaning": "遅れをとる",
+"ipa": "",
+"example": "Some students fall behind when they miss many classes.",
+"form": "fall behind",
+"example_ja": "授業を多く休むと遅れをとる生徒もいる。",
+"level": 2,
+"derived": [],
+"dj": [
+"後ろに倒れる",
+"〜を追い越す",
+"〜を支える"
+],
+"de": [
+"fall asleep",
+"fall apart",
+"fall for"
+]
+},
+{
+"word": "keep up with",
+"pos": "熟",
+"meaning": "〜に遅れずについていく",
+"ipa": "",
+"example": "It's hard to keep up with the latest technology.",
+"form": "keep up with",
+"example_ja": "最新技術に遅れずについていくのは難しい。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を我慢する",
+"〜と連絡を取り続ける",
+"〜を追い越す"
+],
+"de": [
+"keep in touch with",
+"catch up with",
+"put up with"
+]
+},
+{
+"word": "keep in touch with",
+"pos": "熟",
+"meaning": "〜と連絡を取り続ける",
+"ipa": "",
+"example": "I still keep in touch with my friends from elementary school.",
+"form": "keep in touch with",
+"example_ja": "私は今でも小学校時代の友達と連絡を取り合っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に遅れずついていく",
+"〜に触れ続ける",
+"〜と仲直りする"
+],
+"de": [
+"keep up with",
+"lose track of",
+"keep pace with"
+]
+},
+{
+"word": "pay attention to",
+"pos": "熟",
+"meaning": "〜に注意を払う",
+"ipa": "",
+"example": "Please pay attention to the teacher's instructions.",
+"form": "pay attention to",
+"example_ja": "先生の指示に注意を払ってください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に注意を引く",
+"〜の代金を払う",
+"〜に気づかない"
+],
+"de": [
+"take care of",
+"pay respect to",
+"pay tribute to"
+]
+},
+{
+"word": "set up",
+"pos": "熟",
+"meaning": "〜を設立する、〜を設置する",
+"ipa": "",
+"example": "They set up a small company in 2015.",
+"form": "set up",
+"example_ja": "彼らは2015年に小さな会社を設立した。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を出発する",
+"〜を取り壊す",
+"〜を片づける"
+],
+"de": [
+"set off",
+"set out",
+"set aside"
+]
+},
+{
+"word": "set off",
+"pos": "熟",
+"meaning": "出発する、〜を作動させる",
+"ipa": "",
+"example": "We set off for the mountains early in the morning.",
+"form": "set off",
+"example_ja": "私たちは朝早く山へ向けて出発した。",
+"level": 3,
+"derived": [],
+"dj": [
+"〜を設立する",
+"〜を延期する",
+"〜を降ろす"
+],
+"de": [
+"set up",
+"set in",
+"set sail"
+]
+},
+{
+"word": "stand for",
+"pos": "熟",
+"meaning": "〜を表す、〜を意味する",
+"ipa": "",
+"example": "What does the letter U stand for in UN?",
+"form": "stand for",
+"example_ja": "UNのUは何を表していますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反対する",
+"〜の代わりに立つ",
+"〜を我慢する"
+],
+"de": [
+"stand by",
+"stand out",
+"stand up for"
+]
+},
+{
+"word": "stand out",
+"pos": "熟",
+"meaning": "目立つ",
+"ipa": "",
+"example": "Her red coat made her stand out in the crowd.",
+"form": "stand out",
+"example_ja": "赤いコートのせいで彼女は群衆の中で目立った。",
+"level": 2,
+"derived": [],
+"dj": [
+"外に立つ",
+"〜に耐える",
+"〜を支持する"
+],
+"de": [
+"stand for",
+"stand by",
+"stand up"
+]
+},
+{
+"word": "show off",
+"pos": "熟",
+"meaning": "〜を見せびらかす",
+"ipa": "",
+"example": "He likes to show off his new watch to everyone.",
+"form": "show off",
+"example_ja": "彼は新しい腕時計をみんなに見せびらかすのが好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を披露せずにおく",
+"〜を案内する",
+"〜を放り出す"
+],
+"de": [
+"turn off",
+"clear off",
+"let off"
+]
+},
+{
+"word": "turn into",
+"pos": "熟",
+"meaning": "〜に変わる",
+"ipa": "",
+"example": "The caterpillar slowly turned into a butterfly.",
+"form": "turned into",
+"example_ja": "毛虫はゆっくりとチョウに変わった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を断る",
+"〜に変装する",
+"〜に入る"
+],
+"de": [
+"turn out",
+"turn over",
+"turn up"
+]
+},
+{
+"word": "work out",
+"pos": "熟",
+"meaning": "うまくいく、〜を解決する、運動する",
+"ipa": "",
+"example": "I hope everything works out for you.",
+"form": "works out",
+"example_ja": "すべてがあなたにとってうまくいくことを願っている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を使い果たす",
+"〜を断る",
+"〜を働かせる"
+],
+"de": [
+"work on",
+"figure out",
+"stay out"
+]
+},
+{
+"word": "as well as",
+"pos": "熟",
+"meaning": "〜と同様に、〜だけでなく",
+"ipa": "",
+"example": "She speaks French as well as English.",
+"form": "as well as",
+"example_ja": "彼女は英語だけでなくフランス語も話す。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜と同じくらい上手に",
+"〜の代わりに",
+"〜にもかかわらず"
+],
+"de": [
+"as soon as",
+"as far as",
+"as long as"
+]
+},
+{
+"word": "in charge of",
+"pos": "熟",
+"meaning": "〜を担当して、〜を管理して",
+"ipa": "",
+"example": "Ms. Sato is in charge of the English club.",
+"form": "in charge of",
+"example_ja": "佐藤先生は英語部を担当している。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜の費用で",
+"〜に責任がなくて",
+"〜の代わりに"
+],
+"de": [
+"in place of",
+"in spite of",
+"in case of"
+]
+},
+{
+"word": "be about to",
+"pos": "熟",
+"meaning": "まさに〜しようとしている",
+"ipa": "",
+"example": "The movie is about to start, so please sit down.",
+"form": "is about to",
+"example_ja": "映画がまさに始まるところなので、席に着いてください。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜について話す",
+"〜しそうにない",
+"〜し終えたところだ"
+],
+"de": [
+"be due to",
+"be likely to",
+"be anxious to"
+]
+},
+{
+"word": "be supposed to",
+"pos": "熟",
+"meaning": "〜することになっている",
+"ipa": "",
+"example": "You are supposed to submit the report by Friday.",
+"form": "are supposed to",
+"example_ja": "金曜日までにレポートを提出することになっている。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するつもりがない",
+"〜と思われている",
+"〜しなければよかった"
+],
+"de": [
+"be senior to",
+"be reluctant to",
+"be obliged to"
+]
+},
+{
+"word": "be likely to",
+"pos": "熟",
+"meaning": "〜しそうである",
+"ipa": "",
+"example": "It is likely to rain this afternoon.",
+"form": "likely to",
+"example_ja": "今日の午後は雨が降りそうだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜するのが好きだ",
+"〜しそうにない",
+"〜するべきだ"
+],
+"de": [
+"be willing to",
+"be about to",
+"be sure to"
+]
+},
+{
+"word": "be used to",
+"pos": "熟",
+"meaning": "〜に慣れている",
+"ipa": "",
+"example": "My father is used to getting up early.",
+"form": "is used to",
+"example_ja": "父は早起きに慣れている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を利用された",
+"〜を使い果たした",
+"以前〜していた"
+],
+"de": [
+"be reluctant to",
+"be loyal to",
+"be entitled to"
+]
+},
+{
+"word": "be familiar with",
+"pos": "熟",
+"meaning": "〜をよく知っている",
+"ipa": "",
+"example": "I'm not familiar with this part of the city.",
+"form": "familiar with",
+"example_ja": "私は市のこの辺りをよく知らない。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に親しみがない",
+"〜と仲が良い",
+"〜に似ている"
+],
+"de": [
+"be famous for",
+"be fond of",
+"be popular with"
+]
+},
+{
+"word": "be responsible for",
+"pos": "熟",
+"meaning": "〜に責任がある",
+"ipa": "",
+"example": "Parents are responsible for their children's safety.",
+"form": "are responsible for",
+"example_ja": "親は子どもの安全に責任がある。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に反応する",
+"〜に感謝している",
+"〜を責める"
+],
+"de": [
+"be proud of",
+"be known for",
+"be prepared for"
+]
+},
+{
+"word": "be famous for",
+"pos": "熟",
+"meaning": "〜で有名である",
+"ipa": "",
+"example": "Kyoto is famous for its many old temples.",
+"form": "famous for",
+"example_ja": "京都は多くの古い寺で有名だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜として有名だ",
+"〜に慣れている",
+"〜をよく知っている"
+],
+"de": [
+"be known as",
+"be familiar with",
+"be fond of"
+]
+},
+{
+"word": "be fond of",
+"pos": "熟",
+"meaning": "〜が好きである",
+"ipa": "",
+"example": "My grandmother is fond of growing flowers.",
+"form": "is fond of",
+"example_ja": "祖母は花を育てるのが好きだ。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜に飽きている",
+"〜を恐れている",
+"〜を誇りに思う"
+],
+"de": [
+"be tired of",
+"be afraid of",
+"be proud of"
+]
+},
+{
+"word": "be proud of",
+"pos": "熟",
+"meaning": "〜を誇りに思う",
+"ipa": "",
+"example": "Her parents are proud of her success.",
+"form": "are proud of",
+"example_ja": "彼女の両親は彼女の成功を誇りに思っている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を恥ずかしく思う",
+"〜に満足している",
+"〜を恐れている"
+],
+"de": [
+"be fond of",
+"be ashamed of",
+"be afraid of"
+]
+},
+{
+"word": "be afraid of",
+"pos": "熟",
+"meaning": "〜を恐れる",
+"ipa": "",
+"example": "Many children are afraid of the dark.",
+"form": "are afraid of",
+"example_ja": "多くの子どもは暗闇を怖がる。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜を誇りに思う",
+"〜に気づいている",
+"〜に飽きている"
+],
+"de": [
+"be aware of",
+"be proud of",
+"be fond of"
+]
+},
+{
+"word": "be aware of",
+"pos": "熟",
+"meaning": "〜に気づいている",
+"ipa": "",
+"example": "Are you aware of the risks of this plan?",
+"form": "aware of",
+"example_ja": "あなたはこの計画の危険性に気づいていますか。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜を警戒しない",
+"〜を恐れている",
+"〜に責任がある"
+],
+"de": [
+"be afraid of",
+"be capable of",
+"be fond of"
+]
+},
+{
+"word": "be good at",
+"pos": "熟",
+"meaning": "〜が得意である",
+"ipa": "",
+"example": "My sister is good at playing the piano.",
+"form": "is good at",
+"example_ja": "姉はピアノを弾くのが得意だ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜が苦手である",
+"〜に満足している",
+"〜に向いていない"
+],
+"de": [
+"be poor at",
+"be fond of",
+"be astonished at"
+]
+},
+{
+"word": "instead of",
+"pos": "熟",
+"meaning": "〜の代わりに",
+"ipa": "",
+"example": "I had tea instead of coffee this morning.",
+"form": "instead of",
+"example_ja": "私は今朝、コーヒーの代わりに紅茶を飲んだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に加えて",
+"〜にもかかわらず",
+"〜のおかげで"
+],
+"de": [
+"because of",
+"in spite of",
+"in front of"
+]
+},
+{
+"word": "because of",
+"pos": "熟",
+"meaning": "〜のために、〜が原因で",
+"ipa": "",
+"example": "The flight was canceled because of the snow.",
+"form": "because of",
+"example_ja": "雪のためにその便は欠航になった。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜にもかかわらず",
+"〜の代わりに",
+"〜を除いて"
+],
+"de": [
+"instead of",
+"in spite of",
+"speaking of"
+]
+},
+{
+"word": "thanks to",
+"pos": "熟",
+"meaning": "〜のおかげで",
+"ipa": "",
+"example": "We finished early thanks to your help.",
+"form": "thanks to",
+"example_ja": "あなたの助けのおかげで私たちは早く終えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜にもかかわらず",
+"〜に感謝して",
+"〜のせいで遅れて"
+],
+"de": [
+"owing to",
+"in spite of",
+"due to"
+]
+},
+{
+"word": "according to",
+"pos": "熟",
+"meaning": "〜によれば",
+"ipa": "",
+"example": "According to the news, the train is delayed.",
+"form": "According to",
+"example_ja": "ニュースによれば、電車は遅れている。",
+"level": 1,
+"derived": [],
+"dj": [
+"〜に同意して",
+"〜にもかかわらず",
+"〜の代わりに"
+],
+"de": [
+"in addition to",
+"due to",
+"next to"
+]
+},
+{
+"word": "in spite of",
+"pos": "熟",
+"meaning": "〜にもかかわらず",
+"ipa": "",
+"example": "They went hiking in spite of the bad weather.",
+"form": "in spite of",
+"example_ja": "彼らは悪天候にもかかわらずハイキングに出かけた。",
+"level": 2,
+"derived": [],
+"dj": [
+"〜のおかげで",
+"〜の代わりに",
+"〜のために"
+],
+"de": [
+"because of",
+"instead of",
+"in case of"
+]
+},
+{
+"word": "on purpose",
+"pos": "熟",
+"meaning": "わざと",
+"ipa": "",
+"example": "I don't think he broke the vase on purpose.",
+"form": "on purpose",
+"example_ja": "彼はわざとその花瓶を割ったのではないと思う。",
+"level": 2,
+"derived": [],
+"dj": [
+"偶然に",
+"目的のために",
+"急いで"
+],
+"de": [
+"by accident",
+"on time",
+"on foot"
+]
+},
+{
+"word": "by mistake",
+"pos": "熟",
+"meaning": "間違って",
+"ipa": "",
+"example": "I took your umbrella by mistake.",
+"form": "by mistake",
+"example_ja": "私は間違ってあなたの傘を持って行ってしまった。",
+"level": 2,
+"derived": [],
+"dj": [
+"わざと",
+"偶然に",
+"親切心から"
+],
+"de": [
+"on purpose",
+"by heart",
+"by hand"
+]
+},
+{
+"word": "at least",
+"pos": "熟",
+"meaning": "少なくとも",
+"ipa": "",
+"example": "You should sleep at least seven hours a night.",
+"form": "at least",
+"example_ja": "少なくとも一晩に7時間は眠るべきだ。",
+"level": 1,
+"derived": [],
+"dj": [
+"せいぜい",
+"結局のところ",
+"最後には"
+],
+"de": [
+"at most",
+"at last",
+"at first"
+]
+},
+{
+"word": "as a result",
+"pos": "熟",
+"meaning": "その結果",
+"ipa": "",
+"example": "He studied hard and, as a result, passed the exam.",
+"form": "as a result",
+"example_ja": "彼は一生懸命勉強し、その結果試験に合格した。",
+"level": 1,
+"derived": [],
+"dj": [
+"その代わりに",
+"それにもかかわらず",
+"例えば"
+],
+"de": [
+"as a matter of fact",
+"as a rule",
+"for example"
+]
+},
+{
+"word": "all of a sudden",
+"pos": "熟",
+"meaning": "突然",
+"ipa": "",
+"example": "All of a sudden, the lights went out.",
+"form": "All of a sudden",
+"example_ja": "突然、明かりが消えた。",
+"level": 1,
+"derived": [],
+"dj": [
+"ついに",
+"全部まとめて",
+"少しずつ"
+],
+"de": [
+"all the time",
+"after all",
+"all told"
+]
+},
+{
+"word": "sooner or later",
+"pos": "熟",
+"meaning": "遅かれ早かれ",
+"ipa": "",
+"example": "Sooner or later, you will have to decide.",
+"form": "Sooner or later",
+"example_ja": "遅かれ早かれ、あなたは決めなければならない。",
+"level": 2,
+"derived": [],
+"dj": [
+"すぐに",
+"いつの日か必ず喜ぶ",
+"早くても遅くても構わない"
+],
+"de": [
+"first of all",
+"now and then",
+"once and for all"
+]
+},
+{
+"word": "in the long run",
+"pos": "熟",
+"meaning": "長い目で見れば",
+"ipa": "",
+"example": "Saving money will help you in the long run.",
+"form": "in the long run",
+"example_ja": "貯金は長い目で見ればあなたの役に立つ。",
+"level": 2,
+"derived": [],
+"dj": [
+"長距離走で",
+"すぐに",
+"結局のところ失敗して"
+],
+"de": [
+"in the dark",
+"in the short run",
+"at the end of"
+]
+}
+]
