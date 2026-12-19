@@ -109,11 +109,10 @@ function renderListenHome() {
 
 /* ---------- ブロック一覧・モード選択 ---------- */
 function renderBlocks() {
-  const chip = (v, t) => `<button class="chip" data-act="blocklv" data-lv="${v}" aria-pressed="${blockLv === v}">${t}</button>`;
-  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。難易度で絞れます。バーは「覚えた」の割合です。</p><div class="chips" style="margin-top:8px">${chip(0, 'すべて')}${chip(1, '基礎')}${chip(2, '標準')}${chip(3, '発展')}</div><div class="stack" style="margin-top:10px">` +
-    BLOCKS.map((b, i) => i).filter(i => !blockLv || blockLevel(i) === blockLv).map(i => { const b = BLOCKS[i]; const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
-      return `<button class="blk" data-act="block" data-n="${i}"><div class="t"><b>${blockTitle(i)} <span class="tag">${LV[blockLevel(i)]}</span></b><span class="pc">${pct}%</span></div>
-      ${bar(pct, 'k')}<span class="hint">No.${blockRange(i)}　覚えた ${c.k}・チェック ${c.c}・未 ${c.n + c.l}</span></button>`; }).join('') + `</div>`;
+  const jump = [1, 11, 21, 31, 41, 51].map(n => `<button class="chip" data-act="blockjump" data-n="${n - 1}">${n}〜</button>`).join('');
+  main.innerHTML = `<div class="pagehead"><h1>ブロック</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。数字は覚えた割合です。</p><div class="chips" style="margin-top:8px">${jump}</div><div class="blkgrid" style="margin-top:10px">` +
+    BLOCKS.map((b, i) => { const c = counts(blockIds(i)); const pct = Math.round(c.k / b.length * 100);
+      return `<button class="blkcell" id="blk-${i}" data-act="block" data-n="${i}"><b>${i + 1}</b><span>${pct}%</span><i style="width:${pct}%"></i></button>`; }).join('') + `</div>`;
 }
 const MODES = [
   { k: 'quiz', name: '4択クイズ', desc: '日→英・英→日の両方。両方できたら「覚えた」' },
@@ -424,7 +423,7 @@ const sc0 = () => (view.v === 'check' ? { type: 'check' } : { type: 'block', n: 
 const ACT = {
   home: () => go('home'), blocks: () => go('blocks'),
   block: el => go('block', { n: +el.dataset.n }),
-  blocklv: el => { blockLv = +el.dataset.lv; renderBlocks(); },
+  blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   check: () => go('check'),
   listenhome: () => go('listenhome'),
   listenall: () => startSession({ type: 'all' }, 'listen'),
