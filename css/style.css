@@ -151,3 +151,12 @@ button{-webkit-tap-highlight-color:transparent}button:active,.btn:active,.cta:ac
 .foot{padding-bottom:20px}
 details summary.btn{list-style:none}details summary.btn::-webkit-details-marker{display:none}
 button:disabled{opacity:.45}
+
+.blkcell{padding:14px 8px 12px;gap:10px;align-content:center;min-height:76px}
+.blkcell b{font-size:19px}
+.segbar{display:flex;height:8px;border-radius:99px;background:var(--track,#E8E0D2);overflow:hidden}
+.segbar i{position:static;height:100%}
+.segbar i.k{background:var(--ok)}
+.segbar i.c{background:var(--ng)}
+.blkcell.next{border:2px solid var(--ok);box-shadow:0 0 0 3px var(--ok-soft)}
+.lg{font-weight:800}.lg.k{color:var(--ok)}.lg.c{color:var(--ng)}
