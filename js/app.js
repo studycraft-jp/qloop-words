@@ -96,11 +96,12 @@ function pickChunk(sc, mode) {
 
 /* ---------- ホーム ---------- */
 function renderHome() {
+  const showAdd = !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
   const c = counts(allIds());
   const log = S.getLog()[S.today()] || { q: 0, ok: 0, w: 0 };
   const acc = log.q ? Math.round(log.ok / log.q * 100) : null;
   const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
-  let h = `<div class="summary">
+  let h = (showAdd ? `<div class="card" style="margin-bottom:12px"><b>ホーム画面に追加するとアプリのように使えます</b><p class="hint" style="margin:6px 0">共有ボタン →「ホーム画面に追加」</p><button class="btn" data-act="addhomeclose">閉じる</button></div>` : '') + `<div class="summary">
     <div class="stat"><div class="num">${c.k}<small>/${WORDS.length}</small></div><div class="lbl">覚えた</div></div>
     <div class="stat"><div class="num">${c.c}<small>語</small></div><div class="lbl">チェック</div></div>
     <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>
@@ -429,18 +430,18 @@ function renderSettings() {
   const s = S.getSettings();
   const seg = (key, opts) => `<div class="seg">${opts.map(([v, t]) => `<button data-act="set" data-k="${key}" data-v="${v}" aria-pressed="${String(s[key]) === String(v)}">${t}</button>`).join('')}</div>`;
   main.innerHTML = `<div class="pagehead"><h1>設定</h1></div><div class="card">
-  <div class="set"><span>音声の自動再生<small>単語が出たとき自動で流す（電車内などはOFF）</small></span>${seg('autoPlay', [[true, 'ON'], [false, 'OFF']])}</div>
+  <div class="set"><span>音声の自動再生<small>単語が出たとき</small></span>${seg('autoPlay', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '遅い'], [0.9, '標準'], [1.1, '速い']])}</div>
   <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
   <div class="set"><span>1回の語数</span>${seg('chunk', [[5, '5語'], [10, '10語'], [20, '20語'], [30, '30語']])}</div>
-  <div class="set"><span>語数を指定<small>1〜100語で入力</small></span><span style="display:flex;gap:6px;align-items:center"><input class="search" id="chunkin" type="number" min="1" max="100" value="${s.chunk}" style="width:80px"><button class="btn" data-act="chunkset">決定</button></span></div>
+  <div class="set"><span>語数を指定<small>1〜100語</small></span><span style="display:flex;gap:6px;align-items:center;flex:none"><input class="search" id="chunkin" type="number" min="1" max="100" value="${s.chunk}" style="width:64px"><button class="btn" data-act="chunkset">決定</button></span></div>
   <div class="set"><span>制限時間<small>4択で1問10秒</small></span>${seg('timer', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>外観</span>${seg('theme', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']])}</div></div>
-  <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">学習記録はこの端末のブラウザにだけ保存されます。機種変更やブラウザのデータ削除に備えて書き出せます。バックアップには学習記録が含まれるので、他人に渡さないでください。</p>
+  <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">記録はこの端末だけに保存されます。機種変更に備えて書き出せます。他人に渡さないでください。</p>
   <div class="btnrow" style="margin-top:10px"><button class="btn" data-act="export">書き出す</button><label class="btn" style="text-align:center">読み込む<input type="file" id="imp" accept="application/json" hidden></label></div>
   <div class="btnrow" style="margin-top:8px"><button class="btn danger" data-act="reset">学習記録をすべて削除</button></div>
-  <p class="hint" style="margin-top:8px">共用の端末では記録が次の利用者にも見えます。使い終わったら削除してください。</p></div>
-  <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>英単語を覚えるためのアプリ。登録なし、今は無料。<br>単語データは本アプリ用のオリジナルです（${WORDS.length}語）。<br><a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a></div>`;
+  <p class="hint" style="margin-top:8px">共用の端末では、使い終わったら削除してください。</p></div>
+  <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>英単語を覚えるためのアプリ。登録なし、今は無料。全${WORDS.length}語。</div>`;
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
     try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
@@ -450,6 +451,7 @@ function renderSettings() {
 /* ---------- イベント ---------- */
 const sc0 = () => (view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n });
 const ACT = {
+  addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
   block: el => go('block', { n: +el.dataset.n }),
   blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
