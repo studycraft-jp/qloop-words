@@ -135,3 +135,5 @@ body.drilling .tabbar,body.drilling .foot{display:none}
 .modes .cta.mode{min-height:118px}.tab[aria-current=page]{color:var(--navy);font-weight:800}.set .seg{min-width:132px;justify-content:flex-end}.set .seg button{flex:1}
 
 .set{display:grid;grid-template-columns:1fr auto}.set .seg{max-width:100%}
+
+button:active,.btn:active,.cta:active{transform:translateY(2px) scale(.98);filter:brightness(.92)}
