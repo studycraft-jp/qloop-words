@@ -140,7 +140,6 @@ const MODES = [
   { k: 'flash', name: 'フラッシュカード（英→日）', desc: 'タップで意味。右スワイプ＝覚えた／左＝チェック' },
   { k: 'flashJE', name: 'フラッシュカード（日→英）', desc: '意味から英語を思い出す。少し難しい' },
   { k: 'cloze', name: '例文穴埋め4択', desc: '例文の空所に入る語を選ぶ（使い方も身につく）' },
-  { k: 'audio', name: '音だけ4択', desc: '音を聞いて意味を選ぶ。文字を見ずに聞き取れるか' },
   { k: 'listen', name: '聞き流し', desc: '英語→日本語を自動で流し続ける' },
 ];
 function renderModes() {
@@ -151,7 +150,7 @@ function renderModes() {
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた ${c.k}・チェック ${c.c}・学習中 ${c.l}・未学習 ${c.n}</p>`;
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
-    h += `<p class="hint">1回 ${n}語ずつ出題します（設定で変更できます）。途中で閉じても続きから再開できます。</p><div class="modes">` +
+    h += `<p class="hint">1回 ${n}語・${n * 2}問ずつ出題します（設定で変更できます）。途中で閉じても続きから再開できます。</p><div class="modes">` +
       MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
   }
   if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このブロックの単語一覧</button></div>`;
@@ -257,7 +256,7 @@ function finishSession() {
     else if (!allOk) S.setState(id, 'c'); else S.touchLearning(id);
   });
   S.bumpSeen(ss.ids);
-  S.addLog(ss.mode.startsWith('flash') ? 0 : ss.ans.length, ss.ans.filter(a => a.ok).length, ss.ids.length);
+  
   RESULT = { mode: ss.mode, scope: ss.scope, label: ss.label, ids: ss.ids, ans: ss.ans, ms: ss.ms };
   delete SESSIONS[sessKey(ss.scope, ss.mode)]; saveSessions(); SESS = null;
   go('result');
@@ -278,8 +277,12 @@ function distractors(w, kind) {
   const correct = val(w);
   let d = [...new Set(w[key].filter(x => x && x !== correct && x.toLowerCase() !== w.word))];
   d = shuffle(d).slice(0, 3);
+  const norm = s => String(s).replace(/[〜～をにがはへとで、・（）()]/g, '');
+  const mine = norm(w.meaning);
+  const overlaps = r => { const theirs = norm(r.meaning); return mine.split('、').some(a => a && theirs.includes(a)) || theirs.split('、').some(a => a && mine.includes(a)); };
+  d = d.filter(x => { const r = WORDS.find(y => val(y) === x); return !r || !overlaps(r); });
   const pool = shuffle(BYPOS[w.pos] || WORDS);
-  for (const r of pool) { if (d.length >= 3) break; if (r.id !== w.id && val(r) !== correct && !d.includes(val(r))) d.push(val(r)); }
+  for (const r of pool) { if (d.length >= 3) break; if (r.id !== w.id && val(r) !== correct && !d.includes(val(r)) && !overlaps(r)) d.push(val(r)); }
   return d;
 }
 
@@ -304,7 +307,7 @@ function renderQuiz() {
     if (done) return; done = true; clearInterval(tm);
     const ok = i >= 0 && choices[i] === correct;
     const ms = Math.min(Date.now() - t0, 60000);
-    ss.ans.push({ id: w.id, d: mode, ok, ms }); ss.ms += ms; if (!ok) S.setState(w.id, 'c');
+    ss.ans.push({ id: w.id, d: mode, ok, ms }); ss.ms += ms; if (!ok) S.setState(w.id, 'c'); S.addLog(1, ok ? 1 : 0, 0);
     main.querySelectorAll('.choice').forEach((b, j) => { b.disabled = true; if (choices[j] === correct) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); });
     document.getElementById('fb').innerHTML = `<div class="fb"><div class="v ${ok ? 'ok' : 'ng'}">${ok ? '正解' : i < 0 ? '時間切れ' : '不正解'}</div><div><b>${esc(w.word)}</b> <span class="hint">${esc(w.ipa)}</span>　${esc(w.meaning)}</div><div class="ex">${esc(w.example)}</div><div class="exj">${esc(w.example_ja)}</div></div>`;
     ss.idx++; saveSessions();
@@ -341,7 +344,7 @@ function renderFlash() {
   const rate = ok => {
     if (finished) return; finished = true;
     const ms = Math.min(Date.now() - t0, 60000);
-    ss.ans.push({ id: w.id, d: ss.mode, ok, ms }); ss.ms += ms;
+    ss.ans.push({ id: w.id, d: ss.mode, ok, ms }); ss.ms += ms; S.addLog(0, 0, 1);
     S.setState(w.id, ok ? 'k' : 'c');
     fc.classList.add(ok ? 'tok' : 'tng'); fc.style.transform = `translateX(${ok ? 120 : -120}%)`;
     ss.idx++; saveSessions();
