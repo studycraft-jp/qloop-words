@@ -136,4 +136,4 @@ body.drilling .tabbar,body.drilling .foot{display:none}
 
 .set{display:grid;grid-template-columns:1fr auto}.set .seg{max-width:100%}
 
-button:active,.btn:active,.cta:active{transform:translateY(2px) scale(.98);filter:brightness(.92)}
+button{-webkit-tap-highlight-color:transparent}button:active,.btn:active,.cta:active,.chip:active,.tab:active{transform:translateY(3px) scale(.97)!important;filter:brightness(.85);box-shadow:inset 0 3px 8px rgba(0,0,0,.25)}
