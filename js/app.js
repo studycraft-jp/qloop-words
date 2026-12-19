@@ -230,12 +230,42 @@ function openDetail(id) {
     const dm=bg.querySelector('#dmeaning'); if(dm&&listState.hideMeaning&&view.v==='list') dm.addEventListener('click',()=>{dm.textContent=w.meaning;});
   }
   const close = () => { bg.remove(); if (view.v === 'list') renderRows(); else if (view.v === 'result') renderResult(); };
+  const nav = dir => { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id); return true; } return false; };
+  { // 右スワイプ=次の単語、左スワイプ=前の単語、下スワイプ=閉じる（ボタンも残す）
+    const sheet = bg.querySelector('.sheet');
+    const hint = document.createElement('p'); hint.className = 'hint'; hint.style.textAlign = 'center';
+    hint.textContent = '右スワイプ：次の単語　左スワイプ：前の単語　下スワイプ：閉じる';
+    sheet.appendChild(hint);
+    let sx = 0, sy = 0, dx = 0, dy = 0, mode = '', swiped = false;
+    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
+    sheet.addEventListener('touchmove', e => {
+      const t = e.changedTouches[0]; dx = t.clientX - sx; dy = t.clientY - sy;
+      if (!mode) {
+        if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.2) mode = 'h';
+        else if (dy > 12 && dy > Math.abs(dx) * 1.2 && sheet.scrollTop <= 0) mode = 'v';
+        else return;
+      }
+      e.preventDefault(); swiped = true;
+      sheet.style.transform = mode === 'h' ? `translateX(${dx}px)` : `translateY(${Math.max(0, dy)}px)`;
+      sheet.style.opacity = String(Math.max(.55, 1 - Math.max(Math.abs(dx), dy) / 500));
+    }, { passive: false });
+    const end = () => {
+      sheet.style.transition = 'transform .18s ease, opacity .18s ease';
+      if (mode === 'h' && dx > 70 && nav(1)) return;
+      if (mode === 'h' && dx < -70 && nav(-1)) return;
+      if (mode === 'v' && dy > 90) { sheet.style.transform = 'translateY(100%)'; sheet.style.opacity = '0'; setTimeout(close, 160); return; }
+      sheet.style.transform = ''; sheet.style.opacity = '';
+    };
+    sheet.addEventListener('touchend', end);
+    sheet.addEventListener('touchcancel', end);
+    bg.addEventListener('click', e => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } }, true);
+  }
   bg.addEventListener('click', e => {
     if (e.target === bg) return close();
     const b = e.target.closest('[data-s]'); if (!b) return;
     const v = b.dataset.s;
     if (v === 'close') close();
-    else if (v === 'prev' || v === 'next') { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + (v === 'next' ? 1 : -1)]; if (nx) { bg.remove(); openDetail(nx.id); } }
+    else if (v === 'prev' || v === 'next') nav(v === 'next' ? 1 : -1);
     else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { S.removeCustom(id); WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); });
     else if (v === 'speak') speakWord(w.word);
     else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; const un=bg.querySelector('[data-s=""]'); if(un) un.disabled=!v; toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
