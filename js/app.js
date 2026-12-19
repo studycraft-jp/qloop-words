@@ -351,16 +351,17 @@ function renderQuiz() {
     q = `<div class="dirlbl">空所に入る語を選ぶ（原形で表示）</div><p class="sent">${esc(w.example.slice(0, i))}<u>&nbsp;</u>${esc(w.example.slice(i + w.form.length))}</p><p class="sub">${esc(w.example_ja)}</p>`;
   } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">🔊 もう一度聞く</button>`;
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
-  main.innerHTML = `${drillTop()}${timer}<div class="q">${q}</div><div class="choices">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><div id="fb"></div>
+  main.innerHTML = `${drillTop()}${timer}<div class="q">${q}</div><div class="choices">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><button class="btn" id="unknownBtn" data-act="unknown" style="width:100%;margin-top:10px;color:var(--ink-soft)">わからない</button><div id="fb"></div>
   <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">左スワイプ：次へ　右スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
   const t0 = Date.now(); let done = false, tm = null;
-  const answer = (i) => {
+  const answer = (i, unknown = false) => {
     if (done) return; done = true; clearInterval(tm);
     const ok = i >= 0 && choices[i] === correct;
     const ms = Math.min(Date.now() - t0, 60000);
-    ss.ans.push({ id: w.id, d: mode, ok, ms, prev: S.stateOf(w.id), day: S.today() }); ss.ms += ms; if (!ok) S.setState(w.id, 'c'); S.addLog(1, ok ? 1 : 0, 0);
+    ss.ans.push({ id: w.id, d: mode, ok, ms, prev: S.stateOf(w.id), day: S.today(), ...(unknown ? { unknown: true } : {}) }); ss.ms += ms; if (!ok) S.setState(w.id, 'c'); S.addLog(1, ok ? 1 : 0, 0);
     main.querySelectorAll('.choice').forEach((b, j) => { b.disabled = true; if (choices[j] === correct) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); });
-    document.getElementById('fb').innerHTML = `<div class="fb"><div class="v ${ok ? 'ok' : 'ng'}">${ok ? '正解' : i < 0 ? '時間切れ' : '不正解'}</div><div><b>${esc(w.word)}</b> <span class="hint">${esc(w.ipa)}</span>　${esc(w.meaning)}</div><div class="ex">${esc(w.example)}</div><div class="exj">${esc(w.example_ja)}</div></div>`;
+    const ub = document.getElementById('unknownBtn'); if (ub) ub.hidden = true;
+    document.getElementById('fb').innerHTML = `<div class="fb"><div class="v ${ok ? 'ok' : 'ng'}">${ok ? '正解' : unknown ? 'わからない' : i < 0 ? '時間切れ' : '不正解'}</div><div><b>${esc(w.word)}</b> <span class="hint">${esc(w.ipa)}</span>　${esc(w.meaning)}</div><div class="ex">${esc(w.example)}</div><div class="exj">${esc(w.example_ja)}</div></div>`;
     ss.idx++; saveSessions();
     const ab = document.getElementById('ab'); ab.hidden = false;
     document.getElementById('nextBtn').textContent = ss.idx >= ss.queue.length ? '結果を見る' : '次へ';
@@ -572,6 +573,7 @@ const ACT = {
   start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
   quit: () => goBack(),
   pick: el => view.answer?.(+el.dataset.i),
+  unknown: () => view.answer?.(-1, true),
   next: () => renderDrill(),
   rate: el => view.rate?.(el.dataset.ok === '1'),
   speak: el => speakWord(BY[el.dataset.id].word),
