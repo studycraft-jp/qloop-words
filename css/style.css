@@ -131,3 +131,5 @@ body.drilling .tabbar,body.drilling .foot{display:none}
 .legal h1{font-size:22px}.legal h2{font-size:16px;margin-top:22px}.legal p,.legal li{font-size:14px}
 
 .blkgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.blkcell{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:12px 4px;display:grid;gap:2px;text-align:center}.blkcell b{font-size:17px}.blkcell span{font-size:12px;color:var(--ink-soft)}.blkcell i{position:absolute;left:0;bottom:0;height:4px;background:var(--ok,#2e9e6b)}
+
+.modes .cta.mode{min-height:118px}.tab[aria-current=page]{color:var(--navy);font-weight:800}.set .seg{min-width:132px;justify-content:flex-end}.set .seg button{flex:1}
