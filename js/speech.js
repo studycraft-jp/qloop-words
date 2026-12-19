@@ -35,7 +35,6 @@ export function speak(text, lang = 'en-US', opts = {}) {
 }
 export function speakWord(w, speed = 1) {
   // 固定MP3（audio/words/<単語>.mp3）を優先し、無ければ音声合成
-  if (mp3WordOk === false) return speak(w, 'en-US', { rate: getSettings().rate * speed });
   return new Promise(resolve => {
     stop();
     const a = new Audio('audio/words/' + encodeURIComponent(w.toLowerCase()) + '.mp3');
@@ -50,7 +49,6 @@ export const speakAuto = w => { if (getSettings().autoPlay) speakWord(w); };
 
 export function speakMeaning(w, speed = 1) {
   // VOICEVOX固定MP3（audio/meanings/<単語ID>.mp3）を優先し、無ければ音声合成
-  if (mp3MeaningOk === false) return speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed });
   return new Promise(resolve => {
     stop();
     const a = new Audio('audio/meanings/' + encodeURIComponent(w.id) + '.mp3');
