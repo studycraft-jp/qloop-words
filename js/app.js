@@ -144,6 +144,7 @@ function filtered() {
     const s = S.stateOf(w.id);
     if (listState.f === 'n' && s && s !== 'l') return false;
     if (['c', 'k'].includes(listState.f) && s !== listState.f) return false;
+    if (listState.f === 'custom' && !w.custom) return false;
     if (listState.hideKnown && s === 'k') return false;
     return !q || w.word.includes(q) || w.meaning.includes(q);
   });
@@ -166,7 +167,7 @@ function renderList() {
   const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
   main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
   <input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none">
-  <div class="chips" style="margin-top:8px">${chip('all', 'すべて')}${chip('n', '未学習')}${chip('c', 'チェック')}${chip('k', '覚えた')}</div>
+  <div class="chips" style="margin-top:8px">${chip('all', 'すべて')}${chip('n', '未学習')}${chip('c', 'チェック')}${chip('k', '覚えた')}${chip('custom', '自分で追加')}</div>
   <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="ブロック"><option value="all">全ブロック</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
   <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた単語を隠す</button>
   <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
@@ -339,7 +340,8 @@ function renderListen() {
     <div class="btnrow"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay">${playing ? '⏸ 一時停止' : '▶ 再生'}</button><button class="btn" data-act="lnext">次へ ⏭</button></div>
     <div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
     <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
-    <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div>`;
+    <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div>
+    <h2 class="sec">この範囲の単語（${order.length}語）</h2><ul class="rows">${order.map((id, idx) => { const w = BY[id]; return `<li class="row"><button class="main" data-act="ljump" data-i="${idx}"><span class="w">${idx === i ? '▶ ' : ''}${esc(w.word)}</span><span class="m">${esc(w.meaning)}</span></button></li>`; }).join('')}</ul>`;
   };
   const upd = () => { const lw = document.getElementById('lw'); if (!lw) return; lw.textContent = BY[order[i]].word; document.getElementById('lm').textContent = BY[order[i]].meaning; main.querySelector('.q .hint').textContent = `${i + 1} / ${order.length}`; };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -360,6 +362,7 @@ function renderListen() {
     lgap: el => { gap = +el.dataset.g; draw(); },
     lspeed: el => { speed = +el.dataset.g; draw(); },
     lord: el => { order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; i = 0; token++; stop(); if (playing) loop(); draw(); },
+    ljump: el => { token++; stop(); i = +el.dataset.i; if (playing) loop(); draw(); window.scrollTo(0, 0); },
     stoplisten: () => go(sc.type === 'block' ? 'block' : 'home', { n: sc.n }),
   };
   view.L = L;
