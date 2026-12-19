@@ -18,7 +18,7 @@ export function save(key, value) {
 
 // 単語の状態: 未学習(キーなし) / 学習中 'l' / チェック 'c' / 覚えた 'k'
 export const STATE = { none: '', learning: 'l', check: 'c', known: 'k' };
-export const STATE_LABEL = { '': '未学習', l: '学習中', c: 'チェック', k: '覚えた' };
+export const STATE_LABEL = { '': '未学習', l: '未学習', c: 'チェック', k: '覚えた' };
 
 let stateCache = null;
 export const states = () => (stateCache ??= load('state', {}));
