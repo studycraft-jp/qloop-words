@@ -83,7 +83,8 @@ const allIds = () => WORDS.map(w => w.id);
 const checkIds = () => allIds().filter(id => S.stateOf(id) === 'c');
 const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
-const blockTitle = n => `セクション ${n + 1}`;
+const blockTitle = n => `§${n + 1}`;
+const sectionLabel = s => String(s ?? '').replace(/セクション\s*(\d+)/g, '§$1');
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
 const scopeLabel = sc => sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全単語' : blockTitle(sc.n);
 const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
@@ -112,8 +113,8 @@ function renderHome() {
     <button class="stat" data-act="statlist" data-f="c"><div class="num">${c.c}<small>語</small></div><div class="lbl">チェック ›</div></button>
     <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>
     <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
-  Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(s.label)}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
-  if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>§${next+1}を学習</b><span>続きのセクション・まだ覚えていない ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
+  Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(sectionLabel(s.label))}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
+  if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>§${next+1}を学習</b><span>続きの§${next+1}・まだ覚えていない ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
   h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックがまだありません。間違えた単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語のあとに日本語を自動で読み上げ。範囲を選べます</span><i>♪</i></button></div>`;
   h += ``;
   main.innerHTML = h;
@@ -331,6 +332,7 @@ function distractors(w, kind) {
 }
 
 function renderQuiz() {
+  view.quizSwipeCleanup?.(); view.quizSwipeCleanup = null;
   const ss = SESS, it = ss.queue[ss.idx], w = BY[it.id];
   const mode = ss.mode === 'quiz' ? it.d : ss.mode; // ej / je / cloze / audio
   const meaningChoices = mode === 'ej' || mode === 'audio';
@@ -345,13 +347,13 @@ function renderQuiz() {
   } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">🔊 もう一度聞く</button>`;
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
   main.innerHTML = `${drillTop()}${timer}<div class="q">${q}</div><div class="choices">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><div id="fb"></div>
-  <div class="actionbar" id="ab" hidden><div class="in"><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
+  <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">右スワイプ：次へ　左スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
   const t0 = Date.now(); let done = false, tm = null;
   const answer = (i) => {
     if (done) return; done = true; clearInterval(tm);
     const ok = i >= 0 && choices[i] === correct;
     const ms = Math.min(Date.now() - t0, 60000);
-    ss.ans.push({ id: w.id, d: mode, ok, ms }); ss.ms += ms; if (!ok) S.setState(w.id, 'c'); S.addLog(1, ok ? 1 : 0, 0);
+    ss.ans.push({ id: w.id, d: mode, ok, ms, prev: S.stateOf(w.id), day: S.today() }); ss.ms += ms; if (!ok) S.setState(w.id, 'c'); S.addLog(1, ok ? 1 : 0, 0);
     main.querySelectorAll('.choice').forEach((b, j) => { b.disabled = true; if (choices[j] === correct) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); });
     document.getElementById('fb').innerHTML = `<div class="fb"><div class="v ${ok ? 'ok' : 'ng'}">${ok ? '正解' : i < 0 ? '時間切れ' : '不正解'}</div><div><b>${esc(w.word)}</b> <span class="hint">${esc(w.ipa)}</span>　${esc(w.meaning)}</div><div class="ex">${esc(w.example)}</div><div class="exj">${esc(w.example_ja)}</div></div>`;
     ss.idx++; saveSessions();
@@ -362,10 +364,51 @@ function renderQuiz() {
   };
   main.onkeydown = null;
   view.answer = answer;
+  { // 解答後: 右スワイプ=次へ / 左スワイプ=1つ前の問題に戻って選び直し（記録は巻き戻して二重加算を防ぐ）
+    let sx = 0, sy = 0, tracking = false, swiped = false;
+    const rewind = () => {
+      const q = ss.idx - 1; // いま解説中の問題
+      const target = Math.max(0, q - 1); // 1問目ならその問題自体を選び直し
+      while (ss.ans.length > target) {
+        const a = ss.ans.pop();
+        ss.ms = Math.max(0, ss.ms - (a.ms || 0));
+        if ((!a.day || a.day === S.today()) && (S.getLog()[S.today()]?.q || 0) > 0) S.addLog(-1, a.ok ? -1 : 0, 0);
+        if (a.prev !== undefined) S.setState(a.id, a.prev);
+      }
+      ss.idx = target; saveSessions(); renderDrill();
+    };
+    const onStart = e => { if (!done) return; const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; tracking = true; swiped = false; };
+    const onMove = e => {
+      if (!tracking || !done) return;
+      const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) > 24 && Math.abs(dx) > Math.abs(dy) * 1.4) { e.preventDefault(); swiped = true; }
+    };
+    const onEnd = e => {
+      if (!tracking) return; tracking = false;
+      if (!done) return;
+      const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+      if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+      swiped = true; view.suppressClickUntil = Date.now() + 600;
+      if (dx > 0) renderDrill(); else rewind();
+    };
+    const onClick = e => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } };
+    main.addEventListener('touchstart', onStart, { passive: true });
+    main.addEventListener('touchmove', onMove, { passive: false });
+    main.addEventListener('touchend', onEnd);
+    main.addEventListener('touchcancel', onEnd);
+    main.addEventListener('click', onClick, true);
+    view.quizSwipeCleanup = () => {
+      main.removeEventListener('touchstart', onStart);
+      main.removeEventListener('touchmove', onMove);
+      main.removeEventListener('touchend', onEnd);
+      main.removeEventListener('touchcancel', onEnd);
+      main.removeEventListener('click', onClick, true);
+    };
+  }
   if (S.getSettings().timer) {
     const total=S.getSettings().timerSec||10; let left = total; tm = setInterval(() => { left -= .1; const b = document.getElementById('tbar'); if (b) b.style.width = `${Math.max(left, 0) / total * 100}%`; if (left <= 0) answer(-1); }, 100);
   }
-  cleanup = () => { clearInterval(tm); view.answer = null; };
+  cleanup = () => { clearInterval(tm); view.answer = null; view.quizSwipeCleanup?.(); view.quizSwipeCleanup = null; };
   if (mode === 'ej' || mode === 'audio') setTimeout(() => speakAuto(w.word), 150);
 }
 
@@ -572,6 +615,7 @@ const ACT = {
   reset: () => showConfirm('学習記録をすべて削除します。元に戻せません。よろしいですか？', '削除する', () => { S.resetAll(); SESS = null; SESSIONS = {}; RESULT = null; go('home'); }),
 };
 main.addEventListener('click', e => {
+  if (view.suppressClickUntil && Date.now() < view.suppressClickUntil) return;
   const el = e.target.closest('[data-act]'); if (!el || el.disabled) return;
   const f = ACT[el.dataset.act] || view.L?.[el.dataset.act];
   f?.(el);
