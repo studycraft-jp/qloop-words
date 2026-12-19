@@ -232,28 +232,31 @@ function openDetail(id) {
   }
   const close = () => { bg.remove(); if (view.v === 'list') renderRows(); else if (view.v === 'result') renderResult(); };
   const nav = dir => { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id); return true; } return false; };
-  { // 右スワイプ=次の単語、左スワイプ=前の単語、下スワイプ=閉じる（ボタンも残す）
+  { // 左スワイプ=次の単語、右スワイプ=前の単語、下スワイプ=閉じる（ボタンも残す）
     const sheet = bg.querySelector('.sheet');
     const hint = document.createElement('p'); hint.className = 'hint'; hint.style.textAlign = 'center';
-    hint.textContent = '右スワイプ：次の単語　左スワイプ：前の単語　下スワイプ：閉じる';
+    hint.textContent = '左スワイプ：次の単語　右スワイプ：前の単語　下スワイプ：閉じる';
     sheet.appendChild(hint);
-    let sx = 0, sy = 0, dx = 0, dy = 0, mode = '', swiped = false;
-    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
+    let sx = 0, sy = 0, ly = 0, dx = 0, dy = 0, mode = '', swiped = false;
+    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = ly = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
     sheet.addEventListener('touchmove', e => {
       const t = e.changedTouches[0]; dx = t.clientX - sx; dy = t.clientY - sy;
       if (!mode) {
-        if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.2) mode = 'h';
+        if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) mode = 'h';
         else if (dy > 12 && dy > Math.abs(dx) * 1.2 && sheet.scrollTop <= 0) mode = 'v';
-        else return;
+        else if (Math.abs(dy) > 8 && Math.abs(dy) >= Math.abs(dx)) mode = 'scroll';
+        else { ly = t.clientY; return; }
       }
+      if (mode === 'scroll') { e.preventDefault(); sheet.scrollTop -= t.clientY - ly; ly = t.clientY; return; }
+      ly = t.clientY;
       e.preventDefault(); swiped = true;
       sheet.style.transform = mode === 'h' ? `translateX(${dx}px)` : `translateY(${Math.max(0, dy)}px)`;
       sheet.style.opacity = String(Math.max(.55, 1 - Math.max(Math.abs(dx), dy) / 500));
     }, { passive: false });
     const end = () => {
       sheet.style.transition = 'transform .18s ease, opacity .18s ease';
-      if (mode === 'h' && dx > 70 && nav(1)) return;
-      if (mode === 'h' && dx < -70 && nav(-1)) return;
+      if (mode === 'h' && dx < -40 && nav(1)) return;
+      if (mode === 'h' && dx > 40 && nav(-1)) return;
       if (mode === 'v' && dy > 90) { sheet.style.transform = 'translateY(100%)'; sheet.style.opacity = '0'; setTimeout(close, 160); return; }
       sheet.style.transform = ''; sheet.style.opacity = '';
     };
@@ -347,7 +350,7 @@ function renderQuiz() {
   } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">🔊 もう一度聞く</button>`;
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
   main.innerHTML = `${drillTop()}${timer}<div class="q">${q}</div><div class="choices">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><div id="fb"></div>
-  <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">右スワイプ：次へ　左スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
+  <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">左スワイプ：次へ　右スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
   const t0 = Date.now(); let done = false, tm = null;
   const answer = (i) => {
     if (done) return; done = true; clearInterval(tm);
@@ -364,7 +367,7 @@ function renderQuiz() {
   };
   main.onkeydown = null;
   view.answer = answer;
-  { // 解答後: 右スワイプ=次へ / 左スワイプ=1つ前の問題に戻って選び直し（記録は巻き戻して二重加算を防ぐ）
+  { // 解答後: 左スワイプ=次へ / 右スワイプ=1つ前の問題に戻って選び直し（記録は巻き戻して二重加算を防ぐ）
     let sx = 0, sy = 0, tracking = false, swiped = false;
     const rewind = () => {
       const q = ss.idx - 1; // いま解説中の問題
@@ -381,15 +384,15 @@ function renderQuiz() {
     const onMove = e => {
       if (!tracking || !done) return;
       const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
-      if (Math.abs(dx) > 24 && Math.abs(dx) > Math.abs(dy) * 1.4) { e.preventDefault(); swiped = true; }
+      if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) { e.preventDefault(); swiped = true; }
     };
     const onEnd = e => {
       if (!tracking) return; tracking = false;
       if (!done) return;
       const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
-      if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.4) return;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
       swiped = true; view.suppressClickUntil = Date.now() + 600;
-      if (dx > 0) renderDrill(); else rewind();
+      if (dx < 0) renderDrill(); else rewind();
     };
     const onClick = e => { if (swiped) { e.stopPropagation(); e.preventDefault(); swiped = false; } };
     main.addEventListener('touchstart', onStart, { passive: true });
