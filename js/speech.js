@@ -14,6 +14,7 @@ function pick(lang) {
 
 export const canSpeak = () => true;
 let curAudio = null;
+let mp3WordOk = null, mp3MeaningOk = null;
 export function stop() { try { synth?.cancel(); } catch {} try { curAudio?.pause(); curAudio = null; } catch {} }
 
 // 読み上げ。終わったら resolve（聞き流し用）
@@ -34,20 +35,22 @@ export function speak(text, lang = 'en-US', opts = {}) {
 }
 export function speakWord(w, speed = 1) {
   // 固定MP3（audio/words/<単語>.mp3）を優先し、無ければ音声合成
+  if (mp3WordOk === false) return speak(w, 'en-US', { rate: getSettings().rate * speed });
   return new Promise(resolve => {
     stop();
     const a = new Audio('audio/words/' + encodeURIComponent(w.toLowerCase()) + '.mp3');
     curAudio = a;
     a.playbackRate = getSettings().rate / 0.9 * speed;
-    a.onended = () => resolve();
-    a.onerror = () => { speak(w, 'en-US').then(resolve); };
-    a.play().catch(() => { speak(w, 'en-US').then(resolve); });
+    a.onended = () => { mp3WordOk = true; resolve(); };
+    a.onerror = () => { mp3WordOk = false; speak(w, 'en-US', { rate: getSettings().rate * speed }).then(resolve); };
+    a.play().catch(() => { mp3WordOk = false; speak(w, 'en-US', { rate: getSettings().rate * speed }).then(resolve); });
   });
 }
 export const speakAuto = w => { if (getSettings().autoPlay) speakWord(w); };
 
 export function speakMeaning(w, speed = 1) {
   // VOICEVOX固定MP3（audio/meanings/<単語ID>.mp3）を優先し、無ければ音声合成
+  if (mp3MeaningOk === false) return speak(String(w.meaning).replace(/[〜～（）()]/g, ''), 'ja-JP', { rate: speed });
   return new Promise(resolve => {
     stop();
     const a = new Audio('audio/meanings/' + encodeURIComponent(w.id) + '.mp3');
