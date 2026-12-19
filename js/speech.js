@@ -14,6 +14,7 @@ function pick(lang) {
 
 export const canSpeak = () => true;
 let curAudio = null;
+let mp3WordOk = null, mp3MeaningOk = null;
 export function stop() { try { synth?.cancel(); } catch {} try { curAudio?.pause(); curAudio = null; } catch {} }
 
 // 読み上げ。終わったら resolve（聞き流し用）
@@ -39,9 +40,9 @@ export function speakWord(w, speed = 1) {
     const a = new Audio('audio/words/' + encodeURIComponent(w.toLowerCase()) + '.mp3');
     curAudio = a;
     a.playbackRate = getSettings().rate / 0.9 * speed;
-    a.onended = () => resolve();
-    a.onerror = () => { speak(w, 'en-US').then(resolve); };
-    a.play().catch(() => { speak(w, 'en-US').then(resolve); });
+    a.onended = () => { mp3WordOk = true; resolve(); };
+    a.onerror = () => { mp3WordOk = false; speak(w, 'en-US', { rate: getSettings().rate * speed }).then(resolve); };
+    a.play().catch(() => { mp3WordOk = false; speak(w, 'en-US', { rate: getSettings().rate * speed }).then(resolve); });
   });
 }
 export const speakAuto = w => { if (getSettings().autoPlay) speakWord(w); };
