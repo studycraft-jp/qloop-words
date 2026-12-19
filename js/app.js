@@ -11,6 +11,8 @@ const BLOCK_SIZE = 100;
 
 let WORDS = [], BY = {}, BLOCKS = [], BYPOS = {};
 let view = { v: 'home' };
+let HIST = [];
+let SCROLL = {};
 let SESS = null;
 let SESSIONS = {};
 const sessKey = (sc, mode) => mode + ':' + sc.type + ':' + (sc.n ?? '');
@@ -57,14 +59,17 @@ async function boot() {
 function go(v, p = {}) {
   stop();
   if (cleanup) { cleanup(); cleanup = null; }
+  SCROLL[view.v + ':' + (view.n ?? '')] = window.scrollY;
+  if (!p.noHist && view.v !== v) HIST.push(view);
   view = { v, ...p };
   document.body.classList.toggle('drilling', v === 'drill');
   const tab = { home: 'home', result: 'home', blocks: 'blocks', block: 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
-  window.scrollTo(0, 0);
+  window.scrollTo(0, p.noHist ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0);
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => go(b.dataset.tab)));
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; go(b.dataset.tab); }));
+function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
 
 /* ---------- 集計 ---------- */
 const counts = ids => { const c = { k: 0, c: 0, l: 0, n: 0 }; ids.forEach(id => { c[S.stateOf(id) || 'n']++; }); return c; };
@@ -112,7 +117,7 @@ const modeName = m => MODES.find(x => x.k === m)?.name || m;
 function renderListenHome() {
   const c = counts(allIds());
   const lvCount = lv => WORDS.filter(w => w.level === lv).length;
-  main.innerHTML = `<div class="pagehead"><button class="back" data-act="home" aria-label="戻る">←</button><h1>聞き流し</h1></div>
+  main.innerHTML = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>聞き流し</h1></div>
   <p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
   <div class="stack" style="margin-top:10px">
   <button class="cta" data-act="listenall"><b>全単語</b><span>${WORDS.length}語</span><i>›</i></button>
@@ -141,7 +146,7 @@ function renderModes() {
   const sc = view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n };
   const ids = scopeIds(sc); const c = counts(ids);
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
-  let h = `<div class="pagehead"><button class="back" data-act="${sc.type === 'check' ? 'home' : 'blocks'}" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
+  let h = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた ${c.k}・チェック ${c.c}・学習中 ${c.l}・未学習 ${c.n}</p>`;
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした単語はありません。' : 'このブロックは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
@@ -180,6 +185,7 @@ function renderRows() {
   document.getElementById('listCount').textContent = `${ws.length}語`;
 }
 function renderList() {
+  const saved = S.load('liststate', null); if (saved && !view.keepList) listState = { ...listState, ...saved };
   const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
   main.innerHTML = `<div class="pagehead"><h1>単語一覧</h1><span class="hint" id="listCount"></span></div>
   <input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none">
@@ -353,7 +359,7 @@ function renderFlash() {
 /* ---------- 聞き流し ---------- */
 function renderListen() {
   const { sc, ids } = view.listen;
-  let order = [...ids], i = 0, playing = false, token = 0, gap = 0.5, speed = 1.25;
+  let order = [...ids], playing = false, token = 0; const posKey = 'listenpos:' + sc.type + ':' + (sc.n ?? ''); let i = Math.min(S.load(posKey, 0), ids.length - 1); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
   const draw = () => {
     main.innerHTML = `<div class="pagehead"><button class="back" data-act="stoplisten" aria-label="戻る">←</button><h1>聞き流し</h1></div><p class="hint">${esc(scopeLabel(sc))}・${order.length}語。英語→日本語を順に流します。</p>
     <div class="q" style="margin-top:10px"><div class="big" id="lw">${esc(BY[order[i]].word)}</div><div class="big ja" id="lm" style="font-size:20px">${esc(BY[order[i]].meaning)}</div><div class="hint">${i + 1} / ${order.length}</div></div>
@@ -372,18 +378,18 @@ function renderListen() {
       await speakWord(w.word, speed); if (my !== token) return; await sleep(150);
       await speakMeaning(w, speed); if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
-      i = (i + 1) % order.length;
+      i = (i + 1) % order.length; S.save(posKey, i);
     }
   };
   const L = {
     lplay: () => { playing = !playing; if (playing) loop(); else { token++; stop(); } draw(); },
     lnext: () => { token++; stop(); i = (i + 1) % order.length; if (playing) loop(); upd(); },
     lprev: () => { token++; stop(); i = (i - 1 + order.length) % order.length; if (playing) loop(); upd(); },
-    lgap: el => { gap = +el.dataset.g; draw(); },
-    lspeed: el => { speed = +el.dataset.g; draw(); },
-    lord: el => { order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; i = 0; token++; stop(); if (playing) loop(); draw(); },
+    lgap: el => { gap = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
+    lspeed: el => { speed = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); draw(); },
+    lord: el => { order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; S.save('listenpref', { gap, speed, random: el.dataset.r === '1' }); i = 0; token++; stop(); if (playing) loop(); draw(); },
     ljump: el => { token++; stop(); i = +el.dataset.i; if (playing) loop(); draw(); window.scrollTo(0, 0); },
-    stoplisten: () => go(sc.type === 'block' ? 'block' : 'home', { n: sc.n }),
+    stoplisten: () => goBack(),
   };
   view.L = L;
   cleanup = () => { token++; playing = false; view.L = null; };
@@ -444,7 +450,7 @@ function renderSettings() {
 /* ---------- イベント ---------- */
 const sc0 = () => (view.v === 'check' ? { type: 'check' } : { type: 'block', n: view.n });
 const ACT = {
-  home: () => go('home'), blocks: () => go('blocks'),
+  home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
   block: el => go('block', { n: +el.dataset.n }),
   blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   check: () => go('check'),
@@ -456,7 +462,7 @@ const ACT = {
   listblock: el => { listState = { ...listState, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; go('list'); },
   resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
   start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
-  quit: () => go('home'),
+  quit: () => goBack(),
   pick: el => view.answer?.(+el.dataset.i),
   next: () => renderDrill(),
   rate: el => view.rate?.(el.dataset.ok === '1'),
@@ -473,7 +479,7 @@ const ACT = {
     listState.q = ''; listState.f = 'custom'; renderList();
   },
   filter: el => { listState.f = el.dataset.f; listState.limit = 50; document.querySelectorAll('[data-act=filter]').forEach(b => b.setAttribute('aria-pressed', b === el)); renderRows(); },
-  toggle: el => { const k = el.dataset.k; listState[k] = !listState[k]; el.setAttribute('aria-pressed', listState[k]); renderRows(); },
+  toggle: el => { const k = el.dataset.k; listState[k] = !listState[k]; S.save('liststate', listState); el.setAttribute('aria-pressed', listState[k]); renderRows(); },
   mark: el => {
     const id = el.dataset.id, s = el.dataset.s;
     S.setState(id, S.stateOf(id) === s ? '' : s);
