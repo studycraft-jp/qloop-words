@@ -109,7 +109,7 @@ function renderHome() {
   Object.entries(SESSIONS).forEach(([k, s]) => { h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(s.label)}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）</span><i>▶</i></button>`; });
   if (next >= 0) h += `<button class="cta${Object.keys(SESSIONS).length ? '' : ' primary'}" data-act="block" data-n="${next}"><b>${blockTitle(next)}を学習</b><span>未振り分け ${counts(blockIds(next)).n + counts(blockIds(next)).l} 語</span><i>›</i></button>`;
   h += `<button class="cta" data-act="check" ${c.c ? '' : 'disabled'}><b>チェックだけ復習</b><span>${c.c ? `${c.c}語を集めて解く` : 'チェックした単語がここに集まります'}</span><i>⚑</i></button><button class="cta" data-act="listenhome"><b>聞き流し</b><span>英語→日本語。ブロック・チェックで選べる</span><i>♪</i></button></div>`;
-  h += `<h2 class="sec">使い方</h2><div class="card hint" style="line-height:1.8">単語は<b>100語ずつのブロック</b>。どのモードでも、単語が出たら音が流れます。できた単語は<b>覚えた</b>、あやしい単語は<b>チェック</b>に振り分けて、チェックだけ繰り返し復習できます。</div>`;
+  h += ``;
   main.innerHTML = h;
 }
 const modeName = m => MODES.find(x => x.k === m)?.name || m;
@@ -441,7 +441,7 @@ function renderSettings() {
   <div class="btnrow" style="margin-top:10px"><button class="btn" data-act="export">書き出す</button><label class="btn" style="text-align:center">読み込む<input type="file" id="imp" accept="application/json" hidden></label></div>
   <div class="btnrow" style="margin-top:8px"><button class="btn danger" data-act="reset">学習記録をすべて削除</button></div>
   <p class="hint" style="margin-top:8px">共用の端末では、使い終わったら削除してください。</p></div>
-  <h2 class="sec">このアプリについて</h2><div class="card hint">Q Loop Words　v1<br>英単語を覚えるためのアプリ。登録なし、今は無料。全${WORDS.length}語。</div>`;
+  `;
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
     try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
