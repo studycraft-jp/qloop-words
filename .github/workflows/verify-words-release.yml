@@ -1,0 +1,155 @@
+name: Verify published Q Loop Words audio
+on:
+  push:
+    branches: [checks/words-bundles-release-20261222]
+permissions: {}
+jobs:
+  feature-branch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Publish the verified local feature commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git init -q .
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch -q --depth=3 --filter=blob:none origin "$GITHUB_SHA" refs/heads/main
+          git cat-file -e 55b4766e61b99c0d09a4e4c19acc278528f0613c^{commit}
+          git cat-file -e 84fa44796e46bbf42c1969c30187786b75a19d5f^{tree}
+          commit=$(git hash-object -t commit -w --stdin <<'COMMIT'
+          tree 84fa44796e46bbf42c1969c30187786b75a19d5f
+          parent 55b4766e61b99c0d09a4e4c19acc278528f0613c
+          author Codex <codex@localhost> 1797868118 +0900
+          committer Codex <codex@localhost> 1797868118 +0900
+          
+          Play the approved 1.1x word and idiom audio from 20-entry bundles
+          COMMIT
+          )
+          test "$commit" = bba8be0181fce3cc6bd008c695c15715e2f49f26
+          git push origin "$commit:refs/heads/feature/words-audio-bundles"
+  live-playback:
+    needs: feature-branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: {}
+    steps:
+      - name: Wait for the approved production manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          for attempt in $(seq 1 100); do
+            if curl -fsSL --max-time 15 "https://studycraft-jp.github.io/qloop-words/audio/bundles/manifest.json?release=bba8be01&check=$attempt" -o "$RUNNER_TEMP/published.json" &&
+               echo '36f06c2e9322586552c7798a965561a83a87c8b026fe9d3eeba8ecfc74a8df0a  published.json' | (cd "$RUNNER_TEMP" && sha256sum -c --status); then
+              exit 0
+            fi
+            sleep 12
+          done
+          exit 1
+      - name: Play the public site in Chrome
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/live-check.mjs" <<'CHECK'
+          import assert from 'node:assert/strict';
+          import {spawn} from 'node:child_process';
+          import {mkdtemp, readFile} from 'node:fs/promises';
+          import {tmpdir} from 'node:os';
+          import {join} from 'node:path';
+          import {setTimeout as sleep} from 'node:timers/promises';
+          
+          const origin = 'https://studycraft-jp.github.io/qloop-words/';
+          const profile = await mkdtemp(join(tmpdir(), 'qloop-public-'));
+          const chrome = spawn('google-chrome', ['--headless=new','--no-sandbox','--disable-gpu',
+            '--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'], {stdio:'ignore'});
+          async function until(fn, seconds = 45) {
+            const deadline = Date.now() + seconds * 1000;
+            while (Date.now() < deadline) {
+              const value = await fn();
+              if (value) return value;
+              await sleep(200);
+            }
+            throw Error('Timed out: ' + fn);
+          }
+          try {
+            const port = await until(async()=> (await readFile(join(profile,'DevToolsActivePort'),'utf8').catch(()=>'' )).split('\n')[0]);
+            const targets = await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+            const ws = new WebSocket(targets.find(t=>t.type==='page').webSocketDebuggerUrl);
+            await new Promise((ok,no)=>{ws.onopen=ok;ws.onerror=no});
+            let serial=0;
+            const pending=new Map();
+            ws.onmessage=e=>{
+              const msg=JSON.parse(e.data);
+              const cb=pending.get(msg.id);
+              if(cb){pending.delete(msg.id);msg.error?cb.no(Error(JSON.stringify(msg.error))):cb.ok(msg.result)}
+            };
+            function call(method,params={}){
+              const id=++serial;
+              return new Promise((ok,no)=>{pending.set(id,{ok,no});ws.send(JSON.stringify({id,method,params}))});
+            }
+            async function js(expression){
+              const r=await call('Runtime.evaluate',{expression,awaitPromise:true,userGesture:true,returnByValue:true});
+              if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);
+              return r.result.value;
+            }
+            await call('Page.enable');
+            await call('Page.addScriptToEvaluateOnNewDocument',{source:`
+              window.endedClips=[];window.synthCalls=[];window.audioFiles=[];
+              const originalSpeak=speechSynthesis.speak.bind(speechSynthesis);
+              speechSynthesis.speak=u=>{synthCalls.push(u.text);return originalSpeak(u)};
+              const observed=new WeakSet();
+              const originalPlay=HTMLMediaElement.prototype.play;
+              HTMLMediaElement.prototype.play=function(){
+                if(!observed.has(this)){
+                  observed.add(this);
+                  this.addEventListener('ended',()=>{
+                    if(this.src.startsWith('blob:') && this.duration>0.02)endedClips.push({duration:this.duration,rate:this.playbackRate});
+                  },true);
+                }
+                return originalPlay.call(this);
+              };
+              const originalFetch=window.fetch.bind(window);
+              window.fetch=async(...args)=>{
+                const res=await originalFetch(...args);
+                if(typeof args[0]==='string' && args[0].includes('audio/bundles/'))audioFiles.push({path:args[0],status:res.status});
+                return res;
+              };`});
+            await call('Page.navigate',{url:origin});
+            await until(()=>js("!!document.querySelector('[data-act=listenhome]')"));
+            assert.equal(await js("location.origin+location.pathname"),origin);
+            const release=await js(`(async()=>{
+              const r=await fetch('audio/bundles/manifest.json');
+              if(!r.ok)throw Error('manifest HTTP '+r.status);
+              const bytes=await r.arrayBuffer();
+              const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
+              const m=JSON.parse(new TextDecoder().decode(bytes));
+              const files=new Set(Object.values(m).flatMap(x=>[x.en.file,x.ja.file]));
+              return {hash,ids:Object.keys(m).length,files:files.size,first:m.w0001,sw:await(await fetch('sw.js')).text().then(x=>x.match(/const VERSION = '([^']+)'/)[1])};
+            })()`);
+            assert.equal(release.hash,'36f06c2e9322586552c7798a965561a83a87c8b026fe9d3eeba8ecfc74a8df0a');
+            assert.equal(release.ids,10000);assert.equal(release.files,1000);assert.equal(release.sw,'v37');
+            async function click(selector){await js('document.querySelector('+JSON.stringify(selector)+').click()')}
+            await click('[data-act=listenhome][data-k=w]');await click('[data-act=listenblock][data-n="0"]');
+            await click('[data-act=lspeed][data-g="2"]');await click('[data-act=lgap][data-g="0"]');await click('[data-act=lplay]');
+            await until(()=>js("endedClips.length>=2 && document.querySelector('#lw')?.textContent==='allow'"));
+            await click('[data-act=lplay]');
+            const result=await js('({endedClips,synthCalls,audioFiles})');
+            assert.deepEqual(result.synthCalls,[]);
+            for(const [i,lang] of ['en','ja'].entries()){
+              assert.ok(Math.abs(result.endedClips[i].duration-release.first[lang].duration)<0.002);
+              assert.equal(result.endedClips[i].rate,2);
+              assert.ok(result.audioFiles.some(e=>e.status===200 && e.path.endsWith(release.first[lang].file)));
+            }
+            console.log('PASS live '+origin+' '+release.sw+' '+release.ids+' IDs, '+release.files+' bundles. English and Japanese finished in Chrome at 2x. No speech synthesis fallback.');
+            console.log(JSON.stringify(result));
+            ws.close();
+          } finally {chrome.kill('SIGTERM')}
+          CHECK
+          for node in "$RUNNER_TOOL_CACHE"/node/{24,22}.*/x64/bin/node; do
+            if [[ -x "$node" ]]; then exec "$node" "$RUNNER_TEMP/live-check.mjs"; fi
+          done
+          node "$RUNNER_TEMP/live-check.mjs"
