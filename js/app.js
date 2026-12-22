@@ -1,5 +1,5 @@
 import * as S from './store.js';
-import { speak, speakWord, speakMeaning, speakAuto, stop, canSpeak } from './speech.js';
+import { speakWord, speakMeaning, speakAuto, preloadNext, stop, canSpeak } from './speech.js';
 
 const main = document.getElementById('main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -510,8 +510,9 @@ function renderListen() {
     const my = ++token;
     while (playing && my === token) {
       const w = BY[order[i]]; draw(); S.touchLearning(w.id);
+      preloadNext(order, i);
       try{ await Promise.race([speakWord(w, speed), sleep(15000).then(()=>{throw new Error('timeout')})]); }catch{ status='音声を再生できませんでした。再生ボタンを押し直してください。'; playing=false; draw(); return; }
-      if (my !== token) return; await sleep(150);
+      if (my !== token) return; await sleep(150); if (my !== token) return;
       try{ await speakMeaning(w, speed); }catch{}
       if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
@@ -594,7 +595,7 @@ const ACT = {
   statlist: el => { listState={...listState,k:el.dataset.k==='i'?'i':'w',f:el.dataset.f,blk:'all',q:'',limit:50}; go('list'); },
   kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
   clearsearch: () => { listState.q=''; renderList(); },
-  ratetest: () => speakWord('example'),
+  ratetest: () => speakWord(DS.w.items.find(w => w.word === 'example') || DS.w.items[0]),
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
   block: el => go('block', { n: +el.dataset.n, k: el.dataset.k || K }),
