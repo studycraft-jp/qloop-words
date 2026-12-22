@@ -1,5 +1,5 @@
 // Q Loop Words のオフライン用 Service Worker。js/css/html/アイコンを変えたら VERSION を上げる。
-const VERSION = 'v39';
+const VERSION = 'v40';
 const CACHE = `qloop-words-${VERSION}`;
 const FILES = [
   './', 'index.html', 'privacy.html', 'terms.html', 'manifest.webmanifest',
@@ -9,7 +9,12 @@ const FILES = [
   'icons/q-loop.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png',
 ];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
+  // Cloudflare Pages は *.html を拡張子なしのURLへ転送する。転送された応答はそのままではページ表示に使えないので、作り直して保存する。
+  const put = (c, url) => fetch(url, { cache: 'no-cache' }).then(async res => {
+    if (!res.ok) throw new Error(`${url} ${res.status}`);
+    await c.put(url, res.redirected ? new Response(await res.blob(), { status: res.status, headers: res.headers }) : res);
+  });
+  e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => put(c, f)))));
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('qloop-words-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
