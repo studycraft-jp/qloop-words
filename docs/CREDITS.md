@@ -1,5 +1,9 @@
 # 音声クレジット・生成手順
 
+## 20語束ね版（audio/bundles/）
+
+英語は Piper en_US-ljspeech-medium、日本語は **VOICEVOX Nemo**（女声6・ノーマル）。いずれも1.1倍速で生成。生成設定と検証記録は [AUDIO.md](AUDIO.md) を参照。
+
 ## 英単語の読み上げ（audio/words/）
 - 全8,000語を Piper TTS で事前生成した固定MP3。`audio/words/<英単語（小文字）>.mp3`。Q Loop English（`~/toeic` の `generate_vocab_en_mp3.py`）と同じ設定。
 - 生成: `python scripts/generate_word_mp3.py`（未生成分のみ。`--force` で作り直し）。要 `piper-tts`・`imageio-ffmpeg`。
