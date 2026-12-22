@@ -16,19 +16,54 @@ import imageio_ffmpeg
 
 GENERATION_SPEED = 1.1
 
+NOTE_LABELS = {"米", "英", "形", "集合的", "原料", "範囲"}
+PARTICLES = "を|に|が|は|へ|と|で|から|まで|より|の"
+# 「〜」の直後が下記で始まる断片は、助詞も意味の一部なので残す。
+KEEP_PARTICLE = re.compile(r"^[〜～](?=できる|ではある|ではない|ではなく|にもかかわらず|とは対照的に|よりも$)")
+OVERRIDES_PATH = Path(__file__).with_name("reading_overrides.json")
+
+
+def clean_bracket(match):
+    """注記の括弧は読まない。語義の括弧（（道の）角 など）は中身を残す。"""
+    inner = match.group(1)
+    if re.search(r"[A-Za-z]", inner):
+        gloss = re.findall(r"「([^」]*)」", inner)
+        return "、" + "、".join(gloss) if gloss else ""
+    if inner in NOTE_LABELS or inner.startswith(("〜", "～", "…")):
+        return ""
+    return inner
+
+
 def clean(t):
     """読み上げ用テキスト。各意味（、／/;；区切り）の冒頭の「〜」と直後の助詞を読まない。"""
     out = []
-    for p in re.split(r"[、／/;；]", str(t or "")):
+    t = re.sub(r"[（(]([^（）()]*)[）)]", clean_bracket, str(t or ""))
+    for p in re.split(r"[、／/;；]", t):
         p = p.strip()
-        p = re.sub(r"^（〜[^）]*）", "", p)
+        if KEEP_PARTICLE.match(p):
+            p = p[1:]
         p = re.sub(r"^〜(について|に対して|にとって|によって)(?=.)", "", p)
-        p = re.sub(r"^〜(を|に|が|は|へ|と|で|から|まで|より|の)", "", p)
+        p = re.sub(rf"^〜({PARTICLES})", "", p)
+        p = re.sub(rf"…+({PARTICLES})?", "", p)
         p = p.replace("〜", "").replace("～", "")
         p = re.sub(r"[（）()]", "", p)
         if p:
             out.append(p)
     return "、".join(out)
+
+
+def load_overrides(path=OVERRIDES_PATH):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def reading(row, overrides):
+    """日本語の読み上げテキスト。ID別上書きを優先し、表示用meaningが変わっていたら止める。"""
+    entry = overrides.get(row["id"])
+    if entry is None:
+        return clean(row["meaning"])
+    if entry["meaning"] != row["meaning"]:
+        raise ValueError(f"{row['id']}: meaning changed; review reading_overrides.json")
+    return entry["text"]
 
 
 def read_json(path):
@@ -77,13 +112,13 @@ def make_voice(args, lang):
     return render
 
 
-def bundle(rows, render, lang, stem, directory):
+def bundle(rows, render, lang, stem, directory, overrides):
     segments = []
     pcm = bytearray()
     ff = imageio_ffmpeg.get_ffmpeg_exe()
     for row in rows:
         try:
-            phrase = row["word"] if lang == "en" else clean(row["meaning"])
+            phrase = row["word"] if lang == "en" else reading(row, overrides)
             if not phrase:
                 raise ValueError("empty phrase")
             wav = render(phrase)
@@ -125,6 +160,7 @@ def main():
     parser.add_argument("--preview", action="store_true", help="Generate the first 20 words in both languages")
     args = parser.parse_args()
     records = {}
+    overrides = load_overrides()
     for kind, basename, prefix, expected in [("words", "vocab", "w", 8000), ("idioms", "idioms", "i", 2000)]:
         rows = read_json(args.root / "data" / (basename + ".json"))
         ids = [r["id"] for r in rows]
@@ -132,7 +168,7 @@ def main():
         from collections import Counter
         problems = {"missing": sorted(expected_ids - set(ids)), "extra": sorted(set(ids) - expected_ids),
                     "duplicates": [k for k, n in Counter(ids).items() if n > 1],
-                    "empty": [r["id"] for r in rows if not r["word"].strip() or not clean(r["meaning"])]}
+                    "empty": [r["id"] for r in rows if not r["word"].strip() or not reading(r, overrides)]}
         if any(problems.values()):
             raise ValueError(problems)
         records[kind] = rows
@@ -150,7 +186,7 @@ def main():
         for index in range(0, len(rows), 20):
             for lang, render in voices.items():
                 stem = f"{kind}-{lang}-{index // 20:03}"
-                for key, entry in bundle(rows[index:index+20], render, lang, stem, out).items():
+                for key, entry in bundle(rows[index:index+20], render, lang, stem, out, overrides).items():
                     manifest.setdefault(key, {})[lang] = entry
                 print(stem, flush=True)
     with tempfile.NamedTemporaryFile(dir=out, delete=False) as tmp:

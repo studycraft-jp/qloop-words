@@ -12,7 +12,7 @@
 - `privacy.html` / `terms.html`（2026-12-17制定。仕様は PDF「機能まとめ」§9 の流用方針）
 
 ## 守ること
-- 熟語のID（i0001〜）・並びは変えない。熟語音声：英語 `audio/idioms/<ID>.mp3`（`scripts/generate_idiom_word_mp3.py`）、意味 `audio/idiom-meanings/<ID>.mp3`（`scripts/generate_idiom_meaning_mp3.py`、VOICEVOX起動要）。
+- 熟語のID（i0001〜）・並びは変えない。音声は `audio/bundles/` の20語束だけ（`docs/AUDIO.md`）。意味の読みの個別指定は `scripts/reading_overrides.json`。
 - localStorage のキーは `qlw.`（Q Loop English の `toeic.` と分ける）。状態は `l`学習中／`c`チェック／`k`覚えた。
 - 単語 `id`（w0001〜）は変えない。追加は `data/src/` に新しい `b13.json` 等を足して build（既存IDは保持される）。100語で1ブロック。
 - 単語データは本アプリ用のオリジナル。スペル入力・ランキング・バッジ・AI解説・登録必須は入れない。
