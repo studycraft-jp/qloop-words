@@ -4,37 +4,7 @@ on:
     branches: [checks/words-bundles-release-20261222]
 permissions: {}
 jobs:
-  feature-branch:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
-    steps:
-      - name: Publish the verified local feature commit
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          gh auth setup-git
-          git init -q .
-          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch -q --depth=3 --filter=blob:none origin "$GITHUB_SHA" refs/heads/main
-          git cat-file -e 55b4766e61b99c0d09a4e4c19acc278528f0613c^{commit}
-          git cat-file -e 84fa44796e46bbf42c1969c30187786b75a19d5f^{tree}
-          commit=$(git hash-object -t commit -w --stdin <<'COMMIT'
-          tree 84fa44796e46bbf42c1969c30187786b75a19d5f
-          parent 55b4766e61b99c0d09a4e4c19acc278528f0613c
-          author Codex <codex@localhost> 1797868118 +0900
-          committer Codex <codex@localhost> 1797868118 +0900
-          
-          Play the approved 1.1x word and idiom audio from 20-entry bundles
-          COMMIT
-          )
-          test "$commit" = bba8be0181fce3cc6bd008c695c15715e2f49f26
-          git push origin "$commit:refs/heads/feature/words-audio-bundles"
   live-playback:
-    needs: feature-branch
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions: {}
@@ -45,7 +15,7 @@ jobs:
           set -euo pipefail
           for attempt in $(seq 1 100); do
             if curl -fsSL --max-time 15 "https://studycraft-jp.github.io/qloop-words/audio/bundles/manifest.json?release=bba8be01&check=$attempt" -o "$RUNNER_TEMP/published.json" &&
-               echo '36f06c2e9322586552c7798a965561a83a87c8b026fe9d3eeba8ecfc74a8df0a  published.json' | (cd "$RUNNER_TEMP" && sha256sum -c --status); then
+               echo '50fda70b9a9a413c9b2d2685f6c484ab43bdc62f3c08b8fd97dd70af7c5dd9f5  published.json' | (cd "$RUNNER_TEMP" && sha256sum -c --status); then
               exit 0
             fi
             sleep 12
@@ -130,7 +100,7 @@ jobs:
               const files=new Set(Object.values(m).flatMap(x=>[x.en.file,x.ja.file]));
               return {hash,ids:Object.keys(m).length,files:files.size,first:m.w0001,sw:await(await fetch('sw.js')).text().then(x=>x.match(/const VERSION = '([^']+)'/)[1])};
             })()`);
-            assert.equal(release.hash,'36f06c2e9322586552c7798a965561a83a87c8b026fe9d3eeba8ecfc74a8df0a');
+            assert.equal(release.hash,'50fda70b9a9a413c9b2d2685f6c484ab43bdc62f3c08b8fd97dd70af7c5dd9f5');
             assert.equal(release.ids,10000);assert.equal(release.files,1000);assert.equal(release.sw,'v37');
             async function click(selector){await js('document.querySelector('+JSON.stringify(selector)+').click()')}
             await click('[data-act=listenhome][data-k=w]');await click('[data-act=listenblock][data-n="0"]');
