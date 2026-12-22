@@ -31,6 +31,7 @@ a{color:var(--navy)}
 .brand-name img{border-radius:6px}
 .iconbtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:18px;display:grid;place-items:center}
 .update-notice{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--warn-soft);color:var(--warn);border-radius:12px;padding:8px 12px;margin:8px 0}
+.card.movecard{background:var(--navy-soft);border-color:var(--navy);margin-bottom:12px}.movecard .btnrow>.btn{flex:1 1 100%}.movecard p,.movecard ol{font-size:14px;margin:4px 0 8px;overflow-wrap:anywhere}.movecard ol{padding-left:1.4em}a.btn{display:grid;place-items:center;text-decoration:none}
 .hint{font-size:13px;color:var(--ink-soft);font-weight:700}
 .pagehead{display:flex;align-items:center;gap:8px;margin:14px 0 6px}
 .pagehead h1{font-size:24px;font-weight:800;flex:1}

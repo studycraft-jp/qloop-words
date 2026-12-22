@@ -29,6 +29,13 @@ function kindFor(v, p) {
   return p.k || 'w';
 }
 let view = { v: 'home' };
+// 旧URL（GitHub Pages）で開いたときだけ、移転先を案内する。学習記録はURLごとに別なので手動で移してもらう。
+const OLD_SITE = location.hostname === 'studycraft-jp.github.io';
+const NEW_URL = 'https://words.studycraftjp.com/';
+const moveCard = closable => `<div class="card movecard"><b>新しいURLへ移転しました</b>
+  <p>新しいURLは ${NEW_URL} です。学習記録は自動では引き継がれません。</p>
+  <ol><li>この旧URLの「設定」でバックアップを書き出す</li><li>新しいURLの「設定」で、そのファイルを読み込む</li></ol>
+  <div class="btnrow"><a class="btn main" href="${NEW_URL}">新しいURLを開く</a>${closable ? '<button class="btn" data-act="moveclose">閉じる</button>' : ''}</div></div>`;
 let pendingUpdate = null;
 function syncUpdateNotice() { const n = document.getElementById('updateNotice'); if (n) n.hidden = !(pendingUpdate && view.v === 'home'); }
 let HIST = [];
@@ -127,12 +134,12 @@ function pickChunk(sc, mode) {
 
 /* ---------- ホーム ---------- */
 function renderHome() {
-  const showAdd = !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
+  const showAdd = !OLD_SITE && !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
   const log = S.getLog()[S.today()] || { q: 0, ok: 0, w: 0 };
   const acc = log.q ? Math.round(log.ok / log.q * 100) : null;
   const I = both(() => { const c = counts(allIds()); const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0); return { c, n: WORDS.length, next, left: next >= 0 ? counts(blockIds(next)).n + counts(blockIds(next)).l : 0 }; });
   const hasI = I.i.n > 0;
-  let h = (showAdd ? `<div class="card" style="margin-bottom:12px;padding:10px 14px"><b>ホーム画面に追加できます</b> <span class="hint">ブラウザの共有／メニューから</span> <button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '') + `<div class="summary">
+  let h = (OLD_SITE && !S.load('moveNoticeClosed', false) ? moveCard(true) : '') + (showAdd ? `<div class="card" style="margin-bottom:12px;padding:10px 14px"><b>ホーム画面に追加できます</b> <span class="hint">ブラウザの共有／メニューから</span> <button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '') + `<div class="summary">
     <button class="stat" data-act="statlist" data-f="k" data-k="w"><div class="num">${I.w.c.k}<small>/${I.w.n}</small></div><div class="lbl">単語 覚えた ›</div></button>
     <button class="stat" data-act="statlist" data-f="c" data-k="w"><div class="num">${I.w.c.c}<small>語</small></div><div class="lbl">単語 チェック ›</div></button>
     <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>` + (hasI ? `<div class="summary" style="margin-top:8px">
@@ -569,7 +576,7 @@ function renderResult() {
 function renderSettings() {
   const s = S.getSettings();
   const seg = (key, opts) => `<div class="seg">${opts.map(([v, t]) => `<button data-act="set" data-k="${key}" data-v="${v}" aria-pressed="${String(s[key]) === String(v)}">${t}</button>`).join('')}</div>`;
-  main.innerHTML = `<div class="pagehead"><h1>設定</h1></div><div class="card">
+  main.innerHTML = `<div class="pagehead"><h1>設定</h1></div>${OLD_SITE ? moveCard(false) : ''}<div class="card">
   <div class="set"><span>音声の自動再生<small>4択・フラッシュ・詳細で単語が出たとき</small></span>${seg('autoPlay', [[true, 'ON'], [false, 'OFF']])}</div>
   <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '0.7倍'], [0.9, '0.9倍'], [1.1, '1.1倍']])}<button class="btn sm" data-act="ratetest">試聴</button></div>
   <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
@@ -596,6 +603,7 @@ const ACT = {
   kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
   clearsearch: () => { listState.q=''; renderList(); },
   ratetest: () => speakWord(DS.w.items.find(w => w.word === 'example') || DS.w.items[0]),
+  moveclose: () => { S.save('moveNoticeClosed', true); renderHome(); },
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
   block: el => go('block', { n: +el.dataset.n, k: el.dataset.k || K }),
