@@ -8,6 +8,7 @@
 - `js/app.js` 画面（ホーム／ブロック／モード選択／演習／結果／単語一覧／設定）、`js/store.js` 保存、`js/speech.js` 読み上げ、`js/demo.js` セクション画面のお手本
 - `data/vocab.json` ← `data/src/b*.json` を `python scripts/build_vocab.py` で検証・結合して作る
 - `data/idioms.json`（熟語2,000語・ID i0001〜）← `data/idiom-src/i*.json` を `python scripts/build_idioms.py` で検証・結合。校閲で直した誤選択肢は `data/idiom-fixes/*.json`（build時に上書き適用）
+- 例文穴埋めの選択肢は専用の `dc`（`data/cloze/*.json` → `python scripts/cloze_dc.py apply`。作り方・検査は `docs/CLOZE.md`）。英→日・日→英は `dj` / `de`
 - 画面：下部タブ ホーム／単語／熟語／英語一覧／設定。`js/app.js` は `K`（'w'単語／'i'熟語）で表示中の種類を切替（`setKind`）。学習状態・記録は単語と同じ `qlw.state`（ID違いで別管理）
 - `privacy.html` / `terms.html`（2026-12-17制定。仕様は PDF「機能まとめ」§9 の流用方針）
 

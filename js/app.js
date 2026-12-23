@@ -521,6 +521,8 @@ function renderDrill() {
 }
 const drillTop = () => `<div class="drill-top"><button class="back" data-act="quit" style="min-height:36px" aria-label="中断">×</button>${bar(SESS.idx / SESS.queue.length * 100)}<span class="cnt">${SESS.idx + 1} / ${SESS.queue.length}</span></div>`;
 
+// 穴埋めは専用の dc（意味は近いがその例文には入らない語・docs/CLOZE.md）。なければ日→英と同じ選び方
+const clozeDistractors = w => (w.dc?.length === 3 ? w.dc : distractors(w, 'en'));
 function distractors(w, kind) {
   const key = kind === 'ja' ? 'dj' : 'de', val = x => (kind === 'ja' ? x.meaning : x.word);
   const correct = val(w);
@@ -571,7 +573,7 @@ function renderQuiz() {
   const mode = ss.mode === 'quiz' ? it.d : ss.mode; // ej / je / cloze / audio
   const meaningChoices = mode === 'ej' || mode === 'audio';
   const correct = meaningChoices ? w.meaning : w.word;
-  const choices = shuffle([correct, ...distractors(w, meaningChoices ? 'ja' : 'en')]);
+  const choices = shuffle([correct, ...(mode === 'cloze' ? clozeDistractors(w) : distractors(w, meaningChoices ? 'ja' : 'en'))]);
   let q = '';
   if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big">${esc(w.word)}</div><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" style="margin:6px auto 0" aria-label="もう一度聞く">🔊</button>`;
   else if (mode === 'je') q = `<div class="dirlbl">日本語 → 英語（${POS[w.pos]}）</div><div class="big ja">${esc(w.meaning)}</div>`;

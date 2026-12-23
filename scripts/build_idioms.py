@@ -77,6 +77,8 @@ def main():
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print("idioms:", len(out), "bad:", len(bad))
     for b in bad: print("  ", b)
+    # 例文穴埋めの選択肢 dc（data/cloze/*.json）を入れ直す
+    import cloze_dc; cloze_dc.apply()
 
 if __name__ == "__main__":
     main()
