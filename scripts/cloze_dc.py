@@ -7,6 +7,8 @@
   python scripts/cloze_dc.py blind NN-1 WORK [回]   # 正解を伏せた検査用 .blind.txt（250語の1つ分ずつ）
   python scripts/cloze_dc.py pick NN-1 WORK [回]    # 検査結果 .flag.txt を反映。足りない語は次回分の .in.txt に出す
   python scripts/cloze_dc.py finish NN WORK         # 4つ分をまとめて data/cloze/NN.json に書き、割合を表示
+  python scripts/cloze_dc.py audit NN WORK 回       # 仕上げ検査用。完成した3択のうち未検査の語を WORK/NN-{A,B}[r回].blind.txt に出す（500語ずつ）
+  python scripts/cloze_dc.py auditpick NN WORK 回   # 仕上げ検査の結果を反映し、NN.json を作り直す
   python scripts/cloze_dc.py apply                  # data/cloze/*.json を vocab.json / idioms.json の dc に入れる
 """
 import collections, glob, json, os, random, re, sys
@@ -111,6 +113,38 @@ def main():
         st.setdefault("_log", {})[r] = log; dump(st, sp)
         print(f"{part} 第{r}回: {log} / 作り直し {len(again)}")
         if again: open(os.path.join(work, tag(part, int(r) + 1) + ".in.txt"), "w", encoding="utf-8").write("\n".join(show(ALL[i]) + f'\n  合格済み: {", ".join(st[i]["ok"]) or "-"}\n  不合格（使わない）: {", ".join(st[i]["rej"]) or "-"}' for i in again))
+    elif c == "audit":
+        n, work, r = a[1], a[2], a[3]; dc = load(dpath("cloze", f"{int(n):02d}.json")); ap = os.path.join(work, f"{int(n):02d}.audited.json")
+        seen = load(ap) if os.path.exists(ap) else {}; todo = [i for i in dc if set(dc[i]) - set(seen.get(i, []))]
+        for j, b in enumerate("AB"):
+            L = todo[j*500:j*500+500]; p = os.path.join(work, tag(f"{int(n):02d}-{b}", r)); out = []; mp = {}
+            if not L: continue
+            for k, i in enumerate(L, 1):
+                w = ALL[i]; q = [w["word"]] + dc[i]; random.Random(i + "a" + r).shuffle(q); mp[k] = i
+                out.append(f'{k}. {blank(w)}\n   {w["example_ja"]}\n   {" / ".join(q)}')
+            open(p + ".blind.txt", "w", encoding="utf-8").write("\n".join(out)); dump(mp, p + ".map.json")
+        print("仕上げ検査が必要", len(todo), "語")
+    elif c == "auditpick":
+        n, work, r = a[1], a[2], a[3]; dc = load(dpath("cloze", f"{int(n):02d}.json")); ap = os.path.join(work, f"{int(n):02d}.audited.json")
+        seen = load(ap) if os.path.exists(ap) else {}; rej = {}; tot = 0
+        for b in "AB":
+            p = os.path.join(work, tag(f"{int(n):02d}-{b}", r))
+            if not os.path.exists(p + ".map.json"): continue
+            mp = load(p + ".map.json"); fl = {}
+            for l in open(p + ".flag.txt", encoding="utf-8-sig"):
+                m = re.match(r"\s*(\d+)\s*=\s*([^|]*)\|?(.*)", l)
+                if m: fl[m[1]] = {x.strip().lower() for x in m[3].split("/") + [m[2]]} - {"", "-"}
+            miss = [k for k in mp if k not in fl]
+            if miss: sys.exit(f"{b}: 検査結果がない番号 {miss[:20]} ({len(miss)})")
+            for k, i in mp.items():
+                tot += 1; bad = [x for x in dc[i] if x.lower() in fl[k]]; seen[i] = sorted(set(seen.get(i, [])) | set(dc[i]) - set(bad))
+                if bad: rej[i] = bad; print(i, ALL[i]["word"], "×", ", ".join(bad), "|", blank(ALL[i]), "|", ALL[i]["example_ja"])
+        for q in range(1, 5):
+            sp, st = state(f"{int(n):02d}-{q}", work)
+            for i in rej:
+                if i in st: st[i]["rej"] += [x.lower() for x in rej[i]]; st[i]["ok"] = [x for x in st[i]["ok"] if x.lower() not in st[i]["rej"]]
+            dump(st, sp)
+        dump(seen, ap); print(f"仕上げ検査 第{r}回: {tot}語中 指摘 {len(rej)}語 ({len(rej)/max(tot,1):.1%})")
     elif c == "finish":
         n, work = a[1], a[2]; st = {}; logs = collections.defaultdict(collections.Counter)
         for i in range(1, 5):

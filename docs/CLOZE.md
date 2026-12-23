@@ -9,7 +9,8 @@
 3. `blind NN-1 WORK`（NN-1〜NN-4 それぞれ）→ 検査役（正解を知らない別のAI）が `.flag.txt` を書く
 4. `pick NN-1 WORK` → 指摘のない候補だけを残し、足りない語を次の回の `.in.txt`（`NN-1r2.in.txt`）に出す
 5. 作り直しが0になるまで、2〜4を回の番号（2, 3 …）を付けて繰り返す。最後に `finish NN WORK` で `data/cloze/NN.json` ができる
-6. `data/cloze/NN.json` をコミット・プッシュ
+6. 仕上げ検査：`audit NN WORK 1` → 別の検査役が `NN-A.flag.txt` / `NN-B.flag.txt` を書く → `auditpick NN WORK 1` → `finish NN WORK`。差し替えた語がなくなるまで回の番号を上げて繰り返す
+7. `data/cloze/NN.json` をコミット・プッシュ
 
 再開：`status` で未完成の NN を見て、その NN の 1 から始める。全部できたら `apply` で `vocab.json` / `idioms.json` に入れ、`sw.js` の VERSION を上げる。
 build_vocab.py / build_idioms.py を実行すると dc も自動で入る。
