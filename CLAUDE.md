@@ -5,7 +5,7 @@
 - 確認：`python -m http.server 8000` → http://localhost:8000 （古い版が出たら Ctrl+Shift+R か別ポート）
 
 ## 構成
-- `js/app.js` 画面（ホーム／ブロック／モード選択／演習／結果／単語一覧／設定）、`js/store.js` 保存、`js/speech.js` 読み上げ
+- `js/app.js` 画面（ホーム／ブロック／モード選択／演習／結果／単語一覧／設定）、`js/store.js` 保存、`js/speech.js` 読み上げ、`js/demo.js` セクション画面のお手本
 - `data/vocab.json` ← `data/src/b*.json` を `python scripts/build_vocab.py` で検証・結合して作る
 - `data/idioms.json`（熟語2,000語・ID i0001〜）← `data/idiom-src/i*.json` を `python scripts/build_idioms.py` で検証・結合。校閲で直した誤選択肢は `data/idiom-fixes/*.json`（build時に上書き適用）
 - 画面：下部タブ ホーム／単語／熟語／英語一覧／設定。`js/app.js` は `K`（'w'単語／'i'熟語）で表示中の種類を切替（`setKind`）。学習状態・記録は単語と同じ `qlw.state`（ID違いで別管理）
