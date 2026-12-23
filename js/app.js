@@ -103,7 +103,7 @@ function go(v, p = {}) {
   view = { v, ...p, k: K };
   try{sessionStorage.setItem('qlw.view',JSON.stringify({v,n:p.n,k:K}));}catch{}
   if(!p.fromPop && !p.noHist) history.pushState({v,n:p.n,k:K},'',location.pathname+location.search);
-  document.body.classList.toggle('drilling', v === 'drill');
+  document.body.classList.toggle('drilling', v === 'drill'); document.body.classList.toggle('onset', v === 'settings');
   syncUpdateNotice();
   const tab = { home: 'home', result: 'home', blocks: K === 'i' ? 'idioms' : 'blocks', block: K === 'i' ? 'idioms' : 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
@@ -810,28 +810,78 @@ function syncResult() {
 }
 
 /* ---------- 設定 ---------- */
+const CHUNKS = [5, 10, 20, 30];
+const ico = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+// 外観の見本（画面の縮図）。[背景, 面, 文字, 選択色]
+const LOOK = { light: ['#FAF7F0', '#fff', '#16283A', '#1D4E89'], dark: ['#0E1622', '#26374D', '#EEF3F9', '#9CC8FF'] };
+const mini = ([bg, face, ink, navy], clip = '') => `<g ${clip}><path fill="${bg}" d="M0 0h72v46H0z"/><rect fill="${ink}" x="9" y="8" width="24" height="4" rx="2"/><rect fill="${face}" x="9" y="17" width="54" height="12" rx="3.5"/><rect fill="${navy}" x="9" y="33" width="54" height="7" rx="3.5"/></g>`;
+const lookPic = t => `<svg class="st-pic" viewBox="0 0 72 46" aria-hidden="true">${t === 'auto' ? mini(LOOK.light) + '<clipPath id="stHalf"><path d="M42 0h30v46H30z"/></clipPath>' + mini(LOOK.dark, 'clip-path="url(#stHalf)"') : mini(LOOK[t])}</svg>`;
+// 制限時間の秒数は、選んだことがなければ 4択と同じ 10秒 を見せる
+const optOf = k => { const s = S.getSettings(); return k === 'timerSec' ? s.timerSec || 10 : s[k]; };
 function renderSettings() {
-  const s = S.getSettings();
-  const seg = (key, opts) => `<div class="seg">${opts.map(([v, t]) => `<button data-act="set" data-k="${key}" data-v="${v}" aria-pressed="${String(s[key]) === String(v)}">${t}</button>`).join('')}</div>`;
-  main.innerHTML = `<div class="pagehead"><h1>設定</h1></div>${OLD_SITE ? moveCard(false) : ''}<div class="card">
-  <div class="set"><span>音声の自動再生<small>4択・フラッシュ・詳細で単語が出たとき</small></span>${seg('autoPlay', [[true, 'ON'], [false, 'OFF']])}</div>
-  <div class="set"><span>再生速度<small>英語の読み上げ</small></span>${seg('rate', [[0.7, '0.7倍'], [0.9, '0.9倍'], [1.1, '1.1倍']])}<button class="btn sm" data-act="ratetest">試聴</button></div>
-  <div class="set"><span>出題順<small>1回の中の並び</small></span>${seg('shuffle', [[true, 'シャッフル'], [false, '順番']])}</div>
-  <div class="set"><span>1回の語数</span>${seg('chunk', [[5, '5語'], [10, '10語'], [20, '20語'], [30, '30語']])}</div>
-  <div class="set"><span>語数を指定<small>1〜100語</small></span><span style="display:flex;gap:6px;align-items:center;flex:none"><input class="search" id="chunkin" type="number" onchange="document.querySelector('[data-act=chunkset]').click()" min="1" max="100" value="${s.chunk}" style="width:64px"><button class="btn" data-act="chunkset">決定</button></span></div>
-  <div class="set"><span>制限時間<small>4択の1問あたり</small></span>${seg('timer', [[true, 'ON'], [false, 'OFF']])}</div>
-  <div class="set"><span>制限時間の秒数</span>${seg('timerSec', [[5,'5秒'],[10,'10秒'],[15,'15秒'],[20,'20秒']])}</div>
-  <div class="set"><span>外観</span>${seg('theme', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']])}</div></div>
-  <h2 class="sec">バックアップ</h2><div class="card"><p class="hint">記録はこの端末だけに保存されます。書き出すとJSONファイルになります。読み込むと今の記録に上書きされます。他人に渡さないでください。</p>
-  <div class="btnrow" style="margin-top:10px"><button class="btn" data-act="export">書き出す</button><label class="btn" style="text-align:center">読み込む<input type="file" id="imp" accept="application/json" hidden></label></div>
-  <h2 class="sec">削除</h2><div class="btnrow" style="margin-top:24px"><button class="btn danger" data-act="reset">学習記録をすべて削除</button></div>
-  <p class="hint" style="margin-top:8px">共用の端末では、使い終わったら削除してください。</p></div>
-  `;
+  const pick = (key, name, opts, cls = '') => `<div class="st-pick ${cls}" data-key="${key}" role="group" aria-label="${name}" style="--n:${opts.length}"><i aria-hidden="true"></i>${opts.map(([v, t]) => `<button data-act="set" data-k="${key}" data-v="${v}">${t}</button>`).join('')}</div>`;
+  const onoff = (key, name, note) => `<button class="st-sw" role="switch" data-act="flip" data-key="${key}"><span class="st-t">${name}<small>${note}</small></span><i aria-hidden="true"></i></button>`;
+  main.innerHTML = `<div class="pagehead"><h1>設定</h1></div>${OLD_SITE ? moveCard(false) : ''}
+  <h2 class="st-h">出題</h2><div class="st-card">
+    <div class="st-row"><div class="st-line"><span class="st-t">1回の語数<small id="chunkhint"></small></span>
+      <div class="st-step"><button data-act="step" data-d="-1" aria-label="1語減らす">${ico('M6 12h12')}</button><label><input id="chunkin" inputmode="numeric" autocomplete="off" maxlength="3" aria-label="1回の語数（1〜100語）"><span>語</span></label><button data-act="step" data-d="1" aria-label="1語増やす">${ico('M6 12h12M12 6v12')}</button></div></div>
+      ${pick('chunk', '1回の語数', CHUNKS.map(n => [n, n + '語']))}</div>
+    <div class="st-row"><span class="st-t">出題順<small>1回の中の並び</small></span>${pick('shuffle', '出題順', [[true, 'シャッフル'], [false, '順番']])}</div>
+    <div class="st-row">${onoff('timer', '制限時間', '4択の1問あたり')}
+      <div class="st-fold" id="secfold"><div>${pick('timerSec', '制限時間の秒数', [[5, '5秒'], [10, '10秒'], [15, '15秒'], [20, '20秒']])}</div></div></div></div>
+  <h2 class="st-h">音声</h2><div class="st-card">
+    <div class="st-row">${onoff('autoPlay', '音声の自動再生', '4択・フラッシュ・詳細で単語が出たとき')}</div>
+    <div class="st-row"><div class="st-line"><span class="st-t">再生速度<small>英語の読み上げ</small></span><button class="st-try" data-act="ratetest"><span class="st-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>試聴</button></div>
+      ${pick('rate', '再生速度', [[0.7, '0.7倍'], [0.9, '0.9倍'], [1.1, '1.1倍']])}</div></div>
+  <h2 class="st-h">外観</h2>${pick('theme', '外観', [['auto', '自動'], ['light', 'ライト'], ['dark', 'ダーク']].map(([v, t]) => [v, lookPic(v) + `<span>${t}</span>`]), 'pics')}
+  <h2 class="st-h">バックアップ</h2><div class="st-card">
+    <button class="st-do" data-act="export"><span class="st-t">書き出す<small>JSONファイルになります。<br>他人に渡さないでください。</small></span>${ico('M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14')}</button>
+    <label class="st-do"><span class="st-t">読み込む<small>今の記録は上書きされます。</small></span>${ico('M12 15V4M7.5 8.5 12 4l4.5 4.5M5 19.5h14')}<input type="file" id="imp" accept="application/json"></label></div>
+  <p class="hint st-note">記録はこの端末だけに保存されます。</p>
+  <h2 class="st-h">削除</h2><div class="st-card"><button class="st-do del" data-act="reset"><span class="st-t">学習記録をすべて削除</span>${ico('M5 7h14M10 7V4.5h4V7M7 7l1 12.5h8L17 7M10.5 11v5M13.5 11v5')}</button></div>
+  <p class="hint st-note">共用の端末では、使い終わったら削除してください。</p>`;
+  syncSettings();
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
     try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
   });
+  // 語数の直接入力。1〜100の整数になった時点で保存し、入力を終えたときに範囲外を直す
+  const num = document.getElementById('chunkin'), typed = () => num.value.normalize('NFKC').trim();
+  num.addEventListener('focus', () => num.select());
+  num.addEventListener('input', () => { const t = typed(); if (/^\d+$/.test(t) && +t >= 1 && +t <= 100) saveOpt('chunk', +t, true); });
+  num.addEventListener('change', () => {
+    const t = typed();
+    if (/^\d+$/.test(t)) { const v = Math.max(1, Math.min(100, +t)); saveOpt('chunk', v); if (v !== +t) toast(`1〜100語のため ${v}語にしました`); } else syncSettings();
+  });
+  num.addEventListener('keydown', e => { if (e.key === 'Enter') num.blur(); });
 }
+// 保存されている値に画面を合わせる。作り直さないので、選択の印がそのまま滑る。typing＝語数を入力中（欄は書き換えない）
+function syncSettings(typing = false) {
+  main.querySelectorAll('.st-pick').forEach(g => {
+    const v = String(optOf(g.dataset.key)), bs = [...g.querySelectorAll('button')], at = bs.findIndex(b => b.dataset.v === v);
+    bs.forEach((b, j) => b.setAttribute('aria-pressed', j === at));
+    g.classList.toggle('none', at < 0);
+    if (at < 0) return;
+    const was = +g.style.getPropertyValue('--i') || 0;
+    g.classList.toggle('left', at < was); g.style.setProperty('--i', at);
+  });
+  main.querySelectorAll('.st-sw').forEach(b => b.setAttribute('aria-checked', !!optOf(b.dataset.key)));
+  document.getElementById('secfold').classList.toggle('open', !!optOf('timer'));
+  const n = optOf('chunk'), num = document.getElementById('chunkin'), was = +num.dataset.n || n;
+  if (!typing) num.value = n;
+  num.dataset.n = n;
+  if (was !== n && !typing && ms(1)) num.animate?.([{ transform: `translateY(${n > was ? 12 : -12}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180, easing: 'cubic-bezier(.2,.8,.2,1)' });
+  document.getElementById('chunkhint').textContent = `4択だと${n * 2}問`;
+  main.querySelector('[data-act=step][data-d="-1"]').disabled = n <= 1;
+  main.querySelector('[data-act=step][data-d="1"]').disabled = n >= 100;
+}
+function saveOpt(k, v, typing) {
+  S.setSettings({ [k]: v });
+  if (S.getSettings()[k] !== v) toast('この端末では設定を保存できませんでした');
+  if (k === 'theme') fadeTheme(() => { applyTheme(); syncSettings(); }); else syncSettings(typing);
+}
+// 外観の切り替えは画面全体をふわっと替える。使えない端末や動きを減らす設定では、すぐ替える
+function fadeTheme(fn) { if (ms(1) && document.startViewTransition) document.startViewTransition(fn); else fn(); }
 
 /* ---------- イベント ---------- */
 const sc0 = () => (view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K });
@@ -839,7 +889,11 @@ const ACT = {
   statlist: el => { listState={...listState,k:el.dataset.k==='i'?'i':'w',f:el.dataset.f,blk:'all',q:'',limit:50}; go('list'); },
   kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
   clearsearch: () => { listState.q=''; renderList(); },
-  ratetest: () => speakWord(DS.w.items.find(w => w.word === 'example') || DS.w.items[0]),
+  ratetest: async el => {
+    const n = el.dataset.n = +(el.dataset.n || 0) + 1; el.classList.add('on');
+    await speakWord(DS.w.items.find(w => w.word === 'example') || DS.w.items[0]);
+    if (+el.dataset.n === n) el.classList.remove('on');
+  },
   moveclose: () => { S.save('moveNoticeClosed', true); renderHome(); },
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
@@ -890,13 +944,9 @@ const ACT = {
     startSession(RESULT.scope, RESULT.mode, ids);
   },
   again: () => startSession(RESULT.scope, RESULT.mode),
-  set: el => {
-    const v = el.dataset.v, k = el.dataset.k;
-    S.setSettings({ [k]: v === 'true' ? true : v === 'false' ? false : isNaN(v) ? v : +v });
-    if (k === 'theme') applyTheme();
-    renderSettings(); toast('保存しました');
-  },
-  chunkset: () => { const raw=+document.getElementById('chunkin').value||10; const v = Math.max(1, Math.min(100, raw)); S.setSettings({ chunk: v }); renderSettings(); toast(raw!==v?`1〜100語のため ${v}語にしました`:'保存しました'); },
+  set: el => { const v = el.dataset.v; saveOpt(el.dataset.k, v === 'true' ? true : v === 'false' ? false : isNaN(v) ? v : +v); },
+  flip: el => saveOpt(el.dataset.key, !optOf(el.dataset.key)),
+  step: el => saveOpt('chunk', Math.max(1, Math.min(100, Math.round(optOf('chunk')) + +el.dataset.d))),
   export: () => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([S.exportAll()], { type: 'application/json' }));
@@ -919,8 +969,8 @@ function applyTheme() {
 }
 document.getElementById('themeBtn').addEventListener('click', () => {
   const order = ['auto', 'light', 'dark'], t = S.getSettings().theme;
-  S.setSettings({ theme: order[(order.indexOf(t) + 1) % 3] }); applyTheme();
-  if (view.v === 'settings') renderSettings();
+  const next = order[(order.indexOf(t) + 1) % 3];
+  if (view.v === 'settings') saveOpt('theme', next); else { S.setSettings({ theme: next }); applyTheme(); }
 });
 function registerSW() {
   if (!('serviceWorker' in navigator)) return;
