@@ -1,6 +1,7 @@
 import * as S from './store.js';
 import { speakWord, speakMeaning, speakAuto, preloadNext, clipSeconds, enRate, stop, canSpeak } from './speech.js';
 import { ms, put, move, bump, swipe } from './motion.js';
+import { demo, demoWords } from './demo.js';
 
 const main = document.getElementById('main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -44,6 +45,7 @@ let SCROLL = {};
 let SESS = null;
 let SESSIONS = {};
 const sessKey = (sc, mode) => (sc.k === 'i' ? 'i:' : '') + mode + ':' + sc.type + ':' + (sc.n ?? '');
+const listenKey = sc => 'listenpos:' + (sc.k === 'i' ? 'i:' : '') + sc.type + ':' + (sc.n ?? '');
 const saveSessions = () => { if (SESS) SESS.at = Date.now(); S.save('sessions', SESSIONS); };
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
@@ -234,12 +236,13 @@ function sectionRail(total, first) {
   document.fonts?.ready.then(() => { if (rail.isConnected) layout(); });
   return () => { window.removeEventListener('resize', layout); document.body.classList.remove('railon'); };
 }
+const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const MODES = [
-  { k: 'quiz', name: '4択クイズ', desc: '日→英・英→日の両方。両方できたら「覚えた」' },
-  { k: 'flash', name: 'フラッシュカード（英→日）', desc: 'タップで意味。右スワイプ＝覚えた／左＝チェック' },
-  { k: 'flashJE', name: 'フラッシュカード（日→英）', desc: '意味から英語を思い出す。少し難しい' },
-  { k: 'cloze', name: '例文穴埋め4択', desc: '例文の空所に入る語を選ぶ（使い方も身につく）' },
-  { k: 'listen', name: '聞き流し', desc: '英語→日本語を自動で流し続ける' },
+  { k: 'flash', name: 'フラッシュカード（英→日）', tab: '英→日', desc: '英語を見て、意味を思い出します。分かったら右、まだなら左へ払います。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">A</text>') },
+  { k: 'flashJE', name: 'フラッシュカード（日→英）', tab: '日→英', desc: '意味を見て、英語を思い出します。少し難しめです。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">あ</text>') },
+  { k: 'quiz', name: '4択クイズ', tab: '4択', desc: '正しいものを4つから選びます。英→日も日→英もできたら「覚えた」になります。', icon: icon('<path d="M10 5h10M10 10h10M10 15h10M10 20h10M5 5h.01M5 15h.01M5 20h.01"/><circle cx="5" cy="10" r="1.6"/>') },
+  { k: 'cloze', name: '例文穴埋め4択', tab: '例文', desc: '例文の空所に入る語を選びます。使い方も身につきます。', icon: icon('<path d="M3 7h18M3 17h3M18 17h3"/><rect x="8" y="13" width="8" height="7" rx="1.5"/>') },
+  { k: 'listen', name: '聞き流し', tab: '聞く', desc: '英語と日本語が順に流れます。画面を見なくても進みます。', icon: icon('<path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/>') },
 ];
 function renderModes() {
   const sc = view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K };
@@ -249,11 +252,47 @@ function renderModes() {
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた率 ${Math.round(c.k/ids.length*100)}%（覚えた ${c.k}・チェック ${c.c}・未学習 ${c.n+c.l}）</p>`;
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? `チェックした${KN[K]}はありません。` : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
-    h += `<p class="hint">1回 ${n}語（4択は日→英・英→日の${n * 2}問）。聞き流しはこの範囲の全語を流します。語数は設定で変更できます。途中で閉じても続きから再開できます。</p><div class="modes">` +
-      MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
+    h += `<div class="dm" data-act="demo" aria-hidden="true"><div class="dm-in"></div></div>
+      <div class="st-pick pics dm-pick" role="group" aria-label="やり方" style="--n:${MODES.length}"><i aria-hidden="true"></i>${MODES.map(m => { const on = SESSIONS[sessKey(sc, m.k)]; return `<button data-act="mode" data-m="${m.k}" aria-label="${m.name}${on ? '（途中）' : ''}">${m.icon}<span>${m.tab}</span>${on ? '<u aria-hidden="true"></u>' : ''}</button>`; }).join('')}</div>
+      <div class="dm-tx"><div><b></b><button class="dm-cap" data-act="demo"></button></div><p class="hint" aria-live="polite"></p></div><button class="cta primary" data-act="start"><b></b><span></span><i aria-hidden="true">▶</i></button>`;
   }
-  if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:14px"><button class="btn" data-act="listblock" data-n="${sc.n}">このセクションだけ一覧で見る</button></div>`;
+  if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="listblock" data-n="${sc.n}">このセクションだけ一覧で見る</button></div>`;
+  if (n) h += `<p class="hint" style="margin-top:8px">途中で閉じても続きから再開できます。1回の語数は設定で変更できます。</p>`;
   main.innerHTML = h;
+  if (n) bindModes(sc, n);
+}
+// やり方の選択とお手本。お手本が自動で動くのは、そのやり方を最後まで見るか始めるまで。あとは押したときだけ。
+function bindModes(sc, n) {
+  const $ = s => main.querySelector(s), cap = $('.dm-cap'), tabs = $('.dm-pick'), go = $('[data-act=start]');
+  const rest = pickChunk(sc, 'listen'), ws = demoWords(rest.map(id => BY[id]), sc.type === 'block' ? BLOCKS[sc.n] : [], WORDS);
+  const seen = S.load('demoSeen', []), see = k => { if (!seen.includes(k)) { seen.push(k); S.save('demoSeen', seen); } };
+  // 途中のものがあればそれを、なければ前に選んだやり方を開く（聞き流しは途中を残さないので、前に選んだままにする）
+  const open = MODES.map(m => m.k).filter(k => SESSIONS[sessKey(sc, k)]).sort((a, b) => (SESSIONS[sessKey(sc, b)].at || 0) - (SESSIONS[sessKey(sc, a)].at || 0))[0];
+  const last = S.load('lastMode', '');
+  let k = last === 'listen' ? last : open || last, playing = false, stopDemo = null;
+  if (!MODES.some(m => m.k === k)) k = MODES[0].k;
+  const show = play => {
+    stopDemo?.(); playing = play && !!ms(1);
+    stopDemo = demo($('.dm-in'), k, ws, playing, () => { see(k); show(false); });
+    cap.hidden = !ms(1); cap.textContent = playing ? '止める' : '▶ お手本';
+    cap.setAttribute('aria-label', `${modeName(k)}のお手本${playing ? 'を止める' : 'を見る'}`);
+  };
+  const choose = () => {
+    const at = MODES.findIndex(m => m.k === k), m = MODES[at], ss = SESSIONS[sessKey(sc, k)];
+    const pos = k === 'listen' ? Math.min(S.load(listenKey(sc), 0), rest.length - 1) : 0;
+    tabs.classList.toggle('left', at < +tabs.style.getPropertyValue('--i')); tabs.style.setProperty('--i', at);
+    tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === k));
+    $('.dm-tx b').textContent = m.name; $('.dm-tx p').textContent = m.desc;
+    go.dataset.mode = k; go.querySelector('b').textContent = ss || pos ? '続きから始める' : k === 'listen' ? `${rest.length}語を聞き始める` : `${n}語を始める`;
+    const sub = ss ? `${ss.queue.length}${k === 'quiz' ? '問' : '語'}のうち${ss.idx}${k === 'quiz' ? '問' : '語'}まで終わりました` : pos ? `${rest.length}語のうち${pos + 1}語目から` : k === 'quiz' ? `英→日と日→英で${n * 2}問` : '';
+    go.querySelector('span').textContent = sub; go.querySelector('span').hidden = !sub;
+    show(!seen.includes(k));
+  };
+  view.pickMode = x => { if (x === k) return; k = x; S.save('lastMode', k); choose(); };
+  view.toggleDemo = () => { if (playing) see(k); show(!playing); };
+  view.startMode = () => { see(k); S.save('lastMode', k); };
+  cleanup = () => { stopDemo?.(); view.pickMode = view.toggleDemo = view.startMode = null; };
+  choose();
 }
 
 /* ---------- 単語一覧 ---------- */
@@ -686,7 +725,7 @@ function renderFlash() {
 const LY_GAP = 96, LY_STEP = 38; // まん中から隣の行まで・隣どうしの間隔
 function renderListen() {
   const { sc, ids } = view.listen;
-  let order = [...ids], playing = false, token = 0, hideM = false, status = ''; const posKey = 'listenpos:' + (sc.k === 'i' ? 'i:' : '') + sc.type + ':' + (sc.n ?? ''); let i = Math.min(S.load(posKey, 0), ids.length - 1); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
+  let order = [...ids], playing = false, token = 0, hideM = false, status = ''; const posKey = listenKey(sc); let i = Math.min(S.load(posKey, 0), ids.length - 1); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
   let lines = new Map(), told = true; // told＝今の単語の意味を見せてよい（再生中は日本語の読み上げから）
   const $ = q => main.querySelector(q);
   const draw = () => {
@@ -911,7 +950,8 @@ const ACT = {
   listenblock: el => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen'),
   listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
   resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
-  start: el => { const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
+  mode: el => view.pickMode?.(el.dataset.m), demo: () => view.toggleDemo?.(),
+  start: el => { view.startMode?.(); const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
   quit: () => goBack(),
   pick: el => view.answer?.(+el.dataset.i),
   unknown: () => view.answer?.(-1, true),
