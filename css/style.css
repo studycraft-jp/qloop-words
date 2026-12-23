@@ -302,7 +302,6 @@ body.onset .app-brand{position:sticky;top:0;z-index:6;margin:-12px -16px 0;paddi
 .dm-in .dm-finger{position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:rgba(22,40,58,.3);border:3px solid #fff;opacity:0;z-index:3}
 .dm-pick button{gap:3px;padding:7px 0 5px;min-height:58px;font-size:14px;white-space:nowrap}.dm-pick svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .dm-pick circle{fill:currentColor}.dm-pick text{fill:currentColor;stroke:none;font-size:11px;font-weight:800;text-anchor:middle}
-.dm-pick u{position:absolute;right:9px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--red)}
 .dm-tx{margin:6px 2px 8px;min-height:78px}.dm-tx b{font-size:17px;font-weight:800;line-height:1.35;word-break:keep-all}.dm-tx .hint{line-height:1.55}
 .cta.primary [hidden]{display:none}
 @media (prefers-reduced-motion:no-preference){.dm-card>span,.dm-row,.dm-row .ja{transition:opacity .2s}.dm-opts>span,.dm-ends span,.dm-card{transition:background .15s,border-color .15s,color .15s}}

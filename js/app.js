@@ -253,7 +253,7 @@ function renderModes() {
   if (!n) h += `<div class="card empty">${sc.type === 'check' ? `チェックした${KN[K]}はありません。` : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
     h += `<div class="dm" data-act="demo" aria-hidden="true"><div class="dm-in"></div></div>
-      <div class="st-pick pics dm-pick" role="group" aria-label="やり方" style="--n:${MODES.length}"><i aria-hidden="true"></i>${MODES.map(m => { const on = SESSIONS[sessKey(sc, m.k)]; return `<button data-act="mode" data-m="${m.k}" aria-label="${m.name}${on ? '（途中）' : ''}">${m.icon}<span>${m.tab}</span>${on ? '<u aria-hidden="true"></u>' : ''}</button>`; }).join('')}</div>
+      <div class="st-pick pics dm-pick" role="group" aria-label="やり方" style="--n:${MODES.length}"><i aria-hidden="true"></i>${MODES.map(m => { const on = SESSIONS[sessKey(sc, m.k)]; return `<button data-act="mode" data-m="${m.k}" aria-label="${m.name}${on ? '（途中）' : ''}">${m.icon}<span>${m.tab}</span></button>`; }).join('')}</div>
       <div class="dm-tx"><div><b></b><button class="dm-cap" data-act="demo"></button></div><p class="hint" aria-live="polite"></p></div><button class="cta primary" data-act="start"><b></b><span></span><i aria-hidden="true">▶</i></button>`;
   }
   if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="listblock" data-n="${sc.n}">このセクションだけ一覧で見る</button></div>`;
