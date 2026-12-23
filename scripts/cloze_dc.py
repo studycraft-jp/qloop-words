@@ -42,7 +42,14 @@ def cands(p):
     if os.path.exists(p):
         for l in open(p, encoding="utf-8-sig"):
             m = re.match(r"\s*([wi]\d{4})\s*:\s*(.+)", l)
-            if m: out[m[1]] = list(dict.fromkeys(x.strip() for x in m[2].split(";" if ";" in m[2] or m[1][0] == "i" else ",") if x.strip()))
+            if m: out[m[1]] = list(dict.fromkeys(x.strip().lstrip("*").strip() for x in m[2].split(";" if ";" in m[2] or m[1][0] == "i" else ",") if x.strip(" *")))
+    return out
+def near(p):
+    """* の付いた候補＝正解と意味が近い語"""
+    out = {}
+    for l in open(p, encoding="utf-8-sig"):
+        m = re.match(r"\s*([wi]\d{4})\s*:\s*(.+)", l)
+        if m: out[m[1]] = [x.strip().lstrip("*").strip().lower() for x in m[2].split(";" if ";" in m[2] or m[1][0] == "i" else ",") if x.strip().startswith("*")]
     return out
 def usable(w, x):
     """0=収録・同品詞 1=収録・別品詞 2=収録外 None=使えない"""
@@ -56,17 +63,21 @@ ids_in = lambda p: re.findall(r"^([wi]\d{4}) \[", open(p, encoding="utf-8").read
 tag = lambda part, r: part + (f"r{r}" if int(r) > 1 else "")
 
 def lint(p):
-    c = cands(p.replace(".in.txt", ".cand.txt")); bad = 0; ids = ids_in(p)
+    c = cands(p.replace(".in.txt", ".cand.txt")); nr = near(p.replace(".in.txt", ".cand.txt")); bad = few = 0; ids = ids_in(p)
     for i in ids:
         w = ALL[i]; l = c.get(i, []); ok = [x for x in l if usable(w, x) == 0]; msg = []
         if len(ok) < 5: msg.append(f"収録・同品詞の候補が{len(ok)}個（5個以上必要）")
+        nk = sum(x.lower() in nr.get(i, []) for x in ok)
+        if nk < 4: few += 1; msg.append(f"意味の近い語（*）が{nk}個（4個以上ほしい）")
         no = [x for x in l if usable(w, x) == 2]; po = [x for x in l if usable(w, x) == 1]; an = [x for x in l if a_an(w, x)]
         if msg:
             bad += 1; print(i, w["word"], "|", "; ".join(msg), "| 収録外:", ", ".join(no), "| 別品詞:", ", ".join(po), "| a/anで分かる:", ", ".join(an))
-    print(f"{len(ids)}語中 要修正 {bad}")
+    print(f"{len(ids)}語中 要修正 {bad}（うち * 不足 {few}）")
 
 def state(part, work): p = os.path.join(work, f"{part}.state.json"); return p, (load(p) if os.path.exists(p) else {})
-rank = lambda w: lambda x: (usable(w, x), a_an(w, x))
+def rank(w, s={}):
+    """収録・同品詞 → 意味の近い語（*）で冠詞も合う → どちらか一方 → 書かれた順"""
+    n = s.get("near", []); return lambda x: (usable(w, x), (bool(n) and x.lower() not in n) + a_an(w, x))
 
 def main():
     a = sys.argv[1:]; c = a[0]
@@ -93,7 +104,7 @@ def main():
         open(p + ".blind.txt", "w", encoding="utf-8").write("\n".join(out)); dump(mp, p + ".map.json"); print(len(out), "問")
     elif c == "pick":
         part, work, r = a[1], a[2], a[3] if len(a) > 3 else "1"; sp, st = state(part, work); p = os.path.join(work, tag(part, r))
-        mp = load(p + ".map.json"); fl = {}; again = []; log = dict(tot=0, top=0, bad=0, n=0, wrong=0)
+        mp = load(p + ".map.json"); nr = near(p + ".cand.txt"); fl = {}; again = []; log = dict(tot=0, top=0, bad=0, n=0, wrong=0)
         if st.get("_log", {}).get(r): sys.exit(f"第{r}回は反映済み")
         for l in open(p + ".flag.txt", encoding="utf-8-sig"):
             m = re.match(r"\s*(\d+)\s*=\s*([^|]*)\|?(.*)", l)
@@ -101,15 +112,16 @@ def main():
         miss = [k for k in mp if k not in fl]
         if miss: sys.exit(f"検査結果がない番号 {miss[:20]} ({len(miss)})")
         for k, (i, l) in mp.items():
-            w = ALL[i]; best, bad = fl[k]; s = st.setdefault(i, {"rej": [], "ok": []})
+            w = ALL[i]; best, bad = fl[k]; s = st.setdefault(i, {"rej": [], "ok": []}); s["near"] = s.get("near", []) + nr.get(i, [])
             if best != w["word"].lower(): log["wrong"] += 1; bad = bad | {best}; print("検査役の答えが違う", i, w["word"], "->", best)
             unk = bad - {x.lower() for x in l} - {w["word"].lower()}
             if unk: print("選択肢にない指摘", i, unk)
             log["tot"] += 1; log["n"] += len(l); log["bad"] += sum(x.lower() in bad for x in l)
-            log["top"] += any(x.lower() in bad for x in sorted(l, key=rank(w))[:3])
+            log["top"] += any(x.lower() in bad for x in sorted(l, key=rank(w, s))[:3])
             s["rej"] += [x.lower() for x in l if x.lower() in bad]
             s["ok"] += [x for x in l if x.lower() not in bad and x not in s["ok"]]
-            if len([x for x in s["ok"] if usable(w, x) == 0]) < 3: again.append(i)
+            good = [x for x in s["ok"] if usable(w, x) == 0]
+            if len(good) < 3 or (r == "1" and sum(x.lower() in s["near"] for x in good) < 2): again.append(i)
         st.setdefault("_log", {})[r] = log; dump(st, sp)
         print(f"{part} 第{r}回: {log} / 作り直し {len(again)}")
         if again: open(os.path.join(work, tag(part, int(r) + 1) + ".in.txt"), "w", encoding="utf-8").write("\n".join(show(ALL[i]) + f'\n  合格済み: {", ".join(st[i]["ok"]) or "-"}\n  不合格（使わない）: {", ".join(st[i]["rej"]) or "-"}' for i in again))
@@ -152,15 +164,15 @@ def main():
             for r, l in d.pop("_log", {}).items(): logs[r].update(l)
             st.update(d)
         for r, l in sorted(logs.items()): print(f'第{r}回: {l["tot"]}語 / 上位3択に指摘 {l["top"]}語 ({l["top"]/l["tot"]:.1%}) / 指摘された候補 {l["bad"]}/{l["n"]} ({l["bad"]/l["n"]:.1%}) / 検査役の答え違い {l["wrong"]}')
-        out = {}; short = []; ex = []; pos = 0
+        out = {}; short = []; ex = []; pos = 0; nn = collections.Counter()
         for w in chunk(n):
-            ok = sorted(st.get(w["id"], {"ok": []})["ok"], key=rank(w))[:3]
+            s = st.get(w["id"], {"ok": []}); ok = sorted(s["ok"], key=rank(w, s))[:3]
             if len(ok) < 3: short.append(w["id"]); continue
-            pos += sum(usable(w, x) == 1 for x in ok); ex += [(w["word"], x) for x in ok if usable(w, x) == 2]
+            nn[sum(x.lower() in s.get("near", []) for x in ok)] += 1; pos += sum(usable(w, x) == 1 for x in ok); ex += [(w["word"], x) for x in ok if usable(w, x) == 2]
             out[w["id"]] = [next((e["word"] for e in LIST.get(x.lower(), [])), x) for x in ok]
         os.makedirs(dpath("cloze"), exist_ok=True)
         open(dpath("cloze", f"{int(n):02d}.json"), "w", encoding="utf-8", newline="\n").write("{\n" + ",\n".join(f'"{k}": {json.dumps(v, ensure_ascii=False)}' for k, v in out.items()) + "\n}\n")
-        print(f"完成 {len(out)}語 / 3つ揃わない {len(short)} {short[:10]} / 収録外の選択肢 {len(ex)}個 {ex[:15]} / 別品詞で収録 {pos}個")
+        print(f"完成 {len(out)}語 / 3つ揃わない {len(short)} {short[:10]} / 収録外の選択肢 {len(ex)}個 {ex[:15]} / 別品詞で収録 {pos}個 / 3択のうち意味の近い語の数 {dict(sorted(nn.items(), reverse=True))}")
     elif c == "apply": apply()
 
 def apply():
