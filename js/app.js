@@ -192,7 +192,7 @@ function renderBlocks() {
       return `<button class="blkcell${i===next?' next':''}" id="blk-${i}" data-act="block" data-n="${i}" aria-label="§${i+1}${i===next?'（続き）':''}"><b>§${i + 1}</b>${segBar(c,b.length)}</button>`; }).join('') + `</div>`;
   cleanup = sectionRail(BLOCKS.length, next < 0 ? 0 : next);
 }
-// 画面の右に固定した番号バー。指でなぞると、その§が画面の中ほどに来る。
+// 画面の右に固定した番号バー。同じ高さの段に 1・10・20… と並べ、なぞると、その§が画面の中ほどに来る。
 function sectionRail(total, first) {
   const grid = main.querySelector('.blkgrid'), cells = [...grid.children];
   const rail = document.createElement('div'), bub = document.createElement('div');
@@ -200,18 +200,20 @@ function sectionRail(total, first) {
   rail.setAttribute('aria-valuemin', 1); rail.setAttribute('aria-valuemax', total);
   bub.className = 'railbub'; bub.setAttribute('aria-hidden', 'true');
   main.append(rail, bub); document.body.classList.add('railon');
-  let n = first, on = false, labels = [];
+  let n = first, on = false, labels = [], marks = [1, total];
   const aria = () => { rail.setAttribute('aria-valuenow', n + 1); rail.setAttribute('aria-valuetext', `§${n + 1}`); };
   const layout = () => {
     rail.style.top = `${grid.getBoundingClientRect().top + window.scrollY}px`;
-    const h = rail.clientHeight, step = [1, 2, 5, 10, 20, 50].find(k => h / (total / k) >= 24) || 100;
-    rail.replaceChildren(); labels = [];
-    for (let k = 1; k <= total; k = k === 1 && step > 1 ? step : k + step) {
-      const y = Math.max(13, Math.min(h - 13, (k - .5) / total * h));
-      if (labels.length && y - labels.at(-1).y < 20) continue;
-      const el = document.createElement('span'); el.textContent = k; el.style.top = `${y}px`; rail.append(el); labels.push({ el, y });
-    }
+    const h = rail.clientHeight, base = total > 40 ? 10 : 5, step = [base, base * 2, base * 4].find(k => h / (total / k + 1) >= 24) || total;
+    marks = [1]; for (let k = step; k < total; k += step) marks.push(k);
+    if (total > 1) marks.push(total);
+    rail.replaceChildren(); labels = marks.map((k, i) => {
+      const row = document.createElement('span'), el = document.createElement('i'); el.textContent = k; row.append(el); rail.append(row);
+      return { el, y: (i + .5) / marks.length * h };
+    });
   };
+  // 段の真ん中がその数字ちょうど。段と段の間は、あいだの§を等分する。
+  const pick = f => { const p = Math.max(0, Math.min(marks.length - 1, f * marks.length - .5)), i = Math.floor(p), a = marks[i], b = marks[i + 1] ?? a; return Math.round(a + (b - a) * (p - i)) - 1; };
   const swell = y => labels.forEach(l => { const f = y === null ? 0 : Math.max(0, 1 - Math.abs(l.y - y) / 80); move(l.el, { transform: `translateX(${-f * 26}px) scale(${1 + f * .5})`, color: f > .5 ? 'var(--navy)' : '' }, y === null ? 220 : 60); });
   const show = m => {
     cells[n].classList.remove('hit'); n = Math.max(0, Math.min(total - 1, m)); cells[n].classList.add('hit'); aria();
@@ -220,7 +222,7 @@ function sectionRail(total, first) {
   };
   const at = e => {
     const r = rail.getBoundingClientRect(), y = Math.max(0, Math.min(r.height - 1, e.clientY - r.top));
-    show(Math.floor(y / r.height * total)); swell(y); bub.style.top = `${r.top + y}px`;
+    show(pick(y / r.height)); swell(y); bub.style.top = `${r.top + y}px`;
   };
   rail.addEventListener('pointerdown', e => { if (e.isPrimary === false || e.button > 0) return; on = true; try { rail.setPointerCapture(e.pointerId); } catch {} at(e); bub.classList.add('on'); });
   rail.addEventListener('pointermove', e => { if (on) at(e); });
