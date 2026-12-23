@@ -77,7 +77,8 @@ def lint(p):
 def state(part, work): p = os.path.join(work, f"{part}.state.json"); return p, (load(p) if os.path.exists(p) else {})
 def rank(w, s={}):
     """収録・同品詞 → 意味の近い語（*）で冠詞も合う → どちらか一方 → 書かれた順"""
-    n = s.get("near", []); return lambda x: (usable(w, x), (bool(n) and x.lower() not in n) + a_an(w, x))
+    n = s.get("near", []); seen = lambda x: bool(re.search(r"\b" + re.escape(x) + r"\b", blank(w), re.I))  # 例文にある語は消去できてしまう
+    return lambda x: (usable(w, x), seen(x), (bool(n) and x.lower() not in n) + a_an(w, x))
 
 def main():
     a = sys.argv[1:]; c = a[0]
