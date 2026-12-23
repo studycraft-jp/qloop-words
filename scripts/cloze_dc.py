@@ -4,8 +4,9 @@
   python scripts/cloze_dc.py make NN WORK           # 作成用 WORK/NN-{1..4}.in.txt（250語ずつ）
   python scripts/cloze_dc.py lint WORK/NN-1.in.txt  # 候補 .cand.txt の不足・収録外を表示
   python scripts/cloze_dc.py find 語 [品詞]         # 収録語を意味（日本語）か英語で探す
-  python scripts/cloze_dc.py blind NN WORK [回]     # 正解を伏せた検査用 WORK/NN-{1..4}.blind.txt
-  python scripts/cloze_dc.py pick NN WORK [回]      # 検査結果 .flag.txt を反映。足りない語は次回分の .in.txt に出す
+  python scripts/cloze_dc.py blind NN-1 WORK [回]   # 正解を伏せた検査用 .blind.txt（250語の1つ分ずつ）
+  python scripts/cloze_dc.py pick NN-1 WORK [回]    # 検査結果 .flag.txt を反映。足りない語は次回分の .in.txt に出す
+  python scripts/cloze_dc.py finish NN WORK         # 4つ分をまとめて data/cloze/NN.json に書き、割合を表示
   python scripts/cloze_dc.py apply                  # data/cloze/*.json を vocab.json / idioms.json の dc に入れる
 """
 import collections, glob, json, os, random, re, sys
@@ -50,7 +51,7 @@ def a_an(w, x):
     m = re.search(r"\b(a|an) ____", blank(w), re.I)
     return bool(m) and (m[1].lower() == "an") != (x[0].lower() in "aeiou") and w["form"].lower().startswith(w["word"][0].lower())
 ids_in = lambda p: re.findall(r"^([wi]\d{4}) \[", open(p, encoding="utf-8").read(), re.M)
-tag = lambda n, i, r: f"{int(n):02d}-{i}" + (f"r{r}" if int(r) > 1 else "")
+tag = lambda part, r: part + (f"r{r}" if int(r) > 1 else "")
 
 def lint(p):
     c = cands(p.replace(".in.txt", ".cand.txt")); bad = 0; ids = ids_in(p)
@@ -62,8 +63,8 @@ def lint(p):
             bad += 1; print(i, w["word"], "|", "; ".join(msg), "| 収録外:", ", ".join(no), "| 別品詞:", ", ".join(po), "| a/anで分かる:", ", ".join(an))
     print(f"{len(ids)}語中 要修正 {bad}")
 
-def state(n, work): p = os.path.join(work, f"{int(n):02d}.state.json"); return p, (load(p) if os.path.exists(p) else {})
-def parts(n, work, r): return [p for p in sorted(glob.glob(os.path.join(work, f"{int(n):02d}-?" + (f"r{r}" if int(r) > 1 else "") + ".in.txt")))]
+def state(part, work): p = os.path.join(work, f"{part}.state.json"); return p, (load(p) if os.path.exists(p) else {})
+rank = lambda w: lambda x: (usable(w, x), a_an(w, x))
 
 def main():
     a = sys.argv[1:]; c = a[0]
@@ -73,55 +74,59 @@ def main():
             print(f"{n:02d}", chunk(n)[0]["id"], "-", chunk(n)[-1]["id"], len(d), "/", len(chunk(n)))
     elif c == "make":
         os.makedirs(a[2], exist_ok=True); L = chunk(a[1])
-        for i in range(4): open(os.path.join(a[2], tag(a[1], i + 1, 1) + ".in.txt"), "w", encoding="utf-8").write("\n".join(map(show, L[i*250:i*250+250])))
+        for i in range(4): open(os.path.join(a[2], tag(f"{int(a[1]):02d}-{i+1}", 1) + ".in.txt"), "w", encoding="utf-8").write("\n".join(map(show, L[i*250:i*250+250])))
     elif c == "lint": lint(a[1])
     elif c == "find":
         for w in V + I:
             if (a[1] in w["meaning"] or a[1].lower() == w["word"].lower()) and (len(a) < 3 or w["pos"] == a[2]): print(w["word"], w["pos"], w["meaning"])
     elif c == "blind":
-        n, work, r = a[1], a[2], a[3] if len(a) > 3 else "1"; _, st = state(n, work)
-        for p in parts(n, work, r):
-            cs = cands(p.replace(".in.txt", ".cand.txt")); out = []; mp = {}
-            for k, i in enumerate(ids_in(p), 1):
-                w = ALL[i]; rej = set(st.get(i, {}).get("rej", []))
-                l = [x for x in cs.get(i, []) if usable(w, x) is not None and x.lower() not in rej][:7]
-                q = [w["word"]] + l; random.Random(i + r).shuffle(q); mp[k] = i
-                out.append(f'{k}. {blank(w)}\n   {w["example_ja"]}\n   {" / ".join(q)}')
-            open(p.replace(".in.txt", ".blind.txt"), "w", encoding="utf-8").write("\n".join(out)); dump(mp, p.replace(".in.txt", ".map.json"))
+        part, work, r = a[1], a[2], a[3] if len(a) > 3 else "1"; _, st = state(part, work); p = os.path.join(work, tag(part, r))
+        cs = cands(p + ".cand.txt"); out = []; mp = {}
+        for k, i in enumerate(ids_in(p + ".in.txt"), 1):
+            w = ALL[i]; rej = set(st.get(i, {}).get("rej", []))
+            l = [x for x in cs.get(i, []) if usable(w, x) is not None and x.lower() not in rej][:7]
+            if not l: print("候補なし", i)
+            q = [w["word"]] + l; random.Random(i + r).shuffle(q); mp[k] = [i, l]  # l＝検査に出す候補
+            out.append(f'{k}. {blank(w)}\n   {w["example_ja"]}\n   {" / ".join(q)}')
+        open(p + ".blind.txt", "w", encoding="utf-8").write("\n".join(out)); dump(mp, p + ".map.json"); print(len(out), "問")
     elif c == "pick":
-        n, work, r = a[1], a[2], a[3] if len(a) > 3 else "1"; sp, st = state(n, work); again = []; tot = fl3 = flc = nc = wrong = 0
-        for p in parts(n, work, r):
-            cs = cands(p.replace(".in.txt", ".cand.txt")); mp = load(p.replace(".in.txt", ".map.json")); fl = {}
-            for l in open(p.replace(".in.txt", ".flag.txt"), encoding="utf-8-sig"):
-                m = re.match(r"\s*(\d+)\s*=\s*([^|]*)\|?(.*)", l)
-                if m: fl[m[1]] = (m[2].strip().lower(), {x.strip().lower() for x in m[3].split("/")} - {"", "-"})
-            miss = [k for k in mp if k not in fl]
-            if miss: sys.exit(f"{p}: 検査結果がない番号 {miss[:20]} ({len(miss)})")
-            for k, i in mp.items():
-                w = ALL[i]; best, bad = fl[k]; s = st.setdefault(i, {"rej": [], "ok": []})
-                if best != w["word"].lower(): wrong += 1; bad = bad | {best}
-                l = [x for x in cs.get(i, []) if usable(w, x) is not None and x.lower() not in s["rej"]][:7]
-                rank = lambda x: (usable(w, x), a_an(w, x))
-                tot += 1; nc += len(l); flc += sum(x.lower() in bad for x in l)
-                fl3 += any(x.lower() in bad for x in sorted(l, key=rank)[:3])
-                s["rej"] += [x.lower() for x in l if x.lower() in bad]
-                s["ok"] = [x for x in s["ok"] if x.lower() not in bad]
-                s["ok"] += [x for x in l if x.lower() not in bad and x not in s["ok"]]
-                if len([x for x in s["ok"] if usable(w, x) == 0]) < 3: again.append(i)
-        dump(st, sp)
-        print(f"第{r}回: {tot}語 / 上位3択に指摘ありの語 {fl3} ({fl3/tot:.1%}) / 指摘された候補 {flc}/{nc} ({flc/nc:.1%}) / 検査役の答えが正解と違う {wrong} / 作り直し {len(again)}")
-        nx = int(r) + 1
-        for j in range(0, len(again), 250):
-            open(os.path.join(work, tag(n, j // 250 + 1, nx) + ".in.txt"), "w", encoding="utf-8").write("\n".join(show(ALL[i]) + f'\n  合格済み: {", ".join(st[i]["ok"]) or "-"}\n  不合格（使わない）: {", ".join(st[i]["rej"]) or "-"}' for i in again[j:j+250]))
-        out = {}; short = []; ex = []
+        part, work, r = a[1], a[2], a[3] if len(a) > 3 else "1"; sp, st = state(part, work); p = os.path.join(work, tag(part, r))
+        mp = load(p + ".map.json"); fl = {}; again = []; log = dict(tot=0, top=0, bad=0, n=0, wrong=0)
+        if st.get("_log", {}).get(r): sys.exit(f"第{r}回は反映済み")
+        for l in open(p + ".flag.txt", encoding="utf-8-sig"):
+            m = re.match(r"\s*(\d+)\s*=\s*([^|]*)\|?(.*)", l)
+            if m: fl[m[1]] = (m[2].strip().lower(), {x.strip().lower() for x in m[3].split("/")} - {"", "-"})
+        miss = [k for k in mp if k not in fl]
+        if miss: sys.exit(f"検査結果がない番号 {miss[:20]} ({len(miss)})")
+        for k, (i, l) in mp.items():
+            w = ALL[i]; best, bad = fl[k]; s = st.setdefault(i, {"rej": [], "ok": []})
+            if best != w["word"].lower(): log["wrong"] += 1; bad = bad | {best}; print("検査役の答えが違う", i, w["word"], "->", best)
+            unk = bad - {x.lower() for x in l} - {w["word"].lower()}
+            if unk: print("選択肢にない指摘", i, unk)
+            log["tot"] += 1; log["n"] += len(l); log["bad"] += sum(x.lower() in bad for x in l)
+            log["top"] += any(x.lower() in bad for x in sorted(l, key=rank(w))[:3])
+            s["rej"] += [x.lower() for x in l if x.lower() in bad]
+            s["ok"] += [x for x in l if x.lower() not in bad and x not in s["ok"]]
+            if len([x for x in s["ok"] if usable(w, x) == 0]) < 3: again.append(i)
+        st.setdefault("_log", {})[r] = log; dump(st, sp)
+        print(f"{part} 第{r}回: {log} / 作り直し {len(again)}")
+        if again: open(os.path.join(work, tag(part, int(r) + 1) + ".in.txt"), "w", encoding="utf-8").write("\n".join(show(ALL[i]) + f'\n  合格済み: {", ".join(st[i]["ok"]) or "-"}\n  不合格（使わない）: {", ".join(st[i]["rej"]) or "-"}' for i in again))
+    elif c == "finish":
+        n, work = a[1], a[2]; st = {}; logs = collections.defaultdict(collections.Counter)
+        for i in range(1, 5):
+            d = state(f"{int(n):02d}-{i}", work)[1]
+            for r, l in d.pop("_log", {}).items(): logs[r].update(l)
+            st.update(d)
+        for r, l in sorted(logs.items()): print(f'第{r}回: {l["tot"]}語 / 上位3択に指摘 {l["top"]}語 ({l["top"]/l["tot"]:.1%}) / 指摘された候補 {l["bad"]}/{l["n"]} ({l["bad"]/l["n"]:.1%}) / 検査役の答え違い {l["wrong"]}')
+        out = {}; short = []; ex = []; pos = 0
         for w in chunk(n):
-            ok = sorted(st.get(w["id"], {"ok": []})["ok"], key=lambda x: (usable(w, x), a_an(w, x)))[:3]
-            ok = [LIST[x.lower()][0]["word"] if x.lower() in LIST else x for x in ok]
+            ok = sorted(st.get(w["id"], {"ok": []})["ok"], key=rank(w))[:3]
             if len(ok) < 3: short.append(w["id"]); continue
-            out[w["id"]] = ok; ex += [(w["word"], x) for x in ok if x.lower() not in LIST]
+            pos += sum(usable(w, x) == 1 for x in ok); ex += [(w["word"], x) for x in ok if usable(w, x) == 2]
+            out[w["id"]] = [next((e["word"] for e in LIST.get(x.lower(), [])), x) for x in ok]
         os.makedirs(dpath("cloze"), exist_ok=True)
         open(dpath("cloze", f"{int(n):02d}.json"), "w", encoding="utf-8", newline="\n").write("{\n" + ",\n".join(f'"{k}": {json.dumps(v, ensure_ascii=False)}' for k, v in out.items()) + "\n}\n")
-        print(f"完成 {len(out)}語 / 3つ揃わない {len(short)} {short[:10]} / 収録外の選択肢 {len(ex)}個 {ex[:15]}")
+        print(f"完成 {len(out)}語 / 3つ揃わない {len(short)} {short[:10]} / 収録外の選択肢 {len(ex)}個 {ex[:15]} / 別品詞で収録 {pos}個")
     elif c == "apply": apply()
 
 def apply():
