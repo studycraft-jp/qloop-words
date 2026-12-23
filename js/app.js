@@ -247,7 +247,7 @@ function renderModes() {
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
   let h = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた率 ${Math.round(c.k/ids.length*100)}%（覚えた ${c.k}・チェック ${c.c}・未学習 ${c.n+c.l}）</p>`;
-  if (!n) h += `<div class="card empty">${sc.type === 'check' ? 'チェックした${KN[K]}はありません。' : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
+  if (!n) h += `<div class="card empty">${sc.type === 'check' ? `チェックした${KN[K]}はありません。` : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
   else {
     h += `<p class="hint">1回 ${n}語（4択は日→英・英→日の${n * 2}問）。聞き流しはこの範囲の全語を流します。語数は設定で変更できます。途中で閉じても続きから再開できます。</p><div class="modes">` +
       MODES.map(m => `<button class="cta mode" data-act="start" data-mode="${m.k}"><b>${m.name}</b><span>${m.desc}</span></button>`).join('') + `</div>`;
@@ -824,7 +824,7 @@ function renderSettings() {
   main.innerHTML = `<div class="pagehead"><h1>設定</h1></div>${OLD_SITE ? moveCard(false) : ''}
   <h2 class="st-h">出題</h2><div class="st-card">
     <div class="st-row"><div class="st-line"><span class="st-t">1回の語数<small id="chunkhint"></small></span>
-      <div class="st-step"><button data-act="step" data-d="-1" aria-label="1語減らす">${ico('M6 12h12')}</button><label><input id="chunkin" inputmode="numeric" autocomplete="off" maxlength="3" aria-label="1回の語数（1〜100語）"><span>語</span></label><button data-act="step" data-d="1" aria-label="1語増やす">${ico('M6 12h12M12 6v12')}</button></div></div>
+      <div class="st-step"><button data-act="step" data-d="-1" aria-label="1語減らす">${ico('M6 12h12')}</button><label><span class="st-n"><input id="chunkin" inputmode="numeric" autocomplete="off" maxlength="3" aria-label="1回の語数（1〜100語）"></span><span>語</span></label><button data-act="step" data-d="1" aria-label="1語増やす">${ico('M6 12h12M12 6v12')}</button></div></div>
       ${pick('chunk', '1回の語数', CHUNKS.map(n => [n, n + '語']))}</div>
     <div class="st-row"><span class="st-t">出題順<small>1回の中の並び</small></span>${pick('shuffle', '出題順', [[true, 'シャッフル'], [false, '順番']])}</div>
     <div class="st-row">${onoff('timer', '制限時間', '4択の1問あたり')}
@@ -848,7 +848,7 @@ function renderSettings() {
   // 語数の直接入力。1〜100の整数になった時点で保存し、入力を終えたときに範囲外を直す
   const num = document.getElementById('chunkin'), typed = () => num.value.normalize('NFKC').trim();
   num.addEventListener('focus', () => num.select());
-  num.addEventListener('input', () => { const t = typed(); if (/^\d+$/.test(t) && +t >= 1 && +t <= 100) saveOpt('chunk', +t, true); });
+  num.addEventListener('input', () => { fitNum(num); const t = typed(); if (/^\d+$/.test(t) && +t >= 1 && +t <= 100) saveOpt('chunk', +t, true); });
   num.addEventListener('change', () => {
     const t = typed();
     if (/^\d+$/.test(t)) { const v = Math.max(1, Math.min(100, +t)); saveOpt('chunk', v); if (v !== +t) toast(`1〜100語のため ${v}語にしました`); } else syncSettings();
@@ -869,12 +869,15 @@ function syncSettings(typing = false) {
   document.getElementById('secfold').classList.toggle('open', !!optOf('timer'));
   const n = optOf('chunk'), num = document.getElementById('chunkin'), was = +num.dataset.n || n;
   if (!typing) num.value = n;
+  fitNum(num);
   num.dataset.n = n;
   if (was !== n && !typing && ms(1)) num.animate?.([{ transform: `translateY(${n > was ? 12 : -12}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180, easing: 'cubic-bezier(.2,.8,.2,1)' });
   document.getElementById('chunkhint').textContent = `4択だと${n * 2}問`;
   main.querySelector('[data-act=step][data-d="-1"]').disabled = n <= 1;
   main.querySelector('[data-act=step][data-d="1"]').disabled = n >= 100;
 }
+// 数字の欄の幅を、今の数字にぴったり合わせる
+function fitNum(num) { num.parentNode.dataset.v = num.value || '0'; }
 function saveOpt(k, v, typing) {
   S.setSettings({ [k]: v });
   if (S.getSettings()[k] !== v) toast('この端末では設定を保存できませんでした');

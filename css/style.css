@@ -254,7 +254,9 @@ body.onset .app-brand{position:sticky;top:0;z-index:6;margin:-12px -16px 0;paddi
 .st-step button{width:44px;height:44px;border:1px solid var(--line);border-radius:99px;background:var(--surface);padding:0;display:grid;place-items:center;color:var(--navy)}
 .st-step svg,.st-do svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .st-step label{display:flex;align-items:baseline;justify-content:center;width:94px;font-size:14px;overflow:hidden;cursor:text}
-.st-step input{width:62px;border:0;background:none;padding:0;text-align:right;font-size:28px;font-weight:800;line-height:44px;height:44px;margin-right:3px;color:var(--ink);border-radius:8px}
+/* 見えない同じ数字で幅を決め、「10語」全体を−と＋の真ん中に置く */
+.st-n{position:relative;margin-right:3px}.st-n::after{content:attr(data-v);visibility:hidden;white-space:pre}.st-n::after,.st-step input{font-family:inherit;font-size:28px;font-weight:800;line-height:44px;letter-spacing:0}
+.st-step input{position:absolute;left:0;top:0;width:calc(100% + 2px);height:44px;border:0;background:none;padding:0;color:var(--ink);border-radius:0}
 .st-step input:focus{color:var(--navy);outline:none}.st-step label:focus-within{box-shadow:inset 0 -2px var(--navy)}
 .st-try{display:flex;align-items:center;gap:8px;flex:none;border:1px solid var(--line);border-radius:99px;white-space:nowrap;background:var(--surface);min-height:44px;padding:4px 18px 4px 15px;font-size:15px;font-weight:800;color:var(--navy)}
 .st-wave{display:flex;align-items:center;gap:3px;height:18px}.st-wave i{width:3px;height:100%;border-radius:3px;background:currentColor;transform:scaleY(.3)}.st-wave i:nth-child(2){transform:scaleY(.8)}.st-wave i:nth-child(3){transform:scaleY(.5)}
