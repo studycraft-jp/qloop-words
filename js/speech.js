@@ -102,6 +102,12 @@ export async function preloadNext(order, index) {
   } catch {}
 }
 
+// 収録音声の長さ（秒）。わからないときは null。聞き流しの進み具合の線に使う
+export async function clipSeconds(word, lang) {
+  try { return (await manifest())[word.id]?.[lang]?.duration ?? null; } catch { return null; }
+}
+export const enRate = speed => getSettings().rate / 0.9 * speed;
+
 export const canSpeak = () => true;
 export function stop() {
   sequence++;
