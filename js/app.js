@@ -50,7 +50,7 @@ const saveSessions = () => { if (SESS) SESS.at = Date.now(); S.save('sessions', 
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
 let blockLv = 0;
-let listState = { k: 'w', q: '', f: 'all', blk: 'all', hideMeaning: false, hideKnown: false, limit: 50 };
+let listState = { k: 'w', q: '', f: 'n', blk: 'all', hideKnown: false, limit: 50 }; // f：n まだ／c チェック／k 覚えた／all すべて／custom 自分で追加
 
 
 function showDialog(msg, buttons) {
@@ -104,19 +104,24 @@ function go(v, p = {}) {
   // 学習・結果からホームへ戻るとき。スワイプの「戻る」はiPhone側の動きがあるので重ねない
   const back = v === 'home' && ['drill', 'result'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, backTo = K;
   if (back) { back.classList.add('old'); homeWait = 440; }
+  const sec = v === 'blocks' && view.v === 'block' && !p.fromPop && ms(1) ? shade() : null, secN = view.n;
+  sec?.classList.add('old');
   if (v !== 'home') document.getElementById('streak').innerHTML = '';
   if (!p.noHist && view.v !== v) HIST.push(view);
   setKind(kindFor(v, p));
   view = { v, ...p, k: K };
   try{sessionStorage.setItem('qlw.view',JSON.stringify({v,n:p.n,k:K}));}catch{}
   if(!p.fromPop && !p.noHist) history.pushState({v,n:p.n,k:K},'',location.pathname+location.search);
-  document.body.classList.toggle('drilling', v === 'drill'); document.body.classList.toggle('onset', v === 'settings');
+  document.body.classList.toggle('drilling', v === 'drill'); document.body.classList.toggle('onset', v === 'settings'); document.body.classList.toggle('onlist', v === 'list'); document.body.classList.toggle('onblk', v === 'blocks');
+  document.querySelectorAll('.lfly,.lsheet').forEach(e => e.remove());
   syncUpdateNotice();
   const tab = { home: 'home', result: 'home', blocks: K === 'i' ? 'idioms' : 'blocks', block: K === 'i' ? 'idioms' : 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
   window.scrollTo(0, p.noHist ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0);
+  if (v === 'blocks' && !p.noHist) secNear();
   if (back) homeShrink(back, backTo);
+  if (sec) secShrink(sec, secN);
 }
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
@@ -225,7 +230,8 @@ function homeMotion(kinds, I) {
 function shade() {
   const s = document.createElement('div'), app = document.querySelector('.app'), r = app.getBoundingClientRect(), a = app.cloneNode(true), bar = document.getElementById('tabbar');
   s.className = 'shade'; s.setAttribute('aria-hidden', 'true'); s.inert = true;
-  Object.assign(a.style, { position: 'absolute', margin: 0, left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px` });
+  Object.assign(a.style, { position: 'absolute', margin: 0, left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px`, paddingTop: getComputedStyle(app).paddingTop });
+  a.querySelector('.app-brand').style.display = getComputedStyle(app.querySelector('.app-brand')).display;
   s.append(a);
   if (!document.body.classList.contains('drilling')) { const b = bar.cloneNode(true); b.style.setProperty('display', 'block', 'important'); s.append(b); }
   s.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
@@ -278,12 +284,54 @@ function renderListenHome() {
 }
 
 /* ---------- セクション一覧・モード選択 ---------- */
+const EASE = 'cubic-bezier(.2,.8,.2,1)', OKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+const SECWAS = {}; // 前に見たときの覚えた語数。学習から戻ったとき、増えた分だけバーを伸ばす
 function renderBlocks() {
-  const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0);
-  main.innerHTML = `<div class="pagehead"><h1>${KN[K]}</h1></div><p class="hint">100語ずつ・全${WORDS.length}語。バーは<span class="lg k">緑＝覚えた</span>・<span class="lg c">赤＝チェック</span>・薄い色＝未学習です。右の番号をなぞると、その§へ移動します。</p><div class="blkgrid railed" style="margin-top:14px">` +
-    BLOCKS.map((b, i) => { const c = counts(blockIds(i));
-      return `<button class="blkcell${i===next?' next':''}" id="blk-${i}" data-act="block" data-n="${i}" aria-label="§${i+1}${i===next?'（続き）':''}"><b>§${i + 1}</b>${segBar(c,b.length)}</button>`; }).join('') + `</div>`;
+  const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), was = SECWAS[K];
+  SECWAS[K] = cs.map(c => c.k);
+  main.innerHTML = `<div class="sechead"><h1>${KN[K]}</h1><span><b>${cs.reduce((a, c) => a + c.k, 0)}</b> / ${WORDS.length}語</span></div><div class="blkgrid railed">` +
+    BLOCKS.map((b, i) => { const { k, c } = cs[i], len = b.length;
+      return `<button class="secrow${i === next ? ' next' : ''}" data-act="block" data-n="${i}" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button>`; }).join('') + `</div>`;
   cleanup = sectionRail(BLOCKS.length, next < 0 ? 0 : next);
+  if (!ms(1)) return;
+  main.querySelectorAll('.secrow').forEach((r, i) => {
+    const { k, c } = cs[i], len = BLOCKS[i].length, wait = was ? 380 : 60 + i * 40, o = { duration: was ? 700 : 420, delay: wait, easing: EASE, fill: 'backwards' };
+    if (was ? k <= was[i] : !(k || c) || i > 14) return;
+    r.querySelector('.k').animate?.([{ width: `${was ? was[i] / len * 100 : 0}%` }, { width: `${k / len * 100}%` }], o);
+    if (was) secPlus(r, k - was[i], wait);
+  });
+}
+// 続きの§が下のほうにあるときは、そこまで送っておく
+function secNear() {
+  const r = main.querySelector('.secrow.next')?.getBoundingClientRect();
+  if (r && r.bottom > window.innerHeight * .7) window.scrollTo(0, r.top + window.scrollY - window.innerHeight * .3);
+}
+function secPlus(row, n, delay) {
+  const p = document.createElement('em'); if (!p.animate) return;
+  p.className = 'secplus'; p.setAttribute('aria-hidden', 'true'); p.textContent = `＋${n}`; row.append(p);
+  p.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none', offset: .2 }, { opacity: 1, transform: 'none', offset: .75 }, { opacity: 0, transform: 'translateY(-10px)' }], { duration: 1500, delay, fill: 'both', easing: EASE });
+  setTimeout(() => p.remove(), delay + 1550);
+}
+const clipTo = r => `inset(${Math.max(0, r.top)}px ${Math.max(0, innerWidth - r.right)}px ${Math.max(0, innerHeight - r.bottom)}px ${Math.max(0, r.left)}px round 18px)`, FULL = 'inset(0px 0px 0px 0px round 0px)';
+// 押した行が、そのまま§の画面に広がる。番号は見出しの場所まで動く
+function secLift(row, run) {
+  if (!ms(1) || !row.animate) return run();
+  const num = row.querySelector('b'), r = row.getBoundingClientRect(), n = num.getBoundingClientRect(), size = parseFloat(getComputedStyle(num).fontSize), old = shade();
+  run();
+  const neu = shade(), app = neu.firstElementChild, h = main.querySelector('.pagehead h1'), t = h.getBoundingClientRect(), z = parseFloat(getComputedStyle(h).fontSize), f = document.createElement('b'), o = { duration: 360, easing: EASE, fill: 'both' };
+  f.className = 'secfly'; f.textContent = num.textContent; Object.assign(f.style, { left: `${t.left}px`, top: `${t.top}px`, fontSize: `${z}px`, lineHeight: `${t.height}px` });
+  neu.append(f); app.querySelector('.pagehead h1').style.visibility = 'hidden';
+  neu.animate([{ clipPath: clipTo(r) }, { clipPath: FULL }], o);
+  app.animate([{ opacity: 0 }, { opacity: 0, offset: .25 }, { opacity: 1, offset: .8 }, { opacity: 1 }], { duration: 360, fill: 'both' });
+  f.animate([{ transform: `translate(${n.left - t.left}px,${n.top + n.height / 2 - t.top - t.height / 2}px) scale(${size / z})` }, { transform: 'none' }], o);
+  gone(old, 370); gone(neu, 370);
+}
+// 戻ったとき：§の画面が、押した行まで縮む
+function secShrink(s, n) {
+  const r = main.querySelectorAll('.secrow')[n]?.getBoundingClientRect();
+  if (!r || !s.animate || r.bottom < 0 || r.top > innerHeight) return s.remove();
+  s.animate([{ clipPath: FULL, opacity: 1 }, { clipPath: clipTo(r), opacity: 1, offset: .8 }, { clipPath: clipTo(r), opacity: 0 }], { duration: 360, easing: EASE, fill: 'both' });
+  gone(s, 360);
 }
 // 画面の右に固定した番号バー。同じ高さの段に 1・10・20… と並べ、なぞると、その§が画面の中ほどに来る。
 function sectionRail(total, first) {
@@ -389,13 +437,14 @@ function bindModes(sc, n) {
 /* ---------- 単語一覧 ---------- */
 function filtered() {
   const q = listState.q.trim().toLowerCase();
+  const f = q ? 'all' : listState.f; // 検索は、どの箱の単語も探す
   let ws = listState.blk === 'all' ? WORDS : BLOCKS[+listState.blk];
   return ws.filter(w => {
     const s = S.stateOf(w.id);
-    if (listState.f === 'n' && s && s !== 'l') return false;
-    if (['c', 'k'].includes(listState.f) && s !== listState.f) return false;
-    if (listState.f === 'custom' && !w.custom) return false;
-    if (listState.hideKnown && s === 'k') return false;
+    if (f === 'n' && s && s !== 'l') return false;
+    if (['c', 'k'].includes(f) && s !== f) return false;
+    if (f === 'custom' && !w.custom) return false;
+    if (!q && listState.hideKnown && ['all', 'custom'].includes(f) && s === 'k') return false;
     return !q || w.word.includes(q) || w.meaning.includes(q);
   });
 }
@@ -408,7 +457,21 @@ function swRow(w, act, mark = '', sub = '') {
   <div class="fold"><div><div class="two"><button class="btn ng" data-act="${act}" data-s="c" data-id="${id}" aria-pressed="${s === 'c'}">チェック</button><button class="btn ok" data-act="${act}" data-s="k" data-id="${id}" aria-pressed="${s === 'k'}">覚えた</button></div></div></div></li>`;
 }
 const stTag = s => s === 'c' ? '<span class="tag c">チェック</span>' : s === 'k' ? '<span class="tag k">覚えた</span>' : '';
-const rowHtml = w => swRow(w, 'mark', '', `<span class="hint">${POS[w.pos] || ''}・§${Math.floor(WORDS.indexOf(w) / BLOCK_SIZE) + 1}</span>`);
+const LI = {
+  search: icon('<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>'), tune: icon('<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>'),
+  spk: icon('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>'), down: icon('<path d="m7 10 5 5 5-5"/>'), x: icon('<path d="M7 7l10 10M17 7 7 17"/>'),
+  grip: icon('<path d="M6 9h12M6 13h12"/>'), n: icon('<circle cx="12" cy="12" r="7"/>'), c: icon('<path d="M7 4.5h10v15l-5-4-5 4z"/>'), k: icon('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+};
+const BOX = { n: 'まだ', c: 'チェック', k: '覚えた' };
+const mTag = s => (s === 'c' || s === 'k' ? `<span class="mtag ${s}">${LI[s]}${BOX[s]}</span>` : '');
+// 一覧の行。色は、覚えた＝緑、チェック＝赤だけ。形でも見分ける
+const rowHtml = w => {
+  const s = S.stateOf(w.id), id = w.id, b = (v, t) => `<button class="btn" data-act="mark" data-s="${v}" data-id="${id}" aria-pressed="${s === v}">${t}</button>`;
+  return `<li class="row sw lr" data-id="${id}"><div class="under" aria-hidden="true"><span>${LI.k}覚えた</span><span>チェック${LI.c}</span></div>
+  <div class="over"><button class="main" data-act="rowopen" aria-expanded="false"><span class="w">${esc(w.word)}<span class="st">${mTag(s)}</span></span><span class="m">${esc(w.meaning)}</span></button>
+  <button class="spk" data-act="speak" data-id="${id}" aria-label="${esc(w.word)}を聞く">${LI.spk}</button></div>
+  <div class="fold"><div><div class="two">${b('c', 'チェック')}${b('k', '覚えた')}<button class="btn" data-act="detail" data-id="${id}">詳しく</button></div></div></div></li>`;
+};
 function foldRow(li, open) {
   const f = li.querySelector('.fold'); if (f.classList.contains('open') === open) return;
   f.classList.toggle('open', open); li.querySelector('.main').setAttribute('aria-expanded', open);
@@ -417,17 +480,17 @@ function foldRow(li, open) {
 // 行の表示だけを今の状態に合わせる（一覧は作り直さない）
 function syncRow(li) {
   const s = S.stateOf(li.dataset.id);
-  li.querySelector('.st').innerHTML = stTag(s);
-  li.querySelectorAll('.two .btn').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
+  li.querySelector('.st').innerHTML = (li.classList.contains('lr') ? mTag : stTag)(s);
+  li.querySelectorAll('.two [data-s]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
 }
 function bindRows(root, onMark) {
   swipe(root, {
     pick: e => { const o = e.target.closest('.over'); return o && !o.closest('.row').dataset.out ? o : null; },
-    drag: (o, dx) => { put(o, { transform: `translateX(${dx}px)` }); o.previousElementSibling.className = `under ${dx > 0 ? 'k' : 'c'}${Math.abs(dx) > 80 ? ' go' : ''}`; },
+    drag: (o, dx) => { o.closest('.row').classList.add('lift'); put(o, { transform: `translateX(${dx}px)` }); o.previousElementSibling.className = `under ${dx > 0 ? 'k' : 'c'}${Math.abs(dx) > 80 ? ' go' : ''}`; },
     end: (o, dir) => {
       const li = o.closest('.row');
       if (dir) { o.previousElementSibling.className = `under go ${dir > 0 ? 'k' : 'c'}`; onMark(li, dir > 0 ? 'k' : 'c', dir); }
-      else move(o, { transform: 'none' }, 240);
+      else { move(o, { transform: 'none' }, 240); setTimeout(() => li.classList.remove('lift'), ms(240)); }
     },
   });
 }
@@ -435,9 +498,9 @@ function bindRows(root, onMark) {
 function markRow(li, s, dir = 0) {
   const id = li.dataset.id, prev = S.stateOf(id), over = li.querySelector('.over');
   if (li.dataset.out) return;
-  S.setState(id, s); syncCounts();
+  S.setState(id, s); syncCounts(); if (s !== prev) flyWord(li, s);
   if (filtered().some(w => w.id === id)) { // 今の絞り込みに残る行は、元の位置に戻して札だけ変える
-    syncRow(li); move(over, { transform: 'none' }, 240); foldRow(li, false); if (s) bump(li.querySelector('.st'));
+    syncRow(li); move(over, { transform: 'none' }, 240); setTimeout(() => li.classList.remove('lift'), ms(240)); foldRow(li, false); if (s) bump(li.querySelector('.st'));
   } else {
     li.dataset.out = '1';
     move(over, { transform: `translateX(${(dir || (s === 'c' ? -1 : 1)) * 104}%)` }, dir || s ? 200 : 0);
@@ -452,9 +515,11 @@ function markRow(li, s, dir = 0) {
   });
 }
 function syncCounts() {
-  const c = counts(allIds()), n = filtered().length;
-  document.querySelectorAll('[data-act=filter][data-f=c],[data-act=filter][data-f=k]').forEach(b => { b.textContent = b.dataset.f === 'c' ? `チェック ${c.c}` : `覚えた ${c.k}`; });
-  const l = document.getElementById('listCount'); if (l) l.textContent = `${n}語`;
+  const c = boxCounts();
+  main.querySelectorAll('[data-box]').forEach(b => {
+    const e = b.querySelector('b'), v = String(c[b.dataset.box]); if (e.textContent === v) return;
+    e.textContent = v; setTimeout(() => bump(b), ms(320));
+  });
 }
 // 行が減ったぶんを下に足す
 function fillRows() {
@@ -469,37 +534,133 @@ function fillRows() {
 function renderRows() {
   const ws = filtered();
   const box = document.getElementById('rows');
-  box.className = listState.hideMeaning ? 'hidem' : '';
-  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : `<div class="empty">該当する${KN[K]}がありません。${listState.q ? '<br>原形で検索してみてください。<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="clearsearch">検索をクリア</button></div>' : ''}</div>`;
-  document.getElementById('listCount').textContent = `${ws.length}語`;
+  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : `<div class="empty">${EMPTY[listState.q ? '' : listState.f] || `該当する${KN[K]}がありません。`}${listState.q ? '<br>原形で検索してみてください。<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="clearsearch">検索をクリア</button></div>' : ''}</div>`;
 }
+const EMPTY = { n: 'この箱は空です。', c: 'まだありません。左へ払うと、ここに入ります。', k: 'まだありません。右へ払うと、ここに入ります。' };
+const BOXES = ['c', 'n', 'k'];
+const EASE_OUT = 'cubic-bezier(.2,.8,.2,1)';
+const play = (el, k, t, delay = 0) => { if (ms(1)) el?.animate?.(k, { duration: t, delay, easing: EASE_OUT, fill: 'backwards' }); };
+const saveList = () => S.save('liststate', { ...listState, q: '', box: 1 });
+const boxCounts = () => { const c = counts(listState.blk === 'all' ? allIds() : blockIds(+listState.blk)); return { n: c.n + c.l, c: c.c, k: c.k }; };
+let sheetY = null; // シートの上の端。null は下にしまってある
+
 function renderList() {
-  if (!renderList._loaded) { const saved = S.load('liststate', null); if (saved) listState = { ...listState, ...saved }; renderList._loaded = true; }
-  if (K !== listState.k) setKind(listState.k);
+  if (!renderList._loaded) {
+    const { hideMeaning, ...saved } = S.load('liststate', null) || {};
+    if (!saved.box && saved.f === 'all') saved.f = 'n'; // 前の版の「すべて」は、箱に分けた表示から始める
+    listState = { ...listState, ...saved }; renderList._loaded = true;
+  }
+  if (cleanup) { cleanup(); cleanup = null; }
   setKind(listState.k);
-  const cc = counts(allIds()); const kchip = k => `<button class="chip" data-act="kind" data-k="${k}" aria-pressed="${listState.k === k}">${KN[k]} ${DS[k].items.length}</button>`; const chip = (f, t) => `<button class="chip" data-act="filter" data-f="${f}" aria-pressed="${listState.f === f}">${t}</button>`;
-  main.innerHTML = `<div class="pagehead"><h1>英語一覧</h1><span class="hint" id="listCount"></span></div>
-  <div class="chips">${kchip('w')}${kchip('i')}</div>
-  <div class="stickybar" style="margin-top:8px"><input class="search" id="q" type="search" placeholder="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none"></div>
-  <div class="chips" style="margin-top:8px">${chip('all', 'すべて '+WORDS.length)}${chip('c', 'チェック '+cc.c)}${chip('k', '覚えた '+cc.k)}${K === 'w' ? chip('custom', '自分で追加 '+WORDS.filter(w=>w.custom).length) : ''}</div>
-  <div class="chips" style="margin-top:6px"><select class="chip" id="blk" aria-label="セクション"><option value="all">全セクション</option>${BLOCKS.map((_, i) => `<option value="${i}" ${String(listState.blk) === String(i) ? 'selected' : ''}>${blockTitle(i)}</option>`).join('')}</select>
-  <button class="chip" data-act="toggle" data-k="hideKnown" aria-pressed="${listState.hideKnown}">覚えた${KN[K]}を隠す</button>
-  <button class="chip" data-act="toggle" data-k="hideMeaning" aria-pressed="${listState.hideMeaning}">意味を隠す</button></div>
-  ${K === 'w' ? '<details class="card" style="margin-top:10px"><summary><b>単語を追加</b></summary><div style="display:grid;gap:8px;margin-top:8px"><input class="search" id="cw" placeholder="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味"><p class="hint" id="adderr" style="color:var(--ng)"></p><button class="btn main" data-act="addcustom">追加する</button></div></details>' : ''}<p class="hint" style="margin-top:10px">右へ払うと「覚えた」、左へ払うと「チェック」。押すとボタンが出ます。</p><div id="rows"></div>`;
+  const c = boxCounts(), at = BOXES.indexOf(listState.f), only = (k, t) => `<button data-act="listclear" data-k="${k}" aria-label="${t}をやめる">${t}${LI.x}</button>`;
+  const conds = (listState.blk === 'all' ? '' : only('blk', `§${+listState.blk + 1}`)) + (at < 0 ? only('f', listState.f === 'custom' ? '自分で追加' : 'すべて') : '');
+  main.innerHTML = `<h1 class="lname">英語一覧</h1><div class="lband"><div class="lq"><label>${LI.search}<input id="q" type="search" placeholder="英語・日本語で検索" aria-label="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none" enterkeyhint="search"></label>
+  <button class="lico" data-act="listsheet" aria-label="表示する単語を選ぶ">${LI.tune}</button></div>
+  <div class="lbox${listState.q ? ' off' : ''}" role="group" aria-label="箱" style="--i:${at < 0 ? 1 : at}"><i${at < 0 ? ' hidden' : ''}></i>${BOXES.map(f => `<button data-act="listbox" data-box="${f}" aria-pressed="${listState.f === f}"><b>${c[f]}</b><span>${LI[f]}${BOX[f]}</span></button>`).join('')}</div>${conds ? `<div class="lcond">${conds}</div>` : ''}</div>
+  <div id="rows"></div><div class="lcover" aria-hidden="true"></div><button class="lgrip" aria-label="意味を隠すシート">${LI.grip}<span></span></button>`;
+  const q = document.getElementById('q');
+  q.addEventListener('input', () => { listState.q = q.value; listState.limit = 50; main.querySelector('.lbox').classList.toggle('off', !!q.value.trim()); renderRows(); });
+  q.addEventListener('keydown', e => { if (e.key === 'Enter') q.blur(); });
   bindRows(document.getElementById('rows'), markRow);
-  document.getElementById('q').addEventListener('input', e => { listState.q = e.target.value; listState.limit = 50; renderRows(); });
-  document.getElementById('blk').addEventListener('change', e => { listState.blk = e.target.value; listState.limit = 50; renderRows(); });
-  renderRows();
+  renderRows(); bindCover();
+  if (!S.load('swipeHint', false)) { S.save('swipeHint', true); setTimeout(swipeHint, 500); }
+}
+// はじめて開いたとき1回だけ、1行目が左右に少し動いて、払えることを見せる
+function swipeHint() {
+  const o = main.querySelector('.lr .over'); if (!o || view.v !== 'list' || !ms(1)) return;
+  const u = o.previousElementSibling; let off = false;
+  const go = (c, x) => { u.className = `under go ${c}`; play(o, [{ transform: 'none' }, { transform: `translateX(${x}px)` }, { transform: 'none' }], 620); };
+  o.addEventListener('pointerdown', () => { off = true; o.getAnimations?.().forEach(a => a.cancel()); }, { once: true });
+  go('k', 96); setTimeout(() => { if (!off) go('c', -96); }, 640); setTimeout(() => { if (!off) u.className = 'under'; }, 1280);
+}
+// 箱を切りかえる。一覧は選んだ箱の側から入る
+function pickBox(f) {
+  const a = BOXES.indexOf(listState.f), b = BOXES.indexOf(f), redraw = a < 0, dir = Math.sign(b - (a < 0 ? 1 : a));
+  Object.assign(listState, { f, q: '', limit: 50 }); saveList();
+  if (redraw) renderList();
+  else {
+    const t = main.querySelector('.lbox'); document.getElementById('q').value = ''; t.classList.remove('off'); t.style.setProperty('--i', b);
+    t.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.box === f)); renderRows();
+  }
+  window.scrollTo(0, 0);
+  // シートが出ているあいだは英語だけを動かす（行ごと動かすとシートの下にもぐる）
+  if (dir) [...main.querySelectorAll(sheetY == null ? '.lr' : '.lr .w')].slice(0, 12).forEach((r, i) => play(r, [{ opacity: 0, transform: `translateX(${dir * 60}px)` }, { opacity: 1, transform: 'none' }], 240, i * 18));
+}
+// 払った単語が、その箱まで飛ぶ
+function flyWord(li, s) {
+  const to = main.querySelector(`[data-box="${s || 'n'}"]`), w = li.querySelector('.w'); if (!to || !ms(1) || !w.animate) return;
+  const a = w.getBoundingClientRect(), b = to.getBoundingClientRect(), f = document.createElement('div');
+  f.className = `lfly ${s || ''}`; f.setAttribute('aria-hidden', 'true'); f.textContent = BY[li.dataset.id].word; Object.assign(f.style, { left: `${a.left}px`, top: `${a.top}px` }); document.body.append(f);
+  const r = f.getBoundingClientRect(), x = b.left + b.width / 2 - r.left - r.width / 2, y = b.top + b.height / 2 - r.top - r.height / 2, side = s === 'c' ? -60 : s === 'k' ? 60 : 0;
+  f.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${x * .5 + side}px,${y * .35}px) scale(1.06)`, opacity: 1, offset: .45 }, { transform: `translate(${x}px,${y}px) scale(.35)`, opacity: .2 }], { duration: 420, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'both' });
+  setTimeout(() => f.remove(), 420);
+}
+/* 意味を隠すシート。つまみを押すと上がりきり、もう一度で戻る。引けば指の位置で止まる。
+   不透明な1枚で、英語（.w）だけがシートより上に重なる。払っている行（.lift）と、押して見た行（.peek）は行ごと上に出る */
+function bindCover() {
+  const cover = main.querySelector('.lcover'), grip = main.querySelector('.lgrip'), label = grip.querySelector('span');
+  const park = () => document.getElementById('tabbar').getBoundingClientRect().top || window.innerHeight - 60;
+  const top = () => main.querySelector('.lband').getBoundingClientRect().bottom + 46;
+  let d = null, draggedAt = 0, timer = 0;
+  const set = (y, t = 0) => {
+    const was = sheetY; sheetY = y >= park() - 4 ? null : y; clearTimeout(timer);
+    cover.style.visibility = 'visible';
+    for (const e of [cover, grip]) (t ? move : put)(e, { transform: `translateY(${y}px)` }, t);
+    if (sheetY == null) { timer = setTimeout(() => { cover.style.visibility = 'hidden'; }, ms(t)); main.querySelectorAll('.lr.peek').forEach(r => r.classList.remove('peek')); }
+    if (was == null && sheetY != null) main.querySelectorAll('.lr .fold.open').forEach(f => foldRow(f.closest('.row'), false)); // シートの下に隠れて押せてしまわないように
+    label.textContent = sheetY == null ? '意味を隠す' : '意味を出す'; grip.setAttribute('aria-pressed', sheetY != null);
+  };
+  grip.addEventListener('pointerdown', e => { d = { y: e.clientY, at: sheetY ?? park(), on: false }; try { grip.setPointerCapture(e.pointerId); } catch {} });
+  grip.addEventListener('pointermove', e => { if (!d) return; const v = e.clientY - d.y; if (Math.abs(v) > 6) d.on = true; if (d.on) set(Math.max(top(), Math.min(park(), d.at + v))); });
+  const up = () => { const k = d; d = null; if (!k?.on) return; draggedAt = Date.now(); if ((sheetY ?? park()) > park() - 60) set(park(), 220); };
+  grip.addEventListener('pointerup', up); grip.addEventListener('pointercancel', up);
+  grip.addEventListener('click', () => { if (Date.now() - draggedAt > 350) set(sheetY == null ? top() : park(), 420); });
+  view.covered = li => sheetY != null && li.classList.contains('lr') && li.querySelector('.m').getBoundingClientRect().top > sheetY - 8;
+  const fit = () => set(sheetY == null ? park() : Math.max(top(), Math.min(sheetY, park()))); fit(); window.addEventListener('resize', fit);
+  cleanup = () => { window.removeEventListener('resize', fit); clearTimeout(timer); };
+}
+// 表示する単語を選ぶシート。押すとすぐ後ろの一覧に効く
+function openListSheet() {
+  const bg = document.createElement('div'); bg.className = 'sheetbg lsheet';
+  const inBox = () => BOXES.includes(listState.f), num = f => (f === 'custom' ? WORDS.filter(w => w.custom).length : listState.blk === 'all' ? WORDS.length : BLOCKS[+listState.blk].length);
+  const draw = () => {
+    const how = [['n', '箱に分ける', inBox()], ['all', `すべて ${num('all')}`, listState.f === 'all'], ...(K === 'w' ? [['custom', `自分で追加 ${num('custom')}`, listState.f === 'custom']] : [])];
+    bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="表示する単語を選ぶ" tabindex="-1"><i class="lbar" aria-hidden="true"></i>
+    <div class="lseg" role="group" aria-label="種類" style="--n:2;--i:${K === 'i' ? 1 : 0}"><i></i>${['w', 'i'].map(k => `<button data-k="${k}" aria-pressed="${K === k}">${KN[k]}</button>`).join('')}</div>
+    <div class="lhow" role="group" aria-label="見せ方">${how.map(([f, t, on]) => `<button data-f="${f}" aria-pressed="${on}">${t}</button>`).join('')}</div>
+    <label class="lsec"><span>セクション</span><select id="blk"><option value="all">全部</option>${BLOCKS.map((_, i) => `<option value="${i}"${String(listState.blk) === String(i) ? ' selected' : ''}>${blockTitle(i)}</option>`).join('')}</select></label>
+    ${inBox() ? '' : `<button class="st-sw" role="switch" aria-checked="${!!listState.hideKnown}" data-x="known"><span class="st-t">覚えた${KN[K]}を隠す</span><i aria-hidden="true"></i></button>`}
+    ${K === 'w' ? `<details class="ladd"><summary>単語を追加${LI.down}</summary><div><input class="search" id="cw" placeholder="英単語" aria-label="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味" aria-label="意味"><p class="hint" id="adderr" role="alert"></p><button class="btn" data-x="add">追加する</button></div></details>` : ''}
+    <button class="btn main" data-x="close">${filtered().length}語を見る</button></div>`;
+    bg.querySelector('#blk').onchange = e => change({ blk: e.target.value });
+  };
+  const change = o => { Object.assign(listState, { limit: 50 }, o); saveList(); renderList(); draw(); };
+  const close = () => {
+    const s = bg.querySelector('.sheet'); if (!ms(1) || !s.animate) return bg.remove();
+    s.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }], { duration: 200, easing: 'ease-in', fill: 'both' }); bg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'both' });
+    setTimeout(() => bg.remove(), 220);
+  };
+  bg.addEventListener('click', e => {
+    if (e.target === bg) return close();
+    const b = e.target.closest('button'); if (!b) return; const { k, f, x } = b.dataset;
+    if (x === 'close') close();
+    else if (x === 'add') { const err = bg.querySelector('#adderr'); err.textContent = ''; ACT.addcustom(); if (!err.textContent) close(); }
+    else if (x === 'known') change({ hideKnown: !listState.hideKnown });
+    else if (f) change({ f });
+    else if (k && k !== K) { setKind(k); view.k = K; change({ k: K, f: 'n', blk: 'all', q: '' }); }
+  });
+  draw(); document.body.append(bg);
+  play(bg, [{ opacity: 0 }, { opacity: 1 }], 160); play(bg.querySelector('.sheet'), [{ transform: 'translateY(100%)' }, { transform: 'none' }], 320);
+  bg.querySelector('.sheet').focus({ preventScroll: true });
 }
 
-/* ---------- 単語詳細 ---------- */
 function openDetail(id) {
   const w = BY[id]; const s = S.stateOf(id);
   const bg = document.createElement('div'); bg.className = 'sheetbg';
   bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
     <div style="display:flex;align-items:center;gap:8px"><h2 style="flex:1">${esc(w.word)}</h2><button class="spk" data-s="speak" aria-label="聞く">🔊</button></div>
-    <p class="hint">${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span></p>
-    <div class="dl"><div><div class="lab">意味</div><div style="font-size:20px" id="dmeaning">${listState.hideMeaning&&view.v==='list'?'（隠しています。タップで表示）':esc(w.meaning)}</div></div>
+    <p class="hint">${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span>${w.custom ? '' : ` §${Math.floor((w.id[0] === 'i' ? DS.i : DS.w).items.indexOf(w) / BLOCK_SIZE) + 1}`}</p>
+    <div class="dl"><div><div class="lab">意味</div><div style="font-size:20px" >${esc(w.meaning)}</div></div>
     <div><div class="lab">例文</div><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div></div>
     ${w.derived?.length ? `<div><div class="lab">派生語・関連語</div>${w.derived.map(d => `<div>${esc(d)}</div>`).join('')}</div>` : ''}
     <div><div class="lab">状態：<span id="stlbl">${S.STATE_LABEL[s]}</span></div><div class="btnrow" style="margin-top:6px">
@@ -512,7 +673,6 @@ function openDetail(id) {
     const pv=bg.querySelector('[data-s=prev]'), nx=bg.querySelector('[data-s=next]');
     if(pv) pv.disabled = idx<=0; if(nx) nx.disabled = idx<0||idx>=list.length-1;
     const un=bg.querySelector('[data-s=""]'); if(un) un.disabled = !s||s==='l';
-    const dm=bg.querySelector('#dmeaning'); if(dm&&listState.hideMeaning&&view.v==='list') dm.addEventListener('click',()=>{dm.textContent=w.meaning;});
   }
   const close = () => { bg.remove(); if (view.v === 'list') renderRows(); else if (view.v === 'result') renderResult(); };
   const nav = dir => { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id); return true; } return false; };
@@ -1023,8 +1183,9 @@ function fadeTheme(fn) { if (ms(1) && document.startViewTransition) document.sta
 /* ---------- イベント ---------- */
 const sc0 = () => (view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K });
 const ACT = {
-  kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
-  clearsearch: () => { listState.q=''; renderList(); },
+  clearsearch: () => { listState.q = ''; renderList(); },
+  listbox: el => pickBox(el.dataset.box), listsheet: () => openListSheet(),
+  listclear: el => { if (el.dataset.k === 'f') listState.f = 'n'; else listState.blk = 'all'; listState.limit = 50; saveList(); renderList(); },
   ratetest: async el => {
     const n = el.dataset.n = +(el.dataset.n || 0) + 1; el.classList.add('on');
     await speakWord(DS.w.items.find(w => w.word === 'example') || DS.w.items[0]);
@@ -1033,7 +1194,7 @@ const ACT = {
   moveclose: () => { S.save('moveNoticeClosed', true); renderHome(); },
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
-  block: el => go('block', { n: +el.dataset.n, k: el.dataset.k || K }),
+  block: el => { const run = () => go('block', { n: +el.dataset.n, k: el.dataset.k || K }); if (el.classList.contains('secrow')) secLift(el, run); else run(); },
   blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   check: el => go('check', { k: el.dataset.k || K }),
   listenhome: el => go('listenhome', { k: el.dataset.k || K }),
@@ -1042,7 +1203,7 @@ const ACT = {
   listenunlearned: () => startSession({ type: 'unlearned', k: K }, 'listen'),
   listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv, k: K }, 'listen'),
   listenblock: el => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen'),
-  listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
+  listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', hideKnown: false, q: '', limit: 50 }; saveList(); renderList._loaded = true; go('list', { keepList: true }); },
   homego: el => {
     const ss = HOME[el.dataset.k]; if (!ss) return go('blocks', { k: el.dataset.k });
     const land = homeLift(el);
@@ -1058,7 +1219,7 @@ const ACT = {
   rate: el => view.rate?.(el.dataset.ok === '1'),
   speak: el => speakWord(BY[el.dataset.id]),
   detail: el => openDetail(el.dataset.id),
-  rowopen: el => { const li = el.closest('.row'); foldRow(li, !li.querySelector('.fold').classList.contains('open')); },
+  rowopen: el => { const li = el.closest('.row'); if (view.covered?.(li)) return void li.classList.toggle('peek'); foldRow(li, !li.querySelector('.fold').classList.contains('open')); },
   unrate: () => view.unrate?.(),
   more: () => { listState.limit += 200; renderRows(); },
   addcustom: () => {
@@ -1068,10 +1229,8 @@ const ACT = {
     if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { err('意味の欄には日本語を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
     S.addCustom(w); DS.w.items.push(w); BY[w.id] = w; (DS.w.bypos[w.pos] ||= []).push(w);
-    listState.q = ''; listState.f = 'custom'; renderList();
+    listState.q = ''; listState.f = 'custom'; listState.blk = 'all'; saveList(); renderList();
   },
-  filter: el => { listState.f = el.dataset.f; listState.limit = 50; document.querySelectorAll('[data-act=filter]').forEach(b => b.setAttribute('aria-pressed', b === el)); renderRows(); },
-  toggle: el => { const k = el.dataset.k; listState[k] = !listState[k]; S.save('liststate', listState); el.setAttribute('aria-pressed', listState[k]); renderRows(); },
   mark: el => {
     const s = el.dataset.s; markRow(el.closest('.row'), S.stateOf(el.dataset.id) === s ? '' : s);
   },
