@@ -1,5 +1,6 @@
 import * as S from './store.js';
 import { initInAppNotice } from './inapp.js';
+import { installGuide, canInstall } from './install.js';
 import { speakWord, speakMeaning, speakAuto, preloadNext, clipSeconds, enRate, stop, canSpeak } from './speech.js';
 import { ms, put, move, bump, swipe } from './motion.js';
 import { demo, demoWords } from './demo.js';
@@ -199,7 +200,7 @@ function homeInfo() {
   return { key: sc.type + (sc.n ?? ''), n, len: ids.length, pct: n / ids.length * 100, sec, q, on: ss.idx > 0, mode: MODES.find(m => m.k === ss.mode)?.tab, name: sec ? blockTitle(sc.n) : sc.type === 'check' ? 'チェック' : scopeLabel(sc).replace(/^熟語 /, '') };
 }
 function renderHome() {
-  const showAdd = !OLD_SITE && !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
+  const guide = OLD_SITE || S.load('installGuideClosed', false) ? '' : installGuide();
   const log = S.getLog()[S.today()] || { q: 0, w: 0 }, done = log.q + (log.w || 0), days = S.streak();
   const I = both(() => ({ ...homeInfo(), c: checkIds().length })), used = Object.keys(S.states()).length > 0;
   const face = k => { const x = I[k];
@@ -209,10 +210,9 @@ function renderHome() {
     <em class="pp"></em>${x.all ? '' : `<i class="cd ${x.q[1]}"><b>${esc(x.q[0])}</b></i>`}</button>`; };
   const small = (act, k, svg, t) => `<button class="mb" data-act="${act}" data-k="${k}">${svg}<span>${t}</span></button>`;
   const kinds = ['w', 'i'].filter(k => DS[k].items.length), chk = kinds.filter(k => I[k].c);
-  main.innerHTML = (OLD_SITE && !S.load('moveNoticeClosed', false) ? moveCard(true) : '') +
+  main.innerHTML = (OLD_SITE && !S.load('moveNoticeClosed', false) ? moveCard(true) : '') + guide +
     `<div class="nx">${kinds.map(face).join('')}</div>
-    <div class="minis">${chk.map(k => small('check', k, FLAG, `${chk.length > 1 ? KN[k] : ''}チェック ${I[k].c}`)).join('')}${small('listenhome', 'w', EAR, '聞き流し')}</div>` +
-    (showAdd ? `<div class="card addhome"><span><b>ホーム画面に追加できます</b><span class="hint">ブラウザの共有／メニューから</span></span><button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '');
+    <div class="minis">${chk.map(k => small('check', k, FLAG, `${chk.length > 1 ? KN[k] : ''}チェック ${I[k].c}`)).join('')}${small('listenhome', 'w', EAR, '聞き流し')}</div>`;
   document.getElementById('streak').innerHTML = (days ? `<b>${days}日つづき</b>` : '') + (done ? `<span>今日 ${done}問</span>` : '');
   homeMotion(kinds, I);
 }
@@ -1285,6 +1285,7 @@ function renderSettings() {
     <button class="st-do" data-act="export"><span class="st-t">書き出す<small>JSONファイルになります。<br>他人に渡さないでください。</small></span>${ico('M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14')}</button>
     <label class="st-do"><span class="st-t">読み込む<small>今の記録は上書きされます。</small></span>${ico('M12 15V4M7.5 8.5 12 4l4.5 4.5M5 19.5h14')}<input type="file" id="imp" accept="application/json"></label></div>
   <p class="hint st-note">記録はこの端末だけに保存されます。</p>
+  ${!OLD_SITE && canInstall() ? '<h2 class="st-h">ホーム画面</h2><div class="st-card"><button class="st-do" data-act="addhomeshow"><span class="st-t">追加方法を表示</span></button></div>' : ''}
   <h2 class="st-h">削除</h2><div class="st-card"><button class="st-do del" data-act="reset"><span class="st-t">学習記録をすべて削除<small>追加した単語と設定も消えます。</small></span>${ico('M5 7h14M10 7V4.5h4V7M7 7l1 12.5h8L17 7M10.5 11v5M13.5 11v5')}</button></div>
   <p class="hint st-note">共用の端末では、使い終わったら削除してください。</p>`;
   syncSettings();
@@ -1349,7 +1350,8 @@ const ACT = {
     if (+el.dataset.n === n) el.classList.remove('on');
   },
   moveclose: () => { S.save('moveNoticeClosed', true); renderHome(); },
-  addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
+  addhomeclose: () => { S.save('installGuideClosed', true); renderHome(); },
+  addhomeshow: () => { S.save('installGuideClosed', false); go('home'); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
   block: el => { const run = () => go('block', { n: +el.dataset.n, k: el.dataset.k || K }); const row = el.closest('.secrow'); if (row) secLift(row, run); else run(); },
   sec: el => secToggle(+el.dataset.n),
