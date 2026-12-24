@@ -128,7 +128,7 @@
 {
 "word": "wear out",
 "pos": "熟",
-"meaning": "〜をすり減らす、〜を疲れ果てさせる",
+"meaning": "すり減る、〜を疲れ果てさせる",
 "ipa": "",
 "example": "These shoes will wear out quickly if you run in them daily.",
 "form": "wear out",
@@ -143,7 +143,7 @@
 "de": [
 "dress up",
 "put on",
-"wear off"
+"work out"
 ]
 },
 {
@@ -1308,7 +1308,7 @@
 "ipa": "",
 "example": "Don't leave out any important details in your report.",
 "form": "leave out",
-"example_ja": "レポートに重要な詳細を一つも省いてはいけない。",
+"example_ja": "レポートでは、重要な詳細を一つも省いてはいけない。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -1318,7 +1318,7 @@
 ],
 "de": [
 "give out",
-"take out",
+"eat out",
 "figure out"
 ]
 },
@@ -1644,7 +1644,7 @@
 "ipa": "",
 "example": "The tickets sold out within ten minutes.",
 "form": "sold out",
-"example_ja": "チケットは十分で売り切れた。",
+"example_ja": "チケットは10分もたたないうちに売り切れた。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -1984,7 +1984,7 @@
 "level": 3,
 "derived": [],
 "dj": [
-"〜を拭き取って汚す",
+"〜を取り囲む",
 "〜を作り出す",
 "〜を救い出す"
 ],

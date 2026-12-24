@@ -480,7 +480,7 @@
 "de": [
 "manufacture",
 "manager",
-"maker"
+"manuscript"
 ]
 },
 {
@@ -1774,8 +1774,8 @@
 ],
 "de": [
 "shipwreck",
-"shipping",
-"shipyard"
+"shipyard",
+"shipbuilder"
 ]
 },
 {
@@ -1831,14 +1831,14 @@
 "level": 3,
 "derived": [],
 "dj": [
-"地区、区域",
+"監督、指導者",
 "秘書、書記",
 "宗派、党派"
 ],
 "de": [
-"section",
 "director",
-"selector"
+"selector",
+"secret"
 ]
 },
 {
@@ -1988,7 +1988,7 @@
 ],
 "de": [
 "appreciate",
-"deprecate",
+"dedicate",
 "depress"
 ]
 },

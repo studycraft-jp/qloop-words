@@ -15,9 +15,9 @@
 "沈む"
 ],
 "de": [
-"twirl",
-"whirl",
-"swim"
+"swim",
+"swell",
+"swear"
 ]
 },
 {
@@ -165,7 +165,7 @@
 ],
 "de": [
 "acrobatic",
-"autistic",
+"artistic",
 "agnostic"
 ]
 },
@@ -552,7 +552,7 @@
 "derived": [],
 "dj": [
 "精米所",
-"製粉所の水車",
+"製粉所",
 "牧場"
 ],
 "de": [
@@ -881,7 +881,7 @@
 "de": [
 "spark",
 "sparrow",
-"spangle"
+"sprinkle"
 ]
 },
 {
@@ -969,7 +969,7 @@
 "de": [
 "inert",
 "adept",
-"inapt"
+"insect"
 ]
 },
 {
@@ -984,7 +984,7 @@
 "derived": [],
 "dj": [
 "〜に頼る",
-"〜を警告する",
+"〜に警告する",
 "〜を許す"
 ],
 "de": [
@@ -1097,9 +1097,9 @@
 "砂の多い"
 ],
 "de": [
-"cragged",
-"scraggy",
-"shaggy"
+"shaggy",
+"cranky",
+"foggy"
 ]
 },
 {
@@ -1229,7 +1229,7 @@
 "de": [
 "announce",
 "denounce",
-"pronounce"
+"enumerate"
 ]
 },
 {
@@ -1335,7 +1335,7 @@
 ],
 "de": [
 "preference",
-"prelude",
+"prefect",
 "surface"
 ]
 },
@@ -1355,7 +1355,7 @@
 "小ぢんまりした"
 ],
 "de": [
-"decapitated",
+"delegated",
 "dedicated",
 "validated"
 ]
@@ -1460,7 +1460,7 @@
 "退屈な"
 ],
 "de": [
-"wonderful",
+"wandering",
 "wondering",
 "thunderous"
 ]
@@ -1657,7 +1657,7 @@
 "蒸発"
 ],
 "de": [
-"cohesion",
+"abrasion",
 "adhere",
 "admission"
 ]
@@ -1886,7 +1886,7 @@
 "derived": [],
 "dj": [
 "約束",
-"証拠",
+"伝言",
 "報酬"
 ],
 "de": [
@@ -1977,7 +1977,7 @@
 ],
 "de": [
 "ensure",
-"snare",
+"share",
 "enslave"
 ]
 },
@@ -2298,7 +2298,7 @@
 ],
 "de": [
 "depression",
-"oppression",
+"succession",
 "expression"
 ]
 },
@@ -2318,9 +2318,9 @@
 "〜を避ける"
 ],
 "de": [
-"circle",
+"encounter",
 "enhance",
-"enclose"
+"enroll"
 ]
 },
 {
@@ -2517,7 +2517,7 @@
 "de": [
 "chastity",
 "advertise",
-"castigate"
+"captivate"
 ]
 },
 {
@@ -2558,7 +2558,7 @@
 ],
 "de": [
 "address",
-"mistress",
+"mattress",
 "empress"
 ]
 },
@@ -2880,9 +2880,9 @@
 "貴重な"
 ],
 "de": [
-"obnoxious",
+"notorious",
 "anxious",
-"nauseous"
+"cautious"
 ]
 },
 {
@@ -3008,7 +3008,7 @@
 "斜面"
 ],
 "de": [
-"crevasse",
+"device",
 "service",
 "crave"
 ]
@@ -3186,7 +3186,7 @@
 "de": [
 "burden",
 "wholesome",
-"troublesome"
+"handsome"
 ]
 },
 {
@@ -3248,7 +3248,7 @@
 ],
 "de": [
 "moment",
-"memorial",
+"momentum",
 "mentor"
 ]
 },
@@ -3355,7 +3355,7 @@
 ],
 "de": [
 "elude",
-"illuminate",
+"elevate",
 "eliminate"
 ]
 },
@@ -3443,7 +3443,7 @@
 ],
 "de": [
 "limitless",
-"endless",
+"tireless",
 "timely"
 ]
 },
@@ -3490,7 +3490,7 @@
 "de": [
 "rookie",
 "rocket",
-"rickety"
+"lucky"
 ]
 },
 {
@@ -3601,7 +3601,7 @@
 "de": [
 "conveyer",
 "converse",
-"inverter"
+"convertible"
 ]
 },
 {
@@ -3639,7 +3639,7 @@
 "derived": [],
 "dj": [
 "参加者",
-"目撃者の姉",
+"犯人",
 "救助者"
 ],
 "de": [
@@ -3686,7 +3686,7 @@
 ],
 "de": [
 "prefer",
-"offer",
+"prosper",
 "profit"
 ]
 },
@@ -4029,7 +4029,7 @@
 "de": [
 "evolved",
 "convoyed",
-"involuted"
+"devoted"
 ]
 },
 {
@@ -4153,7 +4153,7 @@
 "〜を洗う"
 ],
 "de": [
-"distort",
+"comfort",
 "retort",
 "contest"
 ]
@@ -4455,7 +4455,7 @@
 "寛大な"
 ],
 "de": [
-"crappy",
+"craggy",
 "scabby",
 "shabby"
 ]
@@ -4757,7 +4757,7 @@
 "冷淡な"
 ],
 "de": [
-"steady",
+"stealthy",
 "breakfast",
 "instead"
 ]
@@ -5023,7 +5023,7 @@
 "de": [
 "impatient",
 "pertinent",
-"impotent"
+"imperative"
 ]
 },
 {
@@ -5164,7 +5164,7 @@
 "derived": [],
 "dj": [
 "缶切り",
-"栓抜き",
+"泡立て器",
 "ふるい"
 ],
 "de": [
@@ -5192,8 +5192,8 @@
 ],
 "de": [
 "proposal",
-"deposal",
-"disposition"
+"deposit",
+"disciple"
 ]
 },
 {
@@ -5389,7 +5389,7 @@
 ],
 "de": [
 "informal",
-"informer",
+"infantry",
 "infirmary"
 ]
 }

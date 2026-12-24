@@ -275,7 +275,7 @@
 "報告"
 ],
 "de": [
-"proposition",
+"proportion",
 "disposal",
 "approval"
 ]
@@ -298,7 +298,7 @@
 "de": [
 "hostage",
 "hostile",
-"mistress"
+"hostel"
 ]
 },
 {
@@ -430,7 +430,7 @@
 "de": [
 "leotard",
 "shepherd",
-"leper"
+"leaflet"
 ]
 },
 {
@@ -729,7 +729,7 @@
 ],
 "de": [
 "revocable",
-"irreversible",
+"irrelevant",
 "irremovable"
 ]
 },
@@ -795,7 +795,7 @@
 "de": [
 "component",
 "opponent",
-"proponent"
+"explorer"
 ]
 },
 {
@@ -839,7 +839,7 @@
 "de": [
 "reversible",
 "irresponsible",
-"irrevocable"
+"irregular"
 ]
 },
 {
@@ -1080,7 +1080,7 @@
 "de": [
 "local",
 "vocal",
-"fecal"
+"total"
 ]
 },
 {
@@ -1109,9 +1109,9 @@
 "pos": "名",
 "meaning": "誤った名称、不適切な呼び名",
 "ipa": "/ˌmɪsˈnoʊmər/",
-"example": "\"Whale shark\" is a misnomer because the animal is really a fish.",
+"example": "\"Koala bear\" is a misnomer because the animal is not a bear at all.",
 "form": "misnomer",
-"example_ja": "「ジンベエザメ」は、その動物が実は魚なのだから、誤った名称だ。",
+"example_ja": "「コアラベア（コアラグマ）」は、その動物がまったくクマではないのだから、誤った名称だ。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -1222,7 +1222,7 @@
 "dj": [
 "ひと切れ",
 "ひと粒",
-"ひと握り以外の量"
+"ひと握り"
 ],
 "de": [
 "handful",
@@ -1336,7 +1336,7 @@
 "de": [
 "click",
 "flock",
-"flip"
+"flicker"
 ]
 },
 {
@@ -1485,7 +1485,7 @@
 "de": [
 "sleep",
 "sleet",
-"slick"
+"sleeve"
 ]
 },
 {
@@ -1720,7 +1720,7 @@
 "競売"
 ],
 "de": [
-"allowance",
+"ailment",
 "alignment",
 "assortment"
 ]
@@ -1741,7 +1741,7 @@
 "抗議する"
 ],
 "de": [
-"oscillate",
+"ventilate",
 "vaccinate",
 "vacate"
 ]
@@ -1848,7 +1848,7 @@
 "騎士"
 ],
 "de": [
-"queer",
+"queue",
 "green",
 "quiet"
 ]
@@ -1955,8 +1955,8 @@
 "〜を封じる"
 ],
 "de": [
-"crumble",
-"rumple",
+"grumble",
+"ramble",
 "trample"
 ]
 },
@@ -2211,7 +2211,7 @@
 "後ろへ"
 ],
 "de": [
-"westerly",
+"eastward",
 "wayward",
 "windward"
 ]
@@ -2611,7 +2611,7 @@
 "de": [
 "alternate",
 "integrate",
-"reiterate"
+"irritate"
 ]
 },
 {
@@ -2696,7 +2696,7 @@
 ],
 "de": [
 "humanitarian",
-"humanist",
+"humiliating",
 "humorous"
 ]
 },
@@ -2825,7 +2825,7 @@
 "de": [
 "halfheartedly",
 "wholesome",
-"heartily"
+"heartlessly"
 ]
 },
 {
@@ -2889,7 +2889,7 @@
 ],
 "de": [
 "abashed",
-"unashamed",
+"unabated",
 "unwashed"
 ]
 },
@@ -3105,7 +3105,7 @@
 ],
 "de": [
 "lustrous",
-"delicious",
+"malicious",
 "ludicrous"
 ]
 },
@@ -3463,7 +3463,7 @@
 "derived": [],
 "dj": [
 "借金",
-"贈賄品",
+"賄賂",
 "請求書"
 ],
 "de": [
@@ -3794,7 +3794,7 @@
 "健康な"
 ],
 "de": [
-"picky",
+"frisky",
 "finally",
 "finite"
 ]
@@ -3970,7 +3970,7 @@
 "de": [
 "heinously",
 "heroism",
-"hideous"
+"heirloom"
 ]
 },
 {
@@ -4116,7 +4116,7 @@
 "dj": [
 "貝殻",
 "羽根",
-"真珠の袋"
+"ボタン"
 ],
 "de": [
 "bear",
@@ -4270,8 +4270,8 @@
 "停止"
 ],
 "de": [
-"upswing",
-"surge",
+"upheaval",
+"upkeep",
 "purge"
 ]
 },
@@ -4294,7 +4294,7 @@
 ],
 "de": [
 "rugged",
-"jagged",
+"rigid",
 "rigged"
 ]
 },
@@ -4490,7 +4490,7 @@
 "de": [
 "creak",
 "crack",
-"greek"
+"creed"
 ]
 },
 {
@@ -4853,7 +4853,7 @@
 "平らな"
 ],
 "de": [
-"ragged",
+"jumbled",
 "rugged",
 "jaded"
 ]
@@ -5048,7 +5048,7 @@
 "必然的な"
 ],
 "de": [
-"fortunate",
+"fortified",
 "gratuitous",
 "continuous"
 ]
@@ -5090,7 +5090,7 @@
 "溶ける"
 ],
 "de": [
-"wrinkle",
+"tinkle",
 "sprinkle",
 "twinkle"
 ]
@@ -5140,7 +5140,7 @@
 {
 "word": "dagger",
 "pos": "名",
-"meaning": "短剣、ひし形の印",
+"meaning": "短剣、短剣符(†)",
 "ipa": "/ˈdægər/",
 "example": "The knight pulled a small dagger from his belt and stepped forward.",
 "form": "dagger",

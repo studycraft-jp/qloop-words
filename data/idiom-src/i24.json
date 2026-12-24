@@ -4,9 +4,9 @@
 "pos": "熟",
 "meaning": "あつものに懲りてなますを吹く",
 "ipa": "",
-"example": "He lost money in stocks, and now he is once bitten twice shy.",
+"example": "He lost money in stocks and never invests now; once bitten twice shy.",
 "form": "once bitten twice shy",
-"example_ja": "彼は株で損をして、今では懲りて慎重になっている。",
+"example_ja": "彼は株で損をして、今では全く投資をしない。あつものに懲りてなますを吹く、だ。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -892,7 +892,7 @@
 "level": 3,
 "derived": [],
 "dj": [
-"果物を売り比べる",
+"果物を食べ比べる",
 "似たものを比べる",
 "値段を比べる"
 ],
@@ -1102,7 +1102,7 @@
 "level": 1,
 "derived": [],
 "dj": [
-"パイの一切れ",
+"パイの作り方",
 "焼きたての菓子",
 "料理の腕前"
 ],
@@ -1209,7 +1209,7 @@
 "dj": [
 "豆をたくさん持って",
 "お腹がいっぱいで",
-"うそをついて"
+"まめに働いて"
 ],
 "de": [
 "spill the beans",

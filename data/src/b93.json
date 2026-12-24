@@ -18,7 +18,7 @@
 ],
 "de": [
 "inadvisable",
-"inattentive",
+"inherent",
 "inadequate"
 ]
 },
@@ -126,7 +126,7 @@
 "de": [
 "vast",
 "visa",
-"vision"
+"visor"
 ]
 },
 {
@@ -187,7 +187,7 @@
 "窓辺"
 ],
 "de": [
-"doorway",
+"doorknob",
 "doormat",
 "footstep"
 ]
@@ -342,9 +342,9 @@
 "平均"
 ],
 "de": [
-"excrement",
+"implement",
 "instrument",
-"increase"
+"incentive"
 ]
 },
 {
@@ -716,7 +716,7 @@
 ],
 "de": [
 "molecule",
-"minute",
+"minister",
 "minuet"
 ]
 },
@@ -805,7 +805,7 @@
 "de": [
 "occupation",
 "educational",
-"vocational"
+"optional"
 ]
 },
 {
@@ -850,7 +850,7 @@
 ],
 "de": [
 "adhesive",
-"coherent",
+"corrosive",
 "decisive"
 ]
 },
@@ -1334,7 +1334,7 @@
 "word": "densely",
 "pos": "副",
 "meaning": "密集して、濃く",
-"ipa": "/ˈdenslɪ/",
+"ipa": "/ˈdensli/",
 "example": "The island is densely covered with tall green trees.",
 "form": "densely",
 "example_ja": "その島は背の高い緑の木々で密に覆われている。",
@@ -1372,7 +1372,7 @@
 ],
 "de": [
 "segregate",
-"aggregate",
+"aggravate",
 "delegate"
 ]
 },
@@ -1461,7 +1461,7 @@
 "貴重な"
 ],
 "de": [
-"poisonous",
+"voluminous",
 "famous",
 "ominous"
 ]
@@ -1484,7 +1484,7 @@
 "〜を洗う"
 ],
 "de": [
-"awake",
+"await",
 "weaken",
 "forsaken"
 ]
@@ -1526,9 +1526,9 @@
 "成長"
 ],
 "de": [
-"unbalance",
+"balance",
 "ambulance",
-"imbecile"
+"embrace"
 ]
 },
 {
@@ -1955,7 +1955,7 @@
 ],
 "de": [
 "hypothetical",
-"theoretically",
+"hysterically",
 "hypocritically"
 ]
 },
@@ -2085,7 +2085,7 @@
 ],
 "de": [
 "peril",
-"parlous",
+"populous",
 "marvelous"
 ]
 },
@@ -2511,7 +2511,7 @@
 "dj": [
 "早口",
 "大声",
-"どもり"
+"ささやき声"
 ],
 "de": [
 "draw",
@@ -2879,7 +2879,7 @@
 "de": [
 "couch",
 "pouch",
-"crouch"
+"clutch"
 ]
 },
 {
@@ -2941,7 +2941,7 @@
 ],
 "de": [
 "promote",
-"propagate",
+"procrastinate",
 "promenade"
 ]
 },
@@ -2985,7 +2985,7 @@
 ],
 "de": [
 "compel",
-"expel",
+"propel",
 "dispense"
 ]
 },
@@ -3027,7 +3027,7 @@
 ],
 "de": [
 "brigade",
-"barrier",
+"barracks",
 "decade"
 ]
 },
@@ -3353,7 +3353,7 @@
 "de": [
 "sniper",
 "stiff",
-"snuff"
+"snip"
 ]
 },
 {
@@ -3461,7 +3461,7 @@
 ],
 "de": [
 "reputation",
-"respectable",
+"regrettable",
 "repeatable"
 ]
 },
@@ -3774,9 +3774,7 @@
 "form": "facade",
 "example_ja": "その会社の明るい見せかけの裏で、深刻な財政問題が大きくなっていた。",
 "level": 3,
-"derived": [
-"facial 形 顔の"
-],
+"derived": [],
 "dj": [
 "土台",
 "屋根",
@@ -3891,7 +3889,7 @@
 ],
 "de": [
 "cognitive",
-"conscious",
+"recognizable",
 "ignorant"
 ]
 },
@@ -4277,8 +4275,8 @@
 ],
 "de": [
 "humane",
-"mankind",
-"humanity"
+"humidity",
+"humanist"
 ]
 },
 {
@@ -4668,7 +4666,7 @@
 "空っぽの"
 ],
 "de": [
-"frantic",
+"kinetic",
 "genetic",
 "phonetic"
 ]
@@ -5310,7 +5308,7 @@
 "透明な"
 ],
 "de": [
-"watertight",
+"waterfront",
 "bulletproof",
 "fireproof"
 ]

@@ -31,20 +31,18 @@
   "form": "affinity",
   "example_ja": "多くの人は自然界に強い親近感を覚える。",
   "level": 3,
-  "derived": [
-   "affiliate 動 提携する"
-  ],
+  "derived": [],
   "dj": [
-   "嫌悪、反感",
-   "権威、権力",
-   "差異、相違"
+    "嫌悪、反感",
+    "権威、権力",
+    "差異、相違"
   ],
   "de": [
-   "infinity",
-   "affection",
-   "affluence"
+    "infinity",
+    "affection",
+    "affluence"
   ]
- },
+},
  {
   "word": "allegiance",
   "pos": "名",
@@ -647,19 +645,19 @@
   "example_ja": "彼女は明るい気質で、すぐに友達を作る。",
   "level": 3,
   "derived": [
-   "dispose 動 配置する"
+    "dispose 動 配置する"
   ],
   "dj": [
-   "処分、廃棄の命令",
-   "位置、場所",
-   "反対、異論"
+    "提案、申し出",
+    "構成、作文",
+    "反対、異論"
   ],
   "de": [
-   "composition",
-   "proposition",
-   "opposition"
+    "composition",
+    "proposition",
+    "opposition"
   ]
- },
+},
  {
   "word": "dogma",
   "pos": "名",
@@ -694,16 +692,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "支配、統治",
-   "面積、範囲",
-   "所有物、財産"
+    "支配、統治",
+    "家庭、家事",
+    "所有物、財産"
   ],
   "de": [
-   "domestic",
-   "dominion",
-   "remain"
+    "domestic",
+    "dominion",
+    "remain"
   ]
- },
+},
  {
   "word": "drawback",
   "pos": "名",
@@ -915,19 +913,19 @@
   "example_ja": "考古学者たちは古代の陶器の断片を見つけた。",
   "level": 3,
   "derived": [
-   "fragmentary 形 断片的な"
+    "fragmentary 形 断片的な"
   ],
   "dj": [
-   "全体、完全体",
-   "液体、しずく",
-   "破片の山、残骸"
+    "全体、完全体",
+    "液体、しずく",
+    "粉末、ほこり"
   ],
   "de": [
-   "segment",
-   "fragrance",
-   "frequent"
+    "pigment",
+    "fragrance",
+    "frequent"
   ]
- },
+},
  {
   "word": "frustration",
   "pos": "名",
@@ -1097,19 +1095,19 @@
   "example_ja": "その発見は科学研究に新たな推進力を与えた。",
   "level": 3,
   "derived": [
-   "impetuous 形 衝動的な"
+    "impetuous 形 衝動的な"
   ],
   "dj": [
-   "障害、妨げ",
-   "影響、衝撃",
-   "不況、停滞"
+    "障害、妨げ",
+    "影響、衝撃",
+    "不況、停滞"
   ],
   "de": [
-   "impact",
-   "impulse",
-   "impunity"
+    "impact",
+    "impasse",
+    "impunity"
   ]
- },
+},
  {
   "word": "indifference",
   "pos": "名",
@@ -1499,19 +1497,19 @@
   "example_ja": "警察はデモの間、大いに自制を示した。",
   "level": 3,
   "derived": [
-   "restrain 動 抑える"
+    "restrain 動 抑える"
   ],
   "dj": [
-   "制限、規制",
-   "反抗、反発",
-   "拘束衣、足かせの購入"
+    "緊張、重圧",
+    "反抗、反発",
+    "後退、撤退"
   ],
   "de": [
-   "restriction",
-   "constraint",
-   "retreat"
+    "restaurant",
+    "complaint",
+    "retreat"
   ]
- },
+},
  {
   "word": "retribution",
   "pos": "名",
@@ -1727,19 +1725,19 @@
   "example_ja": "その2つの帝国は海の支配をめぐって争った。",
   "level": 3,
   "derived": [
-   "supreme 形 最高の"
+    "supreme 形 最高の"
   ],
   "dj": [
-   "従属、服従",
-   "独立、自立",
-   "平等、対等"
+    "従属、服従",
+    "独立、自立",
+    "平等、対等"
   ],
   "de": [
-   "primacy",
-   "legacy",
-   "democracy"
+    "supplement",
+    "legacy",
+    "democracy"
   ]
- },
+},
  {
   "word": "sympathy",
   "pos": "名",
@@ -1840,19 +1838,19 @@
   "example_ja": "証人は昨日、法廷で証言した。",
   "level": 3,
   "derived": [
-   "testify 動 証言する"
+    "testify 動 証言する"
   ],
   "dj": [
-   "遺言、遺書",
-   "実験、試験",
-   "推薦状、紹介"
+    "遺言、遺書",
+    "実験、試験",
+    "推薦状、紹介"
   ],
   "de": [
-   "testament",
-   "ceremony",
-   "harmony"
+    "monopoly",
+    "ceremony",
+    "harmony"
   ]
- },
+},
  {
   "word": "turmoil",
   "pos": "名",

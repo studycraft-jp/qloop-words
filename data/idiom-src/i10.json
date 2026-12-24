@@ -788,7 +788,7 @@
 "derived": [],
 "dj": [
 "〜を続ける",
-"〜を隠しておく",
+"〜を取っておく",
 "〜を預かる"
 ],
 "de": [
@@ -1018,8 +1018,8 @@
 "level": 2,
 "derived": [],
 "dj": [
-"〜に応募する",
-"〜を申請する",
+"〜に返事をする",
+"〜を要求する",
 "〜に反対する"
 ],
 "de": [
@@ -2400,7 +2400,7 @@
 "ipa": "",
 "example": "Farmers rely upon the rain for their crops.",
 "form": "rely upon",
-"example_ja": "農家は作物を雨に頼っている。",
+"example_ja": "農家は作物を育てるのに雨に頼っている。",
 "level": 3,
 "derived": [],
 "dj": [

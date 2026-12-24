@@ -1167,7 +1167,7 @@
 "dj": [
 "文章をざっと読む",
 "文章を声に出して読む",
-"読書の線を引く"
+"大事な文に線を引く"
 ],
 "de": [
 "make a habit of",
@@ -1292,7 +1292,7 @@
 "derived": [],
 "dj": [
 "〜を背後から守る",
-"〜を背中で励ます",
+"〜の背中を押して励ます",
 "〜に背を向けて去る"
 ],
 "de": [
@@ -1417,8 +1417,8 @@
 "level": 3,
 "derived": [],
 "dj": [
-"〜に頭を包帯で巻く",
-"〜に頭を悩ませて怒る",
+"〜の頭に包帯を巻く",
+"〜に腹を立てる",
 "〜を頭にかぶる"
 ],
 "de": [
@@ -1497,7 +1497,7 @@
 "ipa": "",
 "example": "She would travel anywhere at the drop of a hat.",
 "form": "at the drop of a hat",
-"example_ja": "彼女はすぐにどこへでも旅行に出かけただろう。",
+"example_ja": "彼女なら、どこへでもためらわずにすぐ旅に出るだろう。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -1537,9 +1537,9 @@
 "pos": "熟",
 "meaning": "遅れてもやらないよりはまし",
 "ipa": "",
-"example": "You finally came, and better late than never.",
+"example": "You are late, but better late than never.",
 "form": "better late than never",
-"example_ja": "やっと来たね。遅れてもやらないよりはましだ。",
+"example_ja": "遅刻だけど、来ないよりはましだ。",
 "level": 2,
 "derived": [],
 "dj": [

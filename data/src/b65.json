@@ -40,7 +40,7 @@
 "〜を推奨する"
 ],
 "de": [
-"bar",
+"beg",
 "bail",
 "bind"
 ]
@@ -101,7 +101,7 @@
 ],
 "dj": [
 "うなずく",
-"鳴き声を上げずに走る",
+"しっぽを振る",
 "かみつく"
 ],
 "de": [
@@ -229,7 +229,7 @@
 "derived": [],
 "dj": [
 "責任",
-"代わり映えのしなさ",
+"結果",
 "反対側"
 ],
 "de": [
@@ -407,7 +407,7 @@
 "de": [
 "boast",
 "blaze",
-"burst"
+"roast"
 ]
 },
 {
@@ -516,7 +516,7 @@
 "転がる"
 ],
 "de": [
-"bound",
+"pounce",
 "bunch",
 "bonus"
 ]
@@ -537,7 +537,7 @@
 "合意"
 ],
 "de": [
-"border",
+"boulder",
 "boundless",
 "bounty"
 ]
@@ -650,7 +650,7 @@
 "慎重な"
 ],
 "de": [
-"brutish",
+"frugal",
 "burial",
 "brittle"
 ]
@@ -759,7 +759,7 @@
 "de": [
 "bench",
 "branch",
-"bundle"
+"punch"
 ]
 },
 {
@@ -781,7 +781,7 @@
 ],
 "de": [
 "bubble",
-"bunch",
+"bungle",
 "burden"
 ]
 },
@@ -804,7 +804,7 @@
 ],
 "de": [
 "blast",
-"bust",
+"boast",
 "bruise"
 ]
 },
@@ -1048,7 +1048,7 @@
 "頂点"
 ],
 "de": [
-"brim",
+"blink",
 "brick",
 "bring"
 ]
@@ -1207,7 +1207,7 @@
 "静かに座る"
 ],
 "de": [
-"hustle",
+"rustle",
 "burst",
 "bristle"
 ]
@@ -1248,7 +1248,7 @@
 "dj": [
 "静まり返る",
 "ささやく",
-"うなる"
+"ほえる"
 ],
 "de": [
 "bust",
@@ -1293,7 +1293,7 @@
 "登場人物"
 ],
 "de": [
-"background",
+"backpack",
 "backbone",
 "backup"
 ]
@@ -1362,7 +1362,7 @@
 "最新の"
 ],
 "de": [
-"biassed",
+"based",
 "bilingual",
 "bitter"
 ]
@@ -1374,7 +1374,7 @@
 "ipa": "/ˈbɪtɚli/",
 "example": "He complained bitterly about the unfair decision of the referee.",
 "form": "bitterly",
-"example_ja": "彼は審判の不公平な判定をひどく不満に思った。",
+"example_ja": "彼は審判の不公平な判定についてひどく不満を言った。",
 "level": 3,
 "derived": [
 "bitter 形 苦い"
@@ -1497,7 +1497,7 @@
 "秘密にする"
 ],
 "de": [
-"boast",
+"brace",
 "drag",
 "bray"
 ]
@@ -1585,7 +1585,7 @@
 "蓋"
 ],
 "de": [
-"brink",
+"brick",
 "trim",
 "brine"
 ]
@@ -1629,9 +1629,9 @@
 "高価な"
 ],
 "de": [
-"bunchy",
+"bumpy",
 "sulky",
-"burly"
+"silky"
 ]
 },
 {

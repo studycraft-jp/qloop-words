@@ -37,7 +37,7 @@
 ],
 "de": [
 "gamble",
-"ramble",
+"scramble",
 "ample"
 ]
 },
@@ -407,7 +407,7 @@
 "de": [
 "lunch",
 "punch",
-"crunch"
+"bunch"
 ]
 },
 {
@@ -579,8 +579,8 @@
 "約束"
 ],
 "de": [
-"permit",
-"admission",
+"mission",
+"emission",
 "submission"
 ]
 },
@@ -591,7 +591,7 @@
 "ipa": "/ɪnˈfæləbl/",
 "example": "No one is infallible, and everyone makes mistakes sometimes.",
 "form": "infallible",
-"example_ja": "誰も絶対に間違えないということはなく、誰でも時には間違える。",
+"example_ja": "絶対に間違えない人などおらず、誰でも時には間違える。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -755,7 +755,7 @@
 "de": [
 "monstrosity",
 "monotonous",
-"mountainous"
+"mysterious"
 ]
 },
 {
@@ -905,7 +905,7 @@
 ],
 "de": [
 "slow",
-"slit",
+"spot",
 "lot"
 ]
 },
@@ -1409,7 +1409,7 @@
 {
 "word": "abject",
 "pos": "形",
-"meaning": "惨めな、みじめな",
+"meaning": "惨めな、悲惨な",
 "ipa": "/ˈæbdʒekt/",
 "example": "Thousands of families lived in abject poverty in the region.",
 "form": "abject",
@@ -1485,9 +1485,9 @@
 "健康的な"
 ],
 "de": [
-"ferocious",
+"audacious",
 "precious",
-"vicious"
+"spacious"
 ]
 },
 {
@@ -1593,7 +1593,7 @@
 "dj": [
 "無礼な",
 "怠惰な",
-"貧欲な"
+"貪欲な"
 ],
 "de": [
 "courageous",
@@ -1941,7 +1941,7 @@
 ],
 "de": [
 "millionaire",
-"millennia",
+"minimum",
 "millimeter"
 ]
 },
@@ -2292,7 +2292,7 @@
 "de": [
 "publicly",
 "publicist",
-"publish"
+"punish"
 ]
 },
 {
@@ -2401,7 +2401,7 @@
 "de": [
 "repository",
 "reporter",
-"repertory"
+"reservoir"
 ]
 },
 {
@@ -2828,7 +2828,7 @@
 "dj": [
 "ボタン",
 "針",
-"レース編みの針"
+"布地"
 ],
 "de": [
 "bribe",
@@ -3454,7 +3454,7 @@
 "de": [
 "sunrise",
 "moonlight",
-"sunshine"
+"sunflower"
 ]
 },
 {
@@ -3767,7 +3767,7 @@
 ],
 "dj": [
 "〜を制定する",
-"〜を署名する",
+"〜に署名する",
 "〜を拡大する"
 ],
 "de": [
@@ -3877,7 +3877,7 @@
 ],
 "de": [
 "nebulous",
-"nubile",
+"noble",
 "tabloid"
 ]
 },
@@ -4485,8 +4485,8 @@
 ],
 "de": [
 "migrate",
-"immigrant",
-"emigrant"
+"migraine",
+"militant"
 ]
 },
 {
@@ -4515,9 +4515,9 @@
 "pos": "動",
 "meaning": "〜を慣らす、〜を調和させる",
 "ipa": "/əˈtuːn/",
-"example": "It took a few weeks for his ears to attune to the loud city.",
+"example": "It took him a few weeks to attune his ears to the loud city.",
 "form": "attune",
-"example_ja": "彼の耳がうるさい都会に慣れるまでに数週間かかった。",
+"example_ja": "彼が耳をうるさい都会に慣らすまでに数週間かかった。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -4528,7 +4528,7 @@
 "de": [
 "attain",
 "attend",
-"tune"
+"attire"
 ]
 },
 {
@@ -4740,7 +4740,7 @@
 "通訳"
 ],
 "de": [
-"attendant",
+"absentee",
 "attention",
 "attendance"
 ]
@@ -4815,7 +4815,7 @@
 "ipa": "/ˈfʌsi/",
 "example": "The baby was fussy all evening and would not stop crying.",
 "form": "fussy",
-"example_ja": "赤ちゃんは夜通しぐずって、泣きやまなかった。",
+"example_ja": "赤ちゃんは夕方からずっとぐずって、泣きやまなかった。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -5002,7 +5002,7 @@
 "de": [
 "tough",
 "catchy",
-"tetchy"
+"touching"
 ]
 },
 {
@@ -5069,7 +5069,7 @@
 "de": [
 "organized",
 "disoriented",
-"disorderly"
+"disguised"
 ]
 },
 {
@@ -5325,9 +5325,9 @@
 "参加者"
 ],
 "de": [
-"mediator",
 "moderation",
-"modulator"
+"modulator",
+"operator"
 ]
 },
 {
@@ -5366,7 +5366,7 @@
 "dj": [
 "従業員",
 "顧客",
-"借り手の保証人"
+"保証人"
 ],
 "de": [
 "proprietary",

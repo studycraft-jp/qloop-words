@@ -102,16 +102,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "階段",
-   "屋根",
-   "基礎"
+    "階段",
+    "屋根",
+    "基礎"
   ],
   "de": [
-   "scaffolding",
-   "shaft",
-   "shelter"
+    "scarf",
+    "shaft",
+    "shelter"
   ]
- },
+},
  {
   "word": "scam",
   "pos": "名",
@@ -165,16 +165,16 @@
   "level": 2,
   "derived": [],
   "dj": [
-   "学説",
-   "予算",
-   "競争"
+    "学説",
+    "予算",
+    "競争"
   ],
   "de": [
-   "scene",
-   "scream",
-   "schedule"
+    "scene",
+    "scream",
+    "scholar"
   ]
- },
+},
  {
   "word": "scorn",
   "pos": "名",
@@ -315,19 +315,19 @@
   "example_ja": "彼女は封筒に封をして切手を貼った。",
   "level": 2,
   "derived": [
-   "sealed 形 密閉された"
+    "sealed 形 密閉された"
   ],
   "dj": [
-   "〜を開ける",
-   "〜を破る",
-   "〜を宛名書きする"
+    "〜を開ける",
+    "〜を破る",
+    "〜を配達する"
   ],
   "de": [
-   "seam",
-   "seat",
-   "steal"
+    "seam",
+    "seat",
+    "steal"
   ]
- },
+},
  {
   "word": "seam",
   "pos": "名",
@@ -472,19 +472,19 @@
   "example_ja": "生徒は下の一覧から2科目を選んでよい。",
   "level": 2,
   "derived": [
-   "selection 名 選択"
+    "selection 名 選択"
   ],
   "dj": [
-   "〜を捨てる",
-   "〜を提出する",
-   "〜を比較する"
+    "〜を捨てる",
+    "〜を提出する",
+    "〜を比較する"
   ],
   "de": [
-   "elect",
-   "collect",
-   "neglect"
+    "reflect",
+    "collect",
+    "neglect"
   ]
- },
+},
  {
   "word": "seek",
   "pos": "動",
@@ -581,19 +581,19 @@
   "example_ja": "その看護師は災害時の無私の働きぶりを称賛された。",
   "level": 3,
   "derived": [
-   "selfishness 名 利己心"
+    "selflessness 名 無私、無欲"
   ],
   "dj": [
-   "利己的な",
-   "怠惰な",
-   "臆病な"
+    "利己的な",
+    "怠惰な",
+    "臆病な"
   ],
   "de": [
-   "selfish",
-   "shameless",
-   "careless"
+    "selfish",
+    "shameless",
+    "careless"
   ]
- },
+},
  {
   "word": "semblance",
   "pos": "名",
@@ -605,16 +605,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "類似点",
-   "反対",
-   "区別"
+    "正体",
+    "反対",
+    "区別"
   ],
   "de": [
-   "resemblance",
-   "sentence",
-   "sequence"
+    "resemblance",
+    "sentence",
+    "sequence"
   ]
- },
+},
  {
   "word": "senior",
   "pos": "形",
@@ -693,39 +693,39 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "原作",
-   "予告",
-   "批評"
+    "原作",
+    "予告",
+    "批評"
   ],
   "de": [
-   "sequence",
-   "sentence",
-   "subsequent"
+    "equal",
+    "sentence",
+    "subsequent"
   ]
- },
+},
  {
   "word": "serial",
   "pos": "形",
   "meaning": "連続の、連載の",
   "ipa": "/ˈsɪriəl/",
-  "example": "The novel first appeared as a serial in a weekly magazine.",
+  "example": "The magazine published his novel in serial form.",
   "form": "serial",
-  "example_ja": "その小説は最初、週刊誌に連載として載った。",
+  "example_ja": "その雑誌は彼の小説を連載の形で掲載した。",
   "level": 3,
   "derived": [
-   "series 名 連続"
+    "series 名 連続"
   ],
   "dj": [
-   "無作為の",
-   "並行の",
-   "例外的な"
+    "無作為の",
+    "並行の",
+    "例外的な"
   ],
   "de": [
-   "several",
-   "serious",
-   "cereal"
+    "several",
+    "serious",
+    "cereal"
   ]
- },
+},
  {
   "word": "series",
   "pos": "名",
@@ -737,16 +737,16 @@
   "level": 2,
   "derived": [],
   "dj": [
-   "結果",
-   "規模",
-   "原因"
+    "結果",
+    "規模",
+    "原因"
   ],
   "de": [
-   "serious",
-   "species",
-   "sequence"
+    "serious",
+    "species",
+    "cereal"
   ]
- },
+},
  {
   "word": "servant",
   "pos": "名",
@@ -1014,16 +1014,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "〜を清書する",
-   "〜を朗読する",
-   "〜を暗記する"
+    "〜を清書する",
+    "〜を朗読する",
+    "〜を暗記する"
   ],
   "de": [
-   "scramble",
-   "scrabble",
-   "scrub"
+    "scramble",
+    "scrape",
+    "scrub"
   ]
- },
+},
  {
   "word": "scrupulous",
   "pos": "形",
@@ -1034,19 +1034,19 @@
   "example_ja": "その会計士はすべての数字を細心に確認した。",
   "level": 3,
   "derived": [
-   "scrupulously 副 細心に"
+    "scrupulously 副 細心に"
   ],
   "dj": [
-   "大ざっぱな",
-   "無関心な",
-   "気前のよい"
+    "大ざっぱな",
+    "無関心な",
+    "気前のよい"
   ],
   "de": [
-   "meticulous",
-   "ruthless",
-   "suspicious"
+    "scandalous",
+    "ruthless",
+    "suspicious"
   ]
- },
+},
  {
   "word": "seasonal",
   "pos": "形",
@@ -1167,16 +1167,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "〜を沈める",
-   "〜を略奪する",
-   "〜を処分する"
+    "〜を沈める",
+    "〜を略奪する",
+    "〜を処分する"
   ],
   "de": [
-   "savage",
-   "sabotage",
-   "scavenge"
+    "savage",
+    "sabotage",
+    "salute"
   ]
- },
+},
  {
   "word": "scandalous",
   "pos": "形",
@@ -1387,16 +1387,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "〜を塗る",
-   "〜を磨く",
-   "〜を叩く"
+    "〜を塗る",
+    "〜を磨く",
+    "〜を叩く"
   ],
   "de": [
-   "scrap",
-   "scratch",
-   "shape"
+    "scrap",
+    "escape",
+    "shape"
   ]
- },
+},
  {
   "word": "seat",
   "pos": "名",
@@ -1428,19 +1428,19 @@
   "example_ja": "そのクリームは肌が敏感な人向けに作られている。",
   "level": 3,
   "derived": [
-   "sensitive 形 敏感な"
+    "sensitive 形 敏感な"
   ],
   "dj": [
-   "頑丈さ",
-   "無関心",
-   "正確さ"
+    "頑丈さ",
+    "無関心",
+    "正確さ"
   ],
   "de": [
-   "sensibility",
-   "sensation",
-   "severity"
+    "serenity",
+    "sensation",
+    "severity"
   ]
- },
+},
  {
   "word": "separation",
   "pos": "名",

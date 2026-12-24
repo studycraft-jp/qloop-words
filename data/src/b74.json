@@ -361,19 +361,19 @@
   "example_ja": "この国で車を運転するには免許が必要だ。",
   "level": 2,
   "derived": [
-   "license 動 〜に免許を与える"
+    "license 動 〜に免許を与える"
   ],
   "dj": [
-   "保険",
-   "通行料",
-   "地図"
+    "保険",
+    "通行料",
+    "地図"
   ],
   "de": [
-   "licence",
-   "lesson",
-   "lens"
+    "silence",
+    "lesson",
+    "lens"
   ]
- },
+},
  {
   "word": "likelihood",
   "pos": "名",
@@ -407,19 +407,19 @@
   "example_ja": "どんな科学的手法にも、研究者が認めるべき限界がある。",
   "level": 3,
   "derived": [
-   "limit 動 〜を制限する"
+    "limit 動 〜を制限する"
   ],
   "dj": [
-   "拡張",
-   "許可",
-   "選択"
+    "拡張",
+    "許可",
+    "選択"
   ],
   "de": [
-   "limit",
-   "imitation",
-   "limelight"
+    "litigation",
+    "imitation",
+    "limelight"
   ]
- },
+},
  {
   "word": "linguist",
   "pos": "名",
@@ -520,19 +520,19 @@
   "example_ja": "丘の頂上には一本の木だけが立っていた。",
   "level": 3,
   "derived": [
-   "lonely 形 孤独な"
+    "lonely 形 孤独な"
   ],
   "dj": [
-   "長い",
-   "古い",
-   "明るい"
+    "長い",
+    "古い",
+    "明るい"
   ],
   "de": [
-   "lane",
-   "loan",
-   "alone"
+    "lane",
+    "loan",
+    "clone"
   ]
- },
+},
  {
   "word": "longing",
   "pos": "名",
@@ -590,16 +590,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "結び目の端",
-   "穴",
-   "束"
+    "結び目の端",
+    "穴",
+    "束"
   ],
   "de": [
-   "loot",
-   "hoop",
-   "lope"
+    "loot",
+    "loom",
+    "lope"
   ]
- },
+},
  {
   "word": "loose",
   "pos": "形",
@@ -698,19 +698,19 @@
   "example_ja": "夜になると、明るい光が虫を電灯の方へおびき寄せる。",
   "level": 3,
   "derived": [
-   "lure 名 魅力、おとり"
+    "lure 名 魅力、おとり"
   ],
   "dj": [
-   "〜を追い払う",
-   "〜を捕らえる",
-   "〜を警告する"
+    "〜を追い払う",
+    "〜を捕らえる",
+    "〜を警告する"
   ],
   "de": [
-   "lore",
-   "lurk",
-   "allure"
+    "lore",
+    "lurk",
+    "lurch"
   ]
- },
+},
  {
   "word": "lush",
   "pos": "形",
@@ -766,16 +766,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "石材",
-   "鉄鋼",
-   "粘土"
+    "石材",
+    "鉄鋼",
+    "粘土"
   ],
   "de": [
-   "number",
-   "slumber",
-   "timber"
+    "number",
+    "slumber",
+    "limber"
   ]
- },
+},
  {
   "word": "lump",
   "pos": "名",
@@ -787,16 +787,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "粉",
-   "しずく",
-   "薄片"
+    "粉",
+    "しずく",
+    "薄片"
   ],
   "de": [
-   "limp",
-   "lamp",
-   "bump"
+    "limp",
+    "lamp",
+    "dump"
   ]
- },
+},
  {
   "word": "lurk",
   "pos": "動",
@@ -1137,16 +1137,16 @@
   "level": 2,
   "derived": [],
   "dj": [
-   "年月",
-   "世代",
-   "休暇"
+    "年月",
+    "世代",
+    "休暇"
   ],
   "de": [
-   "lifespan",
-   "lifestyle",
-   "meantime"
+    "lifeline",
+    "lifestyle",
+    "meantime"
   ]
- },
+},
  {
   "word": "likeness",
   "pos": "名",
@@ -1391,7 +1391,7 @@
  {
   "word": "liaison",
   "pos": "名",
-  "meaning": "連絡、(男女の)関係",
+  "meaning": "連絡、連絡役",
   "ipa": "/liˈeɪzɑːn/",
   "example": "She works as a liaison between the school and parents.",
   "form": "liaison",
@@ -1399,16 +1399,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "競争",
-   "通訳",
-   "契約"
+    "競争",
+    "通訳",
+    "契約"
   ],
   "de": [
-   "lesion",
-   "legion",
-   "elation"
+    "lesion",
+    "legion",
+    "elation"
   ]
- },
+},
  {
   "word": "leverage",
   "pos": "名",
@@ -1506,22 +1506,22 @@
   "ipa": "/ˈluːbrɪkeɪt/",
   "example": "Oil is used to lubricate the moving parts of the machine.",
   "form": "lubricate",
-  "example_ja": "機械の可動部分に油をさすために油が使われる。",
+  "example_ja": "機械の可動部分を滑らかに動かすために、油が使われる。",
   "level": 3,
   "derived": [
-   "lubricant 名 潤滑剤"
+    "lubricant 名 潤滑剤"
   ],
   "dj": [
-   "〜を冷やす",
-   "〜を清掃する",
-   "〜を修理する"
+    "〜を冷やす",
+    "〜を清掃する",
+    "〜を修理する"
   ],
   "de": [
-   "fabricate",
-   "luxuriate",
-   "lacerate"
+    "fabricate",
+    "luxuriate",
+    "lacerate"
   ]
- },
+},
  {
   "word": "lovable",
   "pos": "形",
@@ -1533,16 +1533,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "憎らしい",
-   "おとなしい",
-   "危険な"
+    "憎らしい",
+    "おとなしい",
+    "危険な"
   ],
   "de": [
-   "lovely",
-   "laudable",
-   "lamentable"
+    "livable",
+    "laudable",
+    "lamentable"
   ]
- },
+},
  {
   "word": "lore",
   "pos": "名",
@@ -1595,19 +1595,19 @@
   "example_ja": "囚人たちの解放は全国で祝われた。",
   "level": 3,
   "derived": [
-   "liberate 動 解放する"
+    "liberate 動 解放する"
   ],
   "dj": [
-   "逮捕",
-   "投票",
-   "処罰"
+    "逮捕",
+    "投票",
+    "処罰"
   ],
   "de": [
-   "liberty",
-   "alleviation",
-   "literature"
+    "deliberation",
+    "alleviation",
+    "literature"
   ]
- },
+},
  {
   "word": "leakage",
   "pos": "名",

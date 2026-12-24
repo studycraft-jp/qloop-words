@@ -1370,19 +1370,19 @@
   "example_ja": "その市のおおよその人口は200万人である。",
   "level": 3,
   "derived": [
-   "approximately 副 およそ"
+    "approximately 副 およそ"
   ],
   "dj": [
-   "正確な",
-   "完全な",
-   "適切な"
+    "正確な",
+    "完全な",
+    "適切な"
   ],
   "de": [
-   "appropriate",
-   "approving",
-   "proximate"
+    "appropriate",
+    "approving",
+    "apprehensive"
   ]
- },
+},
  {
   "word": "exponential",
   "pos": "形",
@@ -2076,16 +2076,16 @@
   "level": 2,
   "derived": [],
   "dj": [
-   "地図",
-   "小切手",
-   "手紙"
+    "憲章",
+    "小切手",
+    "手紙"
   ],
   "de": [
-   "charm",
-   "charge",
-   "cart"
+    "charm",
+    "charge",
+    "cart"
   ]
- },
+},
  {
   "word": "perimeter",
   "pos": "名",
@@ -2161,19 +2161,19 @@
   "example_ja": "分散が大きいと得点が広く散らばっていることを意味する。",
   "level": 3,
   "derived": [
-   "vary 動 変わる"
+    "vary 動 変わる"
   ],
   "dj": [
-   "平均",
-   "変数",
-   "確率"
+    "平均",
+    "変数",
+    "確率"
   ],
   "de": [
-   "variation",
-   "variety",
-   "variable"
+    "vacancy",
+    "variety",
+    "variable"
   ]
- },
+},
  {
   "word": "incidence",
   "pos": "名",
@@ -2207,19 +2207,19 @@
   "example_ja": "私の見積もりでは旅行は約3時間かかる。",
   "level": 3,
   "derived": [
-   "estimate 動 見積もる"
+    "estimate 動 見積もる"
   ],
   "dj": [
-   "創造",
-   "教育",
-   "刺激"
+    "創造",
+    "教育",
+    "刺激"
   ],
   "de": [
-   "estimate",
-   "estuary",
-   "stimulation"
+    "destination",
+    "estuary",
+    "stimulation"
   ]
- },
+},
  {
   "word": "interval",
   "pos": "名",

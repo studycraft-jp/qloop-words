@@ -9,19 +9,19 @@
   "example_ja": "彼女はコンクールの前にピアノを習得しようと真剣に努力した。",
   "level": 3,
   "derived": [
-   "earnestly 副 真剣に"
+    "earnestly 副 真剣に"
   ],
   "dj": [
-   "のんきな",
-   "不誠実な",
-   "怒りっぽい"
+    "のんきな",
+    "不誠実な",
+    "怒りっぽい"
   ],
   "de": [
-   "eager",
-   "honest",
-   "ernest"
+    "modest",
+    "honest",
+    "nearest"
   ]
- },
+},
  {
   "word": "eccentric",
   "pos": "形",
@@ -56,16 +56,16 @@
   "level": 2,
   "derived": [],
   "dj": [
-   "消える",
-   "〜を隠す",
-   "〜を叫ぶ"
+    "消える",
+    "〜を隠す",
+    "〜を叫ぶ"
   ],
   "de": [
-   "ego",
-   "eco",
-   "echoic"
+    "ego",
+    "etch",
+    "echoic"
   ]
- },
+},
  {
   "word": "edge",
   "pos": "名",
@@ -189,19 +189,19 @@
   "example_ja": "優れた指導は生徒の科学への関心を高めることができる。",
   "level": 3,
   "derived": [
-   "elevation 名 高さ"
+    "elevation 名 高さ"
   ],
   "dj": [
-   "〜を下げる",
-   "〜を隠す",
-   "〜を集める"
+    "〜を下げる",
+    "〜を隠す",
+    "〜を集める"
   ],
   "de": [
-   "evaluate",
-   "escalate",
-   "eliminate"
+    "evaluate",
+    "excavate",
+    "eliminate"
   ]
- },
+},
  {
   "word": "embark",
   "pos": "動",
@@ -235,19 +235,19 @@
   "example_ja": "技術者は亀裂を検知するため橋に小さなセンサーを埋め込む。",
   "level": 3,
   "derived": [
-   "embedded 形 埋め込まれた"
+    "embedded 形 埋め込まれた"
   ],
   "dj": [
-   "〜を取り除く",
-   "〜を拡大する",
-   "〜を保護する"
+    "〜を取り除く",
+    "〜を拡大する",
+    "〜を保護する"
   ],
   "de": [
-   "embody",
-   "imbed",
-   "embezzle"
+    "embody",
+    "embark",
+    "embezzle"
   ]
- },
+},
  {
   "word": "emblem",
   "pos": "名",
@@ -350,19 +350,19 @@
   "example_ja": "申込用紙に写真を同封してください。",
   "level": 2,
   "derived": [
-   "enclosure 名 同封物"
+    "enclosure 名 同封物"
   ],
   "dj": [
-   "〜を開く",
-   "〜を送る",
-   "〜を破る"
+    "〜を開く",
+    "〜を送る",
+    "〜を破る"
   ],
   "de": [
-   "disclose",
-   "include",
-   "encase"
+    "disclose",
+    "include",
+    "enforce"
   ]
- },
+},
  {
   "word": "encompass",
   "pos": "動",
@@ -440,19 +440,19 @@
   "example_ja": "多くの学生が夏にボランティア活動に従事する。",
   "level": 2,
   "derived": [
-   "engagement 名 婚約"
+    "engagement 名 婚約"
   ],
   "dj": [
-   "〜を避ける",
-   "〜を解雇する",
-   "〜を壊す"
+    "〜を避ける",
+    "〜を解雇する",
+    "〜を壊す"
   ],
   "de": [
-   "enrage",
-   "engross",
-   "gauge"
+    "enrage",
+    "enlarge",
+    "gauge"
   ]
- },
+},
  {
   "word": "engrave",
   "pos": "動",
@@ -509,19 +509,19 @@
   "example_ja": "旅行は他文化への理解を豊かにしてくれる。",
   "level": 3,
   "derived": [
-   "enrichment 名 充実"
+    "enrichment 名 充実"
   ],
   "dj": [
-   "〜を減らす",
-   "〜を汚す",
-   "〜を盗む"
+    "〜を減らす",
+    "〜を汚す",
+    "〜を盗む"
   ],
   "de": [
-   "enroll",
-   "enrage",
-   "enrol"
+    "enroll",
+    "enrage",
+    "enlist"
   ]
- },
+},
  {
   "word": "ensue",
   "pos": "動",
@@ -693,19 +693,19 @@
   "example_ja": "政府は10年以内に貧困を根絶することを目指している。",
   "level": 3,
   "derived": [
-   "eradication 名 根絶"
+    "eradication 名 根絶"
   ],
   "dj": [
-   "〜を広める",
-   "〜を管理する",
-   "〜を助長する"
+    "〜を広める",
+    "〜を管理する",
+    "〜を助長する"
   ],
   "de": [
-   "eradiate",
-   "educate",
-   "eliminate"
+    "radiate",
+    "educate",
+    "evacuate"
   ]
- },
+},
  {
   "word": "erase",
   "pos": "動",
@@ -759,22 +759,22 @@
   "ipa": "/ɝː/",
   "example": "It is human to err, but it is wise to learn from mistakes.",
   "form": "err",
-  "example_ja": "過ちを犯すのは人間だが、失敗から学ぶのは賢明だ。",
+  "example_ja": "人は過ちを犯すものだが、失敗から学ぶのが賢明だ。",
   "level": 3,
   "derived": [
-   "error 名 誤り"
+    "error 名 誤り"
   ],
   "dj": [
-   "正す",
-   "怠ける",
-   "急ぐ"
+    "正す",
+    "怠ける",
+    "急ぐ"
   ],
   "de": [
-   "earn",
-   "era",
-   "ear"
+    "earn",
+    "era",
+    "ear"
   ]
- },
+},
  {
   "word": "errand",
   "pos": "名",
@@ -1058,16 +1058,16 @@
   "level": 1,
   "derived": [],
   "dj": [
-   "〜を売る",
-   "〜を捨てる",
-   "〜を借りる"
+    "〜を売る",
+    "〜を捨てる",
+    "〜を借りる"
   ],
   "de": [
-   "change",
-   "exhaust",
-   "exclaim"
+    "challenge",
+    "exhaust",
+    "exclaim"
   ]
- },
+},
  {
   "word": "excitement",
   "pos": "名",
@@ -1191,19 +1191,19 @@
   "example_ja": "警察はその地域を徹底的に捜索した。",
   "level": 3,
   "derived": [
-   "exhaust 動 使い果たす"
+    "exhaust 動 使い果たす"
   ],
   "dj": [
-   "表面的な",
-   "短期の",
-   "偶然の"
+    "表面的な",
+    "短期の",
+    "偶然の"
   ],
   "de": [
-   "exclusive",
-   "extensive",
-   "exhaustion"
+    "exclusive",
+    "expensive",
+    "exhaustion"
   ]
- },
+},
  {
   "word": "exotic",
   "pos": "形",
@@ -1237,19 +1237,19 @@
   "example_ja": "その会社はオハイオ州の工場の拡張を発表した。",
   "level": 2,
   "derived": [
-   "expand 動 拡大する"
+    "expand 動 拡大する"
   ],
   "dj": [
-   "縮小",
-   "廃止",
-   "移転"
+    "縮小",
+    "廃止",
+    "移転"
   ],
   "de": [
-   "expensive",
-   "extension",
-   "explosion"
+    "expensive",
+    "expedition",
+    "explosion"
   ]
- },
+},
  {
   "word": "expedition",
   "pos": "名",
@@ -1260,19 +1260,19 @@
   "example_ja": "科学者たちは南極への探検隊に加わった。",
   "level": 3,
   "derived": [
-   "expeditious 形 迅速な"
+    "expeditious 形 迅速な"
   ],
   "dj": [
-   "休暇",
-   "会議",
-   "競争"
+    "休暇",
+    "会議",
+    "競争"
   ],
   "de": [
-   "exhibition",
-   "edition",
-   "exploration"
+    "exhibition",
+    "edition",
+    "expectation"
   ]
- },
+},
  {
   "word": "experience",
   "pos": "名",

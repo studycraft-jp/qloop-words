@@ -315,7 +315,7 @@
 ],
 "de": [
 "protest",
-"testify",
+"contest",
 "detest"
 ]
 },
@@ -359,7 +359,7 @@
 ],
 "de": [
 "bolt",
-"boost",
+"boast",
 "blister"
 ]
 },
@@ -400,8 +400,8 @@
 "〜を貯蔵する"
 ],
 "de": [
-"bestir",
-"endow",
+"behold",
+"betray",
 "stow"
 ]
 },
@@ -563,7 +563,7 @@
 "de": [
 "compliment",
 "implement",
-"supplement"
+"complicate"
 ]
 },
 {
@@ -655,7 +655,7 @@
 "de": [
 "console",
 "consult",
-"solidify"
+"constitute"
 ]
 },
 {
@@ -676,7 +676,7 @@
 "〜を引き締める"
 ],
 "de": [
-"restrain",
+"complain",
 "construct",
 "strain"
 ]
@@ -1015,7 +1015,7 @@
 "dj": [
 "〜を我慢する",
 "〜を逃れる",
-"〜を冒険する"
+"〜を授ける"
 ],
 "de": [
 "endure",
@@ -1102,8 +1102,8 @@
 "derived": [],
 "dj": [
 "〜を疑う",
-"〜を侵入する",
-"〜を信頼しない"
+"〜に侵入する",
+"〜に資格を与える"
 ],
 "de": [
 "intrude",
@@ -1220,7 +1220,7 @@
 ],
 "de": [
 "compel",
-"repel",
+"propel",
 "expend"
 ]
 },
@@ -1309,8 +1309,8 @@
 "失敗する"
 ],
 "de": [
-"fill",
-"refill",
+"fumble",
+"flatter",
 "foretell"
 ]
 },
@@ -1799,7 +1799,7 @@
 "de": [
 "perspire",
 "permit",
-"pervade"
+"persuade"
 ]
 },
 {
@@ -1911,7 +1911,7 @@
 ],
 "de": [
 "retain",
-"restrain",
+"refine",
 "remain"
 ]
 },
@@ -1956,7 +1956,7 @@
 "〜を暗記する"
 ],
 "de": [
-"iterate",
+"retaliate",
 "reinforce",
 "recite"
 ]
@@ -2421,8 +2421,8 @@
 "〜を廃止する"
 ],
 "de": [
-"reveal",
-"unfold",
+"unleash",
+"unfasten",
 "unload"
 ]
 },
@@ -2460,7 +2460,7 @@
 "waiver 名 権利放棄"
 ],
 "dj": [
-"〜を手を振る",
+"〜に手を振る",
 "〜を要求する",
 "〜を課す"
 ],

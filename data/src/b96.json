@@ -75,7 +75,7 @@
 "dj": [
 "底",
 "中身",
-"取っ手の模様"
+"取っ手"
 ],
 "de": [
 "rum",
@@ -205,7 +205,7 @@
 ],
 "de": [
 "amused",
-"confused",
+"besieged",
 "refused"
 ]
 },
@@ -247,7 +247,7 @@
 ],
 "de": [
 "corporate",
-"corporeal",
+"cordial",
 "temporal"
 ]
 },
@@ -311,7 +311,7 @@
 "満足"
 ],
 "de": [
-"hysterics",
+"historian",
 "history",
 "hysterical"
 ]
@@ -361,7 +361,7 @@
 {
 "word": "conceit",
 "pos": "名",
-"meaning": "うぬぼれ、自惚れ",
+"meaning": "うぬぼれ、思い上がり",
 "ipa": "/kənˈsiːt/",
 "example": "His conceit made it difficult for him to accept advice from others.",
 "form": "conceit",
@@ -441,7 +441,7 @@
 "de": [
 "sumptuous",
 "prosperous",
-"presuming"
+"presidential"
 ]
 },
 {
@@ -460,7 +460,7 @@
 "〜を測る"
 ],
 "de": [
-"appoint",
+"avoid",
 "annoy",
 "point"
 ]
@@ -701,7 +701,7 @@
 "de": [
 "heroism",
 "hypnotism",
-"hinduism"
+"humanism"
 ]
 },
 {
@@ -711,7 +711,7 @@
 "ipa": "/ˌmɪljəˈner/",
 "example": "He became a millionaire by selling his software company.",
 "form": "millionaire",
-"example_ja": "彼はソフトウェア会社を売却して億万長者になった。",
+"example_ja": "彼はソフトウェア会社を売却して百万長者になった。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -720,7 +720,7 @@
 "大学生"
 ],
 "de": [
-"billionaire",
+"questionnaire",
 "missionary",
 "millennium"
 ]
@@ -932,7 +932,7 @@
 "安全な"
 ],
 "de": [
-"antique",
+"antibiotic",
 "antiquity",
 "anticipated"
 ]
@@ -955,7 +955,7 @@
 "無名の"
 ],
 "de": [
-"prominent",
+"preemptive",
 "imminent",
 "permanent"
 ]
@@ -1043,7 +1043,7 @@
 "de": [
 "hardhearted",
 "hardhanded",
-"headstrong"
+"hardworking"
 ]
 },
 {
@@ -1084,7 +1084,7 @@
 ],
 "de": [
 "nutrition",
-"nutritious",
+"primitive",
 "native"
 ]
 },
@@ -1125,7 +1125,7 @@
 "背後に"
 ],
 "de": [
-"far",
+"ajar",
 "afraid",
 "affair"
 ]
@@ -1452,7 +1452,7 @@
 "陽気な"
 ],
 "de": [
-"lifeless",
+"reckless",
 "restless",
 "listen"
 ]
@@ -1583,7 +1583,7 @@
 ],
 "de": [
 "somewhere",
-"nowhere",
+"anytime",
 "anyhow"
 ]
 },
@@ -1606,7 +1606,7 @@
 ],
 "de": [
 "treasure",
-"lecherous",
+"ludicrous",
 "treachery"
 ]
 },
@@ -1649,7 +1649,7 @@
 "de": [
 "hospitable",
 "inhospitality",
-"uninhabitable"
+"inheritable"
 ]
 },
 {
@@ -2093,7 +2093,7 @@
 "ipa": "/ədˈmaɪrər/",
 "example": "She has many admirers among the young writers of the city.",
 "form": "admirers",
-"example_ja": "彼女には市内の若い作家たちの崇拝者が大勢いる。",
+"example_ja": "市内の若い作家たちの中には、彼女の崇拝者が大勢いる。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -2114,7 +2114,7 @@
 "ipa": "/paɪnt/",
 "example": "He drank a pint of milk with his breakfast every morning.",
 "form": "pint",
-"example_ja": "彼は毎朝、朝食にパイントのミルクを1杯飲んだ。",
+"example_ja": "彼は毎朝、朝食に1パイントの牛乳を飲んだ。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -2491,7 +2491,7 @@
 ],
 "de": [
 "elope",
-"prolong",
+"elevate",
 "elegant"
 ]
 },
@@ -2946,7 +2946,7 @@
 "dj": [
 "終曲",
 "独奏",
-"間奏の拍手"
+"伴奏"
 ],
 "de": [
 "adventure",
@@ -3060,7 +3060,7 @@
 "de": [
 "calculate",
 "miscarry",
-"miscount"
+"misplace"
 ]
 },
 {
@@ -3490,7 +3490,7 @@
 "de": [
 "lead",
 "loud",
-"rude"
+"lend"
 ]
 },
 {
@@ -3531,7 +3531,7 @@
 ],
 "de": [
 "snapshot",
-"backpack",
+"kidnap",
 "napkin"
 ]
 },
@@ -3850,7 +3850,7 @@
 ],
 "de": [
 "sayings",
-"savages",
+"servings",
 "sewing"
 ]
 },
@@ -4043,7 +4043,7 @@
 ],
 "de": [
 "puncture",
-"junction",
+"conjecture",
 "structure"
 ]
 },
@@ -4237,7 +4237,7 @@
 "de": [
 "skip",
 "skin",
-"slid"
+"slit"
 ]
 },
 {
@@ -4387,7 +4387,7 @@
 ],
 "de": [
 "handout",
-"hideaway",
+"hideous",
 "lookout"
 ]
 },
@@ -4509,7 +4509,7 @@
 "ipa": "/ɪkˈskluːsɪvli/",
 "example": "This club is open exclusively to members and their guests.",
 "form": "exclusively",
-"example_ja": "このクラブは会員とその同伴者だけにもっぱら開放されている。",
+"example_ja": "このクラブはもっぱら会員とその同伴者のために開放されている。",
 "level": 3,
 "derived": [
 "exclusive 形 独占的な"
@@ -4587,7 +4587,7 @@
 "de": [
 "superior",
 "independent",
-"intendant"
+"superficial"
 ]
 },
 {
@@ -5071,7 +5071,7 @@
 {
 "word": "feign",
 "pos": "動",
-"meaning": "〜をふりをする、〜を装う",
+"meaning": "〜のふりをする、〜を装う",
 "ipa": "/feɪn/",
 "example": "He feigned illness so that he could stay home from school.",
 "form": "feigned",
@@ -5365,7 +5365,7 @@
 "de": [
 "guide",
 "guile",
-"disguise"
+"guess"
 ]
 },
 {

@@ -318,7 +318,7 @@
 ],
 "de": [
 "directory",
-"trajectories",
+"territory",
 "inventory"
 ]
 },
@@ -340,7 +340,7 @@
 "原告"
 ],
 "de": [
-"moderator",
+"editor",
 "mediocre",
 "meditator"
 ]
@@ -364,7 +364,7 @@
 ],
 "de": [
 "security",
-"obscene",
+"scarcity",
 "curiosity"
 ]
 },
@@ -948,7 +948,7 @@
 "de": [
 "credibility",
 "essentials",
-"residentials"
+"residents"
 ]
 },
 {
@@ -1339,7 +1339,7 @@
 ],
 "de": [
 "listen",
-"glitter",
+"glimpse",
 "christen"
 ]
 },
@@ -1513,7 +1513,7 @@
 ],
 "de": [
 "bossy",
-"glassy",
+"glossary",
 "mossy"
 ]
 },
@@ -1772,9 +1772,9 @@
 "歓声"
 ],
 "de": [
-"overtone",
+"overturn",
 "undertake",
-"undertow"
+"understate"
 ]
 },
 {
@@ -1835,7 +1835,7 @@
 "退屈な"
 ],
 "de": [
-"comic",
+"cosmic",
 "chemical",
 "economical"
 ]
@@ -1857,7 +1857,7 @@
 ],
 "de": [
 "chew",
-"escape",
+"escalate",
 "screw"
 ]
 },
@@ -2074,7 +2074,7 @@
 "〜を設立する"
 ],
 "de": [
-"upset",
+"offset",
 "bestow",
 "reset"
 ]
@@ -2223,7 +2223,7 @@
 "緊張した"
 ],
 "de": [
-"foggy",
+"greedy",
 "froggy",
 "soggy"
 ]
@@ -3076,7 +3076,7 @@
 "dj": [
 "首都",
 "港",
-"司令部の本部"
+"司令部"
 ],
 "de": [
 "outcast",
@@ -3188,9 +3188,9 @@
 "すばらしい"
 ],
 "de": [
-"tremendous",
-"horrible",
-"stupendous"
+"horizontal",
+"stupendous",
+"hazardous"
 ]
 },
 {
@@ -3209,9 +3209,9 @@
 "〜を固定する"
 ],
 "de": [
-"counteract",
+"counterfeit",
 "imbalance",
-"outbalance"
+"counterpart"
 ]
 },
 {
@@ -3275,7 +3275,7 @@
 ],
 "de": [
 "allure",
-"luring",
+"assuring",
 "alarming"
 ]
 },
@@ -3362,7 +3362,7 @@
 "de": [
 "population",
 "overproduction",
-"overcrowding"
+"overestimation"
 ]
 },
 {
@@ -4053,7 +4053,7 @@
 ],
 "de": [
 "mutiny",
-"titillate",
+"mutter",
 "mutate"
 ]
 },
@@ -4096,7 +4096,7 @@
 "de": [
 "shipment",
 "shipyard",
-"wreck"
+"workshop"
 ]
 },
 {
@@ -4136,7 +4136,7 @@
 "燃料"
 ],
 "de": [
-"clothes",
+"loathing",
 "cloth",
 "closing"
 ]
@@ -4157,7 +4157,7 @@
 "後悔"
 ],
 "de": [
-"outbreak",
+"outskirts",
 "outcast",
 "outset"
 ]
@@ -4438,7 +4438,7 @@
 "〜を摘む"
 ],
 "de": [
-"tramp",
+"tremble",
 "ample",
 "crumple"
 ]
@@ -4566,7 +4566,7 @@
 "休息"
 ],
 "de": [
-"onset",
+"onlooker",
 "slaughter",
 "outlaw"
 ]
@@ -4865,8 +4865,8 @@
 ],
 "de": [
 "hereafter",
-"thereby",
-"hereto"
+"heredity",
+"nearby"
 ]
 },
 {
@@ -5107,7 +5107,7 @@
 "de": [
 "dull",
 "dollar",
-"dolly"
+"dolphin"
 ]
 },
 {
@@ -5174,7 +5174,7 @@
 "de": [
 "enclosure",
 "closure",
-"exposure"
+"composure"
 ]
 },
 {
@@ -5394,7 +5394,7 @@
 "de": [
 "operation",
 "optional",
-"operative"
+"operator"
 ]
 }
 ]

@@ -299,16 +299,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "全体",
-   "基礎",
-   "複製"
+    "全体",
+    "基礎",
+    "複製"
   ],
   "de": [
-   "remainder",
-   "tenant",
-   "regiment"
+    "remedy",
+    "tenant",
+    "regiment"
   ]
- },
+},
  {
   "word": "remote",
   "pos": "形",
@@ -434,19 +434,19 @@
   "example_ja": "チームはけがをしたゴールキーパーの代わりの選手を必要としていた。",
   "level": 2,
   "derived": [
-   "replace 動 〜に取って代わる"
+    "replace 動 〜に取って代わる"
   ],
   "dj": [
-   "補欠の欠点",
-   "改善案",
-   "返品"
+    "退場",
+    "改善案",
+    "返品"
   ],
   "de": [
-   "placement",
-   "refinement",
-   "requirement"
+    "placement",
+    "refinement",
+    "requirement"
   ]
- },
+},
  {
   "word": "representative",
   "pos": "名",
@@ -457,19 +457,19 @@
   "example_ja": "各クラスは生徒会に参加する代表者を選んだ。",
   "level": 2,
   "derived": [
-   "represent 動 〜を代表する"
+    "represent 動 〜を代表する"
   ],
   "dj": [
-   "傍観者",
-   "創設者",
-   "批評家"
+    "傍観者",
+    "創設者",
+    "批評家"
   ],
   "de": [
-   "presentative",
-   "relative",
-   "narrative"
+    "preservative",
+    "relative",
+    "narrative"
   ]
- },
+},
  {
   "word": "reproach",
   "pos": "名",
@@ -836,16 +836,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "平らな",
-   "なだらかな",
-   "砂地の"
+    "平らな",
+    "なだらかな",
+    "砂地の"
   ],
   "de": [
-   "ragged",
-   "rigid",
-   "rugby"
+    "rusted",
+    "rigid",
+    "rugby"
   ]
- },
+},
  {
   "word": "rating",
   "pos": "名",
@@ -903,16 +903,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "疲労",
-   "混乱",
-   "遅延"
+    "疲労",
+    "混乱",
+    "遅延"
   ],
   "de": [
-   "greediness",
-   "steadiness",
-   "willingness"
+    "greediness",
+    "steadiness",
+    "laziness"
   ]
- },
+},
  {
   "word": "rear",
   "pos": "名",
@@ -988,19 +988,19 @@
   "example_ja": "彼女は怒りを抑え、客に冷静に話しかけた。",
   "level": 3,
   "derived": [
-   "repression 名 抑圧"
+    "repression 名 抑圧"
   ],
   "dj": [
-   "〜を表に出す",
-   "〜を増大させる",
-   "〜を記録する"
+    "〜を表に出す",
+    "〜を増大させる",
+    "〜を記録する"
   ],
   "de": [
-   "express",
-   "impress",
-   "suppress"
+    "express",
+    "impress",
+    "compress"
   ]
- },
+},
  {
   "word": "reprimand",
   "pos": "動",
@@ -1215,16 +1215,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "〜を眠らせる",
-   "〜を落胆させる",
-   "〜を解散させる"
+    "〜を眠らせる",
+    "〜を落胆させる",
+    "〜を解散させる"
   ],
   "de": [
-   "arouse",
-   "rough",
-   "rinse"
+    "browse",
+    "rough",
+    "rinse"
   ]
- },
+},
  {
   "word": "rowdy",
   "pos": "形",
@@ -1236,16 +1236,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "礼儀正しい",
-   "内気な",
-   "疲れ果てた"
+    "礼儀正しい",
+    "内気な",
+    "疲れ果てた"
   ],
   "de": [
-   "rough",
-   "ready",
-   "rowing"
+    "cloudy",
+    "ready",
+    "rowing"
   ]
- },
+},
  {
   "word": "rudimentary",
   "pos": "形",
@@ -1256,19 +1256,19 @@
   "example_ja": "彼はコンピューターのプログラミングについて初歩的な知識しかない。",
   "level": 3,
   "derived": [
-   "rudiment 名 基礎"
+    "rudiment 名 基礎"
   ],
   "dj": [
-   "高度な",
-   "専門的な",
-   "実用的な"
+    "高度な",
+    "専門的な",
+    "実用的な"
   ],
   "de": [
-   "elementary",
-   "complimentary",
-   "documentary"
+    "sedimentary",
+    "complimentary",
+    "documentary"
   ]
- },
+},
  {
   "word": "rupture",
   "pos": "名",
@@ -1342,19 +1342,19 @@
   "example_ja": "新しい部長は若い職員の意見に耳を傾ける姿勢がある。",
   "level": 3,
   "derived": [
-   "reception 名 歓迎"
+    "reception 名 歓迎"
   ],
   "dj": [
-   "敵対的な",
-   "無関心な",
-   "批判的な"
+    "敵対的な",
+    "無関心な",
+    "批判的な"
   ],
   "de": [
-   "perceptive",
-   "deceptive",
-   "exceptive"
+    "deceptive",
+    "repetitive",
+    "selective"
   ]
- },
+},
  {
   "word": "reciprocal",
   "pos": "形",

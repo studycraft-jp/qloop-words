@@ -300,22 +300,22 @@
   "ipa": "/prɪˈzaɪd/",
   "example": "The senior judge presided over the trial for three weeks.",
   "form": "presided",
-  "example_ja": "その上級判事が裁判の裁判長を務めた。",
+  "example_ja": "その上級判事が3週間にわたって裁判の裁判長を務めた。",
   "level": 3,
   "derived": [
-   "presidency 名 大統領職"
+    "presidency 名 大統領職"
   ],
   "dj": [
-   "〜に出席する",
-   "〜に反対する",
-   "〜を傍聴する"
+    "〜に出席する",
+    "〜に反対する",
+    "〜を傍聴する"
   ],
   "de": [
-   "attend",
-   "oppose",
-   "observe"
+    "attend",
+    "oppose",
+    "observe"
   ]
- },
+},
  {
   "word": "procure",
   "pos": "動",
@@ -346,22 +346,22 @@
   "ipa": "/proʊˈkleɪm/",
   "example": "The new king was proclaimed in front of a large crowd.",
   "form": "proclaimed",
-  "example_ja": "新国王は大勢の群衆の前で宣言された。",
+  "example_ja": "大勢の群衆の前で、新国王の即位が宣言された。",
   "level": 3,
   "derived": [
-   "proclamation 名 宣言"
+    "proclamation 名 宣言"
   ],
   "dj": [
-   "〜を否定する",
-   "〜をささやく",
-   "〜を隠す"
+    "〜を否定する",
+    "〜をささやく",
+    "〜を隠す"
   ],
   "de": [
-   "deny",
-   "whisper",
-   "conceal"
+    "deny",
+    "whisper",
+    "conceal"
   ]
- },
+},
  {
   "word": "precedent",
   "pos": "名",

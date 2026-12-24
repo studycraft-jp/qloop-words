@@ -322,7 +322,7 @@
 "ipa": "/kənˈgrætʃəˌleɪt/",
 "example": "Everyone congratulated her on winning the speech contest.",
 "form": "congratulated",
-"example_ja": "スピーチコンテストでの優勝を皆が彼女に祝福した。",
+"example_ja": "スピーチコンテストで優勝した彼女を皆が祝福した。",
 "level": 1,
 "derived": [
 "congratulation 名 祝い"
@@ -569,7 +569,7 @@
 "ipa": "/ˈkɔːrpərət/",
 "example": "Many corporate leaders now strongly support environmental protection.",
 "form": "corporate",
-"example_ja": "今や多くの企業の指導者が環境保護を支持している。",
+"example_ja": "今や多くの企業の指導者が環境保護を強く支持している。",
 "level": 2,
 "derived": [
 "corporation 名 企業"
@@ -641,8 +641,8 @@
 "derived": [],
 "dj": [
 "汚れ",
-"穴埋め",
-"継ぎ目なし"
+"継ぎ目",
+"出っ張り"
 ],
 "de": [
 "crash",
@@ -713,7 +713,7 @@
 ],
 "de": [
 "critical",
-"criticism",
+"antique",
 "technique"
 ]
 },
@@ -840,9 +840,9 @@
 "精巧な"
 ],
 "de": [
-"troublesome",
+"wholesome",
 "handsome",
-"burdensome"
+"awesome"
 ]
 },
 {
@@ -951,7 +951,7 @@
 "偶然"
 ],
 "de": [
-"circle",
+"bicycle",
 "cyclone",
 "recycle"
 ]
@@ -1215,7 +1215,7 @@
 "要約"
 ],
 "de": [
-"comment",
+"cemetery",
 "commodity",
 "complimentary"
 ]
@@ -1271,7 +1271,7 @@
 "ipa": "/kəmˈpɛrətɪv/",
 "example": "She is studying comparative literature at a university in Tokyo.",
 "form": "comparative",
-"example_ja": "彼女は大学で比較文学を学んでいる。",
+"example_ja": "彼女は東京の大学で比較文学を学んでいる。",
 "level": 2,
 "derived": [
 "comparatively 副 比較的"
@@ -1548,7 +1548,7 @@
 "警備員"
 ],
 "de": [
-"carrier",
+"barrier",
 "courtier",
 "career"
 ]
@@ -1592,7 +1592,7 @@
 "蒸発"
 ],
 "de": [
-"erosion",
+"explosion",
 "conversion",
 "collision"
 ]

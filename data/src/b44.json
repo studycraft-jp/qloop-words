@@ -32,7 +32,7 @@
 "example_ja": "現代の戦争は情報と先端技術に大きく依存している。",
 "level": 3,
 "derived": [
-"welfare 名 福祉"
+"war 名 戦争"
 ],
 "dj": [
 "軍備、兵器",
@@ -41,7 +41,7 @@
 ],
 "de": [
 "welfare",
-"wayfare",
+"airfare",
 "warrant"
 ]
 },
@@ -515,7 +515,7 @@
 "de": [
 "detergent",
 "determinant",
-"deterrence"
+"detector"
 ]
 },
 {
@@ -654,7 +654,7 @@
 "de": [
 "recognition",
 "reconstruction",
-"conciliation"
+"recreation"
 ]
 },
 {
@@ -873,7 +873,7 @@
 "territory 名 領土"
 ],
 "dj": [
-"地域の",
+"季節の",
 "国際的な",
 "文化的な"
 ],
@@ -1279,12 +1279,12 @@
 "level": 3,
 "derived": [],
 "dj": [
-"自殺",
+"民族自決",
 "農薬",
 "民族移住"
 ],
 "de": [
-"suicide",
+"genetics",
 "pesticide",
 "homicide"
 ]
@@ -1422,7 +1422,7 @@
 "de": [
 "display",
 "misplace",
-"replace"
+"displease"
 ]
 },
 {
@@ -1826,7 +1826,7 @@
 "de": [
 "overlook",
 "overcome",
-"overturn"
+"overflow"
 ]
 },
 {
@@ -1929,7 +1929,7 @@
 "derived": [],
 "dj": [
 "〜を復興させる",
-"〜を略奪する",
+"〜を防衛する",
 "〜を占領する"
 ],
 "de": [
@@ -1951,7 +1951,7 @@
 "plunder 名 略奪"
 ],
 "dj": [
-"〜を放火する",
+"〜に放火する",
 "〜を破壊する",
 "〜を護衛する"
 ],
@@ -2275,7 +2275,7 @@
 ],
 "de": [
 "pessimism",
-"specifism",
+"favoritism",
 "patriotism"
 ]
 },
@@ -2358,7 +2358,7 @@
 "example_ja": "戦時中は、誰もが十分に食べられるよう食料は厳しく配給制だった。",
 "level": 2,
 "derived": [
-"peacetime 名 平時"
+"war 名 戦争"
 ],
 "dj": [
 "平時",
@@ -2412,7 +2412,7 @@
 "独立した"
 ],
 "de": [
-"alleyed",
+"alloyed",
 "applied",
 "allowed"
 ]

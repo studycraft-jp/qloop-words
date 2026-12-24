@@ -902,7 +902,7 @@
 "de": [
 "acquire",
 "require",
-"enquire"
+"inspire"
 ]
 },
 {
@@ -1735,7 +1735,7 @@
 "ipa": "/ˈʌtərəns/",
 "example": "Every utterance of the politician was carefully recorded.",
 "form": "utterance",
-"example_ja": "その政治家のあらゆる発言が丁重に記録された。",
+"example_ja": "その政治家のあらゆる発言が注意深く記録された。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -1785,11 +1785,11 @@
 "dj": [
 "聞き流す",
 "録音する",
-"耳を傾けて称賛する"
+"大声で話す"
 ],
 "de": [
 "landscape",
-"overhear",
+"teardrop",
 "backdrop"
 ]
 },
@@ -1853,7 +1853,7 @@
 "冷静な"
 ],
 "de": [
-"speechful",
+"sleepless",
 "restless",
 "breathless"
 ]
@@ -2208,7 +2208,7 @@
 "derived": [],
 "dj": [
 "地図",
-"暗証印",
+"印鑑",
 "合図"
 ],
 "de": [

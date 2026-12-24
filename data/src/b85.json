@@ -18,7 +18,7 @@
 "〜を単純化する"
 ],
 "de": [
-"unite",
+"purify",
 "unlock",
 "unfold"
 ]
@@ -140,7 +140,7 @@
 "de": [
 "unfavorable",
 "familiar",
-"unfamous"
+"unfaithful"
 ]
 },
 {
@@ -210,7 +210,7 @@
 "不適切な"
 ],
 "de": [
-"unusual",
+"unconscious",
 "uncomfortable",
 "community"
 ]
@@ -224,9 +224,7 @@
 "form": "underline",
 "example_ja": "答える前に、文章中の重要語に下線を引いてください。",
 "level": 2,
-"derived": [
-"underlying 形 根底にある"
-],
+"derived": [],
 "dj": [
 "〜を消す",
 "〜を要約する",
@@ -321,7 +319,7 @@
 "undertake 動 〜を引き受ける"
 ],
 "dj": [
-"保証",
+"成功",
 "失敗",
 "休暇"
 ],
@@ -445,7 +443,7 @@
 "有益な"
 ],
 "de": [
-"unintentional",
+"unlimited",
 "unattended",
 "uninterested"
 ]
@@ -565,7 +563,7 @@
 "de": [
 "unlock",
 "unload",
-"unwrap"
+"repack"
 ]
 },
 {
@@ -588,7 +586,7 @@
 ],
 "de": [
 "unpleased",
-"unpleasing",
+"unplanned",
 "pleasant"
 ]
 },
@@ -613,7 +611,7 @@
 "de": [
 "unreliable",
 "unrealistic",
-"unreasoning"
+"unrelated"
 ]
 },
 {
@@ -660,7 +658,7 @@
 "de": [
 "unseemly",
 "unsure",
-"unscene"
+"unspoken"
 ]
 },
 {
@@ -684,7 +682,7 @@
 "de": [
 "unstoppable",
 "unsuitable",
-"unsettled"
+"unstated"
 ]
 },
 {
@@ -706,7 +704,7 @@
 "無責任な"
 ],
 "de": [
-"unsuccessive",
+"successive",
 "unsatisfactory",
 "unsuitable"
 ]
@@ -822,7 +820,7 @@
 "〜を無効にする"
 ],
 "de": [
-"upgrade",
+"uplift",
 "upload",
 "undo"
 ]
@@ -941,7 +939,7 @@
 "de": [
 "agency",
 "urge",
-"emergency"
+"insurgency"
 ]
 },
 {
@@ -1029,7 +1027,7 @@
 "最新の"
 ],
 "de": [
-"upmost",
+"upcoming",
 "outmost",
 "almost"
 ]
@@ -1053,7 +1051,7 @@
 ],
 "de": [
 "unload",
-"unveil",
+"unlearn",
 "unwrap"
 ]
 },
@@ -1100,7 +1098,7 @@
 "急な"
 ],
 "de": [
-"unequal",
+"uneasy",
 "unseen",
 "unfair"
 ]
@@ -1145,7 +1143,7 @@
 ],
 "de": [
 "unwrap",
-"uncover",
+"unleash",
 "travel"
 ]
 },
@@ -1167,9 +1165,9 @@
 "〜を定住させる"
 ],
 "de": [
-"upset",
+"unseat",
 "unleash",
-"unsealed"
+"unseal"
 ]
 },
 {
@@ -1214,8 +1212,8 @@
 ],
 "de": [
 "uprising",
-"outcry",
-"upset"
+"uproot",
+"upright"
 ]
 },
 {
@@ -1325,8 +1323,8 @@
 ],
 "de": [
 "umpire",
-"brella",
-"unbrella"
+"ambulance",
+"number"
 ]
 },
 {
@@ -1349,7 +1347,7 @@
 "de": [
 "biased",
 "unbalanced",
-"unbiassed"
+"unbroken"
 ]
 },
 {
@@ -1371,9 +1369,9 @@
 "有望な"
 ],
 "de": [
-"unclear",
+"unclean",
 "uncommon",
-"unsure"
+"certain"
 ]
 },
 {
@@ -1395,7 +1393,7 @@
 "単純な"
 ],
 "de": [
-"uncertain",
+"unclean",
 "nuclear",
 "unseen"
 ]
@@ -1627,9 +1625,9 @@
 "記録された"
 ],
 "de": [
-"unnoticeable",
-"unseen",
-"unnamed"
+"unnamed",
+"unannounced",
+"untouched"
 ]
 },
 {

@@ -8,9 +8,7 @@
 "form": "plaintiff",
 "example_ja": "原告は、その会社が安全規則を無視していたと主張した。",
 "level": 3,
-"derived": [
-"defendant 名 被告"
-],
+"derived": [],
 "dj": [
 "被告",
 "証人",
@@ -997,7 +995,7 @@
 ],
 "dj": [
 "合意",
-"同意",
+"下降",
 "忠誠"
 ],
 "de": [
@@ -1111,7 +1109,7 @@
 ],
 "de": [
 "community",
-"impunity",
+"humility",
 "unity"
 ]
 },
@@ -1294,7 +1292,7 @@
 ],
 "de": [
 "fringe",
-"impinge",
+"cringe",
 "enrage"
 ]
 },
@@ -1524,7 +1522,7 @@
 "〜を帰化させる"
 ],
 "de": [
-"franchise",
+"enforce",
 "enhance",
 "enchant"
 ]
@@ -1664,7 +1662,7 @@
 "de": [
 "interrupt",
 "integrate",
-"investigate"
+"interpret"
 ]
 },
 {
@@ -2065,7 +2063,7 @@
 "constitution 名 憲法"
 ],
 "dj": [
-"体質の",
+"経済上の",
 "制度上の",
 "国際的な"
 ],
@@ -2408,16 +2406,16 @@
 "example_ja": "警察はその死を殺人事件として扱っている。",
 "level": 3,
 "derived": [
-"suicide 名 自殺"
+"homicidal 形 殺人の"
 ],
 "dj": [
-"自殺",
+"窃盗",
 "誘拐",
 "暴行"
 ],
 "de": [
 "pesticide",
-"suicide",
+"hurricane",
 "homestead"
 ]
 },

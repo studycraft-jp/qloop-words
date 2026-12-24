@@ -67,7 +67,7 @@
 {
 "word": "nutshell",
 "pos": "名",
-"meaning": "ナッツの殻",
+"meaning": "ナッツの殻、(in a 〜 で)ひとことで言えば",
 "ipa": "/ˈnʌtʃel/",
 "example": "To put it in a nutshell, the project was a complete success.",
 "form": "nutshell",
@@ -132,7 +132,7 @@
 {
 "word": "groove",
 "pos": "名",
-"meaning": "溝、(型にはまった)決まった型",
+"meaning": "溝、決まりきったやり方",
 "ipa": "/ɡruːv/",
 "example": "The wheel fits into a narrow groove cut into the metal rail.",
 "form": "groove",
@@ -203,7 +203,7 @@
 "level": 3,
 "derived": [],
 "dj": [
-"〜を暗示しない",
+"〜を否定する",
 "〜を祝う",
 "〜を悼む"
 ],
@@ -729,8 +729,8 @@
 ],
 "de": [
 "underline",
-"underlie",
-"underwrite"
+"undergo",
+"undermine"
 ]
 },
 {
@@ -749,7 +749,7 @@
 "〜を要求する"
 ],
 "de": [
-"forego",
+"forage",
 "forge",
 "forget"
 ]
@@ -901,7 +901,7 @@
 ],
 "de": [
 "sculptor",
-"sculpture",
+"scalp",
 "script"
 ]
 },
@@ -996,7 +996,7 @@
 "ipa": "/əbˈzɔːrbɪŋ/",
 "example": "The novel was so absorbing that I read it in one night.",
 "form": "absorbing",
-"example_ja": "その小説はとても夢中にさせるので、一晩で読み終えた。",
+"example_ja": "その小説はとても引き込まれるもので、私は一晩で読み終えた。",
 "level": 3,
 "derived": [],
 "dj": [
@@ -1093,7 +1093,7 @@
 "de": [
 "pernicious",
 "prestigious",
-"auspicious"
+"precarious"
 ]
 },
 {
@@ -1219,7 +1219,7 @@
 "休暇"
 ],
 "de": [
-"lockout",
+"locker",
 "locksmith",
 "lowdown"
 ]
@@ -1676,7 +1676,7 @@
 "de": [
 "concentrate",
 "prostrate",
-"procreate"
+"proliferate"
 ]
 },
 {
@@ -2307,7 +2307,7 @@
 "ipa": "/ˈreɡjələtɔːri/",
 "example": "A regulatory agency checks that food companies follow safety rules.",
 "form": "regulatory",
-"example_ja": "規制機関が食品会社が安全規則を守っているか検査している。",
+"example_ja": "規制機関は、食品会社が安全規則を守っているかを検査している。",
 "level": 3,
 "derived": [
 "regulate 動 〜を規制する"
@@ -2381,7 +2381,7 @@
 "古い"
 ],
 "de": [
-"pretentious",
+"contentious",
 "ambitious",
 "ostensibly"
 ]
@@ -2423,7 +2423,7 @@
 "〜を省略する"
 ],
 "de": [
-"underline",
+"undergo",
 "undertake",
 "underrate"
 ]
@@ -2529,7 +2529,7 @@
 ],
 "de": [
 "flinch",
-"cinch",
+"pinch",
 "clench"
 ]
 },
@@ -2572,7 +2572,7 @@
 "用心深い"
 ],
 "de": [
-"jovian",
+"juvenile",
 "vial",
 "royal"
 ]
@@ -2795,8 +2795,8 @@
 ],
 "de": [
 "renovate",
-"reinvigorate",
-"regenerate"
+"reiterate",
+"renounce"
 ]
 },
 {
@@ -2987,9 +2987,9 @@
 "刑務所"
 ],
 "de": [
-"market",
 "marketing",
-"workplace"
+"workplace",
+"commonplace"
 ]
 },
 {
@@ -3285,7 +3285,7 @@
 "行進"
 ],
 "de": [
-"motley",
+"motel",
 "medal",
 "meddle"
 ]
@@ -3416,7 +3416,7 @@
 ],
 "de": [
 "demeanor",
-"misconduct",
+"misfortune",
 "mishap"
 ]
 },
@@ -3543,7 +3543,7 @@
 "de": [
 "epithet",
 "paragraph",
-"epigraph"
+"epilogue"
 ]
 },
 {
@@ -3587,7 +3587,7 @@
 "de": [
 "eruption",
 "corruption",
-"interruption"
+"description"
 ]
 },
 {
@@ -4165,7 +4165,7 @@
 ],
 "de": [
 "luminous",
-"numerous",
+"volcanic",
 "volunteer"
 ]
 },
@@ -4204,7 +4204,7 @@
 ],
 "dj": [
 "〜を阻止する",
-"〜を警告する",
+"〜に警告する",
 "〜を罰する"
 ],
 "de": [
@@ -4273,7 +4273,7 @@
 "寛大な"
 ],
 "de": [
-"deceptive",
+"delightful",
 "doubtful",
 "dreadful"
 ]
@@ -4680,7 +4680,7 @@
 "de": [
 "simmer",
 "shiver",
-"glimmer"
+"shatter"
 ]
 },
 {
@@ -5107,8 +5107,8 @@
 ],
 "de": [
 "obtuse",
-"abstract",
-"obscure"
+"abstain",
+"absurd"
 ]
 },
 {
@@ -5237,7 +5237,7 @@
 "dj": [
 "〜を破棄する",
 "〜を翻訳する",
-"〜を署名する"
+"〜に署名する"
 ],
 "de": [
 "collapse",

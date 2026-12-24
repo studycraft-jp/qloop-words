@@ -131,7 +131,7 @@
 "meaning": "〜に適している",
 "ipa": "",
 "example": "This water is not fit for drinking.",
-"form": "is not fit for",
+"form": "fit for",
 "example_ja": "この水は飲用には適していない。",
 "level": 2,
 "derived": [],
@@ -164,7 +164,7 @@
 "de": [
 "be devoted to",
 "be about to",
-"be subject to"
+"be opposed to"
 ]
 },
 {
@@ -656,7 +656,7 @@
 "meaning": "〜したい気分である",
 "ipa": "",
 "example": "I am not in the mood for a long movie tonight.",
-"form": "am not in the mood for",
+"form": "in the mood for",
 "example_ja": "今夜は長い映画を見る気分ではない。",
 "level": 1,
 "derived": [],
@@ -1482,7 +1482,7 @@
 "dj": [
 "進歩を妨げている",
 "進歩を遂げた",
-"〜を進行役として務める"
+"進行役を務めている"
 ],
 "de": [
 "be on duty",
@@ -1649,7 +1649,7 @@
 "derived": [],
 "dj": [
 "形が整っている",
-"変形している",
+"形をまねている",
 "体型を気にしている"
 ],
 "de": [

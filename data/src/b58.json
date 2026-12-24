@@ -422,7 +422,7 @@
 "word": "stern",
 "pos": "形",
 "meaning": "厳格な、厳しい",
-"ipa": "/stɝːn/",
+"ipa": "/stɜːrn/",
 "example": "The stern teacher never allowed students to talk during class.",
 "form": "stern",
 "example_ja": "その厳格な先生は授業中の私語を決して許さなかった。",
@@ -550,7 +550,7 @@
 ],
 "de": [
 "imminent",
-"prominent",
+"permanent",
 "immanent"
 ]
 },
@@ -1426,7 +1426,7 @@
 "dj": [
 "縁起のよい",
 "穏やかな",
-"重苦しくない"
+"ありふれた"
 ],
 "de": [
 "omnivorous",
@@ -1943,7 +1943,7 @@
 "皮肉な"
 ],
 "de": [
-"empathetic",
+"systematic",
 "synthetic",
 "pathetic"
 ]

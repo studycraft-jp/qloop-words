@@ -164,9 +164,7 @@
 "form": "nephew",
 "example_ja": "甥は毎年夏に私たちを訪ね、川で泳ぐのが大好きだ。",
 "level": 2,
-"derived": [
-"niece 名 姪"
-],
+"derived": [],
 "dj": [
 "従兄弟",
 "孫",
@@ -519,7 +517,7 @@
 "料理人"
 ],
 "de": [
-"nurse",
+"granny",
 "nursery",
 "nappy"
 ]
@@ -540,8 +538,8 @@
 "エプロン"
 ],
 "de": [
-"napping",
-"nipkin",
+"knapsack",
+"nap",
 "pumpkin"
 ]
 },
@@ -607,7 +605,7 @@
 "de": [
 "genesis",
 "nuisance",
-"enemy"
+"emphasis"
 ]
 },
 {
@@ -692,7 +690,7 @@
 ],
 "de": [
 "mobility",
-"nobleness",
+"novelty",
 "ability"
 ]
 },
@@ -755,7 +753,7 @@
 ],
 "de": [
 "nonsense",
-"negligent",
+"nonexistent",
 "insolent"
 ]
 },
@@ -820,7 +818,7 @@
 ],
 "de": [
 "punishment",
-"nutrition",
+"astonishment",
 "establishment"
 ]
 },
@@ -882,7 +880,7 @@
 ],
 "dj": [
 "〜を更新する",
-"〜を署名する",
+"〜に署名する",
 "〜を保証する"
 ],
 "de": [
@@ -972,7 +970,7 @@
 "de": [
 "dull",
 "numb",
-"nil"
+"full"
 ]
 },
 {
@@ -1247,7 +1245,7 @@
 "de": [
 "nominee",
 "normal",
-"notional"
+"national"
 ]
 },
 {
@@ -1438,7 +1436,7 @@
 "de": [
 "neck",
 "kick",
-"notch"
+"nickel"
 ]
 },
 {
@@ -1459,7 +1457,7 @@
 "一時的な"
 ],
 "de": [
-"notable",
+"nominal",
 "negligible",
 "notorious"
 ]
@@ -1480,7 +1478,7 @@
 "辛い"
 ],
 "de": [
-"nutritious",
+"furnishing",
 "flourishing",
 "punishing"
 ]

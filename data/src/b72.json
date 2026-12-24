@@ -54,16 +54,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "欠点",
-   "起源",
-   "報酬"
+    "欠点",
+    "起源",
+    "報酬"
   ],
   "de": [
-   "landmark",
-   "trademark",
-   "bookmark"
+    "landmark",
+    "benchmark",
+    "bookmark"
   ]
- },
+},
  {
   "word": "harass",
   "pos": "動",
@@ -164,16 +164,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "監獄",
-   "市場",
-   "競技場"
+    "監獄",
+    "市場",
+    "競技場"
   ],
   "de": [
-   "heaven",
-   "harbor",
-   "hazard"
+    "heaven",
+    "raven",
+    "hazard"
   ]
- },
+},
  {
   "word": "havoc",
   "pos": "名",
@@ -316,19 +316,19 @@
   "example_ja": "道路の騒音は私の勉強の大きな妨げだった。",
   "level": 3,
   "derived": [
-   "hinder 動 〜を妨げる"
+    "hinder 動 〜を妨げる"
   ],
   "dj": [
-   "助力",
-   "報酬",
-   "機会"
+    "助力",
+    "報酬",
+    "機会"
   ],
   "de": [
-   "guidance",
-   "hardship",
-   "handicap"
+    "guidance",
+    "hardship",
+    "endurance"
   ]
- },
+},
  {
   "word": "historian",
   "pos": "名",
@@ -512,16 +512,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "のんびり歩く",
-   "立ち止まる",
-   "振り返る"
+    "のんびり歩く",
+    "立ち止まる",
+    "振り返る"
   ],
   "de": [
-   "hurtle",
-   "bustle",
-   "huddle"
+    "rustle",
+    "tussle",
+    "huddle"
   ]
- },
+},
  {
   "word": "hybrid",
   "pos": "名",
@@ -553,19 +553,19 @@
   "example_ja": "物価が突然2倍になるという仮定の場合を考えてみよう。",
   "level": 3,
   "derived": [
-   "hypothesis 名 仮説"
+    "hypothesis 名 仮説"
   ],
   "dj": [
-   "現実の",
-   "歴史的な",
-   "確実な"
+    "現実の",
+    "歴史的な",
+    "確実な"
   ],
   "de": [
-   "theoretical",
-   "hysterical",
-   "heretical"
+    "hypocritical",
+    "hysterical",
+    "heretical"
   ]
- },
+},
  {
   "word": "hysterical",
   "pos": "形",
@@ -770,16 +770,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "わずかな",
-   "公正な",
-   "無料の"
+    "わずかな",
+    "公正な",
+    "無料の"
   ],
   "de": [
-   "hearty",
-   "healthy",
-   "heavy"
+    "hearty",
+    "healthy",
+    "hasty"
   ]
- },
+},
  {
   "word": "hedge",
   "pos": "名",
@@ -1158,16 +1158,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "くしゃみ",
-   "あくび",
-   "いびき"
+    "くしゃみ",
+    "あくび",
+    "いびき"
   ],
   "de": [
-   "hiccough",
-   "backup",
-   "pickup"
+    "checkup",
+    "backup",
+    "pickup"
   ]
- },
+},
  {
   "word": "hierarchical",
   "pos": "形",
@@ -1330,16 +1330,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "のろのろ進む",
-   "停止する",
-   "後退する"
+    "のろのろ進む",
+    "停止する",
+    "後退する"
   ],
   "de": [
-   "hurdle",
-   "hustle",
-   "turtle"
+    "hurdle",
+    "startle",
+    "turtle"
   ]
- },
+},
  {
   "word": "husk",
   "pos": "名",
@@ -1364,26 +1364,26 @@
  {
   "word": "hydrate",
   "pos": "動",
-  "meaning": "〜に水分を与える",
+  "meaning": "水分を取る、〜に水分を与える",
   "ipa": "/ˈhaɪdreɪt/",
   "example": "Athletes need to hydrate well before running a marathon.",
   "form": "hydrate",
   "example_ja": "運動選手はマラソンの前に十分に水分を取る必要がある。",
   "level": 3,
   "derived": [
-   "dehydrate 動 〜を脱水させる"
+    "dehydrate 動 〜を脱水させる"
   ],
   "dj": [
-   "〜を乾燥させる",
-   "〜を凍らせる",
-   "〜を汚す"
+    "〜を乾燥させる",
+    "〜を凍らせる",
+    "〜を汚す"
   ],
   "de": [
-   "hydrogen",
-   "dehydrate",
-   "migrate"
+    "hydrogen",
+    "dehydrate",
+    "migrate"
   ]
- },
+},
  {
   "word": "hyphen",
   "pos": "名",
@@ -1503,19 +1503,19 @@
   "example_ja": "危険を顧みず、少年は交通量の多い通りを走って渡った。",
   "level": 3,
   "derived": [
-   "heed 動 〜に注意を払う"
+    "heed 動 〜に注意を払う"
   ],
   "dj": [
-   "用心深い",
-   "丁寧な",
-   "勇敢な"
+    "用心深い",
+    "丁寧な",
+    "勇敢な"
   ],
   "de": [
-   "helpless",
-   "careless",
-   "hopeless"
+    "helpless",
+    "headless",
+    "hopeless"
   ]
- },
+},
  {
   "word": "helmet",
   "pos": "名",

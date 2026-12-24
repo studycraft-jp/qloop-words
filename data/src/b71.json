@@ -237,19 +237,19 @@
   "example_ja": "この木製椅子の壊れた脚を直すには強力な接着剤が必要だ。",
   "level": 2,
   "derived": [
-   "glue 動 〜を接着する"
+    "glue 動 〜を接着する"
   ],
   "dj": [
-   "ねじ",
-   "ペンキ",
-   "テープ"
+    "ねじ",
+    "ペンキ",
+    "テープ"
   ],
   "de": [
-   "blue",
-   "clue",
-   "gum"
+    "blue",
+    "clue",
+    "glow"
   ]
- },
+},
  {
   "word": "goal",
   "pos": "名",
@@ -374,19 +374,19 @@
   "example_ja": "先生が金曜日に追加のテストを告げると、生徒たちは不満の声を上げた。",
   "level": 3,
   "derived": [
-   "groan 名 うめき声"
+    "groan 名 うめき声"
   ],
   "dj": [
-   "笑う",
-   "拍手する",
-   "叫ぶ"
+    "笑う",
+    "拍手する",
+    "叫ぶ"
   ],
   "de": [
-   "grown",
-   "groin",
-   "moan"
+    "grown",
+    "grain",
+    "roam"
   ]
- },
+},
  {
   "word": "gross",
   "pos": "形",
@@ -420,19 +420,19 @@
   "example_ja": "彼は長い会議に不平を言ったが、最後までいた。",
   "level": 3,
   "derived": [
-   "grumble 名 不平"
+    "grumble 名 不平"
   ],
   "dj": [
-   "感謝する",
-   "自慢する",
-   "賛成する"
+    "感謝する",
+    "自慢する",
+    "賛成する"
   ],
   "de": [
-   "tumble",
-   "rumble",
-   "mumble"
+    "tumble",
+    "rumble",
+    "crumble"
   ]
- },
+},
  {
   "word": "guideline",
   "pos": "名",
@@ -443,19 +443,19 @@
   "example_ja": "学校は生徒が安全にインターネットを使うための新しい指針を出した。",
   "level": 2,
   "derived": [
-   "guide 動 〜を導く"
+    "guide 動 〜を導く"
   ],
   "dj": [
-   "罰則",
-   "契約",
-   "予算"
+    "罰則",
+    "契約",
+    "予算"
   ],
   "de": [
-   "deadline",
-   "guidance",
-   "outline"
+    "deadline",
+    "guardian",
+    "outline"
   ]
- },
+},
  {
   "word": "glorious",
   "pos": "形",
@@ -466,19 +466,19 @@
   "example_ja": "チームは何年もの厳しい練習の末、輝かしい勝利を祝った。",
   "level": 3,
   "derived": [
-   "glory 名 栄光"
+    "glory 名 栄光"
   ],
   "dj": [
-   "不名誉な",
-   "偶然の",
-   "小さな"
+    "不名誉な",
+    "偶然の",
+    "小さな"
   ],
   "de": [
-   "gorgeous",
-   "victorious",
-   "furious"
+    "glossy",
+    "victorious",
+    "furious"
   ]
- },
+},
  {
   "word": "glide",
   "pos": "動",
@@ -489,19 +489,19 @@
   "example_ja": "ワシは翼を動かさずに谷の上を静かに滑空した。",
   "level": 3,
   "derived": [
-   "glider 名 グライダー"
+    "glider 名 グライダー"
   ],
   "dj": [
-   "急降下する",
-   "羽ばたく",
-   "着陸する"
+    "急降下する",
+    "羽ばたく",
+    "着陸する"
   ],
   "de": [
-   "slide",
-   "guide",
-   "glad"
+    "glance",
+    "guide",
+    "glad"
   ]
- },
+},
  {
   "word": "glitter",
   "pos": "動",
@@ -512,19 +512,19 @@
   "example_ja": "雪は朝日を受けて何千もの小さなダイヤのようにきらきら光った。",
   "level": 3,
   "derived": [
-   "glitter 名 輝き"
+    "glitter 名 輝き"
   ],
   "dj": [
-   "溶ける",
-   "積もる",
-   "舞う"
+    "溶ける",
+    "積もる",
+    "舞う"
   ],
   "de": [
-   "litter",
-   "flutter",
-   "glimmer"
+    "litter",
+    "flutter",
+    "filter"
   ]
- },
+},
  {
   "word": "globe",
   "pos": "名",
@@ -833,19 +833,19 @@
   "example_ja": "市長は、市にはとても払えない壮大な計画を発表した。",
   "level": 3,
   "derived": [
-   "grandiosity 名 誇大"
+    "grandiosity 名 誇大"
   ],
   "dj": [
-   "現実的な",
-   "簡単な",
-   "慎重な"
+    "現実的な",
+    "簡単な",
+    "慎重な"
   ],
   "de": [
-   "glorious",
-   "grand",
-   "verbose"
+    "gracious",
+    "gradual",
+    "verbose"
   ]
- },
+},
  {
   "word": "grid",
   "pos": "名",
@@ -901,16 +901,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "優美な",
-   "普通の",
-   "古風な"
+    "優美な",
+    "普通の",
+    "古風な"
   ],
   "de": [
-   "picturesque",
-   "gorgeous",
-   "burlesque"
+    "picturesque",
+    "gorgeous",
+    "arabesque"
   ]
- },
+},
  {
   "word": "gruesome",
   "pos": "形",
@@ -922,16 +922,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "感動的な",
-   "滑稽な",
-   "印象的な"
+    "感動的な",
+    "滑稽な",
+    "印象的な"
   ],
   "de": [
-   "awesome",
-   "handsome",
-   "grim"
+    "awesome",
+    "handsome",
+    "grueling"
   ]
- },
+},
  {
   "word": "gasoline",
   "pos": "名",
@@ -1170,16 +1170,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "無関係な",
-   "批判的な",
-   "感情的な"
+    "無関係な",
+    "批判的な",
+    "感情的な"
   ],
   "de": [
-   "german",
-   "humane",
-   "gentle"
+    "mundane",
+    "humane",
+    "gentle"
   ]
- },
+},
  {
   "word": "gloat",
   "pos": "動",
@@ -1325,16 +1325,16 @@
   "level": 3,
   "derived": [],
   "dj": [
-   "地味な",
-   "上品な",
-   "古びた"
+    "地味な",
+    "上品な",
+    "古びた"
   ],
   "de": [
-   "gaunt",
-   "bawdy",
-   "tardy"
+    "gaunt",
+    "gauze",
+    "tardy"
   ]
- },
+},
  {
   "word": "gaunt",
   "pos": "形",
@@ -1612,20 +1612,18 @@
   "form": "grueling",
   "example_ja": "兵士たちは砂漠を横断する過酷な行軍を2日で終えた。",
   "level": 3,
-  "derived": [
-   "gruel 名 薄いかゆ"
-  ],
+  "derived": [],
   "dj": [
-   "退屈な",
-   "楽しい",
-   "短い"
+    "退屈な",
+    "楽しい",
+    "短い"
   ],
   "de": [
-   "gruesome",
-   "dueling",
-   "fueling"
+    "gruesome",
+    "dueling",
+    "fueling"
   ]
- },
+},
  {
   "word": "gallop",
   "pos": "動",
@@ -1682,18 +1680,18 @@
   "example_ja": "長い議論の末、彼はその計画にしぶしぶ賛成した。",
   "level": 3,
   "derived": [
-   "grudgingly 副 しぶしぶ",
-   "grudge 名 恨み"
+    "grudgingly 副 しぶしぶ",
+    "grudge 名 恨み"
   ],
   "dj": [
-   "熱烈な",
-   "即座の",
-   "無条件の"
+    "熱烈な",
+    "即座の",
+    "無条件の"
   ],
   "de": [
-   "begrudging",
-   "trudging",
-   "judging"
+    "bulging",
+    "trudging",
+    "judging"
   ]
- }
+}
 ]
