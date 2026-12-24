@@ -104,7 +104,7 @@ function go(v, p = {}) {
   // 学習・結果からホームへ戻るとき。スワイプの「戻る」はiPhone側の動きがあるので重ねない
   const back = v === 'home' && ['drill', 'result'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, backTo = K;
   if (back) { back.classList.add('old'); homeWait = 440; }
-  const sec = v === 'blocks' && view.v === 'block' && !p.fromPop && ms(1) ? shade() : null, secN = view.n;
+  const sec = v === 'blocks' && ['block', 'drill'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, secN = view.n ?? SECAT[K];
   sec?.classList.add('old');
   if (v !== 'home') document.getElementById('streak').innerHTML = '';
   if (!p.noHist && view.v !== v) HIST.push(view);
@@ -123,7 +123,7 @@ function go(v, p = {}) {
   if (back) homeShrink(back, backTo);
   if (sec) secShrink(sec, secN);
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
 window.addEventListener('popstate',()=>{const prev=HIST.pop(); if(prev) go(prev.v,{...prev,noHist:true,fromPop:true}); else go('home',{noHist:true,fromPop:true});});
 
@@ -285,14 +285,18 @@ function renderListenHome() {
 
 /* ---------- セクション一覧・モード選択 ---------- */
 const EASE = 'cubic-bezier(.2,.8,.2,1)', OKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+const SECAT = {}; // 一覧で開いている§
 const SECWAS = {}; // 前に見たときの覚えた語数。学習から戻ったとき、増えた分だけバーを伸ばす
 function renderBlocks() {
   const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), was = SECWAS[K];
   SECWAS[K] = cs.map(c => c.k);
+  const at = SECAT[K] ?? homeNext()?.scope.n, open = cs[at] && cs[at].n + cs[at].l > 0 ? at : next;
   main.innerHTML = `<div class="sechead"><h1>${KN[K]}</h1><span><b>${cs.reduce((a, c) => a + c.k, 0)}</b> / ${WORDS.length}語</span></div><div class="blkgrid railed">` +
     BLOCKS.map((b, i) => { const { k, c } = cs[i], len = b.length;
-      return `<button class="secrow${i === next ? ' next' : ''}" data-act="block" data-n="${i}" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button>`; }).join('') + `</div>`;
-  cleanup = sectionRail(BLOCKS.length, next < 0 ? 0 : next);
+      return `<div class="secrow${i === next ? ' next' : ''}"><button class="sech" data-act="sec" data-n="${i}" aria-expanded="false" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button></div>`; }).join('') + `</div>`;
+  SECAT[K] = null;
+  if (open >= 0) secOpen(open);
+  cleanup = sectionRail(BLOCKS.length, Math.max(0, open), n => { if (SECAT[K] !== n) secToggle(n); });
   if (!ms(1)) return;
   main.querySelectorAll('.secrow').forEach((r, i) => {
     const { k, c } = cs[i], len = BLOCKS[i].length, wait = was ? 380 : 60 + i * 40, o = { duration: was ? 700 : 420, delay: wait, easing: EASE, fill: 'backwards' };
@@ -301,9 +305,40 @@ function renderBlocks() {
     if (was) secPlus(r, k - was[i], wait);
   });
 }
-// 続きの§が下のほうにあるときは、そこまで送っておく
+// 行の下に、やり方と「始める」を出す。同じ§をもう一度押すと閉じる
+function secOpen(n) {
+  const old = main.querySelector('.secrow.open'), was = SECAT[K];
+  if (old) { old.classList.remove('open'); old.querySelector('.secpan').remove(); old.querySelector('.sech').setAttribute('aria-expanded', false); }
+  SECAT[K] = was === n ? null : n;
+  if (was === n) return null;
+  const row = main.querySelectorAll('.secrow')[n], sc = { type: 'block', n, k: K }, c = counts(blockIds(n)), pan = document.createElement('div');
+  row.classList.add('open'); row.querySelector('.sech').setAttribute('aria-expanded', true); pan.className = 'secpan';
+  pan.innerHTML = c.n + c.l + c.c ? `<div class="secms" role="group" aria-label="やり方">${MODES.map(m => `<button data-act="secmode" data-n="${n}" data-m="${m.k}" aria-label="${m.name}">${m.icon}<span>${m.tab}</span></button>`).join('')}</div>
+    <button class="secgo" data-act="secgo" data-n="${n}"><b></b>${PLAY}</button><button class="secmore" data-act="block" data-n="${n}">お手本と説明を見る</button>`
+    : `<p>全部覚えました</p><button class="secmore" data-act="listblock" data-n="${n}">一覧で見直す</button>`;
+  row.append(pan);
+  if (c.n + c.l + c.c) secMode(n, openMode(sc));
+  return row;
+}
+function secMode(n, m) {
+  const pan = main.querySelector('.secpan'), sc = { type: 'block', n, k: K }, left = BLOCKS[n].length - counts(blockIds(n)).k, go = pan.querySelector('.secgo');
+  pan.querySelectorAll('.secms button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
+  go.dataset.m = m;
+  go.querySelector('b').textContent = SESSIONS[sessKey(sc, m)] || m === 'listen' && S.load(listenKey(sc), 0) ? '続きから始める' : m === 'listen' ? `${left}語を聞く` : `${Math.min(S.getSettings().chunk, left)}語を始める`;
+}
+// 押した行は動かさず、まわりの行がよける。高さではなく位置だけを動かす
+function secToggle(n) {
+  const rows = [...main.querySelectorAll('.secrow')], top = r => r.getBoundingClientRect().top, was = rows.map(top), row = secOpen(n), at = row || rows[n];
+  window.scrollBy(0, top(at) - was[n]);
+  const over = at.getBoundingClientRect().bottom + 12 - document.getElementById('tabbar').getBoundingClientRect().top;
+  if (row && over > 0) window.scrollBy(0, over);
+  if (!ms(1)) return;
+  rows.forEach((r, i) => { const y = top(r), d = was[i] - y; if (Math.abs(d) > 1 && Math.min(y, was[i]) < innerHeight && Math.max(y, was[i]) > -260) r.animate?.([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 300, easing: EASE }); });
+  row?.querySelectorAll('.secms button,.secgo,.secmore,.secpan p').forEach((b, j) => b.animate?.([{ opacity: 0, transform: 'translateY(-10px)' }, { opacity: 1, transform: 'none' }], { duration: 240, delay: 40 + j * 24, easing: EASE, fill: 'backwards' }));
+}
+// 開いている§が下のほうにあるときは、そこまで送っておく
 function secNear() {
-  const r = main.querySelector('.secrow.next')?.getBoundingClientRect();
+  const r = main.querySelector('.secrow.open')?.getBoundingClientRect();
   if (r && r.bottom > window.innerHeight * .7) window.scrollTo(0, r.top + window.scrollY - window.innerHeight * .3);
 }
 function secPlus(row, n, delay) {
@@ -313,20 +348,22 @@ function secPlus(row, n, delay) {
   setTimeout(() => p.remove(), delay + 1550);
 }
 const clipTo = r => `inset(${Math.max(0, r.top)}px ${Math.max(0, innerWidth - r.right)}px ${Math.max(0, innerHeight - r.bottom)}px ${Math.max(0, r.left)}px round 18px)`, FULL = 'inset(0px 0px 0px 0px round 0px)';
-// 押した行が、そのまま§の画面に広がる。番号は見出しの場所まで動く
+// 押した行が、そのまま次の画面（問題か§の画面）に広がる。§の画面では、番号が見出しの場所まで動く
 function secLift(row, run) {
   if (!ms(1) || !row.animate) return run();
   const num = row.querySelector('b'), r = row.getBoundingClientRect(), n = num.getBoundingClientRect(), size = parseFloat(getComputedStyle(num).fontSize), old = shade();
   run();
-  const neu = shade(), app = neu.firstElementChild, h = main.querySelector('.pagehead h1'), t = h.getBoundingClientRect(), z = parseFloat(getComputedStyle(h).fontSize), f = document.createElement('b'), o = { duration: 360, easing: EASE, fill: 'both' };
-  f.className = 'secfly'; f.textContent = num.textContent; Object.assign(f.style, { left: `${t.left}px`, top: `${t.top}px`, fontSize: `${z}px`, lineHeight: `${t.height}px` });
-  neu.append(f); app.querySelector('.pagehead h1').style.visibility = 'hidden';
+  const neu = shade(), app = neu.firstElementChild, h = main.querySelector('.pagehead h1'), o = { duration: 360, easing: EASE, fill: 'both' };
   neu.animate([{ clipPath: clipTo(r) }, { clipPath: FULL }], o);
   app.animate([{ opacity: 0 }, { opacity: 0, offset: .25 }, { opacity: 1, offset: .8 }, { opacity: 1 }], { duration: 360, fill: 'both' });
-  f.animate([{ transform: `translate(${n.left - t.left}px,${n.top + n.height / 2 - t.top - t.height / 2}px) scale(${size / z})` }, { transform: 'none' }], o);
   gone(old, 370); gone(neu, 370);
+  if (!h) return;
+  const t = h.getBoundingClientRect(), z = parseFloat(getComputedStyle(h).fontSize), f = document.createElement('b');
+  f.className = 'secfly'; f.textContent = num.textContent; Object.assign(f.style, { left: `${t.left}px`, top: `${t.top}px`, fontSize: `${z}px`, lineHeight: `${t.height}px` });
+  neu.append(f); app.querySelector('.pagehead h1').style.visibility = 'hidden';
+  f.animate([{ transform: `translate(${n.left - t.left}px,${n.top + n.height / 2 - t.top - t.height / 2}px) scale(${size / z})` }, { transform: 'none' }], o);
 }
-// 戻ったとき：§の画面が、押した行まで縮む
+// 戻ったとき：見ていた画面が、押した行まで縮む
 function secShrink(s, n) {
   const r = main.querySelectorAll('.secrow')[n]?.getBoundingClientRect();
   if (!r || !s.animate || r.bottom < 0 || r.top > innerHeight) return s.remove();
@@ -334,7 +371,7 @@ function secShrink(s, n) {
   gone(s, 360);
 }
 // 画面の右に固定した番号バー。同じ高さの段に 1・10・20… と並べ、なぞると、その§が画面の中ほどに来る。
-function sectionRail(total, first) {
+function sectionRail(total, first, done) {
   const grid = main.querySelector('.blkgrid'), cells = [...grid.children];
   const rail = document.createElement('div'), bub = document.createElement('div');
   rail.className = 'rail'; rail.tabIndex = 0; rail.setAttribute('role', 'slider'); rail.setAttribute('aria-label', 'セクション番号'); rail.setAttribute('aria-orientation', 'vertical');
@@ -367,7 +404,7 @@ function sectionRail(total, first) {
   };
   rail.addEventListener('pointerdown', e => { if (e.isPrimary === false || e.button > 0) return; on = true; try { rail.setPointerCapture(e.pointerId); } catch {} at(e); bub.classList.add('on'); });
   rail.addEventListener('pointermove', e => { if (on) at(e); });
-  const up = () => { if (!on) return; on = false; swell(null); bub.classList.remove('on'); bump(cells[n]); };
+  const up = () => { if (!on) return; on = false; swell(null); bub.classList.remove('on'); bump(cells[n]); done(n); };
   rail.addEventListener('pointerup', up); rail.addEventListener('pointercancel', up);
   rail.addEventListener('keydown', e => { const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1, PageDown: 10, PageUp: -10 }[e.key]; if (d) { e.preventDefault(); show(n + d); } });
   aria(); layout();
@@ -400,16 +437,18 @@ function renderModes() {
   main.innerHTML = h;
   if (n) bindModes(sc, n);
 }
+// はじめに選んでおくやり方。途中のものがあればそれを、なければ前に選んだものを（聞き流しは途中を残さないので、前に選んだままにする）
+function openMode(sc) {
+  const open = MODES.map(m => m.k).filter(k => SESSIONS[sessKey(sc, k)]).sort((a, b) => (SESSIONS[sessKey(sc, b)].at || 0) - (SESSIONS[sessKey(sc, a)].at || 0))[0];
+  const last = S.load('lastMode', ''), k = last === 'listen' ? last : open || last;
+  return MODES.some(m => m.k === k) ? k : MODES[0].k;
+}
 // やり方の選択とお手本。お手本が自動で動くのは、そのやり方を最後まで見るか始めるまで。あとは押したときだけ。
 function bindModes(sc, n) {
   const $ = s => main.querySelector(s), cap = $('.dm-cap'), tabs = $('.dm-pick'), go = $('[data-act=start]');
   const rest = pickChunk(sc, 'listen'), ws = demoWords(rest.map(id => BY[id]), sc.type === 'block' ? BLOCKS[sc.n] : [], WORDS);
   const seen = S.load('demoSeen', []), see = k => { if (!seen.includes(k)) { seen.push(k); S.save('demoSeen', seen); } };
-  // 途中のものがあればそれを、なければ前に選んだやり方を開く（聞き流しは途中を残さないので、前に選んだままにする）
-  const open = MODES.map(m => m.k).filter(k => SESSIONS[sessKey(sc, k)]).sort((a, b) => (SESSIONS[sessKey(sc, b)].at || 0) - (SESSIONS[sessKey(sc, a)].at || 0))[0];
-  const last = S.load('lastMode', '');
-  let k = last === 'listen' ? last : open || last, playing = false, stopDemo = null;
-  if (!MODES.some(m => m.k === k)) k = MODES[0].k;
+  let k = openMode(sc), playing = false, stopDemo = null;
   const show = play => {
     stopDemo?.(); playing = play && !!ms(1);
     stopDemo = demo($('.dm-in'), k, ws, playing, () => { see(k); show(false); });
@@ -1194,7 +1233,13 @@ const ACT = {
   moveclose: () => { S.save('moveNoticeClosed', true); renderHome(); },
   addhomeclose: () => { S.save('addhomeShown', true); renderHome(); },
   home: () => go('home'), blocks: () => go('blocks'), back: () => goBack(),
-  block: el => { const run = () => go('block', { n: +el.dataset.n, k: el.dataset.k || K }); if (el.classList.contains('secrow')) secLift(el, run); else run(); },
+  block: el => { const run = () => go('block', { n: +el.dataset.n, k: el.dataset.k || K }); const row = el.closest('.secrow'); if (row) secLift(row, run); else run(); },
+  sec: el => secToggle(+el.dataset.n),
+  secmode: el => { S.save('lastMode', el.dataset.m); secMode(+el.dataset.n, el.dataset.m); bump(el.querySelector('svg')); },
+  secgo: el => {
+    const m = el.dataset.m, sc = { type: 'block', n: +el.dataset.n, k: K }, ss = SESSIONS[sessKey(sc, m)];
+    S.save('lastMode', m); secLift(el.closest('.secrow'), () => { if (ss) { SESS = ss; go('drill'); } else startSession(sc, m); });
+  },
   blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   check: el => go('check', { k: el.dataset.k || K }),
   listenhome: el => go('listenhome', { k: el.dataset.k || K }),
