@@ -1035,14 +1035,18 @@ function renderFlash() {
   const deal = () => {
     w = BY[ss.queue[ss.idx].id]; flipped = false; t0 = Date.now();
     cur = document.createElement('div'); cur.className = 'fc';
-    cur.innerHTML = `<div class="fcbody">${je ? `<div class="dirlbl hint">${POS[w.pos]}</div><div class="big ja">${esc(w.meaning)}</div><div class="tap">タップで英語を見る</div>`
-      : `<div class="big">${esc(w.word)}</div><div class="ipa hint">${esc(w.ipa)}</div><div class="tap">タップで意味を見る</div>`}</div>`;
+    // 答えも最初から場所を取って隠しておく。タップしても問題の語が動かないようにするため。
+    const en = `<div class="big">${esc(w.word)}</div><div class="ipa hint">${esc(w.ipa)}</div>`;
+    const ex = `<div class="more"><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div></div>`;
+    cur.innerHTML = `<div class="fcbody closed">${je ? `<div class="dirlbl hint">${POS[w.pos]}</div><div class="big ja">${esc(w.meaning)}</div>` : en}
+      <div class="fcans">${je ? en : `<div class="big ja" style="margin-top:6px">${esc(w.meaning)}</div>`}${ex}<div class="tap">タップで${je ? '英語' : '意味'}を見る</div></div></div>`;
     document.getElementById('again').dataset.id = w.id;
     clearTimeout(say); if (!je) { const x = w; say = setTimeout(() => speakAuto(x), 150); }
   };
   const flip = () => {
     if (flipped || finished) return; flipped = true;
-    cur.firstElementChild.innerHTML = `<div class="big">${esc(w.word)}</div><div class="ipa hint">${esc(w.ipa)}</div>${je ? '' : `<div class="big ja" style="margin-top:6px">${esc(w.meaning)}</div>`}<div class="more"><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div>${je ? `<div class="hint">${esc(w.meaning)}</div>` : ''}</div>`;
+    cur.firstElementChild.classList.remove('closed');
+    cur.querySelector('.tap').remove();
     if (je) speakAuto(w);
   };
   // カードから見た山の位置
