@@ -362,7 +362,7 @@ body.onlist #rows>.btnrow,body.onlist .empty{position:relative;z-index:4}
 .lgrip{position:fixed;top:-46px;right:max(16px,calc(50vw - 304px));z-index:5;display:flex;align-items:center;gap:6px;height:46px;padding:0 18px 0 12px;border:0;border-radius:16px 16px 0 0;background:var(--navy);color:var(--paper);font-size:15px;font-weight:800;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .lfly{position:fixed;z-index:18;padding:4px 14px;border-radius:12px;background:var(--navy);color:var(--paper);font-size:20px;font-weight:800;line-height:1.4;white-space:nowrap;pointer-events:none}.lfly.k{background:var(--ok)}.lfly.c{background:var(--ng)}
 .lbox button:active,.lgrip:active,.lico:active,.lcond button:active,.lseg button:active,.lhow button:active{filter:none;box-shadow:none}
-.lbox button:active,.lseg button:active,.lhow button:active{transform:none!important}.lgrip:active{transform:inherit}
+.lbox button:active,.lgrip:active,.lseg button:active,.lhow button:active{transform:none!important}
 .lsheet .sheet{display:grid;gap:14px;padding-top:10px;border-radius:26px 26px 0 0;touch-action:auto;outline:none}.lsheet .sheet button{touch-action:manipulation}
 .lbar{justify-self:center;width:44px;height:5px;border-radius:9px;background:var(--line)}
 .lseg{position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));padding:4px;border-radius:16px;background:var(--surface-2)}

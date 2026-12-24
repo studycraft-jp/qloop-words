@@ -605,7 +605,7 @@ function bindCover() {
   const set = (y, t = 0) => {
     const was = sheetY; sheetY = y >= park() - 4 ? null : y; clearTimeout(timer);
     cover.style.visibility = 'visible';
-    for (const e of [cover, grip]) (t ? move : put)(e, { transform: `translateY(${y}px)` }, t);
+    for (const e of [cover, grip]) (t ? move : put)(e, { translate: `0 ${y}px` }, t); // transform だと、押している間は button:active の !important に負けて飛ぶ
     if (sheetY == null) { timer = setTimeout(() => { cover.style.visibility = 'hidden'; }, ms(t)); main.querySelectorAll('.lr.peek').forEach(r => r.classList.remove('peek')); }
     if (was == null && sheetY != null) main.querySelectorAll('.lr .fold.open').forEach(f => foldRow(f.closest('.row'), false)); // シートの下に隠れて押せてしまわないように
     label.textContent = sheetY == null ? '意味を隠す' : '意味を出す'; grip.setAttribute('aria-pressed', sheetY != null);
