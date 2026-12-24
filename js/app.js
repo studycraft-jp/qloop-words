@@ -767,7 +767,7 @@ function openDeleteSheet() {
 function openDetail(id) {
   const w = BY[id]; const s = S.stateOf(id);
   const bg = document.createElement('div'); bg.className = 'sheetbg';
-  bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
+  bg.innerHTML = `<div class="sheet detail" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
     <div style="display:flex;align-items:center;gap:8px"><h2 style="flex:1">${esc(w.word)}</h2><button class="spk" data-s="speak" aria-label="聞く">🔊</button></div>
     <p class="hint">${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span>${w.custom ? '' : ` §${Math.floor((w.id[0] === 'i' ? DS.i : DS.w).items.indexOf(w) / BLOCK_SIZE) + 1}`}</p>
     <div class="dl"><div><div class="lab">意味</div><div style="font-size:20px" >${esc(w.meaning)}</div></div>
@@ -788,21 +788,24 @@ function openDetail(id) {
   const nav = dir => { const list = view.v === 'list' ? filtered() : WORDS; const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id); return true; } return false; };
   { // 左スワイプ=次の単語、右スワイプ=前の単語、下スワイプ=閉じる（ボタンも残す）
     const sheet = bg.querySelector('.sheet');
-    const hint = document.createElement('p'); hint.className = 'hint'; hint.style.textAlign = 'center';
-    hint.textContent = '左スワイプ：次の単語　右スワイプ：前の単語　下スワイプ：閉じる';
+    const hint = document.createElement('p'); hint.className = 'hint'; hint.style.textAlign = 'center'; hint.style.marginTop = '8px';
+    hint.textContent = '左右スワイプ：前後の単語　下スワイプ：閉じる';
     sheet.appendChild(hint);
-    let sx = 0, sy = 0, ly = 0, dx = 0, dy = 0, mode = '', swiped = false;
-    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = ly = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
+    // 縦のスクロールはブラウザに任せる（指を離したあとも滑る）。ここで止めるのは、横の払いと、いちばん上からの下への引きだけ。
+    let sx = 0, sy = 0, dx = 0, dy = 0, mode = '', swiped = false;
+    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
     sheet.addEventListener('touchmove', e => {
       const t = e.changedTouches[0]; dx = t.clientX - sx; dy = t.clientY - sy;
+      const atTop = sheet.scrollTop <= 0, fits = sheet.scrollHeight <= sheet.clientHeight + 1;
       if (!mode) {
-        if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) mode = 'h';
-        else if (dy > 12 && dy > Math.abs(dx) * 1.2 && sheet.scrollTop <= 0) mode = 'v';
-        else if (Math.abs(dy) > 8 && Math.abs(dy) >= Math.abs(dx)) mode = 'scroll';
-        else { ly = t.clientY; return; }
+        if (!e.cancelable) mode = 'scroll';
+        else if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) mode = 'h';
+        else if (dy > 12 && dy > Math.abs(dx) * 1.2 && atTop) mode = 'v';
+        else if (Math.abs(dy) > 8 && Math.abs(dy) >= Math.abs(dx) && !(atTop && dy > 0)) mode = 'scroll';
+        else { if (fits || (atTop && dy > 0 && dy >= Math.abs(dx))) e.preventDefault(); return; }
       }
-      if (mode === 'scroll') { e.preventDefault(); sheet.scrollTop -= t.clientY - ly; ly = t.clientY; return; }
-      ly = t.clientY;
+      // 中身が画面に収まるときは、後ろの一覧が動かないように止める
+      if (mode === 'scroll') { if (fits && e.cancelable) e.preventDefault(); return; }
       e.preventDefault(); swiped = true;
       sheet.style.transform = mode === 'h' ? `translateX(${dx}px)` : `translateY(${Math.max(0, dy)}px)`;
       sheet.style.opacity = String(Math.max(.55, 1 - Math.max(Math.abs(dx), dy) / 500));
