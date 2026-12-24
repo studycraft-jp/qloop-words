@@ -98,10 +98,11 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);ba
 .actionbar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--paper) 30%);z-index:6}
 .actionbar .in{max-width:640px;margin:0 auto;display:flex;gap:8px}.actionbar .btn{flex:1}
 /* フラッシュカード */
-.fc{touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 20px;min-height:300px;display:grid;place-content:center;gap:8px;text-align:center;margin:0}
+.fc{touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 20px;padding-top:clamp(24px,calc(100svh - 600px),68px);min-height:300px;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:8px;text-align:center;margin:0}
 .fc.tok{background:var(--ok-soft)}.fc.tng{background:var(--warn-soft)}
 .fc .big{font-size:38px;font-weight:800;word-break:break-word}.fc .big.ja{font-size:26px}
 .fc .more{display:grid;gap:4px;margin-top:6px}.fc .tap{font-size:13px;color:var(--ink-soft)}
+.fcans{position:relative}.fcbody.closed .fcans>:not(.tap){visibility:hidden}.fcans>.tap{position:absolute;left:0;right:0;top:8px}
 .swipehint{display:flex;justify-content:space-between;font-size:13px;color:var(--ink-soft);margin-bottom:4px}
 /* シート */
 .sheetbg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}
