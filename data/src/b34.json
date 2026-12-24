@@ -314,7 +314,7 @@
 "〜を賞賛する"
 ],
 "de": [
-"administrate",
+"demonstrate",
 "admire",
 "minister"
 ]
@@ -925,7 +925,7 @@
 "ipa": "/ˈmɪnɪstri/",
 "example": "The Ministry of Education announced a new school plan.",
 "form": "Ministry",
-"example_ja": "文部省は新しい学校計画を発表した。",
+"example_ja": "文部科学省は新しい学校計画を発表した。",
 "level": 3,
 "derived": [
 "minister 名 大臣"
@@ -2247,9 +2247,9 @@
 "pos": "動",
 "meaning": "投票する、〜を投票で決める",
 "ipa": "/voʊt/",
-"example": "Citizens over eighteen can vote in the national election.",
+"example": "Citizens eighteen or older can vote in the national election.",
 "form": "vote",
-"example_ja": "18歳を超える市民は国政選挙で投票できる。",
+"example_ja": "18歳以上の市民は国政選挙で投票できる。",
 "level": 1,
 "derived": [
 "voter 名 有権者"

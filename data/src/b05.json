@@ -92,7 +92,7 @@
 ],
 "de": [
 "resume",
-"presume",
+"perfume",
 "consume"
 ]
 },
@@ -255,7 +255,7 @@
 ],
 "dj": [
 "〜を提案する",
-"〜を反対する",
+"〜に反対する",
 "〜を支える"
 ],
 "de": [
@@ -613,9 +613,9 @@
 "insistent 形 しつこい"
 ],
 "dj": [
-"〜を存在する",
+"存在する",
 "〜を助ける",
-"〜を抵抗する"
+"〜に抵抗する"
 ],
 "de": [
 "exist",
@@ -852,7 +852,7 @@
 ],
 "dj": [
 "〜を信頼する",
-"〜を依存する",
+"〜に依存する",
 "〜を定義する"
 ],
 "de": [
@@ -1376,7 +1376,7 @@
 "dj": [
 "〜を拒絶する",
 "〜を屈折させる",
-"〜を影響する"
+"〜に影響する"
 ],
 "de": [
 "reject",
@@ -1640,7 +1640,7 @@
 ],
 "de": [
 "consumption",
-"presumption",
+"assembly",
 "resumption"
 ]
 },
@@ -2212,7 +2212,7 @@
 "実用的な"
 ],
 "de": [
-"sceptical",
+"skeletal",
 "practical",
 "typical"
 ]
@@ -2298,9 +2298,7 @@
 "form": "verdict",
 "example_ja": "陪審員はわずか2時間の議論で評決に達した。",
 "level": 3,
-"derived": [
-"verdict 名 評決"
-],
+"derived": [],
 "dj": [
 "決まり文句",
 "規則",
@@ -2331,7 +2329,7 @@
 ],
 "de": [
 "census",
-"consent",
+"consequence",
 "sentiment"
 ]
 },
@@ -2344,9 +2342,7 @@
 "form": "dilemma",
 "example_ja": "彼女は仕事と家族の間で板挟みになった。",
 "level": 3,
-"derived": [
-"dilemma 名 ジレンマ"
-],
+"derived": [],
 "dj": [
 "方言",
 "幻想",

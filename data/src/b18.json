@@ -235,7 +235,7 @@
 "遺失物"
 ],
 "de": [
-"package",
+"passage",
 "garbage",
 "bandage"
 ]
@@ -312,9 +312,9 @@
 "pos": "名",
 "meaning": "駅、署、局",
 "ipa": "/ˈsteɪʃən/",
-"example": "The police station is just across from the bus station.",
+"example": "The police station is just across from the city hall.",
 "form": "station",
-"example_ja": "警察署はバス停留所のちょうど向かいにある。",
+"example_ja": "警察署は市役所のちょうど向かいにある。",
 "level": 1,
 "derived": [],
 "dj": [
@@ -474,7 +474,7 @@
 "de": [
 "hallway",
 "subway",
-"freeway"
+"doorway"
 ]
 },
 {
@@ -972,7 +972,7 @@
 ],
 "de": [
 "literacy",
-"itemary",
+"military",
 "imaginary"
 ]
 },
@@ -1682,7 +1682,7 @@
 "ipa": "/ˈpɑrkɪŋ/",
 "example": "There is no parking in front of the hospital.",
 "form": "parking",
-"example_ja": "病院の前は駐車禁止だ。",
+"example_ja": "病院の前には駐車場所がない。",
 "level": 1,
 "derived": [],
 "dj": [

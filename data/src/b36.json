@@ -344,7 +344,7 @@
 "word": "ratio",
 "pos": "名",
 "meaning": "比、比率",
-"ipa": "/ˈreɪʃiou/",
+"ipa": "/ˈreɪʃioʊ/",
 "example": "The ratio of boys to girls in our class is about two to three.",
 "form": "ratio",
 "example_ja": "うちのクラスの男女比はおよそ2対3だ。",
@@ -442,7 +442,7 @@
 "example_ja": "そのチケットの値段はこの10年で2倍になった。",
 "level": 1,
 "derived": [
-"doubtful 形 疑わしい"
+"double 形 2倍の、二重の"
 ],
 "dj": [
 "半分になる",

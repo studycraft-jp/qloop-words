@@ -121,9 +121,7 @@
 "form": "diploma",
 "example_ja": "彼女は家族の前で誇らしげに高校の卒業証書を受け取った。",
 "level": 2,
-"derived": [
-"diplomat 名 外交官"
-],
+"derived": [],
 "dj": [
 "成績表",
 "入学願書",
@@ -451,7 +449,7 @@
 "de": [
 "syllable",
 "symbol",
-"curriculum"
+"symptom"
 ]
 },
 {
@@ -1800,7 +1798,7 @@
 "management 名 経営"
 ],
 "dj": [
-"〜を失敗する",
+"失敗する",
 "〜を断念する",
 "〜を延期する"
 ],
@@ -1945,7 +1943,7 @@
 "de": [
 "perspective",
 "preservation",
-"persistence"
+"persuasion"
 ]
 },
 {
@@ -1967,7 +1965,7 @@
 ],
 "de": [
 "preserve",
-"persist",
+"perceive",
 "severe"
 ]
 },

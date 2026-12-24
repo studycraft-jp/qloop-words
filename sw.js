@@ -1,6 +1,9 @@
 // Q Loop Words のオフライン用 Service Worker。js/css/html/アイコンを変えたら VERSION を上げる。
-const VERSION = 'v57';
+const VERSION = 'v58';
 const CACHE = `qloop-words-${VERSION}`;
+// 収録音声はファイル名に内容ごとの文字列が付くので、版を上げても消さない
+const AUDIO = 'qloop-words-audio';
+const isAudio = url => /\/audio\/bundles\/[^/]+\.mp3$/.test(new URL(url).pathname);
 const FILES = [
   './', 'index.html', 'privacy.html', 'terms.html', 'manifest.webmanifest',
   'css/style.css', 'js/app.js', 'js/store.js', 'js/speech.js', 'js/motion.js', 'js/demo.js',
@@ -16,15 +19,29 @@ self.addEventListener('install', e => {
   });
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => put(c, f)))));
 });
+async function tidy() {
+  const old = (await caches.keys()).filter(k => k.startsWith('qloop-words-') && k !== CACHE && k !== AUDIO);
+  const audio = await caches.open(AUDIO);
+  for (const name of old) { // 前の版に入っていた音声は、移してから消す
+    const c = await caches.open(name);
+    for (const req of await c.keys()) if (isAudio(req.url)) await audio.put(req, await c.match(req)).catch(() => {});
+    await caches.delete(name);
+  }
+  // 今の一覧にない古い音声は捨てる
+  const list = await (await caches.open(CACHE)).match('audio/bundles/manifest.json');
+  if (!list) return;
+  const used = new Set(Object.values(await list.json()).flatMap(v => Object.values(v).map(x => x.file)));
+  for (const req of await audio.keys()) if (!used.has(new URL(req.url).pathname.split('/').pop())) await audio.delete(req);
+}
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('qloop-words-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(tidy().catch(() => {}).then(() => self.clients.claim()));
 });
 self.addEventListener('message', e => { if (e.data === 'SKIP_WAITING') self.skipWaiting(); });
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
   e.respondWith(caches.match(req, { ignoreSearch: false }).then(hit => hit || fetch(req).then(res => {
-    if (res.ok) { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    if (res.ok) { const copy = res.clone(); caches.open(isAudio(req.url) ? AUDIO : CACHE).then(c => c.put(req, copy)); }
     return res;
   }).catch(() => req.mode === 'navigate' ? caches.match('index.html') : Response.error())));
 });

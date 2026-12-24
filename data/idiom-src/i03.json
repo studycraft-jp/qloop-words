@@ -220,7 +220,7 @@
 "level": 1,
 "derived": [],
 "dj": [
-"〜に拍手を送る",
+"〜に手を振る",
 "〜に手を渡す",
 "〜に手紙を渡す"
 ],
@@ -285,7 +285,7 @@
 "dj": [
 "〜を持ち上げる",
 "〜を昇進させる",
-"〜を励ます"
+"〜を待たせる"
 ],
 "de": [
 "give someone a hand",
@@ -389,7 +389,7 @@
 "derived": [],
 "dj": [
 "〜に金を貸す",
-"〜に信用取引を許す",
+"〜に借金を返す",
 "〜を評価から外す"
 ],
 "de": [
@@ -1061,7 +1061,7 @@
 "derived": [],
 "dj": [
 "〜を通過させる",
-"〜を苦しめる",
+"〜を励ます",
 "〜を一時停止させる"
 ],
 "de": [
@@ -1097,7 +1097,7 @@
 "meaning": "〜に全力で取り組む",
 "ipa": "",
 "example": "You can pass if you put your mind to it.",
-"form": "put your mind to it",
+"form": "put your mind to",
 "example_ja": "全力で取り組めば合格できる。",
 "level": 3,
 "derived": [],
@@ -1109,7 +1109,7 @@
 "de": [
 "make up one's mind",
 "bear in mind",
-"put one's heart into"
+"put an end to"
 ]
 },
 {
@@ -1234,7 +1234,7 @@
 ],
 "de": [
 "set one's heart on",
-"put one's mind to",
+"put an end to",
 "lose heart"
 ]
 },
@@ -1774,7 +1774,7 @@
 "level": 1,
 "derived": [],
 "dj": [
-"ゴールを決める",
+"得点を入れる",
 "目標を捨てる",
 "目標を達成する"
 ],
@@ -1821,7 +1821,7 @@
 "〜を取り戻す"
 ],
 "de": [
-"put back",
+"hold together",
 "give back",
 "set out"
 ]

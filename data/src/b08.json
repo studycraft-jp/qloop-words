@@ -137,7 +137,7 @@
 "〜を理解する"
 ],
 "de": [
-"emend",
+"append",
 "attend",
 "intend"
 ]
@@ -518,7 +518,7 @@
 "de": [
 "secession",
 "succession",
-"depression"
+"procession"
 ]
 },
 {
@@ -634,7 +634,7 @@
 ],
 "de": [
 "equality",
-"inequity",
+"quantity",
 "unity"
 ]
 },
@@ -850,7 +850,7 @@
 "de": [
 "surprising",
 "upbringing",
-"rising"
+"raising"
 ]
 },
 {
@@ -952,7 +952,7 @@
 "word": "treaty",
 "pos": "名",
 "meaning": "条約",
-"ipa": "/ˈtrit̬i/",
+"ipa": "/ˈtriti/",
 "example": "The two nations signed a peace treaty to end the long war.",
 "form": "treaty",
 "example_ja": "両国は長い戦争を終わらせる平和条約に署名した。",
@@ -1604,10 +1604,10 @@
 "dj": [
 "〜を表現する",
 "〜を印象づける",
-"〜を反対する"
+"〜に反対する"
 ],
 "de": [
-"suppress",
+"compress",
 "express",
 "impress"
 ]

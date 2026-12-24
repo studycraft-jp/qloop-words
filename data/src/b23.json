@@ -209,7 +209,7 @@
 ],
 "de": [
 "murder",
-"mumble",
+"mirror",
 "humor"
 ]
 },
@@ -232,7 +232,7 @@
 ],
 "de": [
 "tumble",
-"mutter",
+"matter",
 "humble"
 ]
 },
@@ -531,7 +531,7 @@
 "example_ja": "先生に難しい質問をされて、彼は口ごもり始めた。",
 "level": 3,
 "derived": [
-"stammer 名 どもり"
+"stammer 名 吃音"
 ],
 "dj": [
 "流暢に話す",
@@ -541,7 +541,7 @@
 "de": [
 "stagger",
 "hammer",
-"stutter"
+"scatter"
 ]
 },
 {
@@ -956,9 +956,7 @@
 "form": "article",
 "example_ja": "昨夜、気候変動についての興味深い記事を読んだ。",
 "level": 1,
-"derived": [
-"articulate 形 明瞭な"
-],
+"derived": [],
 "dj": [
 "広告",
 "手紙",
@@ -1178,7 +1176,7 @@
 "忠告"
 ],
 "de": [
-"advertising",
+"adventure",
 "advancement",
 "advice"
 ]
@@ -1431,7 +1429,7 @@
 ],
 "de": [
 "injury",
-"enquiry",
+"inventory",
 "industry"
 ]
 },
@@ -1728,7 +1726,7 @@
 "従業員"
 ],
 "de": [
-"spokesman",
+"sportsperson",
 "salesperson",
 "chairperson"
 ]
@@ -1935,7 +1933,7 @@
 ],
 "de": [
 "leaf",
-"booklet",
+"bracelet",
 "bullet"
 ]
 },
@@ -2257,7 +2255,7 @@
 "de": [
 "iconic",
 "chronic",
-"ironical"
+"economic"
 ]
 },
 {

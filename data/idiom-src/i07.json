@@ -781,8 +781,8 @@
 "pos": "熟",
 "meaning": "〜を見逃す、〜を無視する",
 "ipa": "",
-"example": "The company passed over him for the promotion again.",
-"form": "passed over",
+"example": "The company passed him over for promotion again.",
+"form": "passed him over",
 "example_ja": "会社はまたしても彼を昇進の対象から外した。",
 "level": 3,
 "derived": [],
@@ -1858,7 +1858,7 @@
 "level": 3,
 "derived": [],
 "dj": [
-"〜に飛び込んで自殺する",
+"〜に飛び乗る",
 "〜を軽視する",
 "〜から逃げ出す"
 ],

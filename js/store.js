@@ -79,7 +79,8 @@ export function exportAll() {
   const data = {};
   for (let i = 0; i < localStorage.length; i++) {
     const k = localStorage.key(i);
-    if (k.startsWith(PREFIX)) data[k.slice(PREFIX.length)] = JSON.parse(localStorage.getItem(k));
+    // 壊れた値が1つあっても、ほかの記録は書き出せるようにする
+    if (k.startsWith(PREFIX)) try { data[k.slice(PREFIX.length)] = JSON.parse(localStorage.getItem(k)); } catch {}
   }
   return JSON.stringify({ app: 'qloop-words', version: 1, exportedAt: new Date().toISOString(), data }, null, 1);
 }
@@ -87,10 +88,16 @@ export function importAll(text) {
   const o = JSON.parse(text);
   if (!o || o.app !== 'qloop-words' || !isRec(o.data)) throw new Error('Q Loop Words のバックアップではありません');
   // 先に検証してから書き込む
-  for (const [k, v] of Object.entries(o.data)) if (!/^[\w.]+$/.test(k) || v === undefined) throw new Error('形式が正しくありません');
-  Object.entries(o.data).forEach(([k, v]) => save(k, v));
-  stateCache = seenCache = null;
+  for (const [k, v] of Object.entries(o.data)) if (!/^[\w.:]+$/.test(k) || v === undefined) throw new Error('形式が正しくありません');
+  const before = Object.keys(o.data).map(k => [PREFIX + k, localStorage.getItem(PREFIX + k)]);
+  const ok = Object.entries(o.data).every(([k, v]) => save(k, v));
+  if (!ok) { // 途中で保存できなくなったら、読み込む前に戻す
+    before.forEach(([k, raw]) => { try { if (raw === null) localStorage.removeItem(k); else localStorage.setItem(k, raw); } catch {} });
+  }
+  dropCache();
+  if (!ok) throw new Error('保存できませんでした。端末の空き容量を確認してください');
 }
+export function dropCache() { stateCache = seenCache = null; }
 export function resetAll() {
   Object.keys(localStorage).filter(k => k.startsWith(PREFIX)).forEach(k => localStorage.removeItem(k));
   stateCache = seenCache = null;

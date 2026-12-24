@@ -893,7 +893,7 @@
 "derived": [],
 "dj": [
 "〜に夢中になっている",
-"〜に没頭している",
+"〜を担当していない",
 "〜を避けている"
 ],
 "de": [
@@ -1243,7 +1243,7 @@
 "pos": "熟",
 "meaning": "〜を確信している",
 "ipa": "",
-"example": "She was certain of winning the first prize.",
+"example": "She was certain of winning first prize.",
 "form": "was certain of",
 "example_ja": "彼女は一等賞を取ることを確信していた。",
 "level": 2,
@@ -1371,7 +1371,7 @@
 "ipa": "",
 "example": "You should not be ashamed of your honest mistakes.",
 "form": "be ashamed of",
-"example_ja": "正直な間違いを恥じる必要はない。",
+"example_ja": "悪気のない間違いを恥じる必要はない。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -2026,7 +2026,7 @@
 "level": 2,
 "derived": [],
 "dj": [
-"〜を嫌っている",
+"〜を飼っている",
 "〜に耐性がある",
 "〜が好きである"
 ],
@@ -2106,7 +2106,7 @@
 "ipa": "",
 "example": "Heavy smoking is associated with many diseases.",
 "form": "is associated with",
-"example_ja": "ヘビースモーカーは多くの病気と関連している。",
+"example_ja": "過度の喫煙は多くの病気と関連している。",
 "level": 3,
 "derived": [],
 "dj": [

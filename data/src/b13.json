@@ -225,7 +225,7 @@
   ],
   "de": [
    "slight",
-   "glide",
+   "slice",
    "side"
   ]
  },
@@ -385,7 +385,7 @@
    "〜を注文する"
   ],
   "de": [
-   "cock",
+   "soak",
    "hook",
    "look"
   ]
@@ -515,7 +515,7 @@
   "example_ja": "その子は水と一緒に薬を飲み込んだ。",
   "level": 2,
   "derived": [
-   "swallow 名 ツバメ"
+   "swallow 名 ひと飲み"
   ],
   "dj": [
    "〜を噛む",
@@ -794,7 +794,7 @@
    "lean 形 痩せた"
   ],
   "dj": [
-   "もたれる",
+   "飛び上がる",
    "座る",
    "身をかがめる"
   ],
@@ -1031,7 +1031,7 @@
   "de": [
    "stump",
    "camp",
-   "stomp"
+   "stem"
   ]
  },
  {
@@ -1271,7 +1271,7 @@
   "ipa": "/ˈberi/",
   "example": "The squirrel buried nuts under the old tree.",
   "form": "buried",
-  "example_ja": "リスは古い木の下にどんぐりを埋めた。",
+  "example_ja": "リスは古い木の下に木の実を埋めた。",
   "level": 2,
   "derived": [
    "burial 名 埋葬"
@@ -1714,7 +1714,7 @@
    "hiker 名 ハイカー"
   ],
   "dj": [
-   "登山する",
+   "船で渡る",
    "泳ぐ",
    "自転車で走る"
   ],
@@ -2152,7 +2152,7 @@
   ],
   "dj": [
    "輝く",
-   "揺れる",
+   "凍る",
    "握る"
   ],
   "de": [
@@ -2409,7 +2409,7 @@
    "〜を持つ"
   ],
   "de": [
-   "sling",
+   "fringe",
    "flip",
    "cling"
   ]

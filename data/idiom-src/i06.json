@@ -951,7 +951,7 @@
 "ipa": "",
 "example": "I haven't heard from my cousin since last spring.",
 "form": "heard from",
-"example_ja": "去年の春からいとこの連絡がない。",
+"example_ja": "去年の春から、いとこから連絡がない。",
 "level": 1,
 "derived": [],
 "dj": [
@@ -1224,7 +1224,7 @@
 "ipa": "",
 "example": "I listened for footsteps in the dark hallway outside.",
 "form": "listened for",
-"example_ja": "私は暗い廊下の外の足音に耳を澄ました。",
+"example_ja": "私は外の暗い廊下で足音がしないか耳を澄ました。",
 "level": 2,
 "derived": [],
 "dj": [
@@ -1537,7 +1537,7 @@
 "pos": "熟",
 "meaning": "一般的に言えば",
 "ipa": "",
-"example": "It is generally speaking colder in the north of Japan.",
+"example": "It is, generally speaking, colder in the north of Japan.",
 "form": "generally speaking",
 "example_ja": "一般的に言えば、日本の北部のほうが寒い。",
 "level": 1,
