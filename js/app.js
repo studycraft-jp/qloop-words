@@ -106,7 +106,7 @@ function go(v, p = {}) {
   // 学習・結果からホームへ戻るとき。スワイプの「戻る」はiPhone側の動きがあるので重ねない
   const back = v === 'home' && ['drill', 'result'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, backTo = K;
   if (back) { back.classList.add('old'); homeWait = 440; }
-  const sec = v === 'blocks' && ['block', 'drill'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, secN = view.n ?? SECAT[K];
+  const sec = (v === 'blocks' && ['block', 'drill'].includes(view.v) || v === 'listenhome' && view.listen) && !p.fromPop && ms(1) ? shade() : null, secN = view.listen ? view.listen.sc.n : view.n ?? SECAT[K];
   sec?.classList.add('old');
   if (v !== 'home') document.getElementById('streak').innerHTML = '';
   if (!p.noHist && view.v !== v) HIST.push(view);
@@ -114,7 +114,7 @@ function go(v, p = {}) {
   view = { v, ...p, k: K };
   try{sessionStorage.setItem('qlw.view',JSON.stringify({v,n:p.n,k:K}));}catch{}
   if(!p.fromPop && !p.noHist) history.pushState({v,n:p.n,k:K},'',location.pathname+location.search);
-  document.body.classList.toggle('drilling', v === 'drill'); document.body.classList.toggle('onset', v === 'settings'); document.body.classList.toggle('onlist', v === 'list'); document.body.classList.toggle('onblk', v === 'blocks');
+  document.body.classList.toggle('drilling', v === 'drill'); document.body.classList.toggle('onset', v === 'settings'); document.body.classList.toggle('onlist', v === 'list'); document.body.classList.toggle('onblk', v === 'blocks' || v === 'listenhome');
   document.querySelectorAll('.lfly,.lsheet').forEach(e => e.remove());
   syncUpdateNotice();
   const tab = { home: 'home', result: 'home', blocks: K === 'i' ? 'idioms' : 'blocks', block: K === 'i' ? 'idioms' : 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
@@ -125,7 +125,7 @@ function go(v, p = {}) {
   if (back) homeShrink(back, backTo);
   if (sec) secShrink(sec, secN);
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = LSAT.w = LSAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
 window.addEventListener('popstate',()=>{const prev=HIST.pop(); if(prev) go(prev.v,{...prev,noHist:true,fromPop:true}); else go('home',{noHist:true,fromPop:true});});
 
@@ -136,7 +136,6 @@ const checkIds = () => allIds().filter(id => S.stateOf(id) === 'c');
 const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
 const blockTitle = n => `§${n + 1}`;
-const jumpNs = () => Array.from({ length: Math.ceil(BLOCKS.length / 10) }, (_, i) => i * 10 + 1);
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
 const scopeLabel = sc => (sc.k === 'i' ? '熟語 ' : '') + (sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'unlearned' ? '未学習だけ' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全' + KN[sc.k || 'w'] : blockTitle(sc.n));
 const scopeIds = sc => sc.type === 'check' ? checkIds() : sc.type === 'unlearned' ? allIds().filter(id => !['k', 'c'].includes(S.stateOf(id))) : sc.type === 'level' ? WORDS.filter(w => w.level === sc.lv).map(w => w.id) : sc.type === 'all' ? allIds() : blockIds(sc.n);
@@ -272,30 +271,34 @@ const modeName = m => MODES.find(x => x.k === m)?.name || m;
 
 
 const segBar = (c,total) => `<span class="segbar"><i class="k" style="width:${total?c.k/total*100:0}%"></i><i class="c" style="width:${total?c.c/total*100:0}%"></i></span>`;
+const LSAT = {}; // 聞き流しで開いている§
 function renderListenHome() {
-  const c = counts(allIds());
-  const lvCount = lv => WORDS.filter(w => w.level === lv).length;
-  main.innerHTML = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${K === 'i' ? '熟語の' : ''}聞き流し</h1></div>
-  ${DS.i.items.length ? `<div class="chips" style="margin-bottom:8px">${['w', 'i'].map(k => `<button class="chip" data-act="listenkind" data-k="${k}" aria-pressed="${K === k}">${KN[k]}</button>`).join('')}</div>` : ''}<p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
-  <div class="stack" style="margin-top:10px">
-  <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語${c.c?'':'（チェックがまだありません）'}</span><i>⚑</i></button>
-  <button class="cta" data-act="listenunlearned" ${c.n + c.l ? '' : 'disabled'}><b>未学習だけ</b><span>${c.n + c.l}語・目安 約${Math.round((c.n + c.l)*3.5/60)}分</span><i>›</i></button>
-  </div><h2 class="sec">セクションごと</h2><div class="chips">${jumpNs().map(n => `<button class="chip" data-act="blockjump" data-n="${n-1}">${n}〜</button>`).join('')}</div><div class="blkgrid" style="margin-top:10px">
-  ${BLOCKS.map((b,i) => { const c = counts(blockIds(i)); return `<button class="blkcell" id="blk-${i}" data-act="listenblock" data-n="${i}" aria-label="§${i+1}"><b>§${i+1}</b>${segBar(c,b.length)}</button>`; }).join('')}
-  </div><div class="stack" style="margin-top:14px"><button class="cta" data-act="listenall"><b>全${KN[K]}</b><span>${WORDS.length}語・目安 約${Math.round(WORDS.length*3.5/60)}分</span><i>›</i></button></div>`;
+  if (cleanup) { cleanup(); cleanup = null; }
+  const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), c = counts(allIds());
+  // 途中まで聞いた§があればそこ、なければ続きの§を開いておく
+  const half = BLOCKS.findIndex((_, i) => S.load(listenKey({ type: 'block', n: i, k: K }), 0) > 0 && cs[i].k < BLOCKS[i].length);
+  const at = LSAT[K] ?? half, open = cs[at] && cs[at].k < BLOCKS[at].length ? at : next;
+  const tile = (act, label, n) => `<button data-act="${act}" ${n ? '' : 'disabled'}><b>${n}</b><span>${label}</span></button>`;
+  main.innerHTML = `<div class="sechead lhead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>聞き流し</h1></div>
+    ${DS.i.items.length ? `<div class="lseg" role="group" aria-label="種類" style="--n:2;--i:${K === 'i' ? 1 : 0}"><i></i>${['w', 'i'].map(k => `<button data-act="listenkind" data-k="${k}" aria-pressed="${K === k}">${KN[k]}</button>`).join('')}</div>` : ''}
+    <div class="ltiles">${tile('listencheck', 'チェック', c.c)}${tile('listenunlearned', '未学習', c.n + c.l)}${tile('listenall', '全部', WORDS.length)}</div>
+    <div class="blkgrid railed">${secRows(cs, next)}</div>`;
+  LSAT[K] = null;
+  if (open >= 0) secOpen(open);
+  cleanup = sectionRail(BLOCKS.length, Math.max(0, open), n => { if (LSAT[K] !== n) secToggle(n); });
 }
 
 /* ---------- セクション一覧・モード選択 ---------- */
 const EASE = 'cubic-bezier(.2,.8,.2,1)', OKMARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
 const SECAT = {}; // 一覧で開いている§
 const SECWAS = {}; // 前に見たときの覚えた語数。学習から戻ったとき、増えた分だけバーを伸ばす
+const secRows = (cs, next) => BLOCKS.map((b, i) => { const { k, c } = cs[i], len = b.length;
+      return `<div class="secrow${i === next ? ' next' : ''}"><button class="sech" data-act="sec" data-n="${i}" aria-expanded="false" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button></div>`; }).join('');
 function renderBlocks() {
   const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), was = SECWAS[K];
   SECWAS[K] = cs.map(c => c.k);
   const at = SECAT[K] ?? homeNext()?.scope.n, open = cs[at] && cs[at].n + cs[at].l > 0 ? at : next;
-  main.innerHTML = `<div class="sechead"><h1>${KN[K]}</h1><span><b>${cs.reduce((a, c) => a + c.k, 0)}</b> / ${WORDS.length}語</span></div><div class="blkgrid railed">` +
-    BLOCKS.map((b, i) => { const { k, c } = cs[i], len = b.length;
-      return `<div class="secrow${i === next ? ' next' : ''}"><button class="sech" data-act="sec" data-n="${i}" aria-expanded="false" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button></div>`; }).join('') + `</div>`;
+  main.innerHTML = `<div class="sechead"><h1>${KN[K]}</h1><span><b>${cs.reduce((a, c) => a + c.k, 0)}</b> / ${WORDS.length}語</span></div><div class="blkgrid railed">` + secRows(cs, next) + `</div>`;
   SECAT[K] = null;
   if (open >= 0) secOpen(open);
   cleanup = sectionRail(BLOCKS.length, Math.max(0, open), n => { if (SECAT[K] !== n) secToggle(n); });
@@ -309,12 +312,19 @@ function renderBlocks() {
 }
 // 行の下に、やり方と「始める」を出す。同じ§をもう一度押すと閉じる
 function secOpen(n) {
-  const old = main.querySelector('.secrow.open'), was = SECAT[K];
+  const ear = view.v === 'listenhome', AT = ear ? LSAT : SECAT, old = main.querySelector('.secrow.open'), was = AT[K];
   if (old) { old.classList.remove('open'); old.querySelector('.secpan').remove(); old.querySelector('.sech').setAttribute('aria-expanded', false); }
-  SECAT[K] = was === n ? null : n;
+  AT[K] = was === n ? null : n;
   if (was === n) return null;
   const row = main.querySelectorAll('.secrow')[n], sc = { type: 'block', n, k: K }, c = counts(blockIds(n)), pan = document.createElement('div');
   row.classList.add('open'); row.querySelector('.sech').setAttribute('aria-expanded', true); pan.className = 'secpan';
+  if (ear) { // 聞き流しは、押すとすぐ流せるボタン1つ
+    const left = BLOCKS[n].length - c.k;
+    pan.innerHTML = left ? `<button class="secgo" data-act="listenblock" data-n="${n}"><b>${S.load(listenKey(sc), 0) ? '続きから聞く' : `${left}語を聞く`}</b>${PLAY}</button>`
+      : `<p>全部覚えました</p><button class="secmore" data-act="listblock" data-n="${n}">一覧で見直す</button>`;
+    row.append(pan);
+    return row;
+  }
   pan.innerHTML = c.n + c.l + c.c ? `<div class="secms" role="group" aria-label="やり方">${MODES.map(m => `<button data-act="secmode" data-n="${n}" data-m="${m.k}" aria-label="${m.name}">${m.icon}<span>${m.tab}</span></button>`).join('')}</div>
     <button class="secgo" data-act="secgo" data-n="${n}"><b></b>${PLAY}</button><button class="secmore" data-act="block" data-n="${n}">お手本と説明を見る</button>`
     : `<p>全部覚えました</p><button class="secmore" data-act="listblock" data-n="${n}">一覧で見直す</button>`;
@@ -359,7 +369,7 @@ function secLift(row, run) {
   neu.animate([{ clipPath: clipTo(r) }, { clipPath: FULL }], o);
   app.animate([{ opacity: 0 }, { opacity: 0, offset: .25 }, { opacity: 1, offset: .8 }, { opacity: 1 }], { duration: 360, fill: 'both' });
   gone(old, 370); gone(neu, 370);
-  if (!h) return;
+  if (!h || view.listen) return;
   const t = h.getBoundingClientRect(), z = parseFloat(getComputedStyle(h).fontSize), f = document.createElement('b');
   f.className = 'secfly'; f.textContent = num.textContent; Object.assign(f.style, { left: `${t.left}px`, top: `${t.top}px`, fontSize: `${z}px`, lineHeight: `${t.height}px` });
   neu.append(f); app.querySelector('.pagehead h1').style.visibility = 'hidden';
@@ -1318,14 +1328,13 @@ const ACT = {
     const m = el.dataset.m, sc = { type: 'block', n: +el.dataset.n, k: K }, ss = SESSIONS[sessKey(sc, m)];
     S.save('lastMode', m); secLift(el.closest('.secrow'), () => { if (ss) { SESS = ss; go('drill'); } else startSession(sc, m); });
   },
-  blockjump: el => document.getElementById('blk-' + el.dataset.n)?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
   check: el => go('check', { k: el.dataset.k || K }),
   listenhome: el => go('listenhome', { k: el.dataset.k || K }),
   listenall: () => startSession({ type: 'all', k: K }, 'listen'),
   listencheck: () => startSession({ type: 'check', k: K }, 'listen'),
   listenunlearned: () => startSession({ type: 'unlearned', k: K }, 'listen'),
   listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv, k: K }, 'listen'),
-  listenblock: el => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen'),
+  listenblock: el => secLift(el.closest('.secrow'), () => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen')),
   listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', hideKnown: false, q: '', limit: 50 }; saveList(); renderList._loaded = true; go('list', { keepList: true }); },
   homego: el => {
     const ss = HOME[el.dataset.k]; if (!ss) return go('blocks', { k: el.dataset.k });
