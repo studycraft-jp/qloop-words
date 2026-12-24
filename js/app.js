@@ -1,4 +1,5 @@
 import * as S from './store.js';
+import { initInAppNotice } from './inapp.js';
 import { speakWord, speakMeaning, speakAuto, preloadNext, clipSeconds, enRate, stop, canSpeak } from './speech.js';
 import { ms, put, move, bump, swipe } from './motion.js';
 import { demo, demoWords } from './demo.js';
@@ -1458,3 +1459,5 @@ function registerSW() {
   navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
 }
 boot();
+
+initInAppNotice();

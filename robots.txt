@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://words.studycraftjp.com/sitemap.xml

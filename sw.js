@@ -1,12 +1,12 @@
 // Q Loop Words のオフライン用 Service Worker。js/css/html/アイコンを変えたら VERSION を上げる。
-const VERSION = 'v59';
+const VERSION = 'v60';
 const CACHE = `qloop-words-${VERSION}`;
 // 収録音声はファイル名に内容ごとの文字列が付くので、版を上げても消さない
 const AUDIO = 'qloop-words-audio';
 const isAudio = url => /\/audio\/bundles\/[^/]+\.mp3$/.test(new URL(url).pathname);
 const FILES = [
   './', 'index.html', 'privacy.html', 'terms.html', 'manifest.webmanifest',
-  'css/style.css', 'js/app.js', 'js/store.js', 'js/speech.js', 'js/motion.js', 'js/demo.js',
+  'css/style.css', 'js/app.js', 'js/inapp.js', 'js/store.js', 'js/speech.js', 'js/motion.js', 'js/demo.js',
   'data/vocab.json', 'data/idioms.json', 'audio/bundles/manifest.json',
   'fonts/LINESeedJP-Bold.woff2', 'fonts/LINESeedJP-ExtraBold.woff2',
   'icons/q-loop.svg', 'icons/favicon-32.png', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png',
