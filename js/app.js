@@ -42,6 +42,8 @@ let pendingUpdate = null;
 function syncUpdateNotice() { const n = document.getElementById('updateNotice'); if (n) n.hidden = !(pendingUpdate && view.v === 'home'); }
 let HIST = [];
 let SCROLL = {};
+// 戻るときの位置は go() が決める（ブラウザに前の位置を戻させない）
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 let SESS = null;
 let SESSIONS = {};
 const sessKey = (sc, mode) => (sc.k === 'i' ? 'i:' : '') + mode + ':' + sc.type + ':' + (sc.n ?? '');
@@ -118,7 +120,7 @@ function go(v, p = {}) {
   const tab = { home: 'home', result: 'home', blocks: K === 'i' ? 'idioms' : 'blocks', block: K === 'i' ? 'idioms' : 'blocks', check: 'home', list: 'list', settings: 'settings', listenhome: 'home' }[v];
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
-  window.scrollTo(0, p.noHist ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0);
+  window.scrollTo(0, p.noHist && v !== 'home' ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0); // ホームはいつも一番上から
   if (v === 'blocks' && !p.noHist) secNear();
   if (back) homeShrink(back, backTo);
   if (sec) secShrink(sec, secN);

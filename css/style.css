@@ -4,7 +4,7 @@
   --paper:#FAF7F0;--surface:#fff;--surface-2:#F0EAE0;--ink:#16283A;--ink-soft:#576B80;--line:#E6DFD1;
   --navy:#1D4E89;--navy-soft:#DCE8F5;--red:#C0392B;--ok:#157A4B;--ok-soft:#DFF3E6;--ng:#9E2A47;--ng-soft:#FDEBF0;
   --warn:#8B5005;--warn-soft:#FBEFD8;--track:#EAE4D7;--focus:#1D4E89;--idiom:#946412;--idiom-soft:#F5E3BD;
-  --f:"LINE Seed JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;--r:16px;
+  --f:"LINE Seed JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",Meiryo,sans-serif;--r:16px;--sat:env(safe-area-inset-top,0px);
   color-scheme:light dark;
 }
 :root[data-theme=light]{color-scheme:light}
@@ -25,7 +25,9 @@ input,select{font:inherit;font-size:16px;color:var(--ink)}
 [hidden]{display:none!important}
 h1,h2,h3,p{margin:0}h1,h2,h3{text-wrap:balance}
 a{color:var(--navy)}
-.app{max-width:640px;margin:0 auto;padding:12px 16px 120px}
+.app{max-width:640px;margin:0 auto;padding:calc(12px + var(--sat)) 16px 120px}
+/* iPhoneは画面が時計の裏まで広がる。時計の高さを紙の色でおおい、上に固定するものはその下に置く */
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);background:var(--paper);z-index:9}
 .app-brand{display:flex;align-items:center;justify-content:space-between;min-height:44px}
 .brand-name{display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;letter-spacing:.02em}
 .brand-name img{border-radius:6px}
@@ -194,8 +196,8 @@ button:disabled{opacity:.45}
 .toast.withbtn{display:flex;align-items:center;gap:6px;width:max-content;padding:2px 6px 2px 18px;border-radius:16px}.toast button{border:0;background:none;min-height:44px;padding:0 12px;text-decoration:underline;white-space:nowrap}
 /* セクション：なぞる番号バー */
 .blkgrid.railed{grid-template-columns:minmax(0,1fr);gap:7px;margin:4px 52px 0 0}
-body.onblk .app-brand{display:none}body.onblk .app{padding-top:0}
-.sechead{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;margin:0 -16px;padding:10px 16px 8px;background:var(--paper)}
+body.onblk .app-brand{display:none}body.onblk .app{padding-top:var(--sat)}
+.sechead{position:sticky;top:var(--sat);z-index:6;display:flex;align-items:center;justify-content:space-between;margin:0 -16px;padding:10px 16px 8px;background:var(--paper)}
 .sechead h1{font-size:26px;font-weight:800;line-height:1.35}.sechead span{font-size:14px;color:var(--ink-soft)}.sechead span b{font-size:18px;font-weight:800;color:var(--navy)}
 /* 色は紺の濃さだけ。濃い＝覚えた、薄い＝チェック、枠＝開いている§ */
 .secrow{position:relative;border-radius:18px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
@@ -227,13 +229,13 @@ body.railon .foot{margin-right:52px}
 .ln.now{z-index:2}.ln.now b{white-space:normal;overflow:visible}.ln.now .ja{display:block;font-size:18px;line-height:1.4}.ln.now .st{display:block;height:20px;line-height:18px}
 .ln:active{transform:none!important;box-shadow:none}
 .lytime{position:absolute;left:28%;right:28%;top:210px;height:4px;border-radius:9px;background:var(--track);overflow:hidden}.lytime i{display:block;height:100%;width:0;background:var(--red)}
-.lbtns{position:sticky;top:0;z-index:5;background:var(--paper);padding:6px 0}
+.lbtns{position:sticky;top:var(--sat);z-index:5;background:var(--paper);padding:6px 0}
 .lmarks{margin-top:2px;flex-wrap:nowrap}.lmarks>.btn{min-width:0;padding-left:6px;padding-right:6px;font-size:15px;white-space:nowrap}
 .row.playing{background:var(--navy-soft)}.row.playing .m{color:inherit}
 
 /* ---- 設定 ---- */
 /* 見出しの帯を上に固定する。スクロールした中身が時計の下でぼやけて重ならないように、紙の色で隠す */
-body.onset .app-brand{position:sticky;top:0;z-index:6;margin:-12px -16px 0;padding:12px 16px 6px;background:var(--paper)}
+body.onset .app-brand{position:sticky;top:var(--sat);z-index:6;margin:-12px -16px 0;padding:12px 16px 6px;background:var(--paper)}
 .st-h{font-size:17px;font-weight:800;line-height:1.4;margin:30px 2px 10px}.pagehead+.st-h{margin-top:14px}
 .st-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .st-row{padding:14px 16px 16px}.st-card>*+.st-row,.st-card>*+.st-do{border-top:1px solid var(--line)}
@@ -318,7 +320,8 @@ body.onset .app-brand{position:sticky;top:0;z-index:6;margin:-12px -16px 0;paddi
 @media (prefers-reduced-motion:no-preference){.dm-card>span,.dm-row,.dm-row .ja{transition:opacity .2s}.dm-opts>span,.dm-ends span,.dm-card{transition:background .15s,border-color .15s,color .15s}}
 /* ---------- ホーム：大きな2つのボタン。下から次の1枚がのぞく ---------- */
 #streak{margin-left:auto;margin-right:10px;display:grid;justify-items:end;font-size:12px;line-height:1.4;color:var(--ink-soft);white-space:nowrap}#streak b{color:var(--ink);font-size:13px;font-weight:800}#streak:empty{display:none}
-.nx{display:grid;grid-auto-rows:minmax(0,1fr);gap:17px;margin-top:8px;height:440px;height:clamp(380px,calc(100svh - 230px - env(safe-area-inset-bottom) - var(--pv,0px)),600px)}
+.nx{display:grid;grid-auto-rows:minmax(0,1fr);gap:17px;margin-top:8px;height:440px;height:clamp(360px,calc(100svh - 230px - var(--sat) - env(safe-area-inset-bottom) - var(--pv,0px)),600px)}
+.app:has(>.update-notice:not([hidden])) .nx{--pv:58px}
 .fa{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:26px;overflow:hidden;text-align:left;background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line),0 5px 0 var(--fe);--fe:var(--navy);--fs:var(--navy-soft)}
 .fa.i{--fe:var(--idiom);--fs:var(--idiom-soft)}
 .fa:active{transform:translateY(5px)!important;filter:none;box-shadow:inset 0 0 0 1px var(--line),0 0 0 var(--fe)}
@@ -341,10 +344,10 @@ body.onset .app-brand{position:sticky;top:0;z-index:6;margin:-12px -16px 0;paddi
    覚えた＝緑、チェック＝赤。ほかは紺。色だけに頼らず、形（しおり／✓）と左右でも見分ける。重なり：シート3 → 英語4 → つまみ5 → 上の帯7 */
 body.onlist .app-brand{display:none}
 .lname{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-body.onlist .app{padding-top:0;padding-bottom:190px}
+body.onlist .app{padding-top:var(--sat);padding-bottom:190px}
 body.onlist .toast{bottom:calc(118px + max(0px,env(safe-area-inset-bottom) - 16px))}
 .lband svg,.lr svg,.lgrip svg,.lsheet svg{display:block;flex:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.lband{position:sticky;top:0;z-index:7;margin:0 -16px;padding:10px 16px 8px;background:var(--paper)}
+.lband{position:sticky;top:var(--sat);z-index:7;margin:0 -16px;padding:10px 16px 8px;background:var(--paper)}
 .lq{display:flex;gap:8px}
 .lq label{flex:1;min-width:0;display:flex;align-items:center;height:50px;border-radius:16px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink-soft)}
 .lq label:focus-within{box-shadow:inset 0 0 0 2px var(--navy)}.lq label svg{margin-left:14px}
