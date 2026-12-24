@@ -100,6 +100,11 @@ function go(v, p = {}) {
   if (cleanup) { cleanup(); cleanup = null; }
   document.querySelector('.toast.withbtn')?.remove();
   SCROLL[view.v + ':' + (view.n ?? '')] = window.scrollY;
+  document.querySelectorAll('.shade.old').forEach(e => e.remove());
+  // 学習・結果からホームへ戻るとき。スワイプの「戻る」はiPhone側の動きがあるので重ねない
+  const back = v === 'home' && ['drill', 'result'].includes(view.v) && !p.fromPop && ms(1) ? shade() : null, backTo = K;
+  if (back) { back.classList.add('old'); homeWait = 440; }
+  if (v !== 'home') document.getElementById('streak').innerHTML = '';
   if (!p.noHist && view.v !== v) HIST.push(view);
   setKind(kindFor(v, p));
   view = { v, ...p, k: K };
@@ -111,6 +116,7 @@ function go(v, p = {}) {
   document.querySelectorAll('.tab').forEach(b => { if (b.dataset.tab === tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
   ({ home: renderHome, blocks: renderBlocks, block: renderModes, check: renderModes, list: renderList, settings: renderSettings, drill: renderDrill, result: renderResult, listenhome: renderListenHome }[v])();
   window.scrollTo(0, p.noHist ? (SCROLL[v + ':' + (p.n ?? '')] || 0) : 0);
+  if (back) homeShrink(back, backTo);
 }
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
@@ -123,7 +129,6 @@ const checkIds = () => allIds().filter(id => S.stateOf(id) === 'c');
 const blockIds = n => BLOCKS[n].map(w => w.id);
 const blockLevel = n => { const t = [0, 0, 0, 0]; BLOCKS[n].forEach(w => t[w.level]++); return t.indexOf(Math.max(...t)); };
 const blockTitle = n => `§${n + 1}`;
-const sectionLabel = s => String(s ?? '').replace(/セクション\s*(\d+)/g, '§$1');
 const jumpNs = () => Array.from({ length: Math.ceil(BLOCKS.length / 10) }, (_, i) => i * 10 + 1);
 const blockRange = n => `${n * BLOCK_SIZE + 1}〜${n * BLOCK_SIZE + BLOCKS[n].length}`;
 const scopeLabel = sc => (sc.k === 'i' ? '熟語 ' : '') + (sc.type === 'check' ? 'チェックだけ復習' : sc.type === 'unlearned' ? '未学習だけ' : sc.type === 'level' ? '難易度：' + LV[sc.lv] : sc.type === 'all' ? '全' + KN[sc.k || 'w'] : blockTitle(sc.n));
@@ -142,32 +147,118 @@ function pickChunk(sc, mode) {
 }
 
 /* ---------- ホーム ---------- */
+// 大きな2つのボタン（単語・熟語）。下から次の1枚がのぞき、押すとそのカードが1枚目になる。
+// HOME＝いま出している回、PLAN＝まだ始めていない次の回（のぞいた語と1枚目を同じにするため取っておく）、HOMEWAS＝前に見せた進み
+let HOME = {}, PLAN = {}, HOMEWAS = null, homeWait = 0;
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13L18.5 12z"/></svg>';
+const FLAG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2.5 4L17 12H6"/></svg>';
+const EAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/></svg>';
+// 表示中の種類（K）で、次に解く回。途中があればいちばん新しいもの、なければ続きの§を前に選んだやり方で
+function homeNext() {
+  const mine = Object.values(SESSIONS).filter(s => (s.scope.k || 'w') === K).sort((a, b) => (b.at || 0) - (a.at || 0))[0];
+  if (mine) return mine;
+  const next = BLOCKS.findIndex((_, i) => { const c = counts(blockIds(i)); return c.n + c.l > 0; });
+  const sc = next >= 0 ? { type: 'block', n: next, k: K } : checkIds().length ? { type: 'check', k: K } : null;
+  if (!sc) return null;
+  const last = S.load('lastMode', ''), mode = ['flash', 'flashJE', 'quiz', 'cloze'].includes(last) ? last : 'flash', set = S.getSettings();
+  const sig = [sc.type, sc.n, mode, set.chunk, set.shuffle].join(), old = PLAN[K];
+  if (old?.sig === sig && old.ss.ids.every(id => (sc.type === 'check' ? S.stateOf(id) === 'c' : S.stateOf(id) !== 'k'))) return old.ss;
+  const ss = makeSession(sc, mode, pickChunk(sc, mode));
+  PLAN[K] = { sig, ss };
+  return ss;
+}
+// のぞくカードに出すもの。1枚目の問題と同じ面だけを見せる（日→英や例文で答えが見えないように）
+function peek(ss) {
+  const q = ss.queue[ss.idx], w = BY[q.id], d = ss.mode === 'quiz' ? q.d : ss.mode, i = d === 'cloze' ? w.example.indexOf(w.form) : -1;
+  if (d === 'je' || d === 'flashJE') return [w.meaning, 'ja'];
+  if (d === 'cloze') return i < 0 ? [w.meaning, 'ja'] : [`${w.example.slice(0, i)}____${w.example.slice(i + w.form.length)}`, 'sent'];
+  return [w.word, w.word.length > 22 ? 'xlong' : w.word.length > 13 ? 'long' : ''];
+}
+function homeInfo() {
+  const ss = HOME[K] = WORDS.length ? homeNext() : null;
+  if (!ss) return { all: true, pct: 100, n: 0, key: 'all', q: '' };
+  const sc = ss.scope, sec = sc.type === 'block', ids = sec ? blockIds(sc.n) : ss.queue, n = sec ? counts(ids).k : ss.idx, q = peek(ss);
+  return { key: sc.type + (sc.n ?? ''), n, len: ids.length, pct: n / ids.length * 100, sec, q, on: ss.idx > 0, mode: MODES.find(m => m.k === ss.mode)?.tab, name: sec ? blockTitle(sc.n) : sc.type === 'check' ? 'チェック' : scopeLabel(sc).replace(/^熟語 /, '') };
+}
 function renderHome() {
   const showAdd = !OLD_SITE && !S.load('addhomeShown', false) && !window.matchMedia('(display-mode: standalone)').matches;
-  const log = S.getLog()[S.today()] || { q: 0, ok: 0, w: 0 };
-  const acc = log.q ? Math.round(log.ok / log.q * 100) : null;
-  const I = both(() => { const c = counts(allIds()); const next = BLOCKS.findIndex((_, i) => counts(blockIds(i)).n + counts(blockIds(i)).l > 0); return { c, n: WORDS.length, next, left: next >= 0 ? counts(blockIds(next)).n + counts(blockIds(next)).l : 0 }; });
-  const hasI = I.i.n > 0;
-  let h = (OLD_SITE && !S.load('moveNoticeClosed', false) ? moveCard(true) : '') + (showAdd ? `<div class="card" style="margin-bottom:12px;padding:10px 14px"><b>ホーム画面に追加できます</b> <span class="hint">ブラウザの共有／メニューから</span> <button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '') + `<div class="summary">
-    <button class="stat" data-act="statlist" data-f="k" data-k="w"><div class="num">${I.w.c.k}<small>/${I.w.n}</small></div><div class="lbl">単語 覚えた ›</div></button>
-    <button class="stat" data-act="statlist" data-f="c" data-k="w"><div class="num">${I.w.c.c}<small>語</small></div><div class="lbl">単語 チェック ›</div></button>
-    <div class="stat"><div class="num">${S.streak()}<small>日</small></div><div class="lbl">連続学習</div></div></div>` + (hasI ? `<div class="summary" style="margin-top:8px">
-    <button class="stat" data-act="statlist" data-f="k" data-k="i"><div class="num">${I.i.c.k}<small>/${I.i.n}</small></div><div class="lbl">熟語 覚えた ›</div></button>
-    <button class="stat" data-act="statlist" data-f="c" data-k="i"><div class="num">${I.i.c.c}<small>語</small></div><div class="lbl">熟語 チェック ›</div></button>
-    <div class="stat"><div class="num">${log.q}<small>問</small></div><div class="lbl">今日の問題数</div></div></div>` : '') + `
-    <p class="hint" style="margin-top:8px">今日：${log.q}問${acc === null ? '' : `・正答率 ${acc}%`}</p><div class="stack" style="margin-top:12px">`;
-  { const ents = Object.entries(SESSIONS).sort((a, b) => (b[1].at || 0) - (a[1].at || 0));
-    if (ents.length) { const [k, s] = ents[0];
-      h += `<button class="cta primary" data-act="resume" data-k="${esc(k)}"><b>続きから再開</b><span>${esc(sectionLabel(s.label))}・${modeName(s.mode)}（${s.idx}/${s.queue.length}）${ents.length > 1 ? `／ほか${ents.length - 1}件は各セクションから再開できます` : ''}</span><i>▶</i></button>`; } }
-  const hasSess = Object.keys(SESSIONS).length;
-  ['w', 'i'].forEach((k, j) => { const x = I[k]; if (!x.n || x.next < 0) return;
-    h += `<button class="cta${hasSess || j ? '' : ' primary'}" data-act="block" data-k="${k}" data-n="${x.next}"><b>${k === 'i' ? '熟語 ' : ''}§${x.next+1}を学習</b><span>続きの§${x.next+1}・まだ覚えていない ${x.left} ${k === 'i' ? '熟語' : '語'}</span><i>›</i></button>`; });
-  ['w', 'i'].forEach(k => { const x = I[k]; if (!x.n || (k === 'i' && !x.c.c)) return;
-    h += `<button class="cta" data-act="check" data-k="${k}" ${x.c.c ? '' : 'disabled'}><b>${k === 'i' ? '熟語 ' : ''}チェックだけ復習</b><span>${x.c.c ? `${x.c.c}語を集めて解く` : `チェックがまだありません。間違えた${KN[k]}がここに集まります`}</span><i>⚑</i></button>`; });
-  ['w', 'i'].forEach(k => { if (!I[k].n) return;
-    h += `<button class="cta" data-act="listenhome" data-k="${k}"><b>${k === 'i' ? '熟語の' : ''}聞き流し</b><span>英語のあとに日本語を自動で読み上げ。範囲を選べます</span><i>♪</i></button>`; });
-  h += `</div>`;
-  main.innerHTML = h;
+  const log = S.getLog()[S.today()] || { q: 0, w: 0 }, done = log.q + (log.w || 0), days = S.streak();
+  const I = both(() => ({ ...homeInfo(), c: checkIds().length })), used = Object.keys(S.states()).length > 0;
+  const face = k => { const x = I[k];
+    const word = x.all ? '全部覚えました' : `${x.name} ${x.on ? '続きから' : '始める'}`;
+    return `<button class="fa ${k}" data-act="homego" data-k="${k}" aria-label="${KN[k]} ${esc(word)}${x.all ? '' : `（${x.mode}）${x.sec ? `覚えた ${x.n}／${x.len}語` : ''}`}"><i class="fl${x.pct ? '' : ' z'}" style="height:${x.pct}%"></i><i class="nw"></i>
+    <span class="tx"><span class="t">${KN[k]}${PLAY}</span><span class="s"><span>${esc(word)}${used && !x.all ? `<small>${x.mode}</small>` : ''}</span>${x.n ? `<small><span data-n>${x.n}</span> / ${x.len}${x.sec ? '語' : ''}</small>` : ''}</span></span>
+    <em class="pp"></em>${x.all ? '' : `<i class="cd ${x.q[1]}"><b>${esc(x.q[0])}</b></i>`}</button>`; };
+  const small = (act, k, svg, t) => `<button class="mb" data-act="${act}" data-k="${k}">${svg}<span>${t}</span></button>`;
+  const kinds = ['w', 'i'].filter(k => DS[k].items.length), chk = kinds.filter(k => I[k].c);
+  main.innerHTML = (OLD_SITE && !S.load('moveNoticeClosed', false) ? moveCard(true) : '') +
+    `<div class="nx">${kinds.map(face).join('')}</div>
+    <div class="minis">${chk.map(k => small('check', k, FLAG, `${chk.length > 1 ? KN[k] : ''}チェック ${I[k].c}`)).join('')}${small('listenhome', 'w', EAR, '聞き流し')}</div>` +
+    (showAdd ? `<div class="card addhome"><span><b>ホーム画面に追加できます</b><span class="hint">ブラウザの共有／メニューから</span></span><button class="btn sm" data-act="addhomeclose">閉じる</button></div>` : '');
+  document.getElementById('streak').innerHTML = (days ? `<b>${days}日つづき</b>` : '') + (done ? `<span>今日 ${done}問</span>` : '');
+  homeMotion(kinds, I);
+}
+// 開いたとき：面が出て色が上がる。学習から戻ったとき：増えた分だけ濃い色で積もり、次のカードがのぞく
+function homeMotion(kinds, I) {
+  const was = HOMEWAS, wait = homeWait; homeWait = 0;
+  HOMEWAS = Object.fromEntries(kinds.map(k => [k, { key: I[k].key, n: I[k].n, pct: I[k].pct, q: I[k].q[0] }]));
+  if (!ms(1)) return;
+  kinds.forEach((k, i) => {
+    const f = main.querySelector(`.fa.${k}`), x = I[k], o = was?.[k], same = o?.key === x.key, from = same ? o.pct : 0, d = was ? wait : 90 + i * 70;
+    const $ = s => f.querySelector(s), ani = (el, k, t, delay = 0) => el?.animate?.(k, { duration: t, delay, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
+    if (!was) ani(f, [{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], 320, i * 70);
+    if (from !== x.pct) {
+      ani($('.fl'), [{ height: `${from}%` }, { height: `${x.pct}%` }], 600, d);
+      const num = $('[data-n]'), a = same ? o.n : 0;
+      if (num) { num.textContent = a; for (let j = 1; j <= 12; j++) setTimeout(() => { num.textContent = Math.round(a + (x.n - a) * j / 12); }, d + j * 40); }
+      if (was && same && x.pct > from) {
+        Object.assign($('.nw').style, { bottom: `${from}%`, height: `${x.pct - from}%` });
+        ani($('.nw'), [{ opacity: 1, transform: 'scaleY(0)' }, { opacity: 1, transform: 'none', offset: .4 }, { opacity: 1, transform: 'none', offset: .7 }, { opacity: 0, transform: 'none' }], 1400, d);
+        $('.pp').textContent = `＋${x.n - a}`;
+        ani($('.pp'), [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none', offset: .2 }, { opacity: 1, transform: 'none', offset: .75 }, { opacity: 0, transform: 'translateY(-14px)' }], 1500, d);
+      }
+    }
+    if (o?.q !== x.q[0]) ani($('.cd'), [{ transform: 'translateY(90px)' }, { transform: 'translateY(-12px)', offset: .7 }, { transform: 'none' }], 420, was ? d + 300 : 200 + i * 110);
+  });
+}
+// 今の画面の写し。新しい画面の上に重ねて、消すか縮める
+function shade() {
+  const s = document.createElement('div'), app = document.querySelector('.app'), r = app.getBoundingClientRect(), a = app.cloneNode(true), bar = document.getElementById('tabbar');
+  s.className = 'shade'; s.setAttribute('aria-hidden', 'true'); s.inert = true;
+  Object.assign(a.style, { position: 'absolute', margin: 0, left: `${r.left}px`, top: `${r.top}px`, width: `${r.width}px` });
+  s.append(a);
+  if (!document.body.classList.contains('drilling')) { const b = bar.cloneNode(true); b.style.setProperty('display', 'block', 'important'); s.append(b); }
+  s.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+  document.body.append(s);
+  return s;
+}
+const gone = (s, t) => setTimeout(() => s.remove(), t);
+// 押したとき：のぞいていたカードが持ち上がり、1枚目の場所まで動く。先に測り、画面を替えたあとで返した関数を呼ぶ
+function homeLift(face) {
+  const card = face.querySelector('.cd'), word = card?.firstElementChild;
+  if (!ms(1) || !card?.animate) return null;
+  const c = card.getBoundingClientRect(), f = face.getBoundingClientRect(), w = word.getBoundingClientRect(), size = parseFloat(getComputedStyle(word).fontSize), s = shade();
+  s.querySelector(`.fa.${face.dataset.k} .cd`).style.visibility = 'hidden';
+  return () => {
+    const box = main.querySelector('.fc,.q'), t = box?.querySelector('.big,.sent');
+    s.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, delay: 80, fill: 'both' }); gone(s, 330);
+    if (!t) return;
+    const B = box.getBoundingClientRect(), T = t.getBoundingClientRect(), z = size / parseFloat(getComputedStyle(t).fontSize) || 1;
+    const wx = w.left + w.width / 2, wy = w.top + w.height / 2, tx = T.left + T.width / 2, ty = T.top + T.height / 2, pos = v => `${Math.max(0, v)}px`;
+    const clip = `inset(${pos((c.top - wy) / z + ty - B.top)} ${pos(B.right - (c.right - wx) / z - tx)} ${pos(B.bottom - (Math.min(c.bottom, f.bottom) - wy) / z - ty)} ${pos((c.left - wx) / z + tx - B.left)} round 22px)`;
+    const at = y => `translate(${wx - tx}px,${wy - ty - y}px) scale(${z})`, top = box.closest('.deck') || box;
+    box.classList.remove('qin'); box.style.transformOrigin = `${tx - B.left}px ${ty - B.top}px`; top.style.zIndex = 16; if (top === box) box.style.position = 'relative';
+    box.animate([{ transform: at(0), clipPath: clip }, { transform: at(34), clipPath: clip, offset: .32 }, { transform: 'none', clipPath: 'inset(0px 0px 0px 0px round 22px)' }], { duration: 440, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    setTimeout(() => { top.style.zIndex = ''; box.style.transformOrigin = ''; if (top === box) box.style.position = ''; }, 460);
+  };
+}
+// 学習から戻ったとき：見ていた画面が、押した面まで縮む
+function homeShrink(s, k) {
+  const f = main.querySelector(`.fa.${k}`), r = f?.getBoundingClientRect();
+  if (!r || !s.animate) return s.remove();
+  const to = `inset(${Math.max(0, r.top)}px ${Math.max(0, innerWidth - r.right)}px ${Math.max(0, innerHeight - r.bottom)}px ${Math.max(0, r.left)}px round 26px)`;
+  s.animate([{ clipPath: 'inset(0px 0px 0px 0px round 0px)', opacity: 1 }, { clipPath: to, opacity: 1, offset: .75 }, { clipPath: to, opacity: 0 }], { duration: 400, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'both' });
+  gone(s, 400);
 }
 const modeName = m => MODES.find(x => x.k === m)?.name || m;
 
@@ -177,7 +268,7 @@ function renderListenHome() {
   const c = counts(allIds());
   const lvCount = lv => WORDS.filter(w => w.level === lv).length;
   main.innerHTML = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${K === 'i' ? '熟語の' : ''}聞き流し</h1></div>
-  <p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
+  ${DS.i.items.length ? `<div class="chips" style="margin-bottom:8px">${['w', 'i'].map(k => `<button class="chip" data-act="listenkind" data-k="${k}" aria-pressed="${K === k}">${KN[k]}</button>`).join('')}</div>` : ''}<p class="hint">英語→日本語の順に読み上げます。範囲を選んでください。</p>
   <div class="stack" style="margin-top:10px">
   <button class="cta" data-act="listencheck" ${c.c ? '' : 'disabled'}><b>チェックだけ</b><span>${c.c}語${c.c?'':'（チェックがまだありません）'}</span><i>⚑</i></button>
   <button class="cta" data-act="listenunlearned" ${c.n + c.l ? '' : 'disabled'}><b>未学習だけ</b><span>${c.n + c.l}語・目安 約${Math.round((c.n + c.l)*3.5/60)}分</span><i>›</i></button>
@@ -475,14 +566,16 @@ function startSession(sc, mode, ids) {
   ids = ids || pickChunk(sc, mode);
   if (!ids.length) return;
   if (mode === 'listen') { go('drill', { listen: { sc, ids } }); return; }
+  openSession(makeSession(sc, mode, ids));
+}
+function openSession(ss) { SESS = ss; SESSIONS[sessKey(ss.scope, ss.mode)] = ss; saveSessions(); go('drill'); }
+function makeSession(sc, mode, ids) {
   let queue;
   if (mode === 'quiz') {
     const sh = shuffle(ids), half = Math.ceil(sh.length / 2), A = sh.slice(0, half), B = sh.slice(half);
     queue = [...shuffle([...A.map(id => ({ id, d: 'ej' })), ...B.map(id => ({ id, d: 'je' }))]), ...shuffle([...A.map(id => ({ id, d: 'je' })), ...B.map(id => ({ id, d: 'ej' }))])];
   } else queue = ids.map(id => ({ id, d: mode }));
-  SESS = { v: 1, mode, scope: sc, label: scopeLabel(sc), ids, queue, idx: 0, ans: [], ms: 0, at: Date.now() };
-  SESSIONS[sessKey(sc, mode)] = SESS; saveSessions();
-  go('drill');
+  return { v: 1, mode, scope: sc, label: scopeLabel(sc), ids, queue, idx: 0, ans: [], ms: 0, at: Date.now() };
 }
 
 function finishSession() {
@@ -884,7 +977,7 @@ function renderSettings() {
   syncSettings();
   document.getElementById('imp').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
-    try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
+    try { S.importAll(await f.text()); SESSIONS = S.load('sessions', {}); HOMEWAS = null; PLAN = {}; showAlert('読み込みました。'); go('home'); } catch (err) { showAlert('読み込めませんでした：' + err.message); }
   });
   // 語数の直接入力。1〜100の整数になった時点で保存し、入力を終えたときに範囲外を直す
   const num = document.getElementById('chunkin'), typed = () => num.value.normalize('NFKC').trim();
@@ -930,7 +1023,6 @@ function fadeTheme(fn) { if (ms(1) && document.startViewTransition) document.sta
 /* ---------- イベント ---------- */
 const sc0 = () => (view.v === 'check' ? { type: 'check', k: K } : { type: 'block', n: view.n, k: K });
 const ACT = {
-  statlist: el => { listState={...listState,k:el.dataset.k==='i'?'i':'w',f:el.dataset.f,blk:'all',q:'',limit:50}; go('list'); },
   kind: el => { listState = { ...listState, k: el.dataset.k === 'i' ? 'i' : 'w', f: 'all', blk: 'all', q: '', limit: 50 }; S.save('liststate', listState); setKind(listState.k); view.k = K; renderList(); },
   clearsearch: () => { listState.q=''; renderList(); },
   ratetest: async el => {
@@ -951,7 +1043,12 @@ const ACT = {
   listenlevel: el => startSession({ type: 'level', lv: +el.dataset.lv, k: K }, 'listen'),
   listenblock: el => startSession({ type: 'block', n: +el.dataset.n, k: K }, 'listen'),
   listblock: el => { listState = { ...listState, k: K, blk: String(el.dataset.n), f: 'all', q: '', limit: 50 }; S.save('liststate', listState); go('list', { keepList: true }); },
-  resume: el => { SESS = SESSIONS[el.dataset.k]; go('drill'); },
+  homego: el => {
+    const ss = HOME[el.dataset.k]; if (!ss) return go('blocks', { k: el.dataset.k });
+    const land = homeLift(el);
+    PLAN[el.dataset.k] = null; openSession(ss); land?.();
+  },
+  listenkind: el => { setKind(el.dataset.k); view.k = K; renderListenHome(); },
   mode: el => view.pickMode?.(el.dataset.m), demo: () => view.toggleDemo?.(),
   start: el => { view.startMode?.(); const k = sessKey(sc0(), el.dataset.mode); if (SESSIONS[k]) { SESS = SESSIONS[k]; go('drill'); } else startSession(sc0(), el.dataset.mode); },
   quit: () => goBack(),
@@ -997,7 +1094,7 @@ const ACT = {
     a.href = URL.createObjectURL(new Blob([S.exportAll()], { type: 'application/json' }));
     a.download = `qloop-words-backup-${S.today()}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   },
-  reset: () => showConfirm('学習記録をすべて削除します。元に戻せません。よろしいですか？', '削除する', () => { S.resetAll(); SESS = null; SESSIONS = {}; RESULT = null; go('home'); }),
+  reset: () => showConfirm('学習記録をすべて削除します。元に戻せません。よろしいですか？', '削除する', () => { S.resetAll(); SESS = null; SESSIONS = {}; RESULT = null; HOMEWAS = null; PLAN = {}; go('home'); }),
 };
 main.addEventListener('click', e => {
   if (view.suppressClickUntil && Date.now() < view.suppressClickUntil) return;

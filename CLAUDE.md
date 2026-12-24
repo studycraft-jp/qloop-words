@@ -10,6 +10,7 @@
 - `data/idioms.json`（熟語2,000語・ID i0001〜）← `data/idiom-src/i*.json` を `python scripts/build_idioms.py` で検証・結合。校閲で直した誤選択肢は `data/idiom-fixes/*.json`（build時に上書き適用）
 - 例文穴埋めの選択肢は専用の `dc`（`data/cloze/*.json` → `python scripts/cloze_dc.py apply`。作り方・検査は `docs/CLOZE.md`）。英→日・日→英は `dj` / `de`
 - 画面：下部タブ ホーム／単語／熟語／英語一覧／設定。`js/app.js` は `K`（'w'単語／'i'熟語）で表示中の種類を切替（`setKind`）。学習状態・記録は単語と同じ `qlw.state`（ID違いで別管理）
+- ホームは単語・熟語の2つの大きなボタン（`renderHome`）。下からのぞくカードは、押すと始まる回の1枚目と同じ語・同じ面にする（`homeNext`／`peek`）。面の色は§の覚えた語数。
 - `privacy.html` / `terms.html`（2026-12-17制定。仕様は PDF「機能まとめ」§9 の流用方針）
 
 ## 守ること
