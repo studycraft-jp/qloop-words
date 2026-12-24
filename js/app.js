@@ -938,14 +938,14 @@ function renderQuiz() {
   const correct = meaningChoices ? w.meaning : w.word;
   const choices = shuffle([correct, ...(mode === 'cloze' ? clozeDistractors(w) : distractors(w, meaningChoices ? 'ja' : 'en'))]);
   let q = '';
-  if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big">${esc(w.word)}</div><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" style="margin:6px auto 0" aria-label="もう一度聞く">🔊</button>`;
+  if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big${w.word.length > 16 ? ' long' : ''}">${esc(w.word)}</div><div class="sayrow"><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" aria-label="もう一度聞く">🔊</button></div>`;
   else if (mode === 'je') q = `<div class="dirlbl">日本語 → 英語（${POS[w.pos]}）</div><div class="big ja">${esc(w.meaning)}</div>`;
   else if (mode === 'cloze') {
     const i = w.example.indexOf(w.form);
     q = `<div class="dirlbl">空所に入る語を選ぶ（原形で表示）</div><p class="sent">${esc(w.example.slice(0, i))}<u>&nbsp;</u>${esc(w.example.slice(i + w.form.length))}</p><p class="sub">${esc(w.example_ja)}</p>`;
   } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">🔊 もう一度聞く</button>`;
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
-  main.innerHTML = `${beadTop()}${timer}<div class="q qin">${q}</div><div class="choices qin">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><button class="btn" id="unknownBtn" data-act="unknown" style="width:100%;margin-top:10px;color:var(--ink-soft)">わからない</button><div id="fb"></div>
+  main.innerHTML = `${beadTop()}${timer}<div class="q qin${mode === 'ej' || mode === 'je' ? ' pair' : ''}">${q}</div><div class="choices qin">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><button class="btn" id="unknownBtn" data-act="unknown" style="width:100%;margin-top:10px;color:var(--ink-soft)">わからない</button><div id="fb"></div>
   <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">左スワイプ：次へ　右スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
   const t0 = Date.now(); let done = false, tm = null;
   const answer = (i, unknown = false) => {
