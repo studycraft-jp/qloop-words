@@ -99,4 +99,3 @@ export function resetAll() {
 // 自分で追加した単語
 export const getCustom = () => load('custom', []);
 export function addCustom(w) { const a = getCustom(); a.push(w); save('custom', a); }
-export function removeCustom(id) { save('custom', getCustom().filter(w => w.id !== id)); }

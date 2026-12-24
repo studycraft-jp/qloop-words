@@ -672,6 +672,7 @@ function openListSheet() {
     <label class="lsec"><span>セクション</span><select id="blk"><option value="all">全部</option>${BLOCKS.map((_, i) => `<option value="${i}"${String(listState.blk) === String(i) ? ' selected' : ''}>${blockTitle(i)}</option>`).join('')}</select></label>
     ${inBox() ? '' : `<button class="st-sw" role="switch" aria-checked="${!!listState.hideKnown}" data-x="known"><span class="st-t">覚えた${KN[K]}を隠す</span><i aria-hidden="true"></i></button>`}
     ${K === 'w' ? `<details class="ladd"><summary>単語を追加${LI.down}</summary><div><input class="search" id="cw" placeholder="英単語" aria-label="英単語" autocapitalize="none"><input class="search" id="cm" placeholder="意味" aria-label="意味"><p class="hint" id="adderr" role="alert"></p><button class="btn" data-x="add">追加する</button></div></details>` : ''}
+    ${K === 'w' && num('custom') ? '<button class="ldel" data-x="del">追加した単語を削除</button>' : ''}
     <button class="btn main" data-x="close">${filtered().length}語を見る</button></div>`;
     bg.querySelector('#blk').onchange = e => change({ blk: e.target.value });
   };
@@ -687,10 +688,78 @@ function openListSheet() {
     if (x === 'close') close();
     else if (x === 'add') { const err = bg.querySelector('#adderr'); err.textContent = ''; ACT.addcustom(); if (!err.textContent) close(); }
     else if (x === 'known') change({ hideKnown: !listState.hideKnown });
+    else if (x === 'del') { bg.remove(); openDeleteSheet(); }
     else if (f) change({ f });
     else if (k && k !== K) { setKind(k); view.k = K; change({ k: K, f: 'n', blk: 'all', q: '' }); }
   });
   draw(); document.body.append(bg);
+  play(bg, [{ opacity: 0 }, { opacity: 1 }], 160); play(bg.querySelector('.sheet'), [{ transform: 'translateY(100%)' }, { transform: 'none' }], 320);
+  bg.querySelector('.sheet').focus({ preventScroll: true });
+}
+
+// 自分で追加した単語をまとめて消す。学習記録は残すので、「元に戻す」で状態もそのまま戻る。
+// 消した単語を含む途中の回は、その単語だけを抜く。戻り値は元に戻す関数。
+function removeWords(ids) {
+  const gone = new Set(ids), before = S.getCustom(), changed = [];
+  if (!S.save('custom', before.filter(w => !gone.has(w.id)))) return null;
+  for (const [key, ss] of Object.entries(SESSIONS)) {
+    if (!ss.queue.some(q => gone.has(q.id))) continue;
+    const queue = ss.queue.filter(q => !gone.has(q.id)), idx = ss.queue.slice(0, ss.idx).filter(q => !gone.has(q.id)).length;
+    const next = idx < queue.length ? { ...ss, queue, idx, ids: ss.ids?.filter(x => !gone.has(x)), ans: ss.ans?.filter(a => !gone.has(a.id)) } : null;
+    if (next) SESSIONS[key] = next; else delete SESSIONS[key];
+    changed.push([key, ss, next]);
+  }
+  const result = RESULT?.ids.some(x => gone.has(x)) ? RESULT : null;
+  if (result) RESULT = null;
+  const apply = items => { ids.forEach(id => delete BY[id]); DS.w.items = items; buildDS('w'); setKind(K); };
+  apply(DS.w.items.filter(w => !gone.has(w.id)));
+  saveSessions();
+  return () => {
+    const now = S.getCustom(), had = new Set(before.map(w => w.id));
+    const list = before.filter(w => gone.has(w.id) || now.some(x => x.id === w.id)).concat(now.filter(w => !had.has(w.id)));
+    if (!S.save('custom', list)) return false;
+    for (const [key, old, next] of changed) if (SESSIONS[key] === (next ?? undefined)) SESSIONS[key] = old;
+    if (result && !RESULT) RESULT = result;
+    apply(DS.w.items.filter(w => !w.custom).concat(list));
+    saveSessions();
+    return true;
+  };
+}
+// 消したあと、空になった絞り込みを外して一覧を作り直す
+function redrawAfterRemove() {
+  if (listState.f === 'custom' && !DS.w.items.some(w => w.custom)) listState.f = 'n';
+  if (listState.blk !== 'all' && +listState.blk >= DS.w.blocks.length) listState.blk = 'all';
+  saveList();
+  if (view.v === 'list') { const y = window.scrollY; renderList(); window.scrollTo(0, y); }
+}
+function openDeleteSheet() {
+  const words = DS.w.items.filter(w => w.custom).reverse(), picked = new Set();
+  const bg = document.createElement('div'); bg.className = 'sheetbg lsheet';
+  bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-label="追加した単語を削除" tabindex="-1"><i class="lbar" aria-hidden="true"></i>
+  <div class="ldhead"><b>追加した単語を削除</b><button data-x="all"></button></div>
+  <ul class="ldlist">${words.map(w => `<li><label><input type="checkbox" value="${esc(w.id)}"><span><b>${esc(w.word)}</b><small>${esc(w.meaning)}</small></span></label></li>`).join('')}</ul>
+  <div class="btnrow"><button class="btn" data-x="close">キャンセル</button><button class="btn main" data-x="del"></button></div></div>`;
+  const sync = () => {
+    bg.querySelector('[data-x=all]').textContent = picked.size === words.length ? '選択をやめる' : 'すべて選ぶ';
+    const b = bg.querySelector('[data-x=del]'); b.disabled = !picked.size; b.textContent = picked.size ? `${picked.size}語を削除` : '削除';
+  };
+  bg.addEventListener('change', e => { picked[e.target.checked ? 'add' : 'delete'](e.target.value); sync(); });
+  bg.addEventListener('click', e => {
+    if (e.target === bg) return bg.remove();
+    const x = e.target.closest('button')?.dataset.x;
+    if (x === 'close') bg.remove();
+    else if (x === 'all') {
+      const on = picked.size !== words.length;
+      bg.querySelectorAll('input').forEach(i => { i.checked = on; picked[on ? 'add' : 'delete'](i.value); }); sync();
+    } else if (x === 'del' && picked.size) showConfirm(`${picked.size}語を削除しますか？`, '削除する', () => {
+      const n = picked.size, undo = removeWords([...picked]);
+      bg.remove();
+      if (!undo) return showAlert('削除できませんでした。');
+      redrawAfterRemove();
+      toast(`${n}語を削除しました`, () => { if (undo()) redrawAfterRemove(); else showAlert('元に戻せませんでした。'); });
+    });
+  });
+  sync(); document.body.append(bg);
   play(bg, [{ opacity: 0 }, { opacity: 1 }], 160); play(bg.querySelector('.sheet'), [{ transform: 'translateY(100%)' }, { transform: 'none' }], 320);
   bg.querySelector('.sheet').focus({ preventScroll: true });
 }
@@ -755,7 +824,7 @@ function openDetail(id) {
     const v = b.dataset.s;
     if (v === 'close') close();
     else if (v === 'prev' || v === 'next') nav(v === 'next' ? 1 : -1);
-    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { S.removeCustom(id); DS.w.items = WORDS = WORDS.filter(x => x.id !== id); delete BY[id]; close(); });
+    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { removeWords([id]); close(); });
     else if (v === 'speak') speakWord(w);
     else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; const un=bg.querySelector('[data-s=""]'); if(un) un.disabled=!v; toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
   });

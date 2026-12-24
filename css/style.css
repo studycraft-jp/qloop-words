@@ -382,5 +382,9 @@ body.onlist #rows>.btnrow,body.onlist .empty{position:relative;z-index:4}
 .lsec{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800}.lsec select{min-width:130px;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);font-weight:800}
 .ladd{border-top:1px solid var(--line)}.ladd summary{display:flex;align-items:center;justify-content:space-between;min-height:50px;font-weight:800;list-style:none;cursor:pointer}.ladd summary::-webkit-details-marker{display:none}.ladd[open] summary svg{transform:rotate(180deg)}.ladd>div{display:grid;gap:8px}.ladd #adderr:empty{display:none}
 @media (prefers-reduced-motion:no-preference){.lbox>i,.lseg>i{transition:left .28s cubic-bezier(.2,.8,.2,1),background .28s}}
+.ldel{min-height:44px;border:0;background:none;color:var(--navy);font-size:15px;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.ldhead{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:17px}.ldhead button{min-height:44px;border:0;background:none;color:var(--navy);font-size:15px;font-weight:800;white-space:nowrap}
+.ldlist{list-style:none;margin:0;padding:0;max-height:48vh;overflow:auto;overscroll-behavior:contain}.ldlist li{border-bottom:1px solid var(--line)}.ldlist label{display:flex;align-items:center;gap:12px;min-height:56px;padding:8px 2px}.ldlist input{flex:none;width:22px;height:22px;accent-color:var(--navy)}.ldlist span{min-width:0;overflow-wrap:anywhere}.ldlist b{display:block;font-size:18px}.ldlist small{display:block;font-size:14px;color:var(--ink-soft)}
+.lsheet .btn:disabled{opacity:.4}
 /* §の画面の始めるボタンは紺 */
 .app .cta.primary[data-act=start]{background:var(--navy);border-color:var(--navy);color:var(--paper)}.app .cta.primary[data-act=start] :is(span,i){color:var(--paper)}
