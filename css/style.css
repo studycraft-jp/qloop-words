@@ -84,6 +84,10 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);ba
 .q .dirlbl{font-size:12px;color:var(--ink-soft);letter-spacing:.08em}
 .q .big{font-size:34px;font-weight:800;line-height:1.3;margin:6px 0;word-break:break-word}
 .q .big.ja{font-size:24px}.q .ipa{color:var(--ink-soft);font-size:15px}
+/* 4択の英→日と日→英は、問題の枠を同じ高さにする。次の問題で選択肢が上下しない。 */
+.q.pair{display:flex;flex-direction:column;justify-content:center;min-height:178px}
+.q.pair .big.long{font-size:28px}
+.q .sayrow{display:flex;justify-content:center;align-items:center;gap:10px}
 .q .sent{font-size:19px;line-height:1.8;text-align:left;font-weight:700}
 .q .sent u{display:inline-block;min-width:86px;border-bottom:3px solid var(--navy);text-decoration:none;text-align:center;color:var(--navy)}
 .q .sub{font-size:14px;color:var(--ink-soft);text-align:left;margin-top:6px}
@@ -97,6 +101,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);ba
 .fb .ex{font-size:15px}.fb .exj{font-size:13px;color:var(--ink-soft)}
 .actionbar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--paper) 30%);z-index:6}
 .actionbar .in{max-width:640px;margin:0 auto;display:flex;gap:8px}.actionbar .btn{flex:1}
+#ab.actionbar{background:var(--paper);border-top:1px solid var(--line)}
 /* フラッシュカード */
 .fc{touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 20px;padding-top:clamp(24px,calc(100svh - 600px),68px);min-height:300px;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:8px;text-align:center;margin:0}
 .fc.tok{background:var(--ok-soft)}.fc.tng{background:var(--warn-soft)}
