@@ -2,11 +2,33 @@
 const PREFIX = 'qlw.';
 const isRec = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 
+// 細工や破損のあるバックアップから読み込んだ値で画面がくずれないように、形の合わない項目だけを捨てる。
+const pick = (o, ok) => Object.fromEntries(Object.entries(o).filter(([k, v]) => ok(v, k)));
+const optNum = v => v === undefined || v === null || Number.isFinite(v);
+const recs = v => Array.isArray(v) && v.every(x => isRec(x) && typeof x.id === 'string');
+const isSession = s => isRec(s) && isRec(s.scope) && typeof s.scope.type === 'string' && optNum(s.scope.n) && optNum(s.scope.lv) &&
+  typeof s.mode === 'string' && recs(s.queue) && Number.isInteger(s.idx) && s.idx >= 0 && optNum(s.ms) && optNum(s.at) &&
+  (s.ids === undefined || Array.isArray(s.ids)) && (s.ans === undefined || recs(s.ans)) && (s.label === undefined || typeof s.label === 'string');
+const LIST_CHECK = {
+  q: v => typeof v === 'string', f: v => ['n', 'c', 'k', 'all', 'custom'].includes(v),
+  blk: v => v === 'all' || /^\d+$/.test(String(v)), limit: v => Number.isFinite(v),
+};
+const CLEAN = {
+  settings: v => isRec(v) ? pick(v, (x, k) => !['rate', 'chunk', 'timerSec'].includes(k) || Number.isFinite(x)) : null,
+  log: v => isRec(v) ? Object.fromEntries(Object.entries(v).filter(([, d]) => isRec(d))
+    .map(([k, d]) => [k, pick(d, Number.isFinite)])) : null,
+  session: v => isSession(v) ? v : null,
+  sessions: v => isRec(v) ? pick(v, isSession) : null,
+  liststate: v => isRec(v) ? pick(v, (x, k) => !LIST_CHECK[k] || LIST_CHECK[k](x)) : null,
+  custom: v => Array.isArray(v) ? v.filter(w => isRec(w) && ['id', 'word', 'meaning'].every(k => typeof w[k] === 'string')) : null,
+};
+
 export function load(key, fallback) {
   try {
     const raw = localStorage.getItem(PREFIX + key);
     if (raw === null) return fallback;
-    const v = JSON.parse(raw);
+    let v = JSON.parse(raw);
+    if (Object.hasOwn(CLEAN, key)) v = CLEAN[key](v) ?? fallback;
     if (Array.isArray(fallback)) return Array.isArray(v) ? v : fallback;
     if (isRec(fallback)) return isRec(v) ? v : fallback;
     return v === null ? fallback : v;
