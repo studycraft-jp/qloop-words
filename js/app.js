@@ -51,7 +51,8 @@ let SESSIONS = {};
 const sessKey = (sc, mode) => (sc.k === 'i' ? 'i:' : '') + mode + ':' + sc.type + ':' + (sc.n ?? '');
 const listenKey = sc => 'listenpos:' + (sc.k === 'i' ? 'i:' : '') + sc.type + ':' + (sc.n ?? '');
 // 聞き流しの続き。番号に加えて単語も覚えておき、一覧が短くなっても同じ語から始める
-const listenPos = (sc, ids) => { const at = ids.indexOf(S.load(listenKey(sc) + ':id', '')); return at >= 0 ? at : Math.max(0, Math.min(S.load(listenKey(sc), 0), ids.length - 1)); };
+// その単語が「覚えた」などで一覧から消えたときは、次に流すはずだった語のうち残っている最初の語から始める
+const listenPos = (sc, ids) => { const next = S.load(listenKey(sc) + ':next', []); const id = [S.load(listenKey(sc) + ':id', ''), ...(Array.isArray(next) ? next : [])].find(x => ids.includes(x)); return id !== undefined ? ids.indexOf(id) : Math.max(0, Math.min(S.load(listenKey(sc), 0), ids.length - 1)); };
 const saveSessions = () => { if (SESS) SESS.at = Date.now(); S.save('sessions', SESSIONS); };
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
@@ -1174,9 +1175,12 @@ function renderListen() {
   // 赤い線を from% から to% まで sec 秒で伸ばす
   const line = (from, to, sec) => { const el = $('#ltime'); if (!el) return; put(el, { width: `${from}%` }); if (sec) { el.style.transition = `width ${sec}s linear`; } el.style.width = `${to}%`; };
   // ランダム順の番号は次に意味がないので、順番どおりのときだけ覚える
-  const savePos = () => { if (order.join() !== ids.join()) return; S.save(posKey, i); S.save(posKey + ':id', order[i]); };
-  const forgetPos = () => { S.save(posKey, 0); S.save(posKey + ':id', ''); };
+  const savePos = () => { if (order.join() !== ids.join()) return; S.save(posKey, i); S.save(posKey + ':id', order[i]); S.save(posKey + ':next', order.slice(i + 1, i + 101)); };
+  const forgetPos = () => { S.save(posKey, 0); S.save(posKey + ':id', ''); S.save(posKey + ':next', []); };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
+  // 読み上げが終わりの知らせを返さないまま途切れることがあるので、15秒で打ち切る
+  const spoken = p => Promise.race([p, sleep(15000).then(() => { throw new Error('timeout'); })]);
+  const stalled = () => { token++; stop(); status = '音声を再生できませんでした。再生ボタンを押し直してください。'; playing = false; told = true; line(0, 0, 0); sync(); };
   const loop = async () => {
     const my = ++token;
     while (playing && my === token) {
@@ -1184,10 +1188,10 @@ function renderListen() {
       preloadNext(order, i);
       const [en, ja] = await Promise.all([clipSeconds(w, 'en'), clipSeconds(w, 'ja')]); if (my !== token) return;
       line(0, 40, (en ?? .8) / enRate(speed) + .15);
-      try{ await Promise.race([speakWord(w, speed), sleep(15000).then(()=>{throw new Error('timeout')})]); }catch{ if (my !== token) return; status='音声を再生できませんでした。再生ボタンを押し直してください。'; playing=false; told=true; line(0,0,0); sync(); return; }
+      try{ await spoken(speakWord(w, speed)); }catch{ if (my === token) stalled(); return; }
       if (my !== token) return; await sleep(150); if (my !== token) return;
       told = true; tell(); line(40, 100, (ja ?? 1.5) / speed + gap);
-      try{ await speakMeaning(w, speed); }catch{}
+      try{ await spoken(speakMeaning(w, speed)); }catch{ if (my === token) stalled(); return; }
       if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
       if (i >= order.length-1) { playing=false; status='最後まで再生しました。'; forgetPos(); line(0,0,0); sync(); return; }
