@@ -101,6 +101,7 @@ body::before{content:"";position:fixed;left:0;right:0;top:0;height:var(--sat);ba
 .fb .ex{font-size:15px}.fb .exj{font-size:13px;color:var(--ink-soft)}
 .actionbar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--paper) 30%);z-index:6}
 .actionbar .in{max-width:640px;margin:0 auto;display:flex;gap:8px}.actionbar .btn{flex:1}
+.actionbar .in:has(>.hint){flex-wrap:wrap}.actionbar .in>.hint{flex:1 0 100%}
 #ab.actionbar{background:var(--paper);border-top:1px solid var(--line)}
 /* フラッシュカード */
 .fc{touch-action:pan-y;user-select:none;-webkit-user-select:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px 20px;padding-top:clamp(24px,calc(100svh - 600px),68px);min-height:300px;display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:8px;text-align:center;margin:0}
@@ -451,3 +452,5 @@ body.onlist #rows>.btnrow,body.onlist .empty{position:relative;z-index:4}
 body.inquiz .inapp-notice { display: none; }
 .inapp-notice > span { flex: 1 1 100%; }
 .inapp-notice a.btn { display: inline-flex; align-items: center; justify-content: center; color: inherit; text-decoration: none; }
+/* 2行目がないボタンは、文字を上下の中央にそろえる */
+.cta>span:empty{display:none}.cta:has(>span:empty)>b{grid-row:1/3}
