@@ -1186,6 +1186,8 @@ function renderListen() {
   const tell = () => { const el = lines.get(i); if (!el) return; const ja = el.querySelector('.ja'); ja.textContent = hideM ? '（意味を隠しています）' : BY[order[i]].meaning; move(ja, { opacity: hideM || told ? 1 : 0 }, 160); };
   // 赤い線を from% から to% まで sec 秒で伸ばす
   const line = (from, to, sec) => { const el = $('#ltime'); if (!el) return; put(el, { width: `${from}%` }); if (sec) { el.style.transition = `width ${sec}s linear`; } el.style.width = `${to}%`; };
+  // 線がいま何％まで伸びているか（途中からそのまま伸ばすため）
+  const lineAt = () => { const el = $('#ltime'); return el?.parentElement.clientWidth ? el.offsetWidth / el.parentElement.clientWidth * 100 : 0; };
   // ランダム順の番号は次に意味がないので、順番どおりのときだけ覚える
   const savePos = () => { if (isRandom()) return; S.save(posKey, i); S.save(posKey + ':id', order[i]); S.save(posKey + ':next', order.slice(i + 1, i + 101)); };
   const forgetPos = () => { S.save(posKey, 0); S.save(posKey + ':id', ''); S.save(posKey + ':next', []); };
@@ -1199,10 +1201,12 @@ function renderListen() {
       const w = BY[order[i]]; S.touchLearning(w.id); S.addLog(0, 0, 0); told = false; status = ''; sync(); line(0, 0, 0);
       preloadNext(order, i);
       const [en, ja] = await Promise.all([clipSeconds(w, 'en'), clipSeconds(w, 'ja')]); if (my !== token) return;
-      line(0, 40, (en ?? .8) / enRate(speed) + .15);
+      // 1語ぶん（英語→日本語→間）を止めずに1本で伸ばす。長さがわからないときは文字数から見積もる
+      const enSec = (en ?? Math.max(.8, w.word.length * .09)) / enRate(speed) + .15, jaSec = (ja ?? Math.max(1.5, w.meaning.length * .16)) / speed + gap;
+      line(0, 100, enSec + jaSec);
       try{ await spoken(speakWord(w, speed)); }catch{ if (my === token) stalled(); return; }
       if (my !== token) return; await sleep(150); if (my !== token) return;
-      told = true; tell(); line(40, 100, (ja ?? 1.5) / speed + gap);
+      told = true; tell(); line(lineAt(), 100, jaSec); // 残りの時間に合わせ直す
       try{ await spoken(speakMeaning(w, speed)); }catch{ if (my === token) stalled(); return; }
       if (my !== token) return;
       await sleep(gap * 1000); if (my !== token) return;
