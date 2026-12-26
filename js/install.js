@@ -1,5 +1,6 @@
 // ホーム画面への追加案内。はじめて開いたときからホームの一番上に出す。
 import { inAppName } from './inapp.js';
+import { installButton } from './install-button.js';
 
 const APPLE = `<ol>
         <li>画面の下または上にある<strong>共有ボタン</strong>
@@ -30,6 +31,7 @@ export function installGuide() {
   const body = steps();
   return body && `<details class="install-guide" open><summary>ホーム画面への追加方法</summary>
     <p>はじめに<strong>ホーム画面に追加</strong>してください。アイコンからすぐに単語学習を始められます。</p>
+    ${body === ANDROID ? installButton() : ''}
     ${body}
     <div class="install-guide-actions"><button type="button" data-act="addhomeclose">追加せずにこのまま使う</button></div></details>`;
 }

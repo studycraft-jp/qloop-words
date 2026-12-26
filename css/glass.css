@@ -145,3 +145,7 @@ html.glass .set .seg>button{flex:1;background:none;border-radius:12px;font-weigh
 html.glass .set .seg>button[aria-pressed="true"]{background:var(--navy);color:var(--paper)}
 
 .lsec>span{flex:none;white-space:nowrap}
+
+/* Android：ワンボタンでホーム画面に追加 */
+.install-guide .install-now{display:block;width:100%;min-height:48px;margin:10px 0 6px;border:0;border-radius:16px;background:var(--navy);color:var(--paper);font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+.install-guide .install-now[hidden]{display:none}
