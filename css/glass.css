@@ -1,0 +1,97 @@
+/* 下のメニューのすりガラスと、聞き流し画面の見た目。style.css の後に読み込む。 */
+/* 下のメニュー：LINEなどと同じ、浮いた丸いすりガラス */
+html.glass{--fb-bg:rgba(255,255,255,.9);--fb-pick:rgba(120,120,128,.18);--fb-line:rgba(22,40,58,.1);--fb-edge:rgba(255,255,255,.95)}
+@media (prefers-color-scheme:dark){html.glass:not([data-theme=light]){--fb-bg:rgba(24,36,53,.9);--fb-pick:rgba(120,120,128,.24);--fb-line:rgba(255,255,255,.12);--fb-edge:rgba(255,255,255,.16)}}
+html.glass[data-theme=dark]{--fb-bg:rgba(24,36,53,.9);--fb-pick:rgba(120,120,128,.24);--fb-line:rgba(255,255,255,.12);--fb-edge:rgba(255,255,255,.16)}
+html.glass .tabbar{left:12px;right:12px;bottom:max(8px,calc(env(safe-area-inset-bottom,0px) - 12px));max-width:520px;margin:0 auto;padding:4px;border:1px solid var(--fb-line);border-radius:999px;background:var(--fb-bg);box-shadow:0 8px 28px rgba(16,40,70,.2),inset 0 1px 0 var(--fb-edge);-webkit-backdrop-filter:blur(20px) saturate(1.8);backdrop-filter:blur(20px) saturate(1.8)}
+html.glass .tabbar .in{gap:2px}
+html.glass .tab{min-height:54px;padding:6px 0 4px;border-radius:999px;color:var(--ink-soft);transition:background-color .2s ease,transform .12s ease}
+html.glass .tab:active{transform:scale(.94)!important}
+html.glass .tab[aria-current=page]{background:var(--fb-pick);color:var(--navy)}
+html.glass .tab[aria-current=page] .ti{background:none;padding:0}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){html.glass .tabbar{background:var(--surface)}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){html.glass .tabbar{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-reduced-motion:reduce){html.glass .tab{transition:none}}
+
+/* 浮いたメニューの分、重なる部品を上へ */
+html.glass .rail{bottom:calc(82px + max(0px,calc(env(safe-area-inset-bottom) - 12px)))}
+html.glass .toast{bottom:calc(100px + max(0px,calc(env(safe-area-inset-bottom) - 16px)))}
+html.glass body.onlist .toast{bottom:calc(130px + max(0px,calc(env(safe-area-inset-bottom) - 16px)))}
+
+/* 聞き流し：音楽アプリ風（暗い紺の画面、丸いアイコン、丸いボタン） */
+.gl-art{display:none}
+html.glass body.gl-listen{--paper:#101C2E;--surface:#1B2B43;--surface-2:#243755;--ink:#fff;--ink-soft:#C3D2E2;--line:rgba(255,255,255,.18);--navy:#9CC8FF;--navy-soft:#2A476C;--red:#FF9A8A;--ok:#4FE0A8;--ok-soft:#123328;--ng:#FF8FA3;--ng-soft:#3D1D28;--track:rgba(255,255,255,.25);--fb-bg:rgba(24,36,53,.92);--fb-pick:rgba(160,170,190,.24);--fb-line:rgba(255,255,255,.14);--fb-edge:rgba(255,255,255,.16);color-scheme:dark;color:#fff;background:linear-gradient(180deg,#2A4E7C 0,#101C2E 520px) #101C2E;min-height:100vh}
+html.glass body.gl-listen::before{display:none}
+html.glass body.gl-listen .gl-bar{display:flex}
+html.glass .gl-art{width:148px;height:148px;margin:6px auto 0;border:0;border-radius:50%;background:linear-gradient(145deg,#6E9BD0,#1D4E89 70%);box-shadow:0 14px 36px rgba(0,0,0,.4);display:grid;place-items:center;color:#fff}
+html.glass .ly{background:transparent;box-shadow:none;border-radius:0}
+html.glass .lytime{left:8%;right:8%;height:4px}
+html.glass .lytime i{background:#fff}
+html.glass .lbtns{background:rgba(16,28,46,.92);gap:28px;padding:8px}
+html.glass .gl-art::before{content:"";display:block;width:72px;height:72px;background:currentColor;-webkit-mask:url("../icons/glass-1.svg") center/contain no-repeat;mask:url("../icons/glass-1.svg") center/contain no-repeat}
+html.glass .lbtns .btn{width:60px;height:60px;padding:0;border:0;border-radius:50%;background:transparent;color:#fff;font-size:0;display:grid;place-items:center;box-shadow:none}
+html.glass .lbtns .btn.main{width:76px;height:76px;background:#fff;color:#14263D;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+html.glass .lbtns [data-act=lprev]::before{content:"";display:block;width:30px;height:30px;background:currentColor;-webkit-mask:url("../icons/glass-2.svg") center/contain no-repeat;mask:url("../icons/glass-2.svg") center/contain no-repeat}
+html.glass .lbtns [data-act=lnext]::before{content:"";display:block;width:30px;height:30px;background:currentColor;-webkit-mask:url("../icons/glass-3.svg") center/contain no-repeat;mask:url("../icons/glass-3.svg") center/contain no-repeat}
+html.glass .lbtns [data-act=lplay]::before{content:"";display:block;width:34px;height:34px;background:currentColor;-webkit-mask:url("../icons/glass-4.svg") center/contain no-repeat;mask:url("../icons/glass-4.svg") center/contain no-repeat}
+html.glass .lbtns [data-act=lplay][data-on]::before{content:"";display:block;width:34px;height:34px;background:currentColor;-webkit-mask:url("../icons/glass-5.svg") center/contain no-repeat;mask:url("../icons/glass-5.svg") center/contain no-repeat}
+html.glass .lbtns .btn:disabled{opacity:.35}
+
+/* 聞き流しを一画面に収める（並びは変えずに、間を詰める） */
+html.glass body.gl-listen .app-brand{display:none}
+html.glass body.gl-listen .gl-bar{margin:0}
+html.glass body.gl-listen .gl-bar button{min-height:34px}
+html.glass body.gl-listen .pagehead{margin:4px 0}
+html.glass body.gl-listen .pagehead h1{margin:0}
+html.glass body.gl-listen .pagehead+.hint{display:none}
+html.glass .gl-art{width:clamp(92px,calc(100svh - 620px),160px);height:clamp(92px,calc(100svh - 620px),160px);margin:4px auto 0}
+html.glass .gl-art::before{width:46%;height:46%}
+html.glass .ly{zoom:.8;height:296px;margin-top:8px}
+html.glass .ln{top:92px}
+html.glass .lytime{top:208px}
+html.glass #lstatus{margin:2px 0 0}
+html.glass #lstatus:empty{display:none}
+html.glass .lbtns{margin-top:6px;padding:2px}
+html.glass .lmarks{margin-top:8px}
+html.glass .lmarks .btn{min-height:46px;padding-block:6px}
+
+/* 再生ボタンの三角を真ん中に */
+html.glass .lbtns .btn{display:flex;align-items:center;justify-content:center;gap:0;line-height:0}
+html.glass .lbtns .btn::before{flex:none}
+html.glass .lbtns{justify-items:center;align-items:center}
+
+/* 聞き流しの明るい版 */
+html.glass[data-theme=light] body.gl-listen{--paper:#F3F7FC;--surface:#fff;--surface-2:#E3ECF7;--ink:#14263D;--ink-soft:#4A5C74;--line:rgba(20,38,61,.16);--navy:#1D4E89;--navy-soft:#C9DBF1;--red:#B3261E;--ok:#0B6B46;--ok-soft:#DDF3E9;--ng:#A11F43;--ng-soft:#FBE3EA;--track:rgba(20,38,61,.18);--fb-bg:rgba(255,255,255,.9);--fb-pick:rgba(120,120,128,.16);--fb-line:rgba(20,38,61,.12);--fb-edge:rgba(255,255,255,.7);color-scheme:light;color:#14263D;background:linear-gradient(180deg,#CFE2F7 0,#F3F7FC 520px) #F3F7FC}
+html.glass[data-theme=light] .lytime i{background:#1D4E89}
+html.glass[data-theme=light] .lbtns{background:rgba(243,247,252,.94)}
+html.glass[data-theme=light] .lbtns .btn{background:transparent;color:#14263D}
+html.glass[data-theme=light] .lbtns .btn.main{background:#1D4E89;color:#fff;box-shadow:0 8px 22px rgba(29,78,137,.3)}
+@media (prefers-color-scheme:light){
+html.glass:not([data-theme=dark]) body.gl-listen{--paper:#F3F7FC;--surface:#fff;--surface-2:#E3ECF7;--ink:#14263D;--ink-soft:#4A5C74;--line:rgba(20,38,61,.16);--navy:#1D4E89;--navy-soft:#C9DBF1;--red:#B3261E;--ok:#0B6B46;--ok-soft:#DDF3E9;--ng:#A11F43;--ng-soft:#FBE3EA;--track:rgba(20,38,61,.18);--fb-bg:rgba(255,255,255,.9);--fb-pick:rgba(120,120,128,.16);--fb-line:rgba(20,38,61,.12);--fb-edge:rgba(255,255,255,.7);color-scheme:light;color:#14263D;background:linear-gradient(180deg,#CFE2F7 0,#F3F7FC 520px) #F3F7FC}
+html.glass:not([data-theme=dark]) .lytime i{background:#1D4E89}
+html.glass:not([data-theme=dark]) .lbtns{background:rgba(243,247,252,.94)}
+html.glass:not([data-theme=dark]) .lbtns .btn{background:transparent;color:#14263D}
+html.glass:not([data-theme=dark]) .lbtns .btn.main{background:#1D4E89;color:#fff;box-shadow:0 8px 22px rgba(29,78,137,.3)}
+}
+
+/* 聞き流しの下のボタン：B ガラス */
+html.glass body.gl-listen{--m-ink:#fff;--m-glass:rgba(255,255,255,.1);--m-line:rgba(255,255,255,.2);--m-ng:#FF8FA3;--m-ok:#4FE0A8;--m-pick:rgba(255,255,255,.18)}
+html.glass[data-theme=light] body.gl-listen{--m-ink:#14263D;--m-glass:rgba(255,255,255,.66);--m-line:rgba(20,38,61,.16);--m-ng:#A11F43;--m-ok:#0B6B46;--m-pick:rgba(20,38,61,.12)}
+@media (prefers-color-scheme:light){html.glass:not([data-theme=dark]) body.gl-listen{--m-ink:#14263D;--m-glass:rgba(255,255,255,.66);--m-line:rgba(20,38,61,.16);--m-ng:#A11F43;--m-ok:#0B6B46;--m-pick:rgba(20,38,61,.12)}}
+html.glass body.gl-listen .lmarks{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:5px;border-radius:999px;background:var(--m-glass);border:1px solid var(--m-line);box-shadow:0 8px 24px rgba(0,0,0,.14);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+html.glass body.gl-listen .lmarks>.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;border:0;border-radius:999px;background:transparent;color:var(--m-ink);font-size:12px}
+html.glass body.gl-listen .lmarks>.btn.ng{color:var(--m-ng)}
+html.glass body.gl-listen .lmarks>.btn.ok{color:var(--m-ok)}
+html.glass body.gl-listen .lmarks>.btn[aria-pressed=true]{background:var(--m-pick)}
+html.glass body.gl-listen .lmarks>.btn:active{background:var(--m-pick)}
+html.glass body.gl-listen .lmarks>.btn::before,html.glass body.gl-listen details>summary.btn::before{content:"";display:block;flex:none;width:22px;height:22px;background:currentColor}
+/* 設定の歯車 */
+html.glass body.gl-listen details>summary.btn::before{-webkit-mask:url("../icons/glass-6.svg") center/contain no-repeat;mask:url("../icons/glass-6.svg") center/contain no-repeat}
+html.glass body.gl-listen .lmarks>[data-act=lhide]::before{-webkit-mask:url("../icons/glass-7.svg") center/contain no-repeat;mask:url("../icons/glass-7.svg") center/contain no-repeat}
+html.glass body.gl-listen .lmarks>[data-s=c]::before{-webkit-mask:url("../icons/glass-8.svg") center/contain no-repeat;mask:url("../icons/glass-8.svg") center/contain no-repeat}
+html.glass body.gl-listen .lmarks>[data-s=k]::before{-webkit-mask:url("../icons/glass-9.svg") center/contain no-repeat;mask:url("../icons/glass-9.svg") center/contain no-repeat}
+html.glass body.gl-listen details>summary.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:999px;background:var(--m-glass);color:var(--m-ink);border:1px solid var(--m-line)}
+html.glass body.gl-listen .gl-art{width:clamp(92px,calc(100svh - 640px),160px);height:clamp(92px,calc(100svh - 640px),160px)}
+
+/* 背景の継ぎ目 */
+html.glass:root body.gl-listen{background-repeat:no-repeat}
