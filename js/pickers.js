@@ -151,6 +151,9 @@
     if (e.target === swiped || (label && label.contains(swiped))) { e.preventDefault(); e.stopPropagation(); }
   }, true);
 
+  // 画面が切り替わったら一覧は閉じる（戻る操作など）
+  window.addEventListener('hashchange', function () { document.querySelectorAll('dialog.pk-sheet[open]').forEach(function (d) { d.close(); }); });
+
   function start() {
     scan();
     new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
