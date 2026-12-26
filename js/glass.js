@@ -20,5 +20,6 @@
     main.querySelector('[data-act=lprev]').setAttribute('aria-label', '前へ');
     main.querySelector('[data-act=lnext]').setAttribute('aria-label', '次へ');
   }
+  window.glListen = listen; // 画面の写しを作る前に本体からも呼ぶ
   new MutationObserver(listen).observe(main, { childList: true, subtree: true });
 })();

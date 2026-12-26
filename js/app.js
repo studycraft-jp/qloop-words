@@ -158,7 +158,7 @@ const bar = (pct, cls = '') => `<div class="bar ${cls}" role="progressbar" aria-
 function pickChunk(sc, mode) {
   const set = S.getSettings();
   let ids = scopeIds(sc);
-  if (sc.type === 'block') { const rest = ids.filter(id => S.stateOf(id) !== 'k'); ids = rest.length ? rest : []; }
+  if (sc.type === 'block' && mode !== 'listen') { const rest = ids.filter(id => S.stateOf(id) !== 'k'); ids = rest.length ? rest : []; }
   const seen = S.seenMap();
   ids = ids.map((id, i) => [id, i]).sort((a, b) => (seen[a[0]] || 0) - (seen[b[0]] || 0) || a[1] - b[1]).map(x => x[0]);
   const n = mode === 'listen' ? ids.length : set.chunk;
@@ -332,9 +332,7 @@ function secOpen(n) {
   const row = main.querySelectorAll('.secrow')[n], sc = { type: 'block', n, k: K }, c = counts(blockIds(n)), pan = document.createElement('div');
   row.classList.add('open'); row.querySelector('.sech').setAttribute('aria-expanded', true); pan.className = 'secpan';
   if (ear) { // 聞き流しは、押すとすぐ流せるボタン1つ
-    const left = BLOCKS[n].length - c.k;
-    pan.innerHTML = left ? `<button class="secgo" data-act="listenblock" data-n="${n}"><b>${S.load(listenKey(sc), 0) ? '続きから聞く' : `${left}語を聞く`}</b>${PLAY}</button>`
-      : `<p>全部覚えました</p><button class="secmore" data-act="listblock" data-n="${n}">一覧で見直す</button>`;
+    pan.innerHTML = `<button class="secgo" data-act="listenblock" data-n="${n}"><b>${S.load(listenKey(sc), 0) ? '続きから聞く' : `${BLOCKS[n].length}語を聞く`}</b>${PLAY}</button>`;
     row.append(pan);
     return row;
   }
@@ -349,7 +347,7 @@ function secMode(n, m) {
   const pan = main.querySelector('.secpan'), sc = { type: 'block', n, k: K }, left = BLOCKS[n].length - counts(blockIds(n)).k, go = pan.querySelector('.secgo');
   pan.querySelectorAll('.secms button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
   go.dataset.m = m;
-  go.querySelector('b').textContent = SESSIONS[sessKey(sc, m)] || m === 'listen' && S.load(listenKey(sc), 0) ? '続きから始める' : m === 'listen' ? `${left}語を聞く` : `${Math.min(S.getSettings().chunk, left)}語を始める`;
+  go.querySelector('b').textContent = SESSIONS[sessKey(sc, m)] || m === 'listen' && S.load(listenKey(sc), 0) ? '続きから始める' : m === 'listen' ? `${BLOCKS[n].length}語を聞く` : `${Math.min(S.getSettings().chunk, left)}語を始める`;
 }
 // 押した行は動かさず、まわりの行がよける。高さではなく位置だけを動かす
 function secToggle(n) {
@@ -1132,7 +1130,19 @@ function renderFlash() {
 const LY_GAP = 96, LY_STEP = 38; // まん中から隣の行まで・隣どうしの間隔
 function renderListen() {
   const { sc, ids } = view.listen;
-  let order = [...ids], playing = false, token = 0, hideM = false, status = ''; const posKey = listenKey(sc); let i = listenPos(sc, ids); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed; if (pref.random) order = shuffle(ids);
+  let order = [], base = [], playing = false, token = 0, hideM = false, status = ''; const posKey = listenKey(sc); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed;
+  // 単語の絞り込み。「チェックだけ」「未学習だけ」はもともと絞った範囲なので出さない
+  const canPick = !['check', 'unlearned'].includes(sc.type), TG = [['all', '全部'], ['c', 'チェック'], ['k', '覚えた']];
+  let target = canPick && TG.some(t => t[0] === pref.target) ? pref.target : 'all', i = 0;
+  const pickIds = () => target === 'all' ? [...ids] : ids.filter(id => S.stateOf(id) === target);
+  // 覚えた・チェックを押しても、流している一覧は変えない（選び直したときと、開き直したときに反映する）
+  const fill = random => { base = pickIds(); order = random ? shuffle(base) : [...base]; };
+  fill(pref.random);
+  // 開いたときに選んでいた種類が1語もなければ、全部を流す
+  if (!base.length) { status = `${TG.find(t => t[0] === target)[1]}の単語がないので、全部を流します。`; target = 'all'; fill(pref.random); }
+  i = listenPos(sc, base);
+  const isRandom = () => order.join() !== base.join();
+  const savePref = (random = isRandom()) => S.save('listenpref', { gap, speed, random, target: canPick ? target : pref.target });
   let lines = new Map(), told = true; // told＝今の単語の意味を見せてよい（再生中は日本語の読み上げから）
   const $ = q => main.querySelector(q);
   const draw = () => {
@@ -1140,11 +1150,12 @@ function renderListen() {
     <div class="ly" id="ly"><div class="lytime"><i id="ltime"></i></div></div><p class="hint" id="lstatus" role="status" style="text-align:center"></p>
     <div class="lbtns"><button class="btn" data-act="lprev">⏮ 前へ</button><button class="btn main" data-act="lplay"></button><button class="btn" data-act="lnext">次へ ⏭</button></div>
     <div class="btnrow lmarks"><button class="btn" data-act="lhide"></button><button class="btn ng" data-act="lmark" data-s="c">チェック</button><button class="btn ok" data-act="lmark" data-s="k">覚えた</button></div>
-    <details style="margin-top:10px" ${view.listenOpen ? 'open' : ''}><summary class="btn" style="cursor:pointer;text-align:center">聞き流し設定</summary><div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
+    <details style="margin-top:10px" ${view.listenOpen ? 'open' : ''}><summary class="btn" style="cursor:pointer;text-align:center">聞き流し設定</summary>${canPick ? `<div class="set"><span>単語</span><div class="seg">${TG.map(([v, t]) => `<button data-act="ltarget" data-v="${v}" aria-pressed="${target === v}">${t}</button>`).join('')}</div></div>` : ''}<div class="set"><span>間隔</span><div class="seg">${[0, 0.5, 1, 2].map(g => `<button data-act="lgap" data-g="${g}" aria-pressed="${gap === g}">${g}秒</button>`).join('')}</div></div>
     <div class="set"><span>読み上げ速度</span><div class="seg">${[0.8, 1, 1.25, 1.5, 2].map(g => `<button data-act="lspeed" data-g="${g}" aria-pressed="${speed === g}">${g}倍</button>`).join('')}</div></div>
-    <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${order.join() === ids.join()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${order.join() !== ids.join()}">ランダム</button></div></div></details>
+    <div class="set"><span>順番</span><div class="seg"><button data-act="lord" data-r="0" aria-pressed="${!isRandom()}">順番</button><button data-act="lord" data-r="1" aria-pressed="${isRandom()}">ランダム</button></div></div></details>
     <h2 class="sec">この範囲の単語（${order.length}語）</h2><ul class="rows" id="lrows">${order.map((id, idx) => { const w = BY[id]; return `<li class="row"><button class="main" data-act="ljump" data-i="${idx}"><span class="w">${esc(w.word)}</span><span class="m">${esc(w.meaning)}</span></button></li>`; }).join('')}</ul>`;
     lines = new Map(); sync(0);
+    window.glListen?.(); // 画面の切り替えの写しを作る前に、聞き流しの見た目にしておく
   };
   const spot = d => d ? { transform: `translateY(${Math.sign(d) * (LY_GAP + (Math.abs(d) - 1) * LY_STEP)}px) scale(.6)`, opacity: Math.abs(d) > 2 ? 0 : .8 - Math.abs(d) * .2 } : { transform: 'none', opacity: 1 };
   const makeLine = j => {
@@ -1164,9 +1175,10 @@ function renderListen() {
       el.querySelector('.st').innerHTML = d ? '' : stTag(S.stateOf(order[j]));
       move(el, spot(d), t);
     }
-    $('#lcount').textContent = `${i + 1} / ${order.length}`; $('#lstatus').textContent = status;
+    $('#lcount').textContent = order.length ? `${i + 1} / ${order.length}` : '0 / 0'; $('#lstatus').textContent = status;
     $('[data-act=lplay]').textContent = playing ? '⏸ 一時停止' : '▶ 再生';
     $('[data-act=lprev]').disabled = i === 0; $('[data-act=lnext]').disabled = i >= order.length - 1;
+    main.querySelectorAll('[data-act=lplay],[data-act=lhide],[data-act=lmark]').forEach(b => { b.disabled = !order.length; });
     const h = $('[data-act=lhide]'); h.textContent = `意味を${hideM ? '表示' : '隠す'}`; h.setAttribute('aria-pressed', hideM);
     const rows = $('#lrows'); rows.querySelector('.playing')?.classList.remove('playing'); rows.children[i]?.classList.add('playing');
     tell();
@@ -1175,7 +1187,7 @@ function renderListen() {
   // 赤い線を from% から to% まで sec 秒で伸ばす
   const line = (from, to, sec) => { const el = $('#ltime'); if (!el) return; put(el, { width: `${from}%` }); if (sec) { el.style.transition = `width ${sec}s linear`; } el.style.width = `${to}%`; };
   // ランダム順の番号は次に意味がないので、順番どおりのときだけ覚える
-  const savePos = () => { if (order.join() !== ids.join()) return; S.save(posKey, i); S.save(posKey + ':id', order[i]); S.save(posKey + ':next', order.slice(i + 1, i + 101)); };
+  const savePos = () => { if (isRandom()) return; S.save(posKey, i); S.save(posKey + ':id', order[i]); S.save(posKey + ':next', order.slice(i + 1, i + 101)); };
   const forgetPos = () => { S.save(posKey, 0); S.save(posKey + ':id', ''); S.save(posKey + ':next', []); };
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   // 読み上げが終わりの知らせを返さないまま途切れることがあるので、15秒で打ち切る
@@ -1204,9 +1216,16 @@ function renderListen() {
     lplay: () => { playing = !playing; token++; if (!playing) stop(); resume(); },
     lnext: () => { if(i>=order.length-1) return; token++; stop(); i++; savePos(); resume(); },
     lprev: () => { if(i<=0) return; token++; stop(); i--; savePos(); resume(); },
-    lgap: el => { view.listenOpen = true; gap = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); press(el); },
-    lspeed: el => { view.listenOpen = true; speed = +el.dataset.g; S.save('listenpref', { gap, speed, random: order.join() !== ids.join() }); press(el); },
-    lord: el => { view.listenOpen = true; order = el.dataset.r === '1' ? shuffle(ids) : [...ids]; S.save('listenpref', { gap, speed, random: el.dataset.r === '1' }); i = 0; token++; stop(); draw(); resume(); },
+    lgap: el => { view.listenOpen = true; gap = +el.dataset.g; savePref(); press(el); },
+    lspeed: el => { view.listenOpen = true; speed = +el.dataset.g; savePref(); press(el); },
+    lord: el => { view.listenOpen = true; const r = el.dataset.r === '1'; order = r ? shuffle(base) : [...base]; savePref(r); i = 0; token++; stop(); draw(); resume(); },
+    ltarget: el => {
+      view.listenOpen = true; const r = isRandom(); target = el.dataset.v; fill(r); savePref(r); token++; stop();
+      i = r ? 0 : listenPos(sc, base); told = true;
+      status = order.length ? '' : `${el.textContent}の単語はまだありません。`;
+      if (!order.length) playing = false;
+      draw(); if (playing) loop();
+    },
     ljump: el => { token++; stop(); i = +el.dataset.i; savePos(); playing=true; loop(); if (el.closest('#lrows')) window.scrollTo(0, 0); },
     lhide: () => { hideM=!hideM; sync(0); },
     lmark: el => { S.setState(order[i], el.dataset.s); sync(0); bump(lines.get(i)?.querySelector('.st')); },
