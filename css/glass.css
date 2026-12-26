@@ -108,3 +108,11 @@ html.glass:root body.gl-listen{background-repeat:no-repeat}
 .trays .tray b{position:absolute;top:5px;left:calc(50% + 10px);min-width:22px;padding:0 6px;border-radius:999px;font-size:13px;line-height:20px;background:color-mix(in srgb,currentColor 14%,var(--surface))}
 .trays .tray .edges{display:none}
 @media (prefers-reduced-transparency:reduce){.trays{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+/* 下のメニューをなぞって切り替える */
+html .tabbar{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html .tabbar .slidepill{position:absolute;top:0;left:0;z-index:0;border-radius:999px;background:var(--fb-pick,rgba(127,127,127,.2));pointer-events:none;transform-origin:center;transition:transform .16s ease,width .16s ease}
+html .tabbar .in{position:relative;z-index:1}
+html.glass .tabbar.sliding .tab{background:transparent}
+html.glass .tabbar.sliding .tab.over{color:var(--navy);transform:scale(1.12)!important}@media (prefers-reduced-motion:reduce){html .tabbar .slidepill{transition:none}
+html.glass .tabbar.sliding .tab.over{transform:none!important}}
