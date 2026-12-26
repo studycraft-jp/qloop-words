@@ -95,3 +95,16 @@ html.glass body.gl-listen .gl-art{width:clamp(92px,calc(100svh - 640px),160px);h
 
 /* 背景の継ぎ目 */
 html.glass:root body.gl-listen{background-repeat:no-repeat}
+
+/* 単語カード：下の3つをすりガラス1本に、聞き直しはカード内の丸ボタン */
+.deckwrap{position:relative}
+.deckwrap .fc{padding-bottom:80px}
+.deckwrap .ear{position:absolute;right:14px;bottom:26px;z-index:5;width:54px;height:54px;border-radius:50%;border:0;background:var(--ink);color:var(--surface);display:grid;place-items:center}
+.deckwrap svg,.trays .tray svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.trays{grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:999px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 70%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.trays .tray,.trays .undo{position:relative;height:66px;border:0;border-radius:999px;background:none;padding:6px;display:grid;place-content:center;justify-items:center;gap:2px}
+.trays .tray:active,.trays .undo:active{background:color-mix(in srgb,currentColor 14%,transparent)}
+.trays .tray span,.trays .undo{font-size:13px}
+.trays .tray b{position:absolute;top:5px;left:calc(50% + 10px);min-width:22px;padding:0 6px;border-radius:999px;font-size:13px;line-height:20px;background:color-mix(in srgb,currentColor 14%,var(--surface))}
+.trays .tray .edges{display:none}
+@media (prefers-reduced-transparency:reduce){.trays{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}}

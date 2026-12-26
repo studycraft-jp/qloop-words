@@ -1,5 +1,5 @@
 // Q Loop Words のオフライン用 Service Worker。js/css/html/アイコンを変えたら VERSION を上げる。
-const VERSION = 'v67';
+const VERSION = 'v68';
 const CACHE = `qloop-words-${VERSION}`;
 // 収録音声はファイル名に内容ごとの文字列が付くので、版を上げても消さない
 const AUDIO = 'qloop-words-audio';

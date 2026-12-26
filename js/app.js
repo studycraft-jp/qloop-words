@@ -1055,9 +1055,8 @@ function renderQuiz() {
 const UNDO_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 6 6"/></svg>';
 function renderFlash() {
   const ss = SESS, je = ss.mode === 'flashJE';
-  main.innerHTML = `${drillTop()}<div class="swipehint"><span>← チェック</span><span>覚えた →</span></div><div class="deck" id="deck"></div>
-  <div class="trays"><button class="tray ng" data-act="rate" data-ok="0"><b>0</b><i class="edges"></i><span>⚑ チェック</span></button><button class="undo" data-act="unrate">${UNDO_SVG}1つ戻す</button><button class="tray ok" data-act="rate" data-ok="1"><b>0</b><i class="edges"></i><span>覚えた</span></button></div>
-  <div class="btnrow" style="margin-top:8px"><button class="btn" id="again" data-act="speak">🔊 もう一度聞く</button></div>`;
+  main.innerHTML = `${drillTop()}<div class="swipehint"><span>← チェック</span><span>覚えた →</span></div><div class="deckwrap"><div class="deck" id="deck"></div><button class="ear" id="again" data-act="speak" aria-label="もう一度聞く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8"/></svg></button></div>
+  <div class="trays"><button class="tray ng" data-act="rate" data-ok="0"><b>0</b><i class="edges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12l-3 4 3 4H6"/></svg><span>チェック</span></button><button class="undo" data-act="unrate">${UNDO_SVG}1つ戻す</button><button class="tray ok" data-act="rate" data-ok="1"><b>0</b><i class="edges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>覚えた</span></button></div>`;
   const deck = document.getElementById('deck'), undo = main.querySelector('.undo');
   let cur = null, w = null, t0 = 0, flipped = false, finished = false, say = 0, alive = true;
   const later = (t, f) => setTimeout(() => { if (alive) f(); }, ms(t));
