@@ -143,3 +143,5 @@ html.glass .chips>.chip[aria-pressed="true"]{background:var(--navy);border-color
 html.glass .set .seg{flex-wrap:nowrap;gap:4px;padding:4px;border:0;border-radius:16px;background:var(--surface-2);overflow:visible}
 html.glass .set .seg>button{flex:1;background:none;border-radius:12px;font-weight:800}
 html.glass .set .seg>button[aria-pressed="true"]{background:var(--navy);color:var(--paper)}
+
+.lsec>span{flex:none;white-space:nowrap}
