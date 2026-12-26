@@ -48,3 +48,50 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+// ボタンの並びを指でなぞって選ぶ（横になぞり始めた時だけ。縦は今までどおりスクロール）
+(function () {
+  var ITEMS = '.chips > .chip, .seg > button, .lseg > button';
+  var id = null, x0 = 0, y0 = 0, box = null, over = null, sliding = false, dragged = 0;
+  function mark(t) { if (t === over) return; if (over) over.classList.remove('over'); over = t; if (t) t.classList.add('over'); }
+  function tileAt(x, y) {
+    var found = null;
+    [].forEach.call(box.querySelectorAll(':scope > button'), function (t) {
+      var r = t.getBoundingClientRect();
+      if (x >= r.left - 5 && x <= r.right + 5 && y >= r.top - 5 && y <= r.bottom + 5) found = t;
+    });
+    return found;
+  }
+  function end(go) {
+    var t = over, slid = sliding;
+    id = null; sliding = false; mark(null);
+    var panel = box && box.closest('.drawer-panel');
+    if (panel) panel.classList.remove('picking');
+    if (!slid) return;
+    dragged = Date.now();
+    if (go && t) t.click();
+  }
+  document.addEventListener('pointerdown', function (e) {
+    var t = e.target.closest && e.target.closest(ITEMS);
+    if (!t || id !== null || !e.isPrimary || e.button !== 0) return;
+    id = e.pointerId; x0 = e.clientX; y0 = e.clientY; box = t.parentNode;
+  });
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerId !== id) return;
+    if (!sliding) {
+      var dx = Math.abs(e.clientX - x0), dy = Math.abs(e.clientY - y0);
+      if (dx < 10 || dx <= dy) return;
+      var panel = box.closest('.drawer-panel');
+      if (panel) {
+        if (e.clientX < x0) { id = null; return; }
+        panel.classList.add('picking');
+      }
+      sliding = true;
+    }
+    mark(tileAt(e.clientX, e.clientY));
+  });
+  window.addEventListener('pointerup', function (e) { if (e.pointerId === id) end(true); });
+  window.addEventListener('pointercancel', function (e) { if (e.pointerId === id) end(false); });
+  // なぞった直後に指の下のタイルが二重に押されないようにする
+  document.addEventListener('click', function (e) { if (e.isTrusted && Date.now() - dragged < 350) { e.stopPropagation(); e.preventDefault(); } }, true);
+})();

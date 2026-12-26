@@ -116,3 +116,30 @@ html .tabbar .in{position:relative;z-index:1}
 html.glass .tabbar.sliding .tab{background:transparent}
 html.glass .tabbar.sliding .tab.over{color:var(--navy);transform:scale(1.12)!important}@media (prefers-reduced-motion:reduce){html .tabbar .slidepill{transition:none}
 html.glass .tabbar.sliding .tab.over{transform:none!important}}
+
+/* 選ぶ欄：ベージュの土台に紺。一覧は下から出る */
+html.glass select.pk-native{display:none!important}
+html.glass .pk-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-width:0;min-height:48px;padding:10px 16px;border:0;border-radius:16px;background:var(--surface-2);color:var(--ink);font:inherit;font-size:15px;font-weight:700;text-align:left}
+html.glass .pk-btn[hidden]{display:none}
+html.glass .pk-btn:disabled{opacity:.5}
+html.glass .pk-arrow{color:var(--navy);flex:none}
+html.glass dialog.pk-sheet{position:fixed;inset:auto 0 0;width:100%;max-width:520px;max-height:88vh;max-height:88dvh;margin:0 auto;padding:12px 14px calc(20px + env(safe-area-inset-bottom));border:0;border-radius:26px 26px 0 0;background:var(--paper);color:var(--ink)}
+html.glass dialog.pk-sheet::backdrop{background:rgba(10,20,35,.4)}
+html.glass .pk-head{margin:2px 6px 10px;font-size:15px;font-weight:800}
+html.glass .pk-list{max-height:72vh;max-height:72dvh;overflow:auto;overscroll-behavior:contain;background:var(--surface);border:1px solid var(--line);border-radius:18px}
+html.glass .pk-list button{display:flex;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:12px 16px;border:0;border-bottom:1px solid var(--surface-2);background:none;color:var(--ink);font:inherit;font-size:16px;text-align:left}
+html.glass .pk-list button:last-child{border-bottom:0}
+html.glass .pk-list button[aria-selected="true"]{background:var(--navy-soft);font-weight:800}
+html.glass .pk-list.pk-fit,html.glass .pk-list.pk-fit button{touch-action:none;-webkit-user-select:none;user-select:none}
+html.glass :is(.pk-list button,.chips>.chip,.seg>button,.lseg>button).over{box-shadow:inset 0 0 0 2px var(--navy)}
+html.glass [role="switch"]{touch-action:pan-y}
+html.glass .pk-step{flex:none;width:40px;height:40px;border:0;border-radius:12px;background:var(--surface-2);color:var(--navy);font:inherit;font-size:20px;font-weight:800}
+html.glass input[data-pk]{touch-action:pan-y}
+html.glass :is(input[type="number"],input[type="date"],input.search){border:0;border-radius:16px;background:var(--surface-2);color:var(--ink);min-height:48px;padding:10px 14px}
+html.glass input[type="date"]{-webkit-appearance:none;appearance:none}
+html.glass input[type="range"]{accent-color:var(--navy)}
+html.glass .chips>.chip{border-color:transparent;background:var(--surface-2)}
+html.glass .chips>.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--paper)}
+html.glass .set .seg{flex-wrap:nowrap;gap:4px;padding:4px;border:0;border-radius:16px;background:var(--surface-2);overflow:visible}
+html.glass .set .seg>button{flex:1;background:none;border-radius:12px;font-weight:800}
+html.glass .set .seg>button[aria-pressed="true"]{background:var(--navy);color:var(--paper)}
