@@ -1136,6 +1136,15 @@ function renderFlash() {
 /* ---------- 聞き流し ---------- */
 // 今の単語がまん中、前後の単語が上下に見える。単語が進んでも画面は作り直さず、行だけを送る。
 const LY_GAP = 96, LY_STEP = 38; // まん中から隣の行まで・隣どうしの間隔
+let wakeLock = null;
+async function keepAwake(on) {
+  try {
+    if (on && !wakeLock && navigator.wakeLock) {
+      const lock = await navigator.wakeLock.request('screen');
+      wakeLock = lock; lock.addEventListener?.('release', () => { if (wakeLock === lock) wakeLock = null; });
+    } else if (!on && wakeLock) { const lock = wakeLock; wakeLock = null; await lock.release(); }
+  } catch { wakeLock = null; }
+}
 function renderListen() {
   const { sc, ids } = view.listen;
   let order = [], base = [], playing = false, token = 0, hideM = false, status = ''; const posKey = listenKey(sc); const pref = S.load('listenpref', { gap: 0.5, speed: 1.25, random: false }); let gap = pref.gap, speed = pref.speed;
@@ -1184,7 +1193,7 @@ function renderListen() {
       move(el, spot(d), t);
     }
     $('#lcount').textContent = order.length ? `${i + 1} / ${order.length}` : '0 / 0'; $('#lstatus').textContent = status;
-    $('[data-act=lplay]').textContent = playing ? '⏸ 一時停止' : '▶ 再生';
+    $('[data-act=lplay]').textContent = playing ? '⏸ 一時停止' : '▶ 再生'; keepAwake(playing);
     $('[data-act=lprev]').disabled = i === 0; $('[data-act=lnext]').disabled = i >= order.length - 1;
     main.querySelectorAll('[data-act=lplay],[data-act=lhide],[data-act=lmark]').forEach(b => { b.disabled = !order.length; });
     const h = $('[data-act=lhide]'); h.textContent = `意味を${hideM ? '表示' : '隠す'}`; h.setAttribute('aria-pressed', hideM);
@@ -1245,7 +1254,7 @@ function renderListen() {
   };
   const press = el => el.parentElement.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === el));
   view.L = L;
-  cleanup = () => { token++; playing = false; view.L = null; };
+  cleanup = () => { token++; playing = false; view.L = null; keepAwake(false); };
   draw();
   if (!canSpeak()) main.insertAdjacentHTML('beforeend', '<p class="hint" style="margin-top:12px">この端末では音声合成が使えません。</p>');
 }
@@ -1260,11 +1269,12 @@ function renderResult() {
   const known = R.ids.filter(id => S.stateOf(id) === 'k').length;
   const sc = R.scope;
   const nextCount = sc.type === 'block' ? pickChunk(sc, R.mode).length : 0;
+  const got = flash ? known : ok, all = flash ? R.ids.length : total, pct = all ? Math.round(got / all * 100) : 0;
   const perWord = {}; R.ans.forEach(a => { (perWord[a.id] ||= []).push(a); });
   main.innerHTML = `<div class="pagehead"><h1>結果</h1></div><p class="hint">${esc(R.label)}・${modeName(R.mode)}</p>
-  <div class="res"><div class="stat"><div class="num">${flash ? known : total ? Math.round(ok / total * 100) : 0}<small>${flash ? `/${R.ids.length}` : '%'}</small></div><div class="lbl">${flash ? '覚えた' : '正答率'}</div></div>
-  <div class="stat"><div class="num">${flash ? chk.length : `${ok}<small>/${total}</small>`}</div><div class="lbl">${flash ? 'チェック' : '正解数'}</div></div>
-  <div class="stat"><div class="num" style="font-size:17px">${fmtTime(R.ms)}</div><div class="lbl">所要時間</div></div></div>
+  <div class="score"><div class="gauge"><svg viewBox="0 0 200 110" aria-hidden="true" fill="none" stroke-width="18" stroke-linecap="round"><path class="g-back" d="M20 100a80 80 0 0 1 160 0"/>${pct ? `<path class="g-fill" d="M20 100a80 80 0 0 1 160 0" pathLength="100" stroke-dasharray="${pct} 100"/>` : ''}</svg><div class="big">${got}<small> / ${all}</small></div></div>
+  <div class="g-chips"><span class="ok">${flash ? '✓ 覚えた' : '○ 正解'} ${got}</span><span class="ng">${flash ? `⚑ チェック ${chk.length}` : `× 不正解 ${total - ok}`}</span></div>
+  <p class="hint">${flash ? '覚えた割合' : '正答率'} ${pct}%・所要時間 ${fmtTime(R.ms)}</p></div>
   <div id="secprog"></div>
   <div class="stack">
   ${wrongIds.length && !flash ? `<button class="cta primary" data-act="retry" data-w="1"><b>間違えた単語だけもう一度</b><span>${wrongIds.length}語</span><i>↻</i></button>` : ''}
@@ -1477,7 +1487,7 @@ document.addEventListener('keydown', e => {
 function applyTheme() {
   const t = S.getSettings().theme;
   if (t === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.dataset.theme = t;
-  document.getElementById('themeIcon').textContent = { auto: '◐', light: '☀', dark: '☾' }[t]; document.getElementById('themeBtn').setAttribute('aria-label','外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t]+'（押すと切り替え）'); document.getElementById('themeBtn').title='外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t];
+  document.getElementById('themeLabel').textContent = { auto: '外観：自動', light: '外観：明', dark: '外観：暗' }[t]; document.querySelectorAll('#themeBtn [data-theme-icon]').forEach(i => { i.style.display = i.dataset.themeIcon === t ? '' : 'none'; }); document.getElementById('themeBtn').setAttribute('aria-label','外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t]+'（押すと切り替え）'); document.getElementById('themeBtn').title='外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t];
 }
 document.getElementById('themeBtn').addEventListener('click', () => {
   const order = ['auto', 'light', 'dark'], t = S.getSettings().theme;

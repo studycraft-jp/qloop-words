@@ -194,3 +194,32 @@ html.glass .lr .st{display:none}
 html.glass .lr .tog{position:relative;z-index:4}
 html.glass .sheet.wd,html.glass .sheet.warn{display:grid;gap:10px;text-align:center;border-radius:26px 26px 0 0;padding-top:10px}
 html.glass .sheet.wd .seg button{flex:1;min-height:44px}
+
+/* 結果：半円のメーター */
+html.glass .gauge{position:relative;width:220px;max-width:100%}
+html.glass .gauge svg{display:block;width:100%}
+html.glass .gauge .g-back{stroke:var(--surface-2)}html.glass .gauge .g-fill{stroke:var(--navy)}
+html.glass .gauge .big{position:absolute;left:0;right:0;bottom:0;text-align:center}
+html.glass .g-chips{display:flex;gap:8px;justify-content:center}
+html.glass .g-chips span{border-radius:99px;padding:2px 12px;font-size:13px;font-weight:800}
+html.glass .g-chips .ok{background:var(--ok-soft);color:var(--ok)}html.glass .g-chips .ng{background:var(--ng-soft);color:var(--ng)}
+html.glass .score{display:grid;justify-items:center;gap:8px;margin:10px 0}
+html.glass .gauge .big{font-size:34px;font-weight:800}html.glass .gauge .big small{font-size:15px;color:var(--ink-soft)}
+
+/* 外観ボタン：English と同じ形 */
+html.glass #themeBtn{margin-left:auto;display:inline-flex;align-items:center;gap:6px;width:auto;border-radius:12px}
+html.glass #themeBtn svg{width:21px;height:21px}
+html.glass #themeBtn {
+  background: var(--surface-2);
+  color: var(--ink);
+  border: 0;
+  white-space: nowrap;
+  flex: none;
+  padding-inline: 10px;
+  min-height: 40px;
+  height: auto;
+  box-shadow: none;
+  margin-bottom: 0;
+}
+html.glass #themeBtn svg { color: var(--navy); flex: none; }
+html.glass #themeLabel { font-size: clamp(11px, 3vw, 12px); font-weight: 800; white-space: nowrap; }

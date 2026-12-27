@@ -36,7 +36,11 @@
   <header class="app-brand">
     <span class="brand-name"><img src="icons/q-loop.svg" alt="" width="26" height="26">Q Loop Words</span>
     <span id="streak"></span>
-    <button id="themeBtn" class="iconbtn" aria-label="外観を切り替え"><span id="themeIcon" aria-hidden="true">◐</span></button>
+    <button id="themeBtn" class="iconbtn" aria-label="外観を切り替え"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path data-theme-icon="auto" d="M4 4h16v12H4zM12 16v4m-4 0h8"/>
+        <g data-theme-icon="light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+        <path data-theme-icon="dark" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>
+      </svg><small id="themeLabel"></small></button>
   </header>
   <div class="update-notice" id="updateNotice" hidden>
     <span role="status">更新があります。</span>
