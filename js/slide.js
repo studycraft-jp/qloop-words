@@ -51,7 +51,7 @@
 
 // ボタンの並びを指でなぞって選ぶ（横になぞり始めた時だけ。縦は今までどおりスクロール）
 (function () {
-  var ITEMS = '.chips > .chip, .seg > button, .lseg > button';
+  var ITEMS = '.chips > .chip, .seg > button, .lseg > button, .st-pick > button, .lbox > button';
   var id = null, x0 = 0, y0 = 0, box = null, over = null, sliding = false, dragged = 0;
   function mark(t) { if (t === over) return; if (over) over.classList.remove('over'); over = t; if (t) t.classList.add('over'); }
   function tileAt(x, y) {

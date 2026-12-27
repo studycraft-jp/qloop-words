@@ -131,7 +131,7 @@ html.glass .pk-list button{display:flex;justify-content:space-between;gap:10px;w
 html.glass .pk-list button:last-child{border-bottom:0}
 html.glass .pk-list button[aria-selected="true"]{background:var(--navy-soft);font-weight:800}
 html.glass .pk-list.pk-fit,html.glass .pk-list.pk-fit button{touch-action:none;-webkit-user-select:none;user-select:none}
-html.glass :is(.pk-list button,.chips>.chip,.seg>button,.lseg>button).over{box-shadow:inset 0 0 0 2px var(--navy)}
+html.glass :is(.pk-list button,.chips>.chip,.seg>button,.lseg>button,.st-pick>button,.lbox>button).over{box-shadow:inset 0 0 0 2px var(--navy)}
 html.glass [role="switch"]{touch-action:pan-y}
 html.glass .pk-step{flex:none;width:40px;height:40px;border:0;border-radius:12px;background:var(--surface-2);color:var(--navy);font:inherit;font-size:20px;font-weight:800}
 html.glass input[data-pk]{touch-action:pan-y}
@@ -149,3 +149,5 @@ html.glass .set .seg>button[aria-pressed="true"]{background:var(--navy);color:va
 /* Android：ワンボタンでホーム画面に追加 */
 .install-guide .install-now{display:block;width:100%;min-height:48px;margin:10px 0 6px;border:0;border-radius:16px;background:var(--navy);color:var(--paper);font:inherit;font-size:15px;font-weight:800;cursor:pointer}
 .install-guide .install-now[hidden]{display:none}
+/* 横になぞって選ぶ並びは、横の動きをブラウザに取られないようにする */
+html.glass :is(.st-pick,.lbox,.lseg,.seg,.chips),html.glass :is(.st-pick,.lbox,.lseg,.seg,.chips)>button{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
