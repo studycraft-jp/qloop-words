@@ -11,13 +11,15 @@
         return !best || d < best.d ? { t: t, d: d } : best;
       }, null).t;
     };
+    // 位置と大きさは offset* で測る。getBoundingClientRect は拡大中(.over / :active)の大きさを返し、ゆっくりなぞると丸がふくらんで枠からはみ出る
     function follow(x) {
-      var b = bar.getBoundingClientRect(), list = tabs(), t = nearest(x), r = t.getBoundingClientRect();
-      var min = list[0].getBoundingClientRect().left, max = list[list.length - 1].getBoundingClientRect().right;
-      var left = Math.max(min, Math.min(max - r.width, x - r.width / 2));
-      pill.style.width = r.width + 'px';
-      pill.style.height = r.height + 'px';
-      pill.style.transform = 'translate(' + (left - b.left - bar.clientLeft) + 'px,' + (r.top - b.top - bar.clientTop) + 'px)';
+      var b = bar.getBoundingClientRect(), list = tabs(), t = nearest(x), row = t.offsetParent;
+      var first = list[0], last = list[list.length - 1];
+      var min = row.offsetLeft + first.offsetLeft, max = row.offsetLeft + last.offsetLeft + last.offsetWidth;
+      var left = Math.max(min, Math.min(max - t.offsetWidth, x - b.left - bar.clientLeft - t.offsetWidth / 2));
+      pill.style.width = t.offsetWidth + 'px';
+      pill.style.height = t.offsetHeight + 'px';
+      pill.style.transform = 'translate(' + left + 'px,' + (row.offsetTop + t.offsetTop) + 'px)';
       if (t !== over) { if (over) over.classList.remove('over'); over = t; t.classList.add('over'); }
     }
     function end(go) {
