@@ -60,11 +60,16 @@ let blockLv = 0;
 let listState = { k: 'w', q: '', f: 'n', blk: 'all', hideKnown: false, limit: 50 }; // f：n まだ／c チェック／k 覚えた／all すべて／custom 自分で追加
 
 
-function showDialog(msg, buttons) {
+function showDialog(msg, buttons, warn) {
   const bg = document.createElement('div'); bg.className = 'sheetbg';
-  bg.innerHTML = `<div class="sheet" role="dialog" aria-modal="true"><p style="font-size:17px;line-height:1.7">${esc(msg)}</p><div class="btnrow" style="margin-top:14px">${buttons.map((b,i) => `<button class="btn ${b.cls||''}" data-i="${i}">${esc(b.label)}</button>`).join('')}</div></div>`;
+  const btns = buttons.map((b,i) => `<button class="btn ${b.cls||''}" data-i="${i}">${esc(b.label)}</button>`).join('');
+  const cut = msg.indexOf('。');
+  const title = cut > 0 && cut < msg.length - 1 ? msg.slice(0, cut) : msg, note = title === msg ? '' : msg.slice(cut + 1);
+  bg.innerHTML = warn
+    ? `<div class="sheet warn" role="alertdialog" aria-modal="true" aria-label="${esc(title)}"><i class="grab" aria-hidden="true"></i><div class="warnic" aria-hidden="true">!</div><p class="ask-t">${esc(title)}</p>${note ? `<p class="ask-x">${esc(note)}</p>` : ''}${btns}</div>`
+    : `<div class="sheet" role="dialog" aria-modal="true"><p style="font-size:17px;line-height:1.7">${esc(msg)}</p><div class="btnrow" style="margin-top:14px">${btns}</div></div>`;
   document.body.appendChild(bg);
-  bg.querySelector('[data-i]')?.focus();
+  bg.querySelector(warn ? '[data-i="1"]' : '[data-i]')?.focus();
   bg.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (e.target === bg && buttons.length === 1) { bg.remove(); buttons[0].fn?.(); } if (!b) return; bg.remove(); buttons[+b.dataset.i].fn?.(); });
 }
 function toast(msg, undo) {
@@ -74,7 +79,7 @@ function toast(msg, undo) {
   document.body.appendChild(t); setTimeout(() => t.remove(), undo ? 5000 : 1800);
 }
 const showAlert = msg => showDialog(msg, [{ label: 'OK', cls: 'main' }]);
-const showConfirm = (msg, okLabel, fn) => showDialog(msg, [{ label: 'キャンセル' }, { label: okLabel, cls: 'main', fn }]);
+const showConfirm = (msg, okLabel, fn) => showDialog(msg, [{ label: okLabel, cls: 'btnd', fn }, { label: 'やめる' }], true); // 使うのは削除の確認だけ
 
 /* ---------- 起動 ---------- */
 async function boot() {
@@ -449,7 +454,7 @@ function renderModes() {
   const n = Math.min(S.getSettings().chunk, sc.type === 'check' ? c.c : ids.length - c.k);
   let h = `<div class="pagehead"><button class="back" data-act="back" aria-label="戻る">←</button><h1>${scopeLabel(sc)}</h1></div>`;
   if (sc.type === 'block') h += `${bar(c.k / ids.length * 100, 'k')}<p class="hint" style="margin:6px 0">覚えた率 ${Math.round(c.k/ids.length*100)}%（覚えた ${c.k}・チェック ${c.c}・未学習 ${c.n+c.l}）</p>`;
-  if (!n) h += `<div class="card empty">${sc.type === 'check' ? `チェックした${KN[K]}はありません。` : 'このセクションは全部「覚えた」です。一覧で見直せます。'}</div>`;
+  if (!n) h += `<div class="card empty">${sc.type === 'check' ? nil(`チェックした${KN[K]}はゼロ`, `分からない${KN[K]}はここに集まるよ`, `<button class="btn" data-act="home">${KN[K]}を学習する</button>`) : nil('全部「覚えた」です', 'このセクションは一覧で見直せます')}</div>`;
   else {
     h += `<div class="dm" data-act="demo" aria-hidden="true"><div class="dm-in"></div></div>
       <div class="st-pick pics dm-pick" role="group" aria-label="やり方" style="--n:${MODES.length}"><i aria-hidden="true"></i>${MODES.map(m => { const on = SESSIONS[sessKey(sc, m.k)]; return `<button data-act="mode" data-m="${m.k}" aria-label="${m.name}${on ? '（途中）' : ''}">${m.icon}<span>${m.tab}</span></button>`; }).join('')}</div>
@@ -528,14 +533,13 @@ const BOX = { n: 'まだ', c: 'チェック', k: '覚えた' };
 const mTag = s => (s === 'c' || s === 'k' ? `<span class="mtag ${s}">${LI[s]}${BOX[s]}</span>` : '');
 // 一覧の行。色は、覚えた＝緑、チェック＝赤だけ。形でも見分ける
 const rowHtml = w => {
-  const s = S.stateOf(w.id), id = w.id, b = (v, t) => `<button class="btn" data-act="mark" data-s="${v}" data-id="${id}" aria-pressed="${s === v}">${t}</button>`;
+  const s = S.stateOf(w.id), id = w.id, b = (v, t, label) => `<button class="tog ${v}" data-act="mark" data-s="${v}" data-id="${id}" aria-pressed="${s === v}" aria-label="${esc(w.word)}を${label}">${t}</button>`;
   return `<li class="row sw lr" data-id="${id}"><div class="under" aria-hidden="true"><span>${LI.k}覚えた</span><span>チェック${LI.c}</span></div>
-  <div class="over"><button class="main" data-act="rowopen" aria-expanded="false"><span class="w">${esc(w.word)}<span class="st">${mTag(s)}</span></span><span class="m">${esc(w.meaning)}</span></button>
-  <button class="spk" data-act="speak" data-id="${id}" aria-label="${esc(w.word)}を聞く">${LI.spk}</button></div>
-  <div class="fold"><div><div class="two">${b('c', 'チェック')}${b('k', '覚えた')}<button class="btn" data-act="detail" data-id="${id}">詳しく</button></div></div></div></li>`;
+  <div class="over"><button class="main" data-act="rowopen"><span class="w">${esc(w.word)}<span class="st">${mTag(s)}</span></span><span class="m">${esc(w.meaning)}</span></button>
+  <button class="spk" data-act="speak" data-id="${id}" aria-label="${esc(w.word)}を聞く">${LI.spk}</button>${b('k', '✓', '覚えた')}${b('c', '⚑', 'チェック')}</div></li>`;
 };
 function foldRow(li, open) {
-  const f = li.querySelector('.fold'); if (f.classList.contains('open') === open) return;
+  const f = li.querySelector('.fold'); if (!f || f.classList.contains('open') === open) return;
   f.classList.toggle('open', open); li.querySelector('.main').setAttribute('aria-expanded', open);
   put(f, { gridTemplateRows: open ? '0fr' : '1fr' }); move(f, { gridTemplateRows: open ? '1fr' : '0fr' }, 200);
 }
@@ -543,7 +547,7 @@ function foldRow(li, open) {
 function syncRow(li) {
   const s = S.stateOf(li.dataset.id);
   li.querySelector('.st').innerHTML = (li.classList.contains('lr') ? mTag : stTag)(s);
-  li.querySelectorAll('.two [data-s]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
+  li.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
 }
 function bindRows(root, onMark) {
   swipe(root, {
@@ -596,9 +600,11 @@ function fillRows() {
 function renderRows() {
   const ws = filtered();
   const box = document.getElementById('rows');
-  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : `<div class="empty">${EMPTY[listState.q ? '' : listState.f] || `該当する${KN[K]}がありません。`}${listState.q ? '<br>原形で検索してみてください。<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="clearsearch">検索をクリア</button></div>' : ''}</div>`;
+  box.innerHTML = ws.length ? `<ul class="rows">${ws.slice(0, listState.limit).map(rowHtml).join('')}</ul>` + (ws.length > listState.limit ? `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="more">もっと見る（残り${ws.length - listState.limit}語）</button></div>` : '') : `<div class="empty">${listState.q ? nil('見つかりません', '原形で検索してみてください', '<button class="btn" data-act="clearsearch">検索をクリア</button>') : listState.f === 'c' ? nil(`チェックした${KN[K]}はゼロ`, '左へ払うと、ここに入るよ', study()) : listState.f === 'k' ? nil(`覚えた${KN[K]}はまだゼロ`, '右へ払うと、ここに入るよ', study()) : listState.f === 'n' ? nil('この箱は空です', 'ここの分は全部分け終わったよ') : nil(`該当する${KN[K]}がありません`, '絞り込みを変えてみてね')}</div>`;
 }
-const EMPTY = { n: 'この箱は空です。', c: 'まだありません。左へ払うと、ここに入ります。', k: 'まだありません。右へ払うと、ここに入ります。' };
+// 何もない時の画面
+const nil = (title, text, button = '') => `<div class="nil"><svg class="nil-art" viewBox="0 0 160 120" width="170" height="128" aria-hidden="true" fill="none" stroke="var(--navy)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="60" r="52" fill="var(--navy-soft)" stroke="none"/><circle cx="72" cy="52" r="28" fill="var(--surface)"/><path d="M92 74l24 24" stroke-width="9"/><path d="M60 50h24M60 62h14" stroke-width="3"/></svg><b>${title}</b><p>${text}</p>${button}</div>`;
+const study = () => `<button class="btn" data-act="home">${KN[K]}を学習する</button>`;
 const BOXES = ['c', 'n', 'k'];
 const EASE_OUT = 'cubic-bezier(.2,.8,.2,1)';
 const play = (el, k, t, delay = 0) => { if (ms(1)) el?.animate?.(k, { duration: t, delay, easing: EASE_OUT, fill: 'backwards' }); };
@@ -788,22 +794,24 @@ function openDeleteSheet() {
 function openDetail(id, list = view.v === 'list' ? filtered() : WORDS) {
   const w = BY[id]; const s = S.stateOf(id);
   const bg = document.createElement('div'); bg.className = 'sheetbg';
-  bg.innerHTML = `<div class="sheet detail" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
-    <div style="display:flex;align-items:center;gap:8px"><h2 style="flex:1">${esc(w.word)}</h2><button class="spk" data-s="speak" aria-label="聞く">🔊</button></div>
+  const hit = new RegExp('\\b(' + esc(w.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*)', 'i');
+  const seg = (v, t) => `<button data-s="${v}" aria-pressed="${v ? s === v : !s || s === 'l'}">${t}</button>`;
+  bg.innerHTML = `<div class="sheet detail wd" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
+    <i class="grab" aria-hidden="true"></i>
+    <h2 class="wd-word">${esc(w.word)}</h2>
     <p class="hint">${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span>${w.custom ? '' : ` §${Math.floor((w.id[0] === 'i' ? DS.i : DS.w).items.indexOf(w) / BLOCK_SIZE) + 1}`}</p>
-    <div class="dl"><div><div class="lab">意味</div><div style="font-size:20px" >${esc(w.meaning)}</div></div>
-    <div><div class="lab">例文</div><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div></div>
-    ${w.derived?.length ? `<div><div class="lab">派生語・関連語</div>${w.derived.map(d => `<div>${esc(d)}</div>`).join('')}</div>` : ''}
-    <div><div class="lab">状態：<span id="stlbl">${S.STATE_LABEL[s]}</span></div><div class="btnrow" style="margin-top:6px">
-      <button class="btn ok" data-s="k">覚えた</button><button class="btn ng" data-s="c">チェック</button><button class="btn" data-s="">未学習に戻す</button></div></div>
+    <button class="btn wd-say" data-s="speak">♪ 聞く</button>
+    <div class="wd-box"><div class="lab">意味</div><div class="wd-mean">${esc(w.meaning)}</div></div>
+    ${w.example ? `<div class="wd-box"><div class="lab">例文</div><div>${esc(w.example).replace(hit, '<mark>$1</mark>')}</div><div class="hint">${esc(w.example_ja)}</div></div>` : ''}
+    ${w.derived?.length ? `<div class="wd-box"><div class="lab">派生語・関連語</div>${w.derived.map(d => `<div>${esc(d)}</div>`).join('')}</div>` : ''}
+    <div class="seg wd-seg" role="group" aria-label="状態">${seg('', '未学習')}${seg('k', '覚えた')}${seg('c', 'チェック')}</div>
     <div class="btnrow"><button class="btn" data-s="prev">← 前の単語</button><button class="btn" data-s="next">次の単語 →</button></div>
     ${w.custom ? '<button class="btn danger" data-s="delcustom">この単語を削除</button>' : ''}
-    <button class="btn main" data-s="close">閉じる</button></div></div>`;
+    <button class="btn main" data-s="close">閉じる</button></div>`;
   document.body.appendChild(bg);
   { const idx = list.findIndex(x => x.id === id);
     const pv=bg.querySelector('[data-s=prev]'), nx=bg.querySelector('[data-s=next]');
     if(pv) pv.disabled = idx<=0; if(nx) nx.disabled = idx<0||idx>=list.length-1;
-    const un=bg.querySelector('[data-s=""]'); if(un) un.disabled = !s||s==='l';
   }
   const close = () => { bg.remove(); if (view.v === 'list') { syncCounts(); renderRows(); } else if (view.v === 'result') renderResult(); };
   const nav = dir => { const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id, list); return true; } return false; };
@@ -814,8 +822,9 @@ function openDetail(id, list = view.v === 'list' ? filtered() : WORDS) {
     sheet.appendChild(hint);
     // 縦のスクロールはブラウザに任せる（指を離したあとも滑る）。ここで止めるのは、横の払いと、いちばん上からの下への引きだけ。
     let sx = 0, sy = 0, dx = 0, dy = 0, mode = '', swiped = false;
-    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; dx = dy = 0; mode = ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
+    sheet.addEventListener('touchstart', e => { const t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; dx = dy = 0; mode = e.target.closest('.seg') ? 'seg' : ''; swiped = false; sheet.style.transition = 'none'; }, { passive: true });
     sheet.addEventListener('touchmove', e => {
+      if (mode === 'seg') return; // 状態の切り替えはなぞって選ぶので、前後の単語には移らない
       const t = e.changedTouches[0]; dx = t.clientX - sx; dy = t.clientY - sy;
       const atTop = sheet.scrollTop <= 0, fits = sheet.scrollHeight <= sheet.clientHeight + 1;
       if (!mode) {
@@ -850,7 +859,7 @@ function openDetail(id, list = view.v === 'list' ? filtered() : WORDS) {
     else if (v === 'prev' || v === 'next') nav(v === 'next' ? 1 : -1);
     else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { removeWords([id]); close(); });
     else if (v === 'speak') speakWord(w);
-    else { S.setState(id, v); bg.querySelector('#stlbl').textContent = S.STATE_LABEL[v]; const un=bg.querySelector('[data-s=""]'); if(un) un.disabled=!v; toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
+    else { S.setState(id, v); bg.querySelectorAll('.wd-seg button').forEach(x => x.setAttribute('aria-pressed', x.dataset.s === v)); toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
   });
   speakAuto(w);
 }
@@ -1409,7 +1418,7 @@ const ACT = {
   rate: el => view.rate?.(el.dataset.ok === '1'),
   speak: el => speakWord(BY[el.dataset.id]),
   detail: el => openDetail(el.dataset.id),
-  rowopen: el => { const li = el.closest('.row'); if (view.covered?.(li)) return void li.classList.toggle('peek'); foldRow(li, !li.querySelector('.fold').classList.contains('open')); },
+  rowopen: el => { const li = el.closest('.row'); if (view.covered?.(li)) return void li.classList.toggle('peek'); if (li.classList.contains('lr')) return openDetail(li.dataset.id); foldRow(li, !li.querySelector('.fold').classList.contains('open')); },
   unrate: () => view.unrate?.(),
   more: () => { listState.limit += 200; renderRows(); },
   addcustom: () => {

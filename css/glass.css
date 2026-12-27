@@ -153,3 +153,44 @@ html.glass .set .seg>button[aria-pressed="true"]{background:var(--navy);color:va
 .install-guide .install-now[hidden]{display:none}
 /* 横になぞって選ぶ並びは、横の動きをブラウザに取られないようにする */
 html.glass :is(.st-pick,.lbox,.lseg,.seg,.chips),html.glass :is(.st-pick,.lbox,.lseg,.seg,.chips)>button{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+
+/* 何もない時：虫めがねの絵と一言 */
+html.glass .nil{display:grid;justify-items:center;gap:8px;padding:22px 12px;text-align:center}
+html.glass .nil-art{display:block;max-width:100%}
+html.glass .nil b{font-size:19px;color:var(--ink)}
+html.glass .nil p{margin:0;font-size:14px;color:var(--ink-soft)}
+html.glass .nil .btn{margin-top:6px;background:var(--navy);border-color:var(--navy);color:var(--paper);padding-inline:22px}
+html.glass .empty:has(.nil){background:none;border:0;box-shadow:none;padding:0}
+/* 下から出る共通の見た目 */
+html.glass .grab{display:block;width:42px;height:5px;border-radius:9px;background:var(--line);margin:0 auto 4px}
+html.glass .wd-word{font-size:32px;font-weight:800;line-height:1.25;overflow-wrap:anywhere;margin:0}
+html.glass .wd-box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;display:grid;gap:2px}
+html.glass .wd-box .lab{font-size:12px;color:var(--ink-soft)}
+html.glass .wd-mean{font-size:21px}
+html.glass .wd-box mark{background:var(--navy-soft);color:inherit;font-weight:800}
+html.glass .wd-say{justify-self:center;border-radius:99px;padding:6px 20px}
+html.glass .warnic{justify-self:center;width:48px;height:48px;border-radius:50%;background:var(--ng-soft);color:var(--ng);display:grid;place-items:center;font-size:26px;font-weight:900;margin:0 auto}
+html.glass .ask-t{font-size:19px;font-weight:800;text-align:center;line-height:1.5;margin:0}
+html.glass .ask-x{font-size:14px;color:var(--ink-soft);text-align:center;margin:0}
+html.glass .btn.btnd{background:var(--ng);border-color:var(--ng);color:var(--paper)}
+/* 単語の行：右に覚えた・チェックのボタン */
+html.glass .tog{flex:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);display:grid;place-items:center;font-size:18px;font-weight:900;padding:0}
+html.glass .tog.k[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--paper)}
+html.glass .tog.c[aria-pressed=true]{background:var(--ng);border-color:var(--ng);color:var(--paper)}
+
+/* 起動画面 */
+.boot{display:grid;justify-items:center;gap:12px;padding:26vh 0 0}
+.boot img{border-radius:22px;box-shadow:0 8px 22px rgba(29,78,137,.28)}
+.boot-name{margin:0;font-size:26px;font-weight:800;color:var(--ink)}.boot-name span{color:var(--navy)}
+.boot-dots{margin:0;display:flex;gap:8px}
+.boot-dots i{width:9px;height:9px;border-radius:50%;background:var(--navy);animation:boot-dot 1s ease-in-out infinite}
+.boot-dots i:nth-child(2){animation-delay:.15s}.boot-dots i:nth-child(3){animation-delay:.3s}
+@keyframes boot-dot{50%{transform:translateY(-7px);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.boot-dots i{animation:none}}
+html.glass .rows:has(>.lr){background:none;border:0;overflow:visible}
+html.glass .row.sw.lr{border:1px solid var(--line);border-radius:14px;margin-bottom:8px;background:var(--surface)}
+html.glass .lr .over{gap:6px;padding:6px 8px 6px 14px}
+html.glass .lr .st{display:none}
+html.glass .lr .tog{position:relative;z-index:4}
+html.glass .sheet.wd,html.glass .sheet.warn{display:grid;gap:10px;text-align:center;border-radius:26px 26px 0 0;padding-top:10px}
+html.glass .sheet.wd .seg button{flex:1;min-height:44px}
