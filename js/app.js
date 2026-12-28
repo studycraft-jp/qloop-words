@@ -128,6 +128,7 @@ function go(v, p = {}) {
   const sec = (v === 'blocks' && ['block', 'drill'].includes(view.v) || v === 'listenhome' && view.listen) && !p.fromPop && ms(1) ? shade() : null, secN = view.listen ? view.listen.sc.n : view.n ?? SECAT[K];
   sec?.classList.add('old');
   if (v !== 'home') document.getElementById('streak').innerHTML = '';
+  if (v === 'home' && view.v !== 'home') homeEnter = true; // ほかの画面から戻るたび、登場の動きを出す
   if (!p.noHist && view.v !== v) HIST.push(view);
   setKind(kindFor(v, p));
   view = { v, ...p, k: K };
@@ -186,7 +187,7 @@ function pickChunk(sc, mode) {
 /* ---------- ホーム ---------- */
 // 大きな2つのボタン（単語・熟語）。下から次の1枚がのぞき、押すとそのカードが1枚目になる。
 // HOME＝いま出している回、PLAN＝まだ始めていない次の回（のぞいた語と1枚目を同じにするため取っておく）、HOMEWAS＝前に見せた進み
-let HOME = {}, PLAN = {}, HOMEWAS = null, homeWait = 0;
+let HOME = {}, PLAN = {}, HOMEWAS = null, homeWait = 0, homeEnter = false;
 const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13L18.5 12z"/></svg>';
 const FLAG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2.5 4L17 12H6"/></svg>';
 const EAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/></svg>';
@@ -234,27 +235,28 @@ function renderHome() {
   document.getElementById('streak').innerHTML = (days ? `<b>${days}日つづき</b>` : '') + (done ? `<span>今日 ${done}問</span>` : '');
   homeMotion(kinds, I);
 }
-// 開いたとき：面が出て色が上がる。学習から戻ったとき：増えた分だけ濃い色で積もり、次のカードがのぞく
+// ホームに来るたび：面が出て色が上がり、次のカードがのぞく。学習で増えた面だけは、増えた分が濃い色で積もる
 function homeMotion(kinds, I) {
-  const was = HOMEWAS, wait = homeWait; homeWait = 0;
+  const was = HOMEWAS, wait = homeWait, enter = !was || homeEnter; homeWait = 0; homeEnter = false;
   HOMEWAS = Object.fromEntries(kinds.map(k => [k, { key: I[k].key, n: I[k].n, pct: I[k].pct, q: I[k].q[0] }]));
   if (!ms(1)) return;
   kinds.forEach((k, i) => {
-    const f = main.querySelector(`.fa.${k}`), x = I[k], o = was?.[k], same = o?.key === x.key, from = same ? o.pct : 0, d = was ? wait : 90 + i * 70;
+    const f = main.querySelector(`.fa.${k}`), x = I[k], o = was?.[k], same = o?.key === x.key, pile = same && x.pct > o.pct, anew = !same || (enter && !pile);
+    const from = anew ? 0 : o.pct, d = wait || (enter ? 90 + i * 70 : 0);
     const $ = s => f.querySelector(s), ani = (el, k, t, delay = 0) => el?.animate?.(k, { duration: t, delay, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' });
-    if (!was) ani(f, [{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], 320, i * 70);
+    if (enter && !wait) ani(f, [{ opacity: 0, transform: 'translateY(18px)' }, { opacity: 1, transform: 'none' }], 320, i * 70);
     if (from !== x.pct) {
       ani($('.fl'), [{ height: `${from}%` }, { height: `${x.pct}%` }], 600, d);
-      const num = $('[data-n]'), a = same ? o.n : 0;
+      const num = $('[data-n]'), a = anew ? 0 : o.n;
       if (num) { num.textContent = a; for (let j = 1; j <= 12; j++) setTimeout(() => { num.textContent = Math.round(a + (x.n - a) * j / 12); }, d + j * 40); }
-      if (was && same && x.pct > from) {
+      if (pile) {
         Object.assign($('.nw').style, { bottom: `${from}%`, height: `${x.pct - from}%` });
         ani($('.nw'), [{ opacity: 1, transform: 'scaleY(0)' }, { opacity: 1, transform: 'none', offset: .4 }, { opacity: 1, transform: 'none', offset: .7 }, { opacity: 0, transform: 'none' }], 1400, d);
         $('.pp').textContent = `＋${x.n - a}`;
         ani($('.pp'), [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'none', offset: .2 }, { opacity: 1, transform: 'none', offset: .75 }, { opacity: 0, transform: 'translateY(-14px)' }], 1500, d);
       }
     }
-    if (o?.q !== x.q[0]) ani($('.cd'), [{ transform: 'translateY(90px)' }, { transform: 'translateY(-12px)', offset: .7 }, { transform: 'none' }], 420, was ? d + 300 : 200 + i * 110);
+    if (enter || o?.q !== x.q[0]) ani($('.cd'), [{ transform: 'translateY(90px)' }, { transform: 'translateY(-12px)', offset: .7 }, { transform: 'none' }], 420, enter && !wait ? 200 + i * 110 : d + 300);
   });
 }
 // 今の画面の写し。新しい画面の上に重ねて、消すか縮める
