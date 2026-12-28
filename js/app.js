@@ -146,7 +146,19 @@ function go(v, p = {}) {
 }
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = LSAT.w = LSAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
-window.addEventListener('popstate',()=>{const prev=HIST.pop(); if(prev) go(prev.v,{...prev,noHist:true,fromPop:true}); else go('home',{noHist:true,fromPop:true});});
+// 手前の窓を1つ閉じる。閉じたら true
+function closeTop() {
+  const pick = [...document.querySelectorAll('dialog.pk-sheet[open]')].at(-1);
+  if (pick) { pick.close(); return true; }
+  const bg = [...document.querySelectorAll('.sheetbg')].at(-1); if (!bg) return false;
+  // 確認の窓（.warn）は 0 番が「削除する」なので、1 番の「やめる」を押す
+  (bg.querySelector('.sheet.warn') ? bg.querySelector('[data-i="1"]') : bg.querySelector('[data-i="0"]') || bg).click();
+  return true;
+}
+window.addEventListener('popstate',()=>{
+  // 窓が開いているときの「戻る」は、窓を閉じるだけにして今の画面に残る
+  if (closeTop()) { history.pushState({v:view.v,n:view.n,k:K},'',location.pathname+location.search); return; }
+  const prev=HIST.pop(); if(prev) go(prev.v,{...prev,noHist:true,fromPop:true}); else go('home',{noHist:true,fromPop:true});});
 
 /* ---------- 集計 ---------- */
 const counts = ids => { const c = { k: 0, c: 0, l: 0, n: 0 }; ids.forEach(id => { c[S.stateOf(id) || 'n']++; }); return c; };
@@ -337,7 +349,7 @@ function secOpen(n) {
   const row = main.querySelectorAll('.secrow')[n], sc = { type: 'block', n, k: K }, c = counts(blockIds(n)), pan = document.createElement('div');
   row.classList.add('open'); row.querySelector('.sech').setAttribute('aria-expanded', true); pan.className = 'secpan';
   if (ear) { // 聞き流しは、押すとすぐ流せるボタン1つ
-    pan.innerHTML = `<button class="secgo" data-act="listenblock" data-n="${n}"><b>${S.load(listenKey(sc), 0) ? '続きから聞く' : `${BLOCKS[n].length}語を聞く`}</b>${PLAY}</button>`;
+    pan.innerHTML = `<button class="secgo" data-act="listenblock" data-n="${n}"><b>${S.load(listenKey(sc), 0) && !S.load('listenpref', {}).random ? '続きから聞く' : `${BLOCKS[n].length}語を聞く`}</b>${PLAY}</button>`;
     row.append(pan);
     return row;
   }
@@ -352,7 +364,7 @@ function secMode(n, m) {
   const pan = main.querySelector('.secpan'), sc = { type: 'block', n, k: K }, left = BLOCKS[n].length - counts(blockIds(n)).k, go = pan.querySelector('.secgo');
   pan.querySelectorAll('.secms button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === m));
   go.dataset.m = m;
-  go.querySelector('b').textContent = SESSIONS[sessKey(sc, m)] || m === 'listen' && S.load(listenKey(sc), 0) ? '続きから始める' : m === 'listen' ? `${BLOCKS[n].length}語を聞く` : `${Math.min(S.getSettings().chunk, left)}語を始める`;
+  go.querySelector('b').textContent = SESSIONS[sessKey(sc, m)] || m === 'listen' && S.load(listenKey(sc), 0) && !S.load('listenpref', {}).random ? '続きから始める' : m === 'listen' ? `${BLOCKS[n].length}語を聞く` : `${Math.min(S.getSettings().chunk, left)}語を始める`;
 }
 // 押した行は動かさず、まわりの行がよける。高さではなく位置だけを動かす
 function secToggle(n) {
@@ -485,7 +497,7 @@ function bindModes(sc, n) {
   };
   const choose = () => {
     const at = MODES.findIndex(m => m.k === k), m = MODES[at], ss = SESSIONS[sessKey(sc, k)];
-    const pos = k === 'listen' ? listenPos(sc, rest) : 0;
+    const pos = k === 'listen' && !S.load('listenpref', {}).random ? listenPos(sc, rest) : 0;
     tabs.classList.toggle('left', at < +tabs.style.getPropertyValue('--i')); tabs.style.setProperty('--i', at);
     tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === k));
     $('.dm-tx b').textContent = m.name; $('.dm-tx p').textContent = m.desc;
@@ -1157,7 +1169,7 @@ function renderListen() {
   fill(pref.random);
   // 開いたときに選んでいた種類が1語もなければ、全部を流す
   if (!base.length) { status = `${TG.find(t => t[0] === target)[1]}の単語がないので、全部を流します。`; target = 'all'; fill(pref.random); }
-  i = listenPos(sc, base);
+  i = pref.random ? 0 : listenPos(sc, base); // 混ぜた順では、順番どおりの位置は使わない
   const isRandom = () => order.join() !== base.join();
   const savePref = (random = isRandom()) => S.save('listenpref', { gap, speed, random, target: canPick ? target : pref.target });
   let lines = new Map(), told = true; // told＝今の単語の意味を見せてよい（再生中は日本語の読み上げから）
@@ -1234,7 +1246,7 @@ function renderListen() {
   // 止める・飛ぶ操作のあと、再生中なら続け、停止中なら意味まで見せる
   const resume = () => { if (playing) loop(); else { told = true; line(0, 0, 0); sync(); } };
   const L = {
-    lplay: () => { playing = !playing; token++; if (!playing) stop(); resume(); },
+    lplay: () => { if (!playing && status === '最後まで再生しました。' && i >= order.length - 1) i = 0; playing = !playing; token++; if (!playing) stop(); resume(); },
     lnext: () => { if(i>=order.length-1) return; token++; stop(); i++; savePos(); resume(); },
     lprev: () => { if(i<=0) return; token++; stop(); i--; savePos(); resume(); },
     lgap: el => { view.listenOpen = true; gap = +el.dataset.g; savePref(); press(el); },
@@ -1272,13 +1284,13 @@ function renderResult() {
   const got = flash ? known : ok, all = flash ? R.ids.length : total, pct = all ? Math.round(got / all * 100) : 0;
   const perWord = {}; R.ans.forEach(a => { (perWord[a.id] ||= []).push(a); });
   main.innerHTML = `<div class="pagehead"><h1>結果</h1></div><p class="hint">${esc(R.label)}・${modeName(R.mode)}</p>
-  <div class="score"><div class="gauge"><svg viewBox="0 0 200 110" aria-hidden="true" fill="none" stroke-width="18" stroke-linecap="round"><path class="g-back" d="M20 100a80 80 0 0 1 160 0"/>${pct ? `<path class="g-fill" d="M20 100a80 80 0 0 1 160 0" pathLength="100" stroke-dasharray="${pct} 100"/>` : ''}</svg><div class="big">${got}<small> / ${all}</small></div></div>
+  <div class="score" id="rscore"><div class="gauge"><svg viewBox="0 0 200 110" aria-hidden="true" fill="none" stroke-width="18" stroke-linecap="round"><path class="g-back" d="M20 100a80 80 0 0 1 160 0"/>${pct ? `<path class="g-fill" d="M20 100a80 80 0 0 1 160 0" pathLength="100" stroke-dasharray="${pct} 100"/>` : ''}</svg><div class="big">${got}<small> / ${all}</small></div></div>
   <div class="g-chips"><span class="ok">${flash ? '✓ 覚えた' : '○ 正解'} ${got}</span><span class="ng">${flash ? `⚑ チェック ${chk.length}` : `× 不正解 ${total - ok}`}</span></div>
   <p class="hint">${flash ? '覚えた割合' : '正答率'} ${pct}%・所要時間 ${fmtTime(R.ms)}</p></div>
   <div id="secprog"></div>
   <div class="stack">
   ${wrongIds.length && !flash ? `<button class="cta primary" data-act="retry" data-w="1"><b>間違えた単語だけもう一度</b><span>${wrongIds.length}語</span><i>↻</i></button>` : ''}
-  ${chk.length ? `<button class="cta${wrongIds.length && !flash ? '' : ' primary'}" data-act="retry" data-w="0"><b>チェックだけもう一度</b><span>この回のチェック ${chk.length}語</span><i>⚑</i></button>` : ''}
+  <button class="cta${wrongIds.length && !flash ? '' : ' primary'}" id="rchk" data-act="retry" data-w="0" ${chk.length ? '' : 'style="display:none"'}><b>チェックだけもう一度</b><span>この回のチェック ${chk.length}語</span><i>⚑</i></button>
   ${nextCount ? `<button class="cta" data-act="again"><b>次の${nextCount}語へ</b><span>同じモードで続ける</span><i>›</i></button>` : ''}
   <button class="cta" data-act="home"><b>ホームへ</b><span></span><i>⌂</i></button></div>
   <h2 class="sec">解いた単語（${R.ids.length}語）</h2><p class="hint">ここで「覚えた」「チェック」を付け替えられます。</p>
@@ -1288,7 +1300,23 @@ function renderResult() {
   syncResult();
 }
 // セクションの覚えた率。最初の1回だけ、始める前の値から今の値まで伸びる
+function syncScore() {
+  const R = RESULT, btn = document.getElementById('rchk'); if (!R || !btn) return;
+  const chk = R.ids.filter(id => S.stateOf(id) === 'c').length;
+  btn.style.display = chk ? '' : 'none'; btn.querySelector('span').textContent = `この回のチェック ${chk}語`;
+  if (!R.mode.startsWith('flash')) return; // 問題の点数は、印を変えても変わらない
+  const got = R.ids.filter(id => S.stateOf(id) === 'k').length, all = R.ids.length, pct = all ? Math.round(got / all * 100) : 0;
+  const box = document.getElementById('rscore'), svg = box.querySelector('svg');
+  let fill = svg.querySelector('.g-fill');
+  if (!fill) { fill = svg.querySelector('.g-back').cloneNode(); fill.setAttribute('class', 'g-fill'); fill.setAttribute('pathLength', '100'); svg.append(fill); }
+  fill.setAttribute('stroke-dasharray', `${pct} 100`); fill.style.display = pct ? '' : 'none';
+  box.querySelector('.big').innerHTML = `${got}<small> / ${all}</small>`;
+  box.querySelector('.g-chips .ok').textContent = `✓ 覚えた ${got}`;
+  box.querySelector('.g-chips .ng').textContent = `⚑ チェック ${chk}`;
+  box.querySelector('p.hint').textContent = `覚えた割合 ${pct}%・所要時間 ${fmtTime(R.ms)}`;
+}
 function syncResult() {
+  syncScore();
   const R = RESULT, box = document.getElementById('secprog'); if (!R?.before || !box) return;
   const ids = scopeIds(R.scope), n = ids.length, c = counts(ids), pc = x => `${Math.round(x / n * 100)}%`;
   if (!box.firstChild) {
@@ -1479,8 +1507,8 @@ window.addEventListener('storage', () => S.dropCache());
 // Esc で、いちばん手前の窓・シートを閉じる（確認の窓はキャンセル）
 document.addEventListener('keydown', e => {
   if (e.key !== 'Escape') return;
-  const bg = [...document.querySelectorAll('.sheetbg')].at(-1); if (!bg) return;
-  (bg.querySelector('[data-i="0"]') || bg).click();
+  if (document.querySelector('dialog.pk-sheet[open]')) return; // 選ぶ一覧はブラウザが閉じる
+  closeTop();
 });
 
 /* ---------- 外観・SW ---------- */
