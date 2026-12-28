@@ -1203,7 +1203,7 @@
 "ipa": "",
 "example": "Can you pick out a nice present for her birthday?",
 "form": "pick out",
-"example_ja": "彼女の誕生日に素敵なプレゼントを選んでくれる?",
+"example_ja": "彼女の誕生日に素敵なプレゼントを選んでくれる？",
 "level": 2,
 "derived": [],
 "dj": [
@@ -1728,7 +1728,7 @@
 "ipa": "",
 "example": "Can you drop me off at the next corner?",
 "form": "drop me off",
-"example_ja": "次の角で降ろしてもらえますか?",
+"example_ja": "次の角で降ろしてもらえますか？",
 "level": 2,
 "derived": [],
 "dj": [
@@ -2295,7 +2295,7 @@
 "ipa": "",
 "example": "Could you clear away the dishes after dinner?",
 "form": "clear away",
-"example_ja": "夕食後に皿を片付けてくれますか?",
+"example_ja": "夕食後に皿を片付けてくれますか？",
 "level": 2,
 "derived": [],
 "dj": [

@@ -34,8 +34,11 @@ export function load(key, fallback) {
     return v === null ? fallback : v;
   } catch { return fallback; }
 }
-export function save(key, value) {
-  try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); return true; } catch { return false; }
+// 保存できなかったときに知らせる先（容量がいっぱいのときなど）。呼んだ側で知らせるものは quiet にする
+let saveFail = null;
+export const onSaveFail = fn => { saveFail = fn; };
+export function save(key, value, quiet = false) {
+  try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); return true; } catch { if (!quiet) saveFail?.(); return false; }
 }
 
 // 単語の状態: 未学習(キーなし) / 学習中 'l' / チェック 'c' / 覚えた 'k'
@@ -63,7 +66,7 @@ export function bumpSeen(ids) {
 
 const DEFAULTS = { autoPlay: true, rate: 0.9, shuffle: true, chunk: 10, timer: false, theme: 'auto' };
 export const getSettings = () => ({ ...DEFAULTS, ...load('settings', {}) });
-export function setSettings(patch) { save('settings', { ...getSettings(), ...patch }); }
+export function setSettings(patch) { save('settings', { ...getSettings(), ...patch }, true); }
 
 // 日別ログ { 'YYYY-MM-DD': { q: 出題数, ok: 正解数, w: 学習した語数 } }
 export const today = () => {
@@ -112,7 +115,7 @@ export function importAll(text) {
   // 先に検証してから書き込む
   for (const [k, v] of Object.entries(o.data)) if (!/^[\w.:]+$/.test(k) || v === undefined) throw new Error('形式が正しくありません');
   const before = Object.keys(o.data).map(k => [PREFIX + k, localStorage.getItem(PREFIX + k)]);
-  const ok = Object.entries(o.data).every(([k, v]) => save(k, v));
+  const ok = Object.entries(o.data).every(([k, v]) => save(k, v, true));
   if (!ok) { // 途中で保存できなくなったら、読み込む前に戻す
     before.forEach(([k, raw]) => { try { if (raw === null) localStorage.removeItem(k); else localStorage.setItem(k, raw); } catch {} });
   }
@@ -127,4 +130,4 @@ export function resetAll() {
 
 // 自分で追加した単語
 export const getCustom = () => load('custom', []);
-export function addCustom(w) { const a = getCustom(); a.push(w); save('custom', a); }
+export function addCustom(w) { const a = getCustom(); a.push(w); return save('custom', a, true); }

@@ -7,11 +7,20 @@ import { demo, demoWords } from './demo.js';
 
 const main = document.getElementById('main');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// iPhoneで打つ ’ や、～・全角英字などの表記ゆれをそろえる
+const tidy = s => String(s).replace(/[‘’ʼ´`]/g, "'").normalize('NFKC').replace(/[~∼]/g, '〜').replace(/[‐‑–−]/g, '-');
 const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const fmtTime = ms => { const s = Math.round(ms / 1000); return `${Math.floor(s / 60)}分${String(s % 60).padStart(2, '0')}秒`; };
 const POS = { 熟: '熟語', 動: '動詞', 名: '名詞', 形: '形容詞', 副: '副詞', 前: '前置詞', 接: '接続詞', 代: '代名詞' };
 const LV = ['', '基礎', '標準', '発展'];
 const BLOCK_SIZE = 100;
+// 画面や窓が出た直後・消えた直後は、続けて押した2回目が新しい画面のボタンに当たらないように、少しのあいだ押しても効かなくする
+const TAP_WAIT = 350;
+let shownAt = -TAP_WAIT;
+const shown = () => { shownAt = performance.now(); };
+const tapFree = () => { shownAt = -TAP_WAIT; }; // 続けて押してよい操作（下のメニュー・前後の単語）のあと
+document.addEventListener('click', e => { if (e.isTrusted && e.timeStamp - shownAt < TAP_WAIT) { e.stopPropagation(); e.preventDefault(); } }, true);
+document.addEventListener('pointerdown', e => { if (e.isTrusted && e.timeStamp - shownAt < TAP_WAIT && e.target.closest?.('#main')) e.stopPropagation(); }, true);
 
 let WORDS = [], BY = {}, BLOCKS = [], BYPOS = {};
 // 単語(w)と熟語(i)は別データ。WORDS/BLOCKS/BYPOS は「いま表示中の種類」を指す（setKind で切り替え）。BY は両方のIDを引ける。
@@ -53,7 +62,7 @@ const listenKey = sc => 'listenpos:' + (sc.k === 'i' ? 'i:' : '') + sc.type + ':
 // 聞き流しの続き。番号に加えて単語も覚えておき、一覧が短くなっても同じ語から始める
 // その単語が「覚えた」などで一覧から消えたときは、次に流すはずだった語のうち残っている最初の語から始める
 const listenPos = (sc, ids) => { const next = S.load(listenKey(sc) + ':next', []); const id = [S.load(listenKey(sc) + ':id', ''), ...(Array.isArray(next) ? next : [])].find(x => ids.includes(x)); return id !== undefined ? ids.indexOf(id) : Math.max(0, Math.min(S.load(listenKey(sc), 0), ids.length - 1)); };
-const saveSessions = () => { if (SESS) SESS.at = Date.now(); S.save('sessions', SESSIONS); };
+const saveSessions = () => { if (SESS) SESS.at = Date.now(); return S.save('sessions', SESSIONS); };
 let RESULT = null;         // 直前の結果
 let cleanup = null;        // 画面を離れるときの後始末
 let blockLv = 0;
@@ -68,9 +77,9 @@ function showDialog(msg, buttons, warn) {
   bg.innerHTML = warn
     ? `<div class="sheet warn" role="alertdialog" aria-modal="true" aria-label="${esc(title)}"><i class="grab" aria-hidden="true"></i><div class="warnic" aria-hidden="true">!</div><p class="ask-t">${esc(title)}</p>${note ? `<p class="ask-x">${esc(note)}</p>` : ''}${btns}</div>`
     : `<div class="sheet" role="dialog" aria-modal="true"><p style="font-size:17px;line-height:1.7">${esc(msg)}</p><div class="btnrow" style="margin-top:14px">${btns}</div></div>`;
-  document.body.appendChild(bg);
+  document.body.appendChild(bg); shown();
   bg.querySelector(warn ? '[data-i="1"]' : '[data-i]')?.focus();
-  bg.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (e.target === bg && buttons.length === 1) { bg.remove(); buttons[0].fn?.(); } if (!b) return; bg.remove(); buttons[+b.dataset.i].fn?.(); });
+  bg.addEventListener('click', e => { const b = e.target.closest('[data-i]'); if (e.target === bg && buttons.length === 1) { bg.remove(); shown(); buttons[0].fn?.(); } if (!b) return; bg.remove(); shown(); buttons[+b.dataset.i].fn?.(); });
 }
 function toast(msg, undo) {
   document.querySelectorAll('.toast').forEach(t => t.remove());
@@ -82,6 +91,8 @@ const showAlert = msg => showDialog(msg, [{ label: 'OK', cls: 'main' }]);
 const showConfirm = (msg, okLabel, fn) => showDialog(msg, [{ label: okLabel, cls: 'btnd', fn }, { label: 'やめる' }], true); // 使うのは削除の確認だけ
 
 /* ---------- 起動 ---------- */
+let saveWarned = false;
+S.onSaveFail(() => { if (saveWarned) return; saveWarned = true; showAlert('記録を保存できませんでした。端末の空き容量を確認してください。このまま閉じると、今日の記録が残らないことがあります。'); });
 async function boot() {
   applyTheme();
   try {
@@ -99,14 +110,14 @@ async function boot() {
   { const sv = S.load('liststate', null); if (sv) listState = { ...listState, ...sv }; if (listState.k !== 'i') listState.k = 'w'; renderList._loaded = true; }
   SESSIONS = S.load('sessions', {});
   const old = S.getSession();
-  if (old?.queue?.length) SESSIONS[sessKey(old.scope, old.mode)] = old;
+  if (old?.queue?.length && S.load('sessions', null) === null) SESSIONS[sessKey(old.scope, old.mode)] = old; // 途中の回を1つだけ残していた前の版から、1度だけ移す
   settleSessions();
   for (const k of Object.keys(SESSIONS)) {
     const s = SESSIONS[k];
     if (!DS.i.items.length && s.scope?.k === 'i') continue; // 熟語を読めなかった起動では、熟語の途中の回を残す
     if (!(s.queue?.length && s.idx < s.queue.length && s.queue.every(q => BY[q.id]))) delete SESSIONS[k];
   }
-  saveSessions();
+  if (saveSessions()) S.clearSession();
   let restored=false;
   try{const sv=JSON.parse(sessionStorage.getItem('qlw.view')||'null'); const sk=sv?.k==='i'?'i':'w'; if(sv&&['blocks','list','settings','listenhome'].includes(sv.v)){go(sv.v,{k:sk});restored=true;} else if(sv&&sv.v==='block'&&DS[sk].blocks[sv.n]){go('block',{n:sv.n,k:sk});restored=true;}}catch{}
   if(!restored) go('home');
@@ -115,6 +126,7 @@ async function boot() {
 
 /* ---------- ルーティング ---------- */
 function go(v, p = {}) {
+  if (v === 'block' && !DS[kindFor(v, p)].blocks[p.n]) v = 'blocks'; // 追加した単語を消して、なくなった§
   stop();
   if (cleanup) { cleanup(); cleanup = null; }
   if (v !== 'drill') settleSessions();
@@ -144,8 +156,9 @@ function go(v, p = {}) {
   if (v === 'blocks' && !p.noHist) secNear();
   if (back) homeShrink(back, backTo);
   if (sec) secShrink(sec, secN);
+  shown();
 }
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = LSAT.w = LSAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); }));
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => { HIST = []; SECAT.w = SECAT.i = LSAT.w = LSAT.i = null; const t = b.dataset.tab; if (t === 'idioms') go('blocks', { k: 'i' }); else if (t === 'blocks') go('blocks', { k: 'w' }); else go(t); tapFree(); }));
 function goBack() { const prev = HIST.pop(); if (prev) go(prev.v, { ...prev, noHist: true }); else go('home'); }
 // 手前の窓を1つ閉じる。閉じたら true
 function closeTop() {
@@ -327,7 +340,7 @@ const SECWAS = {}; // 前に見たときの覚えた語数。学習から戻っ�
 const secRows = (cs, next) => BLOCKS.map((b, i) => { const { k, c } = cs[i], len = b.length;
       return `<div class="secrow${i === next ? ' next' : ''}"><button class="sech" data-act="sec" data-n="${i}" aria-expanded="false" aria-label="§${i + 1} ${k === len ? '全部覚えた' : `覚えた${k}語 チェック${c}語`}${i === next ? '（続き）' : ''}"><b>§${i + 1}</b><span class="ex">${esc(b.slice(0, 4).map(w => w.word).join('、'))}</span><small>${k === len ? OKMARK : k || c ? `${k}語` : ''}</small><span class="secbar"><i class="k" style="width:${k / len * 100}%"></i><i class="c" style="width:${c / len * 100}%"></i></span></button></div>`; }).join('');
 function renderBlocks() {
-  const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), was = SECWAS[K];
+  const cs = BLOCKS.map((_, i) => counts(blockIds(i))), next = cs.findIndex(c => c.n + c.l > 0), was = SECWAS[K] && cs.map((_, i) => SECWAS[K][i] ?? 0);
   SECWAS[K] = cs.map(c => c.k);
   const at = SECAT[K] ?? homeNext()?.scope.n, open = cs[at] && cs[at].n + cs[at].l > 0 ? at : next;
   main.innerHTML = `<div class="sechead"><h1>${KN[K]}</h1><span><b>${cs.reduce((a, c) => a + c.k, 0)}</b> / ${WORDS.length}語</span></div><div class="blkgrid railed">` + secRows(cs, next) + `</div>`;
@@ -517,7 +530,7 @@ function bindModes(sc, n) {
 
 /* ---------- 単語一覧 ---------- */
 function filtered() {
-  const norm = s => String(s).normalize('NFKC').toLowerCase(), q = norm(listState.q.trim());
+  const norm = s => tidy(s).toLowerCase(), q = norm(listState.q.trim());
   const f = q ? 'all' : listState.f; // 検索は、どの箱の単語も探す
   let ws = listState.blk === 'all' ? WORDS : BLOCKS[+listState.blk];
   return ws.filter(w => {
@@ -634,6 +647,7 @@ function renderList() {
   }
   if (cleanup) { cleanup(); cleanup = null; }
   setKind(listState.k);
+  if (listState.blk !== 'all' && !BLOCKS[+listState.blk]) listState.blk = 'all'; // 追加した単語を消すなどして、なくなった§
   const c = boxCounts(), at = BOXES.indexOf(listState.f), only = (k, t) => `<button data-act="listclear" data-k="${k}" aria-label="${t}をやめる">${t}${LI.x}</button>`;
   const conds = (listState.blk === 'all' ? '' : only('blk', `§${+listState.blk + 1}`)) + (at < 0 ? only('f', listState.f === 'custom' ? '自分で追加' : 'すべて') : '');
   main.innerHTML = `<h1 class="lname">英語一覧</h1><div class="lband"><div class="lq"><label>${LI.search}<input id="q" type="search" placeholder="英語・日本語で検索" aria-label="英語・日本語で検索" value="${esc(listState.q)}" autocomplete="off" autocapitalize="none" enterkeyhint="search"></label>
@@ -718,12 +732,15 @@ function openListSheet() {
     bg.querySelector('#blk').onchange = e => change({ blk: e.target.value });
   };
   const change = o => { Object.assign(listState, { limit: 50 }, o); saveList(); renderList(); draw(); };
+  let closing = false;
   const close = () => {
+    if (closing) return; closing = true; shown();
     const s = bg.querySelector('.sheet'); if (!ms(1) || !s.animate) return bg.remove();
     s.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }], { duration: 200, easing: 'ease-in', fill: 'both' }); bg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 220, fill: 'both' });
     setTimeout(() => bg.remove(), 220);
   };
   bg.addEventListener('click', e => {
+    if (closing) return; // 閉じる動きのあいだに、もう一度「追加する」が押されないように
     if (e.target === bg) return close();
     const b = e.target.closest('button'); if (!b) return; const { k, f, x } = b.dataset;
     if (x === 'close') close();
@@ -733,7 +750,7 @@ function openListSheet() {
     else if (f) change({ f });
     else if (k && k !== K) { setKind(k); view.k = K; change({ k: K, f: 'n', blk: 'all', q: '' }); }
   });
-  draw(); document.body.append(bg);
+  draw(); document.body.append(bg); shown();
   play(bg, [{ opacity: 0 }, { opacity: 1 }], 160); play(bg.querySelector('.sheet'), [{ transform: 'translateY(100%)' }, { transform: 'none' }], 320);
   bg.querySelector('.sheet').focus({ preventScroll: true });
 }
@@ -742,7 +759,7 @@ function openListSheet() {
 // 消した単語を含む途中の回は、その単語だけを抜く。戻り値は元に戻す関数。
 function removeWords(ids) {
   const gone = new Set(ids), before = S.getCustom(), changed = [];
-  if (!S.save('custom', before.filter(w => !gone.has(w.id)))) return null;
+  if (!S.save('custom', before.filter(w => !gone.has(w.id)), true)) return null;
   for (const [key, ss] of Object.entries(SESSIONS)) {
     if (!ss.queue.some(q => gone.has(q.id))) continue;
     const queue = ss.queue.filter(q => !gone.has(q.id)), idx = ss.queue.slice(0, ss.idx).filter(q => !gone.has(q.id)).length;
@@ -752,13 +769,14 @@ function removeWords(ids) {
   }
   const result = RESULT?.ids.some(x => gone.has(x)) ? RESULT : null;
   if (result) RESULT = null;
+  PLAN = {};
   const apply = items => { ids.forEach(id => delete BY[id]); DS.w.items = items; buildDS('w'); setKind(K); };
   apply(DS.w.items.filter(w => !gone.has(w.id)));
   saveSessions();
   return () => {
     const now = S.getCustom(), had = new Set(before.map(w => w.id));
     const list = before.filter(w => gone.has(w.id) || now.some(x => x.id === w.id)).concat(now.filter(w => !had.has(w.id)));
-    if (!S.save('custom', list)) return false;
+    if (!S.save('custom', list, true)) return false;
     for (const [key, old, next] of changed) if (SESSIONS[key] === (next ?? undefined)) SESSIONS[key] = old;
     if (result && !RESULT) RESULT = result;
     apply(DS.w.items.filter(w => !w.custom).concat(list));
@@ -800,7 +818,7 @@ function openDeleteSheet() {
       toast(`${n}語を削除しました`, () => { if (undo()) redrawAfterRemove(); else showAlert('元に戻せませんでした。'); });
     });
   });
-  sync(); document.body.append(bg);
+  sync(); document.body.append(bg); shown();
   play(bg, [{ opacity: 0 }, { opacity: 1 }], 160); play(bg.querySelector('.sheet'), [{ transform: 'translateY(100%)' }, { transform: 'none' }], 320);
   bg.querySelector('.sheet').focus({ preventScroll: true });
 }
@@ -808,27 +826,28 @@ function openDeleteSheet() {
 function openDetail(id, list = view.v === 'list' ? filtered() : WORDS) {
   const w = BY[id]; const s = S.stateOf(id);
   const bg = document.createElement('div'); bg.className = 'sheetbg';
-  const hit = new RegExp('\\b(' + esc(w.word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\w*)', 'i');
+  const at = w.form ? w.example.indexOf(w.form) : -1; // 例文での形（hung など）に印を付ける
+  const ex = at < 0 ? esc(w.example) : `${esc(w.example.slice(0, at))}<mark>${esc(w.form)}</mark>${esc(w.example.slice(at + w.form.length))}`;
   const seg = (v, t) => `<button data-s="${v}" aria-pressed="${v ? s === v : !s || s === 'l'}">${t}</button>`;
   bg.innerHTML = `<div class="sheet detail wd" role="dialog" aria-modal="true" aria-label="${esc(w.word)}の詳細">
     <i class="grab" aria-hidden="true"></i>
     <h2 class="wd-word">${esc(w.word)}</h2>
-    <p class="hint">${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span>${w.custom ? '' : ` §${Math.floor((w.id[0] === 'i' ? DS.i : DS.w).items.indexOf(w) / BLOCK_SIZE) + 1}`}</p>
+    <p class="hint">${w.custom ? '<span class="tag">自分で追加</span>' : `${esc(w.ipa)}　${POS[w.pos]}　<span class="tag">${LV[w.level]}</span> §${Math.floor((w.id[0] === 'i' ? DS.i : DS.w).items.indexOf(w) / BLOCK_SIZE) + 1}`}</p>
     <button class="btn wd-say" data-s="speak">♪ 聞く</button>
     <div class="wd-box"><div class="lab">意味</div><div class="wd-mean">${esc(w.meaning)}</div></div>
-    ${w.example ? `<div class="wd-box"><div class="lab">例文</div><div>${esc(w.example).replace(hit, '<mark>$1</mark>')}</div><div class="hint">${esc(w.example_ja)}</div></div>` : ''}
+    ${w.example ? `<div class="wd-box"><div class="lab">例文</div><div>${ex}</div><div class="hint">${esc(w.example_ja)}</div></div>` : ''}
     ${w.derived?.length ? `<div class="wd-box"><div class="lab">派生語・関連語</div>${w.derived.map(d => `<div>${esc(d)}</div>`).join('')}</div>` : ''}
     <div class="seg wd-seg" role="group" aria-label="状態">${seg('', '未学習')}${seg('k', '覚えた')}${seg('c', 'チェック')}</div>
     <div class="btnrow"><button class="btn" data-s="prev">← 前の単語</button><button class="btn" data-s="next">次の単語 →</button></div>
     ${w.custom ? '<button class="btn danger" data-s="delcustom">この単語を削除</button>' : ''}
     <button class="btn main" data-s="close">閉じる</button></div>`;
-  document.body.appendChild(bg);
+  document.body.appendChild(bg); shown();
   { const idx = list.findIndex(x => x.id === id);
     const pv=bg.querySelector('[data-s=prev]'), nx=bg.querySelector('[data-s=next]');
     if(pv) pv.disabled = idx<=0; if(nx) nx.disabled = idx<0||idx>=list.length-1;
   }
-  const close = () => { bg.remove(); if (view.v === 'list') { syncCounts(); renderRows(); } else if (view.v === 'result') renderResult(); };
-  const nav = dir => { const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id, list); return true; } return false; };
+  const close = () => { bg.remove(); shown(); if (view.v === 'list') { syncCounts(); renderRows(); } else if (view.v === 'result') renderResult(); };
+  const nav = dir => { const idx = list.findIndex(x => x.id === id); const nx = list[idx + dir]; if (nx) { bg.remove(); openDetail(nx.id, list); tapFree(); return true; } return false; };
   { // 左スワイプ=次の単語、右スワイプ=前の単語、下スワイプ=閉じる（ボタンも残す）
     const sheet = bg.querySelector('.sheet');
     const hint = document.createElement('p'); hint.className = 'hint'; hint.style.textAlign = 'center'; hint.style.marginTop = '8px';
@@ -871,7 +890,10 @@ function openDetail(id, list = view.v === 'list' ? filtered() : WORDS) {
     const v = b.dataset.s;
     if (v === 'close') close();
     else if (v === 'prev' || v === 'next') nav(v === 'next' ? 1 : -1);
-    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => { removeWords([id]); close(); });
+    else if (v === 'delcustom') showConfirm('この単語を削除しますか？', '削除する', () => {
+      if (!removeWords([id])) return showAlert('削除できませんでした。');
+      bg.remove(); redrawAfterRemove(); if (view.v === 'result') renderResult();
+    });
     else if (v === 'speak') speakWord(w);
     else { S.setState(id, v); bg.querySelectorAll('.wd-seg button').forEach(x => x.setAttribute('aria-pressed', x.dataset.s === v)); toast(v==='k'?'覚えたにしました':v==='c'?'チェックにしました':'未学習に戻しました'); }
   });
@@ -987,6 +1009,12 @@ function moveBeads(ss, ok) {
   });
 }
 
+// 答えたあと、正解と解説が下の「次へ」の帯に隠れるときは、見えるところまで送る
+function showFeedback() {
+  const f = document.querySelector('#fb .fb').getBoundingClientRect(), over = f.bottom + 10 - document.getElementById('ab').getBoundingClientRect().top;
+  if (over > 0) window.scrollBy({ top: Math.min(over, Math.max(0, f.top - 10)), behavior: ms(1) ? 'smooth' : 'auto' });
+}
+
 function renderQuiz() {
   view.quizSwipeCleanup?.(); view.quizSwipeCleanup = null;
   const ss = SESS, it = ss.queue[ss.idx], w = BY[it.id];
@@ -997,7 +1025,7 @@ function renderQuiz() {
   const choices = shuffle([correct, ...(mode === 'cloze' ? clozeDistractors(w) : distractors(w, meaningChoices ? 'ja' : 'en'))]);
   let q = '';
   if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big${w.word.length > 16 ? ' long' : ''}">${esc(w.word)}</div><div class="sayrow"><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" aria-label="もう一度聞く">🔊</button></div>`;
-  else if (mode === 'je') q = `<div class="dirlbl">日本語 → 英語（${POS[w.pos]}）</div><div class="big ja">${esc(w.meaning)}</div>`;
+  else if (mode === 'je') q = `<div class="dirlbl">日本語 → 英語${w.custom ? '' : `（${POS[w.pos]}）`}</div><div class="big ja">${esc(w.meaning)}</div>`;
   else if (mode === 'cloze') {
     const i = w.example.indexOf(w.form);
     q = `<div class="dirlbl">空所に入る語を選ぶ（原形で表示）</div><p class="sent">${esc(w.example.slice(0, i))}<u>&nbsp;</u>${esc(w.example.slice(i + w.form.length))}</p><p class="sub">${esc(w.example_ja)}</p>`;
@@ -1005,6 +1033,7 @@ function renderQuiz() {
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
   main.innerHTML = `${beadTop()}${timer}<div class="q qin${mode === 'ej' || mode === 'je' ? ' pair' : ''}">${q}</div><div class="choices qin">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><button class="btn" id="unknownBtn" data-act="unknown" style="width:100%;margin-top:10px;color:var(--ink-soft)">わからない</button><div id="fb"></div>
   <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">左スワイプ：次へ　右スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;
+  window.scrollTo(0, 0); shown(); // 前の問題で下へ送っていても、次の問題は上から見せる
   const t0 = Date.now(); let done = false, tm = null;
   const answer = (i, unknown = false) => {
     if (done) return; done = true; clearInterval(tm);
@@ -1021,6 +1050,7 @@ function renderQuiz() {
     const ab = document.getElementById('ab'); ab.hidden = false;
     document.getElementById('nextBtn').textContent = ss.idx >= ss.queue.length ? '結果を見る' : '次へ';
     document.getElementById('nextBtn').focus({ preventScroll: true });
+    showFeedback(); shown();
     if (mode === 'je' || mode === 'cloze') speakAuto(w);
   };
   main.onkeydown = null;
@@ -1095,7 +1125,7 @@ function renderFlash() {
     // 答えも最初から場所を取って隠しておく。タップしても問題の語が動かないようにするため。
     const en = `<div class="big">${esc(w.word)}</div><div class="ipa hint">${esc(w.ipa)}</div>`;
     const ex = `<div class="more"><div>${esc(w.example)}</div><div class="hint">${esc(w.example_ja)}</div></div>`;
-    cur.innerHTML = `<div class="fcbody closed">${je ? `<div class="dirlbl hint">${POS[w.pos]}</div><div class="big ja">${esc(w.meaning)}</div>` : en}
+    cur.innerHTML = `<div class="fcbody closed">${je ? `<div class="dirlbl hint">${w.custom ? '' : POS[w.pos]}</div><div class="big ja">${esc(w.meaning)}</div>` : en}
       <div class="fcans">${je ? en : `<div class="big ja" style="margin-top:6px">${esc(w.meaning)}</div>`}${ex}<div class="tap">タップで${je ? '英語' : '意味'}を見る</div></div></div>`;
     document.getElementById('again').dataset.id = w.id;
     clearTimeout(say); if (!je) { const x = w; say = setTimeout(() => speakAuto(x), 150); }
@@ -1150,14 +1180,20 @@ function renderFlash() {
 /* ---------- 聞き流し ---------- */
 // 今の単語がまん中、前後の単語が上下に見える。単語が進んでも画面は作り直さず、行だけを送る。
 const LY_GAP = 96, LY_STEP = 38; // まん中から隣の行まで・隣どうしの間隔
-let wakeLock = null;
+// 頼んでいる途中で画面を離れても、最後に望んだ状態に合わせる
+let wakeLock = null, wakeWant = false, wakeBusy = false;
 async function keepAwake(on) {
+  wakeWant = on;
+  if (wakeBusy || !navigator.wakeLock) return;
+  wakeBusy = true;
   try {
-    if (on && !wakeLock && navigator.wakeLock) {
-      const lock = await navigator.wakeLock.request('screen');
-      wakeLock = lock; lock.addEventListener?.('release', () => { if (wakeLock === lock) wakeLock = null; });
-    } else if (!on && wakeLock) { const lock = wakeLock; wakeLock = null; await lock.release(); }
-  } catch { wakeLock = null; }
+    while (wakeWant !== !!wakeLock) {
+      if (wakeWant) {
+        const lock = await navigator.wakeLock.request('screen');
+        wakeLock = lock; lock.addEventListener?.('release', () => { if (wakeLock === lock) wakeLock = null; });
+      } else { const lock = wakeLock; wakeLock = null; await lock.release(); }
+    }
+  } catch { wakeLock = null; } finally { wakeBusy = false; }
 }
 function renderListen() {
   const { sc, ids } = view.listen;
@@ -1462,12 +1498,13 @@ const ACT = {
   unrate: () => view.unrate?.(),
   more: () => { listState.limit += 200; renderRows(); },
   addcustom: () => {
-    const word = document.getElementById('cw').value.trim(), meaning = document.getElementById('cm').value.trim();
+    const word = tidy(document.getElementById('cw').value).replace(/\s+/g, ' ').trim(), meaning = document.getElementById('cm').value.trim();
     const err=m=>{const e=document.getElementById('adderr'); if(e)e.textContent=m;}; if (!word || !meaning) { err('英単語と意味を入れてください。'); return; }
     if (!/^[A-Za-z][A-Za-z' -]*$/.test(word)) { err('英単語の欄には英語を入れてください。'); return; }
     if (!/[ぁ-んァ-ヶ一-龠]/.test(meaning)) { err('意味の欄には日本語を入れてください。'); return; }
     const w = { id: 'custom-' + Date.now(), word, meaning, pos: '名', ipa: '', example: '', example_ja: '', level: 1, derived: [], custom: true };
-    S.addCustom(w); DS.w.items.push(w); BY[w.id] = w; (DS.w.bypos[w.pos] ||= []).push(w);
+    if (!S.addCustom(w)) { err('保存できませんでした。端末の空き容量を確認してください。'); return; }
+    DS.w.items.push(w); buildDS('w'); setKind(K); // §と聞き流しにもすぐ出す
     listState.q = ''; listState.f = 'custom'; listState.blk = 'all'; saveList(); renderList();
   },
   mark: el => {
