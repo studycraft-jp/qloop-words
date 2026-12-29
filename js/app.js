@@ -1554,7 +1554,7 @@ document.addEventListener('keydown', e => {
 function applyTheme() {
   const t = S.getSettings().theme;
   if (t === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.dataset.theme = t;
-  document.getElementById('themeLabel').textContent = { auto: '外観：自動', light: '外観：明', dark: '外観：暗' }[t]; document.querySelectorAll('#themeBtn [data-theme-icon]').forEach(i => { i.style.display = i.dataset.themeIcon === t ? '' : 'none'; }); document.getElementById('themeBtn').setAttribute('aria-label','外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t]+'（押すと切り替え）'); document.getElementById('themeBtn').title='外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t];
+  document.getElementById('themeLabel').innerHTML = '<span>外観：</span>' + { auto: '自動', light: '明', dark: '暗' }[t]; document.querySelectorAll('#themeBtn [data-theme-icon]').forEach(i => { i.style.display = i.dataset.themeIcon === t ? '' : 'none'; }); document.getElementById('themeBtn').setAttribute('aria-label','外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t]+'（押すと切り替え）'); document.getElementById('themeBtn').title='外観：'+{auto:'自動',light:'ライト',dark:'ダーク'}[t];
 }
 document.getElementById('themeBtn').addEventListener('click', () => {
   const order = ['auto', 'light', 'dark'], t = S.getSettings().theme;

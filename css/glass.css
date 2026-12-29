@@ -223,3 +223,7 @@ html.glass #themeBtn {
 }
 html.glass #themeBtn svg { color: var(--navy); flex: none; }
 html.glass #themeLabel { font-size: clamp(11px, 3vw, 12px); font-weight: 800; white-space: nowrap; }
+/* 左上の名前は折り返さない。スマホの幅では「外観：」を省き、とても狭い画面では字も隠す */
+html.glass .brand-name { white-space: nowrap; flex: none; }
+@media (max-width: 430px) { html.glass #themeLabel span { display: none; } }
+@media (max-width: 350px) { html.glass .brand-name { font-size: 15px; } html.glass #themeLabel { display: none; } }
