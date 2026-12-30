@@ -468,6 +468,8 @@ function sectionRail(total, first, done) {
   return () => { window.removeEventListener('resize', layout); document.body.classList.remove('railon'); };
 }
 const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const fi = d => `<svg class="fi" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const FI = { play: fi('<path d="M7 4.5v15L19.5 12z"/>'), spk: fi('<path d="M3 9v6h4l6 5.5v-17L7 9z"/><path class="w" d="M16 9a4 4 0 0 1 0 6M18.5 6a8 8 0 0 1 0 12"/>') };
 const MODES = [
   { k: 'flash', name: 'フラッシュカード（英→日）', tab: '英→日', desc: '英語を見て、意味を思い出します。分かったら右、まだなら左へ払います。', descTap: '英語を見て、意味を思い出します。分かったら「覚えた」、まだなら「チェック」を押します。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">A</text>') },
   { k: 'flashJE', name: 'フラッシュカード（日→英）', tab: '日→英', desc: '意味を見て、英語を思い出します。少し難しめです。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">あ</text>') },
@@ -485,7 +487,7 @@ function renderModes() {
   else {
     h += `<div class="dm" data-act="demo" aria-hidden="true"><div class="dm-in"></div></div>
       <div class="st-pick pics dm-pick" role="group" aria-label="やり方" style="--n:${MODES.length}"><i aria-hidden="true"></i>${MODES.map(m => { const on = SESSIONS[sessKey(sc, m.k)]; return `<button data-act="mode" data-m="${m.k}" aria-label="${m.name}${on ? '（途中）' : ''}">${m.icon}<span>${m.tab}</span></button>`; }).join('')}</div>
-      <div class="dm-tx"><div><b></b><button class="dm-cap" data-act="demo"></button></div><p class="hint" aria-live="polite"></p></div><button class="cta primary" data-act="start"><b></b><span></span><i aria-hidden="true">▶</i></button>`;
+      <div class="dm-tx"><div><b></b><button class="dm-cap" data-act="demo"></button></div><p class="hint" aria-live="polite"></p></div><button class="cta primary" data-act="start"><b></b><span></span><i aria-hidden="true">${FI.play}</i></button>`;
   }
   if (sc.type === 'block') h += `<div class="btnrow" style="margin-top:10px"><button class="btn" data-act="listblock" data-n="${sc.n}">このセクションだけ一覧で見る</button></div>`;
   if (n) h += `<p class="hint" style="margin-top:8px">途中で閉じても続きから再開できます。1回の語数は設定で変更できます。</p>`;
@@ -507,7 +509,7 @@ function bindModes(sc, n) {
   const show = play => {
     stopDemo?.(); playing = play && !!ms(1);
     stopDemo = demo($('.dm-in'), k, ws, playing, () => { see(k); show(false); });
-    cap.hidden = !ms(1); cap.textContent = playing ? '止める' : '▶ お手本';
+    cap.hidden = !ms(1); cap.innerHTML = playing ? '止める' : `${FI.play}お手本`;
     cap.setAttribute('aria-label', `${modeName(k)}のお手本${playing ? 'を止める' : 'を見る'}`);
   };
   const choose = () => {
@@ -547,7 +549,7 @@ function swRow(w, act, mark = '', sub = '') {
   const s = S.stateOf(w.id), id = w.id;
   return `<li class="row sw" data-id="${id}"><div class="under" aria-hidden="true"><span>覚えた</span><span>チェック</span></div>
   <div class="over"><button class="main" data-act="rowopen" aria-expanded="false"><span class="w">${mark}${esc(w.word)} <span class="st">${stTag(s)}</span></span><span class="m">${esc(w.meaning)}</span>${sub}</button>
-  <button class="spk" data-act="speak" data-id="${id}" aria-label="${esc(w.word)}を聞く">🔊</button><button class="more" data-act="detail" data-id="${id}" aria-label="${esc(w.word)}の詳細">›</button></div>
+  <button class="spk" data-act="speak" data-id="${id}" aria-label="${esc(w.word)}を聞く">${FI.spk}</button><button class="more" data-act="detail" data-id="${id}" aria-label="${esc(w.word)}の詳細">›</button></div>
   <div class="fold"><div><div class="two"><button class="btn ng" data-act="${act}" data-s="c" data-id="${id}" aria-pressed="${s === 'c'}">チェック</button><button class="btn ok" data-act="${act}" data-s="k" data-id="${id}" aria-pressed="${s === 'k'}">覚えた</button></div></div></div></li>`;
 }
 const stTag = s => s === 'c' ? '<span class="tag c">チェック</span>' : s === 'k' ? '<span class="tag k">覚えた</span>' : '';
@@ -1025,12 +1027,12 @@ function renderQuiz() {
   const correct = meaningChoices ? w.meaning : w.word;
   const choices = shuffle([correct, ...(mode === 'cloze' ? clozeDistractors(w) : distractors(w, meaningChoices ? 'ja' : 'en'))]);
   let q = '';
-  if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big${w.word.length > 16 ? ' long' : ''}">${esc(w.word)}</div><div class="sayrow"><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" aria-label="もう一度聞く">🔊</button></div>`;
+  if (mode === 'ej') q = `<div class="dirlbl">英語 → 日本語</div><div class="big${w.word.length > 16 ? ' long' : ''}">${esc(w.word)}</div><div class="sayrow"><div class="ipa">${esc(w.ipa)}</div><button class="spk" data-act="speak" data-id="${w.id}" aria-label="もう一度聞く">${FI.spk}</button></div>`;
   else if (mode === 'je') q = `<div class="dirlbl">日本語 → 英語${w.custom ? '' : `（${POS[w.pos]}）`}</div><div class="big ja">${esc(w.meaning)}</div>`;
   else if (mode === 'cloze') {
     const i = w.example.indexOf(w.form);
     q = `<div class="dirlbl">空所に入る語を選ぶ（原形で表示）</div><p class="sent">${esc(w.example.slice(0, i))}<u>&nbsp;</u>${esc(w.example.slice(i + w.form.length))}</p><p class="sub">${esc(w.example_ja)}</p>`;
-  } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">🔊 もう一度聞く</button>`;
+  } else q = `<div class="dirlbl">音を聞いて、意味を選ぶ</div><button class="btn main" data-act="speak" data-id="${w.id}" style="margin:12px auto;font-size:22px;padding:14px 28px">${FI.spk}もう一度聞く</button>`;
   const timer = S.getSettings().timer ? '<div class="timer"><i id="tbar" style="width:100%"></i></div>' : '';
   main.innerHTML = `${beadTop()}${timer}<div class="q qin${mode === 'ej' || mode === 'je' ? ' pair' : ''}">${q}</div><div class="choices qin">${choices.map((c, i) => `<button class="choice" data-act="pick" data-i="${i}"><span class="n">${i + 1}</span><span>${esc(c)}</span></button>`).join('')}</div><button class="btn" id="unknownBtn" data-act="unknown" style="width:100%;margin-top:10px;color:var(--ink-soft)">わからない</button><div id="fb"></div>
   <div class="actionbar" id="ab" hidden><div class="in"><p class="hint" style="text-align:center;margin:0 0 6px">左スワイプ：次へ　右スワイプ：1つ前に戻って選び直し</p><button class="btn main" data-act="next" id="nextBtn">次へ</button></div></div>`;

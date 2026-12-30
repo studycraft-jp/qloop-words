@@ -454,3 +454,8 @@ body.drilling .inapp-notice { display: none; }
 .inapp-notice a.btn { display: inline-flex; align-items: center; justify-content: center; color: inherit; text-decoration: none; }
 /* 2行目がないボタンは、文字を上下の中央にそろえる */
 .cta>span:empty{display:none}.cta:has(>span:empty)>b{grid-row:1/3}
+
+/* 文字の絵文字の代わりに使う塗りつぶしのアイコン。押した先がボタンになるように、アイコンは押せないようにする */
+svg.fi{display:inline-block;width:1.05em;height:1.05em;fill:currentColor;stroke:none;vertical-align:-.15em;margin-right:.3em;flex:none;pointer-events:none}
+svg.fi .w{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.spk svg.fi{width:21px;height:21px;margin:0}.cta i svg.fi{display:block;width:20px;height:20px;margin:0}
