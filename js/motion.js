@@ -16,7 +16,7 @@ export function bump(el) {
 
 // 横に払う操作。縦スクロールは touch-action: pan-y でブラウザに任せ、画面の左端20pxから始めた指はiPhoneの「戻る」に譲る。
 // pick(event) が返した要素を動かす。払ったあとの click は1回だけ止める。
-export function swipe(root, { pick, drag, end, tap }) {
+export function swipe(root, { pick, drag, end, tap, off }) {
   let s = null, draggedAt = 0;
   const cancel = () => { const k = s; s = null; if (k?.on) end(k.el, 0); };
   root.addEventListener('pointerdown', e => {
@@ -31,6 +31,8 @@ export function swipe(root, { pick, drag, end, tap }) {
     if (!s.on) {
       if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { s = null; return; }
       if (Math.abs(dx) < 8) return;
+      // 設定で払う操作を切っているときは、横になぞっても何もしない（タップとも数えない）
+      if (off?.()) { s = null; return; }
       s.on = true;
       try { s.el.setPointerCapture(e.pointerId); } catch {}
     }

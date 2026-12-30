@@ -1,5 +1,6 @@
 // セクション画面の「お手本」。やり方ごとに、これから出る語で操作を小さく実演する。記録には触れない。
 import { ms } from './motion.js';
+import { getSettings } from './store.js';
 
 const el = (cls, ...kids) => { const e = document.createElement('span'); e.className = cls; e.append(...kids); return e; };
 // 長い訳は最初の1つだけ見せる
@@ -52,11 +53,13 @@ const SCENES = {
 };
 function card(w, n, je) {
   const ja = gloss(w.meaning), back = el(je ? 'w' : 'ja', je ? w.word : ja), c = el('dm-card', el(je ? 'ja' : 'w', je ? ja : w.word), back);
-  const ends = el('dm-ends', el('ng', '← チェック'), el('ok', '覚えた →')), good = !n;
+  const flick = getSettings().flick;
+  const ends = el('dm-ends', el('ng', flick ? '← チェック' : 'チェック'), el('ok', flick ? '覚えた →' : '覚えた')), good = !n;
   return [[c, ends], () => back.classList.add('on'), ({ T, tap, drag, ani }) => {
     tap(c, 500); T(1020, () => back.classList.add('on'));
     const s = good ? 1 : -1;
-    T(2000, () => { c.classList.add(good ? 'ok' : 'ng'); ends.children[good ? 1 : 0].classList.add('on'); drag(c, s * 110);
+    if (!flick) tap(ends.children[good ? 1 : 0], 1700);
+    T(2000, () => { c.classList.add(good ? 'ok' : 'ng'); ends.children[good ? 1 : 0].classList.add('on'); if (flick) drag(c, s * 110);
       ani(c, [{ transform: 'none' }, { transform: 'none', offset: .25 }, { transform: `translateX(${s * 110}px) rotate(${s * 6}deg)`, offset: .75 }, { transform: `translateX(${s * 420}px) rotate(${s * 14}deg)` }], 950, 'ease-in-out'); });
     return 3150;
   }];

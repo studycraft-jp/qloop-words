@@ -469,7 +469,7 @@ function sectionRail(total, first, done) {
 }
 const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const MODES = [
-  { k: 'flash', name: 'フラッシュカード（英→日）', tab: '英→日', desc: '英語を見て、意味を思い出します。分かったら右、まだなら左へ払います。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">A</text>') },
+  { k: 'flash', name: 'フラッシュカード（英→日）', tab: '英→日', desc: '英語を見て、意味を思い出します。分かったら右、まだなら左へ払います。', descTap: '英語を見て、意味を思い出します。分かったら「覚えた」、まだなら「チェック」を押します。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">A</text>') },
   { k: 'flashJE', name: 'フラッシュカード（日→英）', tab: '日→英', desc: '意味を見て、英語を思い出します。少し難しめです。', icon: icon('<rect x="3" y="5" width="18" height="14" rx="3"/><text x="12" y="16">あ</text>') },
   { k: 'quiz', name: '4択クイズ', tab: '4択', desc: '正しいものを4つから選びます。英→日も日→英もできたら「覚えた」になります。', icon: icon('<path d="M10 5h10M10 10h10M10 15h10M10 20h10M5 5h.01M5 15h.01M5 20h.01"/><circle cx="5" cy="10" r="1.6"/>') },
   { k: 'cloze', name: '例文穴埋め4択', tab: '例文', desc: '例文の空所に入る語を選びます。使い方も身につきます。', icon: icon('<path d="M3 7h18M3 17h3M18 17h3"/><rect x="8" y="13" width="8" height="7" rx="1.5"/>') },
@@ -515,7 +515,7 @@ function bindModes(sc, n) {
     const pos = k === 'listen' && !S.load('listenpref', {}).random ? listenPos(sc, rest) : 0;
     tabs.classList.toggle('left', at < +tabs.style.getPropertyValue('--i')); tabs.style.setProperty('--i', at);
     tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.m === k));
-    $('.dm-tx b').textContent = m.name; $('.dm-tx p').textContent = m.desc;
+    $('.dm-tx b').textContent = m.name; $('.dm-tx p').textContent = (!S.getSettings().flick && m.descTap) || m.desc;
     go.dataset.mode = k; go.querySelector('b').textContent = ss || pos ? '続きから始める' : k === 'listen' ? `${rest.length}語を聞き始める` : `${n}語を始める`;
     const sub = ss ? `${ss.queue.length}${k === 'quiz' ? '問' : '語'}のうち${ss.idx}${k === 'quiz' ? '問' : '語'}まで終わりました` : pos ? `${rest.length}語のうち${pos + 1}語目から` : k === 'quiz' ? `英→日と日→英で${n * 2}問` : '';
     go.querySelector('span').textContent = sub; go.querySelector('span').hidden = !sub;
@@ -578,6 +578,7 @@ function syncRow(li) {
 }
 function bindRows(root, onMark) {
   swipe(root, {
+    off: () => !S.getSettings().flick,
     pick: e => { const o = e.target.closest('.over'); return o && !o.closest('.row').dataset.out ? o : null; },
     drag: (o, dx) => { o.closest('.row').classList.add('lift'); put(o, { transform: `translateX(${dx}px)` }); o.previousElementSibling.className = `under ${dx > 0 ? 'k' : 'c'}${Math.abs(dx) > 80 ? ' go' : ''}`; },
     end: (o, dir) => {
@@ -659,7 +660,7 @@ function renderList() {
   q.addEventListener('keydown', e => { if (e.key === 'Enter') q.blur(); });
   bindRows(document.getElementById('rows'), markRow);
   renderRows(); bindCover();
-  if (!S.load('swipeHint', false)) { S.save('swipeHint', true); setTimeout(swipeHint, 500); }
+  if (S.getSettings().flick && !S.load('swipeHint', false)) { S.save('swipeHint', true); setTimeout(swipeHint, 500); }
 }
 // はじめて開いたとき1回だけ、1行目が左右に少し動いて、払えることを見せる
 function swipeHint() {
@@ -1108,7 +1109,7 @@ function renderQuiz() {
 const UNDO_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 6 6"/></svg>';
 function renderFlash() {
   const ss = SESS, je = ss.mode === 'flashJE';
-  main.innerHTML = `${drillTop()}<div class="swipehint"><span>← チェック</span><span>覚えた →</span></div><div class="deckwrap"><div class="deck" id="deck"></div><button class="ear" id="again" data-act="speak" aria-label="もう一度聞く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8"/></svg></button></div>
+  main.innerHTML = `${drillTop()}<div class="swipehint" aria-hidden="true"${S.getSettings().flick ? '' : ' style="visibility:hidden"'}><span>← チェック</span><span>覚えた →</span></div><div class="deckwrap"><div class="deck" id="deck"></div><button class="ear" id="again" data-act="speak" aria-label="もう一度聞く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a6 6 0 0 1 0 8"/></svg></button></div>
   <div class="trays"><button class="tray ng" data-act="rate" data-ok="0"><b>0</b><i class="edges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12l-3 4 3 4H6"/></svg><span>チェック</span></button><button class="undo" data-act="unrate">${UNDO_SVG}1つ戻す</button><button class="tray ok" data-act="rate" data-ok="1"><b>0</b><i class="edges"></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l5 5L20 6"/></svg><span>覚えた</span></button></div>`;
   const deck = document.getElementById('deck'), undo = main.querySelector('.undo');
   let cur = null, w = null, t0 = 0, flipped = false, finished = false, say = 0, alive = true;
@@ -1169,6 +1170,7 @@ function renderFlash() {
   deck.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
   swipe(deck, {
     pick: () => (finished ? null : cur),
+    off: () => !S.getSettings().flick,
     drag: (c, dx) => { if (c !== cur) return; put(c, { transform: `translate(${dx}px,${Math.abs(dx) * .15}px) rotate(${dx / 30}deg)`, opacity: 1 }); c.classList.toggle('tok', dx > 60); c.classList.toggle('tng', dx < -60); },
     end: (c, dir) => { if (c !== cur) return; if (dir) rate(dir > 0); else { move(c, { transform: 'none' }, 240); c.classList.remove('tok', 'tng'); } },
     tap: flip,
@@ -1386,7 +1388,8 @@ function renderSettings() {
       ${pick('chunk', '1回の語数', CHUNKS.map(n => [n, n + '語']))}</div>
     <div class="st-row"><span class="st-t">出題順<small>1回の中の並び</small></span>${pick('shuffle', '出題順', [[true, 'シャッフル'], [false, '順番']])}</div>
     <div class="st-row">${onoff('timer', '制限時間', '4択の1問あたり')}
-      <div class="st-fold" id="secfold"><div>${pick('timerSec', '制限時間の秒数', [[5, '5秒'], [10, '10秒'], [15, '15秒'], [20, '20秒']])}</div></div></div></div>
+      <div class="st-fold" id="secfold"><div>${pick('timerSec', '制限時間の秒数', [[5, '5秒'], [10, '10秒'], [15, '15秒'], [20, '20秒']])}</div></div></div>
+    <div class="st-row">${onoff('flick', 'フリックで仕分ける', 'フラッシュカードと英語一覧。オフはボタンで仕分け')}</div></div>
   <h2 class="st-h">音声</h2><div class="st-card">
     <div class="st-row">${onoff('autoPlay', '音声の自動再生', '4択・フラッシュ・詳細で単語が出たとき')}</div>
     <div class="st-row"><div class="st-line"><span class="st-t">再生速度<small>英語の読み上げ</small></span><button class="st-try" data-act="ratetest"><span class="st-wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span>試聴</button></div>

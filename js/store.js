@@ -64,7 +64,7 @@ export function bumpSeen(ids) {
   save('seen', m);
 }
 
-const DEFAULTS = { autoPlay: true, rate: 0.9, shuffle: true, chunk: 10, timer: false, theme: 'auto' };
+const DEFAULTS = { flick: true, autoPlay: true, rate: 0.9, shuffle: true, chunk: 10, timer: false, theme: 'auto' };
 export const getSettings = () => ({ ...DEFAULTS, ...load('settings', {}) });
 export function setSettings(patch) { save('settings', { ...getSettings(), ...patch }, true); }
 
